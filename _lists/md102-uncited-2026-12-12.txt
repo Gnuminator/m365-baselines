@@ -289,3 +289,6 @@ https://learn.microsoft.com/intune/fundamentals/tenant-administration/quickstart
 https://learn.microsoft.com/intune/fundamentals/tenant-administration/quickstart-create-user
 https://learn.microsoft.com/intune/fundamentals/try-overview
 https://learn.microsoft.com/intune/fundamentals/use-docs
+https://learn.microsoft.com/defender-endpoint/faqs-on-tamper-protection
+https://learn.microsoft.com/defender-endpoint/troubleshoot-problems-with-tamper-protection
+https://learn.microsoft.com/defender-office-365/anti-malware-protection-faq
