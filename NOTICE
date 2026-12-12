@@ -1,0 +1,9 @@
+NOTICE: source and credit
+
+The page files in this repository are copies of pages from Microsoft Learn (https://learn.microsoft.com), text copyright Microsoft Corporation. Microsoft documentation text is published under the Creative Commons Attribution 4.0 International licence (https://creativecommons.org/licenses/by/4.0/); code samples in it are under the MIT licence. The full CC BY 4.0 text is in LICENSE.
+
+Changes: none to the wording. The files hold the text Microsoft Learn serves as markdown, with Learn's front matter replaced by our header (source address, date read, validators, hash). Images are not included. Each file's `source` line is the original page and `read_on` is the date it was copied.
+
+This repository is independent. It is not affiliated with or endorsed by Microsoft. Microsoft, Microsoft 365, Azure, Entra, Intune and Defender are trademarks of the Microsoft group of companies, used here only to name the products. The licence grants no rights to Microsoft names, logos or trademarks.
+
+The fetcher is MIT licensed code in https://github.com/Gnuminator/m365 and is not part of this repository.

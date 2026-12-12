@@ -1,1 +1,21 @@
 # m365-baselines
+
+Fresh text copies of the Microsoft Learn pages cited by the knowledge base in [Gnuminator/m365](https://github.com/Gnuminator/m365). Each file is one page, with a header that says where it came from and when it was read.
+
+Not affiliated with or endorsed by Microsoft. The page text is copied unmodified from Microsoft Learn. See `NOTICE` for credit and licence.
+
+## What is here
+
+- `<service>/<path>.md` mirrors the Learn address. `intune/device-management/actions/delete.md` is `https://learn.microsoft.com/intune/device-management/actions/delete`.
+- Each file starts with a header between two `---` lines: `source`, `read_on`, `checked_on`, `etag`, `last_modified`, `learn_updated_at`, `learn_canonical`, `sha256`, `fetcher`, `licence`. The page text follows.
+- `_state/checked.json` is the date each page was last checked. `_state/gone.json` lists pages that returned 404 or 410 (the old file is kept, as history).
+
+## How it is kept fresh
+
+The `Refresh` workflow runs the fetcher from the m365 repo (`scripts/kb/baseline_fetch.py`, taken at a fixed commit named in the workflow): one connection, at most one request per second, stops at the first 429 or 503. It is started by hand only for now, there is no schedule yet. A daily-mode run sends the stored ETag, so an unchanged page answers 304 and costs almost nothing. A full-mode run reads every page again and compares the text by hash. A change is a different hash of the text, never just a new ETag or date. The fetch job has no write access; a second job only commits the result. The git history of this repo is the change log.
+
+## Rules
+
+- Only Microsoft Learn text, read on the date in each header. A file can be out of date between runs.
+- Nothing is ever deleted silently. A page that disappears is listed in `_state/gone.json`.
+- Records in m365 cite a commit of this repo as a pin and keep the old frozen citation as labelled history.

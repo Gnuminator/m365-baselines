@@ -1,0 +1,138 @@
+name: Refresh
+# Reads the Learn pages cited by the m365 knowledge records and commits the changes here.
+# Plain GET to learn.microsoft.com only, one connection, at most 1 request per second, stops at the
+# first 429 or 503. Manual run only for now (no schedule).
+# Two jobs, so the job that talks to Learn and runs the fetcher code never holds a write token:
+#   fetch: contents read only, runs the fetcher, hands the result on as an artifact.
+#   push:  contents write, runs no fetcher code, only commits the files from the artifact.
+# The fetcher and the record list come from the public m365 repo at the fixed commit M365_SHA below.
+# To use a newer fetcher, change that one line (a reviewed change, owner merge).
+# The only actions used are two GitHub-owned ones, pinned to a full commit sha.
+# mode daily: send the stored ETag (an unchanged page answers 304). mode full: read every page again.
+on:
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: 'daily (ETag check) or full (read every page, compare by hash)'
+        required: true
+        default: daily
+      limit:
+        description: 'Only the first N pages (for a trial). Empty means all'
+        required: false
+        default: ''
+permissions:
+  contents: read
+concurrency:
+  group: refresh
+  cancel-in-progress: false
+env:
+  M365_SHA: ecc1c993c61287333962f0f7f539a1efb0bcb4af
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 240
+    permissions:
+      contents: read
+    env:
+      REPO: ${{ github.repository }}
+      MODE: ${{ github.event.inputs.mode }}
+      LIMIT: ${{ github.event.inputs.limit }}
+    steps:
+      - name: Check the inputs
+        run: |
+          set -eu
+          case "$MODE" in daily|full) ;; *) echo "mode must be daily or full"; exit 1;; esac
+          case "${LIMIT:-}" in ''|*[!0-9]*) [ -z "${LIMIT:-}" ] || { echo "limit must be a number"; exit 1; };; esac
+      - name: Get this repository (plain git, no credentials kept)
+        run: |
+          set -eu
+          git init -q .
+          git remote add origin "https://github.com/${REPO}.git"
+          git fetch -q --depth=1 origin main
+          git checkout -q -B main FETCH_HEAD
+      - name: Get the fetcher and the record list from m365 at the fixed commit
+        run: |
+          set -eu
+          git init -q "$RUNNER_TEMP/m365"
+          git -C "$RUNNER_TEMP/m365" remote add origin https://github.com/Gnuminator/m365.git
+          git -C "$RUNNER_TEMP/m365" fetch -q --depth=1 origin "$M365_SHA"
+          git -C "$RUNNER_TEMP/m365" checkout -q FETCH_HEAD
+          echo "m365 at: $(git -C "$RUNNER_TEMP/m365" rev-parse HEAD)"
+          [ "$(git -C "$RUNNER_TEMP/m365" rev-parse HEAD)" = "$M365_SHA" ]
+      - name: Fetch the pages
+        run: |
+          set +e
+          args="--records $RUNNER_TEMP/m365/content/kb/knowledge --out . --report $RUNNER_TEMP/report.json"
+          [ "$MODE" = full ] && args="$args --full"
+          [ -n "${LIMIT:-}" ] && args="$args --limit $LIMIT"
+          python3 -I "$RUNNER_TEMP/m365/scripts/kb/baseline_fetch.py" $args
+          echo "$?" > "$RUNNER_TEMP/rc"
+          exit 0
+      - name: Pack the result
+        run: |
+          set -eu
+          mkdir -p "$RUNNER_TEMP/handover"
+          tar -czf "$RUNNER_TEMP/handover/tree.tgz" --exclude=.git .
+          cp "$RUNNER_TEMP/report.json" "$RUNNER_TEMP/rc" "$RUNNER_TEMP/handover/"
+      - name: Hand the result to the push job
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: handover
+          path: ${{ runner.temp }}/handover
+          retention-days: 3
+          if-no-files-found: error
+  push:
+    needs: fetch
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    permissions:
+      contents: write
+    env:
+      REPO: ${{ github.repository }}
+      MODE: ${{ github.event.inputs.mode }}
+      TOKEN: ${{ github.token }}
+    steps:
+      - name: Get this repository (plain git)
+        run: |
+          set -eu
+          git init -q .
+          git remote add origin "https://github.com/${REPO}.git"
+          git fetch -q --depth=1 origin main
+          git checkout -q -B main FETCH_HEAD
+      - name: Get the result of the fetch job
+        uses: actions/download-artifact@634f93cb2916e3fdff6788551b99b062d0335ce0
+        with:
+          name: handover
+          path: ${{ runner.temp }}/handover
+      - name: Unpack over the working tree
+        run: |
+          set -eu
+          tar -xzf "$RUNNER_TEMP/handover/tree.tgz" -C . --no-same-owner
+      - name: Commit and push what changed
+        run: |
+          set -eu
+          git add -A
+          if git diff --cached --quiet; then
+            echo "Nothing changed." | tee -a "$GITHUB_STEP_SUMMARY"
+          else
+            python3 -I - "$RUNNER_TEMP/handover/report.json" "$MODE" > "$RUNNER_TEMP/msg.txt" <<'PY'
+          import json, sys
+          r = json.load(open(sys.argv[1]))
+          print("Refresh (%s): %d new, %d changed, %d unchanged, %d gone, %d errors%s" % (
+              sys.argv[2], len(r["new"]), len(r["changed"]), len(r["unchanged"]), len(r["gone"]), len(r["errors"]),
+              ", STOPPED" if r["stopped"] else ""))
+          print()
+          for k in ("changed", "gone"):
+              for u in r[k][:60]:
+                  print("%s: %s" % (k, u))
+          PY
+            git -c user.name="m365-baselines bot" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" commit -q -F "$RUNNER_TEMP/msg.txt"
+            auth="$(printf 'x-access-token:%s' "$TOKEN" | base64 -w0)"
+            echo "::add-mask::$auth"
+            git -c "http.https://github.com/.extraheader=AUTHORIZATION: basic $auth" push -q origin HEAD:main
+            head -1 "$RUNNER_TEMP/msg.txt" | tee -a "$GITHUB_STEP_SUMMARY"
+          fi
+      - name: Fail the job if the run was stopped by throttling or errors
+        run: |
+          rc="$(cat "$RUNNER_TEMP/handover/rc")"
+          [ "$rc" = 0 ] || { echo "fetcher stopped (exit $rc): throttled or repeated failures, see the commit message"; exit 1; }
