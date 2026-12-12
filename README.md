@@ -12,7 +12,7 @@ Not affiliated with or endorsed by Microsoft. The page text is copied unmodified
 
 ## How it is kept fresh
 
-The `Refresh` workflow runs the fetcher from the m365 repo (`scripts/kb/baseline_fetch.py`): one connection, at most one request per second, stops at the first 429 or 503. A daily run sends the stored ETag, so an unchanged page answers 304 and costs almost nothing. A weekly full run reads every page again and compares the text by hash. A change is a different hash of the text, never just a new ETag or date. The git history of this repo is the change log.
+The `Refresh` workflow runs the fetcher from the m365 repo (`scripts/kb/baseline_fetch.py`, taken at a fixed commit named in the workflow): one connection, at most one request per second, stops at the first 429 or 503. It is started by hand only for now, there is no schedule yet. A daily-mode run sends the stored ETag, so an unchanged page answers 304 and costs almost nothing. A full-mode run reads every page again and compares the text by hash. A change is a different hash of the text, never just a new ETag or date. The fetch job has no write access; a second job only commits the result. The git history of this repo is the change log.
 
 ## Rules
 
