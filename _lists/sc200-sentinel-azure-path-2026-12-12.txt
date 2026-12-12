@@ -183,9 +183,4 @@ https://learn.microsoft.com/azure/sentinel/ueba-reference
 https://learn.microsoft.com/azure/sentinel/understand-threat-intelligence
 https://learn.microsoft.com/azure/sentinel/work-with-anomaly-rules
 https://learn.microsoft.com/azure/sentinel/work-with-threat-indicators
-https://learn.microsoft.com/azure/sentinel/datalake/sentinel-lake-overview
-https://learn.microsoft.com/azure/sentinel/datalake/sentinel-lake-onboarding
-https://learn.microsoft.com/azure/sentinel/datalake/kql-overview
-https://learn.microsoft.com/azure/sentinel/datalake/kql-queries
-https://learn.microsoft.com/azure/sentinel/datalake/kql-jobs
 https://learn.microsoft.com/azure/sentinel/datalake/kql-notebooks
