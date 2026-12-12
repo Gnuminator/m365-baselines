@@ -1,0 +1,58 @@
+---
+source: https://learn.microsoft.com/intune/device-security/mobile-threat-defense/setup-checkpoint-harmony
+read_on: 2026-12-12
+checked_on: 2026-12-12
+etag: "fazenT9aTLsDyda0J1auakghvM0="
+last_modified: Fri, 04 Dec 2026 08:29:41 GMT
+learn_updated_at: 2026-07-01T22:34:00.0000000Z
+learn_canonical: https://learn.microsoft.com/en-us/intune/device-security/mobile-threat-defense/setup-checkpoint-harmony
+sha256: b2de7ecc3d5155b5ed6a853c93a518443c5e3107722f5e6644b91cbf142c5594
+fetcher: baseline_fetch/1
+licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+---
+# Set up Check Point Harmony integration with Intune - Microsoft Intune
+
+Complete the following steps to integrate the Check Point Harmony Mobile Threat Defense solution with Intune.
+
+Note
+
+This Mobile Threat Defense vendor is not supported for unenrolled devices.
+
+## Before you begin
+
+The instructions in this article are done in the [Check Point Harmony Mobile console](https://portal.checkpoint.com).
+
+Before starting the process of integrating Check Point Harmony Mobile with Intune, make sure you have the following configurations:
+
+- Microsoft Intune Plan 1 subscription
+- Microsoft Entra admin credentials to grant the following permissions:
+
+    - Sign in and read user profile
+    - Access the directory as the signed-in user
+    - Read directory data
+    - Send device information to Intune
+- Admin credentials to access Check Point Harmony Mobile MTD console.
+
+### Harmony Mobile Protect app authorization
+
+The Harmony Mobile Protect app authorization process consists of the following steps:
+
+- Allow the Check Point Harmony Mobile service to communicate information related to device health state back to Intune.
+- CheckPoint Harmony Mobile syncs with Microsoft Entra Enrollment Group membership to populate its device's database.
+- Allow Check Point Harmony admin console to use Microsoft Entra single sign-on (SSO).
+- Allow the Harmony Mobile Protect app to sign in using Microsoft Entra SSO.
+
+## To set up Check Point Harmony Mobile integration
+
+1. Go to [Check Point Harmony Mobile MTD console](https://portal.checkpoint.com) and sign in with your credentials.
+2. Select on the **Settings** tab.
+3. Choose **Device management**, then **Settings**.
+4. Choose **Microsoft Intune** from the **MDM Service** drop-down list.
+5. Once you set Microsoft Intune as the MDM Service, the **Microsoft Intune Configuration** window pops up, choose the **Add to my organization** for each device platform: iOS/iPadOS, Android and Windows to authorize Harmony Mobile Protect to communicate with Intune and Microsoft Entra ID.
+
+    Important
+
+    You must add all device platforms to proceed to the next step.
+6. Choose **Accept** to authorize the Harmony Mobile Protect app to communicate with Intune and Microsoft Entra.
+7. Once you enabled all device platforms, you need to enter the Microsoft Entra security group.
+8. Choose **Verify**, once the Microsoft Entra security group is successfully verified, choose **Save**.

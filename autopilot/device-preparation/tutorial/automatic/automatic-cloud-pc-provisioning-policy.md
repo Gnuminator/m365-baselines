@@ -1,0 +1,97 @@
+---
+source: https://learn.microsoft.com/autopilot/device-preparation/tutorial/automatic/automatic-cloud-pc-provisioning-policy
+read_on: 2026-12-12
+checked_on: 2026-12-12
+etag: "tkf6HJBn2+wPt2gxggBv/zMWApA="
+last_modified: Fri, 04 Dec 2026 15:59:24 GMT
+learn_updated_at: 2026-06-22T22:36:00.0000000Z
+learn_canonical: https://learn.microsoft.com/en-us/autopilot/device-preparation/tutorial/automatic/automatic-cloud-pc-provisioning-policy
+sha256: 689234432f353833bae61be34783dc719ca42c4d7f765db32a82e4f0558e4621
+fetcher: baseline_fetch/1
+licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+---
+# Windows Autopilot device preparation in automatic mode for Windows 365 - Step 5 of 6 - Create a Cloud PC provisioning policy
+
+Windows Autopilot device preparation in automatic mode for Windows 365 steps:
+
+- Step 1: [Set up Windows automatic Intune enrollment](automatic-automatic-enrollment)
+- Step 2: [Create an assigned device group](automatic-device-group)
+- Step 3: [Assign applications and PowerShell scripts to device group](automatic-assign-apps-scripts)
+- Step 4: [Create Windows Autopilot device preparation policy](automatic-autopilot-policy)
+
+- **Step 5: Create a Cloud PC provisioning policy**
+
+- Step 6: [Monitor the deployment](automatic-monitor)
+
+For an overview of the Windows Autopilot device preparation in automatic mode for Windows 365 workflow, see [Windows Autopilot device preparation in automatic mode for Windows 365 overview](automatic-workflow#workflow).
+
+## Create a Cloud PC provisioning policy for use with Windows Autopilot device preparation in automatic mode for Windows 365
+
+To create a Cloud PC provisioning policy for use with Windows Autopilot device preparation in automatic mode for Windows 365, follow these steps:
+
+1. Sign in to the [Microsoft Intune admin center](https://go.microsoft.com/fwlink/?linkid=2109431).
+2. In the **Home** screen, select **Devices** in the left hand pane.
+3. In the **Devices | Overview** screen, under **Device onboarding**, select **Windows 365**.
+4. At the top of the **Devices | Windows 365** screen, select **Provisioning policies**, and then select **Create policy**.
+5. In the **Create a provisioning policy** screen:
+
+    1. In the **General** page:
+
+        1. In the **Name** text box, enter a name for the Windows 365 Cloud PC policy.
+        2. In the **Description** text box, if desired, enter a description for the Windows 365 Cloud PC policy.
+        3. Next to **Experience**, select **Access a full Cloud PC desktop**.
+        4. Next to **License type**, select **Frontline**.
+        5. Next to **Frontline type**, select **Shared**.
+        6. Under the **Join type details** section:
+
+            1. Next to **Join type**, make sure **Microsoft Entra Join** is selected.
+            2. Next to **Network**, make sure **Microsoft hosted network** is selected.
+            3. Next to **Geography** and **Region**, make sure the appropriate geography and region settings are set as desired using the drop-down menus.
+            4. If desired, select the option **Use Microsoft Entra single sign-on** to enable it. This option allows the use of a single prompt to authenticate users for Windows 365 and their Cloud PC.
+        7. Once all settings are properly configured in the **General** page, select **Next**.
+    2. In the **Image** page, make sure a [supported version of Windows](../../requirements#windows-365-cloud-pcs) is selected.
+
+        - To change to a different version of Windows, select the **Change** or **Change selected image** link, select a [supported version of Windows](../../requirements#windows-365-cloud-pcs) from the **Select an image** pane, and then select **Select**.
+
+            Tip
+
+            The Windows images in the image gallery are updated with the latest updates already installed.
+        - To use a custom image, use the drop-down menu to select **Custom image**, select a custom image with a [supported version of Windows](../../requirements#windows-365-cloud-pcs) from the **Select an image** pane, and then select **Select**. For more information on custom images, see [Device images overview](/en-us/windows-365/enterprise/device-images).
+
+        Once the desired Windows image is selected, select **Next**.
+    3. In the **Configuration** page:
+
+        1. Next to **Language & Region** under **Windows Settings**, select the desired language and region setting using the drop-down menu.
+        2. If unique names for Cloud PCs are desired, select **Apply device name template** under **Cloud PC naming**, and then follow the instructions to create a name template.
+        3. Under **Windows Autopilot**:
+
+            1. Next to **Autopilot Device preparation policy**, use the drop-down menu to select the automatic Windows Autopilot device preparation policy created in [Step 4: Create Windows Autopilot device preparation policy](automatic-autopilot-policy).
+            2. Next to **Minutes allowed before device preparation fails**, enter a value between 10 - 360 minutes that allows adequate time to install the apps and scripts defined in the Windows Autopilot device preparation policy. For example, enter **60** for 60 minutes. The recommended minimum value should be no lower than 30. If the apps and scripts aren't finished installing by the time specified, the device preparation fails.
+            3. To prevent users from connecting to the Cloud PC if the deployment fails or times out, select the option **Prevent users from connection to Cloud PC upon installation failure or timeout**. When this option is checked, deployments that fail are marked as **Failed**. For more information, see the next step [Step 6: Monitor the deployment - View status of the deployment](automatic-monitor#view-status-of-the-deployment).
+
+            To allow users to connect to the Cloud PC even when the deployment fails or times out, leave the option **Prevent users from connection to Cloud PC upon installation failure or timeout** unchecked. When this option is unchecked, deployments that fail are marked as **Provisioned with warnings**. For more information, see the next step [Step 6: Monitor the deployment - View status of the deployment](automatic-monitor#view-status-of-the-deployment).
+        4. Once all settings are properly configured in the **Configuration** page, select **Next**.
+    4. In the **Scope tags** page, select **Next**.
+
+        Note
+
+        **Scope tags** are optional. For this tutorial, scope tags are being skipped and left at the default scope tag. However if a custom scope tag needs to be specified, do so at this page. For more information about scope tags, see [Use role-based access control and scope tags for distributed IT](/en-us/intune/fundamentals/role-based-access-control/scope-tags).
+    5. In the **Assignments** page:
+
+        1. Select **Add groups**. The **Select groups to include** pane opens. In the **Select groups to include** pane:
+
+            1. In the **Search** text box, enter the name of the user group the policy will be assigned to.
+            2. Once the device group is found, select it under **Name**.
+            3. Select the **Select** button.
+        2. Next to the selected device group, select the **Select one** link under **Cloud PC size**. The **Select Cloud PC size** pane opens. In the **Select Cloud PC size** pane:
+
+            1. In the **Available Cloud PCs** drop down menu under the **Cloud PC size** section, select the desired Cloud PC configuration. For more information, see [Cloud PC size recommendations](/en-us/windows-365/enterprise/cloud-pc-size-recommendations).
+            2. Under the **Assignment** section:
+
+                1. In the **Name** text box, enter a name for the assignment.
+                2. In the **Remaining Cloud PCs** text box, enter the desired number between 0 - 900 of Cloud PCs that should be provisioned. The number of available Cloud PC licenses is displayed next **Remaining Cloud PCs** and it decrements based on the number entered in the **Remaining Cloud PCs** text box.
+            3. Once everything is configured as desired in the **Select Cloud PC size** pane, select **Select**.
+        3. Once all settings are properly configured in the **Assignments** page, select **Next**.
+    6. In the **Review + create** page, review all settings to make sure they're all correct. Once everything is verified, select **Create** to finish creating the Cloud PC provisioning policy.
+
+## Next step: Monitor the deployment

@@ -1,0 +1,48 @@
+---
+source: https://learn.microsoft.com/intune/device-security/mobile-threat-defense/setup-iverify
+read_on: 2026-12-12
+checked_on: 2026-12-12
+etag: "UXeSGsQNUilxGFjDhd4e7ABO4yQ="
+last_modified: Fri, 04 Dec 2026 08:29:41 GMT
+learn_updated_at: 2026-07-01T22:34:00.0000000Z
+learn_canonical: https://learn.microsoft.com/en-us/intune/device-security/mobile-threat-defense/setup-iverify
+sha256: 90be5cb7e1339c2c544d027687e4a56dcafea6e76211d2c5843983293757e259
+fetcher: baseline_fetch/1
+licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+---
+# Set up iVerify Enterprise Mobile Threat Defense with Intune - Microsoft Intune
+
+Complete the following steps to integrate the iVerify Enterprise platform with Intune.
+
+Note
+
+This Mobile Threat Defense vendor is not supported for unenrolled devices.
+
+## Before you begin
+
+Before starting the process of integrating iVerify Enterprise with Intune, make sure you have the following configurations:
+
+- **Microsoft Intune Plan 1 subscription**
+- **Microsoft Entra admin credentials**to grant the following permissions:
+    - Sign in and read user profile
+    - Access the directory as the signed-in user
+    - Read directory data
+    - Send device information to Intune
+- **Admin credentials** to access the iVerify Admin Console
+
+## iVerify Enterprise app authorization
+
+The iVerify Enterprise app authorization process consists of the following steps:
+
+1. Sign in to the **iVerify Enterprise Admin Console**.
+2. Navigate to **Integrations** and select **Microsoft Intune Mobile Threat Defense**.
+3. When prompted, choose **Accept** to authorize the iVerify MTD app to communicate with Intune and Microsoft Entra ID.
+4. Once authorization is complete, configure device policies within the **iVerify Enterprise Admin Console** to define and manage device threat levels across your fleet.
+
+## To set up iVerify Enterprise integration
+
+For step-by-step setup guidance, see [Connecting iVerify Enterprise with Microsoft Intune](https://edr.iverify.io/docs/iverify-portal-guide/Integrations/intune-mtd) in the iVerify documentation.
+
+Note
+
+You'll need to sign in with your iVerify Admin Console credentials to view the documentation.
