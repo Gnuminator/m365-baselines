@@ -1,0 +1,86 @@
+name: Refresh
+# Reads the Learn pages cited by the m365 knowledge records and commits the changes here.
+# Plain GET to learn.microsoft.com only, one connection, at most 1 request per second, stops at the
+# first 429 or 503. The fetcher and the list of cited pages come from the public m365 repo (main).
+# Only this repository is written, with the job token. No third party action is used.
+# mode daily: send the stored ETag (an unchanged page answers 304). mode full: read every page again.
+on:
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: 'daily (ETag check) or full (read every page, compare by hash)'
+        required: true
+        default: daily
+      limit:
+        description: 'Only the first N pages (for a trial). Empty means all'
+        required: false
+        default: ''
+permissions:
+  contents: write
+concurrency:
+  group: refresh
+  cancel-in-progress: false
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 240
+    env:
+      REPO: ${{ github.repository }}
+      MODE: ${{ github.event.inputs.mode }}
+      LIMIT: ${{ github.event.inputs.limit }}
+      TOKEN: ${{ github.token }}
+    steps:
+      - name: Check the inputs
+        run: |
+          set -eu
+          case "$MODE" in daily|full) ;; *) echo "mode must be daily or full"; exit 1;; esac
+          case "${LIMIT:-}" in ''|*[!0-9]*) [ -z "${LIMIT:-}" ] || { echo "limit must be a number"; exit 1; };; esac
+      - name: Get this repository (plain git)
+        run: |
+          set -eu
+          git init -q .
+          git remote add origin "https://github.com/${REPO}.git"
+          git fetch -q --depth=1 origin main
+          git checkout -q -B main FETCH_HEAD
+      - name: Get the fetcher and the record list from m365 main
+        run: |
+          set -eu
+          git clone -q --depth=1 https://github.com/Gnuminator/m365.git "$RUNNER_TEMP/m365"
+          echo "m365 main: $(git -C "$RUNNER_TEMP/m365" rev-parse HEAD)"
+      - name: Fetch the pages
+        run: |
+          set +e
+          args="--records $RUNNER_TEMP/m365/content/kb/knowledge --out . --report $RUNNER_TEMP/report.json"
+          [ "$MODE" = full ] && args="$args --full"
+          [ -n "${LIMIT:-}" ] && args="$args --limit $LIMIT"
+          python3 -I "$RUNNER_TEMP/m365/scripts/kb/baseline_fetch.py" $args
+          echo "$?" > "$RUNNER_TEMP/rc"
+          exit 0
+      - name: Commit and push what changed
+        run: |
+          set -eu
+          git add -A
+          if git diff --cached --quiet; then
+            echo "Nothing changed." | tee -a "$GITHUB_STEP_SUMMARY"
+          else
+            python3 -I - "$RUNNER_TEMP/report.json" "$MODE" > "$RUNNER_TEMP/msg.txt" <<'PY'
+          import json, sys
+          r = json.load(open(sys.argv[1]))
+          print("Refresh (%s): %d new, %d changed, %d unchanged, %d gone, %d errors%s" % (
+              sys.argv[2], len(r["new"]), len(r["changed"]), len(r["unchanged"]), len(r["gone"]), len(r["errors"]),
+              ", STOPPED" if r["stopped"] else ""))
+          print()
+          for k in ("changed", "gone"):
+              for u in r[k][:60]:
+                  print("%s: %s" % (k, u))
+          PY
+            git -c user.name="m365-baselines bot" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" commit -q -F "$RUNNER_TEMP/msg.txt"
+            auth="$(printf 'x-access-token:%s' "$TOKEN" | base64 -w0)"
+            echo "::add-mask::$auth"
+            git -c "http.https://github.com/.extraheader=AUTHORIZATION: basic $auth" push -q origin HEAD:main
+            head -1 "$RUNNER_TEMP/msg.txt" | tee -a "$GITHUB_STEP_SUMMARY"
+          fi
+      - name: Fail the job if the run was stopped by throttling or errors
+        run: |
+          rc="$(cat "$RUNNER_TEMP/rc")"
+          [ "$rc" = 0 ] || { echo "fetcher stopped (exit $rc): throttled or repeated failures, see the commit message"; exit 1; }
