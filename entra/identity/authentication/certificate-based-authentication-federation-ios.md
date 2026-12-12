@@ -1,0 +1,77 @@
+---
+source: https://learn.microsoft.com/entra/identity/authentication/certificate-based-authentication-federation-ios
+read_on: 2026-12-12
+checked_on: 2026-12-12
+etag: "UneWFELHbiWrakdWUEgGNrthemA="
+last_modified: Sat, 05 Dec 2026 09:52:48 GMT
+learn_updated_at: 2026-02-13T06:06:00.0000000Z
+learn_canonical: https://learn.microsoft.com/en-us/entra/identity/authentication/certificate-based-authentication-federation-ios
+sha256: f2b1b8293c9f7e523f52ba0c75fc469cb59edd7d203d53d8e8ec76e9aa7f31a4
+fetcher: baseline_fetch/1
+licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+---
+# Certificate-based authentication with federation on iOS - Microsoft Entra ID
+
+To improve security, iOS devices can use certificate-based authentication (CBA) to authenticate to Microsoft Entra ID using a client certificate on their device when connecting to the following applications or services:
+
+- Office mobile applications such as Microsoft Outlook and Microsoft Word
+- Exchange ActiveSync (EAS) clients
+
+Using certificates eliminates the need to enter a username and password combination into certain mail and Microsoft Office applications on your mobile device.
+
+## Microsoft mobile applications support
+
+| Apps | Support |
+| --- | --- |
+| Azure Information Protection app | ![Check mark signifying support for this application](media/entra-certificate-based-authentication-ios/ic195031.png) |
+| Company Portal | ![Check mark signifying support for this application](media/entra-certificate-based-authentication-ios/ic195031.png) |
+| Microsoft Teams | ![Check mark signifying support for this application](media/entra-certificate-based-authentication-ios/ic195031.png) |
+| Office (mobile) | ![Check mark signifying support for this application](media/entra-certificate-based-authentication-ios/ic195031.png) |
+| OneNote | ![Check mark signifying support for this application](media/entra-certificate-based-authentication-ios/ic195031.png) |
+| OneDrive | ![Check mark signifying support for this application](media/entra-certificate-based-authentication-ios/ic195031.png) |
+| Outlook | ![Check mark signifying support for this application](media/entra-certificate-based-authentication-ios/ic195031.png) |
+| Power BI | ![Check mark signifying support for this application](media/entra-certificate-based-authentication-ios/ic195031.png) |
+| Skype for Business | ![Check mark signifying support for this application](media/entra-certificate-based-authentication-ios/ic195031.png) |
+| Word / Excel / PowerPoint | ![Check mark signifying support for this application](media/entra-certificate-based-authentication-ios/ic195031.png) |
+| Yammer | ![Check mark signifying support for this application](media/entra-certificate-based-authentication-ios/ic195031.png) |
+
+## Requirements
+
+To use CBA with iOS, the following requirements and considerations apply:
+
+- The device OS version must be iOS 9 or above.
+- Microsoft Authenticator is required for Office applications on iOS.
+- An identity preference must be created in the macOS Keychain that includes the authentication URL of the AD FS server. For more information, see [Create an identity preference in Keychain Access on Mac](https://support.apple.com/guide/keychain-access/create-an-identity-preference-kyca6343b6c9/mac).
+
+The following Active Directory Federation Services (AD FS) requirements and considerations apply:
+
+- The AD FS server must be enabled for certificate authentication and use federated authentication.
+- The certificate needs to have to use Enhanced Key Usage (EKU) and contain the UPN of the user in the *Subject Alternative Name (NT Principal Name)*.
+
+## Configure AD FS
+
+For Microsoft Entra ID to revoke a client certificate, the AD FS token must have the following claims. Microsoft Entra ID adds these claims to the refresh token if they're available in the AD FS token (or any other SAML token). When the refresh token needs to be validated, this information is used to check the revocation:
+
+- `http://schemas.microsoft.com/ws/2008/06/identity/claims/<serialnumber>` - add the serial number of your client certificate
+- `http://schemas.microsoft.com/2012/12/certificatecontext/field/<issuer>` - add the string for the issuer of your client certificate
+
+As a best practice, you also should update your organization's AD FS error pages with the following information:
+
+- The requirement for installing the Microsoft Authenticator on iOS.
+- Instructions on how to get a user certificate.
+
+For more information, see [Customizing the AD FS sign in page](/en-us/previous-versions/windows/it-pro/windows-server-2012-R2-and-2012/dn280950%28v=ws.11%29).
+
+## Use modern authentication with Office apps
+
+Some Office apps with modern authentication enabled send `prompt=login` to Microsoft Entra ID in their request. By default, Microsoft Entra ID translates `prompt=login` in the request to AD FS as `wauth=usernamepassworduri` (asks AD FS to do U/P Auth) and `wfresh=0` (asks AD FS to ignore SSO state and do a fresh authentication). If you want to enable certificate-based authentication for these apps, modify the default Microsoft Entra behavior.
+
+To update the default behavior, set the '*PromptLoginBehavior*' in your federated domain settings to *Disabled*. You can use the [New-MgDomainFederationConfiguration](/en-us/powershell/module/microsoft.graph.identity.directorymanagement/new-mgdomainfederationconfiguration) cmdlet to perform this task, as shown in the following example:
+
+```powershell
+New-MgDomainFederationConfiguration -DomainId <domain> -PromptLoginBehavior "disabled"
+```
+
+## Support for Exchange ActiveSync clients
+
+On iOS 9 or later, the native iOS mail client is supported. To determine if this feature is supported for all other Exchange ActiveSync applications, contact your application developer.

@@ -1,0 +1,37 @@
+---
+source: https://learn.microsoft.com/entra/identity/enterprise-apps/admin-consent-workflow-faq
+read_on: 2026-12-12
+checked_on: 2026-12-12
+etag: "KEjPff3YdngWJ8S6YBTsU5MhQWk="
+last_modified: Mon, 07 Dec 2026 09:53:32 GMT
+learn_updated_at: 2026-12-07T08:34:00.0000000Z
+learn_canonical: https://learn.microsoft.com/en-us/entra/identity/enterprise-apps/admin-consent-workflow-faq
+sha256: 2a0c2d269109159aca99f0202fcb5315f9a018c486a60b047089e52af5abe6fe
+fetcher: baseline_fetch/1
+licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+---
+# Frequently asked questions about the admin consent workflow - Microsoft Entra ID
+
+## I enabled a workflow, but when testing the functionality, why can’t I see the new “Approval required” prompt that allows me to request access?
+
+After enabling the feature, it may take up to 60 minutes for users to see the update, though it's usually available to all users within a few minutes.
+
+## As a reviewer, why can’t I see all pending requests?
+
+Reviewers can only see admin requests that are created after they're designated as a reviewer. If you've recently been added as a reviewer, you won't see requests that were created before your assignment.
+
+## As a reviewer, why do I see multiple requests for the same application?
+
+If an application is configured to use static and dynamic consent to request access to their user’s data, you'll see two admin consent requests. One request represents the static consent permissions, and the other represents the dynamic consent permissions.
+
+## As a requestor, can I check the status of my request?
+
+No, requestors are only able to receive updates using email notifications.
+
+## As a reviewer, is it possible to approve the application, but not for everyone?
+
+If you're concerned about granting admin consent and allowing all users in the tenant to use the application, you should deny the request. You can then manually grant admin consent by restricting access to the application. Configure the application to require user assignment, and assign users or groups to the application to restrict access. For more information, see [Methods for assigning users and groups](assign-user-or-group-access-portal).
+
+## I have an application that requires user assignment. A user that I assigned to an application is being asked to request admin consent instead of being able to consent themselves. Why is that?
+
+When access to an application is restricted using the "user assignment required" setting, an administrator needs to consent to all the permissions requested by the application.

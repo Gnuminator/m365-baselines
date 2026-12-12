@@ -1,0 +1,153 @@
+---
+source: https://learn.microsoft.com/entra/identity/role-based-access-control/quickstart-app-registration-limits
+read_on: 2026-12-12
+checked_on: 2026-12-12
+etag: "mVw4yuo0niqGYM7N9cQi5gfSVI4="
+last_modified: Sat, 05 Dec 2026 09:54:47 GMT
+learn_updated_at: 2026-02-19T23:10:00.0000000Z
+learn_canonical: https://learn.microsoft.com/en-us/entra/identity/role-based-access-control/quickstart-app-registration-limits
+sha256: c283a47faa857a3f7dacd8fac770899091bdb7c8afbb53a539606a91b16ddb16
+fetcher: baseline_fetch/1
+licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+---
+# Create a custom role with permissions to create unlimited app registrations - Microsoft Entra ID
+
+In this quick start guide, you create a custom role with permission to create an unlimited number of app registrations, and then assign that role to a user. The assigned user can then use the Microsoft Entra admin center, Microsoft Graph PowerShell, or Microsoft Graph API to create application registrations. Unlike the built-in Application Developer role, this custom role grants the ability to create an unlimited number of application registrations. The Application Developer role grants the ability, but the total number of created objects is limited to 250 to prevent hitting [the directory-wide object quota](../users/directory-service-limits-restrictions). The least privileged role required to create and assign Microsoft Entra custom roles is the Privileged Role Administrator.
+
+If you don't have an Azure subscription, [create a free account](https://azure.microsoft.com/pricing/purchase-options/azure-account?cid=msft_learn) before you begin.
+
+## Prerequisites
+
+- Microsoft Entra ID P1 or P2 license
+- Privileged Role Administrator
+- [Microsoft Graph PowerShell](/en-us/powershell/microsoftgraph/installation) module when using PowerShell
+- Admin consent when using Graph explorer for Microsoft Graph API
+
+For more information, see [Prerequisites to use PowerShell or Graph Explorer](prerequisites).
+
+# [Admin center](#tab/admin-center)
+### Create a custom role
+
+1. Sign in to the [Microsoft Entra admin center](https://entra.microsoft.com) as at least a [Privileged Role Administrator](permissions-reference#privileged-role-administrator).
+2. Browse to **Entra ID** &gt; **Roles & admins**.
+3. Select **New custom role**.
+
+    [![Screenshot of Roles and administrators page in Microsoft Entra admin center.](../../media/common/entra-roles-admins.png)](../../media/common/entra-roles-admins.png#lightbox)
+4. On the **Basics** tab, enter "Application Registration Creator" for the name of the role and "Can create an unlimited number of application registrations" for the role description, and then select **Next**.
+
+    [![Screenshot of Basics tab to provide a name and description for a custom role.](media/quickstart-app-registration-limits/basics-tab.png)](media/quickstart-app-registration-limits/basics-tab.png#lightbox)
+5. On the **Permissions** tab, enter "microsoft.directory/applications/create" in the search box, and then select the checkboxes next to the desired permissions, and then select **Next**.
+
+    [![Screenshot of Permissions tab to select the permissions for a custom role.](media/quickstart-app-registration-limits/permissions-tab.png)](media/quickstart-app-registration-limits/permissions-tab.png#lightbox)
+6. On the **Review + create** tab, review the permissions and select **Create**.
+
+### Assign the role
+
+1. Sign in to the [Microsoft Entra admin center](https://entra.microsoft.com) as at least a [Privileged Role Administrator](permissions-reference#privileged-role-administrator).
+2. Browse to **Entra ID** &gt; **Roles & admins**.
+3. Select the Application Registration Creator role and select **Add assignment**.
+4. Select the desired user and click **Select** to add the user to the role.
+
+Done! In this quickstart, you successfully created a custom role with permission to create an unlimited number of app registrations, and then assign that role to a user.
+
+Tip
+
+To assign the role to an application using the Microsoft Entra admin center, enter the name of the application into the search box of the assignment page. Applications aren't shown in the list by default, but are returned in search results.
+
+### App registration permissions
+
+There are two permissions available for granting the ability to create application registrations, each with different behavior.
+
+- microsoft.directory/applications/createAsOwner: Assigning this permission results in the creator being added as the first owner of the created app registration, and the created app registration counts against the creator's 250 created objects quota.
+- microsoft.directory/applications/create: Assigning this permission results in the creator not being added as the first owner of the created app registration, and the created app registration won't count against the creator's 250 created objects quota. Use this permission carefully, because there's nothing preventing the assignee from creating app registrations until the directory-level quota is hit. If both permissions are assigned, this permission takes precedence.
+
+# [PowerShell](#tab/ms-powershell)
+### Create a custom role
+
+Create a new role using the following PowerShell script:
+
+```powershell
+# Basic role information
+$displayName = "Application Registration Creator"
+$description = "Can create an unlimited number of application registrations."
+$templateId = (New-Guid).Guid
+
+# Set of permissions to grant
+$allowedResourceAction =
+@(
+    "microsoft.directory/applications/create"
+    "microsoft.directory/applications/createAsOwner"
+)
+$rolePermissions = @{'allowedResourceActions'= $allowedResourceAction}
+
+# Create new custom admin role
+$customRole = New-MgRoleManagementDirectoryRoleDefinition -DisplayName $displayName -Description $description -RolePermissions $rolePermissions -TemplateId $templateId -IsEnabled:$true
+```
+
+### Assign the role
+
+Assign the role using the following PowerShell script:
+
+```powershell
+# Get the user and role definition you want to link
+$user = Get-MgUser -Filter "UserPrincipalName eq 'Adam@contoso.com'"
+$roleDefinition = Get-MgRoleManagementDirectoryRoleDefinition -Filter "DisplayName eq 'Application Registration Creator'"
+
+# Get resource scope for assignment
+$resourceScope = '/'
+
+# Create a scoped role assignment
+$roleAssignment = New-MgRoleManagementDirectoryRoleAssignment -DirectoryScopeId $resourceScope -RoleDefinitionId $roleDefinition.Id -PrincipalId $user.Id
+```
+
+# [Graph API](#tab/ms-graph)
+### Create a custom role
+
+Use the [Create unifiedRoleDefinition](/en-us/graph/api/rbacapplication-post-roledefinitions) API to create a custom role.
+
+```http
+POST https://graph.microsoft.com/v1.0/roleManagement/directory/roleDefinitions
+```
+
+Body
+
+```http
+{
+    "description": "Can create an unlimited number of application registrations.",
+    "displayName": "Application Registration Creator",
+    "isEnabled": true,
+    "rolePermissions":
+    [
+        {
+            "allowedResourceActions":
+            [
+                "microsoft.directory/applications/create"
+                "microsoft.directory/applications/createAsOwner"
+            ]
+        }
+    ],
+    "templateId": "<PROVIDE NEW GUID HERE>",
+    "version": "1"
+}
+```
+
+### Assign the role
+
+Use the [Create unifiedRoleAssignment](/en-us/graph/api/rbacapplication-post-roleassignments) API to assign the custom role. The role assignment combines a security principal ID (which can be a user or service principal), a role definition (role) ID, and a Microsoft Entra resource scope.
+
+```http
+POST https://graph.microsoft.com/v1.0/roleManagement/directory/roleAssignments
+```
+
+Body
+
+```http
+{
+    "@odata.type": "#microsoft.graph.unifiedRoleAssignment",
+    "principalId": "<PROVIDE OBJECTID OF USER TO ASSIGN HERE>",
+    "roleDefinitionId": "<PROVIDE OBJECTID OF ROLE DEFINITION HERE>",
+    "directoryScopeId": "/"
+}
+```
+
+---

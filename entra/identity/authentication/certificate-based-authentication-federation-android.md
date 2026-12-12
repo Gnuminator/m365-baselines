@@ -1,0 +1,65 @@
+---
+source: https://learn.microsoft.com/entra/identity/authentication/certificate-based-authentication-federation-android
+read_on: 2026-12-12
+checked_on: 2026-12-12
+etag: "A8D4uNVkkVx21Hrtb3n3PTG7Lzo="
+last_modified: Sat, 05 Dec 2026 09:52:48 GMT
+learn_updated_at: 2026-02-13T06:06:00.0000000Z
+learn_canonical: https://learn.microsoft.com/en-us/entra/identity/authentication/certificate-based-authentication-federation-android
+sha256: 07effc57f776d1295c60cbce205e964b639856f6ebf69621ddbc73781e9783bc
+fetcher: baseline_fetch/1
+licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+---
+# Android certificate-based authentication with federation - Microsoft Entra ID
+
+Android devices can use certificate-based authentication (CBA) to authenticate to Microsoft Entra ID using a client certificate on their device when connecting to:
+
+- Office mobile applications such as Microsoft Outlook and Microsoft Word
+- Exchange ActiveSync (EAS) clients
+
+Configuring this feature eliminates the need to enter a username and password combination into certain mail and Microsoft Office applications on your mobile device.
+
+## Microsoft mobile applications support
+
+| Apps | Support |
+| --- | --- |
+| Azure Information Protection app | ![Check mark signifying support for this application](media/entra-certificate-based-authentication-android/ic195031.png) |
+| Intune Company Portal | ![Check mark signifying support for this application](media/entra-certificate-based-authentication-android/ic195031.png) |
+| Microsoft Teams | ![Check mark signifying support for this application](media/entra-certificate-based-authentication-android/ic195031.png) |
+| OneNote | ![Check mark signifying support for this application](media/entra-certificate-based-authentication-android/ic195031.png) |
+| OneDrive | ![Check mark signifying support for this application](media/entra-certificate-based-authentication-android/ic195031.png) |
+| Outlook | ![Check mark signifying support for this application](media/entra-certificate-based-authentication-android/ic195031.png) |
+| Power BI | ![Check mark signifying support for this application](media/entra-certificate-based-authentication-android/ic195031.png) |
+| Skype for Business | ![Check mark signifying support for this application](media/entra-certificate-based-authentication-android/ic195031.png) |
+| Word / Excel / PowerPoint | ![Check mark signifying support for this application](media/entra-certificate-based-authentication-android/ic195031.png) |
+| Yammer | ![Check mark signifying support for this application](media/entra-certificate-based-authentication-android/ic195031.png) |
+
+### Implementation requirements
+
+The device OS version must be Android 5.0 (Lollipop) and above.
+
+A federation server must be configured.
+
+For Microsoft Entra ID to revoke a client certificate, the AD FS token must have the following claims:
+
+- `http://schemas.microsoft.com/ws/2008/06/identity/claims/<serialnumber>` (The serial number of the client certificate)
+- `http://schemas.microsoft.com/2012/12/certificatecontext/field/<issuer>` (The string for the issuer of the client certificate)
+
+Microsoft Entra ID adds these claims to the refresh token if they're available in the AD FS token (or any other SAML token). When the refresh token needs to be validated, this information is used to check the revocation.
+
+As a best practice, you should update your organization's AD FS error pages with the following information:
+
+- The requirement for installing the Microsoft Authenticator on Android.
+- Instructions on how to get a user certificate.
+
+For more information, see [Customizing the AD FS Sign-in Pages](/en-us/previous-versions/windows/it-pro/windows-server-2012-R2-and-2012/dn280950%28v=ws.11%29).
+
+Office apps with modern authentication enabled send '*prompt=login*' to Microsoft Entra ID in their request. By default, Microsoft Entra ID translates '*prompt=login*' in the request to AD FS as '*wauth=usernamepassworduri*' (asks AD FS to do U/P Auth) and '*wfresh=0*' (asks AD FS to ignore SSO state and do a fresh authentication). If you want to enable certificate-based authentication for these apps, you need to modify the default Microsoft Entra behavior. Set the '*PromptLoginBehavior*' in your federated domain settings to '*Disabled*'. You can use [New-MgDomainFederationConfiguration](/en-us/powershell/module/microsoft.graph.identity.directorymanagement/new-mgdomainfederationconfiguration) to perform this task:
+
+```powershell
+New-MgDomainFederationConfiguration -DomainId <domain> -PromptLoginBehavior "disabled"
+```
+
+## Exchange ActiveSync clients support
+
+Certain Exchange ActiveSync applications on Android 5.0 (Lollipop) or later are supported. To determine if your email application does support this feature, contact your application developer.

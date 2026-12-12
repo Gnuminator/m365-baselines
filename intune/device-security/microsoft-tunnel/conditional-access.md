@@ -1,0 +1,54 @@
+---
+source: https://learn.microsoft.com/intune/device-security/microsoft-tunnel/conditional-access
+read_on: 2026-12-12
+checked_on: 2026-12-12
+etag: "XNcK2rRVMb10tmfT6ObR4xQ/LWM="
+last_modified: Fri, 04 Dec 2026 08:29:37 GMT
+learn_updated_at: 2026-07-01T22:34:00.0000000Z
+learn_canonical: https://learn.microsoft.com/en-us/intune/device-security/microsoft-tunnel/conditional-access
+sha256: e3809b877bad1e3a6af372f25dfa6ad75fd97b71d643954e9ec53ac4ad5721ac
+fetcher: baseline_fetch/1
+licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+---
+# Use Microsoft Tunnel VPN gateway with Conditional Access policies - Microsoft Intune
+
+If your Microsoft Intune environment uses Microsoft Entra Conditional Access, you can use Conditional Access policies to gate device access to your Microsoft Tunnel VPN gateway.
+
+To support integration of Conditional Access and Microsoft Tunnel, use [Microsoft Graph PowerShell](/en-us/powershell/microsoftgraph/overview) to enable your tenant to support Microsoft Tunnel. After enabling your tenant to support Microsoft Tunnel, you can then create Conditional Access policies that apply to the Microsoft Tunnel app.
+
+## Provision your tenant
+
+Before you can configure Conditional Access policies for the tunnel, you must enable your tenant to support Microsoft Tunnel for Conditional Access. Use the *Microsoft Graph PowerShell* module and run a PowerShell script to modify your tenant to add **Microsoft Tunnel Gateway** as a cloud app. After the tunnel is added as a cloud app, you can select it as part of a Conditional Access policy.
+
+Important
+
+Support for AzureAD PowerShell ended in March 2025, and is replaced by Microsoft Graph PowerShell. For more information, see [Action required: MSOnline and AzureAD PowerShell retirement - 2025 info and resources](https://techcommunity.microsoft.com/blog/microsoft-entra-blog/action-required-msonline-and-azuread-powershell-retirement---2025-info-and-resou/4364991).
+
+1. [Download and install](/en-us/powershell/microsoftgraph/installation) the **Microsoft.Graph module**.
+2. Download the PowerShell script named **mst-ca-provisioning.ps1** from https://aka.ms/mst-ca-provisioning.
+3. Using credentials that have the Microsoft Entra ID Role permissions [equivalent to **Intune Administrator**](/en-us/entra/identity/role-based-access-control/permissions-reference#intune-administrator), run the script from any location in your environment, to provision your tenant.
+
+    The script modifies your tenant by creating a service principal with the following details:
+
+    - App ID: 3678c9e9-9681-447a-974d-d19f668fcd88
+    - Name: Microsoft Tunnel Gateway
+
+    The addition of this service principal is required so you can select the tunnel cloud app while configuring Conditional Access policies. It's also possible to use Graph to add the service principal information to your tenant.
+4. After the script completes, you can use your normal process to create Conditional Access policies.
+
+## Conditional Access to limit access to Microsoft Tunnel
+
+If you'll use Conditional Access policy to limit user access, we recommend configuring this policy after you provision your tenant to support the Microsoft Tunnel Gateway cloud app, but before you install the Tunnel Gateway.
+
+1. Sign in to [Microsoft Intune admin center](https://go.microsoft.com/fwlink/?linkid=2109431) &gt; **Endpoint Security** &gt; **Conditional Access** &gt; **Create new policy**. The admin center presents the Microsoft Entra interface for creating Conditional Access policies.
+2. Specify a name for this policy.
+3. To configure user and group access, below *Assignments*, select **Users and groups**.
+
+    1. Select **Include** &gt; **All users**.
+    2. Next, select **Exclude**, and then configure the groups you want to *grant access to*, and then save the user and Group configuration.
+4. Under **Target resources** &gt; choose **Resources** for Select what this policy applies to, under include pane **Select resources**, select the **Microsoft Tunnel Gateway**.
+5. Below *Access controls*, select **Grant**, select **Block access**, and then save the configuration.
+6. Set **Enable policy** to **On**.
+7. Select **Create**.
+
+For more information about creating policies for Conditional Access, see [Create a device-based Conditional Access policy](/en-us/entra/identity/conditional-access/policy-all-users-device-compliance).

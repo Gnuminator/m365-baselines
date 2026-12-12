@@ -1,1 +1,26 @@
-{}
+{
+ "https://learn.microsoft.com/autopilot/includes/computer-account-limit": "2026-12-12",
+ "https://learn.microsoft.com/autopilot/includes/intune-connector": "2026-12-12",
+ "https://learn.microsoft.com/defender-cloud-apps/includes/entra-conditional-access-policy": "2026-12-12",
+ "https://learn.microsoft.com/defender-endpoint/attack-surface-reduction-faq.yml": "2026-12-12",
+ "https://learn.microsoft.com/defender-endpoint/edr-block-mode-faqs.yml": "2026-12-12",
+ "https://learn.microsoft.com/defender-endpoint/faqs-on-tamper-protection.yml": "2026-12-12",
+ "https://learn.microsoft.com/defender-endpoint/includes/air-deprecation-note": "2026-12-12",
+ "https://learn.microsoft.com/defender-endpoint/includes/intune-recommended-separate-product": "2026-12-12",
+ "https://learn.microsoft.com/defender-endpoint/troubleshoot-problems-with-tamper-protection.yml": "2026-12-12",
+ "https://learn.microsoft.com/defender-for-cloud/defender-for-servers-overview": "2026-12-12",
+ "https://learn.microsoft.com/defender-for-cloud/plan-defender-for-servers-select-plan": "2026-12-12",
+ "https://learn.microsoft.com/defender-for-cloud/secure-score-security-controls": "2026-12-12",
+ "https://learn.microsoft.com/defender-for-identity/includes/server-requirements": "2026-12-12",
+ "https://learn.microsoft.com/defender-office-365/anti-malware-protection-faq.yml": "2026-12-12",
+ "https://learn.microsoft.com/defender-vulnerability-management/mdvm-msem-note": "2026-12-12",
+ "https://learn.microsoft.com/entra/identity-platform/includes/register-app/client-credential-advice": "2026-12-12",
+ "https://learn.microsoft.com/entra/identity/identity/configure-microsoft-entra-kerberos-trust": "2026-12-12",
+ "https://learn.microsoft.com/entra/identity/identity/how-to-authentication-methods-manage": "2026-12-12",
+ "https://learn.microsoft.com/entra/identity/identity/how-to-authentication-passkeys-fido2": "2026-12-12",
+ "https://learn.microsoft.com/entra/includes/workbook-prerequisites": "2026-12-12",
+ "https://learn.microsoft.com/includes/defender-endpoint-air-deprecation": "2026-12-12",
+ "https://learn.microsoft.com/intune/copilot/agents/includes/agent-deprecation": "2026-12-12",
+ "https://learn.microsoft.com/intune/copilot/agents/includes/device-offboarding-agent-deprecation": "2026-12-12",
+ "https://learn.microsoft.com/intune/device-updates/apple/includes/apple-mdm-updates-deprecation": "2026-12-12"
+}

@@ -1,0 +1,184 @@
+---
+source: https://learn.microsoft.com/entra/identity/conditional-access/troubleshoot-policy-changes-audit-log
+read_on: 2026-12-12
+checked_on: 2026-12-12
+etag: "cm9U2opLnV6h4/AqRGRtQi2poaE="
+last_modified: Sat, 05 Dec 2026 08:46:33 GMT
+learn_updated_at: 2026-03-25T05:05:00.0000000Z
+learn_canonical: https://learn.microsoft.com/en-us/entra/identity/conditional-access/troubleshoot-policy-changes-audit-log
+sha256: b54ad6022c63943d642abc63d00dd0f0c1c0a6ed69c3699eedf37e0566680dd2
+fetcher: baseline_fetch/1
+licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+---
+# Troubleshoot Conditional Access policy changes - Microsoft Entra ID
+
+## Overview
+
+The Microsoft Entra audit log is a valuable source of information when troubleshooting why and how Conditional Access policy changes happened in your environment.
+
+Audit log data is kept for 30 days by default, which might not be enough for every organization. Organizations can store data longer by changing diagnostic settings in Microsoft Entra ID to:
+
+- Send data to a Log Analytics workspace
+- Archive data to a storage account
+- Stream data to Event Hubs
+- Send data to a partner solution
+
+Find these options under **Entra ID** &gt; **Monitoring & health** &gt; **Diagnostic settings** &gt; **Edit setting**. If you don't have a diagnostic setting, see [Create diagnostic settings to send platform logs and metrics to different destinations](/en-us/azure/azure-monitor/essentials/diagnostic-settings) for instructions to create one.
+
+## Use the audit log
+
+1. Sign in to the [Microsoft Entra admin center](https://entra.microsoft.com) as at least a [Reports Reader](../role-based-access-control/permissions-reference#reports-reader).
+2. Browse to **Entra ID** &gt; **Monitoring & health** &gt; **Audit logs**.
+3. Select the **Date** range to query.
+4. From the **Service** filter, select **Conditional Access** and select the **Apply** button.
+
+    By default, the audit logs display all activities. Use the **Activity** filter to narrow down the activities. For a full list of the audit log activities for Conditional Access, see the [Audit log activities](../monitoring-health/reference-audit-activities#conditional-access).
+5. Select a row to view the details. The **Modified Properties** tab lists the modified JSON values for the selected audit activity.
+
+[![Screenshot of an audit log entry showing old and new JSON values for a Conditional Access policy.](media/troubleshoot-policy-changes-audit-log/old-and-new-policy-properties.png)](media/troubleshoot-policy-changes-audit-log/old-and-new-policy-properties.png#lightbox)
+
+## Use Log Analytics
+
+Log Analytics lets organizations query data using built-in queries or custom-created Kusto queries. For more information, see [Get started with log queries in Azure Monitor](/en-us/azure/azure-monitor/logs/get-started-queries).
+
+[![Screenshot of a Log Analytics query for updates to Conditional Access policies, showing the new and old value location.](media/troubleshoot-policy-changes-audit-log/log-analytics-new-old-value.png)](media/troubleshoot-policy-changes-audit-log/log-analytics-new-old-value.png#lightbox)
+
+After enabling it, find Log Analytics in **Entra ID** &gt; **Monitoring & health** &gt; **Log Analytics**. The table most relevant to Conditional Access administrators is **AuditLogs**.
+
+```kusto
+AuditLogs
+| where OperationName == "Update Conditional Access policy"
+```
+
+Find changes under **TargetResources** &gt; **modifiedProperties**.
+
+## Reading the values
+
+The old and new values from the audit log and Log Analytics are in JSON format. Compare the two values to identify changes to the policy.
+
+Old policy example:
+
+```json
+{
+    "conditions": {
+        "applications": {
+            "applicationFilter": null,
+            "excludeApplications": [
+            ],
+            "includeApplications": [
+                "797f4846-ba00-4fd7-ba43-dac1f8f63013"
+            ],
+            "includeAuthenticationContextClassReferences": [
+            ],
+            "includeUserActions": [
+            ]
+        },
+        "clientAppTypes": [
+            "browser",
+            "mobileAppsAndDesktopClients"
+        ],
+        "servicePrincipalRiskLevels": [
+        ],
+        "signInRiskLevels": [
+        ],
+        "userRiskLevels": [
+        ],
+        "users": {
+            "excludeGroups": [
+                "eedad040-3722-4bcb-bde5-bc7c857f4983"
+            ],
+            "excludeRoles": [
+            ],
+            "excludeUsers": [
+            ],
+            "includeGroups": [
+            ],
+            "includeRoles": [
+            ],
+            "includeUsers": [
+                "All"
+            ]
+        }
+    },
+    "displayName": "Common Policy - Require MFA for Azure management",
+    "grantControls": {
+        "builtInControls": [
+            "mfa"
+        ],
+        "customAuthenticationFactors": [
+        ],
+        "operator": "OR",
+        "termsOfUse": [
+            "a0d3eb5b-6cbe-472b-a960-0baacbd02b51"
+        ]
+    },
+    "id": "334e26e9-9622-4e0a-a424-102ed4b185b3",
+    "modifiedDateTime": "2021-08-09T17:52:40.781994+00:00",
+    "state": "enabled"
+}
+
+```
+
+Updated policy example:
+
+```json
+{
+    "conditions": {
+        "applications": {
+            "applicationFilter": null,
+            "excludeApplications": [
+            ],
+            "includeApplications": [
+                "797f4846-ba00-4fd7-ba43-dac1f8f63013"
+            ],
+            "includeAuthenticationContextClassReferences": [
+            ],
+            "includeUserActions": [
+            ]
+        },
+        "clientAppTypes": [
+            "browser",
+            "mobileAppsAndDesktopClients"
+        ],
+        "servicePrincipalRiskLevels": [
+        ],
+        "signInRiskLevels": [
+        ],
+        "userRiskLevels": [
+        ],
+        "users": {
+            "excludeGroups": [
+                "eedad040-3722-4bcb-bde5-bc7c857f4983"
+            ],
+            "excludeRoles": [
+            ],
+            "excludeUsers": [
+            ],
+            "includeGroups": [
+            ],
+            "includeRoles": [
+            ],
+            "includeUsers": [
+                "All"
+            ]
+        }
+    },
+    "displayName": "Common Policy - Require MFA for Azure management",
+    "grantControls": {
+        "builtInControls": [
+            "mfa"
+        ],
+        "customAuthenticationFactors": [
+        ],
+        "operator": "OR",
+        "termsOfUse": [
+        ]
+    },
+    "id": "334e26e9-9622-4e0a-a424-102ed4b185b3",
+    "modifiedDateTime": "2021-08-09T17:52:54.9739405+00:00",
+    "state": "enabled"
+}
+
+```
+
+In the previous example, the updated policy doesn't include terms of use in the grant controls.
