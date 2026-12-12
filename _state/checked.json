@@ -1,0 +1,22 @@
+{
+ "https://learn.microsoft.com/autopilot/add-devices": "2026-12-12",
+ "https://learn.microsoft.com/autopilot/automatic-registration": "2026-12-12",
+ "https://learn.microsoft.com/autopilot/autopilot-hybrid-connector-proxy": "2026-12-12",
+ "https://learn.microsoft.com/autopilot/autopilot-motherboard-replacement": "2026-12-12",
+ "https://learn.microsoft.com/autopilot/autopilot-support": "2026-12-12",
+ "https://learn.microsoft.com/autopilot/device-preparation/compare": "2026-12-12",
+ "https://learn.microsoft.com/autopilot/device-preparation/device-association/overview": "2026-12-12",
+ "https://learn.microsoft.com/autopilot/device-preparation/known-issues": "2026-12-12",
+ "https://learn.microsoft.com/autopilot/device-preparation/overview": "2026-12-12",
+ "https://learn.microsoft.com/autopilot/device-preparation/reporting-monitoring": "2026-12-12",
+ "https://learn.microsoft.com/autopilot/device-preparation/requirements": "2026-12-12",
+ "https://learn.microsoft.com/autopilot/device-preparation/troubleshooting-faq": "2026-12-12",
+ "https://learn.microsoft.com/autopilot/device-preparation/tutorial/user-driven/entra-join-assign-apps-scripts": "2026-12-12",
+ "https://learn.microsoft.com/autopilot/device-preparation/tutorial/user-driven/entra-join-autopilot-policy": "2026-12-12",
+ "https://learn.microsoft.com/autopilot/device-preparation/tutorial/user-driven/entra-join-device-group": "2026-12-12",
+ "https://learn.microsoft.com/autopilot/device-preparation/tutorial/user-driven/entra-join-user-group": "2026-12-12",
+ "https://learn.microsoft.com/autopilot/device-preparation/tutorial/user-driven/entra-join-workflow": "2026-12-12",
+ "https://learn.microsoft.com/autopilot/enrollment-autopilot": "2026-12-12",
+ "https://learn.microsoft.com/autopilot/enrollment-status": "2026-12-12",
+ "https://learn.microsoft.com/autopilot/existing-devices": "2026-12-12"
+}
