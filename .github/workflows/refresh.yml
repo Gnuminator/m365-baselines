@@ -129,7 +129,13 @@ jobs:
             git -c user.name="m365-baselines bot" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" commit -q -F "$RUNNER_TEMP/msg.txt"
             auth="$(printf 'x-access-token:%s' "$TOKEN" | base64 -w0)"
             echo "::add-mask::$auth"
-            git -c "http.https://github.com/.extraheader=AUTHORIZATION: basic $auth" push -q origin HEAD:main
+            if ! git -c "http.https://github.com/.extraheader=AUTHORIZATION: basic $auth" push -q origin HEAD:main 2> "$RUNNER_TEMP/push.err"; then
+              {
+                echo "PUSH FAILED. If GitHub secret scanning blocked it, these files need a decision (usually sample tokens in Microsoft docs):"
+                grep -E 'path: |unblock-secret' "$RUNNER_TEMP/push.err" | sed 's/^remote: *//' | sort -u
+              } | tee -a "$GITHUB_STEP_SUMMARY"
+              exit 1
+            fi
             head -1 "$RUNNER_TEMP/msg.txt" | tee -a "$GITHUB_STEP_SUMMARY"
           fi
       - name: Fail the job if the run was stopped by throttling or errors
