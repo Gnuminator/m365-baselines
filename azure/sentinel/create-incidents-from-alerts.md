@@ -1,0 +1,80 @@
+---
+source: https://learn.microsoft.com/azure/sentinel/create-incidents-from-alerts
+read_on: 2026-12-12
+checked_on: 2026-12-12
+etag: "tl9/E3M87Lr5GRXNR9r2LLZW1+Y="
+last_modified: Sat, 05 Dec 2026 09:19:59 GMT
+learn_updated_at: 2026-12-05T08:32:00.0000000Z
+learn_canonical: https://learn.microsoft.com/en-us/azure/sentinel/create-incidents-from-alerts
+sha256: 44dd63e04029b748ef0bd38043d0d0c8adc06d24d537252d40e9b8b81add0ac4
+fetcher: baseline_fetch/1
+licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+---
+# Create incidents from alerts in Microsoft Sentinel
+
+Important
+
+[**Custom detections**](/en-us/defender-xdr/custom-detections-overview?toc=/azure/sentinel/TOC.json&amp;bc=/azure/sentinel/breadcrumb/toc.json) is now the best way to create new rules across Microsoft Sentinel SIEM Microsoft Defender XDR. With custom detections, you can reduce ingestion costs, get unlimited real-time detections, and benefit from seamless integration with Defender XDR data, functions, and remediation actions with automatic entity mapping. For more information, read [Custom detections unified experience announcement](https://techcommunity.microsoft.com/blog/microsoftthreatprotectionblog/custom-detections-are-now-the-unified-experience-for-creating-detections-in-micr/4463875).
+
+Alerts triggered in Microsoft security solutions that are connected to Microsoft Sentinel, such as Microsoft Defender for Cloud Apps and Microsoft Defender for Identity, do not automatically create incidents in Microsoft Sentinel. By default, when you connect a Microsoft solution to Microsoft Sentinel, any alert generated in that service will be ingested and stored in the *SecurityAlert* table in your Microsoft Sentinel workspace. You can then use that data like any other raw data you ingest into Microsoft Sentinel.
+
+You can configure Microsoft Sentinel to automatically create incidents every time an alert is triggered in a connected Microsoft security solution, by following the instructions in this article.
+
+Important
+
+**This article does not apply** if you have:
+
+- Enabled [**Microsoft Defender XDR incident integration**](microsoft-365-defender-sentinel-integration), or
+- Onboarded Microsoft Sentinel to the [**Microsoft Defender portal**](microsoft-sentinel-defender-portal).
+
+If you enabled Microsoft Defender XDR incident integration or onboarded Microsoft Sentinel to the Microsoft Defender portal, Microsoft Defender XDR [correlates alerts into incidents](/en-us/defender-xdr/alerts-incidents-correlation) generated in Microsoft services.
+
+If you use incident creation rules for other Microsoft security solutions or products not integrated into Defender XDR, such as Microsoft Purview Insider Risk Management, and you plan to onboard to the Defender portal, replace your incident creation rules with [scheduled analytics rules](scheduled-rules-overview).
+
+## Prerequisites
+
+Connect your security solution by installing the appropriate solution from the **Content Hub** in Microsoft Sentinel and setting up the data connector. For more information, see [Discover and manage Microsoft Sentinel out-of-the-box content](sentinel-solutions-deploy) and [Microsoft Sentinel data connectors](connect-data-sources).
+
+## Enable automatic incident generation in a Microsoft security data connector
+
+The most direct way to automatically create incidents from alerts generated from Microsoft security solutions is to configure the solution's data connector to create incidents:
+
+1. Connect a Microsoft security solution data source.
+
+    [![Screenshot of data connector configuration screen.](media/incidents-from-alerts/generate-security-incidents.png)](media/incidents-from-alerts/generate-security-incidents.png#lightbox)
+2. Under **Create incidents – Recommended**, select **Enable** to enable the default analytics rule that creates incidents automatically from alerts generated in the connected security service. You can then edit this rule under **Analytics** and then **Active rules**.
+
+    Important
+
+    If you don't see the **Create incidents – Recommended** section, you most likely have enabled incident integration in your Microsoft Defender XDR connector, or you have onboarded Microsoft Sentinel to the Defender portal.
+
+    If you have enabled incident integration in your Microsoft Defender XDR connector or onboarded Microsoft Sentinel to the Defender portal, this article does not apply to your environment, since your incidents are created by the Microsoft Defender correlation engine instead of by Microsoft Sentinel.
+
+## Create incident creation rules from a Microsoft Security template
+
+Microsoft Sentinel provides ready-made rule templates to create Microsoft Security rules. Each Microsoft source solution has its own template. For example, there's one for Microsoft Defender for Endpoint, one for Microsoft Defender for Cloud, and so on. Create a rule from each template that corresponds with the solutions in your environment, for which you want to create incidents automatically. Modify the rules to define more specific options for filtering which alerts should result in incidents. For example, you can choose to create Microsoft Sentinel incidents automatically only from high-severity alerts from Microsoft Defender for Identity.
+
+1. From the Microsoft Sentinel navigation menu, under **Configuration**, select **Analytics**.
+2. Select the **Rule templates** tab to see all of the analytics rule templates. To find more rule templates, go to the **Content hub** in Microsoft Sentinel.
+
+    [![Screenshot of rule templates list in Analytics page.](media/incidents-from-alerts/rule-templates.png)](media/incidents-from-alerts/rule-templates.png#lightbox)
+3. Filter the list for the **Microsoft security** rule type to see the analytics rule templates for creating incidents from Microsoft alerts.
+
+    ![Screenshot of Microsoft security rule templates list.](media/incidents-from-alerts/security-analytics-rule.png)
+4. Select the rule template for the alert source for which you want to create incidents. Then, in the details pane, select **Create rule**.
+
+    ![Screenshot of rule template details panel.](media/incidents-from-alerts/rule-template-details.png)
+5. Modify the rule details, filtering the alerts that will create incidents by alert severity or by text contained in the alert’s name.
+
+    For example, if you choose **Microsoft Defender for Identity** in the **Microsoft security service** field and choose **High** in the **Filter by severity** field, only high severity security alerts will automatically create incidents in Microsoft Sentinel.
+
+    ![Screenshot of rule creation wizard.](media/incidents-from-alerts/create-rule-wizard.png)
+6. Like with other types of analytics rules, select the **Automated response** tab to define [automation rules](create-manage-use-automation-rules) that run when incidents are created by this rule.
+
+## Create incident creation rules from scratch
+
+You can also create a new **Microsoft security** rule that filters alerts from different Microsoft security services. On the **Analytics** page, select **Create &gt; Microsoft incident creation rule**.
+
+![Screenshot of creating a Microsoft Security rule on the Analytics page.](media/incidents-from-alerts/incident-creation-rule.png)
+
+You can create more than one **Microsoft Security** analytics rule per **Microsoft security service** type. This does not create duplicate incidents if you apply filters on each rule that exclude each other.
