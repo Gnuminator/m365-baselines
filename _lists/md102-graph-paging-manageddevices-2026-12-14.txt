@@ -1,0 +1,3 @@
+https://learn.microsoft.com/graph/paging
+https://learn.microsoft.com/graph/query-parameters
+https://learn.microsoft.com/graph/api/intune-devices-manageddevice-list
