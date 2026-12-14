@@ -1,0 +1,5 @@
+https://learn.microsoft.com/windows/client-management/mdm/policy-csp-deliveryoptimization
+https://learn.microsoft.com/windows/deployment/do/delivery-optimization-endpoints
+https://learn.microsoft.com/windows/deployment/do/mcc-ent-troubleshooting
+https://learn.microsoft.com/intune/device-enrollment/android/setup-corporate-work-profile
+https://learn.microsoft.com/intune/device-security/compliance/configure-wsl
