@@ -1,0 +1,4 @@
+https://learn.microsoft.com/autopilot/device-preparation/desktop-onboarding
+https://learn.microsoft.com/windows/whats-new/windows-11-plan
+https://learn.microsoft.com/windows/whats-new/windows-11-prepare
+https://learn.microsoft.com/windows/whats-new/windows-11-requirements
