@@ -19,3 +19,7 @@ The `Refresh` workflow runs the fetcher from the m365 repo (`scripts/kb/baseline
 - Only Microsoft Learn text, read on the date in each header. A file can be out of date between runs.
 - Nothing is ever deleted silently. A page that disappears is listed in `_state/gone.json`.
 - Records in m365 cite a commit of this repo as a pin and keep the old frozen citation as labelled history.
+
+## Capture lists and merging
+
+A capture list is a file in `_lists/` with one Learn address per line. It tells a manual `Refresh` run which extra pages to read. Pull requests that change only capture lists are merged by the merge bot after CI is green and an independent review pass at the same commit (label `ready-to-merge`). CI (`.github/workflows/ci.yml`) fails a PR unless every changed file is a plain list directly in `_lists/` and every line is a plain `https://learn.microsoft.com/` address. Anything else, including the workflows, `scripts/`, `LICENSE`, `NOTICE`, page files and `_state/`, is merged by the owner by hand. Page files and `_state/` are written only by the `Refresh` workflow.
