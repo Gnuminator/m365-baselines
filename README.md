@@ -2,7 +2,7 @@
 
 Fresh text copies of the Microsoft Learn pages cited by the knowledge base in [Gnuminator/m365](https://github.com/Gnuminator/m365). Each file is one page, with a header that says where it came from and when it was read.
 
-Not affiliated with or endorsed by Microsoft. The page text is copied unmodified from Microsoft Learn. See `NOTICE` for credit and licence.
+Not affiliated with or endorsed by Microsoft. The page text is copied from Microsoft Learn as it was served, except that spaces which Learn's markdown form drops at bold, link and line-break boundaries are put back from the HTML form of the same page (no other character changes; see `NOTICE`). See `NOTICE` for credit and licence.
 
 ## What is here
 
