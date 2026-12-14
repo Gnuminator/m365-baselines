@@ -1,0 +1,89 @@
+---
+source: https://learn.microsoft.com/azure/defender-for-cloud/alerts-resource-manager
+read_on: 2026-12-14
+checked_on: 2026-12-14
+etag: "DlMl0y5kUDgBOhmIxWWKeWw1ep4="
+last_modified: Fri, 04 Dec 2026 08:10:06 GMT
+learn_updated_at: 2026-11-22T23:34:00.0000000Z
+learn_canonical: https://learn.microsoft.com/en-us/azure/defender-for-cloud/alerts-resource-manager
+sha256: 906662b64dd69bfafbb00eda2bb1b143a258ea3e8ed970a5ab367bb3b308cb89
+fetcher: baseline_fetch/1
+licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+---
+# Microsoft Defender for Resource Manager Detections Overview - Microsoft Defender for Cloud
+
+Microsoft Defender for Resource Manager is a threat protection plan in Microsoft Defender for Cloud that detects suspicious Azure control plane activity. It monitors management operations performed through the Azure portal, Azure REST APIs, Azure CLI, and other Azure programmatic clients. Detections use specific rules and behavioral analysis.
+
+Security analysts can use this overview to understand detection families and assess coverage. The alerts you receive depend on the resources and services you protect and your environment's configuration.
+
+## Resource management detection
+
+Defender for Resource Manager analyzes Azure control plane operations to identify possible account compromise or resource misuse. The detection families below group suspicious activity by what an attacker might try to accomplish.
+
+Some detections identify activity associated with known exploitation toolkits, such as MicroBurst and PowerZure.
+
+These categories summarize detection coverage. They aren't a complete inventory of alerts or a guarantee that every activity in a category generates an alert.
+
+### Suspicious access and reconnaissance
+
+Management operations from suspicious sources and reconnaissance tools can indicate attempts to explore an Azure environment. These operations might indicate that an attacker is using a compromised identity to identify resources and access opportunities.
+
+Examples include:
+
+- **Suspicious IP addresses:** Management operations from addresses identified as suspicious by threat intelligence feeds.
+- **Proxy services:** Operations from IP addresses associated with proxy services that attackers might use to hide their source.
+- **Resource discovery:** Toolkit activity that enumerates resources, permissions, and network structures.
+
+### Credential access and data collection
+
+Suspicious management operations can indicate attempts to retrieve credentials or collect sensitive resource data. An attacker might use retrieved keys or secrets to access sensitive resources or move to other resources.
+
+Examples include:
+
+- **Keys and secrets:** Detections include suspicious recovery of a soft-deleted key vault and suspicious operations that might indicate credential access or data collection.
+- **Automation credentials:** Attempts to extract Azure Automation account credentials.
+- **Automation content:** Toolkit activity that extracts runbook content.
+
+### Code execution through management operations
+
+Suspicious use of management operations to execute code on virtual machines or through Azure Automation might indicate a compromised identity. An attacker might use these operations to run malicious code.
+
+Examples include:
+
+- **Virtual machine operations:** Behavioral detections identify suspicious execution of scripts or commands on one or more virtual machines, including suspicious scripts in virtual machine extensions.
+- **Azure Automation operations:** Toolkit activity that executes runbooks or runs arbitrary code through automation accounts.
+
+### Privilege escalation and persistent access
+
+Suspicious changes to roles and access can indicate attempts to gain permissions or maintain access to an Azure environment.
+
+Examples include:
+
+- **Role changes:** Behavioral detections identify suspicious creation of privileged custom roles or unusual role assignments.
+- **Access elevation:** Suspicious operations that elevate an identity's access to Azure resources.
+
+### Defense evasion and resource abuse
+
+Behavioral detections identify suspicious operations that can indicate attempts to evade defenses, change resource configurations, or abuse compute resources.
+
+Examples include:
+
+- **Defense evasion:** Suspicious operations that might help an attacker avoid detection, such as disabling antimalware.
+- **Resource configuration changes:** Suspicious high-risk operations that might indicate attempts to change resource configurations.
+- **Compute resource abuse:** Unusual creation of virtual machines or scale sets that might indicate crypto mining.
+
+Note
+
+For alerts that are in preview: The [Azure Preview Supplemental Terms](https://azure.microsoft.com/support/legal/preview-supplemental-terms/) include additional legal terms that apply to Azure features that are in beta, preview, or otherwise not yet released into general availability.
+
+## Alert investigation context
+
+Suspicious management activity can also be legitimate administration. Use the activity and resource context in each alert to determine whether the behavior was expected.
+
+Note
+
+Alerts with a **delegated access** indication are triggered due to activity of third-party service providers. For more information, see [service providers activity indications](defender-for-resource-manager-usage).
+
+These alerts include a customized description and remediation guidance to support investigation.
+
+For investigation and containment guidance, see [Respond to Defender for Resource Manager alerts](defender-for-resource-manager-usage).
