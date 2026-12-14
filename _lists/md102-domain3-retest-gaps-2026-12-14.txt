@@ -1,0 +1,9 @@
+https://learn.microsoft.com/windows/deployment/do/mcc-ent-edu-overview
+https://learn.microsoft.com/windows/deployment/do/mcc-ent-prerequisites
+https://learn.microsoft.com/windows/deployment/do/delivery-optimization-configure
+https://learn.microsoft.com/windows/deployment/windows-autopatch/overview/windows-autopatch-overview
+https://learn.microsoft.com/windows/deployment/windows-autopatch/prepare/windows-autopatch-prerequisites
+https://learn.microsoft.com/windows/deployment/windows-autopatch/overview/windows-autopatch-faq
+https://learn.microsoft.com/windows/client-management/mdm/policy-csp-update
+https://learn.microsoft.com/windows/deployment/update/waas-restart
+https://learn.microsoft.com/windows/security/operating-system-security/network-security/windows-firewall/
