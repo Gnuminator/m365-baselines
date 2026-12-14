@@ -1,0 +1,33 @@
+name: CI
+# Machine check for pull requests: every capture list in _lists/ must hold only plain https://learn.microsoft.com/ addresses.
+# The merge bot (merge-bot.yml) waits for this to be green. This file and scripts/ are protected paths in the bot, so a PR that
+# changes how the check works is merged by the owner by hand, never by the bot.
+on:
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  checks:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Get the code (no checkout action, plain git)
+        env:
+          REPO: ${{ github.repository }}
+          REF_SHA: ${{ github.sha }}
+        run: |
+          set -eu
+          git init -q .
+          git fetch -q --depth=2 "https://github.com/$REPO" "$REF_SHA"
+          git checkout -q FETCH_HEAD
+      - name: Only capture lists may change (a PR touching anything else is the owner's)
+        if: github.event_name == 'pull_request'
+        run: |
+          set -eu
+          # On a pull_request run the checked out commit is the merge of the PR into main: its first parent is main.
+          git diff --name-only HEAD^1 HEAD | node scripts/check-changed-paths.mjs
+      - name: Check the capture lists
+        run: node scripts/check-lists.mjs
+      - name: Unit tests of the check
+        run: node --test tests/check-lists.test.mjs

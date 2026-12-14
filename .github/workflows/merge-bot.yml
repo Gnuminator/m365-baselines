@@ -1,0 +1,45 @@
+name: Merge bot
+# Merges a PR that carries the label ready-to-merge once CI, the independent review comment and an up-to-date branch all hold.
+# Rules and limits: claude-workspace docs/decisions/0002-merge-bot.md. Set up here on 14 Dec 2026 so capture-list PRs
+# (_lists/*.txt) no longer need a hand merge. The owner still merges by hand anything in `protected-paths` below.
+# Never merge your own PR and never merge by hand around the bot: add the label ready-to-merge after an independent pass.
+on:
+  issue_comment:
+    types: [created]
+  workflow_run:
+    workflows: [CI]
+    types: [completed]
+  workflow_dispatch:
+  # Backstop so nothing depends on a wake-up alone. Every third hour (a run that reaches a runner costs a minute even when idle).
+  schedule:
+    - cron: '23 */3 * * *'
+permissions:
+  issues: write
+  contents: write
+  pull-requests: write
+  checks: read
+  actions: write
+jobs:
+  merge:
+    if: >-
+      github.event_name == 'workflow_dispatch' || github.event_name == 'schedule' ||
+      (github.event_name == 'issue_comment' && github.event.issue.pull_request && contains(github.event.comment.body, 'Review by ') && contains(github.event.comment.body, ': pass at ') && contains(github.event.issue.labels.*.name, 'ready-to-merge')) ||
+      (github.event_name == 'workflow_run' && github.event.workflow_run.conclusion == 'success' && github.event.workflow_run.event == 'pull_request')
+    uses: Gnuminator/claude-workspace/.github/workflows/merge-bot.yml@a57ec14810e061480b1dfad61ced4548f4f053ca  # claude-workspace PR 10 merge, as of 2026-12-14; bump deliberately, in its own PR
+    with:
+      merge-method: squash
+      # The Refresh workflow commits to main by itself, so a list PR is often behind main. Allowed when no file overlaps.
+      allow-behind-without-overlap: true
+      # Guardrails: the owner merges these by hand. Keep this list in step with docs in claude-workspace.
+      protected-paths: |
+        .github/workflows/
+        .github/actions/
+        .claude/
+        scripts/
+        tests/
+        LICENSE
+        NOTICE
+        _state/
+      protected-delete-paths: |
+        _lists/
+        tests/
