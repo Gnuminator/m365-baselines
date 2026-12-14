@@ -6,6 +6,8 @@
  "https://learn.microsoft.com/azure/sentinel/includes/sap-agentless-prerequisites": "2026-12-12",
  "https://learn.microsoft.com/azure/sentinel/includes/sentinel-graph-preview": "2026-12-12",
  "https://learn.microsoft.com/azure/sentinel/includes/service-limits-kql-jobs": "2026-12-12",
+ "https://learn.microsoft.com/azure/sentinel/watchlist-templates": "2026-12-14",
+ "https://learn.microsoft.com/azure/sentinel/watchlists-research-large": "2026-12-14",
  "https://learn.microsoft.com/defender-cloud-apps/includes/entra-conditional-access-policy": "2026-12-12",
  "https://learn.microsoft.com/defender-endpoint/attack-surface-reduction-faq.yml": "2026-12-14",
  "https://learn.microsoft.com/defender-endpoint/edr-block-mode-faqs.yml": "2026-12-14",
