@@ -277,5 +277,7 @@
  "https://learn.microsoft.com/sentinel/ueba-reference": "2026-12-12",
  "https://learn.microsoft.com/sentinel/understand-threat-intelligence": "2026-12-12",
  "https://learn.microsoft.com/sentinel/work-with-anomaly-rules": "2026-12-12",
- "https://learn.microsoft.com/sentinel/work-with-threat-indicators": "2026-12-12"
+ "https://learn.microsoft.com/sentinel/work-with-threat-indicators": "2026-12-12",
+ "https://learn.microsoft.com/windows/deployment/update/hotpatch": "2026-12-14",
+ "https://learn.microsoft.com/windows/deployment/update/waas-wufb-intro": "2026-12-14"
 }
