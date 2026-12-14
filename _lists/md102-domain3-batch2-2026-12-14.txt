@@ -1,0 +1,5 @@
+https://learn.microsoft.com/windows/deployment/update/deployment-service-overview
+https://learn.microsoft.com/windows/deployment/update/waas-wufb-intro
+https://learn.microsoft.com/windows/security/operating-system-security/device-management/windows-security-configuration-framework/windows-security-baselines
+https://learn.microsoft.com/windows/deployment/windows-autopatch/manage/windows-autopatch-hotpatch-updates
+https://learn.microsoft.com/windows/deployment/update/hotpatch
