@@ -6,7 +6,7 @@ etag: "T2dXmUEe6bM6Uti11ejUpBd9kSY="
 last_modified: Sat, 05 Dec 2026 09:52:40 GMT
 learn_updated_at: 2026-03-27T05:06:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/app-proxy/application-proxy-configure-connectors-with-proxy-servers
-sha256: 687f9d81ed4328570bca2659ae12e6579e83836a76b55abb209b30eed11dfdf7
+sha256: ed5b45d3473fc98810a2998ed4367e4ed96c84bf3f8a3fbe40b4dca290b3a939
 fetcher: baseline_fetch/2
 licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
@@ -111,9 +111,9 @@ Allow access to the following URLs:
 
 | URL | Port | Use |
 | --- | --- | --- |
-| \*.msappproxy.net\*.servicebus.windows.net | 443/HTTPS | Communication between the connector and the application proxy cloud service |
+| \*.msappproxy.net \*.servicebus.windows.net | 443/HTTPS | Communication between the connector and the application proxy cloud service |
 | crl3.digicert.com crl4.digicert.com ocsp.digicert.com crl.microsoft.com oneocsp.microsoft.com ocsp.msocsp.com | 80/HTTP | The connector uses these URLs to verify certificates. |
-| login.windows.net secure.aadcdn.microsoftonline-p.com\*.microsoftonline.com\*.microsoftonline-p.com\*.msauth.net\*.msauthimages.net\*.msecnd.net\*.msftauth.net\*.msftauthimages.net\*.phonefactor.net enterpriseregistration.windows.net management.azure.com policykeyservice.dc.ad.msft.net ctldl.windowsupdate.com | 443/HTTPS | The connector uses these URLs during the registration process. |
+| login.windows.net secure.aadcdn.microsoftonline-p.com \*.microsoftonline.com \*.microsoftonline-p.com \*.msauth.net \*.msauthimages.net \*.msecnd.net \*.msftauth.net \*.msftauthimages.net \*.phonefactor.net enterpriseregistration.windows.net management.azure.com policykeyservice.dc.ad.msft.net ctldl.windowsupdate.com | 443/HTTPS | The connector uses these URLs during the registration process. |
 | ctldl.windowsupdate.com www.microsoft.com/pkiops | 80/HTTP | The connector uses these URLs during the registration process. |
 
 If your firewall or proxy allows you to configure DNS allowlists, you can allow connections to `*.msappproxy.net` and `*.servicebus.windows.net`.

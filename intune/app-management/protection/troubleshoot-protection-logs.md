@@ -6,7 +6,7 @@ etag: "kHTc2vIRvRwBU5tV2gC9eDnfW6A="
 last_modified: Fri, 04 Dec 2026 04:51:25 GMT
 learn_updated_at: 2026-07-01T22:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/app-management/protection/troubleshoot-protection-logs
-sha256: 59a53e869bbf66442e98d859c51899351bf630a8a15eb6af2bb0d81d4b6b83ad
+sha256: dfddd1a79454aae3c4736d6b3b33f75c4763725f903326d9597090c95bd80af8
 fetcher: baseline_fetch/2
 licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
@@ -110,17 +110,17 @@ The following tables list the App protection policy setting name and supported v
 | AllowedAndroidManufacturersElseWipe | Empty if not set​, otherwise list of allowed manufacturers | **Section**: Conditional launch **Setting**: Device manufacturers with action Allow specified (Wipe non-specified) |
 | AllowedAndroidModelsElseBlock | Empty if not set​, otherwise list of allowed models | No administrative control for this setting. |
 | AllowedAndroidModelsElseWipe | Empty if not set​, otherwise list of allowed models | No administrative control for this setting. |
-| AndroidSafetyNetDeviceAttestationEnforcement | NOT\_REQUIRED = not setBASIC\_INTEGRITY = Basic IntegrityBASIC\_INTEGRITY\_AND\_DEVICE\_CERTIFICATION = Basic Integrity and certified devices | **Section**: Conditional launch **Setting**: Play integrity verdict |
-| AndroidSafetyNetDeviceAttestationFailedAction | BLOCK = Block access WARN = WarnWIPE\_DATA = Wipe Data | **Section**: Conditional launch **Setting**: Play integrity verdict |
-| AndroidSafetyNetRequiredEvaluationType | NONE = not setHARDWARE\_BACKED = Check strong integrity | **Section**: Conditional launch **Setting**: Play Integrity verdict evaluation type |
-| AndroidSafetyNetVerifyAppsEnforcementType | NOT\_REQUIRED = not setREQUIRE\_ENABLED = configured | **Section**: Conditional launch **Setting**: Require threat scan on apps |
+| AndroidSafetyNetDeviceAttestationEnforcement | NOT\_REQUIRED = not set BASIC\_INTEGRITY = Basic Integrity BASIC\_INTEGRITY\_AND\_DEVICE\_CERTIFICATION = Basic Integrity and certified devices | **Section**: Conditional launch **Setting**: Play integrity verdict |
+| AndroidSafetyNetDeviceAttestationFailedAction | BLOCK = Block access WARN = Warn WIPE\_DATA = Wipe Data | **Section**: Conditional launch **Setting**: Play integrity verdict |
+| AndroidSafetyNetRequiredEvaluationType | NONE = not set HARDWARE\_BACKED = Check strong integrity | **Section**: Conditional launch **Setting**: Play Integrity verdict evaluation type |
+| AndroidSafetyNetVerifyAppsEnforcementType | NOT\_REQUIRED = not set REQUIRE\_ENABLED = configured | **Section**: Conditional launch **Setting**: Require threat scan on apps |
 | AndroidSafetyNetVerifyAppsFailedAction | BLOCK = Block access WARN = Warn | **Section**: Conditional launch **Setting**: Require threat scan on apps |
 | AppActionIfSamsungKnoxAttestationRequired | NONE = not set BLOCK = Block access WIPE = Wipe data WARN = Warn | **Section**: Conditional launch **Setting**: Samsung Knox device attestation |
 | AppActionIfDevicePasscodeComplexityLessThanHigh | NONE = not set BLOCK = Block access WIPE = Wipe data WARN = Warn | **Section**: Access requirements **Setting**: Require device lock |
 | AppActionIfDevicePasscodeComplexityLessThanLow | NONE = not set BLOCK = Block access WIPE = Wipe data WARN = Warn | **Section**: Access requirements **Setting**: Require device lock |
 | AppActionIfDevicePasscodeComplexityLessThanMedium | NONE = not set BLOCK = Block access WIPE = Wipe data WARN = Warn | **Section**: Access requirements **Setting**: Require device lock |
 | AppActionIfAccountIsClockedOut | NONE = not set WARN = Warn BLOCK = Block access | **Section**: Conditional launch **Setting**: Non-working time |
-| AppActionIfUnableToAuthenticateUser | NONE = not set BLOCK = Block accessWIPE\_DATA = Wipe apps | **Section**: Conditional launch **Setting**: Disabled account |
+| AppActionIfUnableToAuthenticateUser | NONE = not set BLOCK = Block access WIPE\_DATA = Wipe apps | **Section**: Conditional launch **Setting**: Disabled account |
 | AppPinDisabled | true = Not required false = Require | **Section**: Access requirements **Setting**: App PIN when device PIN is set |
 | ApprovedKeyboards | List of approved keyboard bundle IDs required | **Section**: Data protection **Setting**: Select keyboards to approve |
 | AppSharingFromLevel | BLOCKED = None MANAGED = Policy Managed apps UNRESTRICTED = All apps | **Section**: Data protection **Setting**: Receive data from other apps |
@@ -131,13 +131,13 @@ The following tables list the App protection policy setting name and supported v
 | BlockClockSttausWithGracePeriod | N/A | **Note**: Not actively used by the Intune service. |
 | BlockScreenCapture | false = Allow true = Block | **Section**: Data protection **Setting**: Screen capture and Google Assistant |
 | ClipboardCharacterLengthException | x characters | **Section**: Data protection **Setting**: Cut and copy character limit for any app |
-| ClipboardSharingLevel | BLOCKED = Blocked MANAGED = Policy managed appsMANAGED\_PASTE\_IN = Policy managed apps with paste in UNMANAGED = Any app | **Section**: Data protection **Setting**: Restrict cut, copy, and paste between other apps |
+| ClipboardSharingLevel | BLOCKED = Blocked MANAGED = Policy managed apps MANAGED\_PASTE\_IN = Policy managed apps with paste in UNMANAGED = Any app | **Section**: Data protection **Setting**: Restrict cut, copy, and paste between other apps |
 | ConditionalEncryptionEnabled | false = Require true = Not required | **Section**: Data protection **Setting**: Encrypt org data on enrolled devices |
 | ConnectToVPNOnLaunch | false = Enable true = Disable | **Section**: Data protection **Setting**: Start Microsoft Tunnel connection on app-launch |
 | ContactSyncDisabled | false = Allow true = Block | **Section**: Data protection **Setting**: Sync app with native contacts app |
 | DataBackupDisabled | false = Allow true = Block | **Section**: Data protection **Setting**: Prevent backups |
 | DeviceComplianceEnabled | false = False true = True | **Section**: Conditional launch **Setting**: Jailbroken/rooted devices |
-| DeviceComplianceFailureAction | BLOCK = Block accessWIPE\_DATA = Wipe data | **Section**: Conditional launch **Setting**: Jailbroken/rooted devices |
+| DeviceComplianceFailureAction | BLOCK = Block access WIPE\_DATA = Wipe data | **Section**: Conditional launch **Setting**: Jailbroken/rooted devices |
 | DialerRestrictionLevel | 0 = None, do not transfer this data between apps1 = A specific dialer app2 = Any policy-managed dialer app3 = Any dialer app | **Section**: Data protection **Setting**: Transfer telecommunication data to |
 | DictationBlocked | false = Allow true = Block | No administrative control for this setting. |
 | FileEncryptionKeyLength | 128 256 | No administrative control for this setting. |
@@ -146,8 +146,8 @@ The following tables list the App protection policy setting name and supported v
 | isManaged | true false | N/A |
 | KeyboardsRestricted | true = Required false = Not required | **Section**: Data protection **Setting**: Approved keyboards |
 | ManagedBrowserRequired | true = Microsoft Edge or Unmanaged browser false = Any app | **Section**: Data protection **Setting**: Restrict web content transfer with other apps. |
-| ManagedLocations | A value that represents the number of managed storage locations to which the app can save data, separated by a semi-colon.ONEDRIVE\_FOR\_BUSINESSSHAREPOINT LOCAL | **Section**: Data protection **Setting**: Allow user to save copies to selected services |
-| MaxPinRetryExceededAction | RESET\_PIN = Reset PINWIPE\_DATA = Wipe data | **Section**: Conditional launch **Setting**: Max PIN attempts |
+| ManagedLocations | A value that represents the number of managed storage locations to which the app can save data, separated by a semi-colon. ONEDRIVE\_FOR\_BUSINESS SHAREPOINT LOCAL | **Section**: Data protection **Setting**: Allow user to save copies to selected services |
+| MaxPinRetryExceededAction | RESET\_PIN = Reset PIN WIPE\_DATA = Wipe data | **Section**: Conditional launch **Setting**: Max PIN attempts |
 | MaxOsVersion | "0.0" = no maximum OS version anything else = maximum OS version | **Section**: Conditional launch **Setting**: Max OS version with action Block access |
 | MaxOsVersionWarning | "0.0" = no maximum OS version anything else = maximum OS version | **Section**: Conditional launch **Setting**: Max OS version with action Warn |
 | MaxOsVersionWipe | "0.0" = no maximum OS version anything else = maximum OS version | **Section**: Conditional launch **Setting**: Max OS version with action Wipe data |
@@ -166,12 +166,12 @@ The following tables list the App protection policy setting name and supported v
 | MinimumRequiredDeviceThreatProtectionLevel | NOT\_SET = not defined in the policy SECURED = Secured LOW = Low MEDIUM = Medium HIGH = High | **Section**: Conditional launch **Setting**: Max allowed device threat level |
 | MinimumWarningCompanyPortalVersion | "0.0" = no minimum Company Portal version anything else = minimum Company Portal version | **Section**: Conditional launch **Setting**: Min Company Portal version with action Warn |
 | MinimumWipeCompanyPortalVersion | "0.0" = no minimum Company Portal version anything else = minimum Company Portal version | **Section**: Conditional launch **Setting**: Min Company Portal version with action Wipe data |
-| MobileThreatDefenseRemediationAction | BLOCK = Block AccessWIPE\_DATA = Wipe data | **Section**: Conditional launch **Setting**: Max allowed device threat level |
+| MobileThreatDefenseRemediationAction | BLOCK = Block Access WIPE\_DATA = Wipe data | **Section**: Conditional launch **Setting**: Max allowed device threat level |
 | NonBioPassRequiredOnLaunch | N/A | **Note**: Not actively used by the Intune service. |
 | NonBioPassTimeOut | x minutes | **Section**: Access requirements **Setting**: Override fingerprint with PIN after timeout &gt; Timeout (minutes of inactivity) |
 | NonBioPassTimeOutRequired | false = Not required true = Require | **Section**: Access requirements **Setting**: Override fingerprint with PIN after timeout |
-| NotificationRestriction | UNRESTRICTED = AllowBLOCK\_ORG\_DATA = Block Org Data BLOCK = Block | **Section**: Data protection **Setting**: Org data notifications |
-| OpenDataFromManagedLocations | A value that represents the number of managed storage locations to which the app can save data, separated by a semi-colon.ONEDRIVE\_FOR\_BUSINESSSHAREPOINT CAMERA | **Section**: Data protection **Setting**: Allow users to open data from selected services |
+| NotificationRestriction | UNRESTRICTED = Allow BLOCK\_ORG\_DATA = Block Org Data BLOCK = Block | **Section**: Data protection **Setting**: Org data notifications |
+| OpenDataFromManagedLocations | A value that represents the number of managed storage locations to which the app can save data, separated by a semi-colon. ONEDRIVE\_FOR\_BUSINESS SHAREPOINT CAMERA | **Section**: Data protection **Setting**: Allow users to open data from selected services |
 | OpenDataIntoOrgDocumentsBlocked | false = Allow true = Block | **Section**: Data protection **Setting**: Open data into Org documents |
 | PINCharacterType | PASSCODE = Passcode NUMERIC = Numeric | **Section**: Access requirements **Setting**: Pin type |
 | PINEnabled | false = Not required true = Require | **Section**: Access requirements **Setting**: PIN for access |
@@ -185,7 +185,7 @@ The following tables list the App protection policy setting name and supported v
 | RequireClass3Biometrics | false = Not required true = Require | **Section**: Access requirements **Setting**: Class 3 Biometrics (Android 9.0+) |
 | ProtectedMessagingRedirectAppType | 0 = Any messaging app1 = Any policy-managed messaging app2 = A specific messaging app3 = None, do not transfer this data between apps | **Section**: Data protection **Setting**: Transfer messaging data to |
 | RequireDeviceLock | true = Required false = Not required | **Section**: Conditional launch **Setting**: Require device lock |
-| RequireDeviceLockEnforcementType | BLOCK = Block accessWIPE\_DATA = Wipe required | **Section**: Conditional launch **Setting**: Require device lock |
+| RequireDeviceLockEnforcementType | BLOCK = Block access WIPE\_DATA = Wipe required | **Section**: Conditional launch **Setting**: Require device lock |
 | RequireFileEncryption | false = Not required true = Require | **Section**: Data protection **Setting**: Encrypt org data |
 | RequirePinAfterBiometricChange | false = Not required true = Require | **Section**: Access requirements **Setting**: Override Biometrics with PIN after biometric updates |
 | SimplePINAllowed | false = Block true = Allow | **Section**: Access requirements **Setting**: Simple PIN |

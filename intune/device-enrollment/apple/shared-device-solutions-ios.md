@@ -6,7 +6,7 @@ etag: "96ehNq2RLU9RM+JwNjHtsolK6IM="
 last_modified: Mon, 14 Dec 2026 19:50:59 GMT
 learn_updated_at: 2026-12-14T18:35:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/device-enrollment/apple/shared-device-solutions-ios
-sha256: a27430de80ee6e65cc67b76e019d966069964ce5123d9130895b2f2cece8adc7
+sha256: 1db9e8d7192c8f0db6a2eedc58b6cb747cb69ccaf7fbc685337129066f4a2f2f
 fetcher: baseline_fetch/2
 licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
@@ -37,7 +37,7 @@ The following table captures the key differences between the two available share
 | Temporary session without signing in | By default, allow temporary sessions that don't require a Managed Apple ID or password. Intune policy can allow or block temporary sessions. For more information, see [Shared iPad](../../device-configuration/templates/ref-device-restrictions-apple). | Not applicable |
 | Supported app types | Device-licensed purchased or custom apps (VPP), line-of-business apps, web apps. | Apps modified to support Shared Device Mode including MSAL integration. For more information, see [Modify your iOS application to support shared device mode](/en-us/azure/active-directory/develop/msal-ios-shared-devices#modify-your-ios-application-to-support-shared-device-mode). |
 | Policy and app assignment | Support device-assigned required apps and policies. The same apps and policies apply to any user signing in on a Shared iPad. Some device configuration policies can be user-assigned. For more information, see [Configure settings for Shared iPads](shared-ipad#configure-settings-for-shared-ipads). | Support device-assigned required apps and policies. App Protection Policies. |
-| Unsupported scenarios | Conditional Access.\*App Protection Policies. Microsoft Intune Company Portal app. Available apps. | Company Portal app. Available apps. Apps that don't support Shared Device Mode. User-assigned policies and apps. |
+| Unsupported scenarios | Conditional Access.\* App Protection Policies. Microsoft Intune Company Portal app. Available apps. | Company Portal app. Available apps. Apps that don't support Shared Device Mode. User-assigned policies and apps. |
 
 \* The following Conditional Access configurations aren't supported with Shared iPad:
 

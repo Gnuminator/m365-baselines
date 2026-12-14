@@ -6,7 +6,7 @@ etag: "MCCZSD9IjygomZDUvYFH6NS9x9s="
 last_modified: Mon, 07 Dec 2026 19:11:21 GMT
 learn_updated_at: 2026-12-07T18:36:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/azure/sentinel/anomalies-reference
-sha256: 30a497fb8f1f7926599fba3bb5b390947842ecfabb83833fb1d2bad39300cb34
+sha256: b0f130ac5ba717a778ee4f50c405c3252b8996ff5a5058a848d18f636441852d
 fetcher: baseline_fetch/2
 licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
@@ -337,7 +337,7 @@ Back to UEBA anomalies list | Back to top
 | **Data sources:** | Okta Cloud Logs (Okta\_CL and OktaV2\_CL) |
 | **MITRE ATT&CK tactics:** | Persistence, Privilege Escalation |
 | **MITRE ATT&CK techniques:** | T1098 - Account Manipulation, T1556 - Modify Authentication Process |
-| **Activity:** | user.session.impersonation.grant user.session.impersonation.initiate user.session.start app.oauth2.admin.consent.grant\_successapp.oauth2.authorize.code\_successdevice.desktop\_mfa.recovery\_pin.generate user.authentication.auth\_via\_mfauser.mfa.attempt\_bypassuser.mfa.factor.deactivate user.mfa.factor.reset\_alluser.mfa.factor.suspend user.mfa.okta\_verify |
+| **Activity:** | user.session.impersonation.grant user.session.impersonation.initiate user.session.start app.oauth2.admin.consent.grant\_success app.oauth2.authorize.code\_success device.desktop\_mfa.recovery\_pin.generate user.authentication.auth\_via\_mfa user.mfa.attempt\_bypass user.mfa.factor.deactivate user.mfa.factor.reset\_all user.mfa.factor.suspend user.mfa.okta\_verify |
 
 Back to UEBA anomalies list | Back to top
 
@@ -507,7 +507,7 @@ Back to UEBA anomalies list | Back to top
 | **Data sources:** | Okta Cloud Logs (Okta\_CL and OktaV2\_CL) |
 | **MITRE ATT&CK tactics:** | Persistence, Privilege Escalation |
 | **MITRE ATT&CK techniques:** | T1078 - Valid Accounts, T1556 - Modify Authentication Process |
-| **Activity:** | app.oauth2.admin.consent.grant\_successapp.oauth2.authorize.code\_successdevice.desktop\_mfa.recovery\_pin.generate user.authentication.auth\_via\_mfauser.mfa.attempt\_bypassuser.mfa.factor.deactivate user.mfa.factor.reset\_alluser.mfa.factor.suspend user.mfa.okta\_verify |
+| **Activity:** | app.oauth2.admin.consent.grant\_success app.oauth2.authorize.code\_success device.desktop\_mfa.recovery\_pin.generate user.authentication.auth\_via\_mfa user.mfa.attempt\_bypass user.mfa.factor.deactivate user.mfa.factor.reset\_all user.mfa.factor.suspend user.mfa.okta\_verify |
 
 Back to UEBA anomalies list | Back to top
 

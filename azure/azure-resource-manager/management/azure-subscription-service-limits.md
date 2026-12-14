@@ -6,7 +6,7 @@ etag: "D/GwLTA40F8L/DyvApBCiyrPtPY="
 last_modified: Fri, 11 Dec 2026 23:18:17 GMT
 learn_updated_at: 2026-09-29T05:17:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/azure/azure-resource-manager/management/azure-subscription-service-limits
-sha256: d57caff27566399529d8c301e9a175ba545f1885e8c4593b6fed3af4c342c0af
+sha256: a8589952a8442a4ad1aa8b73315761932c9b5d89bf0d0dc2b5be78fc053a78ab
 fetcher: baseline_fetch/2
 licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
@@ -1123,7 +1123,7 @@ The following table describes the maximum limits for Azure VMware Solution.
 | Maximum number of HCX site pairings | 25 (any edition) |
 | Maximum number of HCX service meshes | 10 (any edition) |
 | Maximum number of Azure VMware Solution private clouds linked Azure ExpressRoute from a single location to a single virtual network gateway | 4The virtual network gateway used determines the actual maximum number of linked private clouds. For more information, see [About ExpressRoute virtual network gateways](../../expressroute/expressroute-about-virtual-network-gateways).If you exceed this threshold, use [Azure VMware Solution interconnect](../../azure-vmware/connect-multiple-private-clouds-same-region) to aggregate private cloud connectivity within the Azure region. |
-| Maximum Azure VMware Solution ExpressRoute throughput | 10 Gbps (use Ultra Performance Gateway version with FastPath enabled)\*\*The virtual network gateway that's used determines the actual bandwidth. For more information, see [About ExpressRoute virtual network gateways](../../expressroute/expressroute-about-virtual-network-gateways).An Azure VMware Solution ExpressRoute doesn't have any port speed limitations and performs above 10 Gbps. Rates over 10 Gbps aren't guaranteed because of quality of service. |
+| Maximum Azure VMware Solution ExpressRoute throughput | 10 Gbps (use Ultra Performance Gateway version with FastPath enabled)\*\* The virtual network gateway that's used determines the actual bandwidth. For more information, see [About ExpressRoute virtual network gateways](../../expressroute/expressroute-about-virtual-network-gateways).An Azure VMware Solution ExpressRoute doesn't have any port speed limitations and performs above 10 Gbps. Rates over 10 Gbps aren't guaranteed because of quality of service. |
 | Maximum number of Azure Public IPv4 addresses assigned to NSX | 2,000 |
 | Maximum number of Azure VMware Solution interconnects per private cloud | 10 |
 | Maximum number of Azure ExpressRoute Global Reach connections per Azure VMware Solution private cloud | 8 |

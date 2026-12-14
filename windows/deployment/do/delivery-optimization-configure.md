@@ -6,9 +6,9 @@ etag: "XCyM75aqsT/RSj0ltPJHVWayZpc="
 last_modified: Wed, 09 Dec 2026 00:50:29 GMT
 learn_updated_at: 2026-12-09T00:49:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/windows/deployment/do/delivery-optimization-configure
-sha256: 4b2e1740c984fdbc781fe178f67fff06b6ea6bff6ca1d57e870b249940773dcc
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: e5546c1f0006f41bda8c7f2e8b00a11c822a07acd060b2d1a95cd5c58eae2d5d
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Configure Delivery Optimization for Windows
 
@@ -235,7 +235,7 @@ When you use [DOCacheHostSource](waas-delivery-optimization-reference#cache-serv
 - **VPN connections**: DHCP Option 235 might not be available if the VPN tunnel doesn't forward DHCP broadcasts. Some ZTNA agents can also intercept DHCP responses.
 - **Device sleep/wake**: On the next config refresh after waking, the client queries DHCP again. If DHCP Option 235 is unavailable, HTTP source fallback applies.
 
-For environments where devices frequently move between on-site and off-site, configure **both**`DOCacheHost` (static) and `DOCacheHostSource` to provide a static fallback when DHCP is unavailable.
+For environments where devices frequently move between on-site and off-site, configure **both** `DOCacheHost` (static) and `DOCacheHostSource` to provide a static fallback when DHCP is unavailable.
 
 Note
 

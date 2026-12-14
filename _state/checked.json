@@ -2014,7 +2014,7 @@
  "https://learn.microsoft.com/intune/device-configuration/templates/configure-esim-download-server": "2026-12-14",
  "https://learn.microsoft.com/intune/device-configuration/templates/configure-health-monitoring-windows": "2026-12-12",
  "https://learn.microsoft.com/intune/device-configuration/templates/configure-kernel-extensions-macos": "2026-12-14",
- "https://learn.microsoft.com/intune/device-configuration/templates/configure-kiosk": "2026-12-12",
+ "https://learn.microsoft.com/intune/device-configuration/templates/configure-kiosk": "2026-12-14",
  "https://learn.microsoft.com/intune/device-configuration/templates/configure-managed-home-screen-permissions-android": "2026-12-14",
  "https://learn.microsoft.com/intune/device-configuration/templates/configure-oemconfig-android": "2026-12-14",
  "https://learn.microsoft.com/intune/device-configuration/templates/configure-per-app-vpn-android": "2026-12-14",

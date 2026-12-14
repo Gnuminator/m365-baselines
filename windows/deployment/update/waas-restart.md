@@ -6,9 +6,9 @@ etag: "Nc1z08dErj7kYusogP/FAGsUX+k="
 last_modified: Fri, 04 Dec 2026 02:32:53 GMT
 learn_updated_at: 2026-12-03T01:04:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/windows/deployment/update/waas-restart
-sha256: ac36976ddfe82ae93d2985f2dc95940c6be3051c258083b81e1f4bfae4a4dda1
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: 38227fef3342cc60b8448dcc220a4e472a9c0058c4869973ec575e5197171b88
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Manage device restarts after updates
 
@@ -171,16 +171,16 @@ The following tables list registry values that correspond to the Group Policy se
 
 | Registry key | Key type | Value |
 | --- | --- | --- |
-| `ActiveHoursEnd` | `REG_DWORD` | `0-23`: Set active hours to end at a specific hour.It starts with 12 AM (0) and ends with 11 PM (23). |
-| `ActiveHoursStart` | `REG_DWORD` | `0-23`: Set active hours to start at a specific hour.It starts with 12 AM (0) and ends with 11 PM (23). |
-| `SetActiveHours` | `REG_DWORD` | `0`: Disable automatic restart after updates outside of active hours.`1`: Enable automatic restart after updates outside of active hours. |
+| `ActiveHoursEnd` | `REG_DWORD` | `0-23`: Set active hours to end at a specific hour. It starts with 12 AM (0) and ends with 11 PM (23). |
+| `ActiveHoursStart` | `REG_DWORD` | `0-23`: Set active hours to start at a specific hour. It starts with 12 AM (0) and ends with 11 PM (23). |
+| `SetActiveHours` | `REG_DWORD` | `0`: Disable automatic restart after updates outside of active hours. `1`: Enable automatic restart after updates outside of active hours. |
 
 ### `HKLM\Software\Policies\Microsoft\Windows\WindowsUpdate\AU`
 
 | Registry key | Key type | Value |
 | --- | --- | --- |
-| `AUOptions` | `REG_DWORD` | `2`: Notify for download and notify for installation of updates.`3`: Automatically download and notify for installation of updates.`4`: Automatically download and schedule installation of updates.`5`: Allow the local administrator to configure these settings.Note: To configure restart behavior, set this value to `4`. |
-| `ScheduledInstallTime` | `REG_DWORD` | `0-23`: Schedule update installation time to a specific hour.It starts with 12 AM (0) and ends with 11 PM (23). |
+| `AUOptions` | `REG_DWORD` | `2`: Notify for download and notify for installation of updates. `3`: Automatically download and notify for installation of updates. `4`: Automatically download and schedule installation of updates. `5`: Allow the local administrator to configure these settings. Note: To configure restart behavior, set this value to `4`. |
+| `ScheduledInstallTime` | `REG_DWORD` | `0-23`: Schedule update installation time to a specific hour. It starts with 12 AM (0) and ends with 11 PM (23). |
 
 There are three different registry combinations for controlling restart behavior:
 

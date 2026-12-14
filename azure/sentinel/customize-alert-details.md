@@ -6,7 +6,7 @@ etag: "TtJ3Z7U+mCJoENGnz1e4NY++Bic="
 last_modified: Sat, 05 Dec 2026 09:19:59 GMT
 learn_updated_at: 2026-12-05T08:32:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/azure/sentinel/customize-alert-details
-sha256: 64111b06c09d277564e041407e9b70e0d3e3ed3d15013cb8b93b44a4fb164c17
+sha256: 77656369f7216f62967f5ad69eaa7bb361774ffa363c1a11e346327c310c8251
 fetcher: baseline_fetch/2
 licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
@@ -68,9 +68,9 @@ From the Microsoft Defender navigation menu, select **Investigation & response**
         | **ConfidenceLevel** (Preview) | One of the following values: - **Low**- **High**- **Unknown** |
         | **ConfidenceScore** (Preview) | Integer, between **0**-**1** (inclusive) |
         | **ExtendedLinks** (Preview) | String |
-        | **ProductComponentName** (Preview)\* If onboarded to Defender portal, this field is no longer available to customize. | String |
-        | **ProductName** (Preview)\* If onboarded to Defender portal, don't customize this field for Microsoft sources; doing so drops alerts from Defender XDR. | String |
-        | **ProviderName** (Preview)\* If onboarded to Defender portal, this field is no longer available to customize. | String |
+        | **ProductComponentName** (Preview) \* If onboarded to Defender portal, this field is no longer available to customize. | String |
+        | **ProductName** (Preview) \* If onboarded to Defender portal, don't customize this field for Microsoft sources; doing so drops alerts from Defender XDR. | String |
+        | **ProviderName** (Preview) \* If onboarded to Defender portal, this field is no longer available to customize. | String |
         | **RemediationSteps** (Preview) | String |
 
 Caution

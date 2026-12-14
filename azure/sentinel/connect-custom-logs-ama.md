@@ -6,7 +6,7 @@ etag: "ZSSBovofUBw1jsYEsuoHOTr67j0="
 last_modified: Sat, 05 Dec 2026 09:19:56 GMT
 learn_updated_at: 2026-12-05T08:32:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/azure/sentinel/connect-custom-logs-ama
-sha256: c536e231ecac0550f45a46c1bc8cfd6d7fa58419cd424c1190634cba8ccab766
+sha256: 0e09d934da9208dcd65f2e07dffcb197a276850619d80865b0d58d3d1530c9c0
 fetcher: baseline_fetch/2
 licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
@@ -242,7 +242,7 @@ Replace each placeholder enclosed in braces (for example, `{DCR_NAME}` and `{TAB
 | {DCR\_NAME} | The name you choose for your Data Collection Rule. It must be unique within your workspace. |
 | {DCR\_LOCATION} | The region where the resource group containing the DCR is located. |
 | {TABLE\_NAME} | The name of the destination table in Log Analytics. Must end with `_CL`. |
-| {LOCAL\_PATH\_FILE\_1} *(required)*,{LOCAL\_PATH\_FILE\_2} *(optional)* | Paths and file names of the text files containing the logs you want to collect. These must be on the machine where the Azure Monitor Agent is installed. |
+| {LOCAL\_PATH\_FILE\_1} *(required)*, {LOCAL\_PATH\_FILE\_2} *(optional)* | Paths and file names of the text files containing the logs you want to collect. These must be on the machine where the Azure Monitor Agent is installed. |
 | {WORKSPACE\_RESOURCE\_PATH} | The Azure resource path of your Microsoft Sentinel workspace. |
 | {WORKSPACE\_ID} | The GUID of your Microsoft Sentinel workspace. |
 

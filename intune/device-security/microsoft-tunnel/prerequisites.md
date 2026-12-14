@@ -6,7 +6,7 @@ etag: "+puPBbqokF4Fl+G9hoEWmPXaHh8="
 last_modified: Fri, 04 Dec 2026 08:29:38 GMT
 learn_updated_at: 2026-11-17T18:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/device-security/microsoft-tunnel/prerequisites
-sha256: b5f9aa73e6324bf9ee29eaeccb2bd5be673583e70e2c84ed23509095c43c54da
+sha256: a7a2120f339f357d8ea04b6c2e15240867ccea7e89f2428175ea64efd979f57b
 fetcher: baseline_fetch/2
 licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
@@ -358,7 +358,7 @@ The following details can help you configure an internal proxy when using Podman
     - If your proxy runs on one of the SELinux ports for **http\_port\_t**, then you can continue with the Tunnel Gateway install process.
     - If your proxy does't run on a SELinux port for **http\_port\_t** as in the preceding example, you must make extra configurations.
 
-        **If your proxy port is not listed for*****http\_port\_t***, check if the proxy port is used by another service. Use the *semanage* command to first check the port that your proxy uses and then later if needed, to change it. To check the port your proxy uses, run: `sudo semanage port -l | grep "your proxy port"`
+        **If your proxy port is not listed for** ***http\_port\_t***, check if the proxy port is used by another service. Use the *semanage* command to first check the port that your proxy uses and then later if needed, to change it. To check the port your proxy uses, run: `sudo semanage port -l | grep "your proxy port"`
 
         Example of the results of checking for a service that might use the port:
 
