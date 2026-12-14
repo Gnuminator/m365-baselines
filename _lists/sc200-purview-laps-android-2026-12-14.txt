@@ -1,0 +1,14 @@
+https://learn.microsoft.com/purview/audit-solutions-overview
+https://learn.microsoft.com/purview/audit-get-started
+https://learn.microsoft.com/purview/audit-search
+https://learn.microsoft.com/purview/audit-log-retention-policies
+https://learn.microsoft.com/purview/audit-log-activities
+https://learn.microsoft.com/purview/audit-premium
+https://learn.microsoft.com/purview/ediscovery
+https://learn.microsoft.com/purview/ediscovery-content-search
+https://learn.microsoft.com/purview/ediscovery-keyword-queries-and-search-conditions
+https://learn.microsoft.com/purview/ediscovery-search-for-activities
+https://learn.microsoft.com/windows-server/identity/laps/laps-management-policy-settings
+https://learn.microsoft.com/windows/client-management/mdm/laps-csp
+https://learn.microsoft.com/intune/user-help/what-info-can-your-organization-see-android-work-profile
+https://learn.microsoft.com/intune/user-help/what-your-organization-can-see-android-work-profile
