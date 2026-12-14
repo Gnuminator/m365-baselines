@@ -1,0 +1,2 @@
+https://learn.microsoft.com/graph/permissions-reference
+https://learn.microsoft.com/intune/device-management/reports/overview
