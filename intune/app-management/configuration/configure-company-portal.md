@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/intune/app-management/configuration/configure-company-portal
-read_on: 2026-12-12
-checked_on: 2026-12-12
+read_on: 2026-12-14
+checked_on: 2026-12-14
 etag: "LMjCF/FokgJ0FD8GmicUBeApKNM="
 last_modified: Fri, 04 Dec 2026 08:33:17 GMT
 learn_updated_at: 2026-11-12T08:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/app-management/configuration/configure-company-portal
-sha256: 8080c4efaddb565acdf7172dec2bcfc9a2ee8319f5df2094cdd048297755344f
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: 51b2d68b7b8dd121e1fbcc9b1f562fe13390b845855b20efc4dbebdae17439e1
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # How to Configure the Intune Company Portal Apps, Company Portal Website, and Intune App - Microsoft Intune
 
@@ -38,8 +38,8 @@ This table provides the branding customization details for the end-user experien
 | **Color** | Choose **Standard** to choose from five standard colors. Choose **Custom** to select a specific color based on a hex code value. |
 | **Theme color** | Set theme color to show across end-user experience. We automatically set the text color to black or white so that it's most visible over your selected theme color. |
 | **Show in header** | Select whether the header in the end-user experiences displays the **Organization logo and name**, the **Organization logo only**, or the **Organization name only**. Preview boxes show only the logos, not the name. |
-| **Upload logo for theme color background** | Upload the logo you want to show over your selected theme color. For the best appearance, upload a logo with a transparent background. View how this looks in the preview box.<br>Recommended image height: Greater than 72 pxMaximum file size: 750KBFile type: PNG, JPG, or JPEG |
-| **Upload logo for white or light background** | Upload the logo you want to show over white or light-colored backgrounds. For the best appearance, upload a logo with a transparent background. View how this looks in the preview box.<br>Recommended image height: Greater than 72 pxMaximum file size: 750KBFile type: PNG, JPG, or JPEG |
+| **Upload logo for theme color background** | Upload the logo you want to show over your selected theme color. For the best appearance, upload a logo with a transparent background. View how this looks in the preview box.<br>Recommended image height: Greater than 72 px Maximum file size: 750KB File type: PNG, JPG, or JPEG |
+| **Upload logo for white or light background** | Upload the logo you want to show over white or light-colored backgrounds. For the best appearance, upload a logo with a transparent background. View how this looks in the preview box.<br>Recommended image height: Greater than 72 px Maximum file size: 750KB File type: PNG, JPG, or JPEG |
 | **Upload brand image** | Upload an image that reflects your organization's brand.<br>- Recommended image width: Greater than 1125 px<br>- Maximum image size: 1.3 MB<br>- File type: PNG, JPG, or JPEG<br>- The brand image displays in these locations:<br>    - iOS/iPadOS Company Portal: Background image on the user's profile page.<br>    - Windows Company Portal: Background image on the user's profile page.<br>    - Company Portal website: Background image on the user's profile page.<br>    - Android Intune app: In the drawer and as a background image on the user's profile page. |
 
 Note

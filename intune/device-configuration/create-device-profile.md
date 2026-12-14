@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/intune/device-configuration/create-device-profile
-read_on: 2026-12-12
-checked_on: 2026-12-12
+read_on: 2026-12-14
+checked_on: 2026-12-14
 etag: "mlP3IjjCG1KsETYAs0/xHxKwRPs="
 last_modified: Fri, 04 Dec 2026 08:28:58 GMT
 learn_updated_at: 2026-12-02T23:35:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/device-configuration/create-device-profile
-sha256: 6eaa255abe343a0d4a1ba6c30b8e13fffd288b05c621d1b277686ec7428739f5
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: a2bedaa20d6212815e4a35e2097b70a64288624679aeaf1f1e1186863f482060
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Configure Device Configuration Profiles in Microsoft Intune - Microsoft Intune
 
@@ -183,9 +183,9 @@ When you create profiles, consider the following recommendations:
 
     Some configuration profile examples include:
 
-    **Profile name**: OneDrive configuration profile for all Windows users**Profile description**: OneDrive profile that includes the minimum and base settings for all Windows users. Created by `user@contoso.com` to prevent users from sharing organizational data to personal OneDrive accounts.
+    **Profile name**: OneDrive configuration profile for all Windows users **Profile description**: OneDrive profile that includes the minimum and base settings for all Windows users. Created by `user@contoso.com` to prevent users from sharing organizational data to personal OneDrive accounts.
 
-    **Profile name**: VPN profile for all iOS/iPadOS users**Profile description**: VPN profile that includes the minimum and base settings for all iOS/iPadOS users to connect to Contoso VPN. Created by `user@contoso.com` so users automatically authenticate to VPN, instead of prompting users for their username and password.
+    **Profile name**: VPN profile for all iOS/iPadOS users **Profile description**: VPN profile that includes the minimum and base settings for all iOS/iPadOS users to connect to Contoso VPN. Created by `user@contoso.com` so users automatically authenticate to VPN, instead of prompting users for their username and password.
 - Create your profile by its task, such as configure Microsoft Edge settings, enable Microsoft Defender antivirus settings, block iOS/iPadOS jailbroken devices, and so on.
 - Create profiles that apply to specific groups, such as Marketing, Sales, IT Administrators, or by location or school system. Use the built-in features, including:
 

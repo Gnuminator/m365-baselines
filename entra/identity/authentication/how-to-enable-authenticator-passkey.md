@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/entra/identity/authentication/how-to-enable-authenticator-passkey
-read_on: 2026-12-12
-checked_on: 2026-12-12
+read_on: 2026-12-14
+checked_on: 2026-12-14
 etag: "B/AvC8cynk0PksFMI8gYVuzeikQ="
 last_modified: Sat, 05 Dec 2026 09:01:44 GMT
 learn_updated_at: 2026-12-04T23:44:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/authentication/how-to-enable-authenticator-passkey
-sha256: 51256504dd2df691db0b086813f67e40c4cbd4ad2bea5e0cb34f9f8b54d00155
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: fd3eb6d97531a3d3c97f8470a47ff8b3a83bb740db6367eb2731c020b4649c97
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Enable and support passkeys in Authenticator for Microsoft Entra ID - Microsoft Entra ID
 
@@ -28,7 +28,7 @@ Before you follow the steps in this article, enable passkeys and create a passke
         | Platform | URL |
         | --- | --- |
         | Android | `cable.ua5v.com` |
-        | iOS | `cable.auth.com``app-site-association.cdn-apple.com``app-site-association.networking.apple` |
+        | iOS | `cable.auth.com` `app-site-association.cdn-apple.com` `app-site-association.networking.apple` |
 
     Note
 

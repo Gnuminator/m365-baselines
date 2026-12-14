@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/intune/configmgr/comanage/overview
-read_on: 2026-12-12
-checked_on: 2026-12-12
+read_on: 2026-12-14
+checked_on: 2026-12-14
 etag: "u9FcjmO5LXI41RUVxRJZF3ZC9Vs="
 last_modified: Fri, 04 Dec 2026 19:23:37 GMT
 learn_updated_at: 2026-11-02T18:38:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/configmgr/comanage/overview
-sha256: 1d652f1f94019e42a83c6971bc4e685b3b58743bff661674027ddaf01a21174b
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: a2e181848b922daaed5db249543494b441c3d3ebc7785655b1155662a66bf638
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Co-management for Windows devices - Configuration Manager
 
@@ -124,8 +124,8 @@ Update your devices to an [Intune supported version of Windows](../../fundamenta
 | --- | --- |
 | Set up a cloud management gateway in Configuration Manager | Azure **Subscription Manager** |
 | Create Microsoft Entra apps from Configuration Manager | Microsoft Entra ID **Global Administrator** |
-| Import Azure apps in Configuration Manager | Configuration Manager **Full Administrator**No other Azure roles needed |
-| Enable co-management in Configuration Manager | A Microsoft Entra userConfiguration Manager **Full Administrator** with **All** scope rights. |
+| Import Azure apps in Configuration Manager | Configuration Manager **Full Administrator** No other Azure roles needed |
+| Enable co-management in Configuration Manager | A Microsoft Entra user Configuration Manager **Full Administrator** with **All** scope rights. |
 
 For more information about Azure roles, see [Understand the different roles](/en-us/azure/role-based-access-control/rbac-and-directory-admin-roles).
 

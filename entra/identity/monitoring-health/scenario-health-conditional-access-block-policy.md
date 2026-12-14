@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/entra/identity/monitoring-health/scenario-health-conditional-access-block-policy
-read_on: 2026-12-12
-checked_on: 2026-12-12
+read_on: 2026-12-14
+checked_on: 2026-12-14
 etag: "Wl396z/U+h6mh/a7o/TswVJGvnA="
 last_modified: Mon, 07 Dec 2026 09:56:12 GMT
 learn_updated_at: 2026-12-07T08:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/monitoring-health/scenario-health-conditional-access-block-policy
-sha256: 46c380a6494bb820b370a289f985ae927f10c7bcdabcf4d2b0ffeb48405b6b8b
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: 9552ac45ba44c8e4910df876be75420d9cde369832e2325ef74967f3106a7040
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Conditional Access block policy health scenario - Microsoft Entra ID
 
@@ -28,7 +28,7 @@ Microsoft Entra Health scenario monitoring and alerts are currently in PREVIEW. 
 There are different roles, permissions, and license requirements to view health monitoring signals and configure and receive alerts. We recommend using a role with least privilege access to align with the [Zero Trust guidance](/en-us/security/zero-trust/zero-trust-overview).
 
 - A tenant with a [Microsoft Entra P1 or P2 license](../../fundamentals/get-started-premium) is required to *view* the Microsoft Entra health scenario monitoring signals.
-- A tenant with both a [Microsoft Entra P1 or P2 license](../../fundamentals/get-started-premium)*and* at least 100 monthly active users is required to *view alerts* and *receive alert notifications*.
+- A tenant with both a [Microsoft Entra P1 or P2 license](../../fundamentals/get-started-premium) *and* at least 100 monthly active users is required to *view alerts* and *receive alert notifications*.
 - The [Reports Reader](../role-based-access-control/permissions-reference#reports-reader) role is the least privileged role required to *view scenario monitoring signals, alerts, and alert configurations*.
 - The [Helpdesk Administrator](../role-based-access-control/permissions-reference#helpdesk-administrator) is the least privileged role required to *update alerts* and *update alert notification configurations*.
 - The [Conditional Access Administrator](../role-based-access-control/permissions-reference#conditional-access-administrator) role is required to *view and modify Conditional Access policies*.
@@ -91,7 +91,7 @@ To remediate issues affecting a large number of users:
 
 1. Review the audit logs to see what changes were made to your Conditional Access policies.
 
-    - Filter to **Category: Policy**and look for the following events:
+    - Filter to **Category: Policy** and look for the following events:
         - **Add Conditional Access policy**
         - **Delete Conditional Access policy**
         - **Update Conditional Access policy**

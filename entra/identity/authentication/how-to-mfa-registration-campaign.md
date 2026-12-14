@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/entra/identity/authentication/how-to-mfa-registration-campaign
-read_on: 2026-12-12
-checked_on: 2026-12-12
+read_on: 2026-12-14
+checked_on: 2026-12-14
 etag: "BgMOBD/Wa/DEnuXBfLtsALahzZI="
 last_modified: Thu, 10 Dec 2026 00:01:07 GMT
 learn_updated_at: 2026-12-09T23:39:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/authentication/how-to-mfa-registration-campaign
-sha256: b7c3bef4594ac238d421a5297ff18d1b4d0baaf7bc25dc166093ba485e275070
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: fed30f6b1efe2383efef03d12feaa7dd002b44e4251aafdf7a974f874cab9245
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Run a Registration Campaign to Set Up a Passkey or Microsoft Authenticator - Microsoft Entra ID
 
@@ -84,7 +84,7 @@ The following table shows the settings and eligibility that Microsoft applies fo
 | --- | --- | --- |
 | Days allowed to snooze | 1 | 1 |
 | Limited number of snoozes | Enabled: After 3 snoozes, registration is required | Disabled: Unlimited snoozes |
-| Eligible users | Users who meet **all** of the following:• Perform MFA by using voice call or text message (SMS)• Are enabled for Authenticator push notifications in the authentication methods policy• Don't already have Authenticator push set up | Users who meet **all** of the following:• Sign in by using any MFA method• Are in at least one eligible passkey profile (see Passkey profile eligibility for Microsoft managed registration campaign) |
+| Eligible users | Users who meet **all** of the following: • Perform MFA by using voice call or text message (SMS) • Are enabled for Authenticator push notifications in the authentication methods policy • Don't already have Authenticator push set up | Users who meet **all** of the following: • Sign in by using any MFA method • Are in at least one eligible passkey profile (see Passkey profile eligibility for Microsoft managed registration campaign) |
 
 ### Passkey profile eligibility for Microsoft managed registration campaign
 
@@ -95,7 +95,7 @@ When your registration campaign is in the **Microsoft managed** state and target
 | Unrestricted | No passkey profile restrictions. |
 | Synced-only | Synced passkeys only. No key restrictions. |
 | Device-bound-only | Device-bound passkeys only. No key restrictions. |
-| AAGUID-restricted | The allow list contains at least one AAGUID for the following providers:• iCloud Keychain• Google Password Manager (GPM)• Microsoft Authenticator passkey• Microsoft Entra passkey on Windows |
+| AAGUID-restricted | The allow list contains at least one AAGUID for the following providers: • iCloud Keychain • Google Password Manager (GPM) • Microsoft Authenticator passkey • Microsoft Entra passkey on Windows |
 | Device-bound with attestation enforced | Key restrictions aren't evaluated. |
 
 In AAGUID-restricted profiles:
@@ -118,7 +118,7 @@ The following table shows the configuration and eligibility for each method.
 | --- | --- | --- |
 | Days allowed to snooze | 0–14 | 0–14 |
 | Limited number of snoozes | Enabled or disabled | Enabled or disabled |
-| Eligible users | Users who meet **all** of the following:• Sign in by using any MFA method• Are enabled for Authenticator push notifications in the authentication methods policy• Don't already have Authenticator push set up | Users who meet **all** of the following:• Sign in by using any MFA method• Are in **any** passkey profile configuration |
+| Eligible users | Users who meet **all** of the following: • Sign in by using any MFA method • Are enabled for Authenticator push notifications in the authentication methods policy • Don't already have Authenticator push set up | Users who meet **all** of the following: • Sign in by using any MFA method • Are in **any** passkey profile configuration |
 
 The **Enabled** state doesn't apply the Microsoft managed passkey-profile eligibility check. For example, use the Enabled state to deploy synced passkeys with AAGUID restrictions that aren't in scope for the Microsoft managed state.
 
@@ -131,7 +131,7 @@ When the registration campaign state is set to **Enabled**, configure the snooze
 | Setting | Description |
 | --- | --- |
 | **Days allowed to snooze** | Sets the period between successive prompts. For example, if the period is three days, users who skip registration aren't prompted again for three days. |
-| **Limited number of snoozes** | **Enabled**: Users can skip the prompt three times, after which they must register the targeted authentication method.**Disabled**: Users can snooze an unlimited number of times. |
+| **Limited number of snoozes** | **Enabled**: Users can skip the prompt three times, after which they must register the targeted authentication method. **Disabled**: Users can snooze an unlimited number of times. |
 
 Note
 
@@ -301,9 +301,9 @@ The following table lists `authenticationMethodsRegistrationCampaign` properties
 
 | Name | Possible values | Description |
 | --- | --- | --- |
-| `snoozeDurationInDays` | Range: 0 to 14 | Defines the number of days before the user is nudged again.If the value is `0`, the user is nudged during every MFA attempt.Default: one day |
-| `enforceRegistrationAfterAllowedSnoozes` | `true``false` | Dictates whether a user is required to perform setup after three snoozes.If `true`, the user is required to register.If `false`, the user can snooze indefinitely.Default: `true` |
-| `state` | `enabled``disabled``default` | Allows you to enable or disable the feature.Default value is used when the configuration isn't explicitly set and uses the Microsoft Entra ID default value for this setting.Change state to `enabled` (for all users) or `disabled` as needed. |
+| `snoozeDurationInDays` | Range: 0 to 14 | Defines the number of days before the user is nudged again. If the value is `0`, the user is nudged during every MFA attempt. Default: one day |
+| `enforceRegistrationAfterAllowedSnoozes` | `true` `false` | Dictates whether a user is required to perform setup after three snoozes. If `true`, the user is required to register. If `false`, the user can snooze indefinitely. Default: `true` |
+| `state` | `enabled` `disabled` `default` | Allows you to enable or disable the feature. Default value is used when the configuration isn't explicitly set and uses the Microsoft Entra ID default value for this setting. Change state to `enabled` (for all users) or `disabled` as needed. |
 | `excludeTargets` | Doesn't apply | Allows you to exclude different users and groups that you want omitted from the feature. If a user is in an excluded group and an included group, the user is excluded from the feature. |
 | `includeTargets` | Doesn't apply | Allows you to include different users and groups that you want the feature to target. |
 
@@ -311,15 +311,15 @@ The following table lists `includeTargets` properties.
 
 | Name | Possible values | Description |
 | --- | --- | --- |
-| `targetType` | `user``group` | The kind of entity targeted. |
+| `targetType` | `user` `group` | The kind of entity targeted. |
 | `ID` | A globally unique identifier (GUID) | The ID of the user or group targeted. |
-| `targetedAuthenticationMethod` | `microsoftAuthenticator``fido2` | The authentication method that the user is nudged to register. Use `microsoftAuthenticator` to nudge users to set up Authenticator, or use `fido2` to nudge users to register a passkey. |
+| `targetedAuthenticationMethod` | `microsoftAuthenticator` `fido2` | The authentication method that the user is nudged to register. Use `microsoftAuthenticator` to nudge users to set up Authenticator, or use `fido2` to nudge users to register a passkey. |
 
 The following table lists `excludeTargets` properties.
 
 | Name | Possible values | Description |
 | --- | --- | --- |
-| `targetType` | `user``group` | The kind of entity targeted. |
+| `targetType` | `user` `group` | The kind of entity targeted. |
 | `ID` | A string | The ID of the user or group targeted. |
 
 ### Examples

@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/intune/app-management/deployment/add-microsoft-store
-read_on: 2026-12-12
-checked_on: 2026-12-12
+read_on: 2026-12-14
+checked_on: 2026-12-14
 etag: "No+LAhVaKjtfJ2wGxS6AVGHCyic="
 last_modified: Fri, 04 Dec 2026 04:50:37 GMT
 learn_updated_at: 2026-11-12T23:35:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/app-management/deployment/add-microsoft-store
-sha256: 95b47cd85e87e50f1eeb4e6bcf503b28c7e8995fdffad2c57515296d98d17ca0
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: d1c2af3b5210eba3c6b2572b9e0b63c1216b9300896d3c0ee99c9de6323f2b7b
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Add Microsoft Store Apps to Microsoft Intune - Microsoft Intune
 
@@ -41,7 +41,7 @@ An [Intune administrator](../../fundamentals/role-based-access-control/ref-built
 
 1. In the [Microsoft Intune admin center](https://go.microsoft.com/fwlink/?linkid=2109431), select **Apps** &gt; **All Apps** &gt; **Create**.
 2. In **Select app type** pane, select **Microsoft Store app (new)** under the **Store app** section.
-3. Choose **Select**at the bottom of the page to begin creating an app from the Microsoft Store. The app creation experience has three steps:
+3. Choose **Select** at the bottom of the page to begin creating an app from the Microsoft Store. The app creation experience has three steps:
     - App information
     - Assignments
     - Review + create
@@ -214,7 +214,7 @@ For more information on the Microsoft Store integration with Intune due to the M
 
     | CSP | Intune | Group policy |
     | --- | --- | --- |
-    | [ADMX_WindowsStore/RemoveWindowsStore_1](/en-us/windows/client-management/mdm/policy-csp-admx-windowsstore#removewindowsstore_1)[ADMX_WindowsStore/RemoveWindowsStore_2](/en-us/windows/client-management/mdm/policy-csp-admx-windowsstore#removewindowsstore_2) | [Settings Catalog](../../device-configuration/settings-catalog/) | **Windows Components** &gt; **Store** &gt; **Turn off the Store Application** **Administrative Templates** &gt; **Windows Components** &gt; **Store** |
+    | [ADMX_WindowsStore/RemoveWindowsStore_1](/en-us/windows/client-management/mdm/policy-csp-admx-windowsstore#removewindowsstore_1) [ADMX_WindowsStore/RemoveWindowsStore_2](/en-us/windows/client-management/mdm/policy-csp-admx-windowsstore#removewindowsstore_2) | [Settings Catalog](../../device-configuration/settings-catalog/) | **Windows Components** &gt; **Store** &gt; **Turn off the Store Application** **Administrative Templates** &gt; **Windows Components** &gt; **Store** |
 
 ### What you need to know
 

@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/defender-office-365/safe-attachments-about
-read_on: 2026-12-12
-checked_on: 2026-12-12
+read_on: 2026-12-14
+checked_on: 2026-12-14
 etag: "XeK48xY10N6qn1w6eDeW6IPLK+0="
 last_modified: Sat, 05 Dec 2026 09:20:24 GMT
 learn_updated_at: 2026-12-05T08:32:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/defender-office-365/safe-attachments-about
-sha256: 20f363b7ceeff31185c55e6b509610f12cbc103f6b2f05738694ac13e3800a53
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: 7539be95065c2486160ebf5a136c338d7e62dcad19ebe49caf062d78b9702032
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Safe Attachments - Microsoft Defender for Office 365
 
@@ -69,7 +69,7 @@ This section describes the settings in Safe Attachments policies:
     - Users: `romain@contoso.com`
     - Groups: Executives
 
-        The policy is applied to `romain@contoso.com`*only* if he's also a member of the Executives group. Otherwise, the policy isn't applied to him.
+        The policy is applied to `romain@contoso.com` *only* if he's also a member of the Executives group. Otherwise, the policy isn't applied to him.
 - **Safe Attachments unknown malware response**: This setting controls the action for Safe Attachments threat scanning in email messages. The available options are described in the following table:
 
     | Option | Effect | Use when you want to: |

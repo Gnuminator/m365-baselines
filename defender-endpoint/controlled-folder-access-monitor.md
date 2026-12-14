@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/defender-endpoint/controlled-folder-access-monitor
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "scIhDpXTyOx+adLHb81Mky04HuM="
-last_modified: Sat, 05 Dec 2026 09:21:47 GMT
-learn_updated_at: 2026-12-05T08:32:00.0000000Z
+etag: "omANXsKgVaN/bOImgG5j5dySIws="
+last_modified: Mon, 14 Dec 2026 09:57:44 GMT
+learn_updated_at: 2026-12-14T08:35:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/defender-endpoint/controlled-folder-access-monitor
 sha256: f2471caf4e9c7fab61fbef68493c25c3be1dfc50f1d81fbd09845826d784d90f
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Monitor controlled folder access activity - Microsoft Defender for Endpoint
 

@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/entra/identity/monitoring-health/howto-investigate-internet-access-signals
-read_on: 2026-12-12
-checked_on: 2026-12-12
+read_on: 2026-12-14
+checked_on: 2026-12-14
 etag: "ZQe9SCDqSzfKv1LzkCNo3bgrLyY="
 last_modified: Mon, 07 Dec 2026 09:55:43 GMT
 learn_updated_at: 2026-12-07T08:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/monitoring-health/howto-investigate-internet-access-signals
-sha256: 4e18d6e0da4b3ed17c2031d0e39f3e93995aade47ffa2583933b322dd7684695
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: 95174a604b457dc550cd1fd5d92073b5cdc857bf8f7b0441cbb4db0588d7f3df
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # How to investigate the internet applications blocked by Entra Internet Access policy - Microsoft Entra ID
 
@@ -33,7 +33,7 @@ This scenario:
 There are different roles, permissions, and license requirements to view health monitoring signals and configure and receive alerts. We recommend using a role with least privilege access to align with the [Zero Trust guidance](/en-us/security/zero-trust/zero-trust-overview).
 
 - A tenant with a [Microsoft Entra P1 or P2 license](/en-us/entra/fundamentals/get-started-premium) is required to *view* the Microsoft Entra health scenario monitoring signals.
-- A tenant with both a non-trial [Microsoft Entra P1 or P2 license](/en-us/entra/fundamentals/get-started-premium)*and* at least 100 monthly active users is required to *view alerts* and *receive alert notifications*.
+- A tenant with both a non-trial [Microsoft Entra P1 or P2 license](/en-us/entra/fundamentals/get-started-premium) *and* at least 100 monthly active users is required to *view alerts* and *receive alert notifications*.
 - A tenant with a Microsoft Entra Internet Access license is required. For details, see the licensing section of [What is Global Secure Access?](/en-us/entra/global-secure-access/overview-what-is-global-secure-access).
 - The [Reports Reader](/en-us/entra/identity/role-based-access-control/permissions-reference#reports-reader) role is the least privileged role required to *view scenario monitoring signals, alerts, and alert configurations*.
 - The [Helpdesk Administrator](/en-us/entra/identity/role-based-access-control/permissions-reference#helpdesk-administrator) is the least privileged role required to *update alerts* and *update alert notification configurations*.

@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/entra/identity/authentication/concept-authentication-oath-tokens
-read_on: 2026-12-12
-checked_on: 2026-12-12
+read_on: 2026-12-14
+checked_on: 2026-12-14
 etag: "9bvxdtBT7mwM+Ixh/ZcgTb5iXmA="
 last_modified: Sat, 05 Dec 2026 09:52:50 GMT
 learn_updated_at: 2026-03-27T05:06:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/authentication/concept-authentication-oath-tokens
-sha256: 6166b812ec7f835c5e1b6ac6f7badf1aeff62e20e4663fcbb69494ee807cc51c
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: 595fce375b488e0add0797c885966d8a94e4c6e456d42196baab7ea06c00fd45
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # OATH tokens authentication method - Microsoft Entra ID
 
@@ -58,10 +58,10 @@ As part of the preview refresh, end users can also self-assign and activate toke
 
 | Task | Token state | Role requirement |
 | --- | --- | --- |
-| Assign a token from the inventory to a user in the tenant. | Assigned | Member (self)Authentication AdministratorPrivileged Authentication Administrator |
-| Read the token of the user, doesn't return the secret. | Activated / Assigned (depends if the token was already activated or not) | Member (self)Authentication Administrator (only has restricted Read, not standard Read)Privileged Authentication Administrator |
-| Update the token of the user, such as provide current 6-digit code for activation, or change token name. | Activated | Member (self)Authentication AdministratorPrivileged Authentication Administrator |
-| Remove the token from the user. The token goes back to the token inventory. | Available (back to the tenant inventory) | Member (self)Authentication AdministratorPrivileged Authentication Administrator |
+| Assign a token from the inventory to a user in the tenant. | Assigned | Member (self) Authentication Administrator Privileged Authentication Administrator |
+| Read the token of the user, doesn't return the secret. | Activated / Assigned (depends if the token was already activated or not) | Member (self) Authentication Administrator (only has restricted Read, not standard Read) Privileged Authentication Administrator |
+| Update the token of the user, such as provide current 6-digit code for activation, or change token name. | Activated | Member (self) Authentication Administrator Privileged Authentication Administrator |
+| Remove the token from the user. The token goes back to the token inventory. | Available (back to the tenant inventory) | Member (self) Authentication Administrator Privileged Authentication Administrator |
 
 In the legacy multifactor authentication (MFA) policy, hardware and software OATH tokens can only be enabled together. If you enable OATH tokens in the legacy MFA policy, end users see an option to add **Hardware OATH tokens** in their Security info page.
 

@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/entra/identity/authentication/concept-certificate-based-authentication-certificateuserids
-read_on: 2026-12-12
-checked_on: 2026-12-12
+read_on: 2026-12-14
+checked_on: 2026-12-14
 etag: "KDGpK9Pj9+NcoHDo5/oGcJ3N5Wo="
 last_modified: Sat, 05 Dec 2026 09:52:52 GMT
 learn_updated_at: 2026-11-19T23:37:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/authentication/concept-certificate-based-authentication-certificateuserids
-sha256: 33e4a7db11b9d9c43eaa930968b7b9069ab1026875819096c3e5b205349f5545
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: 565947e4e1a5323a0e67876da10e57be42a89bb3662c277335b3045419851b90
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Mapping to the certificateUserIds attribute in Microsoft Entra ID - Microsoft Entra ID
 
@@ -36,7 +36,7 @@ The values stored in certificateUserIds should be in the format described in the
 | Subject | `X509:<S>DC=com,DC=contoso,OU=UserAccounts,CN=mfatest` |
 | SKI | `X509:<SKI>aB1cD2eF3gH4iJ5kL6mN7oP8qR` |
 | SHA1PublicKey | `X509:<SHA1-PUKEY>cD2eF3gH4iJ5kL6mN7oP8qR9sT` |
-| IssuerAndSerialNumber | `X509:<I>DC=com,DC=contoso,CN=CONTOSO-DC-CA<SR>eF3gH4iJ5kL6mN7oP8qR9sT0uV` To get the correct value for serial number, run this command and store the value shown in certificateUserIds:**Syntax**:`Certutil –dump –v [~certificate path~] >> [~dumpFile path~]`**Example**: `certutil -dump -v firstusercert.cer >> firstCertDump.txt` |
+| IssuerAndSerialNumber | `X509:<I>DC=com,DC=contoso,CN=CONTOSO-DC-CA<SR>eF3gH4iJ5kL6mN7oP8qR9sT0uV` To get the correct value for serial number, run this command and store the value shown in certificateUserIds: **Syntax**: `Certutil –dump –v [~certificate path~] >> [~dumpFile path~]` **Example**: `certutil -dump -v firstusercert.cer >> firstCertDump.txt` |
 
 ## Roles to update certificateUserIds
 
@@ -74,7 +74,7 @@ More information on CertificateBasedAuthentication module [here](/en-us/powershe
 
 Get-EntraUserCBAAuthorizationInfo helps retrieve authorization information for a Microsoft Entra ID user, including certificate-based authentication identifiers.
 
-**Syntax:** Get-EntraUserCBAAuthorizationInfo `[-UserId] <String>``[-Raw]``[<CommonParameters>]`
+**Syntax:** Get-EntraUserCBAAuthorizationInfo `[-UserId] <String>` `[-Raw]` `[<CommonParameters>]`
 
 **Example 1: Get authorization information for a user by User Principal Name**
 
@@ -129,7 +129,7 @@ This example retrieves the authorization information and then filters to display
 
 Returns an object with the certificate values needed to configure CertificateUserIDs for Certificate-Based Authentication in Microsoft Entra ID.
 
-**Syntax:** Get-EntraUserCertificateUserIdsFromCertificate `[-Path] <string>``[[-Certificate] <System.Security.Cryptography.X509Certificates.X509Certificate2> [-CertificateMapping] <string>]``[<CommonParameters>]`
+**Syntax:** Get-EntraUserCertificateUserIdsFromCertificate `[-Path] <string>` `[[-Certificate] <System.Security.Cryptography.X509Certificates.X509Certificate2> [-CertificateMapping] <string>]` `[<CommonParameters>]`
 
 If the values from the certificate are too long, you can send the output to a file and copy from there.
 
@@ -164,7 +164,7 @@ This example shows how to get all possible certificate mappings as an object.
 Get-EntraUserCertificateUserIdsFromCertificate -Path 'C:\path\to\certificate.cer' -CertificateMapping 'Subject'
 ```
 
-**Response:**`X509:<S>DC=com,DC=contoso,OU=UserAccounts,CN=user`
+**Response:** `X509:<S>DC=com,DC=contoso,OU=UserAccounts,CN=user`
 
 This command returns the PrincipalName property.
 
@@ -179,7 +179,7 @@ $certificate = [System.Security.Cryptography.X509Certificates.X509Certificate2]:
 Get-EntraUserCertificateUserIdsFromCertificate -Certificate $certificate -CertificateMapping 'Subject'
 ```
 
-**Response:**`X509:<S>DC=com,DC=contoso,OU=UserAccounts,CN=user`
+**Response:** `X509:<S>DC=com,DC=contoso,OU=UserAccounts,CN=user`
 
 This command returns the PrincipalName property.
 
@@ -187,7 +187,7 @@ This command returns the PrincipalName property.
 
 Sets certificate-based authentication user IDs for a user in Microsoft Entra ID using a certificate file or object.
 
-**Syntax** Set-EntraUserCBACertificateUserId `-UserId <string>``[-CertPath <string>]``[-Cert <System.Security.Cryptography.X509Certificates.X509Certificate2>]``-CertificateMapping <string[]>``[<CommonParameters>]`
+**Syntax** Set-EntraUserCBACertificateUserId `-UserId <string>` `[-CertPath <string>]` `[-Cert <System.Security.Cryptography.X509Certificates.X509Certificate2>]` `-CertificateMapping <string[]>` `[<CommonParameters>]`
 
 **Example 1: Update user's certificate authorization information using certificate path**
 

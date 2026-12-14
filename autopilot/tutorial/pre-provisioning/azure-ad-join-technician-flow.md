@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/autopilot/tutorial/pre-provisioning/azure-ad-join-technician-flow
-read_on: 2026-12-12
-checked_on: 2026-12-12
+read_on: 2026-12-14
+checked_on: 2026-12-14
 etag: "y6pzYsrVDRuoGrsodYu4fDGTUtY="
 last_modified: Fri, 04 Dec 2026 18:51:09 GMT
 learn_updated_at: 2026-11-30T18:35:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/autopilot/tutorial/pre-provisioning/azure-ad-join-technician-flow
-sha256: 065919e9bc4d74203d859fe3d381912b03785ea4d64c10c11b580fef31e6f108
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: a4e69977e5f0a88b8dc4a54ee8f923a65b5d81e10fb87fff3a65c92b08d992b8
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Windows Autopilot for Pre-provisioned Deployment Microsoft Entra Join - Step 8 of 9 - Technician Flow
 
@@ -103,7 +103,7 @@ To start the technician flow, select a device that's part of the device group yo
 
     These assignments ensure proper testing of the Windows Autopilot deployment during both the device ESP phase and user ESP phase of the ESP. This configuration might also prevent possible issues when there are either no policies or no applications assigned to the devices or the users.
 
-- Depending on how you configure the Windows Autopilot profile at the **Create and assign Windows Autopilot profile**step, you might see more screens during the Windows Autopilot deployment before the Microsoft Entra sign-in page, such as:
+- Depending on how you configure the Windows Autopilot profile at the **Create and assign Windows Autopilot profile** step, you might see more screens during the Windows Autopilot deployment before the Microsoft Entra sign-in page, such as:
     - **Language**/**Country**/**Region**
     - **Keyboard**
     - **License Terms**

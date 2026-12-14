@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/azure/sentinel/sap/deploy-data-connector-agentless
-read_on: 2026-12-12
-checked_on: 2026-12-12
-etag: "A+x4MdLfG0flmxOtetr2LcrrvG8="
-last_modified: Sat, 05 Dec 2026 09:20:31 GMT
+read_on: 2026-12-14
+checked_on: 2026-12-14
+etag: "SkmlRjar1fEp4l/QKAQzw/jZGAo="
+last_modified: Mon, 14 Dec 2026 12:16:48 GMT
 learn_updated_at: 2026-12-05T08:32:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/azure/sentinel/sap/deploy-data-connector-agentless
-sha256: 63a95e996a89cb9a641745f81e844ee8e6feac4b8f573353d8facde398acea08
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: f96e416b4b46383db28837d105738a1a47e189f3eacd21cc4d606f56776dfcd5
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Connect Your SAP System to Microsoft Sentinel
 
@@ -29,7 +29,7 @@ Before you connect your SAP system to Microsoft Sentinel:
     Important
 
     You need the **Entra ID Application Developer** role or higher to successfully deploy the relevant Azure resources. If you don't have this permission, work with a colleague that has the permission to complete the process. For the full procedure, see the Connect your agentless data connector section.
-- Make sure that you have the Microsoft Sentinel solution for **SAP applications**[deployed in your Microsoft Sentinel workspace](deploy-sap-security-content). For more information, see [Deploy the Microsoft Sentinel solution for SAP applications](deploy-sap-security-content)
+- Make sure that you have the Microsoft Sentinel solution for **SAP applications** [deployed in your Microsoft Sentinel workspace](deploy-sap-security-content). For more information, see [Deploy the Microsoft Sentinel solution for SAP applications](deploy-sap-security-content)
 - Make sure that your SAP system is fully prepared. For more information, see [Prepare your SAP system for the Microsoft Sentinel solution](preparing-sap).
 
 ## Watch the connector onboarding video
@@ -51,7 +51,7 @@ Use the onboarding video to support the deployment and configuration of the Micr
 3. Do one of the following:
 
     - If you have the **Entra ID Application Developer** role or higher, continue to the next step.
-    - If you don't have the **Entra ID Application Developer**role or higher:
+    - If you don't have the **Entra ID Application Developer** role or higher:
         - Share the DCR ID with your Entra ID administrator or colleague with the required permissions.
         - Ensure that the **Monitoring Metrics Publisher** role is assigned on the DCR, with the service principal assignment, using the client ID from the Entra ID app registration.
         - Retrieve the client ID and client secret from the Entra ID app registration to use for authorization on the DCR. The SAP admin uses the client ID and client secret information to post to the DCR.
@@ -141,9 +141,9 @@ The following parameters control overall data collection behavior for the agentl
 | Parameter | Description | Allowed values | Default value |
 | --- | --- | --- | --- |
 | **changedocs-object-classes** | List of object classes that are ingested from Change Docs logs. | Comma separated list of object classes | `BANK, CLEARING, IBAN, IDENTITY, KERBEROS, OA2_CLIENT, PCA_BLOCK, PCA_MASTER, PFCG, SECM, SU_USOBT_C, SECURITY_POLICY, STATUS, SU22_USOBT, SU22_USOBX, SUSR_PROF, SU_USOBX_C, USER_CUA` |
-| **collect-audit-logs** | Determines whether Audit Log data is ingested or not to the table `ABAPAuditLog`. | **true**: Ingested**false**: Not ingested | **true** |
-| **collect-changedocs-logs** | Determines whether Change Docs logs are ingested or not into the table `ABAPChangeDocsLog`. | **true**: Ingested**false**: Not ingested | **true** |
-| **force-audit-log-to-read-from-all-clients** | Determines whether the Audit Log is read from all clients. | **true**: Read from all clients**false**: Not read from all clients | **false** |
+| **collect-audit-logs** | Determines whether Audit Log data is ingested or not to the table `ABAPAuditLog`. | **true**: Ingested **false**: Not ingested | **true** |
+| **collect-changedocs-logs** | Determines whether Change Docs logs are ingested or not into the table `ABAPChangeDocsLog`. | **true**: Ingested **false**: Not ingested | **true** |
+| **force-audit-log-to-read-from-all-clients** | Determines whether the Audit Log is read from all clients. | **true**: Read from all clients **false**: Not read from all clients | **false** |
 | **ingestion-cycle-days** | Number of days over which full user master data ingestion, including all roles and users, is spread. Long-running SAP ERP systems can have large volumes of this data, so the default seven-day cycle helps maintain stability by distributing the collection load. Shortening the cycle increases collection load. This parameter doesn't affect ingestion of changes to user master data. See [Incomplete SAP user master data](sap-deploy-troubleshoot#incomplete-sap-user-master-data). | Integer, between **1**-**14** | **7** |
 | **collect-user-master-data-users** | Determines whether User Details data is ingested or not to the tables `ABAPUserDetails`. | **true**: Ingested, **false**: Not ingested | **true** |
 | **collect-user-master-data-roles** | Determines whether Role Authorization data is ingested or not to the tables `ABAPAuthorizationDetails`. | **true**: Ingested, **false**: Not ingested | **true** |
@@ -158,7 +158,7 @@ The following parameters control Audit Log collection behavior.
 | --- | --- | --- | --- |
 | **force-audit-log-to-read-from-all-clients** | Determines whether the Audit Log is read from all clients. | **true**: Read from all clients, **false**: Not read from all clients | **false** |
 | **force-sal-filesystem** | Enables Security Audit Log filesystem-only optimization. When set to **true**, the connector uses both `ID_FILESYSTEM_SEL_ONLY` and `ID_FILE_SEL_SIMPLE` for retrieval. | **true**: Enabled, **false**: Disabled | **false** |
-| **force-utc** | Overrides the time zone offset retrieved from SAP for audit log collection. Set this parameter to **true** to use a zero offset (UTC) when troubleshooting missing audit logs. It doesn't change SAP time zone settings or disable the `offset-in-seconds` shift. See [Missing SAP logs due to SAP time zone settings](sap-deploy-troubleshoot#missing-sap-logs-due-to-sap-time-zone-settings). | **true**: Use a zero time zone offset (UTC).**false**: Use the time zone offset retrieved from SAP. | **false** |
+| **force-utc** | Overrides the time zone offset retrieved from SAP for audit log collection. Set this parameter to **true** to use a zero offset (UTC) when troubleshooting missing audit logs. It doesn't change SAP time zone settings or disable the `offset-in-seconds` shift. See [Missing SAP logs due to SAP time zone settings](sap-deploy-troubleshoot#missing-sap-logs-due-to-sap-time-zone-settings). | **true**: Use a zero time zone offset (UTC). **false**: Use the time zone offset retrieved from SAP. | **false** |
 | **max-rows** | Acts as a safeguard that limits the number of Audit Log records processed in a single data collection window. This parameter no longer applies to Change Docs collection. | Integer, between **1**-**1000000** | **150000** |
 
 #### Change Docs parameters

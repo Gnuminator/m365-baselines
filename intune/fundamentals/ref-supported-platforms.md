@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/intune/fundamentals/ref-supported-platforms
-read_on: 2026-12-12
-checked_on: 2026-12-12
+read_on: 2026-12-14
+checked_on: 2026-12-14
 etag: "YY8mK6M1ev5tcSsK1XZxiPtUpJc="
 last_modified: Fri, 04 Dec 2026 05:08:13 GMT
 learn_updated_at: 2026-07-01T22:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/fundamentals/ref-supported-platforms
-sha256: 3526040ce616b280a0fce7e71baac9f68367dbcefe39b7409e8c3bd04603d49e
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: b37e5d16da4dfe4f9f7d2feb4eeeefd90f7ab410cddfd862e78631b6e4eb8ea0
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Operating systems and browsers supported by Microsoft Intune - Microsoft Intune
 
@@ -167,36 +167,36 @@ The Samsung device models in the following table don't support Knox solutions an
 | Device Name | Device Model Numbers |
 | --- | --- |
 | Galaxy Avant | SM-G386T |
-| Galaxy Core 2/Core 2 Duos | SM-G355HSM-G355M |
+| Galaxy Core 2/Core 2 Duos | SM-G355H SM-G355M |
 | Galaxy Core Lite | SM-G3588V |
 | Galaxy Core Prime | SM-G360H |
-| Galaxy Core LTE | SM-G386FSM-G386W |
-| Galaxy Grand | GT-I9082LGT-I9082GT-I9080L |
+| Galaxy Core LTE | SM-G386F SM-G386W |
+| Galaxy Grand | GT-I9082L GT-I9082 GT-I9080L |
 | Galaxy Grand 3 | SM-G7200 |
 | Galaxy Grand Neo | GT-I9060I |
 | Galaxy Grand Prime Value Edition | SM-G531H |
 | Galaxy J Max | SM-T285YD |
-| Galaxy J1 | SM-J100HSM-J100MSM-J100ML |
-| Galaxy J1 Ace | SM-J110FSM-J110H |
+| Galaxy J1 | SM-J100H SM-J100M SM-J100ML |
+| Galaxy J1 Ace | SM-J110F SM-J110H |
 | Galaxy J1 Mini | SM-J105M |
-| Galaxy J2/J2 Pro | SM-J200HSM-J210F |
-| Galaxy J3 | SM-J320FSM-J320FNSM-J320HSM-J320M |
+| Galaxy J2/J2 Pro | SM-J200H SM-J210F |
+| Galaxy J3 | SM-J320F SM-J320FN SM-J320H SM-J320M |
 | Galaxy K Zoom | SM-C115 |
 | Galaxy Light | SGH-T399N |
-| Galaxy Note 3 | SM-N9002SM-N9009 |
-| Galaxy Note 7/Note 7 Duos | SM-N930SSM-N9300SM-N930FSM-N930TSM-N9300SM-N930FSM-N930SSM-N930T |
+| Galaxy Note 3 | SM-N9002 SM-N9009 |
+| Galaxy Note 7/Note 7 Duos | SM-N930S SM-N9300 SM-N930F SM-N930T SM-N9300 SM-N930F SM-N930S SM-N930T |
 | Galaxy Note 10.1 3G | SM-P602 |
 | Galaxy S2 Plus | GT-I9105P |
-| Galaxy S3 Mini | SM-G730ASM-G730V |
-| Galaxy S3 Neo | GT-I9300GT-I9300I |
+| Galaxy S3 Mini | SM-G730A SM-G730V |
+| Galaxy S3 Neo | GT-I9300 GT-I9300I |
 | Galaxy S4 | SM-S975L |
 | Galaxy S4 Neo | SM-G318ML |
 | Galaxy S5 | SM-G9006W |
 | Galaxy S6 Edge | 404SC |
-| Galaxy Tab A 7.0" | SM-T280SM-T285 |
-| Galaxy Tab 3 7"/Tab 3 Lite 7" | SM-T116SM-T210SM-T211 |
+| Galaxy Tab A 7.0" | SM-T280 SM-T285 |
+| Galaxy Tab 3 7"/Tab 3 Lite 7" | SM-T116 SM-T210 SM-T211 |
 | Galaxy Tab 3 8.0" | SM-T311 |
-| Galaxy Tab 3 10.1" | GT-P5200GT-P5210GT-P5220 |
+| Galaxy Tab 3 10.1" | GT-P5200 GT-P5210 GT-P5220 |
 | Galaxy Trend 2 Lite | SM-G318H |
 | Galaxy V Plus | SM-G318HZ |
 | Galaxy Young 2 Duos | SM-G130BU |

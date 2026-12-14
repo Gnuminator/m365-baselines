@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/entra/identity/enterprise-apps/tenant-restrictions
-read_on: 2026-12-12
-checked_on: 2026-12-12
+read_on: 2026-12-14
+checked_on: 2026-12-14
 etag: "ZP7ZQmjwQdnHs3jvwSi4HS+dCLM="
 last_modified: Mon, 07 Dec 2026 08:45:02 GMT
 learn_updated_at: 2026-12-07T08:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/enterprise-apps/tenant-restrictions
-sha256: 13310034e74e00db148adb03aba1ecd2ebd3d24e07602494474b86b34c03b1fa
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: 3aca6c5412960525a286f683e235093b9d2edd006d12f41669fe328a77b9e306
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Use tenant restrictions to manage access to SaaS apps - Microsoft Entra ID
 
@@ -210,7 +210,7 @@ At this time, authentication to consumer applications doesn't appear in the admi
 The `restrict-msa` policy blocks the use of consumer applications, but allows through several other types of traffic and authentication:
 
 1. User-less traffic for devices. This option includes traffic for Autopilot, Windows Update, and organizational telemetry.
-2. B2B authentication of consumer accounts. Users with Microsoft accounts that are [invited to collaborate with a tenant](../../external-id/redemption-experience#invitation-redemption-flow)authenticate to login.live.com in order to access a resource tenant.
+2. B2B authentication of consumer accounts. Users with Microsoft accounts that are [invited to collaborate with a tenant](../../external-id/redemption-experience#invitation-redemption-flow) authenticate to login.live.com in order to access a resource tenant.
     1. This access is controlled using the `Restrict-Access-To-Tenants` header to allow or deny access to that resource tenant.
 3. "Passthrough" authentication, used by many Azure apps and Office.com, where apps use Microsoft Entra ID to sign in consumer users in a consumer context.
     1. This access is also controlled using the `Restrict-Access-To-Tenants` header to allow or deny access to the special "passthrough" tenant (`f8cdef31-a31e-4b4a-93e4-5f571e91255a`). If this tenant doesn't appear in your `Restrict-Access-To-Tenants` list of allowed domains, Microsoft Entra ID blocks consumer accounts from signing into these apps.

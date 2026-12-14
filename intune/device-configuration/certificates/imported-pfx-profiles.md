@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/intune/device-configuration/certificates/imported-pfx-profiles
-read_on: 2026-12-12
-checked_on: 2026-12-12
+read_on: 2026-12-14
+checked_on: 2026-12-14
 etag: "opAm8+Q3MEkcuI0ZKLLB2lyEBG8="
 last_modified: Fri, 04 Dec 2026 08:28:57 GMT
 learn_updated_at: 2026-10-22T07:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/device-configuration/certificates/imported-pfx-profiles
-sha256: e83b2a7c32319b34a9c02f2990fbe44bc4c5a058f932487c522f7965d2ac1abd
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: ed4a3cc5632ad01623722e8e6e637f88b8fc7fc1e279bee4e0669b084efc9ea1
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Use imported PFX certificates in Microsoft Intune - Microsoft Intune
 
@@ -212,7 +212,7 @@ After you create a PKCS imported certificate profile, the **Intended Purpose** a
 
     In **Apps**, configure **Certificate access** to manage how certificate access is granted to applications. Choose from:
 
-    - **Require user approval for apps***(default)* – Users must approve use of a certificate by all applications.
+    - **Require user approval for apps** *(default)* – Users must approve use of a certificate by all applications.
     - **Grant silently for specific apps (require user approval for other apps)** – With this option, select **Add apps**, and then select one or more apps that will silently use the certificate without user interaction.
 9. Select **Next**.
 10. In **Assignments**, select the user or groups that will receive your profile. For more information on assigning profiles, see [Assign user and device profiles](../assign-device-profile).

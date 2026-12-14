@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/entra/identity/authentication/concept-mfa-data-residency
-read_on: 2026-12-12
-checked_on: 2026-12-12
+read_on: 2026-12-14
+checked_on: 2026-12-14
 etag: "7I3EVrh8alTCWyrKcJyXcGRHNU8="
 last_modified: Sat, 05 Dec 2026 09:52:48 GMT
 learn_updated_at: 2026-02-13T06:06:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/authentication/concept-mfa-data-residency
-sha256: ea15cc6dea4b740e4812aeb1a63f3c1ef018e06be31e832afc3eec5cbf7973de
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: 2e03f8c79071bf9636e985a3a412899197365df965a7ea7028554d01d50f0c36
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Microsoft Entra multifactor authentication data residency - Microsoft Entra ID
 
@@ -43,17 +43,17 @@ For Azure public clouds, excluding Azure AD B2C authentication, the NPS Extensio
 | --- | --- |
 | OATH token | Multifactor authentication logs |
 | One-way SMS | Multifactor authentication logs |
-| Voice call | Multifactor authentication logsMultifactor authentication activity report data store |
-| Microsoft Authenticator notification | Multifactor authentication logsMultifactor authentication activity report data storeChange requests when the Microsoft Authenticator device token changes |
+| Voice call | Multifactor authentication logs Multifactor authentication activity report data store |
+| Microsoft Authenticator notification | Multifactor authentication logs Multifactor authentication activity report data store Change requests when the Microsoft Authenticator device token changes |
 
 For Microsoft Azure Government, Microsoft Azure operated by 21Vianet, Azure AD B2C authentication, the NPS extension, and the Windows Server 2016 or 2019 AD FS adapter, the following personal data is stored:
 
 | Event type | Data store type |
 | --- | --- |
-| OATH token | Multifactor authentication logsMultifactor authentication activity report data store |
-| One-way SMS | Multifactor authentication logsMultifactor authentication activity report data store |
-| Voice call | Multifactor authentication logsMultifactor authentication activity report data store |
-| Microsoft Authenticator notification | Multifactor authentication logsMultifactor authentication activity report data storeChange requests when the Microsoft Authenticator device token changes |
+| OATH token | Multifactor authentication logs Multifactor authentication activity report data store |
+| One-way SMS | Multifactor authentication logs Multifactor authentication activity report data store |
+| Voice call | Multifactor authentication logs Multifactor authentication activity report data store |
+| Microsoft Authenticator notification | Multifactor authentication logs Multifactor authentication activity report data store Change requests when the Microsoft Authenticator device token changes |
 
 ## Organizational data stored by Microsoft Entra multifactor authentication
 

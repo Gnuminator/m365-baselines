@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/entra/identity/authentication/how-to-synced-passkeys
-read_on: 2026-12-12
-checked_on: 2026-12-12
+read_on: 2026-12-14
+checked_on: 2026-12-14
 etag: "ojslnSLjKPe94YBGi1pr8JVLE4U="
 last_modified: Sat, 05 Dec 2026 09:53:02 GMT
 learn_updated_at: 2026-07-06T17:36:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/authentication/how-to-synced-passkeys
-sha256: 37c4065f389d1c2bf46a62e45b7d8c244afcc03f47f60fb63f05e63b04f0d855
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: e08062be2fd9da76fef81324747b8aab2c6a3f78d9eec2eeede58ebc886fc468
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Enable synced passkeys in Microsoft Entra ID - Microsoft Entra ID
 
@@ -42,9 +42,9 @@ For a comparison of passkey types, see [Passkeys (FIDO2) authentication method i
 
     | Passkey provider | Windows | macOS | iOS | Android |
     | --- | --- | --- | --- | --- |
-    | Apple Passwords (also called iCloud Keychain) | N/A | Natively built in.macOS 13+ | Natively built in.iOS 16+ | N/A |
-    | Google Password Manager | Built into Chrome | Built into Chrome | Built into Chrome.iOS 17+ | Natively built in (excluding Samsung devices).Android 9+ |
-    | Other passkey providers (such as 1Password, Bitwarden) | Check for a browser extension | Check for a browser extension | Check for an app.iOS 17+ | Check for an app.Android 14+ |
+    | Apple Passwords (also called iCloud Keychain) | N/A | Natively built in. macOS 13+ | Natively built in. iOS 16+ | N/A |
+    | Google Password Manager | Built into Chrome | Built into Chrome | Built into Chrome. iOS 17+ | Natively built in (excluding Samsung devices). Android 9+ |
+    | Other passkey providers (such as 1Password, Bitwarden) | Check for a browser extension | Check for a browser extension | Check for an app. iOS 17+ | Check for an app. Android 14+ |
 
 ## Configure a profile for synced passkeys
 

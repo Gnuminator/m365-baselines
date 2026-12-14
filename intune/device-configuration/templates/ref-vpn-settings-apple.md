@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/intune/device-configuration/templates/ref-vpn-settings-apple
-read_on: 2026-12-12
-checked_on: 2026-12-12
+read_on: 2026-12-14
+checked_on: 2026-12-14
 etag: "cC2zf2r7AWR5NKSNUXoOAWkuqSQ="
 last_modified: Fri, 04 Dec 2026 03:24:58 GMT
 learn_updated_at: 2026-11-15T23:38:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/device-configuration/templates/ref-vpn-settings-apple
-sha256: 566219347988d794077de2c79f181f7596904a527a093a964cc1563199cc7fa2
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: f04d949b865e621afa19994294ec73b9ad82de37c53a1a225e41953c94a0ac9d
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Configure VPN settings for Apple devices in Microsoft Intune - Microsoft Intune
 
@@ -411,7 +411,7 @@ For example, you can create a condition where the VPN connection is only used wh
 
                     | - | - |
                     | --- | --- |
-                    | **When users try to access these domains** setting is *empty* | The device uses the DNS servers configured on the network connection service (Wi-Fi/ethernet) to resolve the domain. The idea is that these DNS servers are public servers. The domains in the **When users try to access these domains** list are internal resources. Internal resources aren't on public DNS servers and can't be resolved. So, the device connects to the VPN. Now, the domain is resolved using the VPN connection's DNS servers and the internal resource is available.If the device is on the internal network, then the domain resolves, and a VPN connection isn't created because the internal domain is already available. You don't want to waste VPN resources on devices already on the internal network. |
+                    | **When users try to access these domains** setting is *empty* | The device uses the DNS servers configured on the network connection service (Wi-Fi/ethernet) to resolve the domain. The idea is that these DNS servers are public servers. The domains in the **When users try to access these domains** list are internal resources. Internal resources aren't on public DNS servers and can't be resolved. So, the device connects to the VPN. Now, the domain is resolved using the VPN connection's DNS servers and the internal resource is available. If the device is on the internal network, then the domain resolves, and a VPN connection isn't created because the internal domain is already available. You don't want to waste VPN resources on devices already on the internal network. |
                     | **When users try to access these domains** setting is *populated* | The DNS servers in the list are used to resolve the domains in the list.  The idea is the opposite of the first row (**When users try to access these domains** setting is empty). For instance, the **When users try to access these domains** list has internal DNS servers. A device on an external network can't route to the internal DNS servers. The name resolution times out, and the device connects to the VPN on-demand. Now the internal resources are available.  Remember this information only applies to domains in the **When users try to access these domains** list. All other domains are resolved with public DNS servers. When the device is connected to the internal network, the DNS servers in the list are accessible, and there's no need to connect to the VPN. |
 
                 - **Use the following DNS servers to resolve these domains (optional)**: Enter one or more DNS server IP addresses, like `10.0.0.22`. The DNS servers you enter are used to resolve the domains in the **When users try to access these domains** setting.

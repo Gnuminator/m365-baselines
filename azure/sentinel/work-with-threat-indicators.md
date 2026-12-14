@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/azure/sentinel/work-with-threat-indicators
-read_on: 2026-12-12
-checked_on: 2026-12-12
+read_on: 2026-12-14
+checked_on: 2026-12-14
 etag: "GFhsxhOoyYZpvHXOo8fvy1x60Mg="
 last_modified: Sat, 05 Dec 2026 08:59:05 GMT
 learn_updated_at: 2026-12-05T08:32:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/azure/sentinel/work-with-threat-indicators
-sha256: 1025aab0a3df7a31dd598b698753fed047337c6fb369d64ab5264175a9a0dc89
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: 5ce5aacf2f3b8acbce79c6fbd2acbe063f1b3a6aef853c723a11f3772cb7b860
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Work with threat intelligence - Microsoft Sentinel
 
@@ -78,8 +78,8 @@ Reduce noise from your TI feeds, extend the validity of high value indicators, a
     ![Screenshot showing threat intelligence management menu hovering on ingestion rules.](media/work-with-threat-indicators/select-ingestion-rules.png)
 2. Enter a descriptive name for your rule. The ingestion rules page has ample rule for the name, but it's the only text description available to differentiate your rules without editing them.
 3. Select the **Object type**. The example of extending indicator validity is based on the `Valid from` property, which is only available for `Indicator` object types.
-4. **Add condition** for `Source``Equals` and select your high value `Source`.
-5. **Add condition** for `Confidence``Greater than or equal` and enter a `Confidence` score.
+4. **Add condition** for `Source` `Equals` and select your high value `Source`.
+5. **Add condition** for `Confidence` `Greater than or equal` and enter a `Confidence` score.
 6. Select the **Action**. Since the rule should modify matching indicators, select `Edit`.
 7. Select the **Add action** for `Valid until`, `Extend by`, and select a time span in days.
 8. Consider adding a tag to indicate the high value placed on these indicators, like `Extended`. The object's `Modified` date field isn't updated by ingestion rules.
@@ -101,7 +101,7 @@ Connect threat intelligence objects with the relationship builder. There's a max
 
     | Relationship type | Description |
     | --- | --- |
-    | **Duplicate of** **Derived from** **Related to** | Common relationships defined for any STIX domain object (SDO)For more information, see [STIX 2.1 reference on common relationships](https://docs.oasis-open.org/cti/stix/v2.1/os/stix-v2.1-os.html#_f3dx2rhc3vl) |
+    | **Duplicate of** **Derived from** **Related to** | Common relationships defined for any STIX domain object (SDO) For more information, see [STIX 2.1 reference on common relationships](https://docs.oasis-open.org/cti/stix/v2.1/os/stix-v2.1-os.html#_f3dx2rhc3vl) |
     | **Targets** | `Attack pattern` or `Threat actor` Targets `Identity` |
     | **Uses** | `Threat actor` Uses `Attack pattern` |
     | **Attributed to** | `Threat actor` Attributed to `Identity` |

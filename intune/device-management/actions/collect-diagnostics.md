@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/intune/device-management/actions/collect-diagnostics
-read_on: 2026-12-12
-checked_on: 2026-12-12
+read_on: 2026-12-14
+checked_on: 2026-12-14
 etag: "r/0WTQ6G5rN8KNAJLw4KXK1WIaw="
 last_modified: Fri, 04 Dec 2026 03:22:18 GMT
 learn_updated_at: 2026-09-28T17:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/device-management/actions/collect-diagnostics
-sha256: 07750253cbb62199fab20fc73caa694b3a6550c206a3c8a2014ef631b49b3d70
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: cd0049a7ef3d0c0fa2a08de39b2f6863608cec6dc29b13efcc0e5166cf5143bb
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Device Action: Collect Diagnostics - Microsoft Intune
 
@@ -36,7 +36,7 @@ The *collect diagnostics* action lets you collect and download managed device di
 >
 > - [Help Desk Operator](/en-us/intune/fundamentals/role-based-access-control/ref-built-in-roles#help-desk-operator)
 > - [School Administrator](/en-us/intune/fundamentals/role-based-access-control/ref-built-in-roles#school-administrator)
-> - [Custom role](/en-us/intune/fundamentals/role-based-access-control/create-custom-role)that includes:
+> - [Custom role](/en-us/intune/fundamentals/role-based-access-control/create-custom-role) that includes:
 >     - The permission **Remote tasks/Collect diagnostics**
 >     - Permissions that provide visibility into and access to managed devices in Intune (for example, Organization/Read, Managed devices/Read)
 >

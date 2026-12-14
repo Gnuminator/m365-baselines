@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/autopilot/add-devices
-read_on: 2026-12-12
-checked_on: 2026-12-12
+read_on: 2026-12-14
+checked_on: 2026-12-14
 etag: "CcVHRHZ/E7mF1c85Gi/LsG9vL30="
 last_modified: Fri, 04 Dec 2026 04:34:11 GMT
 learn_updated_at: 2026-11-12T23:35:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/autopilot/add-devices
-sha256: 9e175a0bc5ac6bfa935eea119c1cfb2eddae249e59b9a470adac4b7f46b22c2c
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: 929f1c5abd0deac9879c531e8a506f744aad47152dce46c677bce9761d147686
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Manually Register Devices with Windows Autopilot
 
@@ -220,7 +220,7 @@ The hardware hashes CSV file should include the following device information:
 | Item | Required | Optional |
 | --- | --- | --- |
 | **Serial number** | ✅ | ❌ |
-| **Windows product ID** | Partners uploadinginto Intune. | Admins uploadingdirectly into Intune. |
+| **Windows product ID** | Partners uploading into Intune. | Admins uploading directly into Intune. |
 | **Hardware hash** | ✅ | ❌ |
 | **Group tag** | ❌ | ✅ |
 | **Assigned user** | ❌ | ✅ |

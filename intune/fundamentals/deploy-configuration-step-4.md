@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/intune/fundamentals/deploy-configuration-step-4
-read_on: 2026-12-12
-checked_on: 2026-12-12
+read_on: 2026-12-14
+checked_on: 2026-12-14
 etag: "MbHr6okRin7miiXNWDH69IYjuV4="
 last_modified: Fri, 04 Dec 2026 14:49:02 GMT
 learn_updated_at: 2026-07-01T22:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/fundamentals/deploy-configuration-step-4
-sha256: 2ce64c8cc770804758ce5c78839e5d45c9efd577948da54d4501f3bd1269d255
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: 5b141ff6d175e144effd2132d9707635a5fdbbaaf4f73a55a10aa818ca4a8129
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Configure security, email, VPN, and Wi-Fi device configuration profiles - Microsoft Intune
 
@@ -76,10 +76,10 @@ Your policy options:
 
 | Platform | Policy type |
 | --- | --- |
-| Android Enterprise | - [Mobile threat defense partner](../device-security/mobile-threat-defense/overview)- [Microsoft Defender for Endpoint](/en-us/defender-endpoint/mtd) |
-| iOS/iPadOS | - [Mobile threat defense partner](../device-security/mobile-threat-defense/overview)- [Microsoft Defender for Endpoint](/en-us/defender-endpoint/mtd) |
+| Android Enterprise | - [Mobile threat defense partner](../device-security/mobile-threat-defense/overview) - [Microsoft Defender for Endpoint](/en-us/defender-endpoint/mtd) |
+| iOS/iPadOS | - [Mobile threat defense partner](../device-security/mobile-threat-defense/overview) - [Microsoft Defender for Endpoint](/en-us/defender-endpoint/mtd) |
 | macOS | - [Intune Endpoint Security antivirus profile](../device-configuration/endpoint-security/antivirus) (Microsoft Defender for Endpoint) |
-| Windows client | - [Intune security baselines](../device-security/security-baselines/overview) (recommended)- [Intune Endpoint Security antivirus profile](../device-configuration/endpoint-security/antivirus) (Microsoft Defender for Endpoint) |
+| Windows client | - [Intune security baselines](../device-security/security-baselines/overview) (recommended) - [Intune Endpoint Security antivirus profile](../device-configuration/endpoint-security/antivirus) (Microsoft Defender for Endpoint) |
 
 ### Detection and response
 
@@ -91,10 +91,10 @@ Your policy options:
 
 | Platform | Policy type |
 | --- | --- |
-| Android Enterprise | - [Mobile threat defense partner](../device-security/mobile-threat-defense/overview)- [Microsoft Defender for Endpoint](/en-us/defender-endpoint/mtd) |
-| iOS/iPadOS | - [Mobile threat defense partner](../device-security/mobile-threat-defense/overview)- [Microsoft Defender for Endpoint](/en-us/defender-endpoint/mtd) |
+| Android Enterprise | - [Mobile threat defense partner](../device-security/mobile-threat-defense/overview) - [Microsoft Defender for Endpoint](/en-us/defender-endpoint/mtd) |
+| iOS/iPadOS | - [Mobile threat defense partner](../device-security/mobile-threat-defense/overview) - [Microsoft Defender for Endpoint](/en-us/defender-endpoint/mtd) |
 | macOS | [Intune endpoint detection and response profile](../device-configuration/endpoint-security/deploy-edr) (Microsoft Defender for Endpoint) |
-| Windows client | - [Intune security baselines](../device-security/security-baselines/overview) (recommended)- [Intune endpoint detection and response profile](../device-configuration/endpoint-security/deploy-edr) (Microsoft Defender for Endpoint) |
+| Windows client | - [Intune security baselines](../device-security/security-baselines/overview) (recommended) - [Intune endpoint detection and response profile](../device-configuration/endpoint-security/deploy-edr) (Microsoft Defender for Endpoint) |
 
 ### Firewall
 
@@ -109,7 +109,7 @@ Your policy options:
 | Android Enterprise | [Mobile threat defense partner](../device-security/mobile-threat-defense/overview) |
 | iOS/iPadOS | [Mobile threat defense partner](../device-security/mobile-threat-defense/overview) |
 | macOS | [Intune Endpoint Security firewall profile](../device-configuration/endpoint-security/firewall) (Microsoft Defender for Endpoint) |
-| Windows client | - [Intune security baselines](../device-security/security-baselines/overview) (recommended)- [Intune Endpoint Security firewall profile](../device-configuration/endpoint-security/firewall) (Microsoft Defender for Endpoint) |
+| Windows client | - [Intune security baselines](../device-security/security-baselines/overview) (recommended) - [Intune Endpoint Security firewall profile](../device-configuration/endpoint-security/firewall) (Microsoft Defender for Endpoint) |
 
 ### Password policy
 
@@ -123,11 +123,11 @@ Your policy options:
 
 | Platform | Policy type |
 | --- | --- |
-| Android Enterprise | [Intune settings catalog](../device-configuration/settings-catalog/ref-android-settings) for Corporate owned, Fully Managed, and Dedicated devices to manage the: - **Device password**- **Work profile password**[Intune device restrictions template](../device-configuration/templates/ref-device-restrictions-android-enterprise) for Corporate owned and Personally owned devices to manage the: - **Device password**- **Work profile password**- **Password** |
-| Android Open-Source Project (AOSP) | - [Intune settings catalog](../device-configuration/settings-catalog/ref-android-settings) &gt; **Device password**- [Intune device restrictions template](../device-configuration/templates/ref-device-restrictions-android-enterprise) &gt; **Device password** |
-| iOS/iPadOS | - [Intune settings catalog](../device-configuration/settings-catalog/ref-apple-settings) &gt; Declarative Device Management (DDM) &gt; **Passcode** (recommended)  - [Intune settings catalog](../device-configuration/settings-catalog/ref-apple-settings) &gt; Security &gt; **Passcode**- [Intune device restrictions template](../device-configuration/templates/ref-device-restrictions-apple) &gt; **Password** |
-| macOS | - [Intune settings catalog](../device-configuration/settings-catalog/ref-apple-settings) &gt; Declarative Device Management (DDM) &gt; **Passcode** (recommended)  - [Intune settings catalog](../device-configuration/settings-catalog/ref-apple-settings) &gt; Security &gt; **Passcode**- [Intune device restrictions template](../device-configuration/templates/ref-device-restrictions-apple) &gt; **Password** |
-| Windows client | - [Intune security baselines](../device-security/security-baselines/overview) (recommended) - [Intune device restrictions template](../device-configuration/templates/ref-device-restrictions-windows) &gt; **Password**- [Manage Windows Hello for Business when devices enroll](../device-security/identity-protection/configure-tenant-wide-policy)- [Manage Windows Hello for Business after devices enroll](../device-security/identity-protection/deploy-group-policy) |
+| Android Enterprise | [Intune settings catalog](../device-configuration/settings-catalog/ref-android-settings) for Corporate owned, Fully Managed, and Dedicated devices to manage the: - **Device password** - **Work profile password** [Intune device restrictions template](../device-configuration/templates/ref-device-restrictions-android-enterprise) for Corporate owned and Personally owned devices to manage the: - **Device password** - **Work profile password** - **Password** |
+| Android Open-Source Project (AOSP) | - [Intune settings catalog](../device-configuration/settings-catalog/ref-android-settings) &gt; **Device password** - [Intune device restrictions template](../device-configuration/templates/ref-device-restrictions-android-enterprise) &gt; **Device password** |
+| iOS/iPadOS | - [Intune settings catalog](../device-configuration/settings-catalog/ref-apple-settings) &gt; Declarative Device Management (DDM) &gt; **Passcode** (recommended)  - [Intune settings catalog](../device-configuration/settings-catalog/ref-apple-settings) &gt; Security &gt; **Passcode** - [Intune device restrictions template](../device-configuration/templates/ref-device-restrictions-apple) &gt; **Password** |
+| macOS | - [Intune settings catalog](../device-configuration/settings-catalog/ref-apple-settings) &gt; Declarative Device Management (DDM) &gt; **Passcode** (recommended)  - [Intune settings catalog](../device-configuration/settings-catalog/ref-apple-settings) &gt; Security &gt; **Passcode** - [Intune device restrictions template](../device-configuration/templates/ref-device-restrictions-apple) &gt; **Password** |
+| Windows client | - [Intune security baselines](../device-security/security-baselines/overview) (recommended) - [Intune device restrictions template](../device-configuration/templates/ref-device-restrictions-windows) &gt; **Password** - [Manage Windows Hello for Business when devices enroll](../device-security/identity-protection/configure-tenant-wide-policy) - [Manage Windows Hello for Business after devices enroll](../device-security/identity-protection/deploy-group-policy) |
 
 ### Software updates
 
@@ -143,7 +143,7 @@ Your policy options:
 | Android Enterprise personally owned devices | Not available Can use [compliance policies](../device-security/compliance/ref-android-enterprise-settings#personally-owned-work-profile) to set a minimum patch level, min/max OS version, and more. |
 | iOS/iPadOS | [Intune settings catalog managed software updates](../device-updates/apple/) |
 | macOS | [Intune settings catalog managed software updates](../device-updates/apple/) |
-| Windows client | - [Intune feature updates policy](../device-updates/windows/manage-feature-updates)- [Intune quality updates policy](../device-updates/windows/manage-quality-updates) |
+| Windows client | - [Intune feature updates policy](../device-updates/windows/manage-feature-updates) - [Intune quality updates policy](../device-updates/windows/manage-quality-updates) |
 
 ## Level 1 - Access organization email, connect to VPN or Wi-Fi
 

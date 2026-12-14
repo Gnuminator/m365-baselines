@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/hololens/hololens-enroll-mdm
-read_on: 2026-12-12
-checked_on: 2026-12-12
+read_on: 2026-12-14
+checked_on: 2026-12-14
 etag: "A6Mb/T0vJDOER4Dvm7LAdjZ5RWI="
 last_modified: Sat, 12 Dec 2026 16:32:14 GMT
 learn_updated_at: 2025-03-10T05:30:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/hololens/hololens-enroll-mdm
-sha256: a2aad3d966efbfa995049cda5311f9c65e9f51a86c2f019f4ae409dd3490475d
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: 9f84d27a254db38ece37425f4b1f47270c0f4994e388300baba98e70862a4445
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Enroll HoloLens in MDM
 
@@ -40,18 +40,18 @@ If your tenant is in a GCC High enviorment you will be unable to select "sign in
 
 ### For Multi-User Shared Devices
 
-- If Identity is Microsoft Entra ID and device has been pre-registered with Intune MDM server with specific configuration profile assigned to it, then Microsoft Entra join and [automatic MDM enrollment](hololens-enroll-mdm#auto-enrollment-in-mdm)will occur during OOBE.
+- If Identity is Microsoft Entra ID and device has been pre-registered with Intune MDM server with specific configuration profile assigned to it, then Microsoft Entra join and [automatic MDM enrollment](hololens-enroll-mdm#auto-enrollment-in-mdm) will occur during OOBE.
     - Also called [Autopilot flow](hololens2-autopilot) Available in [19041.1103+ builds](hololens-release-notes-2004#windows-holographic-version-2004).
 - If Identity is Microsoft Entra ID, the during OOBE device can enroll.
     - For Microsoft Entra ID, [automatic MDM enrollment](hololens-enroll-mdm#auto-enrollment-in-mdm) only occurs if Microsoft Entra ID has been configured with enrollment URLs.
 
 ### For Single User Devices
 
-- If Identity is Microsoft Entra ID, then either during OOBE or **Settings App** -&gt; **Access Work or School** -&gt; **Connect**button.
+- If Identity is Microsoft Entra ID, then either during OOBE or **Settings App** -&gt; **Access Work or School** -&gt; **Connect** button.
     - For Microsoft Entra ID, [automatic MDM enrollment](hololens-enroll-mdm#auto-enrollment-in-mdm) only occurs if Microsoft Entra ID has been configured with enrollment URLs.
-- If Identity is MSA, then using **Settings App** -&gt; **Access Work or School** -&gt; **Connect**button.
+- If Identity is MSA, then using **Settings App** -&gt; **Access Work or School** -&gt; **Connect** button.
     - Also called Add Work Account (AWA) flow.
-- If Identity is Local User, then using **Settings App** -&gt; **Access Work or School** -&gt; **Enroll only in device management**link.
+- If Identity is Local User, then using **Settings App** -&gt; **Access Work or School** -&gt; **Enroll only in device management** link.
     - Also called pure MDM enrollment flow.
 
 Once the device is enrolled with your MDM server, the Settings app will now reflect that the device is enrolled in device management.

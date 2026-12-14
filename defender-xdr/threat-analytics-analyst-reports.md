@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/defender-xdr/threat-analytics-analyst-reports
-read_on: 2026-12-12
-checked_on: 2026-12-12
-etag: "PG6pgOQr+Aqf5NQIGal07/wmT0M="
-last_modified: Sat, 05 Dec 2026 09:24:09 GMT
-learn_updated_at: 2026-12-05T08:32:00.0000000Z
+read_on: 2026-12-14
+checked_on: 2026-12-14
+etag: "qjLteomZlhAu/Eiv6tiPth7aTuU="
+last_modified: Mon, 14 Dec 2026 09:14:41 GMT
+learn_updated_at: 2026-12-14T08:35:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/defender-xdr/threat-analytics-analyst-reports
-sha256: 84e3ad517a3cf7bc95589b91bd589302d5aa80c4ab41907bdde9e6f28f562998
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: 88ca96f64141ccfb3a589602ad17a3ef0f2bd34df1ad03ef7c3c8d9ec223cd52
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Understand the analyst report section in threat analytics in Microsoft Defender - Microsoft Defender XDR
 
@@ -41,7 +41,7 @@ Each section of the analyst report provides actionable information. While report
 | Report section | Description |
 | --- | --- |
 | Executive summary | Snapshot of the threat, which might include when it was first seen, its motivations, notable events, major targets, and distinct tools and techniques. Use this information to assess how to prioritize the threat in the context of your industry, geographic location, and network. |
-| Overview | Technical analysis about the threat, which, depending on the report type, might include the details of an attack and how attackers might use a new technique or attack surface.This section also has different headings and further subsections, depending on the report type, to provide more context and details. For example, a vulnerability profile has a separate section that lists **Impacted technologies**, while an actor profile might include **Tools and TTPs** and **Attribution** sections. |
+| Overview | Technical analysis about the threat, which, depending on the report type, might include the details of an attack and how attackers might use a new technique or attack surface. This section also has different headings and further subsections, depending on the report type, to provide more context and details. For example, a vulnerability profile has a separate section that lists **Impacted technologies**, while an actor profile might include **Tools and TTPs** and **Attribution** sections. |
 | Detections/Hunting queries | Specific and generic detections provided by Microsoft security solutions that can surface activity or components associated with the threat. This section also provides hunting queries for proactively identifying possible threat activity. Most queries supplement detections, especially for locating potentially malicious components or behaviors that couldn't be dynamically assessed to be malicious. |
 | MITRE ATT&CK techniques observed | How observed techniques map to the [MITRE ATT&CK attack framework](https://attack.mitre.org/) |
 | Recommendations | Actionable steps that can stop or help reduce the impact of the threat. This section also includes mitigations that aren't tracked dynamically as part of the threat analytics report. |

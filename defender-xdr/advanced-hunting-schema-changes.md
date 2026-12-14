@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/defender-xdr/advanced-hunting-schema-changes
-read_on: 2026-12-12
-checked_on: 2026-12-12
-etag: "4CWH24qx2ZAN12sbaSLAI4M2BZU="
-last_modified: Sat, 05 Dec 2026 09:23:35 GMT
-learn_updated_at: 2026-12-05T08:32:00.0000000Z
+read_on: 2026-12-14
+checked_on: 2026-12-14
+etag: "thdXhpuAVprG6JRV0kVNQaMx2OE="
+last_modified: Mon, 14 Dec 2026 08:47:30 GMT
+learn_updated_at: 2026-12-14T08:35:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/defender-xdr/advanced-hunting-schema-changes
-sha256: 692244eddae5954c517ffdedef9f02e6845b7d153f070a568c5f578368f5b229
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: 49b99e509a53a5f778b1065f7991c814b8f06ebc1e2cd1f5018f377c7901583d
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Naming changes in the Microsoft Defender XDR advanced hunting schema - Microsoft Defender XDR
 
@@ -66,10 +66,10 @@ The `DeviceTvmSoftwareInventoryVulnerabilities` table has been deprecated. Repla
 
     | Table name | Original column name | New column name | Reason for change |
     | --- | --- | --- | --- |
-    | `EmailAttachmentInfo` | `MalwareDetectionMethod``PhishDetectionMethod` | `DetectionMethods` | Include more detection methods |
-    | `EmailAttachmentInfo` | `MalwareFilterVerdict``PhishFilterVerdict` | `ThreatTypes` | Include more threat types |
-    | `EmailEvents` | `MalwareDetectionMethod``PhishDetectionMethod` | `DetectionMethods` | Include more detection methods |
-    | `EmailEvents` | `MalwareFilterVerdict``PhishFilterVerdict` | `ThreatTypes` | Include more threat types |
+    | `EmailAttachmentInfo` | `MalwareDetectionMethod` `PhishDetectionMethod` | `DetectionMethods` | Include more detection methods |
+    | `EmailAttachmentInfo` | `MalwareFilterVerdict` `PhishFilterVerdict` | `ThreatTypes` | Include more threat types |
+    | `EmailEvents` | `MalwareDetectionMethod` `PhishDetectionMethod` | `DetectionMethods` | Include more detection methods |
+    | `EmailEvents` | `MalwareFilterVerdict` `PhishFilterVerdict` | `ThreatTypes` | Include more threat types |
 - In the `EmailAttachmentInfo` and `EmailEvents` tables, the `ThreatNames` column was added to give more information about the email threat. This column contains values like Spam or Phish.
 - In the [DeviceInfo](advanced-hunting-deviceinfo-table) table, the `DeviceObjectId` column was replaced by the `AadDeviceId` column based on customer feedback.
 - In the [DeviceEvents](advanced-hunting-deviceevents-table) table, several ActionType names were modified to better reflect the description of the action. Details of the changes can be found below.

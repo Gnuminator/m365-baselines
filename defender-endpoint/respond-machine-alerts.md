@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/defender-endpoint/respond-machine-alerts
-read_on: 2026-12-12
-checked_on: 2026-12-12
-etag: "Cj1WStduxSHLMfT8ePadPABHipE="
-last_modified: Sat, 05 Dec 2026 08:48:43 GMT
-learn_updated_at: 2026-12-05T08:32:00.0000000Z
+read_on: 2026-12-14
+checked_on: 2026-12-14
+etag: "EuqIJ8UAeALESDIylGNdyyxL+Uc="
+last_modified: Mon, 14 Dec 2026 09:01:51 GMT
+learn_updated_at: 2026-12-14T08:35:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/defender-endpoint/respond-machine-alerts
-sha256: 4abf5e68ca456a570a424550cbef0fdf48a837932857d99af98b7d0214d17600
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: a058aca17ff87a2cefe6f8fc01720edc36cd308a0002a2c04d3c17b392c90cdd
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Take response actions on a device in Microsoft Defender for Endpoint - Microsoft Defender for Endpoint
 
@@ -119,17 +119,17 @@ For Windows devices, the package contains the folders described in the following
 | --- | --- |
 | Autoruns | Contains a set of files that each represent the content of the registry of a known auto start entry point (ASEP) to help identify attacker's persistency on the device. If the registry key isn't found, the file contains the following message: "ERROR: The system was unable to find the specified registry key or value." |
 | Installed programs | This .CSV file contains the list of installed programs that can help identify what is currently installed on the device. For more information, see [Win32_Product class](https://go.microsoft.com/fwlink/?linkid=841509). |
-| Network connections | This folder contains a set of data points related to the connectivity information that can help in identifying connectivity to suspicious URLs, attacker's command and control (C&C) infrastructure, any lateral movement, or remote connections. - `ActiveNetConnections.txt`: Displays protocol statistics and current TCP/IP network connections. Enables you to look for suspicious connectivity made by a process.- `Arp.txt`: Displays the current address resolution protocol (ARP) cache tables for all interfaces. ARP cache can reveal other hosts on a network that were compromised or suspicious systems on the network that might be used to run an internal attack.- `DnsCache.txt`: Displays the contents of the DNS client resolver cache, which includes both entries preloaded from the local Hosts file and any recently obtained resource records for name queries resolved by the computer. Reviewing the DNS cache can help identify suspicious connections.- `IpConfig.txt`: Displays the full TCP/IP configuration for all adapters. Adapters can represent physical interfaces, such as installed network adapters, or logical interfaces, such as dial-up connections.- `FirewallExecutionLog.txt` and `pfirewall.log`The `pfirewall.log` file must exist in `%windir%\system32\logfiles\firewall\pfirewall.log`. It's included in the investigation package. For more information on creating the firewall log file, see [Configure the Windows Firewall with Advanced Security Log](/en-us/windows/security/operating-system-security/network-security/windows-firewall/configure-logging). |
-| Prefetch files | Windows Prefetch files are designed to speed up the application startup process. It can be used to track all the files recently used in the system and find traces for applications that might be deleted but can still be found in the prefetch file list. - `Prefetch folder`: Contains a copy of the prefetch files from `%SystemRoot%\Prefetch`. We recommend downloading a prefetch file viewer to view the prefetch files.- `PrefetchFilesList.txt`: Contains the list of all the copied files that can be used to track if there were any copy failures to the prefetch folder. |
+| Network connections | This folder contains a set of data points related to the connectivity information that can help in identifying connectivity to suspicious URLs, attacker's command and control (C&C) infrastructure, any lateral movement, or remote connections. - `ActiveNetConnections.txt`: Displays protocol statistics and current TCP/IP network connections. Enables you to look for suspicious connectivity made by a process. - `Arp.txt`: Displays the current address resolution protocol (ARP) cache tables for all interfaces. ARP cache can reveal other hosts on a network that were compromised or suspicious systems on the network that might be used to run an internal attack. - `DnsCache.txt`: Displays the contents of the DNS client resolver cache, which includes both entries preloaded from the local Hosts file and any recently obtained resource records for name queries resolved by the computer. Reviewing the DNS cache can help identify suspicious connections. - `IpConfig.txt`: Displays the full TCP/IP configuration for all adapters. Adapters can represent physical interfaces, such as installed network adapters, or logical interfaces, such as dial-up connections. - `FirewallExecutionLog.txt` and `pfirewall.log` The `pfirewall.log` file must exist in `%windir%\system32\logfiles\firewall\pfirewall.log`. It's included in the investigation package. For more information on creating the firewall log file, see [Configure the Windows Firewall with Advanced Security Log](/en-us/windows/security/operating-system-security/network-security/windows-firewall/configure-logging). |
+| Prefetch files | Windows Prefetch files are designed to speed up the application startup process. It can be used to track all the files recently used in the system and find traces for applications that might be deleted but can still be found in the prefetch file list. - `Prefetch folder`: Contains a copy of the prefetch files from `%SystemRoot%\Prefetch`. We recommend downloading a prefetch file viewer to view the prefetch files. - `PrefetchFilesList.txt`: Contains the list of all the copied files that can be used to track if there were any copy failures to the prefetch folder. |
 | Processes | Contains a .CSV file listing the processes currently running on the device. This process list can be useful when identifying a suspicious process and its state. |
 | Scheduled tasks | Contains a .CSV file listing the scheduled tasks, which can be used to identify routines performed automatically on a chosen device to look for suspicious code that was set to run automatically. |
 | Security event log | Contains the security event log, which contains records of sign-in or sign out activity, or other security-related events specified by the system's audit policy. Open the event log file using Event viewer. |
 | Services | Contains a .CSV file that lists services and their states. |
-| Windows Server Message Block (SMB) sessions | Lists shared access to files, printers, and serial ports and miscellaneous communications between nodes on a network. Reviewing SMB session data can help identify data exfiltration or lateral movement.Contains files for `SMBInboundSessions` and `SMBOutboundSession`. If there are no sessions (inbound or outbound), you get a text file that tells you that there are no SMB sessions found. |
+| Windows Server Message Block (SMB) sessions | Lists shared access to files, printers, and serial ports and miscellaneous communications between nodes on a network. Reviewing SMB session data can help identify data exfiltration or lateral movement. Contains files for `SMBInboundSessions` and `SMBOutboundSession`. If there are no sessions (inbound or outbound), you get a text file that tells you that there are no SMB sessions found. |
 | System Information | Contains a `SystemInformation.txt` file that lists system information such as OS version and network cards. |
 | Temp Directories | Contains a set of text files that lists the files located in `%Temp%` for every user in the system. This can help to track suspicious files that an attacker might have dropped on the system. If the file contains the following message: "The system can't find the path specified," it means that there's no temp directory for this user, and might be because the user didn't sign in to the system. |
 | Users and Groups | Provides a list of files that each represent a group and its members. |
-| WdSupportLogs | Provides the `MpCmdRunLog.txt` and `MPSupportFiles.cab`. This folder is only created on Windows 10, version 1709 or later with February 2020 update rollup or more recent versions installed: - Win10 1709 (RS3) Build 16299.1717: [KB4537816](https://support.microsoft.com/servicing/os/windows-10/2020/02/february-25-2020-kb4537816-os-build-16299-1717)- Win10 1803 (RS4) Build 17134.1345: [KB4537795](https://support.microsoft.com/topic/february-25-2020-kb4537795-os-build-17134-1345-36b35e62-d897-2dc3-289c-44a1327c2d8e)- Win10 1809 (RS5) Build 17763.1075: [KB4537818](https://support.microsoft.com/servicing/os/windows-10/2020/02/february-25-2020-kb4537818-os-build-17763-1075)- Win10 1903/1909 (19h1/19h2) Builds 18362.693 and 18363.693: [KB4535996](https://support.microsoft.com/topic/february-27-2020-kb4535996-os-builds-18362-693-and-18363-693-7974b3c8-f463-2980-1ec6-72363d291bd2) |
+| WdSupportLogs | Provides the `MpCmdRunLog.txt` and `MPSupportFiles.cab`. This folder is only created on Windows 10, version 1709 or later with February 2020 update rollup or more recent versions installed: - Win10 1709 (RS3) Build 16299.1717: [KB4537816](https://support.microsoft.com/servicing/os/windows-10/2020/02/february-25-2020-kb4537816-os-build-16299-1717) - Win10 1803 (RS4) Build 17134.1345: [KB4537795](https://support.microsoft.com/topic/february-25-2020-kb4537795-os-build-17134-1345-36b35e62-d897-2dc3-289c-44a1327c2d8e) - Win10 1809 (RS5) Build 17763.1075: [KB4537818](https://support.microsoft.com/servicing/os/windows-10/2020/02/february-25-2020-kb4537818-os-build-17763-1075) - Win10 1903/1909 (19h1/19h2) Builds 18362.693 and 18363.693: [KB4535996](https://support.microsoft.com/topic/february-27-2020-kb4535996-os-builds-18362-693-and-18363-693-7974b3c8-f463-2980-1ec6-72363d291bd2) |
 | CollectionSummaryReport.xls | The CollectionSummaryReport.xls file is a summary of the investigation package collection. It contains the list of data points, the command used to extract the data, the execution status, and the error code if there's failure. You can use this report to track if the package includes all the expected data and identify if there were any errors. |
 
 ### Investigation package contents for Mac and Linux devices
@@ -139,16 +139,16 @@ The following table lists the contents of the collection packages for Mac and Li
 | Object | macOS | Linux |
 | --- | --- | --- |
 | Applications | A list of all installed applications | Not applicable |
-| Disk volume | - Amount of free space- List of all mounted disk volumes- List of all partitions | - Amount of free space- List of all mounted disk volumes- List of all partitions |
+| Disk volume | - Amount of free space - List of all mounted disk volumes - List of all partitions | - Amount of free space - List of all mounted disk volumes - List of all partitions |
 | File | A list of all open files with the corresponding processes using these files | A list of all open files with the corresponding processes using these files |
 | History | Shell history | Not applicable |
 | Kernel modules | All loaded modules | Not applicable |
-| Network connections | - Active connections- Active listening connections- ARP table- Firewall rules- Interface configuration- Proxy settings- VPN settings | - Active connections- Active listening connections- ARP table- Firewall rules- IP list- Proxy settings |
+| Network connections | - Active connections - Active listening connections - ARP table - Firewall rules - Interface configuration - Proxy settings - VPN settings | - Active connections - Active listening connections - ARP table - Firewall rules - IP list- Proxy settings |
 | Processes | A list of all running processes | A list of all running processes |
-| Services and scheduled tasks | - Certificates- Configuration profiles- Hardware information | - CPU details- Hardware information- Operating system information |
-| System security information | - Extensible Firmware Interface (EFI) integrity information- Firewall status- Malware Removal Tool (MRT) information- System Integrity Protection (SIP) status | Not applicable |
-| Users and groups | - Sign-in history- Sudoers | - Sign-in history- Sudoers |
-| Defender for Endpoint diagnostics | Not applicable | Client analyzer output including:- Installation details- Configuration details- Service health- Logs- Connectivity status |
+| Services and scheduled tasks | - Certificates - Configuration profiles - Hardware information | - CPU details - Hardware information - Operating system information |
+| System security information | - Extensible Firmware Interface (EFI) integrity information - Firewall status - Malware Removal Tool (MRT) information - System Integrity Protection (SIP) status | Not applicable |
+| Users and groups | - Sign-in history - Sudoers | - Sign-in history - Sudoers |
+| Defender for Endpoint diagnostics | Not applicable | Client analyzer output including: - Installation details - Configuration details - Service health - Logs- Connectivity status |
 
 Important
 

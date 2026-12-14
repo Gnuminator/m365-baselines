@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/defender-endpoint/investigate-ip
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "WCKTJWpLKVdCYgeGoNxlyLo1eaU="
-last_modified: Sat, 05 Dec 2026 09:22:00 GMT
-learn_updated_at: 2026-12-05T08:32:00.0000000Z
+etag: "skNX7VLQs0j2jvICt7Q66hymB1E="
+last_modified: Mon, 14 Dec 2026 11:23:04 GMT
+learn_updated_at: 2026-12-14T08:35:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/defender-endpoint/investigate-ip
 sha256: 6a7c5f2b5ce9f8ea2db4dd0772ca8461c71b12c431fd569625eeb227938a2971
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Investigate an IP address associated with an alert - Microsoft Defender for Endpoint
 

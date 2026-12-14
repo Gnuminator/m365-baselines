@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/defender-endpoint/defender-endpoint-false-positives-negatives
-read_on: 2026-12-12
-checked_on: 2026-12-12
+read_on: 2026-12-14
+checked_on: 2026-12-14
 etag: "GU1IN4PvYQ2VRuHYA+56hwmTpqg="
 last_modified: Sat, 05 Dec 2026 09:00:42 GMT
 learn_updated_at: 2026-12-05T08:32:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/defender-endpoint/defender-endpoint-false-positives-negatives
-sha256: b6fcec2faa4d827911e6f80bf278c6204d8325c6db098237e88511da9db38102
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: 954afc83fd1dc0f8cc9aa92bdd05d96115f5bccb0f5345acd1ba01b22f1c08a1
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Address false positives/negatives in Microsoft Defender for Endpoint - Microsoft Defender for Endpoint
 
@@ -30,7 +30,7 @@ For a false positive, first identify the detection source. Use the source to cho
 | --- | --- |
 | Endpoint detection and response (EDR) | Submit the false positive to the [Microsoft Security Intelligence submission portal](https://aka.ms/wdsi). You can also add an EDR exclusion or tune the alert. |
 | Microsoft Defender Antivirus | If Microsoft Defender Antivirus is in active mode, submit the false positive to the [Microsoft Security Intelligence submission portal](https://aka.ms/wdsi). As a temporary mitigation, create a [file allow indicator](indicator-file) or an [antivirus exclusion](defender-endpoint-exclusions-overview). If Microsoft Defender Antivirus is in passive mode, EDR in block mode might detect the threat. |
-| Custom threat intelligence | Review custom indicators for [file hashes](indicator-file), [IP addresses or URLs](indicator-ip-domain), and [certificates](indicator-certificates). To update them, see [Manage indicators](indicator-manage).A `CustomEnterpriseBlock` detection can also originate from:1. [Automated investigation and remediation](automated-investigations). Submit the false positive to the [Microsoft Security Intelligence submission portal](https://aka.ms/wdsi), or configure [automation folder exclusions](automation-folder-exclusions-configure).2. Custom detection rules based on [advanced hunting](/en-us/defender-xdr/advanced-hunting-overview). [Manage the custom detection rule](/en-us/defender-xdr/custom-detection-rules).3. [EDR in block mode](edr-in-block-mode), [live response](live-response), or [potentially unwanted application protection](detect-block-potentially-unwanted-apps-microsoft-defender-antivirus). Submit the false positive to the [Microsoft Security Intelligence submission portal](https://aka.ms/wdsi). As a temporary mitigation, create a [file allow indicator](indicator-file) or an [antivirus exclusion](defender-endpoint-exclusions-overview). |
+| Custom threat intelligence | Review custom indicators for [file hashes](indicator-file), [IP addresses or URLs](indicator-ip-domain), and [certificates](indicator-certificates). To update them, see [Manage indicators](indicator-manage).A `CustomEnterpriseBlock` detection can also originate from: 1. [Automated investigation and remediation](automated-investigations). Submit the false positive to the [Microsoft Security Intelligence submission portal](https://aka.ms/wdsi), or configure [automation folder exclusions](automation-folder-exclusions-configure).2. Custom detection rules based on [advanced hunting](/en-us/defender-xdr/advanced-hunting-overview). [Manage the custom detection rule](/en-us/defender-xdr/custom-detection-rules).3. [EDR in block mode](edr-in-block-mode), [live response](live-response), or [potentially unwanted application protection](detect-block-potentially-unwanted-apps-microsoft-defender-antivirus). Submit the false positive to the [Microsoft Security Intelligence submission portal](https://aka.ms/wdsi). As a temporary mitigation, create a [file allow indicator](indicator-file) or an [antivirus exclusion](defender-endpoint-exclusions-overview). |
 | Microsoft Defender SmartScreen | [Report an unsafe site](https://www.microsoft.com/wdsi/support/report-unsafe-site) or [submit a network protection detection](https://www.microsoft.com/wdsi/support/report-exploit-guard). For more information, see [Microsoft Defender SmartScreen](/en-us/windows/security/operating-system-security/virus-and-threat-protection/microsoft-defender-smartscreen/). |
 
 ## False positives and how to address them
@@ -58,7 +58,7 @@ Before you classify or suppress an alert, determine whether the alert is accurat
     | Alert assessment | What to do |
     | --- | --- |
     | The alert is accurate | Assign the alert, and then [investigate it](investigate-alerts) further. |
-    | The alert is a false positive | 1. Classify the alert as a false positive.2. Suppress the alert.3. Create an indicator for Microsoft Defender for Endpoint.4. Submit a file to Microsoft for analysis. |
+    | The alert is a false positive | 1. Classify the alert as a false positive. 2. Suppress the alert.3. Create an indicator for Microsoft Defender for Endpoint. 4. Submit a file to Microsoft for analysis. |
     | The alert is accurate, but benign (unimportant) | Classify the alert as a true positive, and then suppress the alert. |
 
 ### Classify an alert

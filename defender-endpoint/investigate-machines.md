@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/defender-endpoint/investigate-machines
-read_on: 2026-12-12
-checked_on: 2026-12-12
-etag: "ynnwDkTjC9+gGz1aW/inXDj6gFc="
-last_modified: Sat, 05 Dec 2026 08:50:26 GMT
-learn_updated_at: 2026-12-05T08:32:00.0000000Z
+read_on: 2026-12-14
+checked_on: 2026-12-14
+etag: "4E937FEdc2m9gVzJMma2oHeqTdo="
+last_modified: Mon, 14 Dec 2026 08:55:03 GMT
+learn_updated_at: 2026-12-14T08:35:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/defender-endpoint/investigate-machines
-sha256: a85f58b298eef8c8b81465f11ce46de531e82fdd3befd149d0fb90c1b61b67af
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: 42e64bcec14cfc154a4cfedae23a36001bf6c89330ad37e3e316df95d335d4a1
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Investigate devices in Microsoft Defender for Endpoint - Microsoft Defender for Endpoint
 
@@ -458,8 +458,8 @@ For TCP connections, gain insights into applications or services identified as l
 | Scenario | Query | Notes |
 | --- | --- | --- |
 | **Device received external incoming communication** | `InboundExternalNetworkEvents("<DeviceId>")` | Returns the last 7 days of device incoming communication from public IP addresses. Replace `<DeviceId>` with the device ID you want to investigate. Process-related information is only available for TCP connections. |
-| **Device detected by external scan (TCP)** | `DeviceNetworkEvents``\| where Timestamp > ago(7d)``\| where DeviceId == ""``\| where Protocol == "Tcp"``\| where ActionType == "InboundInternetScanInspected"` | Use for devices tagged with **This device was detected by an external scan**. Replace the empty `DeviceId` value with the device ID you want to investigate. |
-| **Device detected by external scan (UDP)** | `DeviceNetworkEvents``\| where Timestamp > ago(7d)``\| where DeviceId == ""``\| where Protocol == "Udp"``\| where ActionType == "InboundInternetScanInspected"` | Identifies devices that were host reachable but may not have established a connection (for example, as a result of the host firewall policy). Replace the empty `DeviceId` value with the device ID you want to investigate. |
+| **Device detected by external scan (TCP)** | `DeviceNetworkEvents` `\| where Timestamp > ago(7d)` `\| where DeviceId == ""``\| where Protocol == "Tcp"` `\| where ActionType == "InboundInternetScanInspected"` | Use for devices tagged with **This device was detected by an external scan**. Replace the empty `DeviceId` value with the device ID you want to investigate. |
+| **Device detected by external scan (UDP)** | `DeviceNetworkEvents` `\| where Timestamp > ago(7d)` `\| where DeviceId == ""``\| where Protocol == "Udp"` `\| where ActionType == "InboundInternetScanInspected"` | Identifies devices that were host reachable but may not have established a connection (for example, as a result of the host firewall policy). Replace the empty `DeviceId` value with the device ID you want to investigate. |
 
 If the above queries fail to provide the relevant connections, you can use socket collection methods to retrieve the source process. To learn more about different tools and capabilities available to do this, see:
 

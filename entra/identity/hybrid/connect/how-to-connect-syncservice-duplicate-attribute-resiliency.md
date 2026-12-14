@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/entra/identity/hybrid/connect/how-to-connect-syncservice-duplicate-attribute-resiliency
-read_on: 2026-12-12
-checked_on: 2026-12-12
+read_on: 2026-12-14
+checked_on: 2026-12-14
 etag: "cTe46ykTQsyYSo15x6MgMngkAbk="
 last_modified: Sat, 05 Dec 2026 09:54:15 GMT
 learn_updated_at: 2026-02-26T18:16:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/hybrid/connect/how-to-connect-syncservice-duplicate-attribute-resiliency
-sha256: b9ed331c9dda6f406806d761d74958ed2f0df641aa73ee507fcab076cab5a6b0
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: e4bdaf0c3999b17bc3badcc587e11d17b9eddb6d4b022d7a04af2456e0c76cfb
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Identity synchronization and duplicate attribute resiliency - Microsoft Entra ID
 
@@ -28,7 +28,7 @@ If there is an attempt to provision a new object with a UPN or ProxyAddress valu
 
 ## Behavior with Duplicate Attribute Resiliency
 
-Instead of completely failing to provision or update an object with a duplicate attribute, Microsoft Entra ID “quarantines” the duplicate attribute which would violate the uniqueness constraint. If this attribute is required for provisioning, like UserPrincipalName, the service assigns a placeholder value. The format of these temporary values is***&lt;OriginalPrefix&gt;+&lt;4DigitNumber&gt;@&lt;InitialTenantDomain&gt;.onmicrosoft.com***.
+Instead of completely failing to provision or update an object with a duplicate attribute, Microsoft Entra ID “quarantines” the duplicate attribute which would violate the uniqueness constraint. If this attribute is required for provisioning, like UserPrincipalName, the service assigns a placeholder value. The format of these temporary values is ***&lt;OriginalPrefix&gt;+&lt;4DigitNumber&gt;@&lt;InitialTenantDomain&gt;.onmicrosoft.com***.
 
 The attribute resiliency process handles only UPN and SMTP **ProxyAddress** values.
 
@@ -36,7 +36,7 @@ If the attribute isn't required, like a **ProxyAddress**, Microsoft Entra ID sim
 
 Upon quarantining the attribute, information about the conflict is sent in the same error report email used in the old behavior. However, this info only appears in the error report one time, when the quarantine happens, it doesn't continue to be logged in future emails. Also, since the export for this object is successful, the sync client doesn't log an error and doesn't retry the create / update operation upon subsequent sync cycles.
 
-To support this behavior a new attribute is added to the User, Group, and Contact object classes:**DirSyncProvisioningErrors**
+To support this behavior a new attribute is added to the User, Group, and Contact object classes: **DirSyncProvisioningErrors**
 
 This is a multi-valued attribute that is used to store the conflicting attributes that would violate the uniqueness constraint should they be added normally. A background timer task is enabled in Microsoft Entra ID that runs every hour to look for duplicate attribute conflicts that have been resolved, and automatically removes the attributes in question from quarantine.
 

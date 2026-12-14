@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/entra/identity/hybrid/cloud-sync/how-to-troubleshoot
-read_on: 2026-12-12
-checked_on: 2026-12-12
+read_on: 2026-12-14
+checked_on: 2026-12-14
 etag: "dZ0mxW9PwExKK8fKuCR8WkVDN6g="
 last_modified: Sat, 05 Dec 2026 09:53:59 GMT
 learn_updated_at: 2026-08-28T17:40:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/hybrid/cloud-sync/how-to-troubleshoot
-sha256: 2898d506ddc0881f08cf4008eca31c0efbf1e104e40ca652c54b45f081aaa74e
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: bd4585660472e3fa03d00a49468bebb72be9d5d2e262d38cf318f39cbb40f028
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Microsoft Entra Cloud Sync troubleshooting - Microsoft Entra ID
 
@@ -54,9 +54,9 @@ Allow access to the following URLs:
 
 | URL | Port | How it's used |
 | --- | --- | --- |
-| `*.msappproxy.net``*.servicebus.windows.net` | 443/HTTPS | Communication between the connector and the Application Proxy cloud service. |
-| `crl3.digicert.com``crl4.digicert.com``ocsp.digicert.com``crl.microsoft.com``oneocsp.microsoft.com``ocsp.msocsp.com` | 80/HTTP | The connector uses these URLs to verify certificates. |
-| `login.windows.net``secure.aadcdn.microsoftonline-p.com``*.microsoftonline.com``*.microsoftonline-p.com``*.msauth.net``*.msauthimages.net``*.msecnd.net``*.msftauth.net``*.msftauthimages.net``*.phonefactor.net``enterpriseregistration.windows.net``management.azure.com``policykeyservice.dc.ad.msft.net``ctldl.windowsupdate.com``www.microsoft.com/pkiops` | 443/HTTPS | The connector uses these URLs during the registration process. |
+| `*.msappproxy.net` `*.servicebus.windows.net` | 443/HTTPS | Communication between the connector and the Application Proxy cloud service. |
+| `crl3.digicert.com` `crl4.digicert.com` `ocsp.digicert.com` `crl.microsoft.com` `oneocsp.microsoft.com` `ocsp.msocsp.com` | 80/HTTP | The connector uses these URLs to verify certificates. |
+| `login.windows.net` `secure.aadcdn.microsoftonline-p.com` `*.microsoftonline.com` `*.microsoftonline-p.com` `*.msauth.net` `*.msauthimages.net` `*.msecnd.net` `*.msftauth.net` `*.msftauthimages.net` `*.phonefactor.net` `enterpriseregistration.windows.net` `management.azure.com` `policykeyservice.dc.ad.msft.net` `ctldl.windowsupdate.com` `www.microsoft.com/pkiops` | 443/HTTPS | The connector uses these URLs during the registration process. |
 | `ctldl.windowsupdate.com` | 80/HTTP | The connector uses this URL during the registration process. |
 
 You can allow connections to `*.msappproxy.net`, `*.servicebus.windows.net`, and other of the preceding URLs, if your firewall or proxy lets you configure access rules based on domain suffixes. If not, you need to allow access to the [Azure IP ranges and service tags - public cloud](https://www.microsoft.com/download/details.aspx?id=56519). The IP ranges are updated each week.
@@ -138,7 +138,7 @@ By default, the agent emits minimal error messages and stack trace information. 
 To gather additional details for troubleshooting agent-related problems, follow these steps.
 
 1. [Install the AADCloudSyncTools PowerShell module](reference-powershell#install-the-aadcloudsynctools-powershell-module).
-2. Use the `Export-AADCloudSyncToolsLogs`PowerShell cmdlet to capture the information. You can use the following options to fine-tune your data collection.
+2. Use the `Export-AADCloudSyncToolsLogs` PowerShell cmdlet to capture the information. You can use the following options to fine-tune your data collection.
     - `SkipVerboseTrace` to only export current logs without capturing verbose logs (default = false).
     - `TracingDurationMins` to specify a different capture duration (default = 3 minutes).
     - `OutputPath` to specify a different output path (default = user’s Documents folder).

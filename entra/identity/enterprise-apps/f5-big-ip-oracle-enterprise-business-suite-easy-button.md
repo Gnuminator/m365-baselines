@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/entra/identity/enterprise-apps/f5-big-ip-oracle-enterprise-business-suite-easy-button
-read_on: 2026-12-12
-checked_on: 2026-12-12
+read_on: 2026-12-14
+checked_on: 2026-12-14
 etag: "cqQuXaE2F9nWi9+bGtvcaoGfzQo="
 last_modified: Mon, 07 Dec 2026 09:54:10 GMT
 learn_updated_at: 2026-12-07T08:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/enterprise-apps/f5-big-ip-oracle-enterprise-business-suite-easy-button
-sha256: dd3c1cfe7d4060251ed2f4d93e6702769e44a50e6edc3a6857b8585acd86b769
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: 4006c627363ecece5057b85b0317e832e54cadf19e5a1c0c8632cb3f64318e04
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Configure F5 BIG-IP Easy Button for SSO to Oracle EBS - Microsoft Entra ID
 
@@ -41,10 +41,10 @@ The secure hybrid access (SHA) solution has the following components:
 - **Oracle EBS application** - BIG-IP published service to be protected by Microsoft Entra SHA
 - **Microsoft Entra ID**- Security Assertion Markup Language (SAML) identity provider (IdP) that verifies user credentials, Conditional Access, and SAML-based SSO to the BIG-IP
     - With SSO, Microsoft Entra ID provides BIG-IP session attributes
-- **Oracle Internet Directory (OID)**- hosts the user database
+- **Oracle Internet Directory (OID)** - hosts the user database
     - BIG-IP verifies authorization attributes with LDAP
 - **Oracle E-Business Suite AccessGate** - validates authorization attributes with the OID service, then issues EBS access cookies
-- **BIG-IP**- reverse-proxy and SAML service provider (SP) to the application
+- **BIG-IP** - reverse-proxy and SAML service provider (SP) to the application
     - Authentication is delegated to the SAML IdP, then header-based SSO to the Oracle application occurs
 
 SHA supports SP- and IdP-initiated flows. The following diagram illustrates the SP-initiated flow.

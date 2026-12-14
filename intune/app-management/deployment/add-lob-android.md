@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/intune/app-management/deployment/add-lob-android
-read_on: 2026-12-12
-checked_on: 2026-12-12
+read_on: 2026-12-14
+checked_on: 2026-12-14
 etag: "SHp6dyBpstGMQzaZs4q6kUe+LZI="
 last_modified: Fri, 04 Dec 2026 04:50:29 GMT
 learn_updated_at: 2026-11-17T23:35:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/app-management/deployment/add-lob-android
-sha256: 3d19d5b522b0d39c90f2295aef6f48efdeb57d88f6e370f94965ef19e4925973
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: 72fc1e93355516e60ca2b647c0590c41eac1d45efaaca5a1f48731b058e771b7
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Add an Android Line-of-Business App to Microsoft Intune - Microsoft Intune
 
@@ -45,7 +45,7 @@ If multiple versions of the same Android line-of-business app uploaded directly 
 
 ### Set app information
 
-1. In the **App information**page, add the details for your app. Depending on the app that you chose, some of the values in this pane might be automatically filled in.
+1. In the **App information** page, add the details for your app. Depending on the app that you chose, some of the values in this pane might be automatically filled in.
     - **Name**: Enter the name of the app as it appears in the company portal. Make sure all app names that you use are unique. If the same app name exists twice, only one of the apps appears in the company portal.
     - **Description**: Enter the description of the app. The description appears in the company portal.
     - **Publisher**: Enter the name of the publisher of the app.

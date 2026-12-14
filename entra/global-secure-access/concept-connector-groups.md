@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/entra/global-secure-access/concept-connector-groups
-read_on: 2026-12-12
-checked_on: 2026-12-12
-etag: "rok/g/U42OcLxDFh+VtGCzSUG+I="
-last_modified: Sat, 05 Dec 2026 09:50:34 GMT
-learn_updated_at: 2026-10-15T17:42:00.0000000Z
+read_on: 2026-12-14
+checked_on: 2026-12-14
+etag: "01ZF5GRCxhrfKWAyVpsc8IJF2q4="
+last_modified: Mon, 14 Dec 2026 08:47:08 GMT
+learn_updated_at: 2026-12-14T08:41:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/global-secure-access/concept-connector-groups
-sha256: ac559e3e537b290835a94623a652ab9ecd9ecadbec0eb92b0383cb4269d21a58
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: 26c594033b328ed5f99d7e126a97d28da41cba824e837efc55cb853084cb2372
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Microsoft Entra Private Network Connector Groups - Global Secure Access
 
@@ -91,13 +91,9 @@ Random is the default traffic routing method. New requests for a Global Secure A
 
 Session persistence, also called session affinity, consistently routes every request from a given user and device to the same connector within a group for the duration of a session. This approach is useful for applications that rely on connector egress IP for authentication and access control lists (ACLs). It ensures continuity and reduces the need for repeated authentication or data retrieval.
 
-### Performance (preview)
+### Performance
 
 Performance ensures user traffic is automatically routed to the connector with the lowest network latency, measured by Round-Trip Time (RTT). This ensures that users are served by the connector that can deliver the fastest response, which is particularly beneficial in deployments with geographically distributed connectors and end users.
-
-Note
-
-Performance mode is currently in preview. For more information, see the [Microsoft Entra preview terms](https://azure.microsoft.com/support/legal/preview-supplemental-terms/).
 
 Tip
 

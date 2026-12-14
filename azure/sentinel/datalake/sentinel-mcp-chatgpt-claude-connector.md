@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/azure/sentinel/datalake/sentinel-mcp-chatgpt-claude-connector
-read_on: 2026-12-12
-checked_on: 2026-12-12
+read_on: 2026-12-14
+checked_on: 2026-12-14
 etag: "z13lf54r5me5f7XZzE6i4RYgeFs="
 last_modified: Sat, 05 Dec 2026 09:20:05 GMT
 learn_updated_at: 2026-12-05T08:32:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/azure/sentinel/datalake/sentinel-mcp-chatgpt-claude-connector
-sha256: cf4dc9e949c28f0a0ea648d1465d02be078f445a1b9e50801122e16d7ebc7aec
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: 8b5d5f86b3978dfa0d32c30e51d2903d9dc2def401dfba0ae0c49d58b18db5e8
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Use the Microsoft Sentinel MCP connector in ChatGPT or Claude - Microsoft Security
 
@@ -81,7 +81,7 @@ Note
 2. Go back to **Apps & connectors** and select **Create Connector**.
 3. Provide the following required details:
     - **Connector name:** For example, `Microsoft  MCP`
-    - **MCP Server URL:**`https://sentinel.microsoft.com/mcp/data-exploration`
+    - **MCP Server URL:** `https://sentinel.microsoft.com/mcp/data-exploration`
     - **Client ID:** The **Application (client) ID** of the Microsoft Entra application you created previously.
 4. When prompted, complete the OAuth consent flow. Once the MCP connector authenticates successfully, it appears in your ChatGPT connector list.
 
@@ -99,7 +99,7 @@ To create and use a custom Microsoft Sentinel MCP connector in Claude, complete 
 1. Go to https://claude.ai/customize/connectors, to create a new custom connector. Select the **+** icon and choose **Add a custom connector**.
 2. Provide the following required details:
     - **Connector name:** For example, `Microsoft Sentinel MCP`
-    - **MCP Server URL:**`https://sentinel.microsoft.com/mcp/data-exploration`
+    - **MCP Server URL:** `https://sentinel.microsoft.com/mcp/data-exploration`
     - **Client ID:** The **Application (client) ID** of the Microsoft Entra application you created previously.
     - **OAuth Client Secret:** The client secret of the Microsoft Entra application you created previously.
 3. When prompted, complete the OAuth consent flow. Once the MCP connector authenticates successfully by using the Microsoft Entra credentials, it appears in your Claude connector list.

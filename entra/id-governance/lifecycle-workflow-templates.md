@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/entra/id-governance/lifecycle-workflow-templates
-read_on: 2026-12-12
-checked_on: 2026-12-12
+read_on: 2026-12-14
+checked_on: 2026-12-14
 etag: "X4auH80cS5INMAPd1E50dNeOLqc="
 last_modified: Sat, 05 Dec 2026 08:58:57 GMT
 learn_updated_at: 2026-11-17T08:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/id-governance/lifecycle-workflow-templates
-sha256: bd228d35da032dacffc44bf9d5be127cdd52def35bc7273ef2424a1b59533e9d
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: 30b414c7552e19d1c9d10fa0b159e0844f9519356fae9698295a27cf2d7d9f06
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Lifecycle Workflows templates and categories - Microsoft Entra ID Governance
 
@@ -105,7 +105,7 @@ The default specific parameters and properties for the **Onboard pre-hire employ
 | Days from event | -7 | ✔️ |
 | Event timing | Before | ❌ |
 | Event User attribute | EmployeeHireDate | ❌ |
-| Scope | Depends on trigger. **Rule based**: Time based attribute, Attribute changes.**Group membership change**: Group based. | ✔️ |
+| Scope | Depends on trigger. **Rule based**: Time based attribute, Attribute changes. **Group membership change**: Group based. | ✔️ |
 | Tasks | **Generate TAP And Send Email** | ✔️ |
 
 For a tutorial on setting up a workflow that uses the **Onboard pre-hire employee** template, see: [Automate employee onboarding tasks before their first day of work with the Microsoft Entra admin center](tutorial-onboard-custom-workflow-portal).
@@ -126,7 +126,7 @@ The default specific parameters for the **Onboard new hire employee** template a
 | Days from event | 0 | ❌ |
 | Event timing | On | ❌ |
 | Event User attribute | EmployeeHireDate, createdDateTime | ✔️ |
-| Scope | Depends on trigger. **Rule based**: Time based attribute, Attribute changes.**Group membership change**: Group based. | ✔️ |
+| Scope | Depends on trigger. **Rule based**: Time based attribute, Attribute changes. **Group membership change**: Group based. | ✔️ |
 | Tasks | **Add User To Group**, **Enable User Account**, **Send Welcome Email** | ✔️ |
 
 ### Post-Onboarding of an employee
@@ -145,7 +145,7 @@ The default specific parameters for the **Post-Onboarding of an employee** templ
 | Days from event | 7 | ✔️ |
 | Event timing | After | ❌ |
 | Event User attribute | EmployeeHireDate, createdDateTime | ✔️ |
-| Scope | Depends on trigger. **Rule based**: Time based attribute, Attribute changes.**Group membership change**: Group based. | ✔️ |
+| Scope | Depends on trigger. **Rule based**: Time based attribute, Attribute changes. **Group membership change**: Group based. | ✔️ |
 | Tasks | **Add User To Group**, **Add user to selected teams** | ✔️ |
 
 ### Real-time employee change
@@ -200,7 +200,7 @@ The default specific parameters for the **Pre-Offboarding of an employee** templ
 | Days from event | 7 | ✔️ |
 | Event timing | Before | ❌ |
 | Event User attribute | employeeLeaveDateTime | ❌ |
-| Scope | Depends on trigger. **Rule based**: Time based attribute, Attribute changes.**Group membership change**: Group based. | ✔️ |
+| Scope | Depends on trigger. **Rule based**: Time based attribute, Attribute changes. **Group membership change**: Group based. | ✔️ |
 | Tasks | **Remove user from selected groups**, **Remove user from selected Teams** | ✔️ |
 
 ### Offboard an employee
@@ -219,7 +219,7 @@ The default specific parameters for the **Offboard an employee** template are as
 | Days from event | 0 | ✔️ |
 | Event timing | On | ❌ |
 | Event User attribute | employeeLeaveDateTime | ❌ |
-| Scope | Depends on trigger. **Rule based**: Time based attribute, Attribute changes.**Group membership change**: Group based. | ✔️ |
+| Scope | Depends on trigger. **Rule based**: Time based attribute, Attribute changes. **Group membership change**: Group based. | ✔️ |
 | Tasks | **Disable User Account**, **Remove user from all groups**, **Remove user from all Teams** | ✔️ |
 
 ### Post-Offboarding of an employee
@@ -236,7 +236,7 @@ The default specific parameters for the **Post-Offboarding of an employee** temp
 | Trigger Type | Time based attribute, Attribute changes, Group Membership change | ✔️ |
 | Trigger details | Depends on trigger type selection.  • **Time based**: Days from event, Event timing, Event user attribute • **Attribute changes**: Trigger attribute • **Group membership changes**: Added to group/Remove from group | ✔️ |
 | Event User attribute | employeeLeaveDateTime | ❌ |
-| Scope | Depends on trigger. **Rule based**: Time based attribute, Attribute changes.**Group membership change**: Group based. | ✔️ |
+| Scope | Depends on trigger. **Rule based**: Time based attribute, Attribute changes. **Group membership change**: Group based. | ✔️ |
 | Tasks | **Remove all licenses for user**, **Remove user from all Teams**, **Delete User Account** | ✔️ |
 
 For a tutorial on setting up a workflow that uses the **Post-Offboarding of an employee** template, see: [Automate employee offboarding tasks after their last day of work with the Microsoft Entra admin center](tutorial-scheduled-leaver-portal).
@@ -254,7 +254,7 @@ The default specific parameters for the **Employee group membership changes** te
 | Category | mover | ❌ |
 | Trigger Type | Attribute changes, Group Membership change | ✔️ |
 | Trigger details | Depends on trigger type selection.  • **Attribute changes**: Trigger attribute • **Group membership changes**: Added to group/Remove from group | ✔️ |
-| Scope | Depends on trigger. **Rule based**: Attribute changes.**Group membership change**: Group based. | ✔️ |
+| Scope | Depends on trigger. **Rule based**: Attribute changes. **Group membership change**: Group based. | ✔️ |
 | Tasks | **Remove all access package assignments for user** (scheduled removal defaulting to 15 days), **Remove user from selected Teams**, **Send email to notify manager of user move** | ✔️ |
 
 ### Employee job profile change
@@ -270,7 +270,7 @@ The default specific parameters for the **Employee job profile change** template
 | Category | mover | ❌ |
 | Trigger Type | Attribute changes, Group Membership change | ✔️ |
 | Trigger details | Depends on trigger type selection.  • **Attribute changes**: Trigger attribute • **Group membership changes**: Added to group/Remove from group | ✔️ |
-| Scope | Depends on trigger. **Rule based**: Attribute changes.**Group membership change**: Group based. | ✔️ |
+| Scope | Depends on trigger. **Rule based**: Attribute changes. **Group membership change**: Group based. | ✔️ |
 | Tasks | **Send email to notify manager of user move**, **Remove all access package assignments for user** (scheduled removal defaulting to 15 days), **Remove user from selected groups**, **Remove user from selected Teams**, **Request user access package assignment** | ✔️ |
 
 For a tutorial on setting up a workflow that uses the **Employee job profile change** template, see: [Automate employee mover tasks when they change jobs using the Microsoft Entra admin center](tutorial-mover-custom-workflow-portal).
@@ -291,7 +291,7 @@ The default specific parameters for the **Pre-Offboard inactive users** template
 | Days of inactivity | 90 | ✔️ |
 | Event timing | Before | ❌ |
 | Event User attribute | lastSuccessfulSignInDateTime | ❌ |
-| Scope | Depends on trigger. **Rule based**: Time based attribute, Attribute changes.**Group membership change**: Group based. | ✔️ |
+| Scope | Depends on trigger. **Rule based**: Time based attribute, Attribute changes. **Group membership change**: Group based. | ✔️ |
 | Tasks | **Disable user account**, **Send inactivity notification email** | ✔️ |
 
 ### Offboard inactive users
@@ -310,7 +310,7 @@ The default specific parameters for the **Offboard inactive users** template are
 | Days from event | 120 | ✔️ |
 | Event timing | After | ❌ |
 | Event User attribute | lastSuccessfulSignInDateTime | ❌ |
-| Scope | Depends on trigger. **Rule based**: Time based attribute, Attribute changes**Group membership change**: Group based. | ✔️ |
+| Scope | Depends on trigger. **Rule based**: Time based attribute, Attribute changes **Group membership change**: Group based. | ✔️ |
 | Tasks | **Disable user account**, **Send inactivity notification email** | ✔️ |
 
 ### Transition agent sponsorships when a sponsor leaves
@@ -327,7 +327,7 @@ The default specific parameters for the **Transition agent sponsorships when a s
 | Days from event | 0 | ✔️ |
 | Event timing | On | ❌ |
 | Event User attribute | employeeLeaveDateTime | ❌ |
-| Scope | Depends on trigger. **Rule based**: Time based attribute, Attribute changes.**Group membership change**: Group based. | ✔️ |
+| Scope | Depends on trigger. **Rule based**: Time based attribute, Attribute changes. **Group membership change**: Group based. | ✔️ |
 | Tasks | **Send email to manager about sponsorship changes**, **Send email to co-sponsors about sponsor changes**, **Transfer agent sponsorships to manager** | ✔️ |
 
 ### Transition agent sponsorships when a sponsor changes roles
@@ -341,5 +341,5 @@ The default specific parameters for the **Transition agent sponsorships when a s
 | Category | Mover | ❌ |
 | Trigger Type | Attribute changes, Group Membership change | ✔️ |
 | Trigger details | Depends on trigger type selection.  • **Attribute changes**: Trigger attribute • **Group membership changes**: Added to group/Remove from group | ✔️ |
-| Scope | Depends on trigger. **Rule based**: Attribute changes.**Group membership change**: Group based. | ✔️ |
+| Scope | Depends on trigger. **Rule based**: Attribute changes. **Group membership change**: Group based. | ✔️ |
 | Tasks | **Send email to manager about sponsorship changes**, **Send email to co-sponsors about sponsor changes**, **Transfer agent sponsorships to manager** | ✔️ |

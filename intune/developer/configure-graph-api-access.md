@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/intune/developer/configure-graph-api-access
-read_on: 2026-12-12
-checked_on: 2026-12-12
+read_on: 2026-12-14
+checked_on: 2026-12-14
 etag: "+oI9QIkphMUd3kkvDLVORsgGxXs="
 last_modified: Fri, 04 Dec 2026 03:12:56 GMT
 learn_updated_at: 2026-10-22T07:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/developer/configure-graph-api-access
-sha256: 5c05dfd90ad5b3e8df787f7a756001b27ac33a2cd3e252374d0f8adf8672abee
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: 99ff0ec8e8e8c8ffa4094df90702695b30b791010fa4c30804f7e2f1fb96e45e
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # How to Use Microsoft Entra ID to Access Intune APIs in Microsoft Graph - Microsoft Intune
 
@@ -133,7 +133,7 @@ To learn more:
 
 When you grant permission to Microsoft Graph, you can specify the following scopes to control access to Intune features: The following table summarizes the Intune API permission scopes. The first column shows the name of the feature as displayed in the [Microsoft Intune admin center](https://go.microsoft.com/fwlink/?linkid=2109431) and the second column provides the permission scope name.
 
-| *Enable Access*setting | Scope name |
+| *Enable Access* setting | Scope name |
 | --- | --- |
 | **Perform user-impacting remote actions on Microsoft Intune devices** | DeviceManagementManagedDevices.PrivilegedOperations.All |
 | **Read and write Microsoft Intune devices** | DeviceManagementManagedDevices.ReadWrite.All |

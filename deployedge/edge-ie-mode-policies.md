@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/deployedge/edge-ie-mode-policies
-read_on: 2026-12-12
-checked_on: 2026-12-12
+read_on: 2026-12-14
+checked_on: 2026-12-14
 etag: "wzXHO9ZZryTUkx/eX2QESIIyR0M="
 last_modified: Fri, 04 Dec 2026 03:49:35 GMT
 learn_updated_at: 2026-11-04T19:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/deployedge/edge-ie-mode-policies
-sha256: 6ca30632541c49a90ea31258e1e3b0684ef86542314c0bbf159e9f1cf3157aec
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: 9990ffd4f2057e0fc65b2238375491cbdecaff62c19ca4e562665c258defbf63
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Configure IE mode Policies
 
@@ -65,7 +65,7 @@ There are two options for identifying which sites should open in IE mode:
 You can use the following group policies to configure specific sites to open in IE mode:
 
 - Use the Enterprise Mode IE website list (Internet Explorer)
-- Configure the Enterprise Mode Site List (Microsoft Edge, version 78 or later)This policy lets you create a separate Enterprise Mode Site list for Microsoft Edge. Enabling this policy overrides the settings in the "Use the Enterprise Mode IE website list" policy, if "Configure Internet Explorer integration" is enabled. Disabling or not configuring this policy doesn't affect the default behavior of the "Configure Internet Explorer integration" policy.
+- Configure the Enterprise Mode Site List (Microsoft Edge, version 78 or later) This policy lets you create a separate Enterprise Mode Site list for Microsoft Edge. Enabling this policy overrides the settings in the "Use the Enterprise Mode IE website list" policy, if "Configure Internet Explorer integration" is enabled. Disabling or not configuring this policy doesn't affect the default behavior of the "Configure Internet Explorer integration" policy.
     Note
 
     It is not mandatory to configure the Microsoft Edge policy. Many organizations use this as an override, allowing them to target the current Site List at all users with the IE policy, and more easily target an updated version to pilot uses with the Microsoft Edge policy.

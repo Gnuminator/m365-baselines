@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/defender-endpoint/device-control-policies
-read_on: 2026-12-12
-checked_on: 2026-12-12
-etag: "5/lLc95wxM1QXTY9ik0+uBjvjoc="
-last_modified: Sat, 05 Dec 2026 09:03:18 GMT
-learn_updated_at: 2026-12-05T08:32:00.0000000Z
+read_on: 2026-12-14
+checked_on: 2026-12-14
+etag: "1vFpapcQGiE4drCajGjZyXaiqjM="
+last_modified: Mon, 14 Dec 2026 08:45:30 GMT
+learn_updated_at: 2026-12-14T08:35:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/defender-endpoint/device-control-policies
-sha256: cd4eec5df8cc5ba6da7629a4733487308e1c1412fff2382e2ef42d34bd1b7b94
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: cce5005fe5ed5245f8ba0c6c9f40bfe12eecf9cf7cb3fdbafb95630e2f5809f2
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Device control policies in Microsoft Defender for Endpoint - Microsoft Defender for Endpoint
 
@@ -172,7 +172,7 @@ Device control policies define access (called an entry) for a set of devices. En
 
 | Entry setting | Options |
 | --- | --- |
-| AccessMask | Applies the action only if the access operations match the access mask - The access mask is the bit-wise OR of the access values:1 - Device Read - Allows inspection of device-level metadata and mounting. Allows ability to view files.2 - Device Write - Grants ability to format or reconfigure the device.4 - Device Execute - Allows renaming the USB in Explorer (a form of execution at the system level).8 - File Read - Enables viewing and browsing of stored content on the external device.16 - File Write - Permits editing, copying, or deleting files and folders on the external device.32 - File Execute - Enables launching of executable content from the external device.64 - PrintFor example:Device Read, Write, and Execute = 7 (1+2+4)Device Read, Disk Read = 9 (1+8) |
+| AccessMask | Applies the action only if the access operations match the access mask - The access mask is the bit-wise OR of the access values: 1 - Device Read - Allows inspection of device-level metadata and mounting. Allows ability to view files. 2 - Device Write - Grants ability to format or reconfigure the device. 4 - Device Execute - Allows renaming the USB in Explorer (a form of execution at the system level). 8 - File Read - Enables viewing and browsing of stored content on the external device. 16 - File Write - Permits editing, copying, or deleting files and folders on the external device. 32 - File Execute - Enables launching of executable content from the external device. 64 - Print For example: Device Read, Write, and Execute = 7 (1+2+4) Device Read, Disk Read = 9 (1+8) |
 | Action | Allow  Deny  AuditAllow  AuditDeny |
 | Notification | None (default)  An event is generated  The user receives notification |
 
@@ -218,7 +218,7 @@ Entries can be further scoped to specific users and devices. For example, allow 
 | Policy | Included Device Groups | Excluded Device Groups | Entry(ies) |
 | --- | --- | --- | --- |
 | Read only access for USBs | All Removable storage devices | Writeable USBs | Read Only Access |
-| Write access for USBs | Writeable USBs |  | Write Access for User 1Write Access for User 2 on Device Group A |
+| Write access for USBs | Writeable USBs |  | Write Access for User 1 Write Access for User 2 on Device Group A |
 
 All of the conditions in the entry must be true for the action to be applied.
 
@@ -251,10 +251,10 @@ The following table provides more context for the XML code snippet:
 | Property name | Description | Option |
 | --- | --- | --- |
 | `Entry Id` | GUID, a unique ID, represents the entry and is used in reporting and troubleshooting. | You can generate the GUID by using PowerShell. |
-| `Type` | Defines the action for the removable storage groups in `IncludedIDList`. - `Allow`- `Deny`- `AuditAllowed`: Defines notification and event when access is allowed - `AuditDenied`: Defines notification and event when access is denied; works together with a `Deny` entry. When there are conflict types for the same media, the system applies the first one in the policy. An example of a conflict type is `Allow` and `Deny`. | - `Allow`- `Deny`- `AuditAllowed`- `AuditDenied` |
+| `Type` | Defines the action for the removable storage groups in `IncludedIDList`. - `Allow` - `Deny`- `AuditAllowed`: Defines notification and event when access is allowed - `AuditDenied`: Defines notification and event when access is denied; works together with a `Deny` entry. When there are conflict types for the same media, the system applies the first one in the policy. An example of a conflict type is `Allow` and `Deny`. | - `Allow` - `Deny`- `AuditAllowed` - `AuditDenied` |
 | `Option` | If type is `Allow` | - `0`: nothing - `4`: disable `AuditAllowed` and `AuditDenied` for this entry. If `Allow` occurs and the `AuditAllowed` setting is configured, events aren't generated. |
 | `Option` | If type is `Deny` | - `0`: nothing - `4`: disable `AuditDenied` for this Entry. If Block occurs and the `AuditDenied` is setting configured, the system doesn't show notifications. |
-| `Option` | If type is `AuditAllowed` | - `0`: nothing- `1`: nothing - `2`: send event |
+| `Option` | If type is `AuditAllowed` | - `0`: nothing - `1`: nothing - `2`: send event |
 | `Option` | If type is `AuditDenied` | - `0`: nothing - `1`: show notification - `2`: send event - `3`: show notification and send event |
 | `AccessMask` | Defines the access | See the following section Understand mask access |
 | `Sid` | Local user SID or user SID group, or the SID of the Microsoft Entra object or the Object ID. It defines whether to apply this policy over a specific user or user group. One entry can have a maximum of one SID and an entry without any SID means to apply the policy over the device. | SID |
@@ -306,12 +306,12 @@ The following table provides more context for the JSON code snippet:
 | Property name | Description | Options |
 | --- | --- | --- |
 | `id` | GUID, a unique ID, represents the entry and is used in reporting and troubleshooting. | You can generate the ID by using PowerShell. |
-| `enforcement $type` | Defines the action for the removable storage groups in `includedGroups`. - `allow`- `deny`- `auditAllow`: Defines notification and event when access is allowed - `AuditDeny`: Defines notification and event when access is denied; has to work together with the Deny entry. When there are conflict types for the same media, the system applies the first one in the policy. An example of a conflict type is Allow and Deny. | The `enforcement $type` attribute can be one of the following values:- `allow`- `deny`- `auditAllow`- `auditDeny` |
+| `enforcement $type` | Defines the action for the removable storage groups in `includedGroups`. - `allow` - `deny`- `auditAllow`: Defines notification and event when access is allowed - `AuditDeny`: Defines notification and event when access is denied; has to work together with the Deny entry. When there are conflict types for the same media, the system applies the first one in the policy. An example of a conflict type is Allow and Deny. | The `enforcement $type` attribute can be one of the following values: - `allow` - `deny`- `auditAllow` - `auditDeny` |
 | `enforcement $options` | If enforcement $type is allow | `disable_audit_allow`: If Allow occurs and the auditAllow is setting configured, the system doesn't send events. |
 | `enforcement $options` | If enforcement $type is deny | `disable_audit_deny`: If Block happens and the auditDeny is setting configured, the system doesn't show notifications or send events. |
 | `enforcement $options` | If enforcement $type is auditAllow | `send_event`: Sends telemetry |
 | `enforcement $options` | If enforcement $type is auditDeny | - `send_event`: Sends telemetry - `show_notification`: Displays block message to user |
-| `$type` | The type of entry. The type determines the operations that can be protected by device control | The `$type` attributes can be any of the following values:- `removableMedia`- `appleDevice`- `PortableDevice`- `bluetoothDevice` |
+| `$type` | The type of entry. The type determines the operations that can be protected by device control | The `$type` attributes can be any of the following values: - `removableMedia` - `appleDevice` - `PortableDevice` - `bluetoothDevice` |
 | `access` | A list of operations that this entry grants | See the next section, "Understand access on Mac" |
 
 #### Understand access (Mac)
@@ -380,7 +380,7 @@ The devices that are in scope for the policy determined by a list of included gr
 | `FriendlyNameId` | The friendly name in Windows Device Manager | Y | N | Y |
 | `PrimaryId` | The type of the device | Y | Y | Y |
 | `VID_PID` | Vendor ID is the four-digit vendor code that the USB committee assigns to the vendor. Product ID is the four-digit product code that the vendor assigns to the device. Wildcards are supported. For example, `0751_55E0` | Y | N | Y |
-| `PrinterConnectionId` | The type of printer connection: - `USB`: A printer connected through USB port of a computer. - `Network`: A network printer is a printer that is accessible by network connection, making it usable by other computers connected to the network.- `Corporate`: A corporate printer is a print queue shared through on-premises Windows Print Server.- `Universal`: Universal Print is a modern print solution that organizations can use to manage their print infrastructure through cloud services from Microsoft. [What is Universal Print? - Universal Print | Microsoft Docs](/en-us/universal-print/discover-universal-print)- `File`: 'Microsoft Print to PDF' and 'Microsoft XPS Document Writer' or other printers using a FILE: or PORTPROMPT: port- `Custom`: printer that isn't connecting through Microsoft print port- `Local`: printer not any of previously mentioned types. For example, print through RDP or redirect printers | N | N | Y |
+| `PrinterConnectionId` | The type of printer connection: - `USB`: A printer connected through USB port of a computer. - `Network`: A network printer is a printer that is accessible by network connection, making it usable by other computers connected to the network. - `Corporate`: A corporate printer is a print queue shared through on-premises Windows Print Server. - `Universal`: Universal Print is a modern print solution that organizations can use to manage their print infrastructure through cloud services from Microsoft. [What is Universal Print? - Universal Print | Microsoft Docs](/en-us/universal-print/discover-universal-print)- `File`: 'Microsoft Print to PDF' and 'Microsoft XPS Document Writer' or other printers using a FILE: or PORTPROMPT: port- `Custom`: printer that isn't connecting through Microsoft print port- `Local`: printer not any of previously mentioned types. For example, print through RDP or redirect printers | N | N | Y |
 | `BusId` | Information about the device (for more information, see the sections that follow this table) | Y | N | N |
 | `DeviceId` | Information about the device (for more information, see the sections that follow this table) | Y | N | N |
 | `HardwareId` | Information about the device (for more information, see the sections that follow this table) | Y | N | N |
@@ -444,8 +444,8 @@ There are two types of groups: Printer Device and Removable Storage. The followi
 
 | Group type | Properties |
 | --- | --- |
-| Printer device | - `FriendlyNameId`- `PrimaryId`- `PrinterConnectionId`- `VID_PID` |
-| Removable storage | - `BusId`- `DeviceId`- `FriendlyNameId`- `HardwareId`- `InstancePathId`- `PID`- `PrimaryId`- `SerialNumberId`- `VID`- `VID_PID` |
+| Printer device | - `FriendlyNameId` - `PrimaryId` - `PrinterConnectionId` - `VID_PID` |
+| Removable storage | - `BusId` - `DeviceId` - `FriendlyNameId` - `HardwareId` - `InstancePathId` - `PID`- `PrimaryId` - `SerialNumberId` - `VID`- `VID_PID` |
 
 # [XML (Windows)](#tab/XML)
 The following XML snippet shows the syntax for matching groups:
@@ -466,7 +466,7 @@ The following table describes properties for groups.
 | --- | --- | --- |
 | `Group Id` | GUID, a unique ID, represents the group and to be used in the policy. | You can generate the ID through PowerShell. |
 | `Type` | The type of the group | Device (Default) The other types of groups (`File`, `VPNConnection`, `PrintJob`, `Network`) can be used for advanced conditions. The type for groups used with rules is `Device`, which is the default. |
-| `MatchType` | The matching algorithm used | - `MatchAny`- `MatchAll`- `MatchExcludeAll`- `MatchExcludeAny` |
+| `MatchType` | The matching algorithm used | - `MatchAny` - `MatchAll` - `MatchExcludeAll` - `MatchExcludeAny` |
 | `DescriptionIdList` | The list of properties evaluated for inclusion in the group | See DescriptionIdList properties (section after this table) |
 
 #### DescriptionIdList properties
@@ -482,7 +482,7 @@ The properties described in the following table can be included in the `Descript
 | `FriendlyNameId` | String attached to the device, like `Generic Flash Disk USB Device`. It corresponds to the friendly name in Device Manager in Windows. |
 | `BusId` | For example, `USB`, `SCSI` |
 | `SerialNumberId` | You can find `SerialNumberId` from Device instance path in Device Manager in Windows. For example, `03003324080520232521` is `SerialNumberId` in `USBSTOR\DISK&VEN__USB&PROD__SANDISK_3.2GEN1&REV_1.00\03003324080520232521&0` |
-| `VID_PID` | - Vendor ID is the four-digit vendor code that the USB committee assigns to the vendor. - Product ID is the four-digit product code that the vendor assigns to the device. It supports wildcards.- To transform Device instance path to Vendor ID and Product ID format, use Standard USB Identifiers. Here are some examples: `0751_55E0`: match this exact VID/PID pair `_55E0`: match any media with `PID=55E0``0751_`: match any media with `VID=0751` |
+| `VID_PID` | - Vendor ID is the four-digit vendor code that the USB committee assigns to the vendor. - Product ID is the four-digit product code that the vendor assigns to the device. It supports wildcards. - To transform Device instance path to Vendor ID and Product ID format, use Standard USB Identifiers. Here are some examples: `0751_55E0`: match this exact VID/PID pair `_55E0`: match any media with `PID=55E0` `0751_`: match any media with `VID=0751` |
 | `DeviceEncryptionStateId` | The BitLocker encryption state - `Plain` or `BitlockerEncrpted` |
 
 Here are some examples of device group definitions in the device control samples repository:
@@ -521,9 +521,9 @@ The query supports all, and (same as all), any, or (same as any) types. This is 
 
 The following values are supported as clauses:
 
-| Clause`$type` | Value | Description |
+| Clause `$type` | Value | Description |
 | --- | --- | --- |
-| `primaryId` | One of: - `apple_devices`- `removable_media_devices`- `portable_devices`- `bluetooth_devices` |  |
+| `primaryId` | One of: - `apple_devices` - `removable_media_devices` - `portable_devices` - `bluetooth_devices` |  |
 | `vendorId` | four-digit hexadecimal string | Matches a device's vendor ID |
 | `productId` | four-digit hexadecimal string | Matches a device's product ID |
 | `serialNumber` | string | Matches a device's serial number. Doesn't match if the device doesn't have a serial number. |

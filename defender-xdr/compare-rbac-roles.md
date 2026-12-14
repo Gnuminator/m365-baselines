@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/defender-xdr/compare-rbac-roles
-read_on: 2026-12-12
-checked_on: 2026-12-12
+read_on: 2026-12-14
+checked_on: 2026-12-14
 etag: "4WtNwemWjfZILJPjMWQLwqdVit8="
 last_modified: Thu, 10 Dec 2026 19:54:12 GMT
 learn_updated_at: 2026-12-10T18:45:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/defender-xdr/compare-rbac-roles
-sha256: 6640dae65fb9f97614e82955a75f4399b5940609ba127e9122565290b9485760
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: daf61287a4c275cee01d742e055def80adb291eaaab70e7f7e9c8f1bf5bc6543
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Map Microsoft Defender unified role-based access control (RBAC) permissions - Microsoft Defender XDR
 
@@ -73,30 +73,30 @@ You configured Email & collaboration permissions in the Defender portal at https
 
 | Email & collaboration permission | Type | Microsoft Defender unified RBAC permission |
 | --- | --- | --- |
-| Global Reader | Role group | Security operations \ Security data \ Security data basics (read)Security operations \ Raw data (Email & collaboration) \ Email & collaboration metadata (read)Security operations \ Security data \ Response (manage)Authorization and settings \ Security settings \ Core security settings (read)Authorization and settings \ System setting (read)Security operations \ Raw data (Email & collaboration) \ Email & collaboration content: Quarantine Emails (read) |
-| Organization Management | Role group | Security operations \ Security data \ Security data basics (read)Security operations \ Security data \ Alerts (manage)Security operations \ Raw data (Email & collaboration) \ Email & collaboration metadata (read)Security operations \ Security data \ Response (manage)Security operations \ Security data \ Email advanced actions (manage)Security operations \ Security data \ Email quarantine (manage)Authorization and settings \ Authorization (Read and manage)Authorization and settings \ Security setting (All permissions)Authorization and settings \ System settings (Read and manage)Security operations \ Raw data (Email & collaboration) \ Email & collaboration content: Quarantine Emails (read) |
-| Security Administrator | Role group | Security operations \ Security data \ Security data basics (read)Security operations \ Security data \ Alerts (manage)Security operations \ Raw data (Email & collaboration) \ Email & collaboration metadata (read)Security operations \ Security data \ Response (manage)Security operations \ Security data \ Email quarantine (manage)Authorization and settings \ Authorization (read)Authorization and settings \ Security setting (All permissions)Authorization and settings \ System settings (Read and manage)Security operations \ Raw data (Email & collaboration) \ Email & collaboration content: Quarantine Emails (read) |
-| Security Reader | Role group | Security operations \ Security data \ Security data basics (read)Security operations \ Raw data (Email & collaboration) \ Email & collaboration metadata (read)Security operations \ Security data \ Response (manage)Authorization and settings \ Security settings \ Core security settings (read)Authorization and settings \ System setting (read)Security operations \ Raw data (Email & collaboration) \ Email & collaboration content: Quarantine Emails (read) |
-| Security Operator | Role group | Security operations \ Security data \ Security data basics (read)Security operations \ Security data \ Alerts (manage)Security operations \ Raw data (Email & collaboration) \ Email & collaboration metadata (read)Security operations \ Security data \ Response (manage)Authorization and settings \ Security settings \ Core security settings (read)Authorization and settings \ System setting (read)Security operations \ Raw data (Email & collaboration) \ Email & collaboration content: Quarantine Emails (read) |
+| Global Reader | Role group | Security operations \ Security data \ Security data basics (read) Security operations \ Raw data (Email & collaboration) \ Email & collaboration metadata (read) Security operations \ Security data \ Response (manage) Authorization and settings \ Security settings \ Core security settings (read) Authorization and settings \ System setting (read) Security operations \ Raw data (Email & collaboration) \ Email & collaboration content: Quarantine Emails (read) |
+| Organization Management | Role group | Security operations \ Security data \ Security data basics (read) Security operations \ Security data \ Alerts (manage) Security operations \ Raw data (Email & collaboration) \ Email & collaboration metadata (read) Security operations \ Security data \ Response (manage) Security operations \ Security data \ Email advanced actions (manage) Security operations \ Security data \ Email quarantine (manage) Authorization and settings \ Authorization (Read and manage) Authorization and settings \ Security setting (All permissions) Authorization and settings \ System settings (Read and manage) Security operations \ Raw data (Email & collaboration) \ Email & collaboration content: Quarantine Emails (read) |
+| Security Administrator | Role group | Security operations \ Security data \ Security data basics (read) Security operations \ Security data \ Alerts (manage) Security operations \ Raw data (Email & collaboration) \ Email & collaboration metadata (read) Security operations \ Security data \ Response (manage) Security operations \ Security data \ Email quarantine (manage) Authorization and settings \ Authorization (read) Authorization and settings \ Security setting (All permissions) Authorization and settings \ System settings (Read and manage) Security operations \ Raw data (Email & collaboration) \ Email & collaboration content: Quarantine Emails (read) |
+| Security Reader | Role group | Security operations \ Security data \ Security data basics (read) Security operations \ Raw data (Email & collaboration) \ Email & collaboration metadata (read) Security operations \ Security data \ Response (manage) Authorization and settings \ Security settings \ Core security settings (read) Authorization and settings \ System setting (read) Security operations \ Raw data (Email & collaboration) \ Email & collaboration content: Quarantine Emails (read) |
+| Security Operator | Role group | Security operations \ Security data \ Security data basics (read) Security operations \ Security data \ Alerts (manage) Security operations \ Raw data (Email & collaboration) \ Email & collaboration metadata (read) Security operations \ Security data \ Response (manage) Authorization and settings \ Security settings \ Core security settings (read) Authorization and settings \ System setting (read) Security operations \ Raw data (Email & collaboration) \ Email & collaboration content: Quarantine Emails (read) |
 | Audit Manager | Role group | Security operations \ Security data \ Security data basics (read) |
 | Audit Reader | Role group | Security operations \ Security data \ Security data basics (read) |
-| Quarantine Administrator | Role group | Security operations \ Security data \ Email quarantine (manage)Security operations \ Raw data (Email & collaboration) \ Email & collaboration content: Quarantine Emails (read) |
-| Security Reader | Role | Security operations \ Security data \ Security data basics (read)Security operations \ Raw data (Email & collaboration) \ Email & collaboration metadata (read)Security operations \ Security data \ Response (manage)Authorization and settings \ Security settings (Read-only)Authorization and settings \ System setting (read)Security operations \ Raw data (Email & collaboration) \ Email & collaboration content: Quarantine Emails (read) |
-| Security Administrator | Role | Security operations \ Security data \ Security data basics (read)Security operations \ Security data \ Alerts (manage)Security operations \ Raw data (Email & collaboration) \ Email & collaboration metadata (read)Security operations \ Security data \ Response (manage)Security operations \ Security data \ Email quarantine (manage)Authorization and settings \ Authorization (read)Authorization and settings \ Security setting (All permissions)Authorization and settings \ System settings (Read and manage)Security operations \ Raw data (Email & collaboration) \ Email & collaboration content: Quarantine Emails (read) |
+| Quarantine Administrator | Role group | Security operations \ Security data \ Email quarantine (manage) Security operations \ Raw data (Email & collaboration) \ Email & collaboration content: Quarantine Emails (read) |
+| Security Reader | Role | Security operations \ Security data \ Security data basics (read) Security operations \ Raw data (Email & collaboration) \ Email & collaboration metadata (read) Security operations \ Security data \ Response (manage) Authorization and settings \ Security settings (Read-only) Authorization and settings \ System setting (read) Security operations \ Raw data (Email & collaboration) \ Email & collaboration content: Quarantine Emails (read) |
+| Security Administrator | Role | Security operations \ Security data \ Security data basics (read) Security operations \ Security data \ Alerts (manage) Security operations \ Raw data (Email & collaboration) \ Email & collaboration metadata (read) Security operations \ Security data \ Response (manage) Security operations \ Security data \ Email quarantine (manage) Authorization and settings \ Authorization (read) Authorization and settings \ Security setting (All permissions) Authorization and settings \ System settings (Read and manage) Security operations \ Raw data (Email & collaboration) \ Email & collaboration content: Quarantine Emails (read) |
 | Audit Logs | Role | Security operations \ Security data \ Security data basics (read) |
-| Manage Alerts | Role | Security operations \ Security data \ Security data basics (read)Security operations \ Security data \ Alerts (manage) |
+| Manage Alerts | Role | Security operations \ Security data \ Security data basics (read) Security operations \ Security data \ Alerts (manage) |
 | Preview | Role | Security operations \ Raw data (Email & collaboration) \ Email & collaboration content: All Emails (read) |
-| Quarantine | Role | Security operations \ Security data \ Email quarantine (manage)Security operations \ Raw data (Email & collaboration) \ Email & collaboration content: Quarantine Emails (read) |
+| Quarantine | Role | Security operations \ Security data \ Email quarantine (manage) Security operations \ Raw data (Email & collaboration) \ Email & collaboration content: Quarantine Emails (read) |
 | Role Management | Role | Authorization and settings \ Authorization (Read and manage) |
 | Search and Purge | Role | Security operations \ Security data \ Email advanced actions (manage) |
 | View-Only Manage Alerts | Role | Security operations \ Security data \ Security data basics (read) |
-| View-Only Recipients | Role | Security operations \ Security data \ Security data basics (read)Security operations \ Raw data (Email & collaboration) \ Email & collaboration metadata (read) |
+| View-Only Recipients | Role | Security operations \ Security data \ Security data basics (read) Security operations \ Raw data (Email & collaboration) \ Email & collaboration metadata (read) |
 | View-only Audit Logs | Role | Security operations \ Security data \ Security data basics (read) |
-| Compliance Administrator | Role | Security operations \ Security data \ Security data basics (read)Security operations \ Security data \ Alerts (manage) |
-| DLP Compliance Management | Role | Security operations \ Security data \ Security data basics (read)Security operations \ Security data \ Alerts (manage) |
-| Organization Configuration | Role | Security operations \ Security data \ Security data basics (read)Security operations \ Security data \ Alerts (manage) |
-| Record Management | Role | Security operations \ Security data \ Security data basics (read)Security operations \ Security data \ Alerts (manage) |
-| Retention Management | Role | Security operations \ Security data \ Security data basics (read)Security operations \ Security data \ Alerts (manage) |
+| Compliance Administrator | Role | Security operations \ Security data \ Security data basics (read) Security operations \ Security data \ Alerts (manage) |
+| DLP Compliance Management | Role | Security operations \ Security data \ Security data basics (read) Security operations \ Security data \ Alerts (manage) |
+| Organization Configuration | Role | Security operations \ Security data \ Security data basics (read) Security operations \ Security data \ Alerts (manage) |
+| Record Management | Role | Security operations \ Security data \ Security data basics (read) Security operations \ Security data \ Alerts (manage) |
+| Retention Management | Role | Security operations \ Security data \ Security data basics (read) Security operations \ Security data \ Alerts (manage) |
 | View-Only DLP Compliance Management | Role | Security operations \ Security data \ Security data basics (read) |
 | View-Only Record Management | Role | Security operations \ Security data \ Security data basics (read) |
 | View-Only Retention Management | Role | Security operations \ Security data \ Security data basics (read) |
@@ -123,10 +123,10 @@ In the **Activate workloads** experience in the Defender portal, the role groups
 
 | Exchange Online permission | Type | Microsoft Defender unified RBAC permission |
 | --- | --- | --- |
-| Hygiene Management | Role group | Security operations \ Security data \ Email quarantine (manage)Security operations \ Raw data (Email & collaboration) \ Email & collaboration metadata (read)Authorization and settings \ Security settings \ Core security settings (manage)Authorization and settings \ Security settings \ Detection tuning (manage) |
-| Organization Management | Role group | Security operations \ Raw data (email & collaboration) \ Email & collaboration metadata (read)Authorization and settings \ Security settings \ Core security settings (manage)Authorization and settings \ Security settings \ Detection tuning (manage)Authorization and settings \ System settings (Read and manage) |
-| Security Administrator | Role group | Authorization and settings \ Security settings \ Detection tuning (manage)Authorization and settings \ System settings (Read and manage) |
-| View-Only Organization Management | Role group | Security operations \ Raw data (Email & collaboration) \ Email & collaboration metadata (read)Authorization and settings \ Security settings (Read-only)Authorization and settings \ System settings (Read-only) |
+| Hygiene Management | Role group | Security operations \ Security data \ Email quarantine (manage) Security operations \ Raw data (Email & collaboration) \ Email & collaboration metadata (read) Authorization and settings \ Security settings \ Core security settings (manage) Authorization and settings \ Security settings \ Detection tuning (manage) |
+| Organization Management | Role group | Security operations \ Raw data (email & collaboration) \ Email & collaboration metadata (read) Authorization and settings \ Security settings \ Core security settings (manage) Authorization and settings \ Security settings \ Detection tuning (manage) Authorization and settings \ System settings (Read and manage) |
+| Security Administrator | Role group | Authorization and settings \ Security settings \ Detection tuning (manage) Authorization and settings \ System settings (Read and manage) |
+| View-Only Organization Management | Role group | Security operations \ Raw data (Email & collaboration) \ Email & collaboration metadata (read) Authorization and settings \ Security settings (Read-only) Authorization and settings \ System settings (Read-only) |
 | Tenant AllowBlockList Manager | Role | Authorization and settings \ Security settings \ Detection tuning (manage) |
 | View-only Recipients | Role | Security operations \ Raw data (email & collaboration) \ Email & collaboration metadata (read) |
 | Security Reader | Role group | Authorization and settings \ Security settings \ Core security settings (read) |
@@ -166,7 +166,7 @@ Important
 - [Activating SaaS Security integration with Defender unified RBAC](activate-defender-rbac) has the following results:
 
     - After activating Defender for Cloud Apps integration with Defender unified RBAC, most Microsoft Entra ID roles continue to function as before. Compliance Administrator and Compliance Data Administrator are exceptions and no longer retain tuning permissions.
-    - The following [built-in scoped roles in SaaS Security](/en-us/defender-cloud-apps/manage-admins#roles-and-permissions)are no longer supported:
+    - The following [built-in scoped roles in SaaS Security](/en-us/defender-cloud-apps/manage-admins#roles-and-permissions) are no longer supported:
         - **App/instance admin**
         - **User group admin**
         - **Cloud Discovery global admin**
@@ -225,17 +225,17 @@ If some users need only read access to Microsoft Sentinel SIEM raw data, they ca
 | --- | --- | --- | --- |
 | Security Analysts | Microsoft Sentinel Responder | Microsoft Sentinel's Resource Group | View data, incidents, workbooks, and other Microsoft Sentinel resources. Manage incidents (assign, dismiss, etc.) |
 | Security Analysts | Microsoft Sentinel Playbook Operator | Microsoft Sentinel's Resource Group (or the Resource Group where Playbooks are stored) | List, view and run playbooks. To attach playbooks to analytics rules, Microsoft Sentinel Contributor role is needed |
-| Security Analysts | Security Operator Unified RBAC role | Microsoft Defender portal | View, investigate, and respond to security threats alertsManage Microsoft Defender security settingsList of URBAC permissions equivalent for Security Operator Entra ID role are listed on this link:/defender-xdr/compare-rbac-roles#microsoft-entra-global-roles-access |
+| Security Analysts | Security Operator Unified RBAC role | Microsoft Defender portal | View, investigate, and respond to security threats alerts Manage Microsoft Defender security settings List of URBAC permissions equivalent for Security Operator Entra ID role are listed on this link: /defender-xdr/compare-rbac-roles#microsoft-entra-global-roles-access |
 | Security Engineer | Microsoft Sentinel Contributor | Microsoft Sentinel's Resource Group | View data, incidents, workbooks, and other Microsoft Sentinel resources. Manage incidents (assign, dismiss, etc.). Create and edit workbooks, analytics rules, and other Microsoft Sentinel resources. |
-| Security Engineer | Logic Apps Contributor | Microsoft Sentinel's Resource Group (or the Resource Group where Playbooks are stored) | Run and modify playbooks.Attach playbooks to analytics rules and automation rules. |
+| Security Engineer | Logic Apps Contributor | Microsoft Sentinel's Resource Group (or the Resource Group where Playbooks are stored) | Run and modify playbooks. Attach playbooks to analytics rules and automation rules. |
 | Security Engineer | Monitoring Contributor | Subscription and/or Resource group and/or An existing data collection rule | Create or edit data collection rules |
 | Security Engineer | Log Analytics Contributor | Microsoft Sentinel's Resource Group | Use the Search feature |
 | Security Engineer | Virtual Machine Contributor Azure Connected Machine Resource Administrator | Virtual machines, virtual machine scale sets Arc-enabled servers | Deploy DCR associations (i.e. to assign rules to the machine) |
 | Security Engineer | Template Spec Contributor | Microsoft Sentinel's Resource Group | Deploy v2.0 solutions from Content hub. |
-| Security Engineer | Security Administrator Unified RBAC role | Microsoft Defender portal | Monitor security-related policies across Microsoft Defender servicesManage security threats and alertsView reportsList of URBAC permissions equivalent for Security Administrator Entra ID role are listed on this link:/defender-xdr/compare-rbac-roles#microsoft-entra-global-roles-access |
+| Security Engineer | Security Administrator Unified RBAC role | Microsoft Defender portal | Monitor security-related policies across Microsoft Defender services Manage security threats and alerts View reports List of URBAC permissions equivalent for Security Administrator Entra ID role are listed on this link: /defender-xdr/compare-rbac-roles#microsoft-entra-global-roles-access |
 | Security Architect | Microsoft Sentinel Contributor | Microsoft Sentinel's Resource Group | View data, incidents, workbooks, and other Microsoft Sentinel resources. Manage incidents (assign, dismiss, etc.). Create and edit workbooks, analytics rules, and other Microsoft Sentinel resources. |
 | Security Architect | User Access Administrator | Microsoft Sentinel's Resource Group | This is privileged role! This permission is needed to onboard Microsoft Sentinel SIEM to Microsoft Defender portal. |
-| Security Architect | Security Administrator | Microsoft Entra ID tenant level | This is a privileged role! Users with this role have permissions to manage security-related features in the Microsoft 365 Defender portal, Microsoft Entra ID Protection, Microsoft Entra Authentication, Azure Information Protection, and Microsoft Purview compliance portal.This permission is needed to onboard Microsoft Sentinel SIEM to Microsoft Defender portal, offboard the workspace, or change primary/secondary workspace. |
+| Security Architect | Security Administrator | Microsoft Entra ID tenant level | This is a privileged role! Users with this role have permissions to manage security-related features in the Microsoft 365 Defender portal, Microsoft Entra ID Protection, Microsoft Entra Authentication, Azure Information Protection, and Microsoft Purview compliance portal. This permission is needed to onboard Microsoft Sentinel SIEM to Microsoft Defender portal, offboard the workspace, or change primary/secondary workspace. |
 
 ## Microsoft Entra Global roles access
 

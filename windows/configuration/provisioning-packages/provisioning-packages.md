@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/windows/configuration/provisioning-packages/provisioning-packages
-read_on: 2026-12-12
-checked_on: 2026-12-12
+read_on: 2026-12-14
+checked_on: 2026-12-14
 etag: "TheLI3EWU4bYto1BG6qC4a3pHkg="
 last_modified: Fri, 04 Dec 2026 05:34:16 GMT
 learn_updated_at: 2025-03-10T23:44:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/windows/configuration/provisioning-packages/provisioning-packages
-sha256: 78c7b192e93cd4afcc8f6319f7fa352dacfab8a635205152e58b5c8695590ea1
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: 11afb5d518c638bb552b20d15eb8b41708c897fca704b4fc6c0bf5490cccef2f
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Provisioning packages overview
 
@@ -73,7 +73,7 @@ The following table describes settings that you can configure using the wizards 
 | Set up device | Assign device name, enter product key to upgrade Windows, configure shared use, remove preinstalled software | ✅ | ✅ | ✅ |
 | Set up network | Connect to a Wi-Fi network | ✅ | ✅ | ✅ |
 | Account management | Enroll device in Active Directory, enroll device in Microsoft Entra ID, or create a local administrator account | ✅ | ✅ | ✅ |
-| Bulk Enrollment in Microsoft Entra ID | Enroll device in Microsoft Entra ID using Bulk Token[Set up Microsoft Entra join in your organization](/en-us/azure/active-directory/active-directory-azureadjoin-setup), before you use Windows Configuration Designer wizard to configure bulk Microsoft Entra enrollment. | ✅ | ✅ | ✅ |
+| Bulk Enrollment in Microsoft Entra ID | Enroll device in Microsoft Entra ID using Bulk Token [Set up Microsoft Entra join in your organization](/en-us/azure/active-directory/active-directory-azureadjoin-setup), before you use Windows Configuration Designer wizard to configure bulk Microsoft Entra enrollment. | ✅ | ✅ | ✅ |
 | Add applications | Install applications using the provisioning package. | ✅ | ✅ | ❌ |
 | Add certificates | Include a certificate file in the provisioning package. | ✅ | ✅ | ✅ |
 | Configure kiosk account and app | Create local account to run the kiosk mode app, specify the app to run in kiosk mode | ❌ | ✅ | ❌ |

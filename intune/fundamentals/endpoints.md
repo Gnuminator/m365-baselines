@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/intune/fundamentals/endpoints
-read_on: 2026-12-12
-checked_on: 2026-12-12
+read_on: 2026-12-14
+checked_on: 2026-12-14
 etag: "ZtB6QC7Hu90y42f+SAcl91by1/g="
 last_modified: Fri, 04 Dec 2026 03:10:45 GMT
 learn_updated_at: 2026-11-15T23:38:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/fundamentals/endpoints
-sha256: cc9062f046aa6526ab32358d23c17de6c9ff5430cf08cd213f28f5aaa66a677c
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: aed4ea923abb47c6459252f621dd321e527e07d3088221ae5adea7b039d116db
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Network endpoints for Microsoft Intune - Microsoft Intune
 
@@ -65,21 +65,21 @@ Intune endpoints also use *Azure Front Door* for communicating with the Intune s
 
 | ID | Desc | Category | ER | Addresses | Ports |
 | --- | --- | --- | --- | --- | --- |
-| 163 | Intune client and host service | AllowRequired | False | `*.manage.microsoft.com``manage.microsoft.com``*.dm.microsoft.com``EnterpriseEnrollment.manage.microsoft.com``104.46.162.96/27, 13.67.13.176/28, 13.67.15.128/27, 13.69.231.128/28, 13.69.67.224/28, 13.70.78.128/28, 13.70.79.128/27, 13.74.111.192/27, 13.77.53.176/28, 13.86.221.176/28,13.89.174.240/28, 13.89.175.192/28, 20.189.229.0/25, 20.191.167.0/25, 20.37.153.0/24, 20.37.192.128/25, 20.38.81.0/24, 20.41.1.0/24, 20.42.1.0/24, 20.42.130.0/24, 20.42.224.128/25, 20.43.129.0/24, 20.44.19.224/27, 40.119.8.128/25, 40.67.121.224/27, 40.70.151.32/28, 40.71.14.96/28, 40.74.25.0/24, 40.78.245.240/28, 40.78.247.128/27, 40.79.197.64/27, 40.79.197.96/28, 40.80.180.208/28, 40.80.180.224/27, 40.80.184.128/25, 40.82.248.224/28, 40.82.249.128/25, 52.150.137.0/25, 52.162.111.96/28, 52.168.116.128/27, 52.182.141.192/27, 52.236.189.96/27, 52.240.244.160/27, 20.204.193.12/30, 20.204.193.10/31, 20.192.174.216/29, 20.192.159.40/29, 104.208.197.64/27, 172.160.217.160/27, 172.201.237.160/27, 172.202.86.192/27, 172.205.63.0/25, 172.212.214.0/25, 172.215.131.0/27, 20.168.189.128/27, 20.199.207.192/28, 20.204.194.128/31, 20.208.149.192/27, 20.208.157.128/27, 20.214.131.176/29, 20.43.129.0/24, 20.91.147.72/29, 4.145.74.224/27, 4.150.254.64/27, 4.154.145.224/27, 4.200.254.32/27, 4.207.244.0/27, 4.213.25.64/27, 4.213.86.128/25, 4.216.205.32/27, 4.237.143.128/25, 40.84.70.128/25, 48.218.252.128/25, 57.151.0.192/27, 57.153.235.0/25, 57.154.140.128/25, 57.154.195.0/25, 57.155.45.128/25, 68.218.134.96/27, 74.224.214.64/27, 74.242.35.0/25, 172.208.170.0/25, 74.241.231.0/25, 74.242.184.128/25``Azure Front Door Endpoints:`` 13.107.219.0/24, 13.107.227.0/24, 13.107.228.0/23, 150.171.97.0/24, 2620:1ec:40::/48, 2620:1ec:49::/48, 2620:1ec:4a::/47` | **TCP:** 80, 443 |
-| 172 | MDM Delivery Optimization | DefaultRequired | False | `*.do.dsp.mp.microsoft.com``*.dl.delivery.mp.microsoft.com` | **TCP:** 80, 443 |
-| 170 | MEM - Win32Apps | DefaultRequired | False | `mmcswdc01.blob.core.windows.net``mmcswdc02.blob.core.windows.net``swda01-mscdn.manage.microsoft.com``swda02-mscdn.manage.microsoft.com``swdb01-mscdn.manage.microsoft.com``swdb02-mscdn.manage.microsoft.com``swdc01-mscdn.manage.microsoft.com``swdc02-mscdn.manage.microsoft<.com``swdd01-mscdn.manage.microsoft.com``swdd02-mscdn.manage.microsoft.com``swdin01-mscdn.manage.microsoft.com``swdin02-mscdn.manage.microsoft.com``aam-content-cdn.manage.microsoft.com`(this endpoint is only for Enterprise App Catalog apps) | **TCP:** 80, 443 |
-| 97 | Consumer Outlook.com, OneDrive, Device authentication, and Microsoft account | DefaultRequired | False | `account.live.com``login.live.com` | **TCP:** 443 |
-| 190 | Endpoint discovery | DefaultRequired | False | `go.microsoft.com` | **TCP:** 80, 443 |
-| 189 | Dependency - Feature Deployment | DefaultRequired | False | `config.edge.skype.com``ecs.office.com` | **TCP:** 443 |
-| 192 | Organizational messages | DefaultRequired | False | `fd.api.orgmsg.microsoft.com``ris.prod.api.personalization.ideas.microsoft.com`` | **TCP:** 443 |
+| 163 | Intune client and host service | Allow Required | False | `*.manage.microsoft.com` `manage.microsoft.com` `*.dm.microsoft.com` `EnterpriseEnrollment.manage.microsoft.com` `104.46.162.96/27, 13.67.13.176/28, 13.67.15.128/27, 13.69.231.128/28, 13.69.67.224/28, 13.70.78.128/28, 13.70.79.128/27, 13.74.111.192/27, 13.77.53.176/28, 13.86.221.176/28,13.89.174.240/28, 13.89.175.192/28, 20.189.229.0/25, 20.191.167.0/25, 20.37.153.0/24, 20.37.192.128/25, 20.38.81.0/24, 20.41.1.0/24, 20.42.1.0/24, 20.42.130.0/24, 20.42.224.128/25, 20.43.129.0/24, 20.44.19.224/27, 40.119.8.128/25, 40.67.121.224/27, 40.70.151.32/28, 40.71.14.96/28, 40.74.25.0/24, 40.78.245.240/28, 40.78.247.128/27, 40.79.197.64/27, 40.79.197.96/28, 40.80.180.208/28, 40.80.180.224/27, 40.80.184.128/25, 40.82.248.224/28, 40.82.249.128/25, 52.150.137.0/25, 52.162.111.96/28, 52.168.116.128/27, 52.182.141.192/27, 52.236.189.96/27, 52.240.244.160/27, 20.204.193.12/30, 20.204.193.10/31, 20.192.174.216/29, 20.192.159.40/29, 104.208.197.64/27, 172.160.217.160/27, 172.201.237.160/27, 172.202.86.192/27, 172.205.63.0/25, 172.212.214.0/25, 172.215.131.0/27, 20.168.189.128/27, 20.199.207.192/28, 20.204.194.128/31, 20.208.149.192/27, 20.208.157.128/27, 20.214.131.176/29, 20.43.129.0/24, 20.91.147.72/29, 4.145.74.224/27, 4.150.254.64/27, 4.154.145.224/27, 4.200.254.32/27, 4.207.244.0/27, 4.213.25.64/27, 4.213.86.128/25, 4.216.205.32/27, 4.237.143.128/25, 40.84.70.128/25, 48.218.252.128/25, 57.151.0.192/27, 57.153.235.0/25, 57.154.140.128/25, 57.154.195.0/25, 57.155.45.128/25, 68.218.134.96/27, 74.224.214.64/27, 74.242.35.0/25, 172.208.170.0/25, 74.241.231.0/25, 74.242.184.128/25` `Azure Front Door Endpoints:`` 13.107.219.0/24, 13.107.227.0/24, 13.107.228.0/23, 150.171.97.0/24, 2620:1ec:40::/48, 2620:1ec:49::/48, 2620:1ec:4a::/47` | **TCP:** 80, 443 |
+| 172 | MDM Delivery Optimization | Default Required | False | `*.do.dsp.mp.microsoft.com` `*.dl.delivery.mp.microsoft.com` | **TCP:** 80, 443 |
+| 170 | MEM - Win32Apps | Default Required | False | `mmcswdc01.blob.core.windows.net` `mmcswdc02.blob.core.windows.net` `swda01-mscdn.manage.microsoft.com` `swda02-mscdn.manage.microsoft.com` `swdb01-mscdn.manage.microsoft.com` `swdb02-mscdn.manage.microsoft.com` `swdc01-mscdn.manage.microsoft.com` `swdc02-mscdn.manage.microsoft<.com` `swdd01-mscdn.manage.microsoft.com` `swdd02-mscdn.manage.microsoft.com` `swdin01-mscdn.manage.microsoft.com` `swdin02-mscdn.manage.microsoft.com` `aam-content-cdn.manage.microsoft.com`(this endpoint is only for Enterprise App Catalog apps) | **TCP:** 80, 443 |
+| 97 | Consumer Outlook.com, OneDrive, Device authentication, and Microsoft account | Default Required | False | `account.live.com` `login.live.com` | **TCP:** 443 |
+| 190 | Endpoint discovery | Default Required | False | `go.microsoft.com` | **TCP:** 80, 443 |
+| 189 | Dependency - Feature Deployment | Default Required | False | `config.edge.skype.com` `ecs.office.com` | **TCP:** 443 |
+| 192 | Organizational messages | Default Required | False | `fd.api.orgmsg.microsoft.com` `ris.prod.api.personalization.ideas.microsoft.com` ` | **TCP:** 443 |
 
 ### Authentication dependencies
 
 | ID | Desc | Category | ER | Addresses | Ports |
 | --- | --- | --- | --- | --- | --- |
-| 56 | Authentication and Identity, includes Microsoft Entra ID and Entra ID related services. | AllowRequired | True | `login.microsoftonline.com``graph.windows.net` | **TCP:** 80, 443 |
-| 150 | Office Customization Service provides Office 365 ProPlus deployment configuration, application settings, and cloud based policy management. | Default | False | `*.officeconfig.msocdn.com``config.office.com` | **TCP:** 443 |
-| 59 | Identity supporting services & CDNs. | DefaultRequired | False | `enterpriseregistration.windows.net``certauth.enterpriseregistration.windows.net` | **TCP:** 80, 443 |
+| 56 | Authentication and Identity, includes Microsoft Entra ID and Entra ID related services. | Allow Required | True | `login.microsoftonline.com` `graph.windows.net` | **TCP:** 80, 443 |
+| 150 | Office Customization Service provides Office 365 ProPlus deployment configuration, application settings, and cloud based policy management. | Default | False | `*.officeconfig.msocdn.com` `config.office.com` | **TCP:** 443 |
+| 59 | Identity supporting services & CDNs. | Default Required | False | `enterpriseregistration.windows.net` `certauth.enterpriseregistration.windows.net` | **TCP:** 80, 443 |
 
 For more information, go to [Office 365 URLs and IP address ranges](https://support.office.com/article/Office-365-URLs-and-IP-address-ranges-8548a211-3fe7-47cb-abb1-355ea5aa88a2).
 
@@ -102,7 +102,7 @@ In this section, the following tables list the Intune dependencies and the ports
 
 | ID | Desc | Category | ER | Addresses | Ports |
 | --- | --- | --- | --- | --- | --- |
-| 179 | MEM - Android AOSP Dependency | DefaultRequired | False | `intunecdnpeasd.manage.microsoft.com` | **TCP:** 443 |
+| 179 | MEM - Android AOSP Dependency | Default Required | False | `intunecdnpeasd.manage.microsoft.com` | **TCP:** 443 |
 
 Note
 
@@ -123,7 +123,7 @@ For information about Apple specific endpoints, see the following resources:
 
 | ID | Desc | Category | ER | Addresses | Ports |
 | --- | --- | --- | --- | --- | --- |
-| 172 | MDM - Delivery Optimization Dependencies | DefaultRequired | False | `*.do.dsp.mp.microsoft.com``*.dl.delivery.mp.microsoft.com` | **TCP:** 80, 443 |
+| 172 | MDM - Delivery Optimization Dependencies | Default Required | False | `*.do.dsp.mp.microsoft.com` `*.dl.delivery.mp.microsoft.com` | **TCP:** 80, 443 |
 
 **Port requirements** - For client-service communication, it uses HTTP or HTTPS over port 80/443. Optionally, for peer-to-peer traffic, Delivery Optimization uses 7680 for TCP/IP and Teredo on port 3544 for NAT traversal. For more information, see [Delivery Optimization documentation](/en-us/windows/deployment/do/)
 
@@ -145,7 +145,7 @@ Review dependencies for client-service peer-to-peer solutions that you use to he
 
 | ID | Desc | Category | ER | Addresses | Ports |
 | --- | --- | --- | --- | --- | --- |
-| 171 | MEM - WNS Dependencies | DefaultRequired | False | `*.notify.windows.com``*.wns.windows.com``sinwns1011421.wns.windows.com``sin.notify.windows.com` | **TCP:** 443 |
+| 171 | MEM - WNS Dependencies | Default Required | False | `*.notify.windows.com` `*.wns.windows.com` `sinwns1011421.wns.windows.com` `sin.notify.windows.com` | **TCP:** 443 |
 
 For Intune-managed Windows devices managed using Mobile Device Management (MDM), device actions and other immediate activities require the use of Windows Push Notification Services (WNS). For more information, see [Allowing Windows Notification traffic through enterprise firewalls](/en-us/windows/uwp/design/shell/tiles-and-notifications/firewall-allowlist-config).
 
@@ -155,20 +155,20 @@ In addition to configuring the network requirements listed in the following tabl
 
 | ID | Desc | Category | ER | Addresses | Ports | Notes |
 | --- | --- | --- | --- | --- | --- | --- |
-| 181 | MEM - Remote Help Feature | DefaultRequired | False | `*.support.services.microsoft.com``remoteassistance.support.services.microsoft.com``teams.microsoft.com``remoteassistanceprodacs.communication.azure.com``edge.skype.com``aadcdn.msftauth.net``aadcdn.msauth.net``alcdn.msauth.net``wcpstatic.microsoft.com``*.aria.microsoft.com``browser.pipe.aria.microsoft.com``*.events.data.microsoft.com``v10c.events.data.microsoft.com``*.monitor.azure.com``js.monitor.azure.com``edge.microsoft.com``*.trouter.communication.microsoft.com``*.trouter.teams.microsoft.com``*.trouter.communications.svc.cloud.microsoft``api.flightproxy.skype.com``ecs.communication.microsoft.com``remotehelp.microsoft.com``remoteassistanceprodacseu.communication.azure.com`(this endpoint is only for EU customers) | **TCP:** 443 |  |
-| 187 | Dependency - Remote Help web pubsub | DefaultRequired | False | `*.webpubsub.azure.com``AMSUA0101-RemoteAssistService-pubsub.webpubsub.azure.com` | **TCP:** 443 |  |
-| 188 | Remote Help Dependency for GCC customers | DefaultRequired | False | `remoteassistanceweb-gcc.usgov.communication.azure.us``gcc.remotehelp.microsoft.com``gcc.relay.remotehelp.microsoft.com``*.gov.teams.microsoft.us` | **TCP:** 443 |  |
-| N/A | Remote Help for Windows unattended access - Remote Sign-in dependencies | DefaultRequired | N/A | See Notes | See Notes | Remote Sign-in requires the [Azure Virtual Desktop session host endpoints](/en-us/azure/virtual-desktop/required-fqdn-endpoint#session-host-virtual-machines). Commercial customers should use the **Azure cloud** endpoints. Government Community Cloud (GCC) customers should use the **Azure for US Government** endpoints. |
+| 181 | MEM - Remote Help Feature | Default Required | False | `*.support.services.microsoft.com` `remoteassistance.support.services.microsoft.com` `teams.microsoft.com` `remoteassistanceprodacs.communication.azure.com` `edge.skype.com` `aadcdn.msftauth.net` `aadcdn.msauth.net` `alcdn.msauth.net` `wcpstatic.microsoft.com` `*.aria.microsoft.com` `browser.pipe.aria.microsoft.com` `*.events.data.microsoft.com` `v10c.events.data.microsoft.com` `*.monitor.azure.com` `js.monitor.azure.com` `edge.microsoft.com` `*.trouter.communication.microsoft.com` `*.trouter.teams.microsoft.com` `*.trouter.communications.svc.cloud.microsoft` `api.flightproxy.skype.com` `ecs.communication.microsoft.com` `remotehelp.microsoft.com` `remoteassistanceprodacseu.communication.azure.com`(this endpoint is only for EU customers) | **TCP:** 443 |  |
+| 187 | Dependency - Remote Help web pubsub | Default Required | False | `*.webpubsub.azure.com` `AMSUA0101-RemoteAssistService-pubsub.webpubsub.azure.com` | **TCP:** 443 |  |
+| 188 | Remote Help Dependency for GCC customers | Default Required | False | `remoteassistanceweb-gcc.usgov.communication.azure.us` `gcc.remotehelp.microsoft.com` `gcc.relay.remotehelp.microsoft.com` `*.gov.teams.microsoft.us` | **TCP:** 443 |  |
+| N/A | Remote Help for Windows unattended access - Remote Sign-in dependencies | Default Required | N/A | See Notes | See Notes | Remote Sign-in requires the [Azure Virtual Desktop session host endpoints](/en-us/azure/virtual-desktop/required-fqdn-endpoint#session-host-virtual-machines). Commercial customers should use the **Azure cloud** endpoints. Government Community Cloud (GCC) customers should use the **Azure for US Government** endpoints. |
 
 ### Windows Autopilot dependencies
 
 | ID | Desc | Category | ER | Addresses | Ports |
 | --- | --- | --- | --- | --- | --- |
-| 164 | Windows Autopilot - Windows Update | DefaultRequired | False | `*.windowsupdate.com``*.dl.delivery.mp.microsoft.com``*.prod.do.dsp.mp.microsoft.com``*.delivery.mp.microsoft.com``*.update.microsoft.com``tsfe.trafficshaping.dsp.mp.microsoft.com``adl.windows.com` | **TCP:** 80, 443 |
-| 165 | Windows Autopilot - NTP Sync | DefaultRequired | False | `time.windows.com` | **UDP:** 123 |
-| 169 | Windows Autopilot - WNS Dependencies | DefaultRequired | False | `clientconfig.passport.net``windowsphone.com``*.s-microsoft.com``c.s-microsoft.com` | **TCP:** 443 |
-| 173 | Windows Autopilot - Third-party deployment dependencies | DefaultRequired | False | `ekop.intel.com``ekcert.spserv.microsoft.com``ftpm.amd.com` | **TCP:** 443 |
-| 182 | Windows Autopilot - Diagnostics upload | DefaultRequired | False | `amsua0101lmsas.blob.core.windows.net``amsua0102lmsas.blob.core.windows.net``amsua0201lmsas.blob.core.windows.net``amsua0202lmsas.blob.core.windows.net``amsua0401lmsas.blob.core.windows.net``amsua0402lmsas.blob.core.windows.net``amsua0501lmsas.blob.core.windows.net``amsua0502lmsas.blob.core.windows.net``amsua0601lmsas.blob.core.windows.net``amsua0602lmsas.blob.core.windows.net``amsua0701lmsas.blob.core.windows.net``amsua0702lmsas.blob.core.windows.net``amsua0801lmsas.blob.core.windows.net``amsua0901lmsas.blob.core.windows.net``amsua0902lmsas.blob.core.windows.net``amsub0101lmsas.blob.core.windows.net``amsub0102lmsas.blob.core.windows.net``amsub0201lmsas.blob.core.windows.net``amsub0202lmsas.blob.core.windows.net``amsub0301lmsas.blob.core.windows.net``amsub0302lmsas.blob.core.windows.net``amsub0501lmsas.blob.core.windows.net``amsub0502lmsas.blob.core.windows.net``amsub0601lmsas.blob.core.windows.net``amsub0701lmsas.blob.core.windows.net``amsub0801lmsas.blob.core.windows.net``amsub0901lmsas.blob.core.windows.net``amsuc0101lmsas.blob.core.windows.net``amsuc0201lmsas.blob.core.windows.net``amsuc0301lmsas.blob.core.windows.net``amsuc0501lmsas.blob.core.windows.net``amsuc0601lmsas.blob.core.windows.net``amsud0101lmsas.blob.core.windows.net``amsuin01lmsas.blob.core.windows.net` | **TCP:** 443 |
+| 164 | Windows Autopilot - Windows Update | Default Required | False | `*.windowsupdate.com` `*.dl.delivery.mp.microsoft.com` `*.prod.do.dsp.mp.microsoft.com` `*.delivery.mp.microsoft.com` `*.update.microsoft.com` `tsfe.trafficshaping.dsp.mp.microsoft.com` `adl.windows.com` | **TCP:** 80, 443 |
+| 165 | Windows Autopilot - NTP Sync | Default Required | False | `time.windows.com` | **UDP:** 123 |
+| 169 | Windows Autopilot - WNS Dependencies | Default Required | False | `clientconfig.passport.net` `windowsphone.com` `*.s-microsoft.com` `c.s-microsoft.com` | **TCP:** 443 |
+| 173 | Windows Autopilot - Third-party deployment dependencies | Default Required | False | `ekop.intel.com` `ekcert.spserv.microsoft.com` `ftpm.amd.com` | **TCP:** 443 |
+| 182 | Windows Autopilot - Diagnostics upload | Default Required | False | `amsua0101lmsas.blob.core.windows.net` `amsua0102lmsas.blob.core.windows.net` `amsua0201lmsas.blob.core.windows.net` `amsua0202lmsas.blob.core.windows.net` `amsua0401lmsas.blob.core.windows.net` `amsua0402lmsas.blob.core.windows.net` `amsua0501lmsas.blob.core.windows.net` `amsua0502lmsas.blob.core.windows.net` `amsua0601lmsas.blob.core.windows.net` `amsua0602lmsas.blob.core.windows.net` `amsua0701lmsas.blob.core.windows.net` `amsua0702lmsas.blob.core.windows.net` `amsua0801lmsas.blob.core.windows.net` `amsua0901lmsas.blob.core.windows.net` `amsua0902lmsas.blob.core.windows.net` `amsub0101lmsas.blob.core.windows.net` `amsub0102lmsas.blob.core.windows.net` `amsub0201lmsas.blob.core.windows.net` `amsub0202lmsas.blob.core.windows.net` `amsub0301lmsas.blob.core.windows.net` `amsub0302lmsas.blob.core.windows.net` `amsub0501lmsas.blob.core.windows.net` `amsub0502lmsas.blob.core.windows.net` `amsub0601lmsas.blob.core.windows.net` `amsub0701lmsas.blob.core.windows.net` `amsub0801lmsas.blob.core.windows.net` `amsub0901lmsas.blob.core.windows.net` `amsuc0101lmsas.blob.core.windows.net` `amsuc0201lmsas.blob.core.windows.net` `amsuc0301lmsas.blob.core.windows.net` `amsuc0501lmsas.blob.core.windows.net` `amsuc0601lmsas.blob.core.windows.net` `amsud0101lmsas.blob.core.windows.net` `amsuin01lmsas.blob.core.windows.net` | **TCP:** 443 |
 
 ## Endpoint analytics
 
@@ -312,9 +312,9 @@ Note
 | Region | CDN | Port |
 | --- | --- | --- |
 | All regions | `*.trouter.communications.svc.cloud.microsoft` | **TCP:** 443 |
-| North America | `imeswda-afd-primary.manage.microsoft.com``imeswda-afd-secondary.manage.microsoft.com``imeswda-afd-hotfix.manage.microsoft.com` | **TCP:** 443 |
-| Europe | `imeswdb-afd-primary.manage.microsoft.com``imeswdb-afd-secondary.manage.microsoft.com``imeswdb-afd-hotfix.manage.microsoft.com` | **TCP:** 443 |
-| Asia Pacific | `imeswdc-afd-primary.manage.microsoft.com``imeswdc-afd-secondary.manage.microsoft.com``imeswdc-afd-hotfix.manage.microsoft.com` | **TCP:** 443 |
+| North America | `imeswda-afd-primary.manage.microsoft.com` `imeswda-afd-secondary.manage.microsoft.com` `imeswda-afd-hotfix.manage.microsoft.com` | **TCP:** 443 |
+| Europe | `imeswdb-afd-primary.manage.microsoft.com` `imeswdb-afd-secondary.manage.microsoft.com` `imeswdb-afd-hotfix.manage.microsoft.com` | **TCP:** 443 |
+| Asia Pacific | `imeswdc-afd-primary.manage.microsoft.com` `imeswdc-afd-secondary.manage.microsoft.com` `imeswdc-afd-hotfix.manage.microsoft.com` | **TCP:** 443 |
 
 For diagnostic data used to monitor the health of the client side components:
 

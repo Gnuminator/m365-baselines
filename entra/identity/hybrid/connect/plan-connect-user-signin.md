@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/entra/identity/hybrid/connect/plan-connect-user-signin
-read_on: 2026-12-12
-checked_on: 2026-12-12
+read_on: 2026-12-14
+checked_on: 2026-12-14
 etag: "1Nf+wkenR3Qmbd5LrMfIDGNvb7I="
 last_modified: Sat, 05 Dec 2026 09:54:16 GMT
 learn_updated_at: 2026-02-26T18:16:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/hybrid/connect/plan-connect-user-signin
-sha256: 2f504e434eeaf2ff803575ae3929e1d47b35590fd414d117baf46231af2e937b
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: 1019eac73139f79ccb27e2d43198904cb0d4910462b9aca78439a8a8bdbfb45b
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Microsoft Entra Connect: User sign-in - Microsoft Entra ID
 
@@ -31,7 +31,7 @@ The first decision of implementing Microsoft Entra Connect is choosing which aut
 
 Microsoft Entra ID supports the following authentication methods:
 
-- **Cloud Authentication**- When you choose this authentication method Microsoft Entra ID handles the authentication process for user's sign-in. With cloud authentication you can choose from two options:
+- **Cloud Authentication** - When you choose this authentication method Microsoft Entra ID handles the authentication process for user's sign-in. With cloud authentication you can choose from two options:
     - **Password hash synchronization (PHS)** - Password Hash Sync enables users to use the same username and password that they use on-premises without having to deploy any additional infrastructure besides Microsoft Entra Connect.
     - **Pass-through authentication (PTA)** - This option is similar to password hash sync, but provides a simple password validation using on-premises software agents for organizations with strong security and compliance policies.
 - **Federated authentication** - When you choose this authentication method Microsoft Entra ID will hand off the authentication process to a separate trusted authentication system, such as AD FS or a third-party federation system, to validate the user's sign-in.

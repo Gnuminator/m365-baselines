@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/entra/identity/role-based-access-control/manage-roles-portal
-read_on: 2026-12-12
-checked_on: 2026-12-12
+read_on: 2026-12-14
+checked_on: 2026-12-14
 etag: "8cLADonrqIZgFQkn7UjwBeHvDLs="
 last_modified: Sat, 05 Dec 2026 09:04:11 GMT
 learn_updated_at: 2026-11-17T08:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/role-based-access-control/manage-roles-portal
-sha256: 465a1c27e1d145a520c38e9cb3b5bdc00ffa68bbff741ac6d07b0d5771942e49
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: f70a7eeed911c3721f11b26b6d35660453d557537369c518e6da7155bc93ee08
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Assign Microsoft Entra roles - Microsoft Entra ID
 
@@ -26,7 +26,7 @@ If you have a Microsoft Entra ID P2 license and [Privileged Identity Management 
 | --- | --- |
 | Microsoft Entra admin center | [Assign Microsoft Entra roles in Privileged Identity Management](../../id-governance/privileged-identity-management/pim-how-to-add-role-to-user) |
 | Microsoft Graph PowerShell | [Tutorial: Assign Microsoft Entra roles in Privileged Identity Management using Microsoft Graph PowerShell](/en-us/powershell/microsoftgraph/tutorial-pim) |
-| Microsoft Graph API | [Manage Microsoft Entra role assignments using PIM APIs](/en-us/graph/api/resources/privilegedidentitymanagementv3-overview)[Assign Microsoft Entra roles in Privileged Identity Management](../../id-governance/privileged-identity-management/pim-how-to-add-role-to-user?pivots=api#assign-a-role-using-microsoft-graph-api) |
+| Microsoft Graph API | [Manage Microsoft Entra role assignments using PIM APIs](/en-us/graph/api/resources/privilegedidentitymanagementv3-overview) [Assign Microsoft Entra roles in Privileged Identity Management](../../id-governance/privileged-identity-management/pim-how-to-add-role-to-user?pivots=api#assign-a-role-using-microsoft-graph-api) |
 
 ## Prerequisites
 

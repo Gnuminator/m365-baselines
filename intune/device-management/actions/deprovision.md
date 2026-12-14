@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/intune/device-management/actions/deprovision
-read_on: 2026-12-12
-checked_on: 2026-12-12
+read_on: 2026-12-14
+checked_on: 2026-12-14
 etag: "L3mq90F5Vb0yeuGdvKL6pkm17Nc="
 last_modified: Fri, 04 Dec 2026 08:29:24 GMT
 learn_updated_at: 2026-05-05T17:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/device-management/actions/deprovision
-sha256: fc3fcb4b6aed6799ec85ffce20f9c8ab1fa1a5a232fe876119875d83cd25a5f6
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: e18662a0b2294c4bb2983e8e6f033c542b84c401167b008461e4687dfaf17a2b
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Device Action: Deprovision - Microsoft Intune
 
@@ -31,7 +31,7 @@ The *deprovision* device action in Microsoft Intune enables IT administrators to
 >
 > - [Help Desk Operator](/en-us/intune/fundamentals/role-based-access-control/ref-built-in-roles#help-desk-operator)
 > - [School Administrator](/en-us/intune/fundamentals/role-based-access-control/ref-built-in-roles#school-administrator)
-> - [Custom role](/en-us/intune/fundamentals/role-based-access-control/create-custom-role)that includes:
+> - [Custom role](/en-us/intune/fundamentals/role-based-access-control/create-custom-role) that includes:
 >     - The permission **Remote tasks/Retire**
 >     - Permissions that provide visibility into and access to managed devices in Intune (for example, Organization/Read, Managed devices/Read)
 >

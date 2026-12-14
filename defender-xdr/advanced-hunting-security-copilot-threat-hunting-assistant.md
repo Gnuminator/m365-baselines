@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/defender-xdr/advanced-hunting-security-copilot-threat-hunting-assistant
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "Z0B1SPAXCyAzqkDE/40VWk55dm4="
-last_modified: Sat, 05 Dec 2026 09:23:35 GMT
-learn_updated_at: 2026-12-05T08:32:00.0000000Z
+etag: "S+nr7lxFPjY33t906BFupe/UBKU="
+last_modified: Mon, 14 Dec 2026 09:14:38 GMT
+learn_updated_at: 2026-12-14T08:35:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/defender-xdr/advanced-hunting-security-copilot-threat-hunting-assistant
 sha256: 56f10ff61b242e501844f4326eefc59eb9b99a8062c9e55563c9f1d590f6def6
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Microsoft Security Copilot Threat Hunting Assistant in advanced hunting - Microsoft Defender XDR
 

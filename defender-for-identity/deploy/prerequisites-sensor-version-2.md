@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/defender-for-identity/deploy/prerequisites-sensor-version-2
-read_on: 2026-12-12
-checked_on: 2026-12-12
+read_on: 2026-12-14
+checked_on: 2026-12-14
 etag: "2QLofEoqsAf94aO6ddyOegOIetM="
 last_modified: Sat, 05 Dec 2026 09:22:42 GMT
 learn_updated_at: 2026-11-17T18:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/defender-for-identity/deploy/prerequisites-sensor-version-2
-sha256: b5085cdd4614d7e414aa1905c019c12655048efd38667c855ffb72f78c5a4660
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: 6e32cc4f07ceade7a517ed04d5d671e3864ef2df18b748b420bac592ccea9d64
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Microsoft Defender for Identity sensor v2.x prerequisites - Microsoft Defender for Identity
 
@@ -53,7 +53,7 @@ The Defender for Identity sensor must be able to communicate with the Defender f
 
 | Method | Description | Considerations | Learn more |
 | --- | --- | --- | --- |
-| Proxy | Customers who have a forward proxy deployed can take advantage of the proxy to provide connectivity to the MDI cloud service. If you choose this option, you'll need to configure your proxy later in the deployment process. Proxy configurations include allowing traffic to the sensor URL, and configuring Defender for Identity URLs to any explicit allow lists used by your proxy or firewall. | Allows access to the internet for a single URL SSL inspection isn't supported | [Configure endpoint proxy and internet connectivity settings](configure-proxy)[Run a silent installation with a proxy configuration](install-sensor#command-for-running-a-silent-installation-with-a-proxy-configuration) |
+| Proxy | Customers who have a forward proxy deployed can take advantage of the proxy to provide connectivity to the MDI cloud service. If you choose this option, you'll need to configure your proxy later in the deployment process. Proxy configurations include allowing traffic to the sensor URL, and configuring Defender for Identity URLs to any explicit allow lists used by your proxy or firewall. | Allows access to the internet for a single URL SSL inspection isn't supported | [Configure endpoint proxy and internet connectivity settings](configure-proxy) [Run a silent installation with a proxy configuration](install-sensor#command-for-running-a-silent-installation-with-a-proxy-configuration) |
 | ExpressRoute | ExpressRoute can be configured to forward MDI sensor traffic over customer's express route.  To route network traffic destined to the Defender for Identity cloud servers use ExpressRoute Microsoft peering and add the Microsoft Defender for Identity (12076:5220) service BGP community to your route filter. | Requires ExpressRoute | [Service to BGP community value](/en-us/azure/expressroute/expressroute-routing#service-to-bgp-community-value) |
 | Firewall, using the Defender for Identity Azure IP addresses | Customers who don't have a proxy or ExpressRoute can configure their firewall with the IP addresses assigned to the MDI cloud service. This requires that the customer monitor the Azure IP address list for any changes in the IP addresses used by the MDI cloud service.  If you chose this option, we recommend that you download the [Azure IP Ranges and Service Tags – Public Cloud](https://www.microsoft.com/download/details.aspx?id=56519) file and use the **AzureAdvancedThreatProtection** service tag to add the relevant IP addresses. | Customer must monitor Azure IP assignments | [Virtual network service tags](/en-us/azure/virtual-network/service-tags-overview) |
 
@@ -63,7 +63,7 @@ The following table summarizes the server requirements and recommendations for t
 
 | Prerequisite / Recommendation | Description |
 | --- | --- |
-| Specifications | The Defender for Identity sensor requires the following resources beyond those already used by the operating system and domain controller services:- two cores- 6 GB of RAM- 6 GB of disk space required, 10 GB recommended, including space for Defender for Identity binaries and logs Defender for Identity supports read-only domain controllers (RODC). |
+| Specifications | The Defender for Identity sensor requires the following resources beyond those already used by the operating system and domain controller services: - two cores - 6 GB of RAM- 6 GB of disk space required, 10 GB recommended, including space for Defender for Identity binaries and logs Defender for Identity supports read-only domain controllers (RODC). |
 | Performance | For optimal performance, set the **Power Option** of the machine running the Defender for Identity sensor to **High Performance**. |
 | Network interface configuration | If you're using VMware virtual machines, make sure the virtual machine's NIC configuration has Large Send Offload (LSO) disabled. For more information, see [VMware virtual machine sensor issue](../troubleshooting-known-issues#vmware-virtual-machine-sensor-issue) for more details. |
 | Maintenance window | We recommend scheduling a maintenance window for your domain controllers, as a restart might be required if the installation runs and a restart is already pending, or if .NET Framework needs to be installed. If .NET Framework version 4.7 or later isn't already found on the system, .NET Framework version 4.7 is installed, and might require a restart. |

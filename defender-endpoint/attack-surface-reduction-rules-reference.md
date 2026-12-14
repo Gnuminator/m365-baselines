@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/defender-endpoint/attack-surface-reduction-rules-reference
-read_on: 2026-12-12
-checked_on: 2026-12-12
-etag: "GXQu7kbi2Fb/Rr1QzdP8n3DTqnI="
-last_modified: Sat, 05 Dec 2026 08:46:19 GMT
-learn_updated_at: 2026-12-05T08:32:00.0000000Z
+read_on: 2026-12-14
+checked_on: 2026-12-14
+etag: "POZ0tKZGkdYz43ZlqZS9MCoEY/4="
+last_modified: Mon, 14 Dec 2026 08:41:40 GMT
+learn_updated_at: 2026-12-14T08:35:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/defender-endpoint/attack-surface-reduction-rules-reference
-sha256: 2dcbd636dc1d431809cc4742d3f8344cbbbc7e92bfdae1ba49a07e7e7dc83fb3
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: d1d54309feef19b767b325ff95e0a1f5c21d73330c04d510ec068d1d96bc27eb
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # ASR rules reference - Microsoft Defender for Endpoint
 
@@ -98,7 +98,7 @@ The following table describes the organization and local alerts that active ASR 
 - The **EDR alerts** value indicates whether the ASR rule in **Block** or **Warn** mode generates [Endpoint Detection and Response (EDR)](overview-endpoint-detection-response) alerts in Defender for Endpoint.
 - The **User notifications** value indicates whether the ASR rule supports user notification pop-ups in **Block** or **Warn** mode (if the rule supports **Warn** mode).
 
-| Rule name | EDR alerts | Usernotifications |
+| Rule name | EDR alerts | User notifications |
 | --- | --- | --- |
 | **Standard protection rules** |  |  |
 | Block abuse of exploited vulnerable signed drivers (Device) | N | Y |

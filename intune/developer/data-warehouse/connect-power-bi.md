@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/intune/developer/data-warehouse/connect-power-bi
-read_on: 2026-12-12
-checked_on: 2026-12-12
+read_on: 2026-12-14
+checked_on: 2026-12-14
 etag: "OhMnPDGTZg+ZDPpY5lfJKKkhdGA="
 last_modified: Fri, 04 Dec 2026 21:44:50 GMT
 learn_updated_at: 2026-07-01T22:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/developer/data-warehouse/connect-power-bi
-sha256: 997338eecd1abcce3ccf3925ac6dedfa00630f39d5e5300d105682a5c8dbe587
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: 4e5f89bbaa6b1651cdb1a2575cde2d8e8a61468a49bfda8decb31c2c122ffc68
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Connect to the Data Warehouse With Power BI - Microsoft Intune
 
@@ -85,7 +85,7 @@ With a client authenticated to Microsoft Entra ID, the OData URL connects to the
 
 1. Sign in to the [Microsoft Intune admin center](https://go.microsoft.com/fwlink/?linkid=2109431).
 2. Select **Reports** &gt; **Intune Data warehouse** &gt; **Data warehouse**.
-3. Retrieve the custom feed URL from the reporting blade, for example:`https://fef.{yourtenant}.manage.microsoft.com/ReportingService/DataWarehouseFEService/dates?api-version=v1.0`
+3. Retrieve the custom feed URL from the reporting blade, for example: `https://fef.{yourtenant}.manage.microsoft.com/ReportingService/DataWarehouseFEService/dates?api-version=v1.0`
 4. Open **Power BI Desktop**.
 5. Choose **File** &gt; **Get Data**. Select **OData feed**.
 6. Choose **Basic**.

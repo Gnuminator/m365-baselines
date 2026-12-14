@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/defender-endpoint/configure-endpoints-mdm
-read_on: 2026-12-12
-checked_on: 2026-12-12
-etag: "xwalIaenXMGv73rD3QFYwVydxU0="
-last_modified: Sat, 05 Dec 2026 09:21:44 GMT
-learn_updated_at: 2026-12-05T08:32:00.0000000Z
+read_on: 2026-12-14
+checked_on: 2026-12-14
+etag: "g//oZmBJAQ5Qdjt22lq8bvz75yY="
+last_modified: Mon, 14 Dec 2026 13:22:35 GMT
+learn_updated_at: 2026-12-14T08:35:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/defender-endpoint/configure-endpoints-mdm
-sha256: da4bcf4254693035fe0d2ba37f2d3b7d53a7aad8a7455276518eb78c2607ae69
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: 63643c9a4a2be37d793e490466187628eb5419ea429f7acbad2c8b02def1e9fe
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Onboard Windows devices to Microsoft Defender for Endpoint by using Microsoft Intune - Microsoft Defender for Endpoint
 
@@ -66,7 +66,7 @@ To avoid unpredictable policy collisions, don't deploy onboarding and offboardin
         - **Platform**: Select **Windows 10 and later**.
         - **Profile type**: Select **Templates**.
         - **Template name**: Select **Custom**.
-        - **Configuration settings**tab: Add the following settings:
+        - **Configuration settings** tab: Add the following settings:
             - **OMA-URI**: Enter `./Device/Vendor/MSFT/WindowsAdvancedThreatProtection/Offboarding`.
             - **Data type**: Select **String**.
             - **Value**: Paste the value from the content of the `WindowsDefenderATP_valid_until_YYYY-MM-DD` offboarding file.
@@ -74,7 +74,7 @@ To avoid unpredictable policy collisions, don't deploy onboarding and offboardin
 
         - **Platform**: Select **Windows**.
         - **Profile**: Select **Endpoint detection and response**.
-        - **Configuration settings**tab:
+        - **Configuration settings** tab:
             - **Microsoft Defender for Endpoint client configuration package type**: Select **Offboard**.
             - In the **Offboarding (Device)** setting that appears, paste the value from the content of the `WindowsDefenderATP_valid_until_YYYY-MM-DD` offboarding file.
 

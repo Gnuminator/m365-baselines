@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/defender-office-365/mdo-about
-read_on: 2026-12-12
-checked_on: 2026-12-12
+read_on: 2026-12-14
+checked_on: 2026-12-14
 etag: "GGJgZNO81+2gzBRCjv0zLiPEj3Y="
 last_modified: Sat, 05 Dec 2026 09:23:02 GMT
 learn_updated_at: 2026-12-05T08:32:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/defender-office-365/mdo-about
-sha256: fb8c81352c185201f3e6db7eaefbc48f1def3facb489585eff94e3f32879311f
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: b532ec638bf165f380bd62f29e42d4692db436e0dc59e40c2ab7918ced5e656d
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Why do I need Microsoft Defender for Office 365? - Microsoft Defender for Office 365
 
@@ -80,7 +80,7 @@ The built-in security features included in all organizations with cloud mailboxe
 
 | Prevent/Detect | Investigate | Respond |
 | --- | --- | --- |
-| - [Anti-malware protection](anti-malware-protection-about)^\*^<br>- [Anti-spam protection](anti-spam-protection-about)^\*^, including [bulk email protection](anti-spam-spam-vs-bulk-about)<br>- [Anti-phishing (spoofing) protection](anti-phishing-protection-spoofing-about)^\*^, including the [Spoof intelligence insight](anti-spoofing-spoof-intelligence)<br>- [Outbound spam protection](outbound-spam-protection-about)<br>- [Connection filtering](connection-filter-policies-configure)<br>- [Quarantine](quarantine-about) and [quarantine policies](quarantine-policies)<br>- False positives and false negative reporting by [admin submissions to Microsoft](submissions-admin) and [user reported messages](submissions-user-reported-messages-custom-mailbox)<br>- [Allow and block entries in the Tenant Allow/Block List](tenant-allow-block-list-about)for:<br>    - Domains and email addresses<br>    - Spoof<br>    - URLs<br>    - Files | - [Audit log search](audit-log-search-defender-portal)<br>- [Message Trace](message-trace-defender-portal)<br>- [Email security reports](reports-email-security) | - [Zero-hour auto purge (ZAP) for email](zero-hour-auto-purge#zero-hour-auto-purge-zap-for-email-messages)<br>- Refine and test entries in the [Tenant Allow/Block List](tenant-allow-block-list-about) |
+| - [Anti-malware protection](anti-malware-protection-about)^\*^<br>- [Anti-spam protection](anti-spam-protection-about)^\*^, including [bulk email protection](anti-spam-spam-vs-bulk-about)<br>- [Anti-phishing (spoofing) protection](anti-phishing-protection-spoofing-about)^\*^, including the [Spoof intelligence insight](anti-spoofing-spoof-intelligence)<br>- [Outbound spam protection](outbound-spam-protection-about)<br>- [Connection filtering](connection-filter-policies-configure)<br>- [Quarantine](quarantine-about) and [quarantine policies](quarantine-policies)<br>- False positives and false negative reporting by [admin submissions to Microsoft](submissions-admin) and [user reported messages](submissions-user-reported-messages-custom-mailbox)<br>- [Allow and block entries in the Tenant Allow/Block List](tenant-allow-block-list-about) for:<br>    - Domains and email addresses<br>    - Spoof<br>    - URLs<br>    - Files | - [Audit log search](audit-log-search-defender-portal)<br>- [Message Trace](message-trace-defender-portal)<br>- [Email security reports](reports-email-security) | - [Zero-hour auto purge (ZAP) for email](zero-hour-auto-purge#zero-hour-auto-purge-zap-for-email-messages)<br>- Refine and test entries in the [Tenant Allow/Block List](tenant-allow-block-list-about) |
 
 ^\*^ The associated features are available in default threat policies, custom threat policies, and [the Standard and Strict preset security policies](preset-security-policies). For help with deciding which method to use, see [Determine your threat policy strategy](mdo-deployment-guide#determine-your-protection-policy-strategy).
 

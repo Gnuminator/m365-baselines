@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/autopilot/device-preparation/reporting-monitoring
-read_on: 2026-12-12
-checked_on: 2026-12-12
+read_on: 2026-12-14
+checked_on: 2026-12-14
 etag: "JMF5oV7hsik0DfgRJaGYz4layMo="
 last_modified: Wed, 09 Dec 2026 01:38:44 GMT
 learn_updated_at: 2026-05-12T17:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/autopilot/device-preparation/reporting-monitoring
-sha256: e6c491db94292c98ecf2d3f46f3a617384f27cce9dda87a36d8aa9363efcd87f
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: 2154097063f69e84f8ec7fe4aab45b1eddf1e18b06f17a6be126da691c153fec
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Windows Autopilot device preparation reporting and monitoring
 
@@ -27,7 +27,7 @@ To access Windows Autopilot device preparation reports and monitor deployments i
     - **Device name** - The name given to the device during the deployment. Selecting this item goes to the deployment details for the device.
     - **Enrollment date** - The date and time that the device enrolled.
     - **Deployment status** - Displays the current status of the deployment on the device. During deployment, the status shows **In progress**. Once deployment is complete, it shows the final outcome of the deployment as either **Success** or **Failed**.
-    - **Phase**- Shows the last reported phase that the deployment is at. Options include:
+    - **Phase** - Shows the last reported phase that the deployment is at. Options include:
         - **Policy installation** - Represents the initial setup and line-of-business apps installation.
         - **Script installation** - Tracks scripts.
         - **App installation** - Tracks Win32 and Microsoft Store apps.

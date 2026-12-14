@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/intune/device-security/endpoint-security-devices
-read_on: 2026-12-12
-checked_on: 2026-12-12
+read_on: 2026-12-14
+checked_on: 2026-12-14
 etag: "FVrDO8LKIN/ZCUK0yG8L2dOJOP4="
 last_modified: Fri, 04 Dec 2026 08:29:29 GMT
 learn_updated_at: 2026-10-07T22:35:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/device-security/endpoint-security-devices
-sha256: 5fc956ad25470883e6c821bc8d06b5db3105971bff2a81a52aecb493f59bcbd6
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: d4408412c8725868e7cf0ef7e4122df12a7f442938be8bc2232b642cfb0cff9d
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Manage devices with endpoint security in Microsoft Intune - Microsoft Intune
 
@@ -16,8 +16,8 @@ As a security administrator, use the *All devices* view in the Microsoft Intune 
 
 - Intune
 - Configuration Manager
-- [Co-management](/en-us/configmgr/comanage/overview)*(by both Intune and Configuration Manager)*
-- [Defender for Endpoint security settings management](microsoft-defender/security-settings-management)*(for devices that aren't enrolled with Intune)*
+- [Co-management](/en-us/configmgr/comanage/overview) *(by both Intune and Configuration Manager)*
+- [Defender for Endpoint security settings management](microsoft-defender/security-settings-management) *(for devices that aren't enrolled with Intune)*
 
 Devices can be in the cloud and from your on-premises infrastructure when integrated with your Microsoft Entra ID.
 
@@ -81,7 +81,7 @@ From the *Endpoint security* node in the admin center, you can select the *Summa
 - *Policy type* identifies the profile.
 - *Platform* identifies the device platform.
 
-In addition to the different endpoint security policy views, you can go to **Devices** &gt; *All devices* and below *Manage devices*, select **Configuration** to view and edit your endpoint security profiles for the macOS and Windows platforms along side your Device Configuration profiles. In this view, endpoint security policies are identified by their template type, like *Microsoft Defender Antivirus* in the *Policy type* column. See [Monitor device configuration policies in Microsoft Intune](../device-configuration/monitor-device-profile).
+In addition to the different endpoint security policy views, you can go to **Devices** &gt; *All devices* and below *Manage devices*, select **Configuration** to view and edit your endpoint security profiles for the macOS and Windows platforms along side your Device Configuration profiles. In this view, endpoint security policies are identified by their template type, like *Microsoft Defender Antivirus* in the *Policy type* column. See [Monitor device configuration policies in Microsoft Intune](../device-configuration/monitor-device-profile) .
 
 ## Remote actions for devices
 

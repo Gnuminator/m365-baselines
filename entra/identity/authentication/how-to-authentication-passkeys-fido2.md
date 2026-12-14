@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/entra/identity/authentication/how-to-authentication-passkeys-fido2
-read_on: 2026-12-12
-checked_on: 2026-12-12
+read_on: 2026-12-14
+checked_on: 2026-12-14
 etag: "lryAOH/o+Utr+4qU2D2SsyOnZsA="
 last_modified: Sat, 05 Dec 2026 08:39:45 GMT
 learn_updated_at: 2026-12-01T23:36:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/authentication/how-to-authentication-passkeys-fido2
-sha256: 84d9d6936088f6a8312f20138f67bdc1049e5ffe48b1ffc1fffc3be17b8b8605
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: e50ebe18f0aa55bb4d8e36cc8986296fa5656f4ed8e39677519d11f3f66c7f2e
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # How to enable passkeys (FIDO2) in Microsoft Entra ID - Microsoft Entra ID
 
@@ -67,15 +67,15 @@ If a passkey profile for both device-bound and synced passkeys targets Microsoft
 
 | Passkey profile | Target groups | Passkey types | Attestation enforcement | Key restrictions |
 | --- | --- | --- | --- | --- |
-| All device-bound passkeys (attestation enforced) | IT adminsExecutivesEngineering | Device-bound | Enabled | Disabled |
-| All synced or device-bound passkeys | HRSales | Device-bound, Synced | Disabled | Disabled |
+| All device-bound passkeys (attestation enforced) | IT admins Executives Engineering | Device-bound | Enabled | Disabled |
+| All synced or device-bound passkeys | HR Sales | Device-bound, Synced | Disabled | Disabled |
 
 #### Targeted rollout of passkeys in Microsoft Authenticator
 
 | Passkey profile | Target groups | Passkey types | Attestation enforcement | Key restrictions |
 | --- | --- | --- | --- | --- |
-| All device-bound passkeys (excluding Microsoft Authenticator) | All users | Device-bound | Enabled | Enabled- Behavior: Block- AAGUIDs: Microsoft Authenticator for iOS, Microsoft Authenticator for Android |
-| Passkeys in Microsoft Authenticator | Pilot group 1Pilot group 2 | Device-bound | Enabled | Enabled- Behavior: Allow- AAGUIDs: Microsoft Authenticator for iOS, Microsoft Authenticator for Android |
+| All device-bound passkeys (excluding Microsoft Authenticator) | All users | Device-bound | Enabled | Enabled - Behavior: Block - AAGUIDs: Microsoft Authenticator for iOS, Microsoft Authenticator for Android |
+| Passkeys in Microsoft Authenticator | Pilot group 1 Pilot group 2 | Device-bound | Enabled | Enabled - Behavior: Allow - AAGUIDs: Microsoft Authenticator for iOS, Microsoft Authenticator for Android |
 
 ### Passkey (FIDO2) Authenticator Attestation GUID (AAGUID)
 

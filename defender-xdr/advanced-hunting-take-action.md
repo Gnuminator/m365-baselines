@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/defender-xdr/advanced-hunting-take-action
-read_on: 2026-12-12
-checked_on: 2026-12-12
-etag: "+jbmCohY/fcP0xaxFYjX14wvxNk="
-last_modified: Sat, 05 Dec 2026 09:23:36 GMT
-learn_updated_at: 2026-12-05T08:32:00.0000000Z
+read_on: 2026-12-14
+checked_on: 2026-12-14
+etag: "4VFTNqBFmtBEsRzCKRd0YZW4DFo="
+last_modified: Mon, 14 Dec 2026 13:40:32 GMT
+learn_updated_at: 2026-12-14T08:35:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/defender-xdr/advanced-hunting-take-action
-sha256: b635d2f50388a7fe836ee868aebcf2af04cd23f455c56dd00e2f7a1c31a3ee28
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: a63ae1118b608cf58746f703d50c579198b1f12bac0d0f2735d53fc0770549d9
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Take action on advanced hunting results in Microsoft Defender XDR - Microsoft Defender XDR
 
@@ -28,7 +28,7 @@ If you can't take action, contact a Global Administrator about getting the follo
 
 To take action on emails through advanced hunting, you need a role in Microsoft Defender for Office 365 to [search and purge emails](/en-us/defender-office-365/scc-permissions).
 
-- [Microsoft Defender Unified role based access control (URBAC)](manage-rbac): Membership assigned with the following URBAC permissions enables the **Take action**option in advanced hunting and grants users the required permissions to perform remediation actions:
+- [Microsoft Defender Unified role based access control (URBAC)](manage-rbac): Membership assigned with the following URBAC permissions enables the **Take action** option in advanced hunting and grants users the required permissions to perform remediation actions:
     - **Security operations** &gt; **Security data** &gt; **Response (manage)**: Required to approve or dismiss remediation actions.
     - **Security operations** &gt; **Security data** &gt; **Email & collaboration advanced actions (manage)**: Required to take actions on emails (move, soft delete, hard delete).
 

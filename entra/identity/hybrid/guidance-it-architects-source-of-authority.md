@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/entra/identity/hybrid/guidance-it-architects-source-of-authority
-read_on: 2026-12-12
-checked_on: 2026-12-12
+read_on: 2026-12-14
+checked_on: 2026-12-14
 etag: "GXP9Kl69Djul1wmeu/uOvIpAceQ="
 last_modified: Tue, 08 Dec 2026 13:10:16 GMT
 learn_updated_at: 2026-12-08T08:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/hybrid/guidance-it-architects-source-of-authority
-sha256: 62790e8320de5472d4e1d0a95b98e1e3878bcc531f2fdefa97ba1e9d7347c7d7
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: 5f85babe18bf40addcfd309f6b5540ac0eddd6ab1d39add3ec22874b26e16c16
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Microsoft Entra cloud-first identity guidance - Microsoft Entra ID
 
@@ -186,8 +186,8 @@ The following table is a summary of the options for handling on-premises apps in
 
 | App Type | Cloud Integration Method & Tools | Requirements & Considerations |
 | --- | --- | --- |
-| **Kerberos-based Apps**(Windows Integrated Authentication, intranet web apps, file shares) | **Microsoft Entra ID Application Proxy with Kerberos (KCD):** Publish on-premises web apps through Microsoft Entra ID and use a connector for Kerberos on-premises.**Microsoft Entra ID Cloud Kerberos Trust:** For Microsoft Entra ID joined devices (non-web, e.g. file shares). | **Requirements:**- Microsoft Entra Private Access installed on-premises- Configured SPN and delegation rights- Entra ID P1/P2 or Suite licenses- AD account for user (synced or provisioned)**Considerations:**- Provides seamless SSO using Entra ID credentials or go passwordless for Kerberos based apps and use phish-resistant method to secure and access on-premises resources |
-| **LDAP-based Apps**(Apps that bind to AD DS over LDAP for auth/queries) | **Microsoft Entra Cloud Sync:** Provision cloud-managed users and groups to on-premises AD.**Microsoft Entra Domain Services:** Repoint the application's LDAP connection to a cloud-managed domain. | **Requirements:**- Configure provisioning to AD or deploy Microsoft Entra Domain Services- Keep the users, groups, and attributes required by the application available in its directory**Considerations:**- Password writeback to on-premises AD isn't available- Microsoft Entra Domain Services might require users to reset passwords to generate the required password hashes |
+| **Kerberos-based Apps** (Windows Integrated Authentication, intranet web apps, file shares) | **Microsoft Entra ID Application Proxy with Kerberos (KCD):** Publish on-premises web apps through Microsoft Entra ID and use a connector for Kerberos on-premises. **Microsoft Entra ID Cloud Kerberos Trust:** For Microsoft Entra ID joined devices (non-web, e.g. file shares). | **Requirements:** - Microsoft Entra Private Access installed on-premises - Configured SPN and delegation rights - Entra ID P1/P2 or Suite licenses - AD account for user (synced or provisioned) **Considerations:** - Provides seamless SSO using Entra ID credentials or go passwordless for Kerberos based apps and use phish-resistant method to secure and access on-premises resources |
+| **LDAP-based Apps** (Apps that bind to AD DS over LDAP for auth/queries) | **Microsoft Entra Cloud Sync:** Provision cloud-managed users and groups to on-premises AD. **Microsoft Entra Domain Services:** Repoint the application's LDAP connection to a cloud-managed domain. | **Requirements:** - Configure provisioning to AD or deploy Microsoft Entra Domain Services - Keep the users, groups, and attributes required by the application available in its directory **Considerations:** - Password writeback to on-premises AD isn't available - Microsoft Entra Domain Services might require users to reset passwords to generate the required password hashes |
 
 ## SOA Transfer Checklist for IT Architects
 
@@ -210,8 +210,8 @@ The following table is a summary of the options for handling on-premises apps in
 
 ### Modernize Application Authentication
 
-- For Kerberos/NTLM apps:[Cloud Kerberos Trust](/en-us/windows/security/identity-protection/hello-for-business/deploy/hybrid-cloud-kerberos-trust)
-- For LDAP apps:[LDAP Overview](/en-us/entra/architecture/auth-ldap)
+- For Kerberos/NTLM apps: [Cloud Kerberos Trust](/en-us/windows/security/identity-protection/hello-for-business/deploy/hybrid-cloud-kerberos-trust)
+- For LDAP apps: [LDAP Overview](/en-us/entra/architecture/auth-ldap)
 - For apps that must remain connected to AD: [Provision Microsoft Entra ID users and groups to Active Directory](cloud-sync/overview-provision-entra-id-to-active-directory)
 - For modern/federated apps: Reconfigure to authenticate directly against Microsoft Entra ID (SAML/OIDC).
 

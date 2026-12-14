@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/defender-endpoint/ios-install
-read_on: 2026-12-12
-checked_on: 2026-12-12
-etag: "v3sqHjEoA0mJQnIqUjLigPHRX2k="
-last_modified: Sat, 05 Dec 2026 09:22:01 GMT
-learn_updated_at: 2026-12-05T08:32:00.0000000Z
+read_on: 2026-12-14
+checked_on: 2026-12-14
+etag: "hCWdlyfYxCNaGjqpLlVg+w9vLMc="
+last_modified: Mon, 14 Dec 2026 11:11:04 GMT
+learn_updated_at: 2026-12-14T08:35:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/defender-endpoint/ios-install
-sha256: 37f6964428f3d608145b6619be5ef2b494ce3ffc67847c1c0cec37838b96c238
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: df37d81f16c1191d3fdfa13e26f7a231bee8ba53a34d48dee44c7ec5f8c638be
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Deploy Microsoft Defender for Endpoint on iOS with Microsoft Intune - Microsoft Defender for Endpoint
 
@@ -97,7 +97,7 @@ In the **Create app configuration policy** wizard, configure the following setti
 
 Note
 
-On supervised iOS/iPadOS devices, the custom **ControlFilter**`.mobileconfig` profile enables Web Protection **without setting up the local loopback VPN on the device**. This configuration protects users from phishing and other web-based attacks without requiring the local VPN.
+On supervised iOS/iPadOS devices, the custom **ControlFilter** `.mobileconfig` profile enables Web Protection **without setting up the local loopback VPN on the device**. This configuration protects users from phishing and other web-based attacks without requiring the local VPN.
 
 However, the **ControlFilter** profile doesn't work with Always-On VPN (AOVPN) due to platform restrictions.
 
@@ -142,7 +142,7 @@ When you create the policy on the **Policies** tab of the **Devices | Configurat
 In the **VPN** wizard, use these specific settings on the **Configuration settings** tab:
 
 - **Connection type**: Select **Custom VPN**.
-- **Base VPN**section:
+- **Base VPN** section:
     - **Connection name**: Enter `Microsoft Defender for Endpoint`.
     - **VPN server address**: Enter `127.0.0.1`.
     - **Authentication method**: Select **Username and password**.
@@ -154,7 +154,7 @@ In the **VPN** wizard, use these specific settings on the **Configuration settin
         - By default, users can't change the toggle from within the app. To allow users to change the VPN toggle from within the app, add the following key-value pair:
             - **Key**: Enter `EnableVPNToggleInApp`.
             - **Value**: Enter `True`.
-- **Automatic VPN**section:
+- **Automatic VPN** section:
     - **Type of automatic VPN**: Select **On-demand VPN**.
         - **On-demand rules**: Select **Add**, select **I want to do the following** &gt; **Establish VPN**, and then select **I want to restrict to** &gt; **All domains**.
     - **Block users from disabling automatic VPN**: Select **Yes** to prevent users from disabling the VPN. By default, this setting isn't configured, and users can disable the VPN only in **Settings**.
@@ -215,7 +215,7 @@ When you create the policy on the **Policies** tab of the **Devices | Configurat
 In the **VPN** wizard, use these specific settings on the **Configuration settings** tab:
 
 - **Connection type**: Select **Custom VPN**.
-- **Base VPN**section:
+- **Base VPN** section:
     - **Connection name**: Enter `Microsoft Defender for Endpoint`.
     - **VPN server address**: Enter `127.0.0.1`.
     - **Authentication method**: Select **Username and password**.
@@ -227,7 +227,7 @@ In the **VPN** wizard, use these specific settings on the **Configuration settin
         - By default, users can't change the toggle from within the app. To allow users to change the VPN toggle from within the app, add the following key-value pair:
             - **Key**: Enter `EnableVPNToggleInApp`.
             - **Value**: Enter `True`.
-- **Automatic VPN**section:
+- **Automatic VPN** section:
     - **Type of automatic VPN**: Select **On-demand VPN**.
     - **On-demand rules**: Select **Add**, select **I want to do the following** &gt; **Establish VPN**, and then select **I want to restrict to** &gt; **All domains**.
     - **Block users from disabling automatic VPN**: Select **Yes** to prevent users from disabling the VPN. By default, this setting isn't configured, and users can disable the VPN only in **Settings**.

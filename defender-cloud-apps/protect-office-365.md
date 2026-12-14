@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/defender-cloud-apps/protect-office-365
-read_on: 2026-12-12
-checked_on: 2026-12-12
-etag: "xeCTzWWV1W89lNSDYWQfmB8fK5s="
-last_modified: Wed, 09 Dec 2026 13:46:25 GMT
-learn_updated_at: 2026-12-09T13:38:00.0000000Z
+read_on: 2026-12-14
+checked_on: 2026-12-14
+etag: "yAaLqVIFinvp4TRRDQBaEdCBVig="
+last_modified: Mon, 14 Dec 2026 08:49:21 GMT
+learn_updated_at: 2026-12-14T08:35:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/defender-cloud-apps/protect-office-365
-sha256: c7178b2435e60d15c91a7a59d7d3f2f9776e05828159c372daf148e7c5d31d1e
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: 6715e847f5216ee2957db6b2b77d5ad3093dee1319b14ba4a69854c16c43454d
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Protect your Microsoft 365 environment - Microsoft Defender for Cloud Apps
 
@@ -74,10 +74,10 @@ To maintain file-based data protection, [Migrate file policies to Microsoft Purv
 
 | Type | Name |
 | --- | --- |
-| Built-in anomaly detection policy | [Activity from anonymous IP addresses](anomaly-detection-policy#activity-from-anonymous-ip-addresses)[Activity from infrequent country](anomaly-detection-policy#activity-from-infrequent-country)[Activity from suspicious IP addresses](anomaly-detection-policy#activity-from-suspicious-ip-addresses)[Impossible travel](anomaly-detection-policy#impossible-travel)[Activity performed by terminated user](anomaly-detection-policy#activity-performed-by-terminated-user) (requires Microsoft Entra ID as IdP) [Malware detection](anomaly-detection-policy#malware-detection)[Multiple failed login attempts](anomaly-detection-policy#multiple-failed-login-attempts)[Ransomware detection](anomaly-detection-policy#ransomware-activity)[Suspicious email deletion activity (Preview)](anomaly-detection-policy#suspicious-email-deletion-activity-preview)[Suspicious inbox forwarding](anomaly-detection-policy#suspicious-inbox-forwarding)[Unusual file deletion activities](anomaly-detection-policy#unusual-activities-by-user)[Unusual file share activities](anomaly-detection-policy#unusual-activities-by-user)[Unusual multiple file download activities](anomaly-detection-policy#unusual-activities-by-user) |
+| Built-in anomaly detection policy | [Activity from anonymous IP addresses](anomaly-detection-policy#activity-from-anonymous-ip-addresses) [Activity from infrequent country](anomaly-detection-policy#activity-from-infrequent-country) [Activity from suspicious IP addresses](anomaly-detection-policy#activity-from-suspicious-ip-addresses) [Impossible travel](anomaly-detection-policy#impossible-travel) [Activity performed by terminated user](anomaly-detection-policy#activity-performed-by-terminated-user) (requires Microsoft Entra ID as IdP) [Malware detection](anomaly-detection-policy#malware-detection) [Multiple failed login attempts](anomaly-detection-policy#multiple-failed-login-attempts) [Ransomware detection](anomaly-detection-policy#ransomware-activity) [Suspicious email deletion activity (Preview)](anomaly-detection-policy#suspicious-email-deletion-activity-preview) [Suspicious inbox forwarding](anomaly-detection-policy#suspicious-inbox-forwarding) [Unusual file deletion activities](anomaly-detection-policy#unusual-activities-by-user) [Unusual file share activities](anomaly-detection-policy#unusual-activities-by-user) [Unusual multiple file download activities](anomaly-detection-policy#unusual-activities-by-user) |
 | Activity policy template | Logon from a risky IP address  Mass download by a single user  Potential ransomware activity  Access level change (Teams)  External user added (Teams)  Mass deletion (Teams) |
 | File policy template | Detect a file shared with an unauthorized domain  Detect a file shared with personal email addresses  Detect files with PII/PCI/PHI |
-| OAuth app anomaly detection policy | [Misleading OAuth app name](app-permission-policy#oauth-app-anomaly-detection-policies)[Misleading publisher name for an OAuth app](app-permission-policy#oauth-app-anomaly-detection-policies)[Malicious OAuth app consent](app-permission-policy#oauth-app-anomaly-detection-policies) |
+| OAuth app anomaly detection policy | [Misleading OAuth app name](app-permission-policy#oauth-app-anomaly-detection-policies) [Misleading publisher name for an OAuth app](app-permission-policy#oauth-app-anomaly-detection-policies) [Malicious OAuth app consent](app-permission-policy#oauth-app-anomaly-detection-policies) |
 
 For more information about creating policies, see [Create a Defender for Cloud Apps policy](control-cloud-apps-with-policies#create-a-policy).
 

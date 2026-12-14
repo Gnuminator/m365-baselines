@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/defender-cloud-apps/session-policy-aad
-read_on: 2026-12-12
-checked_on: 2026-12-12
-etag: "JkNkNyHV2umRQMcI+NeF1myvhHc="
-last_modified: Fri, 04 Dec 2026 05:37:35 GMT
-learn_updated_at: 2026-06-23T17:39:00.0000000Z
+read_on: 2026-12-14
+checked_on: 2026-12-14
+etag: "B6LABrRf3AAEEQu6Se3Kka1RNVA="
+last_modified: Mon, 14 Dec 2026 08:45:12 GMT
+learn_updated_at: 2026-12-14T08:35:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/defender-cloud-apps/session-policy-aad
-sha256: f6eb8c6f19a08a1a9e34c422d47b22949668419fb48eced249e04d8b42d18d89
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: bbf8bf2e36e655c4348cc64c7d4123439fbf568d5381d5967b748d79a55cddf2
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Create session policies - Microsoft Defender for Cloud Apps
 
@@ -100,7 +100,7 @@ This procedure describes how to create a new session policy in Defender for Clou
     | Name | Description |
     | --- | --- |
     | **Activity type** | Select the activity type you want to apply, such as: - Printing - Clipboard actions like cutting, copying, pasting - Sending, sharing, unsharing, or editing items in supported apps. For example, use a *send items* activity in your conditions to catch a user attempting to send information in a Teams chat or Slack channel, and block the message if it contains sensitive information like a password or other credentials. |
-    | **App** | Filters for a specific app to include in the policy. Select apps by first selecting whether they use **Automated Azure AD onboarding**, for Microsoft Entra ID apps, or **Manual onboarding**, for non-Microsoft IdP apps. Then, select the app you want to include in your filter from the list. If your non-Microsoft IdP app is missing from the list, make sure that you've onboarded it fully. For more information, see: - [Onboard non-Microsoft IdP catalog apps for Conditional Access app control](proxy-deployment-featured-idp).- [Onboard non-Microsoft IdP custom apps for Conditional Access app control](proxy-deployment-any-app-idp)If you choose not to use the **App** filter, the policy applies to all applications that are marked as **Enabled** on the **Settings &gt; Cloud Apps &gt; Connected apps &gt; Conditional Access App Control apps** page. **Note**: You may see some overlap between apps that are onboarded and apps that need manual onboarding. In case of a conflict in your filter between the apps, manually onboarded apps will take precedence. |
+    | **App** | Filters for a specific app to include in the policy. Select apps by first selecting whether they use **Automated Azure AD onboarding**, for Microsoft Entra ID apps, or **Manual onboarding**, for non-Microsoft IdP apps. Then, select the app you want to include in your filter from the list. If your non-Microsoft IdP app is missing from the list, make sure that you've onboarded it fully. For more information, see: - [Onboard non-Microsoft IdP catalog apps for Conditional Access app control](proxy-deployment-featured-idp).- [Onboard non-Microsoft IdP custom apps for Conditional Access app control](proxy-deployment-any-app-idp) If you choose not to use the **App** filter, the policy applies to all applications that are marked as **Enabled** on the **Settings &gt; Cloud Apps &gt; Connected apps &gt; Conditional Access App Control apps** page. **Note**: You may see some overlap between apps that are onboarded and apps that need manual onboarding. In case of a conflict in your filter between the apps, manually onboarded apps will take precedence. |
     | **Device** | Filter for device tags, such as for a specific device management method, or device types, such as PC, mobile, or tablet. |
     | **IP address** | Filter per IP address or use previously assigned IP address tags. |
     | **Location** | Filter by geographic location. The absence of a clearly defined location may identify risky activities. |

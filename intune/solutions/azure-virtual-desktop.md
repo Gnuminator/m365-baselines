@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/intune/solutions/azure-virtual-desktop
-read_on: 2026-12-12
-checked_on: 2026-12-12
+read_on: 2026-12-14
+checked_on: 2026-12-14
 etag: "/eu1qeVwWIkOSgNGrj4zxxGdaZI="
 last_modified: Sat, 05 Dec 2026 05:01:15 GMT
 learn_updated_at: 2026-12-04T23:35:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/solutions/azure-virtual-desktop
-sha256: d4e9874b713f9a7c4dfb572233be733e7d37b47173bd598f2a1e417dcb6505f7
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: 8fc5e7e3b27f3ac24f79e831aa1762b539c3a572d9ce332d793adf83ae2a5cdb
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Using Azure Virtual Desktop single-session with Microsoft Intune - Microsoft Intune
 
@@ -20,7 +20,7 @@ For single-session, Intune supports Azure Virtual Desktop VMs that are:
 
 - Running Windows Enterprise.
 - Set up as [personal remote desktops](/en-us/azure/virtual-desktop/configure-host-pool-personal-desktop-assignment-type) in Azure.
-- [Microsoft Entra hybrid joined](/en-us/azure/active-directory/devices/hybrid-azuread-join-plan)and enrolled in Intune in one of the following methods:
+- [Microsoft Entra hybrid joined](/en-us/azure/active-directory/devices/hybrid-azuread-join-plan) and enrolled in Intune in one of the following methods:
     - Configure [Active Directory group policy](/en-us/windows/client-management/mdm/enroll-a-windows-10-device-automatically-using-group-policy) to automatically enroll devices that are Microsoft Entra hybrid joined.
     - [Configuration Manager co-management](/en-us/configmgr/comanage/overview).
     - [User self-enrollment via Microsoft Entra join](../device-enrollment/windows/guide#byod-user-enrollment).

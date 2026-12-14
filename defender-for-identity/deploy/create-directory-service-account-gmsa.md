@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/defender-for-identity/deploy/create-directory-service-account-gmsa
-read_on: 2026-12-12
-checked_on: 2026-12-12
+read_on: 2026-12-14
+checked_on: 2026-12-14
 etag: "Ianu5F+EU/y2wSbNFNzRU8rKZMM="
 last_modified: Sat, 05 Dec 2026 09:22:40 GMT
 learn_updated_at: 2026-08-11T07:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/defender-for-identity/deploy/create-directory-service-account-gmsa
-sha256: 109e202954ac02be6fe373861fa92a38fca163c2e29c39911cc39a691e17a909
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: 69d8a4e1e7a1f577ee4dce9d5773f8dd7b76c84a65918f9e9bda04e265f446d8
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Configure a gMSA directory service account for Defender for Identity - Microsoft Defender for Identity
 
@@ -226,7 +226,7 @@ To connect your sensors with your Active Directory domains, configure Directory 
 
     | Field | Comments |
     | --- | --- |
-    | **Account name** (required) | Enter the read-only AD username. For example: **DefenderForIdentityUser**. - You must use a **standard** AD user or gMSA account. - **Don't** use the UPN format for your username. - When using a gMSA, the user string should end with the `$` sign. For example: `mdisvc$`**NOTE:** We recommend that you avoid using accounts assigned to specific users. |
+    | **Account name** (required) | Enter the read-only AD username. For example: **DefenderForIdentityUser**. - You must use a **standard** AD user or gMSA account. - **Don't** use the UPN format for your username. - When using a gMSA, the user string should end with the `$` sign. For example: `mdisvc$` **NOTE:** We recommend that you avoid using accounts assigned to specific users. |
     | **Password** (required for standard AD user accounts) | For AD user accounts only, generate a strong password for the read-only user. For example: `PePR!BZ&}Y54UpC3aB`. |
     | **Group managed service account** (required for gMSA accounts) | For gMSA accounts only, select **Group managed service account**. |
     | **Domain** (required) | Enter the domain for the read-only user. For example: **contoso.com**. It's important that you enter the complete FQDN of the domain where the user is located. For example, if the user's account is in domain corp.contoso.com, you need to enter `corp.contoso.com` not `contoso.com`. For more information, see [Microsoft support for Single Label Domains](/en-us/troubleshoot/windows-server/networking/single-label-domains-support-policy). |

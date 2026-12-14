@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/azure/sentinel/incident-investigation
-read_on: 2026-12-12
-checked_on: 2026-12-12
+read_on: 2026-12-14
+checked_on: 2026-12-14
 etag: "ovRroW2JZ4/wPQA1Ei0mPGPIJ4Y="
 last_modified: Sat, 05 Dec 2026 09:20:12 GMT
 learn_updated_at: 2026-12-05T08:32:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/azure/sentinel/incident-investigation
-sha256: 4d24bda48060537b92cc3dd26d57093622e1dc9573f8af8ab97bb1d4b1e71547
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: 43c964beb840d76081a118cd65646b079fd9af4dc23dc82af3a5bc8a1d335c4a
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Microsoft Sentinel incident investigation in the Azure portal
 
@@ -137,7 +137,7 @@ Depending on the entity type, you can take a number of further actions from this
 
 Each of these actions is currently supported for certain entity types and not for others. The following table shows which actions are supported for each entity type:
 
-| Available actions ▶Entity types ▼ | View full details(in entity page) | Add to TI \* | Run playbook \*(Preview) |
+| Available actions ▶ Entity types ▼ | View full details (in entity page) | Add to TI \* | Run playbook \* (Preview) |
 | --- | --- | --- | --- |
 | **User account** | ✔ |  | ✔ |
 | **Host** | ✔ |  | ✔ |

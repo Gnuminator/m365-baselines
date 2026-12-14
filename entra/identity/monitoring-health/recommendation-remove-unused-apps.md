@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/entra/identity/monitoring-health/recommendation-remove-unused-apps
-read_on: 2026-12-12
-checked_on: 2026-12-12
+read_on: 2026-12-14
+checked_on: 2026-12-14
 etag: "2BqRkR2gn+aeQNXnIMtvGRSLAZQ="
 last_modified: Sat, 05 Dec 2026 09:54:37 GMT
 learn_updated_at: 2026-02-26T06:11:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/monitoring-health/recommendation-remove-unused-apps
-sha256: e1ed203de4b25d38a3d580d2029c00535c2e279eebc65440ad2941e0f0389c1e
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: 25f5fc1fd792ad6c524689d5afa6fca515b2e2dc74522a7594a3cf8003c58eb5
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Recommendation to remove unused apps - Microsoft Entra ID
 
@@ -74,7 +74,7 @@ Applications identified by the recommendation appear in the list of **Impacted r
 2. Browse to **Entra ID** &gt; **Overview**.
 3. Select the **Recommendations** tab and select the **Remove unused applications** recommendation.
 4. From the **Impacted resources** table, select **More details** to view more details.
-5. Select the **Resource**link to go directly to the app registration for the app.
+5. Select the **Resource** link to go directly to the app registration for the app.
     - Alternatively, you can browse to **Entra ID** &gt; **App registrations** and locate the application that was surfaced as part of this recommendation.
 
 ### Determine if the application is needed

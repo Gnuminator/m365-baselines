@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/entra/identity/enterprise-apps/tutorial-enforce-secret-standards
-read_on: 2026-12-12
-checked_on: 2026-12-12
+read_on: 2026-12-14
+checked_on: 2026-12-14
 etag: "4Lh/hxWislWnyM4sNDAKXBoyV4M="
 last_modified: Mon, 07 Dec 2026 09:26:53 GMT
 learn_updated_at: 2026-12-07T08:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/enterprise-apps/tutorial-enforce-secret-standards
-sha256: f78e4d6e9ec34030af95559a1b976fac70597a58eaf4901b2d162e8069b1c615
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: ec047b474f1a739ab86d3f486b2cb863cefa68bf9a6d418365f8c3ebf78de276
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Tutorial: Enforce secret and certificate standards using application management policies - Microsoft Entra ID
 
@@ -31,7 +31,7 @@ Making changes to your application management policy can have a significant impa
 
 - A user account. If you don't already have one, you can [create an account for free](https://azure.microsoft.com/pricing/purchase-options/azure-account?cid=msft_learn).
 - At least the [Cloud Application Administrator](../role-based-access-control/permissions-reference#application-administrator) or [Application Administrator](../role-based-access-control/permissions-reference#application-administrator) role.
-- An API client such as [Graph Explorer](https://aka.ms/ge)**OR**
+- An API client such as [Graph Explorer](https://aka.ms/ge) **OR**
 - Microsoft Graph PowerShell module installed. See [Install the Microsoft Graph PowerShell module](/en-us/powershell/microsoftgraph/installation?view=graph-powershell-1.0&amp;preserve-view=true).
 
 ## Recommended practices for secrets and certificates

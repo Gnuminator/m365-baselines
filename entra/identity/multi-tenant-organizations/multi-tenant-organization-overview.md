@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/entra/identity/multi-tenant-organizations/multi-tenant-organization-overview
-read_on: 2026-12-12
-checked_on: 2026-12-12
+read_on: 2026-12-14
+checked_on: 2026-12-14
 etag: "ZnxNBH24GS6iEXG1bExovbbu6gw="
 last_modified: Sat, 05 Dec 2026 09:54:42 GMT
 learn_updated_at: 2026-05-08T22:24:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/multi-tenant-organizations/multi-tenant-organization-overview
-sha256: 19ffb5d45adfbf43918dac3f0468d452f1985c05f089384d9f5430f16a156b8b
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: 6cde47a1ca1a93e4a7a0ec252e54065bc3bb759ce484559905655a9a152b09d0
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # What is a multitenant organization in Microsoft Entra ID? - Microsoft Entra ID
 
@@ -95,9 +95,9 @@ The following diagram shows three tenants A, B, and C that form a multitenant or
 
 | Tenant | Description |
 | --- | --- |
-| A | Administrators see a multitenant organization consisting of A, B, C.They also see cross-tenant access settings for B and C. |
-| B | Administrators see a multitenant organization consisting of A, B, C.They also see cross-tenant access settings for A and C. |
-| C | Administrators see a multitenant organization consisting of A, B, C.They also see cross-tenant access settings for A and B. |
+| A | Administrators see a multitenant organization consisting of A, B, C. They also see cross-tenant access settings for B and C. |
+| B | Administrators see a multitenant organization consisting of A, B, C. They also see cross-tenant access settings for A and C. |
+| C | Administrators see a multitenant organization consisting of A, B, C. They also see cross-tenant access settings for A and B. |
 
 ## Tenant role and state
 

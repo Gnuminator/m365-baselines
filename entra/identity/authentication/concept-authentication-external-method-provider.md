@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/entra/identity/authentication/concept-authentication-external-method-provider
-read_on: 2026-12-12
-checked_on: 2026-12-12
+read_on: 2026-12-14
+checked_on: 2026-12-14
 etag: "CGpYRNeJJPkzOeQT6kPOFKS9kuk="
 last_modified: Sat, 05 Dec 2026 09:52:50 GMT
 learn_updated_at: 2026-06-15T17:40:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/authentication/concept-authentication-external-method-provider
-sha256: b6a6bb147dc95b8fd0f5dffdd5d9c72c238a18ef267a8194f8db52af7bd2809f
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: 510de4772ca3899f194d8b56732e4a577fbf363149ec3a332c9117d91172cbaa
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Microsoft Entra External MFA Method Provider Reference - Microsoft Entra ID
 
@@ -132,9 +132,9 @@ For the OIDC document that has the values for provider metadata, see [Provider m
 
 | Metadata value | Value | Comments |
 | --- | --- | --- |
-| `Issuer` |  | Must be an HTTPS URL.The issuer value *must* match character-for-character for the configured issuer, the issuer value in the discovery document, and the `iss` claim in the tokens issued by the provider's service.The issuer *might* include a port or path segment, but *must not* contain query parameters or fragment identifiers. |
+| `Issuer` |  | Must be an HTTPS URL. The issuer value *must* match character-for-character for the configured issuer, the issuer value in the discovery document, and the `iss` claim in the tokens issued by the provider's service. The issuer *might* include a port or path segment, but *must not* contain query parameters or fragment identifiers. |
 | `authorization_endpoint` |  | The endpoint that Microsoft Entra ID communicates with for authorization. This endpoint must be present as one of the reply URLs for the allowed applications. |
-| `jwks_uri` |  | The location where Microsoft Entra ID can find the public keys it needs to verify the signatures issued by the provider. The `jwks_uri`*must* be an HTTPS endpoint and *must not* include query parameters or fragment identifiers.The JSON Web Key (JWK) `x5c` parameter must be present to provide X.509 representations of provided keys. |
+| `jwks_uri` |  | The location where Microsoft Entra ID can find the public keys it needs to verify the signatures issued by the provider. The `jwks_uri` *must* be an HTTPS endpoint and *must not* include query parameters or fragment identifiers. The JSON Web Key (JWK) `x5c` parameter must be present to provide X.509 representations of provided keys. |
 | `scopes_supported` | `openid` | Other values might also be included but aren't required. |
 | `response_types_supported` | `id_token` | Other values might also be included but aren't required. |
 | `subject_types_supported` |  |  |
@@ -199,15 +199,15 @@ The following examples illustrate valid and invalid discovery URL and issuer com
 
 ##### Valid discovery URL and issuer pairs
 
-- Discovery URL: `https://example.com/.well-known/openid-configuration`Issuer: `https://example.com`
-- Discovery URL: `https://example.com:8443/.well-known/openid-configuration`Issuer: `https://example.com:8443`
-- Discovery URL: `https://example.com/tenant1/.well-known/openid-configuration`Issuer: `https://example.com/tenant1`
+- Discovery URL: `https://example.com/.well-known/openid-configuration` Issuer: `https://example.com`
+- Discovery URL: `https://example.com:8443/.well-known/openid-configuration` Issuer: `https://example.com:8443`
+- Discovery URL: `https://example.com/tenant1/.well-known/openid-configuration` Issuer: `https://example.com/tenant1`
 
 ##### Invalid discovery URL and issuer examples
 
-- Discovery URL: `https://example.com/.well-known/openid-configuration`Issuer: `https://example.com:443/` (Default HTTPS port explicitly added in issuer.)
-- Discovery URL: `https://example.com:443/.well-known/openid-configuration`Issuer: `https://example.com/` (Port mismatch.)
-- Discovery URL: `https://example.com/.well-known/openid-configuration?client_id=0oasxuxkghOniBjlQ697`Issuer: `https://example.com` (You can't include a query string in a discovery URL.)
+- Discovery URL: `https://example.com/.well-known/openid-configuration` Issuer: `https://example.com:443/` (Default HTTPS port explicitly added in issuer.)
+- Discovery URL: `https://example.com:443/.well-known/openid-configuration` Issuer: `https://example.com/` (Port mismatch.)
+- Discovery URL: `https://example.com/.well-known/openid-configuration?client_id=0oasxuxkghOniBjlQ697` Issuer: `https://example.com` (You can't include a query string in a discovery URL.)
 
 #### Provider metadata caching
 
@@ -310,14 +310,14 @@ This section describes the required content of the token that's passed as `id_to
 
 | Claim | Value | Description |
 | --- | --- | --- |
-| `iss` |  | Identifies the security token service (STS) that constructs and returns the token, and the Microsoft Entra ID tenant in which the user authenticated.Your app should use the GUID portion of the claim to restrict the set of tenants that can sign in to the app, if applicable.The issuer should match the issuer URL from the OIDC Discovery JSON metadata for the tenant where the user signed in. |
+| `iss` |  | Identifies the security token service (STS) that constructs and returns the token, and the Microsoft Entra ID tenant in which the user authenticated. Your app should use the GUID portion of the claim to restrict the set of tenants that can sign in to the app, if applicable. The issuer should match the issuer URL from the OIDC Discovery JSON metadata for the tenant where the user signed in. |
 | `aud` |  | The audience should be set to the external identity provider's client ID for Microsoft Entra ID. |
 | `exp` |  | The expiration time is set to expire a short time after the issuing time, sufficient to avoid time skew issues. Because this token isn't meant for authentication, there's no reason for its validity to outlast the request by much. |
 | `iat` |  | Set issuing time as usual. |
 | `tid` |  | The tenant ID is for advertising the tenant to the provider. It represents the Microsoft Entra ID tenant that the user is from. |
-| `oid` |  | The immutable identifier for an object in the Microsoft identity platform. In this case, it's a user account. It can also be used to perform authorization checks safely, and as a key in database tables.This ID uniquely identifies the user across applications. Two different applications that sign in the same user receive the same value in the `oid` claim. Thus, the `oid` claim can be used in queries to Microsoft online services, such as Microsoft Graph. |
+| `oid` |  | The immutable identifier for an object in the Microsoft identity platform. In this case, it's a user account. It can also be used to perform authorization checks safely, and as a key in database tables. This ID uniquely identifies the user across applications. Two different applications that sign in the same user receive the same value in the `oid` claim. Thus, the `oid` claim can be used in queries to Microsoft online services, such as Microsoft Graph. |
 | `preferred_username` |  | Provides a human-readable value that identifies the subject of the token. This value isn't guaranteed to be unique within a tenant, and is meant only for display purposes. |
-| `sub` |  | Subject identifier for the user at the issuer. The principal about which the token asserts information, such as the user of an application.This value is immutable and can't be reassigned or reused. It can be used to perform authorization checks safely, such as when the token is used to access a resource. It can be used as a key in database tables.Because the subject is always present in the tokens that Microsoft Entra ID issues, we recommend using this value in a general-purpose authorization system. The subject is, however, a pairwise identifier, and it's unique to a particular application ID.*Therefore, if a single user signs in to two different applications by using two different client IDs, those applications receive two different values for the subject claim*.You might or might not want this result, depending on your architecture and privacy requirements.See also the `oid` claim (which does remain the same across apps within a tenant). |
+| `sub` |  | Subject identifier for the user at the issuer. The principal about which the token asserts information, such as the user of an application. This value is immutable and can't be reassigned or reused. It can be used to perform authorization checks safely, such as when the token is used to access a resource. It can be used as a key in database tables. Because the subject is always present in the tokens that Microsoft Entra ID issues, we recommend using this value in a general-purpose authorization system. The subject is, however, a pairwise identifier, and it's unique to a particular application ID. *Therefore, if a single user signs in to two different applications by using two different client IDs, those applications receive two different values for the subject claim*.You might or might not want this result, depending on your architecture and privacy requirements. See also the `oid` claim (which does remain the same across apps within a tenant). |
 
 To prevent the token from being used for anything other than a hint, it's issued in the expired state. The token is signed, and can be verified by using the published Microsoft Entra ID discovery metadata.
 

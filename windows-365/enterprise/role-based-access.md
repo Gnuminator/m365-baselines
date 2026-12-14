@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/windows-365/enterprise/role-based-access
-read_on: 2026-12-12
-checked_on: 2026-12-12
+read_on: 2026-12-14
+checked_on: 2026-12-14
 etag: "b90H/sNVLqVyHxWNvi1W/njxKU8="
 last_modified: Sat, 05 Dec 2026 05:56:33 GMT
 learn_updated_at: 2026-11-11T00:55:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/windows-365/enterprise/role-based-access
-sha256: 0cbaf74e25ebcb464da2f2807cbb12534c4e140d20cd6ea7b7d8b96bcb5cee19
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: b8f5f8db1be23c9c0de00f20d8600346b53347aa4ce458fce1554a253409faf1
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Windows 365 role-based access
 
@@ -50,7 +50,7 @@ The Windows 365 Network Interface Contributor role is assigned to the resource g
 
 | Action type | Permissions |
 | --- | --- |
-| actions | Microsoft.Resources/subscriptions/resourcegroups/readMicrosoft.Resources/deployments/readMicrosoft.Resources/deployments/writeMicrosoft.Resources/deployments/deleteMicrosoft.Resources/deployments/operations/readMicrosoft.Resources/deployments/operationstatuses/readMicrosoft.Network/locations/operations/readMicrosoft.Network/locations/operationResults/readMicrosoft.Network/locations/usages/readMicrosoft.Network/networkInterfaces/writeMicrosoft.Network/networkInterfaces/readMicrosoft.Network/networkInterfaces/deleteMicrosoft.Network/networkInterfaces/join/actionMicrosoft.Network/networkInterfaces/effectiveNetworkSecurityGroups/actionMicrosoft.Network/networkInterfaces/effectiveRouteTable/action |
+| actions | Microsoft.Resources/subscriptions/resourcegroups/read Microsoft.Resources/deployments/read Microsoft.Resources/deployments/write Microsoft.Resources/deployments/delete Microsoft.Resources/deployments/operations/read Microsoft.Resources/deployments/operationstatuses/read Microsoft.Network/locations/operations/read Microsoft.Network/locations/operationResults/read Microsoft.Network/locations/usages/read Microsoft.Network/networkInterfaces/write Microsoft.Network/networkInterfaces/read Microsoft.Network/networkInterfaces/delete Microsoft.Network/networkInterfaces/join/action Microsoft.Network/networkInterfaces/effectiveNetworkSecurityGroups/action Microsoft.Network/networkInterfaces/effectiveRouteTable/action |
 | notActions | None |
 | dataActions | None |
 | notDataActions | None |
@@ -61,7 +61,7 @@ The Windows 365 Network User role is assigned to the virtual network associated 
 
 | Action type | Permissions |
 | --- | --- |
-| actions | Microsoft.Network/virtualNetworks/readMicrosoft.Network/virtualNetworks/subnets/readMicrosoft.Network/virtualNetworks/usages/readMicrosoft.Network/virtualNetworks/subnets/join/action |
+| actions | Microsoft.Network/virtualNetworks/read Microsoft.Network/virtualNetworks/subnets/read Microsoft.Network/virtualNetworks/usages/read Microsoft.Network/virtualNetworks/subnets/join/action |
 | notActions | None |
 | dataActions | None |
 | notDataActions | None |

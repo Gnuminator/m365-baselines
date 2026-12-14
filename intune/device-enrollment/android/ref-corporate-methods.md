@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/intune/device-enrollment/android/ref-corporate-methods
-read_on: 2026-12-12
-checked_on: 2026-12-12
+read_on: 2026-12-14
+checked_on: 2026-12-14
 etag: "RM67w5LZOCcN+WgN5SQyiZWXUAI="
 last_modified: Fri, 04 Dec 2026 08:23:34 GMT
 learn_updated_at: 2026-11-12T08:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/device-enrollment/android/ref-corporate-methods
-sha256: 0ae146ce5b964c6ddd9de6878328c58e931c25745443eaca8dedc3ca1efe61b5
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: dd2450f98f06da315b13cf9aa5838d7979cdcec375a18801091f32eced82802a
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Enroll Android Enterprise dedicated, fully managed, or corporate-owned work profile devices in Intune - Microsoft Intune
 
@@ -24,7 +24,7 @@ If you have a Microsoft Entra Conditional Access policy defined that uses the *r
 
 *Factory reset protection* helps prevent unauthorized access to your device after it's been factory reset. If the device is reset without your permission, in some situations, only the Google email addresses you enter can unlock the device. When the **Factory reset protection emails** setting is configured, there is different factory reset protection behavior:
 
-| Enrollment method | Settings &gt; Factory data reset | Settings &gt; Recovery/bootloader | Intune[wipe](../../device-management/actions/wipe) |
+| Enrollment method | Settings &gt; Factory data reset | Settings &gt; Recovery/bootloader | Intune [wipe](../../device-management/actions/wipe) |
 | --- | --- | --- | --- |
 | **Corporate-owned devices with work profile** (COPE) | ✅ factory reset protection | ✅ factory reset protection | ❌ no factory reset protection |
 | **Fully managed** (COBO) | ❌ no factory reset protection | ✅ factory reset protection | ❌ no factory reset protection |

@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/intune/device-updates/windows/manage-quality-updates
-read_on: 2026-12-12
-checked_on: 2026-12-12
+read_on: 2026-12-14
+checked_on: 2026-12-14
 etag: "dduSNzElZ3nEjQzR4Y8IaEaCyFw="
 last_modified: Fri, 04 Dec 2026 05:50:22 GMT
 learn_updated_at: 2026-04-09T22:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/device-updates/windows/manage-quality-updates
-sha256: b9a64e94f72c464055b17eb4a79daf297a6663510fa30c998a9ec3874fbb9390
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: ce00f766132b134a09c907efc22adf02922eca31c8982458bb0aae807dc1a934
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Manage Windows quality updates - Microsoft Intune
 
@@ -94,7 +94,7 @@ Client‑side update behavior—such as restart settings, deadlines, notificatio
 > To manage this feature, use an account with at least one of the following roles:
 >
 > - [Policy and Profile manager](../../fundamentals/role-based-access-control/ref-built-in-roles#policy-and-profile-manager)
-> - [Custom role](../../fundamentals/role-based-access-control/create-custom-role)that includes:
+> - [Custom role](../../fundamentals/role-based-access-control/create-custom-role) that includes:
 >     - The **Device configurations** permissions **Assign**,**Create**,**Delete**,**View Reports**,**Update**, and **Read**
 >     - Permissions that provide visibility into and access to managed devices in Intune (for example, Organization/Read, Managed devices/Read)
 >

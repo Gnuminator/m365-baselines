@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/entra/identity/role-based-access-control/concept-understand-roles
-read_on: 2026-12-12
-checked_on: 2026-12-12
+read_on: 2026-12-14
+checked_on: 2026-12-14
 etag: "VfLZ188Qj2K9zzk/07QxmNsKKEg="
 last_modified: Sat, 05 Dec 2026 09:54:44 GMT
 learn_updated_at: 2026-02-19T23:10:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/role-based-access-control/concept-understand-roles
-sha256: 6257c0f616a76a8e3dcefd6fe9bc5271d53a54149b2e07f512b095dd43e003be
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: 713312ee38aa89c6cd200f8748b21aa46387135884787ed334f6052bbd54b09b
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Understand Microsoft Entra role concepts - Microsoft Entra ID
 
@@ -52,6 +52,6 @@ The following table is offered as an aid to understanding these role categories.
 
 | Category | Role |
 | --- | --- |
-| Microsoft Entra ID-specific roles | Application AdministratorApplication DeveloperAuthentication AdministratorB2C IEF Keyset AdministratorB2C IEF Policy AdministratorCloud Application AdministratorCloud Device AdministratorConditional Access AdministratorDevice AdministratorsDirectory ReadersDirectory Synchronization AccountsDirectory WritersExternal ID User Flow AdministratorExternal ID User Flow Attribute AdministratorExternal Identity Provider AdministratorGroups AdministratorGuest InviterHelpdesk AdministratorHybrid Identity AdministratorLicense AdministratorPartner Tier1 SupportPartner Tier2 SupportPassword AdministratorPrivileged Authentication AdministratorPrivileged Role AdministratorReports ReaderUser Administrator |
-| Service-specific roles in Microsoft Entra ID | Azure DevOps AdministratorAzure Information Protection AdministratorBilling AdministratorCRM Service AdministratorCustomer Lockbox Access ApproverDesktop Analytics AdministratorExchange Service AdministratorInsights AdministratorInsights Business LeaderIntune Service AdministratorKaizala AdministratorLync Service AdministratorMessage Center Privacy ReaderMessage Center ReaderModern Commerce AdministratorNetwork AdministratorOffice Apps AdministratorPower BI Service AdministratorPower Platform AdministratorPrinter AdministratorPrinter TechnicianSearch AdministratorSearch EditorSharePoint Service AdministratorTeams Communications AdministratorTeams Communications Support EngineerTeams Communications Support SpecialistTeams Devices AdministratorTeams Administrator |
-| Cross-service roles in Microsoft Entra ID | Compliance AdministratorCompliance Data AdministratorGlobal ReaderGlobal AdministratorSecurity AdministratorSecurity OperatorSecurity ReaderService Support Administrator |
+| Microsoft Entra ID-specific roles | Application Administrator Application Developer Authentication Administrator B2C IEF Keyset Administrator B2C IEF Policy Administrator Cloud Application Administrator Cloud Device Administrator Conditional Access Administrator Device Administrators Directory Readers Directory Synchronization Accounts Directory Writers External ID User Flow Administrator External ID User Flow Attribute Administrator External Identity Provider Administrator Groups Administrator Guest Inviter Helpdesk Administrator Hybrid Identity Administrator License Administrator Partner Tier1 Support Partner Tier2 Support Password Administrator Privileged Authentication Administrator Privileged Role Administrator Reports Reader User Administrator |
+| Service-specific roles in Microsoft Entra ID | Azure DevOps Administrator Azure Information Protection Administrator Billing Administrator CRM Service Administrator Customer Lockbox Access Approver Desktop Analytics Administrator Exchange Service Administrator Insights Administrator Insights Business Leader Intune Service Administrator Kaizala Administrator Lync Service Administrator Message Center Privacy Reader Message Center Reader Modern Commerce Administrator Network Administrator Office Apps Administrator Power BI Service Administrator Power Platform Administrator Printer Administrator Printer Technician Search Administrator Search Editor SharePoint Service Administrator Teams Communications Administrator Teams Communications Support Engineer Teams Communications Support Specialist Teams Devices Administrator Teams Administrator |
+| Cross-service roles in Microsoft Entra ID | Compliance Administrator Compliance Data Administrator Global Reader Global Administrator Security Administrator Security Operator Security Reader Service Support Administrator |

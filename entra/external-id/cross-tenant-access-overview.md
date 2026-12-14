@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/entra/external-id/cross-tenant-access-overview
-read_on: 2026-12-12
-checked_on: 2026-12-12
+read_on: 2026-12-14
+checked_on: 2026-12-14
 etag: "D704Kn+AMlYP8UImndt6bWoSwTc="
 last_modified: Sat, 05 Dec 2026 09:05:27 GMT
 learn_updated_at: 2026-10-13T17:41:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/external-id/cross-tenant-access-overview
-sha256: 4d5d119b58654a4cd157b3973586210538d187ecc322cd6e26d87da4226ac80a
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: ca9e9e06f5d8a905716b5724572c037b58fecb879cfb2c592364cef029cb8af5
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Cross-tenant access overview - Microsoft Entra External ID
 
@@ -59,7 +59,7 @@ You can configure organization-specific settings by adding an organization and m
 
 ### Automatic redemption setting
 
-The automatic redemption setting is an inbound and outbound organizational trust setting to automatically redeem invitations. With this setting, users don't have to accept the consent prompt the first time they access the resource or target tenant. This setting is a checkbox with the name **Automatically redeem invitations with the tenant***tenant name*.
+The automatic redemption setting is an inbound and outbound organizational trust setting to automatically redeem invitations. With this setting, users don't have to accept the consent prompt the first time they access the resource or target tenant. This setting is a checkbox with the name **Automatically redeem invitations with the tenant** *tenant name*.
 
 [![Screenshot that shows the checkbox for inbound automatic redemption.](../media/external-identities/inbound-consent-prompt-setting.png)](../media/external-identities/inbound-consent-prompt-setting.png#lightbox)
 

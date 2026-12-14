@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/intune/device-management/actions/disable-activation-lock
-read_on: 2026-12-12
-checked_on: 2026-12-12
+read_on: 2026-12-14
+checked_on: 2026-12-14
 etag: "9YzeGS9b6SPKHvW30P0xxbY6NmQ="
 last_modified: Fri, 04 Dec 2026 04:42:44 GMT
 learn_updated_at: 2026-09-28T17:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/device-management/actions/disable-activation-lock
-sha256: 85d7ad4104a17cbd9909d7f5be87a95c5be7a2953aa6da5333e3f5aa6fc1e8b0
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: a0fe11eab040ccf2f6299f743436157c79d06710476761f0b25b2eed0519e08e
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Device Action: Disable Activation Lock - Microsoft Intune
 
@@ -102,7 +102,7 @@ You can also turn off Activation Lock directly in Apple Business Manager and App
 > To run this action, use an account with at least one of the following roles:
 >
 > - Intune Service Administrator
-> - [Custom role](/en-us/intune/fundamentals/role-based-access-control/create-custom-role)that includes:
+> - [Custom role](/en-us/intune/fundamentals/role-based-access-control/create-custom-role) that includes:
 >     - The permission **Remote tasks/Bypass activation lock**
 >     - Permissions that provide visibility into and access to managed devices in Intune (for example, Organization/Read, Managed devices/Read)
 >

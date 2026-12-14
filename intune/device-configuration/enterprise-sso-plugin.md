@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/intune/device-configuration/enterprise-sso-plugin
-read_on: 2026-12-12
-checked_on: 2026-12-12
+read_on: 2026-12-14
+checked_on: 2026-12-14
 etag: "aepz3yhrCjmufkiwfOtv7SMTWlI="
 last_modified: Fri, 04 Dec 2026 21:23:17 GMT
 learn_updated_at: 2026-11-12T23:35:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/device-configuration/enterprise-sso-plugin
-sha256: 0f4419712cae555dcedbc4521d2f14171c211b0454f21f4499eb8a1a8a653e91
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: 292ab803975255e509b50e716721405220015bb9452d78e5f2abdc8398790ccb
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Single sign-on (SSO) for iOS/iPadOS and macOS - Microsoft Intune
 
@@ -70,7 +70,7 @@ The following table summarizes the Platform SSO features in Intune. Use this inf
 | **Supported enrollment types** | ![check-icon](../media/icons/16/check.svg) Device enrollment![check-icon](../media/icons/16/check.svg) Automated Device Enrollment (supervised) ![error-icon](../media/icons/16/error.svg) User enrollment ![check-icon](../media/icons/16/check.svg) Direct enrollment (Apple Configurator) |
 | **Supported authentication types** | ![check-icon](../media/icons/16/check.svg) Secure Enclave (UserSecureEnclaveKey) ![check-icon](../media/icons/16/check.svg) Password (Microsoft Entra ID) ![check-icon](../media/icons/16/check.svg) Smartcard |
 | **Supported app types** | ![check-icon](../media/icons/16/check.svg) Microsoft 365 apps![check-icon](../media/icons/16/check.svg) Apps, websites or services integrated with Microsoft Entra ID ![check-icon](../media/icons/16/check.svg) Apps, websites or services that support Apple Enterprise SSO and are integrated with on-premises Active Directory |
-| **Intune admin center policy type** | **Settings catalog** policy at:**Devices** &gt; **Manage devices** &gt; **Configuration** &gt; **Create** &gt; **New policy** &gt; **macOS** for platform &gt; **Settings catalog** for profile type &gt; **Authentication** &gt; **Extensible Single Sign On (SSO)** |
+| **Intune admin center policy type** | **Settings catalog** policy at: **Devices** &gt; **Manage devices** &gt; **Configuration** &gt; **Create** &gt; **New policy** &gt; **macOS** for platform &gt; **Settings catalog** for profile type &gt; **Authentication** &gt; **Extensible Single Sign On (SSO)** |
 | **Recommendation** | ![check-icon](../media/icons/16/check.svg) Recommended.  Use Platform SSO, as it also includes the SSO app extension. You can use the SSO app extension on its own, but it's not preferred.  To use Platform SSO, you must use only Platform SSO. Don't create a separate SSO app extension policy. |
 
 ::: zone-end

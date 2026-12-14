@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/intune/app-management/protection/configure-quiet-time
-read_on: 2026-12-12
-checked_on: 2026-12-12
+read_on: 2026-12-14
+checked_on: 2026-12-14
 etag: "a6dfT2IyTW3h87r86JW9PCXqCdo="
 last_modified: Fri, 04 Dec 2026 02:51:45 GMT
 learn_updated_at: 2026-06-22T22:36:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/app-management/protection/configure-quiet-time
-sha256: 06e446eddad3845f8e3556737339315b7dc0704928b2b84eba7d27c3dbb00fe7
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: a69125ae61fd4e040abba7b311215c245870c9cd99cdfdbd9c47ed7a813abc67
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Create Quiet Time Policies in Microsoft Intune - Microsoft Intune
 
@@ -37,10 +37,10 @@ To create a quiet time policy, use the following steps:
 3. Select **Create policy**.
 4. Select **Policy Type**. You can choose the **Date Range** or the **Days of the week** policy types. For more information, see, Quiet time policy types.
 5. Select **Create** to display the **Basics** page.
-6. On the **Basics** page, add a **Name** and optional **Description** for the quiet time policy. The **Platform** value is prepopulated with “Android; iOS/iPadOS.”Select **Next** to display the **Configuration settings** page.
-7. On the **Configuration settings** page, select how you want to apply quiet time settings. Each type of Quiet Time policy has different configuration values. For more information, see Quiet time policy configuration settings.Select **Next** to display the **Scope tags** page.
-8. The **Scope tags** page allows you to optionally add scope tags for the app. For more information, see [Use role-based access control (RBAC) and scope tags for distributed IT](../../fundamentals/role-based-access-control/scope-tags).Select **Next** to display the **Assignments** page.
-9. The **Assignments** page allows you to assign the app protection policy to groups of users. You must apply the policy to a group of users to have the policy take effect.Select **Next** to display the **Review + create** page.
+6. On the **Basics** page, add a **Name** and optional **Description** for the quiet time policy. The **Platform** value is prepopulated with “Android; iOS/iPadOS.” Select **Next** to display the **Configuration settings** page.
+7. On the **Configuration settings** page, select how you want to apply quiet time settings. Each type of Quiet Time policy has different configuration values. For more information, see Quiet time policy configuration settings. Select **Next** to display the **Scope tags** page.
+8. The **Scope tags** page allows you to optionally add scope tags for the app. For more information, see [Use role-based access control (RBAC) and scope tags for distributed IT](../../fundamentals/role-based-access-control/scope-tags). Select **Next** to display the **Assignments** page.
+9. The **Assignments** page allows you to assign the app protection policy to groups of users. You must apply the policy to a group of users to have the policy take effect. Select **Next** to display the **Review + create** page.
 10. The **Review + create** page allows you to review the values and settings you entered for this quiet time policy.
 11. When you're ready, click **Create** to create the quiet time policy in Intune.
 

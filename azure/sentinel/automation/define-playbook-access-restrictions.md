@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/azure/sentinel/automation/define-playbook-access-restrictions
-read_on: 2026-12-12
-checked_on: 2026-12-12
+read_on: 2026-12-14
+checked_on: 2026-12-14
 etag: "BE6y8eosez5Y+vu2mjRaCwKF9v4="
 last_modified: Sat, 05 Dec 2026 09:19:49 GMT
 learn_updated_at: 2026-12-05T08:32:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/azure/sentinel/automation/define-playbook-access-restrictions
-sha256: 65d0706a2efed9b8793e65aac7a2d864876ff7d37ba3339846158b2752af31d8
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: 4d83e22f9db9fd176e95e142b61e55278a877bd5fcfc55b7103c4ffd4a2ffb00
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Define an access restriction policy for Standard-plan playbooks
 
@@ -72,7 +72,7 @@ Perform the following steps to define an access restriction policy for a Standar
     | **Priority** | Enter `1` |
     | **Description** | Optional. Add a description of your choosing. |
     | **Type** | Select **Service Tag**. |
-    | **Service Tag***(will appear only after youselect **Service Tag** above.)* | Search for and select **AzureSentinel**. |
+    | **Service Tag** *(will appear only after you select **Service Tag** above.)* | Search for and select **AzureSentinel**. |
 11. Select **Add rule**.
 
 ## Review a sample access restriction policy

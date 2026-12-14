@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/intune/device-security/microsoft-tunnel/prerequisites
-read_on: 2026-12-12
-checked_on: 2026-12-12
+read_on: 2026-12-14
+checked_on: 2026-12-14
 etag: "+puPBbqokF4Fl+G9hoEWmPXaHh8="
 last_modified: Fri, 04 Dec 2026 08:29:38 GMT
 learn_updated_at: 2026-11-17T18:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/device-security/microsoft-tunnel/prerequisites
-sha256: 4c7d6ef0c27d921994800346f71fca040a5df110032001a99471f82b51241937
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: b5f9aa73e6324bf9ee29eaeccb2bd5be673583e70e2c84ed23509095c43c54da
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Prerequisites the Microsoft Tunnel VPN for Microsoft Intune - Microsoft Intune
 
@@ -250,12 +250,12 @@ Diagnostics check known requirements, not every effect of a customized or harden
     For this change to take effect, you must either reboot the server or run `sysctl -p`.
 
     If the expected entry isn't present in the sysctl.conf file, consult the documentation for the distribution you use for how to enable IP forwarding. Typically, you can edit **sysctl.conf** to add the missing line at the end of the file to permanently enable IP forwarding.
-- **Configure multiple NICs per server***(Optional)*: We recommend using two Network Interface controllers (NICs) per Linux server to improve performance, though use of two is optional.
+- **Configure multiple NICs per server** *(Optional)*: We recommend using two Network Interface controllers (NICs) per Linux server to improve performance, though use of two is optional.
 
     - **NIC 1** - This NIC handles traffic from your managed devices and should be on a public network with public IP address. This IP address is the address that you configure in the *Site configuration*. This address can represent a single server or a load balancer.
     - **NIC 2** - This NIC handles traffic to your on-premises resources and should be on your private internal network without network segmentation.
 - **Ensure cloud-based Linux VMs can access your on-premises network**: If you run Linux as a VM in a cloud, ensure the server can access your on-premises network. For example, for a VM in Azure, you can use [Azure ExpressRoute](/en-us/azure/expressroute/expressroute-introduction) or something similar to provide access. Azure ExpressRoute isn't necessary when you run the server in a VM on-premises.
-- **Load balancers***(Optional)*: If you choose to add a load balancer, consult your vendors documentation for configuration details. Take into consideration network traffic and firewall ports specific to Intune and the Microsoft Tunnel.
+- **Load balancers** *(Optional)*: If you choose to add a load balancer, consult your vendors documentation for configuration details. Take into consideration network traffic and firewall ports specific to Intune and the Microsoft Tunnel.
 
     The Tunnel server responds to *GET* requests with a static page. The response is used as a probe by load balancers as a way to check for the liveness of Tunnel server. The response is static and doesn't contain sensitive information.
 - **Per-app VPN and Top-level domain support** - Per-app-VPN use with internal use of local top-level domains isn't supported by Microsoft Tunnel.
@@ -312,7 +312,7 @@ The following considerations can help you configure the Linux server and your en
 
 - If you use an internal proxy, you might need to configure the Linux host to use your proxy server by using environment variables. To use the variables, edit the **/etc/environment** file on the Linux server, and add the following lines, replacing *address* in each line with the address of your proxy IP *address:port*:
 
-    `http_proxy=address``https_proxy=address`
+    `http_proxy=address` `https_proxy=address`
 - Authenticated proxies aren't supported.
 - The proxy can't perform break and inspect because the Linux server uses TLS mutual authentication when connecting to Intune.
 - Configure Docker to use the proxy to pull images. To do so, edit the **/etc/systemd/system/docker.service.d/http-proxy.conf** file on the Linux server and add the following lines:
@@ -336,7 +336,7 @@ The following details can help you configure an internal proxy when using Podman
 - The proxy can't perform break and inspect because the Linux server uses TLS mutual authentication when connecting to Intune.
 - Podman reads HTTP Proxy information stored in **/etc/profile.d/http\_proxy.sh**. If this file doesn't exist on your server, create it. Edit **http\_proxy.sh** to add the following two lines. In the following lines, *10.10.10.1:3128* is an example address:port entry. When you add these lines, replace *10.10.10.1:3128* with the values for your proxy IP *address:port*:
 
-    `export HTTP_PROXY=http://10.10.10.1:3128``export HTTPS_PROXY=http://10.10.10.1:3128`
+    `export HTTP_PROXY=http://10.10.10.1:3128` `export HTTPS_PROXY=http://10.10.10.1:3128`
 
     If you have access to Red Hat Customer Portal, you can view the knowledge base article associated with this solution. See [Setting up HTTP Proxy variables for Podman - Red Hat Customer Portal](https://access.redhat.com/solutions/3939131).
 - When you add those two lines to *http\_proxy.sh* before you install Microsoft Tunnel Gateway by running the mstunnel-setup, the script automatically configures the Tunnel Gateway proxy environment variables in **/etc/mstunnel/env.sh**.
@@ -346,7 +346,7 @@ The following details can help you configure an internal proxy when using Podman
     1. Modify or create the file **/etc/profile.d/http\_proxy.sh** and add the two lines from the previous bullet point.
     2. Edit **/etc/mstunnel/env.sh** and add the following two lines to end of the file. Like the previous lines, replace the example *address:port* value of *10.10.10.1:3128* with the values for your proxy IP *address:port*:
 
-        `HTTP_PROXY=http://10.10.10.1:3128``HTTPS_PROXY=http://10.10.10.1:3128`
+        `HTTP_PROXY=http://10.10.10.1:3128` `HTTPS_PROXY=http://10.10.10.1:3128`
     3. Restart the Tunnel Gateway server: Run `mst-cli server restart`
 
     Be aware that RHEL uses SELinux. Because a proxy that doesn't run on a SELinux port for *http\_port\_t* can require extra configuration, check on the use of SELinux managed ports for http. To view the configurations, run the following command: `sudo semanage port -l | grep "http_port_t"`

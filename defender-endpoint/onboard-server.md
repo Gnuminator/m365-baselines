@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/defender-endpoint/onboard-server
-read_on: 2026-12-12
-checked_on: 2026-12-12
+read_on: 2026-12-14
+checked_on: 2026-12-14
 etag: "WP9wEe5fxH2TCteZ99iFUHTQXfM="
 last_modified: Fri, 04 Dec 2026 03:40:47 GMT
 learn_updated_at: 2026-11-17T23:36:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/defender-endpoint/onboard-server
-sha256: caf65ad5281e9d86ffb248c1ec07491f26c7bdca0601d78654bb94a2cd3440a7
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: 0995a9d9f104312df3b27c5c4d4d75c9a70ce37f7d4a5ebd740c558bf521db21
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Onboard servers to Microsoft Defender - Microsoft Defender for Endpoint
 
@@ -105,8 +105,8 @@ Choose the deployment method that matches your server and management approach. F
 
 | Operating system | Deployment method |
 | --- | --- |
-| Windows Server 2012 R2 and later, Windows Server version 1803, and Azure Stack HCI OS version 23H2 and later | [Local script](configure-endpoints-script) (uses an onboarding package)[Microsoft Configuration Manager](/en-us/intune/configmgr/protect/deploy-use/defender-advanced-threat-protection)[Group Policy](configure-endpoints-gp)[VDI scripts](configure-endpoints-vdi)Modern, unified solution for Windows Server 2016 and 2012 R2 |
-| Linux | [Installer script-based deployment](linux-installer-script)[Ansible-based deployment](linux-install-with-ansible)[Chef-based deployment](linux-deploy-defender-for-endpoint-with-chef)[Puppet-based deployment](linux-install-with-puppet)[Saltstack-based deployment](linux-install-with-saltack)[Manual deployment](linux-install-manually) (uses a local script)[Deployment guidance for Defender for Endpoint on Linux for SAP](mde-linux-deployment-on-sap) |
+| Windows Server 2012 R2 and later, Windows Server version 1803, and Azure Stack HCI OS version 23H2 and later | [Local script](configure-endpoints-script) (uses an onboarding package) [Microsoft Configuration Manager](/en-us/intune/configmgr/protect/deploy-use/defender-advanced-threat-protection) [Group Policy](configure-endpoints-gp) [VDI scripts](configure-endpoints-vdi)Modern, unified solution for Windows Server 2016 and 2012 R2 |
+| Linux | [Installer script-based deployment](linux-installer-script) [Ansible-based deployment](linux-install-with-ansible) [Chef-based deployment](linux-deploy-defender-for-endpoint-with-chef) [Puppet-based deployment](linux-install-with-puppet) [Saltstack-based deployment](linux-install-with-saltack) [Manual deployment](linux-install-manually) (uses a local script) [Deployment guidance for Defender for Endpoint on Linux for SAP](mde-linux-deployment-on-sap) |
 
 ### Onboard Windows Server, version 1803, Windows Server 2019 and later, and Azure Stack HCI OS
 

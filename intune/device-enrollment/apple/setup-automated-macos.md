@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/intune/device-enrollment/apple/setup-automated-macos
-read_on: 2026-12-12
-checked_on: 2026-12-12
+read_on: 2026-12-14
+checked_on: 2026-12-14
 etag: "/7r9rPecoxPvtO00/LzaYutp6FE="
 last_modified: Fri, 04 Dec 2026 04:38:52 GMT
 learn_updated_at: 2026-11-12T23:35:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/device-enrollment/apple/setup-automated-macos
-sha256: 752e6bccd2e76418c73864bc2bd6f21871a78b7159f7abdd08bd64d07347caa2
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: db412020409880b66ba9291115e8c4d107c407deb3b69143264bcf73f04f2ebd
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Set up automated device enrollment (ADE) for macOS - Microsoft Intune
 
@@ -183,7 +183,7 @@ The following table describes the Setup Assistant screens shown during automated
 | **Appearance** | Shows the appearance pane where users can select an appearance mode. For macOS 10.14 and later. |
 | **Screen Time** | Shows the macOS Screen Time setup pane, a feature users can enable to gain insight on screen-time, and app and website activity. For macOS 10.15 and later. |
 | **Privacy** | Shows the privacy setup pane to the user. For macOS 10.13.4 and later. |
-| **Accessibility** | Shows the accessibility setup screen to the user. If this screen is hidden, the user can't use the macOS Voice Over feature. Voice Over is supported on devices that:- Run macOS 11.- Are connected to the internet using Ethernet.- Have a serial number in Apple School Manager or Apple Business. |
+| **Accessibility** | Shows the accessibility setup screen to the user. If this screen is hidden, the user can't use the macOS Voice Over feature. Voice Over is supported on devices that: - Run macOS 11.- Are connected to the internet using Ethernet. - Have a serial number in Apple School Manager or Apple Business. |
 | **Auto unlock with Apple Watch** | Shows the macOS Unlock with Apple Watch pane, where users can configure their Apple Watch to unlock their Mac. For macOS 12.0 and later. |
 | **Terms of Address** | Shows the terms of address pane, which gives users the option to choose how they want to be addressed throughout the system: feminine, masculine, or neutral. This Apple feature is available for select languages. For more information, see [Change Language & Region settings on Mac](https://support.apple.com/guide/mac-help/intl163/mac)(opens Apple website). For macOS 13.0 and later. |
 | **Wallpaper** | Shows the macOS Sonoma wallpaper setup pane after devices complete a software upgrade. If you hide this screen, devices get the default macOS Sonoma wallpaper. For macOS 14.1 and later. |

@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/entra/identity/hybrid/connect/reference-connect-version-history-archive
-read_on: 2026-12-12
-checked_on: 2026-12-12
+read_on: 2026-12-14
+checked_on: 2026-12-14
 etag: "3rAdI+h+OhLYUZtySLraAoR8qSI="
 last_modified: Sat, 05 Dec 2026 09:54:19 GMT
 learn_updated_at: 2026-11-19T23:37:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/hybrid/connect/reference-connect-version-history-archive
-sha256: 1899f14cb1f03fe4f583bfba76f810a782af2071f7e254785831adb89efaf32d
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: b0cd34f853715fba88e6615798b5aa5fb667be529fa09e58a504c62508ee8ad2
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Microsoft Entra Connect: Version release history archive - Microsoft Entra ID
 
@@ -430,7 +430,7 @@ Note
 - Microsoft Entra Connect Wizard: On the Microsoft Entra Sign-in page display the verification checkbox whenever there's any mismatch in AD domains and Microsoft Entra ID Verified domains
 - Auto-upgrade PowerShell fix to set auto upgrade state correctly in certain cases after auto upgrade attempted.
 - Microsoft Entra Connect Wizard: Updated telemetry to capture previously missing information
-- Microsoft Entra Connect Wizard: The following changes have been made when you use the **Change user sign-in**task to switch from AD FS to Pass-through Authentication:
+- Microsoft Entra Connect Wizard: The following changes have been made when you use the **Change user sign-in** task to switch from AD FS to Pass-through Authentication:
     - The Pass-through Authentication Agent is installed on the Microsoft Entra Connect server and the Pass-through Authentication feature is enabled, before we convert domain(s) from federated to managed.
     - Users are no longer converted from federated to managed. Only domain(s) are converted.
 - Microsoft Entra Connect Wizard: AD FS Multi Domain Regex isn't correct when user UPN has ' special character Regex update to support special characters

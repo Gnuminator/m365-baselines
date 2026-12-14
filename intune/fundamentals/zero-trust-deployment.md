@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/intune/fundamentals/zero-trust-deployment
-read_on: 2026-12-12
-checked_on: 2026-12-12
+read_on: 2026-12-14
+checked_on: 2026-12-14
 etag: "tF9J+o0bWlnnJZ4XGgJE70SF4W8="
 last_modified: Fri, 04 Dec 2026 08:30:02 GMT
 learn_updated_at: 2026-10-07T22:35:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/fundamentals/zero-trust-deployment
-sha256: ce7d0da051347688e37e891a10b39df4005b43af3ea60676892b84c3f145ae24
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: ea5c54990b827a6a31bd699b2b7a401920bcee4d33752f8aca5bebc965a5d607
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Zero Trust deployment approach with Microsoft Intune - Microsoft Intune
 
@@ -152,7 +152,7 @@ As you implement these layers, you'll work with two related but different concep
 | --- | --- | --- |
 | **What it does** | Registers devices for management with Intune. Intune manages the entire device including apps, settings, and policies. | Configures devices to share information with specific Microsoft 365 services (currently Microsoft Defender for Endpoint and Microsoft Purview). |
 | **Scope** | Full device management—configure settings, deploy apps, enforce compliance, monitor device health. | Service-specific capabilities only. For example, onboarding to MDE enables threat detection; onboarding to Purview enables DLP. |
-| **In this deployment** | Layer 2: You enroll devices into Intune management. | Layer 6: You onboard devices to Microsoft Defender for Endpoint using Intune.Layer 7: Devices onboarded to MDE are automatically onboarded for Microsoft Purview Endpoint DLP. |
+| **In this deployment** | Layer 2: You enroll devices into Intune management. | Layer 6: You onboard devices to Microsoft Defender for Endpoint using Intune. Layer 7: Devices onboarded to MDE are automatically onboarded for Microsoft Purview Endpoint DLP. |
 | **How you do it** | Platform-specific enrollment methods: Microsoft Entra join (automatic enrollment), Windows Autopilot, Apple Automated Device Enrollment, manual enrollment. | Use Intune to deploy onboarding configuration to enrolled devices. Devices must be enrolled in Intune before you can onboard them to MDE or Purview. |
 
 Note
@@ -179,7 +179,7 @@ Implementing Zero Trust device security requires coordination across multiple te
 - For detailed workflow, see [Common ways to use Conditional Access](../device-security/conditional-access-integration/scenarios#device-based-conditional-access).
 - For policy creation, see [Require managed devices with Conditional Access](/en-us/entra/identity/conditional-access/policy-all-users-device-compliance).
 
-**Related guidance:**[Conditional Access with Intune](../device-security/conditional-access-integration/overview)
+**Related guidance:** [Conditional Access with Intune](../device-security/conditional-access-integration/overview)
 
 ### Threat protection team (Microsoft Defender)
 

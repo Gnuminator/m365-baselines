@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/entra/identity/conditional-access/howto-target-agent-identities
-read_on: 2026-12-12
-checked_on: 2026-12-12
+read_on: 2026-12-14
+checked_on: 2026-12-14
 etag: "u+Xoub3thYzmCCcyDyU9J0XjcK4="
 last_modified: Mon, 07 Dec 2026 18:53:18 GMT
 learn_updated_at: 2026-12-07T18:41:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/conditional-access/howto-target-agent-identities
-sha256: 3998f68799c7af68c7511df5811e2af32ffff2b412321040d85e6bc25dd11355
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: 917b5a777ddcbb1f99deaa5e30d0b559cf8c009f478cb78a1b61b40d0fe56379
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Target agents in Microsoft Entra Conditional Access policies - Microsoft Entra ID
 
@@ -120,7 +120,7 @@ Keep in mind the following important details when selecting conditions for agent
 Configure restrictions based on where the agent user is executed. The **Agent execution environments (Preview)** condition provides a way for administrators to scope a policy to only apply when the agent's user account session is initiated from an endpoint. When a policy uses this condition, agents that are not running on a device are excluded from evaluation, preventing unintended blocking.
 
 1. Under **Conditions**, set **Configure** to **Yes** to enable the agent execution environments.
-2. Under **Include**select the execution environments that apply to your agents:
+2. Under **Include** select the execution environments that apply to your agents:
     - **All agent user sessions**
     - **Agent user sessions initiated from endpoints**[![Screenshot of the Conditional Access policy builder showing the agent execution environments options.](media/howto-target-agent-identities/agent-policy-agent-execution-environment.png)](media/howto-target-agent-identities/agent-policy-agent-execution-environment-expanded.png#lightbox)
 
@@ -129,7 +129,7 @@ Configure restrictions based on where the agent user is executed. The **Agent ex
 Apply the policy to selected device platforms.
 
 1. Under **Device platforms**, set **Configure** to **Yes** to enable device platform selection.
-2. Under **Include**select the device platforms that apply to your agents:
+2. Under **Include** select the device platforms that apply to your agents:
     - **Any device**
     - **Select device platforms**: Android, iOS, Windows Phone, Windows, macOS, Linux
 
@@ -152,7 +152,7 @@ Access controls determine what happens when conditions are met. For more informa
 ### Controls for agent users
 
 - **Block access**: Deny the agent user account access to resources.
-- **Grant access**with:
+- **Grant access** with:
     - **Require device to be marked as compliant**: Requires agents to run on Intune-managed compliant devices, such as Windows 365 Cloud PCs for Agents. For more information, see [What is Windows 365 for Agents?](/en-us/windows-365/agents/introduction-windows-365-for-agents). [![Screenshot of the Conditional Access policy builder showing the grant option for device compliance.](media/howto-target-agent-identities/agent-policy-grant-device-compliant.png)](media/howto-target-agent-identities/agent-policy-grant-device-compliant.png#lightbox)
 
 Important

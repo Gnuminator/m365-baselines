@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/defender-xdr/investigate-alerts
-read_on: 2026-12-12
-checked_on: 2026-12-12
+read_on: 2026-12-14
+checked_on: 2026-12-14
 etag: "13C45HFgU5ndcJQkKEWpTl+Nnew="
 last_modified: Tue, 08 Dec 2026 18:57:45 GMT
 learn_updated_at: 2026-12-08T18:41:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/defender-xdr/investigate-alerts
-sha256: 75cc28650e764bcc1a97345c7ab30f7232530f76786a241ebd3fd94f4cd48875
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: a4d6873630f3005fe6c35b0c160cd39780b844899352e512112e46cdf9f10481
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Investigate alerts in Microsoft Defender XDR - Microsoft Defender XDR
 
@@ -123,11 +123,11 @@ Note
 
 | Alert source | Alert ID with prepended characters |
 | --- | --- |
-| Microsoft Defender XDR | `ra{GUID}``ta{GUID}` for alerts from ThreatExperts `ea{GUID}` for alerts from custom detections |
+| Microsoft Defender XDR | `ra{GUID}` `ta{GUID}` for alerts from ThreatExperts `ea{GUID}` for alerts from custom detections |
 | Microsoft Defender for Office 365 | `fa{GUID}` Example: `fa123a456b-c789-1d2e-12f1g33h445h6i` |
-| Microsoft Defender for Endpoint | `da{GUID}``ed{GUID}` for alerts from custom detections |
-| Microsoft Defender for Identity | `aa{GUID}``ri{GUID}` for alerts from XDR detection engine  Example: `aa123a456b-c789-1d2e-12f1g33h445h6i`, `ri001122334455667788_-0123456789` |
-| Microsoft Defender for Cloud Apps | `ca{GUID}``ma{GUID}` for alerts from App Governance detections and policies `rm{GUID}` for alerts from XDR detection engine  Example: `ca123a456b-c789-1d2e-12f1g33h445h6i` |
+| Microsoft Defender for Endpoint | `da{GUID}` `ed{GUID}` for alerts from custom detections |
+| Microsoft Defender for Identity | `aa{GUID}` `ri{GUID}` for alerts from XDR detection engine  Example: `aa123a456b-c789-1d2e-12f1g33h445h6i`, `ri001122334455667788_-0123456789` |
+| Microsoft Defender for Cloud Apps | `ca{GUID}` `ma{GUID}` for alerts from App Governance detections and policies `rm{GUID}` for alerts from XDR detection engine  Example: `ca123a456b-c789-1d2e-12f1g33h445h6i` |
 | Microsoft Entra ID Protection | `ad{GUID}` |
 | App Governance | `ma{GUID}` |
 | Microsoft Data Loss Prevention | `dl{GUID}` |

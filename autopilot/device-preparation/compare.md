@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/autopilot/device-preparation/compare
-read_on: 2026-12-12
-checked_on: 2026-12-12
+read_on: 2026-12-14
+checked_on: 2026-12-14
 etag: "16wpCeWTjpjIBSv19zbFbymbD4U="
 last_modified: Fri, 04 Dec 2026 20:46:29 GMT
 learn_updated_at: 2026-08-27T17:37:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/autopilot/device-preparation/compare
-sha256: 84180f9afc25494c1360bcd82db972023f4f20a75795f7e0027ac16140aaaecf
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: 44b6350e816a84ac1d62a407b7d48b134949964a8c0c0dcfcd28591ded32a998
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Compare Windows Autopilot device preparation and Windows Autopilot
 
@@ -35,7 +35,7 @@ In general, the following are some of the major factors when considering between
 
 | Requirement | **Windows Autopilotdevice preparation** | **WindowsAutopilot** |
 | --- | --- | --- |
-| Government Community Cloud High (GCCH) andDepartment of Defense (DoD) environments | ✅ | ❌ |
+| Government Community Cloud High (GCCH) and Department of Defense (DoD) environments | ✅ | ❌ |
 | User-driven scenario | ✅ | ✅ |
 | Pre-provisioned scenario | ❌ | ✅ |
 | Self-deploying scenario | ❌ | ✅ |
@@ -47,17 +47,17 @@ In general, the following are some of the major factors when considering between
 | [Windows Autopilot Reset](../tutorial/reset/autopilot-reset-overview) | ❌ | ✅ |
 | Windows 11 | ✅ | ✅ |
 | Windows 10 | ❌ | ✅ |
-| Deploy Win32 and LOB applicationsin the same deployment | ✅ | ❌ |
+| Deploy Win32 and LOB applications in the same deployment | ✅ | ❌ |
 | Simpler deployment configuration and experience | ✅ | ❌ |
-| Extensive customization of deploymentand OOBE experience | ❌ | ✅ |
+| Extensive customization of deployment and OOBE experience | ❌ | ✅ |
 | No requirement to pre-stage devices | ✅ | ❌ |
 | Install more than 10 applications during OOBE | ❌ | ✅ |
 | Run more than 10 PowerShell scripts during OOBE | ❌ | ✅ |
 | Near real-time monitoring | ✅ | ❌ |
-| Block user from accessing desktop untiluser based configurations are applied | ❌ | ✅ |
+| Block user from accessing desktop until user based configurations are applied | ❌ | ✅ |
 | [HoloLens](/en-us/hololens/hololens2-autopilot) support | ❌ | ✅ |
 | [Teams Meeting Room](/en-us/microsoftteams/rooms/autopilot-autologin) support | ❌ | ✅ |
-| Device Firmware Configuration Interface([DFCI](../dfci-management)) Management support | ❌ | ✅ |
+| Device Firmware Configuration Interface ([DFCI](../dfci-management)) Management support | ❌ | ✅ |
 | [Windows Autopilot into co-management](/en-us/intune/configmgr/comanage/autopilot-enrollment) | ❌ | ✅ |
 
 ## Using Windows Autopilot device preparation and Windows Autopilot concurrently

@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/entra/identity/hybrid/group-writeback-cloud-sync
-read_on: 2026-12-12
-checked_on: 2026-12-12
+read_on: 2026-12-14
+checked_on: 2026-12-14
 etag: "/ELIm7PzUYZAhy9kTL/cfdJ5o3o="
 last_modified: Sat, 05 Dec 2026 09:54:22 GMT
 learn_updated_at: 2026-09-24T16:54:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/hybrid/group-writeback-cloud-sync
-sha256: b974ca4dfb622ca7aabd25bd495a10985211c8e0bbce17a064fce48e0da370de
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: b92d0b8717d6438759f26f496c4652988bb2b1fff1b52c17f7e445a3661d7ca0
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Group writeback with Microsoft Entra Cloud Sync - Microsoft Entra ID
 
@@ -76,8 +76,8 @@ Group Provision to Active Directory feature's performance is impacted by the siz
 
 | Scoping Mode | Number of in-scope groups | Number of membership links (Direct members only) | Notes |
 | --- | --- | --- | --- |
-| "Selected security groups" mode | Up to 10K groups. The CloudSync pane in Microsoft Entra portal only allows selecting up to 999 groups as well as displaying up to 999 groups. If you need to add more than 1000 groups into scope, see: Expanded group selection via API. | Up to 250K total members across all the groups **in scope**. | Use this scoping mode if your tenant exceeds ANY of these limits 1. Tenant has more than 200k users2. Tenant has more than 40K groups 3. Tenant has more than 1M group memberships. |
-| “All Security groups” mode with at least one attribute scoping filter. | Up to 20K groups. | Up to 500K total members across all the groups **in scope**. | Use this scoping mode if your tenant satisfies ALL the below limits:1. Tenant has less than 200k users2. Tenant has less than 40K groups3. Tenant has less than 1M group memberships. |
+| "Selected security groups" mode | Up to 10K groups. The CloudSync pane in Microsoft Entra portal only allows selecting up to 999 groups as well as displaying up to 999 groups. If you need to add more than 1000 groups into scope, see: Expanded group selection via API. | Up to 250K total members across all the groups **in scope**. | Use this scoping mode if your tenant exceeds ANY of these limits 1. Tenant has more than 200k users 2. Tenant has more than 40K groups 3. Tenant has more than 1M group memberships. |
+| “All Security groups” mode with at least one attribute scoping filter. | Up to 20K groups. | Up to 500K total members across all the groups **in scope**. | Use this scoping mode if your tenant satisfies ALL the below limits: 1. Tenant has less than 200k users 2. Tenant has less than 40K groups 3. Tenant has less than 1M group memberships. |
 
 ### What to do if you exceed limits
 

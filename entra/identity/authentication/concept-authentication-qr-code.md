@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/entra/identity/authentication/concept-authentication-qr-code
-read_on: 2026-12-12
-checked_on: 2026-12-12
+read_on: 2026-12-14
+checked_on: 2026-12-14
 etag: "LCrMVi0N9qvHd0GE2/oqeOLj4dg="
 last_modified: Mon, 07 Dec 2026 19:34:42 GMT
 learn_updated_at: 2026-12-07T18:41:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/authentication/concept-authentication-qr-code
-sha256: 0ea435bab14631e187f2fbbbc95f65a7ce56c526aeea48c6d1d4407c82e2fdf8
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: 0fcb3f2bc45cf9714b916bc4a4aea9e4ad5957141d82e37b1be1dd481c2717af
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # QR code authentication method in Microsoft Entra ID - Microsoft Entra ID
 
@@ -36,9 +36,9 @@ The following policies are applied when an Authentication Policy Administrator c
 | Policy | Values |
 | --- | --- |
 | Allowed characters | Numbers (0-9) |
-| Unallowed characters | - Characters (A-Z, a-z)- Symbols (- @ # $ % ^ & \* - \_ ! + = [ ] { } | \ : ' , . ? / ` ~ " ( ) ; &lt; &gt;)- Unicode characters- Blank space |
+| Unallowed characters | - Characters (A-Z, a-z)- Symbols (- @ # $ % ^ & \* - \_ ! + = [ ] { } | \ : ' , . ? / ` ~ " ( ) ; &lt; &gt;)- Unicode characters - Blank space |
 | PIN length | 8-20 digits |
-| PIN complexity | Enforced to avoid repetition and common sequences. The following patterns are checked:- Don't contain 0123456789 or 9876543210.- Don't repeat a sequence of 2-3 digits in the PIN, like 121212, or 123123 or 342342.An **Invalid PIN** error appears if the PIN includes unallowed characters or is less than the minimum PIN length. |
+| PIN complexity | Enforced to avoid repetition and common sequences. The following patterns are checked: - Don't contain 0123456789 or 9876543210. - Don't repeat a sequence of 2-3 digits in the PIN, like 121212, or 123123 or 342342. An **Invalid PIN** error appears if the PIN includes unallowed characters or is less than the minimum PIN length. |
 
 ## Best security practices to implement with QR code authentication
 

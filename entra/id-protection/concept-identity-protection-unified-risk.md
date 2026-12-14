@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/entra/id-protection/concept-identity-protection-unified-risk
-read_on: 2026-12-12
-checked_on: 2026-12-12
+read_on: 2026-12-14
+checked_on: 2026-12-14
 etag: "g7/5zo0Z0e4xJHIpDu+AaWU/FwI="
 last_modified: Sat, 05 Dec 2026 09:51:36 GMT
 learn_updated_at: 2026-11-23T18:50:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/id-protection/concept-identity-protection-unified-risk
-sha256: 1b799ca51012e6df05893a2b2069895561181d4d59a1ce93aa27164218a87100
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: 746155b28d698184fe5acd84ba23d602ba9e25784b16c4d61d17446d41201534
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Unified user risk signals in Microsoft Entra ID Protection - Microsoft Entra ID Protection
 
@@ -87,7 +87,7 @@ Even if the Microsoft Entra ID account itself appears unchanged, the user's risk
 4. In the **Timeline**, look for the progression:
     - The user was initially flagged as **Medium** risk by an individual detection.
     - The user risk was elevated to **High** by **Unified risk signals**.
-5. Select the **Risk detections**link associated with the high-risk event to view the risk detection details:
+5. Select the **Risk detections** link associated with the high-risk event to view the risk detection details:
     - **Detection type**: Unified risk signals
     - **Risk level**: High (compounded)
     - **Risk detail**: Microsoft Entra ID Protection elevated the user risk

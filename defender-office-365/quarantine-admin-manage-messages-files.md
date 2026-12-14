@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/defender-office-365/quarantine-admin-manage-messages-files
-read_on: 2026-12-12
-checked_on: 2026-12-12
+read_on: 2026-12-14
+checked_on: 2026-12-14
 etag: "z5D5h/RtvDkvmhSjr837XyIaMJ8="
 last_modified: Sat, 05 Dec 2026 08:58:35 GMT
 learn_updated_at: 2026-12-05T08:32:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/defender-office-365/quarantine-admin-manage-messages-files
-sha256: bd463db1b915b2316bfe47c1453b52c8ebc82fb63272b7f68acda38881e535cf
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: f10aabcb27eaabf12f53a68fa5aa772b62f742598d88fbb29dfbf9aa2a1777ce
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Manage quarantined messages and files as an admin - Microsoft Defender for Office 365
 
@@ -51,12 +51,12 @@ Before you begin, review the following portal access, permissions, and retention
         - *Read-only access to quarantined messages for all users*: **Security operations / Security data / Security data basics (read)**.
         - *Preview and download quarantined messages for all users*: **Security operations/Raw data (email & collaboration)/Email and Collaboration content: Quarantine Emails (read)**.
     - [Email & collaboration permissions in the Microsoft Defender portal](mdo-portal-permissions):
-        - *Take action on quarantined messages for all users*: Membership in the **Quarantine Administrator**, **Security Administrator**, or **Organization Management**role groups.
+        - *Take action on quarantined messages for all users*: Membership in the **Quarantine Administrator**, **Security Administrator**, or **Organization Management** role groups.
             - *Submit messages from quarantine to Microsoft*: Membership in the **Security Administrator** role groups.
             - *Use **Block sender** to add senders to your own Blocked Senders list*: Admins see **Block sender** only if they filter the quarantine results by **Recipient** &gt; **Only me** instead of the default value **All users**. Assigning any permission that gives admin access to quarantine (for example, **Security Reader** or **Global Reader**) gives access to **Block sender** in quarantine if the user filters the quarantine results by **Recipient** &gt; **Only me**.
         - *Read-only access to quarantined messages for all users*: Membership in the **Global Reader**, **Security Reader**, or **Security Operator** role groups.
         - *Preview and download quarantined messages for all users*: Membership in the **Global Reader**, **Security Reader**, or **Security Operator** role groups.
-    - [Microsoft Entra permissions](/en-us/entra/identity/role-based-access-control/manage-roles-portal): Membership in these roles gives users the required permissions *and*permissions for other features in Microsoft 365:
+    - [Microsoft Entra permissions](/en-us/entra/identity/role-based-access-control/manage-roles-portal): Membership in these roles gives users the required permissions *and* permissions for other features in Microsoft 365:
         - *Take action on quarantined messages for all users*: Membership in the **Security Administrator** or **Global Administrator**^\*^ roles.
 
             Important
@@ -225,7 +225,7 @@ The actions that are available at the top of the flyout are described in Take ac
 
 To see details about other quarantined messages without leaving the details flyout, use ![](media/updownarrows.png)**Previous item** and **Next item** at the top of the flyout.
 
-- **Quarantine details**section:
+- **Quarantine details** section:
     - **Received**: The date/time when the message was received.
     - **Expires**: The date/time when the message is automatically and permanently deleted from quarantine.
     - **Subject**
@@ -322,7 +322,7 @@ In the **Release email to recipient inboxes** flyout that opens, configure the f
 
     Selecting this option also reveals the following options:
 
-    - **Allow this message**: If you select this option, allow entries are added to the [Tenant Allow/Block List](tenant-allow-block-list-about)for the sender and any related URLs or attachments in the message. The following options also appear:
+    - **Allow this message**: If you select this option, allow entries are added to the [Tenant Allow/Block List](tenant-allow-block-list-about) for the sender and any related URLs or attachments in the message. The following options also appear:
         - **Remove entry after**: The default value is **45 days after last used date**, but you can also select **1 day**, **7 days**, **30 days**, or a **Specific date** that's less than 30 days.
         - **Allow entry note (optional)**: Enter an optional note that contains additional information.
 
@@ -627,7 +627,7 @@ In the details flyout that opens, the following information is available:
 
 [![Screenshot of the details flyout that opens after you select a quarantined file from the Files tab of the Quarantine page.](media/quarantine-file-details-flyout.png)](media/quarantine-file-details-flyout.png#lightbox)
 
-- **File details**section:
+- **File details** section:
     - **File Name**
     - **File URL**: URL that defines the location of the file (for example, in SharePoint).
     - **Malicious content detected on** The date/time the file was quarantined.
@@ -793,7 +793,7 @@ To see details about other quarantined Teams messages without leaving the detail
 
 The **Quarantine details** section in the details flyout contains information related to quarantined Teams messages:
 
-- **Quarantine details**section:
+- **Quarantine details** section:
     - **Expires**
     - **Time received**
     - **Quarantine reason**

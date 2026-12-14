@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/intune/device-management/reports/ref-graph-available-reports
-read_on: 2026-12-12
-checked_on: 2026-12-12
+read_on: 2026-12-14
+checked_on: 2026-12-14
 etag: "xKsZsA5pLRi/HDbuW68UiWnVVtA="
 last_modified: Fri, 04 Dec 2026 04:21:29 GMT
 learn_updated_at: 2026-11-06T18:35:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/device-management/reports/ref-graph-available-reports
-sha256: 1d03962f5d18e0aebf3a9b2531bfe02675b8b72ce04074e7dd5df2b78f220e1a
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: 75d69dbac2513d86161840e476565474a4b9767e5261fcd52d779977a0154d7d
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Intune Graph API - Reports and Properties - Microsoft Intune
 
@@ -385,7 +385,7 @@ The following table contains the possible output when calling the `AppInvByDevic
 
 You can choose to filter the `AppInvByDevice` report's output based on the following column:
 
-- `DeviceId`**(Required)**
+- `DeviceId` **(Required)**
 
 ## AppInvRawData report
 
@@ -751,7 +751,7 @@ You can generate the ChromeOSDevices report using the Microsoft Graph API to mak
 
 | Microsoft Graph API Endpoint | Method | Body examples |
 | --- | --- | --- |
-| `https://graph.microsoft.com/beta/deviceManagement/reports/exportJobs` | POST | The following examples show different types of calls you can make based on the data you need to retrieve. This list isn't comprehensive.<br>- Return all devices using CSV format:`{ 'reportName': 'ChromeOSDevices', 'format': 'csv' }`<br>- Return all devices using JSON format:`{ 'reportName': 'ChromeOSDevices', 'format': 'json' }`<br>- Use a filter:`{ 'reportName': 'ChromeOSDevices', 'filter':'(ChromeOSDeviceStatus eq  'ACTIVE') ', 'format': 'csv' }`<br>- Select which columns are included in the report:`{ 'reportName': 'ChromeOSDevices', 'select':['IntuneDeviceId','IntuneDeviceName','MostRecentUserEmail']}` |
+| `https://graph.microsoft.com/beta/deviceManagement/reports/exportJobs` | POST | The following examples show different types of calls you can make based on the data you need to retrieve. This list isn't comprehensive.<br>- Return all devices using CSV format: `{ 'reportName': 'ChromeOSDevices', 'format': 'csv' }`<br>- Return all devices using JSON format: `{ 'reportName': 'ChromeOSDevices', 'format': 'json' }`<br>- Use a filter: `{ 'reportName': 'ChromeOSDevices', 'filter':'(ChromeOSDeviceStatus eq  'ACTIVE') ', 'format': 'csv' }`<br>- Select which columns are included in the report: `{ 'reportName': 'ChromeOSDevices', 'select':['IntuneDeviceId','IntuneDeviceName','MostRecentUserEmail']}` |
 
 ### Check the status of the ChromeOSDevices report
 
@@ -1405,7 +1405,7 @@ The following table contains the possible output when calling the `DeviceFailure
 You can choose to filter the `DeviceFailuresByFeatureUpdatePolicy` report's output based on the following columns:
 
 - `AlertMessage`
-- `PolicyId`**(Required)**
+- `PolicyId` **(Required)**
 - `RecommendedAction`
 - `WindowsUpdateVersion`
 
@@ -1435,7 +1435,7 @@ The following table contains the possible output when calling the `DeviceInstall
 You can choose to filter the `DeviceInstallStatusByApp` report's output based on the following columns:
 
 - `AppInstallState`
-- `ApplicationId`**(Required)**
+- `ApplicationId` **(Required)**
 - `HexErrorCode` (Used as ErrorCode)
 
 ## DeviceIntentPerSettingStatus
@@ -1672,7 +1672,7 @@ The following table contains the possible output when calling the `DeviceRunStat
 You can choose to filter the `DeviceRunStatesByProactiveRemediation` report's output based on the following columns:
 
 - `DetectionStatus`
-- `PolicyId`**(required)**
+- `PolicyId` **(required)**
 - `RemediationStatus`
 
 ## DeviceRunStatesByScript
@@ -1821,7 +1821,7 @@ The following table contains the possible output when calling the `DevicesByAppI
 
 You can choose to filter the `DevicesByAppInv` report's output based on the following column:
 
-- `ApplicationKey`**(Required)**
+- `ApplicationKey` **(Required)**
 
 ## DevicesStatusByPolicyPlatformComplianceReport
 
@@ -3626,7 +3626,7 @@ You can choose to filter the `FeatureUpdateDeviceState` report's output based on
 - `AggregateState`
 - `LatestAlertMessage`
 - `OwnerType`
-- `PolicyId`**(Required)**
+- `PolicyId` **(Required)**
 
 ## FeatureUpdatePolicyFailuresAggregate report
 
@@ -4665,7 +4665,7 @@ The following table contains the possible output when calling the `QualityUpdate
 You can choose to filter the `QualityUpdateDeviceErrorsByPolicy` report's output based on the following columns:
 
 - `AlertMessage`
-- `PolicyId`**(required)**
+- `PolicyId` **(required)**
 
 ## QualityUpdateDeviceStatusByPolicy
 
@@ -4694,7 +4694,7 @@ You can choose to filter the `QualityUpdateDeviceStatusByPolicy` report's output
 
 - `AggregateState`
 - `OwnerType`
-- `PolicyId`**(required)**
+- `PolicyId` **(required)**
 
 ## QualityUpdatePolicyStatusSummary
 
@@ -4943,7 +4943,7 @@ The following table contains the possible output when calling the `UserInstallSt
 
 You can choose to filter the `UserInstallStatusAggregateByApp` report's output based on the following column:
 
-- `ApplicationId`**(Required)**
+- `ApplicationId` **(Required)**
 
 ## Users
 

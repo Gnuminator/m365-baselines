@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/entra/identity/role-based-access-control/groups-remove-assignment
-read_on: 2026-12-12
-checked_on: 2026-12-12
+read_on: 2026-12-14
+checked_on: 2026-12-14
 etag: "kchJ18948Lo9Z36C230VgeYfh9A="
 last_modified: Mon, 07 Dec 2026 10:38:13 GMT
 learn_updated_at: 2026-12-07T08:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/role-based-access-control/groups-remove-assignment
-sha256: 08844e86a539f082e8343e59ce2db0e2eeeea767906c6575ade105546a347bea
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: d760cca103a97707996bf4d95277f8e064011b9e0390839fc97e6a6e47218496
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Remove Microsoft Entra role assignments - Microsoft Entra ID
 
@@ -24,7 +24,7 @@ If you have a Microsoft Entra ID P2 license and [Privileged Identity Management 
 | --- | --- |
 | Microsoft Entra admin center | [Update or remove an existing role assignment in PIM](../../id-governance/privileged-identity-management/pim-how-to-add-role-to-user#update-or-remove-an-existing-role-assignment) |
 | Microsoft Graph PowerShell | [Remove an eligible assignment](/en-us/powershell/microsoftgraph/tutorial-pim#step-6-admin-removes-an-eligible-assignment) |
-| Microsoft Graph API | [Manage Microsoft Entra role assignments using PIM APIs](/en-us/graph/api/resources/privilegedidentitymanagementv3-overview)[Remove eligible assignment via Microsoft Graph API](../../id-governance/privileged-identity-management/pim-how-to-add-role-to-user?pivots=api#remove-eligible-assignment-via-microsoft-graph-api) |
+| Microsoft Graph API | [Manage Microsoft Entra role assignments using PIM APIs](/en-us/graph/api/resources/privilegedidentitymanagementv3-overview) [Remove eligible assignment via Microsoft Graph API](../../id-governance/privileged-identity-management/pim-how-to-add-role-to-user?pivots=api#remove-eligible-assignment-via-microsoft-graph-api) |
 
 ## Prerequisites
 

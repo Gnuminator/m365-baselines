@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/intune/device-management/reports/overview
-read_on: 2026-12-12
-checked_on: 2026-12-12
+read_on: 2026-12-14
+checked_on: 2026-12-14
 etag: "hvS+6O1ap/tqDJVSIQvMfK2GM74="
 last_modified: Fri, 04 Dec 2026 21:45:25 GMT
 learn_updated_at: 2026-12-04T18:33:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/device-management/reports/overview
-sha256: 2a323d5c155696188f623a96cdcdd0d35834cd39bda1eb06266a7362af2084bf
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: 49be0dc193589b0f5eac44588b9cae4aacdc0afb241f93795c75813a8b4e41e0
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Microsoft Intune Reports - Microsoft Intune
 
@@ -390,7 +390,7 @@ Important
 To get a complete picture of Windows feature updates status, use the following feature updates reports:
 
 - **Windows feature update (Organizational)**
-- **Feature update failures report (Operational)***(this report)*
+- **Feature update failures report (Operational)** *(this report)*
 
 Together, these reports provide insight into the update state and compliance of Windows devices in your organization and can help you troubleshoot problems with feature update deployment.
 
@@ -489,9 +489,9 @@ Role-based access control permissions are applied to the report to filter on the
 
 | Permission | Action | Details |
 | --- | --- | --- |
-| Security Baseline | Read | **Yes**: Enables the ability to view baseline/endpoint security policies in Assignment Failures report.**No**: Enables the ability to view baseline/endpoint security policies in Assignment Failures report. |
-| Device Configuration | Read | **Yes**: Enables the ability to view device configuration policies in Assignment Failures report.**No**: Enables the ability to view device configuration policies in Assignment Failures report. |
-| Device Compliance Policies | View Reports | **Yes**: No impact to Assignment Failures report.**No**: No impact to Assignment Failures report. |
+| Security Baseline | Read | **Yes**: Enables the ability to view baseline/endpoint security policies in Assignment Failures report. **No**: Enables the ability to view baseline/endpoint security policies in Assignment Failures report. |
+| Device Configuration | Read | **Yes**: Enables the ability to view device configuration policies in Assignment Failures report. **No**: Enables the ability to view device configuration policies in Assignment Failures report. |
+| Device Compliance Policies | View Reports | **Yes**: No impact to Assignment Failures report. **No**: No impact to Assignment Failures report. |
 
 For more information about Role-based access control permissions, see [Role-based access control (Role-based access control) with Microsoft Intune](../../fundamentals/role-based-access-control/overview) and the [Endpoint Security Manager](../../fundamentals/role-based-access-control/ref-built-in-roles#endpoint-security-manager) role reference.
 

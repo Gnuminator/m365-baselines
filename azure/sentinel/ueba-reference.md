@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/azure/sentinel/ueba-reference
-read_on: 2026-12-12
-checked_on: 2026-12-12
+read_on: 2026-12-14
+checked_on: 2026-12-14
 etag: "3rI9/uO7aIATyN7VLIkKpPC7mCg="
 last_modified: Sat, 05 Dec 2026 09:09:04 GMT
 learn_updated_at: 2026-12-05T08:32:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/azure/sentinel/ueba-reference
-sha256: 61cd4e6fb19af34431571d2c5c92143b02650882c01b2681cb088d7a7362611c
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: f7de3a4497cd9cc8ad4651e35aebdd791c069e801d4b252e5ce70232d2c39514
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Microsoft Sentinel User and Entity Behavior Analytics (UEBA) reference
 
@@ -28,16 +28,16 @@ These are the data sources from which the UEBA engine collects and analyzes data
 | --- | --- | --- | --- |
 | AAD managed identity sign-in logs (Preview) | [Microsoft Entra ID](data-connectors-reference#microsoft-entra-id) | [AADManagedIdentitySignInLogs](/en-us/azure/azure-monitor/reference/tables/aadmanagedidentitysigninlogs) | All managed identity sign-in events |
 | AAD service principal sign-in logs (Preview) | [Microsoft Entra ID](data-connectors-reference#microsoft-entra-id) | [AADServicePrincipalSignInLogs](/en-us/azure/azure-monitor/reference/tables/aadserviceprincipalsigninlogs) | All service principal sign-in events |
-| Audit Logs | [Microsoft Entra ID](data-connectors-reference#microsoft-entra-id) | [AuditLogs](/en-us/azure/azure-monitor/reference/tables/auditlogs) | ApplicationManagementDirectoryManagementGroupManagementDeviceRoleManagementUserManagementCategory |
-| AWS CloudTrail (Preview) | [Amazon Web Services](data-connectors-reference#amazon-web-services)[Amazon Web Services S3](data-connectors-reference#amazon-web-services-s3) | [AWSCloudTrail](/en-us/azure/azure-monitor/reference/tables/awscloudtrail) | Console sign-in events.Identified by `EventName = "ConsoleLogin"` and `EventSource = "signin.amazonaws.com"`. Events must have a valid `UserIdentityPrincipalId`. |
+| Audit Logs | [Microsoft Entra ID](data-connectors-reference#microsoft-entra-id) | [AuditLogs](/en-us/azure/azure-monitor/reference/tables/auditlogs) | ApplicationManagement DirectoryManagement GroupManagement Device RoleManagement UserManagementCategory |
+| AWS CloudTrail (Preview) | [Amazon Web Services](data-connectors-reference#amazon-web-services) [Amazon Web Services S3](data-connectors-reference#amazon-web-services-s3) | [AWSCloudTrail](/en-us/azure/azure-monitor/reference/tables/awscloudtrail) | Console sign-in events. Identified by `EventName = "ConsoleLogin"` and `EventSource = "signin.amazonaws.com"`. Events must have a valid `UserIdentityPrincipalId`. |
 | AWS GuardDuty (Preview) | [Amazon Web Services S3](data-connectors-reference#amazon-web-services-s3) | [AWSGuardDuty](/en-us/azure/azure-monitor/reference/tables/awsguardduty) | AWS GuardDuty findings associated with AWS identities. Events must have valid `ActivityType`, `AccountId`, and `ResourceDetails` fields, including an `accessKeyDetails.principalId`. |
-| Azure Activity | [Azure Activity](data-connectors-reference#azure-activity) | [AzureActivity](/en-us/azure/azure-monitor/reference/tables/azureactivity) | AuthorizationAzureActiveDirectoryBillingComputeConsumptionKeyVaultDevicesNetworkResourcesIntuneLogicSqlStorage |
+| Azure Activity | [Azure Activity](data-connectors-reference#azure-activity) | [AzureActivity](/en-us/azure/azure-monitor/reference/tables/azureactivity) | Authorization AzureActiveDirectory Billing Compute Consumption KeyVault Devices Network Resources Intune Logic Sql Storage |
 | Device Logon Events (Preview) | [Microsoft Defender XDR](data-connectors-reference#microsoft-defender-xdr) | [DeviceLogonEvents](/en-us/azure/azure-monitor/reference/tables/devicelogonevents) | All device logon events |
-| GCP Audit Logs (Preview) | [GCP Pub/Sub Audit Logs](data-connectors-reference#gcp-pubsub-audit-logs) | [GCPAuditLogs](/en-us/azure/azure-monitor/reference/tables/gcpauditlogs) | `apigee.googleapis.com` - API Management Platform`iam.googleapis.com` - Identity and Access Management (IAM) service`iamcredentials.googleapis.com` - IAM Service Account Credentials API`cloudresourcemanager.googleapis.com` - Cloud Resource Manager API`compute.googleapis.com` - Compute Engine API`storage.googleapis.com` - Cloud Storage API`container.googleapis.com` - Kubernetes Engine API`k8s.io` - Kubernetes API`cloudsql.googleapis.com` - Cloud SQL API`bigquery.googleapis.com` - BigQuery API`bigquerydatatransfer.googleapis.com` - BigQuery Data Transfer Service API`cloudfunctions.googleapis.com` - Cloud Functions API`appengine.googleapis.com` - App Engine API`dns.googleapis.com` - Cloud DNS API`bigquerydatapolicy.googleapis.com` - BigQuery Data Policy API`firestore.googleapis.com` - Firestore API`dataproc.googleapis.com` - Dataproc API`osconfig.googleapis.com` - OS Config API`cloudkms.googleapis.com` - Cloud KMS API`secretmanager.googleapis.com` - Secret Manager APIEvents must have a valid:- `PrincipalEmail` - The user or service account that called the API- `MethodName` - The specific Google API method called- Principal email, in `user@domain.com` format. |
-| Okta CL (Preview) | Okta Single Sign-On (using Azure Functions) | Okta\_CL, OktaV2\_CL | Authentication, multifactor authentication (MFA), and session events, including:`app.oauth2.admin.consent.grant_success``app.oauth2.authorize.code_success``device.desktop_mfa.recovery_pin.generate``user.authentication.auth_via_mfa``user.mfa.attempt_bypass``user.mfa.factor.deactivate``user.mfa.factor.reset_all``user.mfa.factor.suspend``user.mfa.okta_verify``user.session.impersonation.grant``user.session.impersonation.initiate``user.session.start`Events must have a valid User ID (`actor_id_s`). |
-| Security Events | [Windows Security Events via AMA](data-connectors-reference#windows-security-events-via-ama)[Windows Forwarded Events](data-connectors-reference#windows-forwarded-events) | [WindowsEvent](/en-us/azure/azure-monitor/reference/tables/windowsevent)[SecurityEvent](/en-us/azure/azure-monitor/reference/tables/securityevent) | 4624: An account was successfully logged on4625: An account failed to log on4648: A logon was attempted using explicit credentials4672: Special privileges assigned to new logon4688: A new process has been created |
+| GCP Audit Logs (Preview) | [GCP Pub/Sub Audit Logs](data-connectors-reference#gcp-pubsub-audit-logs) | [GCPAuditLogs](/en-us/azure/azure-monitor/reference/tables/gcpauditlogs) | `apigee.googleapis.com` - API Management Platform `iam.googleapis.com` - Identity and Access Management (IAM) service `iamcredentials.googleapis.com` - IAM Service Account Credentials API `cloudresourcemanager.googleapis.com` - Cloud Resource Manager API `compute.googleapis.com` - Compute Engine API `storage.googleapis.com` - Cloud Storage API `container.googleapis.com` - Kubernetes Engine API `k8s.io` - Kubernetes API `cloudsql.googleapis.com` - Cloud SQL API `bigquery.googleapis.com` - BigQuery API `bigquerydatatransfer.googleapis.com` - BigQuery Data Transfer Service API `cloudfunctions.googleapis.com` - Cloud Functions API `appengine.googleapis.com` - App Engine API `dns.googleapis.com` - Cloud DNS API `bigquerydatapolicy.googleapis.com` - BigQuery Data Policy API `firestore.googleapis.com` - Firestore API `dataproc.googleapis.com` - Dataproc API `osconfig.googleapis.com` - OS Config API `cloudkms.googleapis.com` - Cloud KMS API `secretmanager.googleapis.com` - Secret Manager API Events must have a valid: - `PrincipalEmail` - The user or service account that called the API- `MethodName` - The specific Google API method called - Principal email, in `user@domain.com` format. |
+| Okta CL (Preview) | Okta Single Sign-On (using Azure Functions) | Okta\_CL, OktaV2\_CL | Authentication, multifactor authentication (MFA), and session events, including: `app.oauth2.admin.consent.grant_success` `app.oauth2.authorize.code_success` `device.desktop_mfa.recovery_pin.generate` `user.authentication.auth_via_mfa` `user.mfa.attempt_bypass` `user.mfa.factor.deactivate` `user.mfa.factor.reset_all` `user.mfa.factor.suspend` `user.mfa.okta_verify` `user.session.impersonation.grant` `user.session.impersonation.initiate` `user.session.start` Events must have a valid User ID (`actor_id_s`). |
+| Security Events | [Windows Security Events via AMA](data-connectors-reference#windows-security-events-via-ama) [Windows Forwarded Events](data-connectors-reference#windows-forwarded-events) | [WindowsEvent](/en-us/azure/azure-monitor/reference/tables/windowsevent) [SecurityEvent](/en-us/azure/azure-monitor/reference/tables/securityevent) | 4624: An account was successfully logged on 4625: An account failed to log on 4648: A logon was attempted using explicit credentials 4672: Special privileges assigned to new logon 4688: A new process has been created |
 | Sign-in Logs | [Microsoft Entra ID](data-connectors-reference#microsoft-entra-id) | [SigninLogs](/en-us/azure/azure-monitor/reference/tables/signinlogs) | All sign-in events |
-| CommonSecurityLog (Preview) | Common Event Format (CEF) | [CommonSecurityLog](/en-us/azure/azure-monitor/reference/tables/commonsecuritylog) | Firewall, VPN, and web proxy events from the following vendors and products:**Check Point** (`DeviceVendor` is `Check Point`)- `VPN-1 & FireWall-1` - VPN login events- `URL Filtering` - web access events- IPS, Anti-Bot, and Anti-Virus prevention events of medium severity or higher**Fortinet** (`DeviceVendor` is `Fortinet`)- `FortiGate` - VPN authentication events- `FortiGate` - web filtering events- `FortiGate` - administrative firewall policy changes**Zscaler** (`DeviceVendor` is `Zscaler`)- `NSSWeblog` - web proxy events- Zscaler Private Access - VPN authentication events- Zscaler portal - administrative actions (`SIGN_IN`, `SIGN_OUT`, `CREATE`, `UPDATE`, `DELETE`)Events must have a valid `SourceUserName` value for user-based detections, or a valid `Computer` value for device-based detections. |
+| CommonSecurityLog (Preview) | Common Event Format (CEF) | [CommonSecurityLog](/en-us/azure/azure-monitor/reference/tables/commonsecuritylog) | Firewall, VPN, and web proxy events from the following vendors and products: **Check Point** (`DeviceVendor` is `Check Point`)- `VPN-1 & FireWall-1` - VPN login events - `URL Filtering` - web access events - IPS, Anti-Bot, and Anti-Virus prevention events of medium severity or higher **Fortinet** (`DeviceVendor` is `Fortinet`)- `FortiGate` - VPN authentication events - `FortiGate` - web filtering events - `FortiGate` - administrative firewall policy changes **Zscaler** (`DeviceVendor` is `Zscaler`)- `NSSWeblog` - web proxy events - Zscaler Private Access - VPN authentication events - Zscaler portal - administrative actions (`SIGN_IN`, `SIGN_OUT`, `CREATE`, `UPDATE`, `DELETE`) Events must have a valid `SourceUserName` value for user-based detections, or a valid `Computer` value for device-based detections. |
 
 ## UEBA enrichments
 
@@ -94,14 +94,14 @@ The following table describes the enrichments featured in the **UsersInsights** 
 
 | Enrichment name | Description | Sample value |
 | --- | --- | --- |
-| **Account display name***(AccountDisplayName)* | The account display name of the user. | Admin, Hayden Cook |
-| **Account domain***(AccountDomain)* | The account domain name of the user. |  |
-| **Account object ID***(AccountObjectID)* | The account object ID of the user. | aaaaaaaa-0000-1111-2222-bbbbbbbbbbbb |
-| **Blast radius***(BlastRadius)* | The blast radius is calculated based on several factors: the position of the user in the org tree, and the user's Microsoft Entra roles and permissions. User must have *Manager* property populated in Microsoft Entra ID for *BlastRadius* to be calculated. | Low, Medium, High |
-| **Is dormant account***(IsDormantAccount)* | The account hasn't been used for the past 180 days. | True, False |
-| **Is local admin***(IsLocalAdmin)* | The account has local administrator privileges. | True, False |
-| **Is new account***(IsNewAccount)* | The account was created within the past 30 days. | True, False |
-| **On premises SID***(OnPremisesSID)* | The on-premises SID of the user related to the action. | S-1-5-21-1112946627-1321165628-2437342228-1103 |
+| **Account display name** *(AccountDisplayName)* | The account display name of the user. | Admin, Hayden Cook |
+| **Account domain** *(AccountDomain)* | The account domain name of the user. |  |
+| **Account object ID** *(AccountObjectID)* | The account object ID of the user. | aaaaaaaa-0000-1111-2222-bbbbbbbbbbbb |
+| **Blast radius** *(BlastRadius)* | The blast radius is calculated based on several factors: the position of the user in the org tree, and the user's Microsoft Entra roles and permissions. User must have *Manager* property populated in Microsoft Entra ID for *BlastRadius* to be calculated. | Low, Medium, High |
+| **Is dormant account** *(IsDormantAccount)* | The account hasn't been used for the past 180 days. | True, False |
+| **Is local admin** *(IsLocalAdmin)* | The account has local administrator privileges. | True, False |
+| **Is new account** *(IsNewAccount)* | The account was created within the past 30 days. | True, False |
+| **On premises SID** *(OnPremisesSID)* | The on-premises SID of the user related to the action. | S-1-5-21-1112946627-1321165628-2437342228-1103 |
 
 #### DevicesInsights field
 
@@ -109,15 +109,15 @@ The following table describes the enrichments featured in the **DevicesInsights*
 
 | Enrichment name | Description | Sample value |
 | --- | --- | --- |
-| **Browser***(Browser)* | The browser used in the action. | Microsoft Edge, Chrome |
-| **Device family***(DeviceFamily)* | The device family used in the action. | Windows |
-| **Device type***(DeviceType)* | The client device type used in the action | Desktop |
-| **ISP***(ISP)* | The internet service provider used in the action. |  |
-| **Operating system***(OperatingSystem)* | The operating system used in the action. | Windows 10 |
-| **Threat intel indicator description***(ThreatIntelIndicatorDescription)* | Description of the observed threat indicator resolved from the IP address used in the action. | Host is member of botnet: azorult |
-| **Threat intel indicator type***(ThreatIntelIndicatorType)* | The type of the threat indicator resolved from the IP address used in the action. | Botnet, C2, CryptoMining, Darknet, Ddos, MaliciousUrl, Malware, Phishing, Proxy, PUA, Watchlist |
-| **User agent***(UserAgent)* | The user agent used in the action. | Microsoft Azure Graph Client Library 1.0,​Swagger-Codegen/1.4.0.0/csharp,EvoSTS |
-| **User agent family***(UserAgentFamily)* | The user agent family used in the action. | Chrome, Microsoft Edge, Firefox |
+| **Browser** *(Browser)* | The browser used in the action. | Microsoft Edge, Chrome |
+| **Device family** *(DeviceFamily)* | The device family used in the action. | Windows |
+| **Device type** *(DeviceType)* | The client device type used in the action | Desktop |
+| **ISP** *(ISP)* | The internet service provider used in the action. |  |
+| **Operating system** *(OperatingSystem)* | The operating system used in the action. | Windows 10 |
+| **Threat intel indicator description** *(ThreatIntelIndicatorDescription)* | Description of the observed threat indicator resolved from the IP address used in the action. | Host is member of botnet: azorult |
+| **Threat intel indicator type** *(ThreatIntelIndicatorType)* | The type of the threat indicator resolved from the IP address used in the action. | Botnet, C2, CryptoMining, Darknet, Ddos, MaliciousUrl, Malware, Phishing, Proxy, PUA, Watchlist |
+| **User agent** *(UserAgent)* | The user agent used in the action. | Microsoft Azure Graph Client Library 1.0, ​Swagger-Codegen/1.4.0.0/csharp, EvoSTS |
+| **User agent family** *(UserAgentFamily)* | The user agent family used in the action. | Chrome, Microsoft Edge, Firefox |
 
 #### ActivityInsights field
 
@@ -127,91 +127,91 @@ The following tables describe the enrichments featured in the **ActivityInsights
 
 | Enrichment name | Baseline(days) | Description | Sample value |
 | --- | --- | --- | --- |
-| **First time user performed action***(FirstTimeUserPerformedAction)* | 180 | The action was performed for the first time by the user. | True, False |
-| **Action uncommonly performed by user***(ActionUncommonlyPerformedByUser)* | 10 | The action isn't commonly performed by the user. | True, False |
-| **Action uncommonly performed among peers***(ActionUncommonlyPerformedAmongPeers)* | 180 | The action isn't commonly performed among user's peers. | True, False |
-| **First time action performed in tenant***(FirstTimeActionPerformedInTenant)* | 180 | The action was performed for the first time by anyone in the organization. | True, False |
-| **Action uncommonly performed in tenant***(ActionUncommonlyPerformedInTenant)* | 180 | The action isn't commonly performed in the organization. | True, False |
+| **First time user performed action** *(FirstTimeUserPerformedAction)* | 180 | The action was performed for the first time by the user. | True, False |
+| **Action uncommonly performed by user** *(ActionUncommonlyPerformedByUser)* | 10 | The action isn't commonly performed by the user. | True, False |
+| **Action uncommonly performed among peers** *(ActionUncommonlyPerformedAmongPeers)* | 180 | The action isn't commonly performed among user's peers. | True, False |
+| **First time action performed in tenant** *(FirstTimeActionPerformedInTenant)* | 180 | The action was performed for the first time by anyone in the organization. | True, False |
+| **Action uncommonly performed in tenant** *(ActionUncommonlyPerformedInTenant)* | 180 | The action isn't commonly performed in the organization. | True, False |
 
 ##### App used
 
 | Enrichment name | Baseline(days) | Description | Sample value |
 | --- | --- | --- | --- |
-| **First time user used app***(FirstTimeUserUsedApp)* | 180 | The app was used for the first time by the user. | True, False |
-| **App uncommonly used by user***(AppUncommonlyUsedByUser)* | 10 | The app isn't commonly used by the user. | True, False |
-| **App uncommonly used among peers***(AppUncommonlyUsedAmongPeers)* | 180 | The app isn't commonly used among user's peers. | True, False |
-| **First time app observed in tenant***(FirstTimeAppObservedInTenant)* | 180 | The app was observed for the first time in the organization. | True, False |
-| **App uncommonly used in tenant***(AppUncommonlyUsedInTenant)* | 180 | The app isn't commonly used in the organization. | True, False |
+| **First time user used app** *(FirstTimeUserUsedApp)* | 180 | The app was used for the first time by the user. | True, False |
+| **App uncommonly used by user** *(AppUncommonlyUsedByUser)* | 10 | The app isn't commonly used by the user. | True, False |
+| **App uncommonly used among peers** *(AppUncommonlyUsedAmongPeers)* | 180 | The app isn't commonly used among user's peers. | True, False |
+| **First time app observed in tenant** *(FirstTimeAppObservedInTenant)* | 180 | The app was observed for the first time in the organization. | True, False |
+| **App uncommonly used in tenant** *(AppUncommonlyUsedInTenant)* | 180 | The app isn't commonly used in the organization. | True, False |
 
 ##### Browser used
 
 | Enrichment name | Baseline(days) | Description | Sample value |
 | --- | --- | --- | --- |
-| **First time user connected via browser***(FirstTimeUserConnectedViaBrowser)* | 30 | The browser was observed for the first time by the user. | True, False |
-| **Browser uncommonly used by user***(BrowserUncommonlyUsedByUser)* | 10 | The browser isn't commonly used by the user. | True, False |
-| **Browser uncommonly used among peers***(BrowserUncommonlyUsedAmongPeers)* | 30 | The browser isn't commonly used among user's peers. | True, False |
-| **First time browser observed in tenant***(FirstTimeBrowserObservedInTenant)* | 30 | The browser was observed for the first time in the organization. | True, False |
-| **Browser uncommonly used in tenant***(BrowserUncommonlyUsedInTenant)* | 30 | The browser isn't commonly used in the organization. | True, False |
+| **First time user connected via browser** *(FirstTimeUserConnectedViaBrowser)* | 30 | The browser was observed for the first time by the user. | True, False |
+| **Browser uncommonly used by user** *(BrowserUncommonlyUsedByUser)* | 10 | The browser isn't commonly used by the user. | True, False |
+| **Browser uncommonly used among peers** *(BrowserUncommonlyUsedAmongPeers)* | 30 | The browser isn't commonly used among user's peers. | True, False |
+| **First time browser observed in tenant** *(FirstTimeBrowserObservedInTenant)* | 30 | The browser was observed for the first time in the organization. | True, False |
+| **Browser uncommonly used in tenant** *(BrowserUncommonlyUsedInTenant)* | 30 | The browser isn't commonly used in the organization. | True, False |
 
 ##### Country/region connected from
 
 | Enrichment name | Baseline(days) | Description | Sample value |
 | --- | --- | --- | --- |
-| **First time user connected from country***(FirstTimeUserConnectedFromCountry)* | 90 | The geo location, as resolved from the IP address, was connected from for the first time by the user. | True, False |
-| **Country uncommonly connected from by user***(CountryUncommonlyConnectedFromByUser)* | 10 | The geo location, as resolved from the IP address, is not commonly connected from by the user. | True, False |
-| **Country uncommonly connected from among peers***(CountryUncommonlyConnectedFromAmongPeers)* | 90 | The geo location, as resolved from the IP address, isn't commonly connected from among user's peers. | True, False |
-| **First time connection from country observed in tenant***(FirstTimeConnectionFromCountryObservedInTenant)* | 90 | The country/region was connected from for the first time by anyone in the organization. | True, False |
-| **Country uncommonly connected from in tenant***(CountryUncommonlyConnectedFromInTenant)* | 90 | The geo location, as resolved from the IP address, isn't commonly connected from in the organization. | True, False |
+| **First time user connected from country** *(FirstTimeUserConnectedFromCountry)* | 90 | The geo location, as resolved from the IP address, was connected from for the first time by the user. | True, False |
+| **Country uncommonly connected from by user** *(CountryUncommonlyConnectedFromByUser)* | 10 | The geo location, as resolved from the IP address, is not commonly connected from by the user. | True, False |
+| **Country uncommonly connected from among peers** *(CountryUncommonlyConnectedFromAmongPeers)* | 90 | The geo location, as resolved from the IP address, isn't commonly connected from among user's peers. | True, False |
+| **First time connection from country observed in tenant** *(FirstTimeConnectionFromCountryObservedInTenant)* | 90 | The country/region was connected from for the first time by anyone in the organization. | True, False |
+| **Country uncommonly connected from in tenant** *(CountryUncommonlyConnectedFromInTenant)* | 90 | The geo location, as resolved from the IP address, isn't commonly connected from in the organization. | True, False |
 
 ##### Device used to connect
 
 | Enrichment name | Baseline(days) | Description | Sample value |
 | --- | --- | --- | --- |
-| **First time user connected from device***(FirstTimeUserConnectedFromDevice)* | 30 | The source device was connected from for the first time by the user. | True, False |
-| **Device uncommonly used by user***(DeviceUncommonlyUsedByUser)* | 10 | The device isn't commonly used by the user. | True, False |
-| **Device uncommonly used among peers***(DeviceUncommonlyUsedAmongPeers)* | 180 | The device isn't commonly used among user's peers. | True, False |
-| **First time device observed in tenant***(FirstTimeDeviceObservedInTenant)* | 30 | The device was observed for the first time in the organization. | True, False |
-| **Device uncommonly used in tenant***(DeviceUncommonlyUsedInTenant)* | 180 | The device isn't commonly used in the organization. | True, False |
+| **First time user connected from device** *(FirstTimeUserConnectedFromDevice)* | 30 | The source device was connected from for the first time by the user. | True, False |
+| **Device uncommonly used by user** *(DeviceUncommonlyUsedByUser)* | 10 | The device isn't commonly used by the user. | True, False |
+| **Device uncommonly used among peers** *(DeviceUncommonlyUsedAmongPeers)* | 180 | The device isn't commonly used among user's peers. | True, False |
+| **First time device observed in tenant** *(FirstTimeDeviceObservedInTenant)* | 30 | The device was observed for the first time in the organization. | True, False |
+| **Device uncommonly used in tenant** *(DeviceUncommonlyUsedInTenant)* | 180 | The device isn't commonly used in the organization. | True, False |
 
 ##### Other device-related
 
 | Enrichment name | Baseline(days) | Description | Sample value |
 | --- | --- | --- | --- |
-| **First time user logged on to device***(FirstTimeUserLoggedOnToDevice)* | 180 | The destination device was connected to for the first time by the user. | True, False |
-| **Device family uncommonly used in tenant***(DeviceFamilyUncommonlyUsedInTenant)* | 30 | The device family isn't commonly used in the organization. | True, False |
+| **First time user logged on to device** *(FirstTimeUserLoggedOnToDevice)* | 180 | The destination device was connected to for the first time by the user. | True, False |
+| **Device family uncommonly used in tenant** *(DeviceFamilyUncommonlyUsedInTenant)* | 30 | The device family isn't commonly used in the organization. | True, False |
 
 ##### Internet Service Provider used to connect
 
 | Enrichment name | Baseline(days) | Description | Sample value |
 | --- | --- | --- | --- |
-| **First time user connected via ISP***(FirstTimeUserConnectedViaISP)* | 30 | The ISP was observed for the first time by the user. | True, False |
-| **ISP uncommonly used by user***(ISPUncommonlyUsedByUser)* | 10 | The ISP isn't commonly used by the user. | True, False |
-| **ISP uncommonly used among peers***(ISPUncommonlyUsedAmongPeers)* | 30 | The ISP isn't commonly used among user's peers. | True, False |
-| **First time connection via ISP in tenant***(FirstTimeConnectionViaISPInTenant)* | 30 | The ISP was observed for the first time in the organization. | True, False |
-| **ISP uncommonly used in tenant***(ISPUncommonlyUsedInTenant)* | 30 | The ISP isn't commonly used in the organization. | True, False |
+| **First time user connected via ISP** *(FirstTimeUserConnectedViaISP)* | 30 | The ISP was observed for the first time by the user. | True, False |
+| **ISP uncommonly used by user** *(ISPUncommonlyUsedByUser)* | 10 | The ISP isn't commonly used by the user. | True, False |
+| **ISP uncommonly used among peers** *(ISPUncommonlyUsedAmongPeers)* | 30 | The ISP isn't commonly used among user's peers. | True, False |
+| **First time connection via ISP in tenant** *(FirstTimeConnectionViaISPInTenant)* | 30 | The ISP was observed for the first time in the organization. | True, False |
+| **ISP uncommonly used in tenant** *(ISPUncommonlyUsedInTenant)* | 30 | The ISP isn't commonly used in the organization. | True, False |
 
 ##### Resource accessed
 
 | Enrichment name | Baseline(days) | Description | Sample value |
 | --- | --- | --- | --- |
-| **First time user accessed resource***(FirstTimeUserAccessedResource)* | 180 | The resource was accessed for the first time by the user. | True, False |
-| **Resource uncommonly accessed by user***(ResourceUncommonlyAccessedByUser)* | 10 | The resource isn't commonly accessed by the user. | True, False |
-| **Resource uncommonly accessed among peers***(ResourceUncommonlyAccessedAmongPeers)* | 180 | The resource is not commonly accessed among user's peers. | True, False |
-| **First time resource accessed in tenant***(FirstTimeResourceAccessedInTenant)* | 180 | The resource was accessed for the first time by anyone in the organization. | True, False |
-| **Resource uncommonly accessed in tenant***(ResourceUncommonlyAccessedInTenant)* | 180 | The resource isn't commonly accessed in the organization. | True, False |
+| **First time user accessed resource** *(FirstTimeUserAccessedResource)* | 180 | The resource was accessed for the first time by the user. | True, False |
+| **Resource uncommonly accessed by user** *(ResourceUncommonlyAccessedByUser)* | 10 | The resource isn't commonly accessed by the user. | True, False |
+| **Resource uncommonly accessed among peers** *(ResourceUncommonlyAccessedAmongPeers)* | 180 | The resource is not commonly accessed among user's peers. | True, False |
+| **First time resource accessed in tenant** *(FirstTimeResourceAccessedInTenant)* | 180 | The resource was accessed for the first time by anyone in the organization. | True, False |
+| **Resource uncommonly accessed in tenant** *(ResourceUncommonlyAccessedInTenant)* | 180 | The resource isn't commonly accessed in the organization. | True, False |
 
 ##### Miscellaneous
 
 | Enrichment name | Baseline(days) | Description | Sample value |
 | --- | --- | --- | --- |
-| **Last time user performed action***(LastTimeUserPerformedAction)* | 180 | Last time the user performed the same action. | &lt;Timestamp&gt; |
-| **Similar action wasn't performed in the past***(SimilarActionWasn'tPerformedInThePast)* | 30 | No action in the same resource provider was performed by the user. | True, False |
-| **Source IP location***(SourceIPLocation)* | *N/A* | The country/region resolved from the source IP of the action. | [Surrey, England] |
-| **Uncommon high volume of operations***(UncommonHighVolumeOfOperations)* | 7 | A user performed a burst of similar operations within the same provider | True, False |
-| **Unusual number of Microsoft Entra Conditional Access failures***(UnusualNumberOfAADConditionalAccessFailures)* | 5 | An unusual number of users failed to authenticate due to conditional access | True, False |
-| **Unusual number of devices added***(UnusualNumberOfDevicesAdded)* | 5 | A user added an unusual number of devices. | True, False |
-| **Unusual number of devices deleted***(UnusualNumberOfDevicesDeleted)* | 5 | A user deleted an unusual number of devices. | True, False |
-| **Unusual number of users added to group***(UnusualNumberOfUsersAddedToGroup)* | 5 | A user added an unusual number of users to a group. | True, False |
+| **Last time user performed action** *(LastTimeUserPerformedAction)* | 180 | Last time the user performed the same action. | &lt;Timestamp&gt; |
+| **Similar action wasn't performed in the past** *(SimilarActionWasn'tPerformedInThePast)* | 30 | No action in the same resource provider was performed by the user. | True, False |
+| **Source IP location** *(SourceIPLocation)* | *N/A* | The country/region resolved from the source IP of the action. | [Surrey, England] |
+| **Uncommon high volume of operations** *(UncommonHighVolumeOfOperations)* | 7 | A user performed a burst of similar operations within the same provider | True, False |
+| **Unusual number of Microsoft Entra Conditional Access failures** *(UnusualNumberOfAADConditionalAccessFailures)* | 5 | An unusual number of users failed to authenticate due to conditional access | True, False |
+| **Unusual number of devices added** *(UnusualNumberOfDevicesAdded)* | 5 | A user added an unusual number of devices. | True, False |
+| **Unusual number of devices deleted** *(UnusualNumberOfDevicesDeleted)* | 5 | A user deleted an unusual number of devices. | True, False |
+| **Unusual number of users added to group** *(UnusualNumberOfUsersAddedToGroup)* | 5 | A user added an unusual number of users to a group. | True, False |
 
 ### IdentityInfo table
 
@@ -256,7 +256,7 @@ There are multiple versions of the *IdentityInfo* table:
     UEBA doesn't have to be enabled in order to have access to this table. However, for customers without UEBA enabled, the fields populated by UEBA data aren't visible or available.
 
     For more information, see the [documentation of the *Advanced hunting* version of this table](/en-us/defender-xdr/advanced-hunting-identityinfo-table).
-- **As of May 2025**, customers of [Microsoft Sentinel in the Microsoft Defender portal](microsoft-sentinel-defender-portal)*with UEBA enabled***begin using a new release** of the *Advanced hunting* version. This new release includes all the UEBA fields from the Log Analytics version as well as some new fields, and is referred to as the **unified version** or the **unified IdentityInfo table**.
+- **As of May 2025**, customers of [Microsoft Sentinel in the Microsoft Defender portal](microsoft-sentinel-defender-portal) *with UEBA enabled* **begin using a new release** of the *Advanced hunting* version. This new release includes all the UEBA fields from the Log Analytics version as well as some new fields, and is referred to as the **unified version** or the **unified IdentityInfo table**.
 
     Defender portal customers without UEBA enabled, or without Microsoft Sentinel at all, continue to use the [prior release of the *Advanced hunting* version](/en-us/defender-xdr/advanced-hunting-identityinfo-table), without the UEBA-generated fields.
 
@@ -313,7 +313,7 @@ If you're onboarding Microsoft Sentinel to the Defender portal, select the "Comp
 | **TimeGenerated** | datetime | The time when the event was generated (UTC). |
 | **Type** | string | The name of the table. |
 | **UserAccountControl** | dynamic | Security attributes of the user account in the AD domain.  Possible values (may contain more than one):- *AccountDisabled*<br>- *HomedirRequired*<br>- *AccountLocked*<br>- *PasswordNotRequired*<br>- *CannotChangePassword*<br>- *EncryptedTextPasswordAllowed*<br>- *TemporaryDuplicateAccount*<br>- *NormalAccount*<br>- *InterdomainTrustAccount*<br>- *WorkstationTrustAccount*<br>- *ServerTrustAccount*<br>- *PasswordNeverExpires*<br>- *MnsLogonAccount*<br>- *SmartcardRequired*<br>- *TrustedForDelegation*<br>- *DelegationNotAllowed*<br>- *UseDesKeyOnly*<br>- *DontRequirePreauthentication*<br>- *PasswordExpired*<br>- *TrustedToAuthenticationForDelegation*<br>- *PartialSecretsAccount*<br>- *UseAesKeys* |
-| **UserState** | string | The current state of the user account in Microsoft Entra ID.Possible values:- *Active*<br>- *Disabled*<br>- *Dormant*<br>- *Lockout* |
+| **UserState** | string | The current state of the user account in Microsoft Entra ID. Possible values:- *Active*<br>- *Disabled*<br>- *Dormant*<br>- *Lockout* |
 | **UserStateChangedOn** | datetime | The date of the last time the account state was changed (UTC). |
 | **UserType** | string | The user type. |
 

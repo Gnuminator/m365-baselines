@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/azure/sentinel/automate-incident-handling-with-automation-rules
-read_on: 2026-12-12
-checked_on: 2026-12-12
+read_on: 2026-12-14
+checked_on: 2026-12-14
 etag: "IGkVdE7Dx415cqtkZME8SdTUPH0="
 last_modified: Sat, 05 Dec 2026 08:55:00 GMT
 learn_updated_at: 2026-12-05T08:32:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/azure/sentinel/automate-incident-handling-with-automation-rules
-sha256: 904bd46886f356a1cc34965d985b1826248dd1d3b560df969a9e1910146acb08
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: c59cb3d14f3414b78902069e64eb23cf2f27c77f2cf1900af4820e40673eb734
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Automate threat response in Microsoft Sentinel with automation rules
 
@@ -37,7 +37,7 @@ Automation rules apply to the following categories of use cases:
 - Automate responses for multiple analytics rules at once.
 - Control the order of actions that are executed.
 - Inspect the contents of an incident (alerts, entities, and other properties) and take further action by calling a playbook.
-- Automation rules can also be the mechanism by which you run a playbook in response to an **alert***not associated with an incident*.
+- Automation rules can also be the mechanism by which you run a playbook in response to an **alert** *not associated with an incident*.
 
 In short, automation rules streamline the use of automation in Microsoft Sentinel, enabling you to simplify complex workflows for your threat response orchestration processes.
 
@@ -57,7 +57,7 @@ The following table shows the different possible scenarios that cause an automat
 
 | Trigger type | Events that cause the rule to run |
 | --- | --- |
-| **When incident is created** | **Microsoft Defender portal:**- A new incident is created in the Microsoft Defender portal.**Microsoft Sentinel not onboarded to the Defender portal:**<br>- A new incident is created by an analytics rule.<br>- An incident is ingested from Microsoft Defender XDR.<br>- A new incident is created manually. |
+| **When incident is created** | **Microsoft Defender portal:**- A new incident is created in the Microsoft Defender portal. **Microsoft Sentinel not onboarded to the Defender portal:**<br>- A new incident is created by an analytics rule.<br>- An incident is ingested from Microsoft Defender XDR.<br>- A new incident is created manually. |
 | **When incident is updated** | - An incident's status is changed (closed/reopened/triaged).<br>- An incident's owner is assigned or changed.<br>- An incident's severity is raised or lowered.<br>- Alerts are added to an incident.<br>- Comments, tags, or tactics are added to an incident. |
 | **When alert is created** | - An alert is created by a Microsoft Sentinel **Scheduled** or **NRT** analytics rule. |
 
@@ -155,10 +155,10 @@ This distinction matters when your condition is a negative (does not contain), a
 
 Let's look at an example where your condition is, **Tag does not contain "2024"**, and you have two incidents, each with two tags:
 
-| \ Incidents ▶Condition ▼ \ | Incident 1Tag 1: 2024Tag 2: 2023 | Incident 2Tag 1: 2023Tag 2: 2022 |
+| \ Incidents ▶ Condition ▼ \ | Incident 1Tag 1: 2024 Tag 2: 2023 | Incident 2Tag 1: 2023 Tag 2: 2022 |
 | --- | --- | --- |
-| **Any individual tagdoes not contain "2024"** | ***TRUE*** | TRUE |
-| **Collection of all tagsdoes not contain "2024"** | ***FALSE*** | TRUE |
+| **Any individual tag does not contain "2024"** | ***TRUE*** | TRUE |
+| **Collection of all tags does not contain "2024"** | ***FALSE*** | TRUE |
 
 In this example, in *Incident 1*:
 
@@ -296,8 +296,8 @@ Playbook actions within an automation rule might be treated differently under so
 | Playbook run time | Automation rule advances to the next action... |
 | --- | --- |
 | Less than a second | Immediately after playbook is completed |
-| Less than two minutes | Up to two minutes after playbook began running,but no more than 10 seconds after the playbook is completed |
-| More than two minutes | Two minutes after playbook began running,regardless of whether or not it was completed |
+| Less than two minutes | Up to two minutes after playbook began running, but no more than 10 seconds after the playbook is completed |
+| More than two minutes | Two minutes after playbook began running, regardless of whether or not it was completed |
 
 ### Permissions for automation rules to run playbooks
 

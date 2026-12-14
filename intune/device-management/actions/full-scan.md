@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/intune/device-management/actions/full-scan
-read_on: 2026-12-12
-checked_on: 2026-12-12
+read_on: 2026-12-14
+checked_on: 2026-12-14
 etag: "ccKdx4RZcKEIUHsMXy/PX1eFLbM="
 last_modified: Fri, 04 Dec 2026 08:29:24 GMT
 learn_updated_at: 2026-09-28T17:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/device-management/actions/full-scan
-sha256: c72ddbca9f063b257a25e2d20177fbc6f94aafb3320036c25087b3d925982406
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: d483a8bd34ba2bac03977d4f5cf8efc02e78f0ef5fab74d21d50953e710807ed
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Device Action: Full Scan - Microsoft Intune
 
@@ -33,7 +33,7 @@ This action is ideal when a device is suspected of compromise or when validating
 >
 > - [Help Desk Operator](/en-us/intune/fundamentals/role-based-access-control/ref-built-in-roles#help-desk-operator)
 > - [Endpoint Security Manager](/en-us/intune/fundamentals/role-based-access-control/ref-built-in-roles#endpoint-security-manager)
-> - [Custom role](/en-us/intune/fundamentals/role-based-access-control/create-custom-role)that includes:
+> - [Custom role](/en-us/intune/fundamentals/role-based-access-control/create-custom-role) that includes:
 >     - The permission **Remote tasks/Windows defender**
 >     - Permissions that provide visibility into and access to managed devices in Intune (for example, Organization/Read, Managed devices/Read)
 >

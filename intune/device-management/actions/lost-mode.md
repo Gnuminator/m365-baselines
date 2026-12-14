@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/intune/device-management/actions/lost-mode
-read_on: 2026-12-12
-checked_on: 2026-12-12
+read_on: 2026-12-14
+checked_on: 2026-12-14
 etag: "TJ2NQLfXSX39H0lY4Nnb5vkTWKM="
 last_modified: Fri, 04 Dec 2026 19:57:49 GMT
 learn_updated_at: 2026-09-28T17:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/device-management/actions/lost-mode
-sha256: 68be5f9abc010895260307bc010f3151e97db4328070f6c959ad351efbb97ef7
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: ce71ca4b87dd8b3f99907a6de35dd8a5d62497b09755ff1f851d71d9a1b9f736
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Device Action: Lost Mode - Microsoft Intune
 
@@ -44,7 +44,7 @@ Chrome Enterprise and the Google Admin console refer to devices in lost mode as 
 >
 > - [Help Desk Operator](/en-us/intune/fundamentals/role-based-access-control/ref-built-in-roles#help-desk-operator)
 > - [School Administrator](/en-us/intune/fundamentals/role-based-access-control/ref-built-in-roles#school-administrator)
-> - [Custom role](/en-us/intune/fundamentals/role-based-access-control/create-custom-role)that includes:
+> - [Custom role](/en-us/intune/fundamentals/role-based-access-control/create-custom-role) that includes:
 >     - The permissions **Remote tasks/Enable lost mode**, **Remote tasks/Disable lost mode**
 >     - Permissions that provide visibility into and access to managed devices in Intune (for example, Organization/Read, Managed devices/Read)
 >

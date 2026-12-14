@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/entra/identity/authentication/concept-mfa-licensing
-read_on: 2026-12-12
-checked_on: 2026-12-12
+read_on: 2026-12-14
+checked_on: 2026-12-14
 etag: "y+CI+gK8KgvQrMIny9QBc62Bzsc="
 last_modified: Sat, 05 Dec 2026 09:34:13 GMT
 learn_updated_at: 2026-02-13T06:06:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/authentication/concept-mfa-licensing
-sha256: b735dab87a122f05730a4d97bbce8d4e0aa8dd73608cadb2983ed129061083f1
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: 8a1421db78f18ce280009185db778344a323ce44cfe3a131172cf4192d0b3fdc
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Microsoft Entra multifactor authentication versions and consumption plans - Microsoft Entra ID
 
@@ -30,7 +30,7 @@ The following table details the different ways to get Microsoft Entra multifacto
 | [Microsoft Entra ID P1](../../fundamentals/get-started-premium) | You can use [Microsoft Entra Conditional Access](../conditional-access/policy-all-users-mfa-strength) to prompt users for multifactor authentication during certain scenarios or events to fit your business requirements. |
 | [Microsoft Entra ID P2](../../fundamentals/get-started-premium) | Provides the strongest security position and improved user experience. Adds [risk-based Conditional Access](../conditional-access/policy-risk-based-sign-in) to the Microsoft Entra ID P1 features that adapts to user's patterns and minimizes multifactor authentication prompts. |
 | [All Microsoft 365 plans](https://www.microsoft.com/microsoft-365/compare-microsoft-365-enterprise-plans) | Microsoft Entra multifactor authentication can be enabled for all users using [security defaults](../../fundamentals/security-defaults). Management of Microsoft Entra multifactor authentication is through the Microsoft 365 portal. For an improved user experience, upgrade to Microsoft Entra ID P1 or P2 and use Conditional Access. For more information, see [secure Microsoft 365 resources with multifactor authentication](/en-us/microsoft-365/admin/security-and-compliance/set-up-multi-factor-authentication). |
-| [Office 365 free](https://www.microsoft.com/microsoft-365/enterprise/compare-office-365-plans)[Microsoft Entra ID Free](../../verified-id/how-to-create-a-free-developer-account) | You can use [security defaults](../../fundamentals/security-defaults) to prompt users for multifactor authentication as needed but you don't have granular control of enabled users or scenarios, but it does provide that additional security step. |
+| [Office 365 free](https://www.microsoft.com/microsoft-365/enterprise/compare-office-365-plans) [Microsoft Entra ID Free](../../verified-id/how-to-create-a-free-developer-account) | You can use [security defaults](../../fundamentals/security-defaults) to prompt users for multifactor authentication as needed but you don't have granular control of enabled users or scenarios, but it does provide that additional security step. |
 
 ## Feature comparison based on licenses
 

@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/entra/identity/devices/whats-new-linux
-read_on: 2026-12-12
-checked_on: 2026-12-12
+read_on: 2026-12-14
+checked_on: 2026-12-14
 etag: "TWZlgIjxm8GTTR21aXzBkiALkms="
 last_modified: Sat, 05 Dec 2026 09:49:29 GMT
 learn_updated_at: 2026-11-19T23:37:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/devices/whats-new-linux
-sha256: b9361846b82245d5994730e590cff1fb34d281010b86be03f8fa7fe912edca37
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: a449338e92f9e4414c7a376e6a0d40035970632b490c0027b2aaedf3a9bfb633
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # What's new in Microsoft single sign-on for Linux - Microsoft Entra ID
 
@@ -30,8 +30,8 @@ Microsoft uses the following package repositories to distribute Microsoft Identi
 
 | Channel | Primary purpose | Latest version | Supported | Source |
 | --- | --- | --- | --- | --- |
-| stable | Production workloads | 3.0.x | Yes | [Ubuntu 24.04 - Noble](https://packages.microsoft.com/ubuntu/24.04/prod/dists/noble/)[Ubuntu 22.04 - Jammy](https://packages.microsoft.com/ubuntu/22.04/prod/dists/jammy/)[RHEL8](https://packages.microsoft.com/rhel/8.0/prod/)[RHEL9](https://packages.microsoft.com/rhel/9.0/prod/) |
-| insiders-fast | Testing prerelease packages | 3.0.x | No | [Ubuntu 24.04 - Noble](https://packages.microsoft.com/ubuntu/24.04/prod/dists/insiders-fast/)[Ubuntu 22.04 - Jammy](https://packages.microsoft.com/ubuntu/22.04/prod/dists/insiders-fast/)[RHEL8](https://packages.microsoft.com/rhel/8.0/insiders-fast/)[RHEL9](https://packages.microsoft.com/rhel/9.0/insiders-fast/)[RHEL10](https://packages.microsoft.com/rhel/10/insiders-fast/) |
+| stable | Production workloads | 3.0.x | Yes | [Ubuntu 24.04 - Noble](https://packages.microsoft.com/ubuntu/24.04/prod/dists/noble/) [Ubuntu 22.04 - Jammy](https://packages.microsoft.com/ubuntu/22.04/prod/dists/jammy/) [RHEL8](https://packages.microsoft.com/rhel/8.0/prod/) [RHEL9](https://packages.microsoft.com/rhel/9.0/prod/) |
+| insiders-fast | Testing prerelease packages | 3.0.x | No | [Ubuntu 24.04 - Noble](https://packages.microsoft.com/ubuntu/24.04/prod/dists/insiders-fast/) [Ubuntu 22.04 - Jammy](https://packages.microsoft.com/ubuntu/22.04/prod/dists/insiders-fast/) [RHEL8](https://packages.microsoft.com/rhel/8.0/insiders-fast/) [RHEL9](https://packages.microsoft.com/rhel/9.0/insiders-fast/) [RHEL10](https://packages.microsoft.com/rhel/10/insiders-fast/) |
 
 The `insiders-fast` channel in `packages.microsoft.com` lets you test prerelease packages. Don't use it for production workloads. It might contain breaking changes or incomplete features.
 

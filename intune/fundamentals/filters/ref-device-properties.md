@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/intune/fundamentals/filters/ref-device-properties
-read_on: 2026-12-12
-checked_on: 2026-12-12
+read_on: 2026-12-14
+checked_on: 2026-12-14
 etag: "re7XE/Jh2hD6Yp6hsHiNG19eZV8="
 last_modified: Fri, 04 Dec 2026 03:07:11 GMT
 learn_updated_at: 2026-11-17T18:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/fundamentals/filters/ref-device-properties
-sha256: 04c32eab6b5f538bf61251436dadcfd28f85f3f54528461f6fd6e18de5150684
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: fd2b52bf1518bc642f76a1b4fcb494ae14c7c5e99d6fd2b634df8bf23fc79013
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Assignment filter properties and operators reference - Microsoft Intune
 
@@ -363,8 +363,8 @@ You can use the following app properties in your managed app filter rules:
 
         | Legacy value | New mapped value |
         | --- | --- |
-        | Android Enterprise | - Corporate-owned dedicated devices with Entra ID Shared mode- Corporate-owned dedicated devices without Entra ID Shared mode- Corporate-owned with work profile- Corporate-owned fully managed- Personally-owned work profile |
-        | Managed | - Automated Device Enrollment user-associated devices- Automated Device Enrollment userless devices- Account Driven User Enrollment- Device Enrollment with Company Portal and Web Enrollment |
+        | Android Enterprise | - Corporate-owned dedicated devices with Entra ID Shared mode- Corporate-owned dedicated devices without Entra ID Shared mode- Corporate-owned with work profile - Corporate-owned fully managed - Personally-owned work profile |
+        | Managed | - Automated Device Enrollment user-associated devices - Automated Device Enrollment userless devices - Account Driven User Enrollment - Device Enrollment with Company Portal and Web Enrollment |
     - For the automatic mapping to work correctly, devices must be registered with Microsoft Entra and have a Microsoft Entra Device ID. If the devices don't meet these requirements, the app assignment filters won't match to the more granular management types. You can use an Intune [app configuration policy](../../app-management/configuration/configure-managed-apps#add-an-app-configuration-policy-for-managed-apps-on-iosipados-and-android-devices) to force Microsoft Entra device registration with the `com.microsoft.intune.mam.IntuneMAMOnly.RequireAADRegistration=Enabled` key.
     - If the device is MDM-managed by a third-party or partner service, the managed app assignment filters won't match to the more granular management types.
 - **`deviceManufacturer` (Manufacturer)**: Create a filter rule based on the client reported device manufacturer. Enter the full string value (using `-eq`, `-ne`, `-in`, `-notIn` operators), or partial value (using `-startswith`, `-contains`, `-notcontains` operators).

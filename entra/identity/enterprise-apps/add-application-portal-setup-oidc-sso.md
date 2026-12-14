@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/entra/identity/enterprise-apps/add-application-portal-setup-oidc-sso
-read_on: 2026-12-12
-checked_on: 2026-12-12
+read_on: 2026-12-14
+checked_on: 2026-12-14
 etag: "z35wLoyEgy8IuaHiVkouRqPnCZA="
 last_modified: Thu, 10 Dec 2026 18:56:34 GMT
 learn_updated_at: 2026-12-10T18:37:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/enterprise-apps/add-application-portal-setup-oidc-sso
-sha256: d73995dfbae7d7f2fcb9bba9ade61abf5b65f04cf8266db08f83dfe059510ffd
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: 7678fe96b75b36899d163e926fbdf622b03f51bfd7d2c69d00e15976180f175d
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Configure OIDC SSO for gallery and custom applications - Microsoft Entra ID
 
@@ -147,10 +147,10 @@ For an introduction to permissions and consent, see [Permissions and consent in 
 
 After registration and configuration, collect the following information needed for your application:
 
-1. From the **Overview**page, note:
+1. From the **Overview** page, note:
     - **Application (client) ID**: Your app's unique identifier
     - **Directory (tenant) ID**: Your tenant's unique identifier
-2. Select **Endpoints**to view the OIDC metadata and endpoints:
+2. Select **Endpoints** to view the OIDC metadata and endpoints:
     - **OIDC metadata document**: `https://login.microsoftonline.com/{tenant}/v2.0/.well-known/openid-configuration`
     - **Authorization endpoint**: For initiating sign-in flows
     - **Token endpoint**: For exchanging authorization codes for tokens

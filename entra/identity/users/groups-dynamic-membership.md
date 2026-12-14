@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/entra/identity/users/groups-dynamic-membership
-read_on: 2026-12-12
-checked_on: 2026-12-12
+read_on: 2026-12-14
+checked_on: 2026-12-14
 etag: "NLv1VTJ/2Fq8iKcHeUjR/gYczok="
 last_modified: Sat, 05 Dec 2026 08:46:02 GMT
 learn_updated_at: 2026-11-17T18:40:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/users/groups-dynamic-membership
-sha256: 5d71f9ebb0df09e3487979d1a27a8a3331e34e2f534342eef1c968d1e7007ec1
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: 9c36e6aa712ceae294f2f429e0c82d609de25fe7da524c4f0ddfb77a37ded402
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Manage rules for dynamic membership groups in Microsoft Entra ID - Microsoft Entra ID
 
@@ -137,12 +137,12 @@ You can use the following user properties to create a single expression.
 | `companyName` | Any string value or `null` | `user.companyName -eq "value"` |
 | `department` | Any string value or `null` | `user.department -eq "value"` |
 | `displayName` | Any string value | `user.displayName -eq "value"` |
-| `employeeId` | Any string value | `user.employeeId -eq "value"``user.employeeId -ne "null"` |
+| `employeeId` | Any string value | `user.employeeId -eq "value"` `user.employeeId -ne "null"` |
 | `facsimileTelephoneNumber` | Any string value or `null` | `user.facsimileTelephoneNumber -eq "value"` |
 | `givenName` | Any string value or `null` | `user.givenName -eq "value"` |
 | `jobTitle` | Any string value or `null` | `user.jobTitle -eq "value"` |
-| `mail` | Any string value or `null` (SMTP address of the user) | `user.mail -eq "value"``user.mail -notEndsWith "@Contoso.com"` |
-| `mailNickName` | Any string value (mail alias of the user) | `user.mailNickName -eq "value"``user.mailNickname -endsWith "-vendor"` |
+| `mail` | Any string value or `null` (SMTP address of the user) | `user.mail -eq "value"` `user.mail -notEndsWith "@Contoso.com"` |
+| `mailNickName` | Any string value (mail alias of the user) | `user.mailNickName -eq "value"` `user.mailNickname -endsWith "-vendor"` |
 | `mobile` | Any string value or `null` | `user.mobile -eq "value"` |
 | `objectId` | GUID of the user object | `user.objectId -eq "aaaaaaaa-0000-1111-2222-bbbbbbbbbbbb"` |
 | `onPremisesDistinguishedName` | Any string value or `null` | `user.onPremisesDistinguishedName -eq "value"` |
@@ -165,8 +165,8 @@ You can use the following user properties to create a single expression.
 | Property | Allowed values | Examples |
 | --- | --- | --- |
 | `memberOf` (preview) | Collection of strings (group object IDs) | `user.memberOf -any (group.objectId -in ['value'])` |
-| `otherMails` | Any string value | `(user.otherMails -any (_ -startsWith "alias@domain"))``(user.otherMails -any (_ -endsWith "@contoso.com"))` |
-| `proxyAddresses` | `SMTP: alias@domain`, `smtp: alias@domain` | `(user.proxyAddresses -any (_ -startsWith "SMTP: alias@domain"))``(user.proxyAddresses -any (_ -notEndsWith "@outlook.com"))` |
+| `otherMails` | Any string value | `(user.otherMails -any (_ -startsWith "alias@domain"))` `(user.otherMails -any (_ -endsWith "@contoso.com"))` |
+| `proxyAddresses` | `SMTP: alias@domain`, `smtp: alias@domain` | `(user.proxyAddresses -any (_ -startsWith "SMTP: alias@domain"))` `(user.proxyAddresses -any (_ -notEndsWith "@outlook.com"))` |
 
 For the properties used for device rules, see Rules for devices.
 
@@ -495,14 +495,14 @@ You can use the following device attributes.
 | `accountEnabled` | `true`, `false` | `device.accountEnabled -eq true` |
 | `deviceCategory` | A valid device category name | `device.deviceCategory -eq "BYOD"` |
 | `deviceId` | A valid Microsoft Entra device ID | `device.deviceId -eq "d4fe7726-5966-431c-b3b8-cddc8fdb717d"` |
-| `deviceManagementAppId` | A valid application ID for mobile device management in Microsoft Entra ID | `device.deviceManagementAppId -eq "0000000a-0000-0000-c000-000000000000"` for Microsoft Intune managed devices`"54b943f8-d761-4f8d-951e-9cea1846db5a"` for System Center Configuration Manager co-managed devices |
+| `deviceManagementAppId` | A valid application ID for mobile device management in Microsoft Entra ID | `device.deviceManagementAppId -eq "0000000a-0000-0000-c000-000000000000"` for Microsoft Intune managed devices `"54b943f8-d761-4f8d-951e-9cea1846db5a"` for System Center Configuration Manager co-managed devices |
 | `deviceManufacturer` | Any string value | `device.deviceManufacturer -eq "Samsung"` |
 | `deviceModel` | Any string value | `device.deviceModel -eq "iPad Air"` |
 | `displayName` | Any string value | `device.displayName -eq "Rob iPhone"` |
-| `deviceOSType` | Any string value | `(device.deviceOSType -eq "iPad") -or (device.deviceOSType -eq "iPhone")``device.deviceOSType -startsWith "AndroidEnterprise"``device.deviceOSType -eq "AndroidForWork"``device.deviceOSType -eq "Windows"` |
-| `deviceOSVersion` | Any string value | `device.deviceOSVersion -eq "9.1"``device.deviceOSVersion -startsWith "10.0.1"` |
+| `deviceOSType` | Any string value | `(device.deviceOSType -eq "iPad") -or (device.deviceOSType -eq "iPhone")` `device.deviceOSType -startsWith "AndroidEnterprise"` `device.deviceOSType -eq "AndroidForWork"` `device.deviceOSType -eq "Windows"` |
+| `deviceOSVersion` | Any string value | `device.deviceOSVersion -eq "9.1"` `device.deviceOSVersion -startsWith "10.0.1"` |
 | `deviceOwnership`^1^ | `Personal`, `Company`, `Unknown` | `device.deviceOwnership -eq "Company"` |
-| `devicePhysicalIds` | Any string value that Windows Autopilot uses, such as all Windows Autopilot devices, `OrderID`, or `PurchaseOrderID` | `device.devicePhysicalIDs -any _ -startsWith "[ZTDId]"``device.devicePhysicalIds -any _ -eq "[OrderID]:179887111881"``device.devicePhysicalIds -any _ -eq "[PurchaseOrderId]:76222342342"` |
+| `devicePhysicalIds` | Any string value that Windows Autopilot uses, such as all Windows Autopilot devices, `OrderID`, or `PurchaseOrderID` | `device.devicePhysicalIDs -any _ -startsWith "[ZTDId]"` `device.devicePhysicalIds -any _ -eq "[OrderID]:179887111881"` `device.devicePhysicalIds -any _ -eq "[PurchaseOrderId]:76222342342"` |
 | `deviceTrustType`^2^ | `AzureAD`, `ServerAD`, `Workplace` | `device.deviceTrustType -eq "AzureAD"` |
 | `enrollmentProfileName` | Profile name for Apple Automated Device Enrollment, Android Enterprise corporate-owned dedicated device enrollment, or Windows Autopilot | `device.enrollmentProfileName -eq "DEP iPhones"` |
 | `extensionAttribute1`^3^ | Any string value | `device.extensionAttribute1 -eq "some string value"` |

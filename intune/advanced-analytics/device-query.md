@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/intune/advanced-analytics/device-query
-read_on: 2026-12-12
-checked_on: 2026-12-12
+read_on: 2026-12-14
+checked_on: 2026-12-14
 etag: "emmNEcS4u8Q2Qwj+2hAOrNQqN5s="
 last_modified: Fri, 04 Dec 2026 05:00:57 GMT
 learn_updated_at: 2026-09-02T17:33:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/advanced-analytics/device-query
-sha256: fc7ef1a27c34be395109ccadf7d56ff48373a96f7d20426ae1a536a8621afab7
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: e691b4363a9cd56ca8a2679abee35a1a2fa193b985ce7dddd30f99220422549a
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Device Query - Microsoft Intune
 
@@ -65,7 +65,7 @@ Best practices:
 
 Use the Intune remote device actions in Single device query to help you manage your devices remotely. From the device query interface, you can now run device actions based on query results for faster and more efficient troubleshooting.
 
-The available device actions depend on the device platform and configuration. Not all actions are available for all devices. For a complete list of what can be done on your devices, see [Remote device actions in Microsoft Intune](../device-management/actions/).
+The available device actions depend on the device platform and configuration. Not all actions are available for all devices. For a complete list of what can be done on your devices, see [Remote device actions in Microsoft Intune](../device-management/actions/) .
 
 ## Supported operators
 

@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/defender-for-identity/understanding-security-alerts
-read_on: 2026-12-12
-checked_on: 2026-12-12
+read_on: 2026-12-14
+checked_on: 2026-12-14
 etag: "YIMQDM3GzEhuCUPNvMgeek49aIs="
 last_modified: Tue, 08 Dec 2026 19:35:26 GMT
 learn_updated_at: 2026-12-08T18:41:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/defender-for-identity/understanding-security-alerts
-sha256: 6e071a191d96fddafb52fbe05732d5e9adefe36ce4a1f444566b38aa19fe181e
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: 25c797d2268b977f115d4de17351c169a5979acc8e6ec337003f96bd60e8e47c
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # View and manage Microsoft Defender for Identity security alerts - Microsoft Defender for Identity
 
@@ -81,7 +81,7 @@ To view alerts from both Defender for Identity and Defender XDR, select **Filter
 
 At the top of the page, there are sections for the **Accounts**, **Destination Host**, and **Source Host** of the alert. Depending on the alert, you might see details about additional hosts, accounts, IP addresses, domains, and security groups. Select any listed entity to get more details about the entities involved.
 
-- The **Alert story**section gives information to provide a complete story with the details of the alert. The alert story is divided into two sections:
+- The **Alert story** section gives information to provide a complete story with the details of the alert. The alert story is divided into two sections:
     - **What happened** includes the alert's timeline and the entities involved in the alert.
     - **Alert graph** provides a visual representation of the alert, including the entities involved in the alert and their relationships. The graph helps you understand how the entities are connected and how they relate to the alert.
 - **Important information** provides technical context that supports alert investigation. You can use this information to validate whether the activity was expected or suspicious and decide what actions to take to contain or escalate the incident.
@@ -98,7 +98,7 @@ At the top of the page, there are sections for the **Accounts**, **Destination H
 
 At the top of the page, there are sections for the **Accounts**, **Destination Host**, and **Source Host** of the alert. Depending on the alert, you might see buttons for details about additional hosts, accounts, IP addresses, domains, and security groups. Select any of these entities to get more details about the entities involved.
 
-- The **Alert story**section gives information to provide a complete story with the details of the alert. The alert story is divided into two sections:
+- The **Alert story** section gives information to provide a complete story with the details of the alert. The alert story is divided into two sections:
     - **What happened** includes the alert's timeline and the entities involved in the alert.
 - The **details pane** on the right side of the page provides additional information about the alert, including the **Alert details**, **Comments & history**. The details pane also provides additional options, such as:
     - Manage alert

@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/entra/identity/authentication/how-to-mfa-server-migration-utility
-read_on: 2026-12-12
-checked_on: 2026-12-12
+read_on: 2026-12-14
+checked_on: 2026-12-14
 etag: "rz90bRcG3wHzj+MA2TxZmTWP2Lo="
 last_modified: Sat, 05 Dec 2026 09:52:59 GMT
 learn_updated_at: 2026-03-27T05:06:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/authentication/how-to-mfa-server-migration-utility
-sha256: 80fea373d473de3df257240284aa93e8816e3600f7ce89c3e7a813b59eaa2511
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: 1412e2b82afe18a9731c0237a973d96438efcddcf904b21021f5573f9ad51c0c
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # How to use the MFA Server Migration Utility to migrate to Microsoft Entra multifactor authentication - Microsoft Entra ID
 
@@ -248,10 +248,10 @@ The following table lists the sync logic for the various methods.
 
 | Method | Logic |
 | --- | --- |
-| **Phone** | If there's no extension, update MFA phone.If there's an extension, update Office phone. Exception: If the default method is Text Message, drop extension and update MFA phone. |
-| **Backup Phone** | If there's no extension, update Alternate phone.If there's an extension, update Office phone.Exception: If both Phone and Backup Phone have an extension, skip Backup Phone. |
-| **Mobile App** | Maximum of five devices are migrated or only four if the user also has a hardware OATH token.If there are multiple devices with the same name, only migrate the most recent one.Devices are ordered from newest to oldest.If devices already exist in Microsoft Entra ID, match on OATH Token Secret Key and update.- If there's no match on OATH Token Secret Key, match on Device Token-- If found, create a Software OATH Token for the MFA Server device to allow OATH Token method to work. Notifications still work using the existing Microsoft Entra multifactor authentication device.-- If not found, create a new device.If adding a new device exceeds the five-device limit, the device is skipped. |
-| **OATH Token** | If devices already exist in Microsoft Entra ID, match on OATH Token Secret Key and update.- If not found, add a new Hardware OATH Token device.If adding a new device exceeds the five-device limit, the OATH token is skipped. |
+| **Phone** | If there's no extension, update MFA phone. If there's an extension, update Office phone. Exception: If the default method is Text Message, drop extension and update MFA phone. |
+| **Backup Phone** | If there's no extension, update Alternate phone. If there's an extension, update Office phone. Exception: If both Phone and Backup Phone have an extension, skip Backup Phone. |
+| **Mobile App** | Maximum of five devices are migrated or only four if the user also has a hardware OATH token. If there are multiple devices with the same name, only migrate the most recent one. Devices are ordered from newest to oldest. If devices already exist in Microsoft Entra ID, match on OATH Token Secret Key and update. - If there's no match on OATH Token Secret Key, match on Device Token -- If found, create a Software OATH Token for the MFA Server device to allow OATH Token method to work. Notifications still work using the existing Microsoft Entra multifactor authentication device. -- If not found, create a new device. If adding a new device exceeds the five-device limit, the device is skipped. |
+| **OATH Token** | If devices already exist in Microsoft Entra ID, match on OATH Token Secret Key and update. - If not found, add a new Hardware OATH Token device. If adding a new device exceeds the five-device limit, the OATH token is skipped. |
 
 MFA Methods are updated based on what was migrated and the default method is set. MFA Server tracks the last migration timestamp and only migrate the user again if the user's MFA settings change or an admin modifies what to migrate in the **Settings** dialog.
 

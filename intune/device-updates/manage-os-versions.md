@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/intune/device-updates/manage-os-versions
-read_on: 2026-12-12
-checked_on: 2026-12-12
+read_on: 2026-12-14
+checked_on: 2026-12-14
 etag: "NoEHW+U4hox0dQjR3G92I70eoK8="
 last_modified: Fri, 04 Dec 2026 08:29:48 GMT
 learn_updated_at: 2026-11-12T08:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/device-updates/manage-os-versions
-sha256: c7747f1ec2bf1c17cfe9c1acd10e52cb903ef2035d8fb7a5784399df8f5b659b
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: f6bce0b127d5b962c43826774028ace9e49c267d0a15fc5cd25dfde118bd555d
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Manage device operating system versions with Intune - Microsoft Intune
 
@@ -131,7 +131,7 @@ You can use the Intune capabilities described in this article to help you move y
 
 1. Use [device enrollment restrictions](../device-enrollment/restrictions) to require operating system v2 as the minimum version to enroll the device. This ensures new end-user devices are compliant at enrollment time.
 2. Use Intune [app protection policies](../app-management/protection/overview) to warn users when a protected app opens or resumes that the newer operating system v2 is required.
-3. Use [device compliance policies](../device-security/compliance/overview) to require operating system v2 as the minimum version for a device to be compliant. Use **Actions for noncompliance**to allow a seven-day grace period and to send end users an email notification with your timeline and requirements.
+3. Use [device compliance policies](../device-security/compliance/overview) to require operating system v2 as the minimum version for a device to be compliant. Use **Actions for noncompliance** to allow a seven-day grace period and to send end users an email notification with your timeline and requirements.
     - These policies can inform end users that their devices need to be updated through email, the Intune Company Portal, and when the app is opened for apps enabled with an app protection policy.
     - You can run a compliance report to identify users that are out of compliance.
 4. Use Intune app protection policies to block users when an app opens or resumes if the device isn't running operating system v2.

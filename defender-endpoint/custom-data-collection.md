@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/defender-endpoint/custom-data-collection
-read_on: 2026-12-12
-checked_on: 2026-12-12
+read_on: 2026-12-14
+checked_on: 2026-12-14
 etag: "t+TcNPHkvDP7HERyPFbOvSi0ROQ="
 last_modified: Fri, 04 Dec 2026 08:23:17 GMT
 learn_updated_at: 2026-11-01T23:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/defender-endpoint/custom-data-collection
-sha256: 6c0ffabb3c5b780166d223369fef386262e2e05bad2c7ea816067b62c0d63a96
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: 8f2c17faff8b4a727296ca81012290dab25f23159c40e5fb91d7f696ee5bbd0a
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Custom data collection in Microsoft Defender for Endpoint - Microsoft Defender for Endpoint
 
@@ -85,7 +85,7 @@ For complete prerequisites and setup requirements, see [Create custom data colle
 | **Does custom data collection affect the default Defender for Endpoint configuration?** | No, custom data collection rules work alongside the Defender for Endpoint default configuration without interference. Custom collection doesn't replace or modify standard telemetry—it adds to it. |
 | **Is a Microsoft Sentinel workspace required?** | Yes, you need a connected Microsoft Sentinel workspace to create and use custom data collection rules. You must also select the workspace when creating rules. |
 | **Why are dynamic tags required?** | Dynamic tags ensure device targeting stays current as your environment changes. Manual tags don't update automatically, which could result in outdated collection targeting. Dynamic tags are also required for integration with Asset Rule Management. |
-| **How can I tell if a rule is active on a device?** | Query the relevant custom event table for the device to see collected events. For example:`search in (DeviceCustomFileEvents, DeviceCustomScriptEvents, DeviceCustomNetworkEvents) "your_device_id"``\| where DeviceId == "your_device_id"``\| summarize count() by RuleName, RuleLastModificationTime, $table` |
+| **How can I tell if a rule is active on a device?** | Query the relevant custom event table for the device to see collected events. For example: `search in (DeviceCustomFileEvents, DeviceCustomScriptEvents, DeviceCustomNetworkEvents) "your_device_id"` `\| where DeviceId == "your_device_id"` `\| summarize count() by RuleName, RuleLastModificationTime, $table` |
 | **What happens when a device reaches the 75,000 event limit?** | Telemetry collection for that specific rule stops until the 24-hour rolling window resets. Other rules on the device continue to collect events. Refine your rule conditions to make them more specific and reduce event volume. |
 | **Can I use manual tags for custom data collection?** | No, only dynamic tags are supported. Dynamic tags automatically update as device properties change, ensuring collection targeting stays accurate. |
 | **How long does it take for a rule to deploy to devices?** | Rule deployment typically takes 20 minutes to 1 hour. Verify deployment by querying the custom event tables for data from targeted devices. |

@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/defender-xdr/custom-detection-rules
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "KopVMnBiCrMfXb4Q+tEoPAUEaZM="
-last_modified: Sat, 05 Dec 2026 09:23:42 GMT
-learn_updated_at: 2026-12-05T08:32:00.0000000Z
+etag: "FoL+AtRDcO/+CvnnR7Xd/hPDYPc="
+last_modified: Mon, 14 Dec 2026 08:45:34 GMT
+learn_updated_at: 2026-12-14T08:35:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/defender-xdr/custom-detection-rules
 sha256: 2ce4a2714121ab7a5cf018718cd0fa2bdb6961611469c948b1a157a957b0e0f1
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Create custom detection rules in Microsoft Defender XDR - Microsoft Defender XDR
 

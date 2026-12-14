@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/entra/identity/hybrid/cloud-sync/reference-error-codes
-read_on: 2026-12-12
-checked_on: 2026-12-12
+read_on: 2026-12-14
+checked_on: 2026-12-14
 etag: "hWRxevO/5ftlO+lZ8Ex8qMq6EY4="
 last_modified: Tue, 08 Dec 2026 12:54:20 GMT
 learn_updated_at: 2026-12-08T08:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/hybrid/cloud-sync/reference-error-codes
-sha256: f549fe35bd33c169bed70d98d304dcd76d9e7b81dd0311d75345fa35f2c47f2d
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: 8370ee11d6ca7ac33c78392d93abb2533bfdd2ccca37d10f1cdcfbf2c11264bd
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Microsoft Entra Cloud Sync error codes and descriptions - Microsoft Entra ID
 
@@ -26,7 +26,7 @@ The following is a list of error codes and their description
 | HybridIdentityServiceAgentSignalingError | Error Message: We were unable to process this request at this point. If this issue persists, please contact support and provide the following job identifier: AD2AADProvisioning.92d2e8750f37407fa2301c9e52ad7e9b.efb835ef-62e8-42e3-b495-18d5272eb3f9. Additional details: We were unable to process this request at this point. If this issue persists, please contact support with Job ID (from status pane of your configuration). | Service Bus isn't able to send a message to the agent. Could be an outage in service bus, or the agent isn't responsive. | If this issue persists, please contact support with Job ID (from status pane of your configuration). |
 | AzureDirectoryServiceServerBusy | Error Message: An error occurred. Error Code: 81. Error Description: Microsoft Entra ID is currently busy. This operation will be retried automatically. If this issue persists for more than 24 hours, contact Technical Support. Tracking ID: 8a4ab3b5-3664-4278-ab64-9cff37fd3f4f Server Name: | Microsoft Entra ID is currently busy. | If this issue persists for more than 24 hours, contact Technical Support. |
 | AzureActiveDirectoryAuthenticationFailed | Error Message: We were unable to process this request at this point. If this issue persists, please contact support and provide the following job identifier: AD2AADProvisioning.60b943e88f234db2b887f8cb91dee87c.707be0d2-c6a9-405d-a3b9-de87761dc3ac. Additional details: We were unable to process this request at this point. If this issue persists, please contact support with Job ID (from status pane of your configuration). Additional Error Details: UnexpectedError. | Unknown error. | If this issue persists, please contact support with Job ID (from status pane of your configuration). |
-| HybridSynchronizationActiveDirectoryUnexpectedDuplicateEntriesFound | Error Message: An Active Directory query returned multiple objects when one was expected. Clean up duplicate objects in your directory to resolve this issue. | Provisioning is unable to associate the Entra object with a unique object in Active Directory as the LDAP search query returned multiple objects. | If the Group Provisioning to Active Directory job is in quarantine:1. Find groups in Active Directory that have the same value starting with "Group\_" in the attribute *msDS-ExternalDirectoryObjectId*. You can use the PowerShell script after this table to find the groups:2. For each set of groups that have the same value, remove the duplicate groups. |
+| HybridSynchronizationActiveDirectoryUnexpectedDuplicateEntriesFound | Error Message: An Active Directory query returned multiple objects when one was expected. Clean up duplicate objects in your directory to resolve this issue. | Provisioning is unable to associate the Entra object with a unique object in Active Directory as the LDAP search query returned multiple objects. | If the Group Provisioning to Active Directory job is in quarantine: 1. Find groups in Active Directory that have the same value starting with "Group\_" in the attribute *msDS-ExternalDirectoryObjectId*. You can use the PowerShell script after this table to find the groups: 2. For each set of groups that have the same value, remove the duplicate groups. |
 
 To find groups in Active Directory that have the same value starting with "Group\_" in the attribute *msDS-ExternalDirectoryObjectId*, run the following PowerShell script:
 

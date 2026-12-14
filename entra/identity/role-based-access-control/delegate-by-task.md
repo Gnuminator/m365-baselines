@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/entra/identity/role-based-access-control/delegate-by-task
-read_on: 2026-12-12
-checked_on: 2026-12-12
+read_on: 2026-12-14
+checked_on: 2026-12-14
 etag: "uxa1qv6+fN6u0TvcVPxXSrVOLtY="
 last_modified: Sat, 05 Dec 2026 08:45:32 GMT
 learn_updated_at: 2026-09-03T22:42:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/role-based-access-control/delegate-by-task
-sha256: 24d4e75c0f2208a6d0d2be0d7d37a93de971b6476931f2fc9ded8e20cc48d6a5
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: cd0f8a880bed61b69a469d750817b4768d73102657abd5d20550c3ce103abd24
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Least privileged roles by task - Microsoft Entra ID
 
@@ -24,7 +24,7 @@ Here are the least privileged roles you should use when performing tasks in [Mic
 | --- | --- | --- |
 | Configure application proxy app | [Application Administrator](permissions-reference#application-administrator) |  |
 | Configure connector group properties | [Application Administrator](permissions-reference#application-administrator) |  |
-| Create application registration when ability is disabled for all users | [Application Developer](permissions-reference#application-developer) | [Cloud Application Administrator](permissions-reference#cloud-application-administrator)[Application Administrator](permissions-reference#application-administrator) |
+| Create application registration when ability is disabled for all users | [Application Developer](permissions-reference#application-developer) | [Cloud Application Administrator](permissions-reference#cloud-application-administrator) [Application Administrator](permissions-reference#application-administrator) |
 | Create connector group | [Application Administrator](permissions-reference#application-administrator) |  |
 | Delete connector group | [Application Administrator](permissions-reference#application-administrator) |  |
 | Disable application proxy | [Application Administrator](permissions-reference#application-administrator) |  |
@@ -106,13 +106,13 @@ Here are the least privileged roles you should use when performing tasks in [Mic
 | Configure notifications | [Contributor](/en-us/azure/role-based-access-control/built-in-roles#contributor) | [Owner](/en-us/azure/role-based-access-control/built-in-roles#owner) |
 | [Configure settings](../hybrid/connect/how-to-connect-health-operations) | [Owner](/en-us/azure/role-based-access-control/built-in-roles#owner) |  |
 | Configure sync notifications | [Contributor](/en-us/azure/role-based-access-control/built-in-roles#contributor) | [Owner](/en-us/azure/role-based-access-control/built-in-roles#owner) |
-| Read ADFS security reports | [Security Reader](/en-us/azure/role-based-access-control/built-in-roles#security-reader) | [Contributor](/en-us/azure/role-based-access-control/built-in-roles#contributor)[Owner](/en-us/azure/role-based-access-control/built-in-roles#owner) |
-| Read all configuration | [Reader](/en-us/azure/role-based-access-control/built-in-roles#reader) | [Contributor](/en-us/azure/role-based-access-control/built-in-roles#contributor)[Owner](/en-us/azure/role-based-access-control/built-in-roles#owner) |
-| Read sync errors | [Reader](/en-us/azure/role-based-access-control/built-in-roles#reader) | [Contributor](/en-us/azure/role-based-access-control/built-in-roles#contributor)[Owner](/en-us/azure/role-based-access-control/built-in-roles#owner) |
-| Read sync services | [Reader](/en-us/azure/role-based-access-control/built-in-roles#reader) | [Contributor](/en-us/azure/role-based-access-control/built-in-roles#contributor)[Owner](/en-us/azure/role-based-access-control/built-in-roles#owner) |
-| View metrics and alerts | [Reader](/en-us/azure/role-based-access-control/built-in-roles#reader) | [Contributor](/en-us/azure/role-based-access-control/built-in-roles#contributor)[Owner](/en-us/azure/role-based-access-control/built-in-roles#owner) |
-| View metrics and alerts | [Reader](/en-us/azure/role-based-access-control/built-in-roles#reader) | [Contributor](/en-us/azure/role-based-access-control/built-in-roles#contributor)[Owner](/en-us/azure/role-based-access-control/built-in-roles#owner) |
-| View sync service metrics and alerts | [Reader](/en-us/azure/role-based-access-control/built-in-roles#reader) | [Contributor](/en-us/azure/role-based-access-control/built-in-roles#contributor)[Owner](/en-us/azure/role-based-access-control/built-in-roles#owner) |
+| Read ADFS security reports | [Security Reader](/en-us/azure/role-based-access-control/built-in-roles#security-reader) | [Contributor](/en-us/azure/role-based-access-control/built-in-roles#contributor) [Owner](/en-us/azure/role-based-access-control/built-in-roles#owner) |
+| Read all configuration | [Reader](/en-us/azure/role-based-access-control/built-in-roles#reader) | [Contributor](/en-us/azure/role-based-access-control/built-in-roles#contributor) [Owner](/en-us/azure/role-based-access-control/built-in-roles#owner) |
+| Read sync errors | [Reader](/en-us/azure/role-based-access-control/built-in-roles#reader) | [Contributor](/en-us/azure/role-based-access-control/built-in-roles#contributor) [Owner](/en-us/azure/role-based-access-control/built-in-roles#owner) |
+| Read sync services | [Reader](/en-us/azure/role-based-access-control/built-in-roles#reader) | [Contributor](/en-us/azure/role-based-access-control/built-in-roles#contributor) [Owner](/en-us/azure/role-based-access-control/built-in-roles#owner) |
+| View metrics and alerts | [Reader](/en-us/azure/role-based-access-control/built-in-roles#reader) | [Contributor](/en-us/azure/role-based-access-control/built-in-roles#contributor) [Owner](/en-us/azure/role-based-access-control/built-in-roles#owner) |
+| View metrics and alerts | [Reader](/en-us/azure/role-based-access-control/built-in-roles#reader) | [Contributor](/en-us/azure/role-based-access-control/built-in-roles#contributor) [Owner](/en-us/azure/role-based-access-control/built-in-roles#owner) |
+| View sync service metrics and alerts | [Reader](/en-us/azure/role-based-access-control/built-in-roles#reader) | [Contributor](/en-us/azure/role-based-access-control/built-in-roles#contributor) [Owner](/en-us/azure/role-based-access-control/built-in-roles#owner) |
 
 ## Custom domain names least privileged roles
 
@@ -129,7 +129,7 @@ Here are the least privileged roles you should use when performing tasks in [Mic
 
 | Task | Least privileged role | Additional roles |
 | --- | --- | --- |
-| Create Microsoft Entra Domain Services instance | [Application Administrator](permissions-reference#application-administrator)[Groups Administrator](permissions-reference#groups-administrator)[Domain Services Contributor](/en-us/azure/role-based-access-control/built-in-roles#domain-services-contributor) |  |
+| Create Microsoft Entra Domain Services instance | [Application Administrator](permissions-reference#application-administrator) [Groups Administrator](permissions-reference#groups-administrator) [Domain Services Contributor](/en-us/azure/role-based-access-control/built-in-roles#domain-services-contributor) |  |
 | Perform all Microsoft Entra Domain Services tasks | [AAD DC Administrators group](../domain-services/tutorial-create-management-vm#administrative-tasks-you-can-perform-on-a-managed-domain) |  |
 | Read all configuration | Reader on Azure subscription containing AD DS service |  |
 
@@ -143,7 +143,7 @@ Here are the least privileged roles you should use when performing tasks for [de
 | Disable device | [Cloud Device Administrator](permissions-reference#cloud-device-administrator) | [Intune Administrator](permissions-reference#intune-administrator) |
 | Enable device | [Cloud Device Administrator](permissions-reference#cloud-device-administrator) | [Intune Administrator](permissions-reference#intune-administrator) |
 | Read basic configuration | [Default user role](../../fundamentals/users-default-permissions) |  |
-| Read BitLocker keys | [Cloud Device Administrator](permissions-reference#cloud-device-administrator) | [Helpdesk Administrator](permissions-reference#helpdesk-administrator)[Intune Administrator](permissions-reference#intune-administrator)[Security Administrator](permissions-reference#security-administrator)[Security Reader](permissions-reference#security-reader) |
+| Read BitLocker keys | [Cloud Device Administrator](permissions-reference#cloud-device-administrator) | [Helpdesk Administrator](permissions-reference#helpdesk-administrator) [Intune Administrator](permissions-reference#intune-administrator) [Security Administrator](permissions-reference#security-administrator) [Security Reader](permissions-reference#security-reader) |
 | Provision and manage IoT devices | [IoT Device Administrator](permissions-reference#iot-device-administrator) | [Cloud Device Administrator](permissions-reference#cloud-device-administrator) |
 | Manage IoT device templates | [IoT Device Administrator](permissions-reference#iot-device-administrator) | [Cloud Device Administrator](permissions-reference#cloud-device-administrator) |
 
@@ -159,14 +159,14 @@ Here are the least privileged roles you should use when performing tasks for [ap
 | Consent to applications accessing own data | [Default user role](../../fundamentals/users-default-permissions) |  |
 | Create enterprise application | [Cloud Application Administrator](permissions-reference#cloud-application-administrator) | [Application Administrator](permissions-reference#application-administrator) |
 | Manage Application Proxy | [Application Administrator](permissions-reference#application-administrator) |  |
-| Read access review of a group or of an app | [Security Reader](permissions-reference#security-reader) | [Security Administrator](permissions-reference#security-administrator)[User Administrator](permissions-reference#user-administrator) |
+| Read access review of a group or of an app | [Security Reader](permissions-reference#security-reader) | [Security Administrator](permissions-reference#security-administrator) [User Administrator](permissions-reference#user-administrator) |
 | Read all configuration | [Default user role](../../fundamentals/users-default-permissions) |  |
-| Update enterprise application assignments | [Enterprise application owner](../../fundamentals/users-default-permissions#object-ownership) | [Cloud Application Administrator](permissions-reference#cloud-application-administrator)[Application Administrator](permissions-reference#application-administrator)[User Administrator](permissions-reference#user-administrator) |
-| Update enterprise application owners | [Enterprise application owner](../../fundamentals/users-default-permissions#object-ownership) | [Cloud Application Administrator](permissions-reference#cloud-application-administrator)[Application Administrator](permissions-reference#application-administrator) |
-| Update enterprise application properties | [Enterprise application owner](../../fundamentals/users-default-permissions#object-ownership) | [Cloud Application Administrator](permissions-reference#cloud-application-administrator)[Application Administrator](permissions-reference#application-administrator) |
-| Update enterprise application provisioning | [Enterprise application owner](../../fundamentals/users-default-permissions#object-ownership) | [Cloud Application Administrator](permissions-reference#cloud-application-administrator)[Application Administrator](permissions-reference#application-administrator) |
-| Update enterprise application self-service | [Enterprise application owner](../../fundamentals/users-default-permissions#object-ownership) | [Cloud Application Administrator](permissions-reference#cloud-application-administrator)[Application Administrator](permissions-reference#application-administrator) |
-| Update single sign-on properties | [Enterprise application owner](../../fundamentals/users-default-permissions#object-ownership) | [Cloud Application Administrator](permissions-reference#cloud-application-administrator)[Application Administrator](permissions-reference#application-administrator) |
+| Update enterprise application assignments | [Enterprise application owner](../../fundamentals/users-default-permissions#object-ownership) | [Cloud Application Administrator](permissions-reference#cloud-application-administrator) [Application Administrator](permissions-reference#application-administrator) [User Administrator](permissions-reference#user-administrator) |
+| Update enterprise application owners | [Enterprise application owner](../../fundamentals/users-default-permissions#object-ownership) | [Cloud Application Administrator](permissions-reference#cloud-application-administrator) [Application Administrator](permissions-reference#application-administrator) |
+| Update enterprise application properties | [Enterprise application owner](../../fundamentals/users-default-permissions#object-ownership) | [Cloud Application Administrator](permissions-reference#cloud-application-administrator) [Application Administrator](permissions-reference#application-administrator) |
+| Update enterprise application provisioning | [Enterprise application owner](../../fundamentals/users-default-permissions#object-ownership) | [Cloud Application Administrator](permissions-reference#cloud-application-administrator) [Application Administrator](permissions-reference#application-administrator) |
+| Update enterprise application self-service | [Enterprise application owner](../../fundamentals/users-default-permissions#object-ownership) | [Cloud Application Administrator](permissions-reference#cloud-application-administrator) [Application Administrator](permissions-reference#application-administrator) |
+| Update single sign-on properties | [Enterprise application owner](../../fundamentals/users-default-permissions#object-ownership) | [Cloud Application Administrator](permissions-reference#cloud-application-administrator) [Application Administrator](permissions-reference#application-administrator) |
 | Create and modify custom authentication extensions | [Authentication Extensibility Administrator](permissions-reference#authentication-extensibility-administrator) | [Application Administrator](permissions-reference#application-administrator) |
 
 Note
@@ -193,8 +193,8 @@ Here are the least privileged roles you should use when performing tasks for [gr
 | Manage group expiration | [User Administrator](permissions-reference#user-administrator) |  |
 | Manage group settings | [Groups Administrator](permissions-reference#groups-administrator) | [User Administrator](permissions-reference#user-administrator) |
 | Read all configuration (except hidden membership) | [Directory Readers](permissions-reference#directory-readers) | [Default user role](../../fundamentals/users-default-permissions) |
-| Read hidden membership | Group member | [Group owner](../../fundamentals/users-default-permissions#object-ownership)[Password Administrator](permissions-reference#password-administrator)[Exchange Administrator](permissions-reference#exchange-administrator)[SharePoint Administrator](permissions-reference#sharepoint-administrator)[Teams Administrator](permissions-reference#teams-administrator)[User Administrator](permissions-reference#user-administrator) |
-| Read membership of groups with hidden membership | [Helpdesk Administrator](permissions-reference#helpdesk-administrator) | [User Administrator](permissions-reference#user-administrator)[Teams Administrator](permissions-reference#teams-administrator) |
+| Read hidden membership | Group member | [Group owner](../../fundamentals/users-default-permissions#object-ownership) [Password Administrator](permissions-reference#password-administrator) [Exchange Administrator](permissions-reference#exchange-administrator) [SharePoint Administrator](permissions-reference#sharepoint-administrator) [Teams Administrator](permissions-reference#teams-administrator) [User Administrator](permissions-reference#user-administrator) |
+| Read membership of groups with hidden membership | [Helpdesk Administrator](permissions-reference#helpdesk-administrator) | [User Administrator](permissions-reference#user-administrator) [Teams Administrator](permissions-reference#teams-administrator) |
 | Revoke license | [License Administrator](permissions-reference#license-administrator) | [User Administrator](permissions-reference#user-administrator) |
 | Update dynamic membership groups | [Group owner](../../fundamentals/users-default-permissions#object-ownership) | [User Administrator](permissions-reference#user-administrator) |
 | Update group owners | [Group owner](../../fundamentals/users-default-permissions#object-ownership) | [User Administrator](permissions-reference#user-administrator) |
@@ -227,7 +227,7 @@ Here are the least privileged roles you should use when performing tasks in [Mic
 
 | Task | Least privileged role | Additional roles |
 | --- | --- | --- |
-| View scenario monitoring signals and alert configurations | [Reports Reader](permissions-reference#reports-reader) | [Security Reader](permissions-reference#security-reader)[Security Operator](permissions-reference#security-operator)[Security Administrator](permissions-reference#security-administrator)[Helpdesk Administrator](permissions-reference#helpdesk-administrator)[Global Reader](permissions-reference#global-reader) |
+| View scenario monitoring signals and alert configurations | [Reports Reader](permissions-reference#reports-reader) | [Security Reader](permissions-reference#security-reader) [Security Operator](permissions-reference#security-operator) [Security Administrator](permissions-reference#security-administrator) [Helpdesk Administrator](permissions-reference#helpdesk-administrator) [Global Reader](permissions-reference#global-reader) |
 | Update alerts and alert email configurations | [Helpdesk Administrator](permissions-reference#helpdesk-administrator) |  |
 
 ## Microsoft Entra ID Protection least privileged roles
@@ -253,7 +253,7 @@ Here are the least privileged roles you should use when performing tasks for aud
 
 | Task | Least privileged role | Additional roles |
 | --- | --- | --- |
-| Read audit and sign-in logs | [Reports Reader](permissions-reference#reports-reader) | [Application Administrator](permissions-reference#application-administrator)[Cloud Application Administrator](permissions-reference#cloud-application-administrator)[Cloud Device Administrator](permissions-reference#cloud-device-administrator)[Global Secure Access Administrator](permissions-reference#global-secure-access-administrator)[Hybrid Identity Administrator](permissions-reference#hybrid-identity-administrator)[Security Administrator](permissions-reference#security-administrator)[Security Operator](permissions-reference#security-operator)[Security Reader](permissions-reference#security-reader) |
+| Read audit and sign-in logs | [Reports Reader](permissions-reference#reports-reader) | [Application Administrator](permissions-reference#application-administrator) [Cloud Application Administrator](permissions-reference#cloud-application-administrator) [Cloud Device Administrator](permissions-reference#cloud-device-administrator) [Global Secure Access Administrator](permissions-reference#global-secure-access-administrator) [Hybrid Identity Administrator](permissions-reference#hybrid-identity-administrator) [Security Administrator](permissions-reference#security-administrator) [Security Operator](permissions-reference#security-operator) [Security Reader](permissions-reference#security-reader) |
 
 ## Monitoring and health - Provisioning logs least privileged roles
 
@@ -261,7 +261,7 @@ Here are the least privileged roles you should use when performing tasks for [Mi
 
 | Task | Least privileged role | Additional roles |
 | --- | --- | --- |
-| Read provisioning logs | [Reports Reader](permissions-reference#reports-reader) | [Enterprise application owner](../../fundamentals/users-default-permissions#object-ownership)[Application Administrator](permissions-reference#application-administrator)[Cloud Application Administrator](permissions-reference#cloud-application-administrator)[Cloud Device Administrator](permissions-reference#cloud-device-administrator)[Hybrid Identity Administrator](permissions-reference#hybrid-identity-administrator)[Security Administrator](permissions-reference#security-administrator)[Security Operator](permissions-reference#security-operator)[Security Reader](permissions-reference#security-reader) |
+| Read provisioning logs | [Reports Reader](permissions-reference#reports-reader) | [Enterprise application owner](../../fundamentals/users-default-permissions#object-ownership) [Application Administrator](permissions-reference#application-administrator) [Cloud Application Administrator](permissions-reference#cloud-application-administrator) [Cloud Device Administrator](permissions-reference#cloud-device-administrator) [Hybrid Identity Administrator](permissions-reference#hybrid-identity-administrator) [Security Administrator](permissions-reference#security-administrator) [Security Operator](permissions-reference#security-operator) [Security Reader](permissions-reference#security-reader) |
 
 ## Monitoring and health - Recommendations least privileged roles
 
@@ -269,10 +269,10 @@ Here are the least privileged roles you should use when performing tasks for [Mi
 
 | Task | Least privileged role | Additional roles |
 | --- | --- | --- |
-| Read recommendations | [Reports Reader](permissions-reference#reports-reader) | [Security Reader](permissions-reference#security-reader)[Global Reader](permissions-reference#global-reader)[Helpdesk Administrator](permissions-reference#helpdesk-administrator)[Service Support Administrator](permissions-reference#service-support-administrator)[User Administrator](permissions-reference#user-administrator) |
-| Update recommendations | [Authentication Policy Administrator](permissions-reference#authentication-policy-administrator) | [Application Administrator](permissions-reference#application-administrator)[Authentication Administrator](permissions-reference#authentication-administrator)[Cloud Application Administrator](permissions-reference#cloud-application-administrator)[Conditional Access Administrator](permissions-reference#conditional-access-administrator)[Exchange Administrator](permissions-reference#exchange-administrator)[Hybrid Identity Administrator](permissions-reference#hybrid-identity-administrator)[Identity Governance Administrator](permissions-reference#identity-governance-administrator)[Privileged Role Administrator](permissions-reference#privileged-role-administrator)[Security Administrator](permissions-reference#security-administrator)[Security Operator](permissions-reference#security-operator)[SharePoint Administrator](permissions-reference#sharepoint-administrator) |
-| Read Identity Secure Score improvement action | [Service Support Administrator](permissions-reference#service-support-administrator) | [Security Administrator](permissions-reference#security-administrator)[Exchange Administrator](permissions-reference#exchange-administrator) |
-| Update Identity Secure Score improvement action | [SharePoint Administrator](permissions-reference#sharepoint-administrator) | [Helpdesk Administrator](permissions-reference#helpdesk-administrator)[User Administrator](permissions-reference#user-administrator)[Security Reader](permissions-reference#security-reader)[Security Operator](permissions-reference#security-operator)[Global Reader](permissions-reference#global-reader) |
+| Read recommendations | [Reports Reader](permissions-reference#reports-reader) | [Security Reader](permissions-reference#security-reader) [Global Reader](permissions-reference#global-reader) [Helpdesk Administrator](permissions-reference#helpdesk-administrator) [Service Support Administrator](permissions-reference#service-support-administrator) [User Administrator](permissions-reference#user-administrator) |
+| Update recommendations | [Authentication Policy Administrator](permissions-reference#authentication-policy-administrator) | [Application Administrator](permissions-reference#application-administrator) [Authentication Administrator](permissions-reference#authentication-administrator) [Cloud Application Administrator](permissions-reference#cloud-application-administrator) [Conditional Access Administrator](permissions-reference#conditional-access-administrator) [Exchange Administrator](permissions-reference#exchange-administrator) [Hybrid Identity Administrator](permissions-reference#hybrid-identity-administrator) [Identity Governance Administrator](permissions-reference#identity-governance-administrator) [Privileged Role Administrator](permissions-reference#privileged-role-administrator) [Security Administrator](permissions-reference#security-administrator) [Security Operator](permissions-reference#security-operator) [SharePoint Administrator](permissions-reference#sharepoint-administrator) |
+| Read Identity Secure Score improvement action | [Service Support Administrator](permissions-reference#service-support-administrator) | [Security Administrator](permissions-reference#security-administrator) [Exchange Administrator](permissions-reference#exchange-administrator) |
+| Update Identity Secure Score improvement action | [SharePoint Administrator](permissions-reference#sharepoint-administrator) | [Helpdesk Administrator](permissions-reference#helpdesk-administrator) [User Administrator](permissions-reference#user-administrator) [Security Reader](permissions-reference#security-reader) [Security Operator](permissions-reference#security-operator) [Global Reader](permissions-reference#global-reader) |
 
 ## Monitoring and health - Sign-in diagnostic tool
 
@@ -280,8 +280,8 @@ Here are the least privileged roles you should use when running the [sign-in dia
 
 | Task | Least privileged roles | Additional roles |
 | --- | --- | --- |
-| Use sign-in diagnostic from **Diagnose and solve problems** | [Billing Administrator](permissions-reference#billing-administrator) | [Application Administrator](permissions-reference#application-administrator)[Cloud Application Administrator](permissions-reference#cloud-application-administrator)[Cloud Device Administrator](permissions-reference#cloud-device-administrator)[Conditional Access Administrator](permissions-reference#conditional-access-administrator)[Customer LockBox Access Approver](permissions-reference#customer-lockbox-access-approver)[Groups Administrator](permissions-reference#groups-administrator)[License Administrator](permissions-reference#license-administrator)[Global Reader](permissions-reference#global-reader)[Helpdesk Administrator](permissions-reference#helpdesk-administrator)[Privileged Role Administrator](permissions-reference#privileged-role-administrator)[Security Administrator](permissions-reference#security-administrator)[User Administrator](permissions-reference#user-administrator) |
-| Use sign-in diagnostic from the **Sign-in logs** | BOTH [Reports Reader](permissions-reference#reports-reader) AND [Billing Administrator](permissions-reference#billing-administrator) | [Global Secure Access Administrator](permissions-reference#global-secure-access-administrator)[Hybrid Identity Administrator](permissions-reference#hybrid-identity-administrator)[Security Administrator](permissions-reference#security-administrator)[Security Operator](permissions-reference#security-operator)[Security Reader](permissions-reference#security-reader) |
+| Use sign-in diagnostic from **Diagnose and solve problems** | [Billing Administrator](permissions-reference#billing-administrator) | [Application Administrator](permissions-reference#application-administrator) [Cloud Application Administrator](permissions-reference#cloud-application-administrator) [Cloud Device Administrator](permissions-reference#cloud-device-administrator) [Conditional Access Administrator](permissions-reference#conditional-access-administrator) [Customer LockBox Access Approver](permissions-reference#customer-lockbox-access-approver) [Groups Administrator](permissions-reference#groups-administrator) [License Administrator](permissions-reference#license-administrator) [Global Reader](permissions-reference#global-reader) [Helpdesk Administrator](permissions-reference#helpdesk-administrator) [Privileged Role Administrator](permissions-reference#privileged-role-administrator) [Security Administrator](permissions-reference#security-administrator) [User Administrator](permissions-reference#user-administrator) |
+| Use sign-in diagnostic from the **Sign-in logs** | BOTH [Reports Reader](permissions-reference#reports-reader) AND [Billing Administrator](permissions-reference#billing-administrator) | [Global Secure Access Administrator](permissions-reference#global-secure-access-administrator) [Hybrid Identity Administrator](permissions-reference#hybrid-identity-administrator) [Security Administrator](permissions-reference#security-administrator) [Security Operator](permissions-reference#security-operator) [Security Reader](permissions-reference#security-reader) |
 
 ## Multifactor authentication least privileged roles
 
@@ -356,7 +356,7 @@ Here are the least privileged roles you should use when performing tasks for [ro
 | Task | Least privileged role | Additional roles |
 | --- | --- | --- |
 | Manage role assignments | [Privileged Role Administrator](permissions-reference#privileged-role-administrator) |  |
-| Read access review of a Microsoft Entra role | [Security Reader](permissions-reference#security-reader) | [Security Administrator](permissions-reference#security-administrator)[Privileged Role Administrator](permissions-reference#privileged-role-administrator) |
+| Read access review of a Microsoft Entra role | [Security Reader](permissions-reference#security-reader) | [Security Administrator](permissions-reference#security-administrator) [Privileged Role Administrator](permissions-reference#privileged-role-administrator) |
 | Read all configuration | [Default user role](../../fundamentals/users-default-permissions) |  |
 
 ## Security - Authentication methods least privileged roles
@@ -461,7 +461,7 @@ Here are the least privileged roles you should use when performing tasks for [us
 | Create user | [User Administrator](permissions-reference#user-administrator) |  |
 | Delete users | [User Administrator](permissions-reference#user-administrator) |  |
 | Invalidate refresh tokens of limited admins | [User Administrator](permissions-reference#user-administrator) |  |
-| Invalidate refresh tokens of non-admins | [Helpdesk Administrator](permissions-reference#helpdesk-administrator) | [User Administrator](permissions-reference#user-administrator)[Security Administrator](permissions-reference#security-administrator) |
+| Invalidate refresh tokens of non-admins | [Helpdesk Administrator](permissions-reference#helpdesk-administrator) | [User Administrator](permissions-reference#user-administrator) [Security Administrator](permissions-reference#security-administrator) |
 | Invalidate refresh tokens of privileged admins | [Privileged Authentication Administrator](permissions-reference#privileged-authentication-administrator) |  |
 | Read basic configuration | [Default user role](../../fundamentals/users-default-permissions) |  |
 | Reset password for limited admins | [User Administrator](permissions-reference#user-administrator) |  |
@@ -486,4 +486,4 @@ Here are the least privileged roles you should use when performing tasks for [su
 
 | Task | Least privileged role | Additional roles |
 | --- | --- | --- |
-| Submit support ticket | [Service Support Administrator](permissions-reference#service-support-administrator) | [Application Administrator](permissions-reference#application-administrator)[Azure Information Protection Administrator](permissions-reference#azure-information-protection-administrator)[Billing Administrator](permissions-reference#billing-administrator)[Cloud Application Administrator](permissions-reference#cloud-application-administrator)[Compliance Administrator](permissions-reference#compliance-administrator)[Dynamics 365 Administrator](permissions-reference#dynamics-365-administrator)[Desktop Analytics Administrator](permissions-reference#desktop-analytics-administrator)[Exchange Administrator](permissions-reference#exchange-administrator)[Helpdesk Administrator](permissions-reference#helpdesk-administrator)[Intune Administrator](permissions-reference#intune-administrator)[Password Administrator](permissions-reference#password-administrator)[Fabric Administrator](permissions-reference#fabric-administrator)[Privileged Authentication Administrator](permissions-reference#privileged-authentication-administrator)[SharePoint Administrator](permissions-reference#sharepoint-administrator)[Skype for Business Administrator](permissions-reference#skype-for-business-administrator)[Teams Administrator](permissions-reference#teams-administrator)[Teams Communications Administrator](permissions-reference#teams-communications-administrator)[User Administrator](permissions-reference#user-administrator) |
+| Submit support ticket | [Service Support Administrator](permissions-reference#service-support-administrator) | [Application Administrator](permissions-reference#application-administrator) [Azure Information Protection Administrator](permissions-reference#azure-information-protection-administrator) [Billing Administrator](permissions-reference#billing-administrator) [Cloud Application Administrator](permissions-reference#cloud-application-administrator) [Compliance Administrator](permissions-reference#compliance-administrator) [Dynamics 365 Administrator](permissions-reference#dynamics-365-administrator) [Desktop Analytics Administrator](permissions-reference#desktop-analytics-administrator) [Exchange Administrator](permissions-reference#exchange-administrator) [Helpdesk Administrator](permissions-reference#helpdesk-administrator) [Intune Administrator](permissions-reference#intune-administrator) [Password Administrator](permissions-reference#password-administrator) [Fabric Administrator](permissions-reference#fabric-administrator) [Privileged Authentication Administrator](permissions-reference#privileged-authentication-administrator) [SharePoint Administrator](permissions-reference#sharepoint-administrator) [Skype for Business Administrator](permissions-reference#skype-for-business-administrator) [Teams Administrator](permissions-reference#teams-administrator) [Teams Communications Administrator](permissions-reference#teams-communications-administrator) [User Administrator](permissions-reference#user-administrator) |

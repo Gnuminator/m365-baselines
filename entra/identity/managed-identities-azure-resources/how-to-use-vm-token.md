@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/entra/identity/managed-identities-azure-resources/how-to-use-vm-token
-read_on: 2026-12-12
-checked_on: 2026-12-12
+read_on: 2026-12-14
+checked_on: 2026-12-14
 etag: "PUtGkoXT8czuXdsVIy2I7jW3cww="
 last_modified: Sat, 05 Dec 2026 08:47:58 GMT
 learn_updated_at: 2026-06-15T17:40:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/managed-identities-azure-resources/how-to-use-vm-token
-sha256: cf592155e4a69a286b16a996c6ef94fb8d15065ad98fcfbe86a090e610b07807
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: 7d1d8f0fde9a9199375e4e72f1a82db696d40e7a4180558417d7509f0b4eddba
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Use managed identities on a virtual machine to acquire access token - Managed identities for Azure resources
 
@@ -375,7 +375,7 @@ This section documents the possible error responses. A "200 OK" status is a succ
 |  | access\_denied | The resource owner or authorization server denied the request. |  |
 |  | unsupported\_response\_type | The authorization server doesn't support obtaining an access token using this method. |  |
 |  | invalid\_scope | The requested scope is invalid, unknown, or malformed. |  |
-| 500 Internal server error | unknown | Failed to retrieve token from the Active directory. For details see logs in *&lt;file path&gt;* | Verify that the VM has managed identities for Azure resources enabled. See [Configure managed identities for Azure resources on a VM using the Azure portal](qs-configure-portal-windows-vm) if you need assistance with VM configuration.Also verify that your HTTP GET request URI is formatted correctly, particularly the resource URI specified in the query string. See the "Sample request" in the preceding REST section for an example, or [Azure services that support Microsoft Entra authentication](managed-identities-status) for a list of services and their respective resource IDs. |
+| 500 Internal server error | unknown | Failed to retrieve token from the Active directory. For details see logs in *&lt;file path&gt;* | Verify that the VM has managed identities for Azure resources enabled. See [Configure managed identities for Azure resources on a VM using the Azure portal](qs-configure-portal-windows-vm) if you need assistance with VM configuration. Also verify that your HTTP GET request URI is formatted correctly, particularly the resource URI specified in the query string. See the "Sample request" in the preceding REST section for an example, or [Azure services that support Microsoft Entra authentication](managed-identities-status) for a list of services and their respective resource IDs. |
 
 Important
 
@@ -391,7 +391,7 @@ For retry, we recommend the following strategy:
 
 | **Retry strategy** | **Settings** | **Values** | **How it works** |
 | --- | --- | --- | --- |
-| ExponentialBackoff | Retry countMin back-offMax back-offDelta back-offFirst fast retry | 50 sec60 sec2 secfalse | Attempt 1 - delay 0 secAttempt 2 - delay ~2 secAttempt 3 - delay ~6 secAttempt 4 - delay ~14 secAttempt 5 - delay ~30 sec |
+| ExponentialBackoff | Retry count Min back-off Max back-off Delta back-off First fast retry | 50 sec60 sec2 sec false | Attempt 1 - delay 0 sec Attempt 2 - delay ~2 sec Attempt 3 - delay ~6 sec Attempt 4 - delay ~14 sec Attempt 5 - delay ~30 sec |
 
 ## Resource IDs for Azure services
 

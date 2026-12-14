@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/intune/device-configuration/endpoint-security/ref-attack-surface-reduction-settings
-read_on: 2026-12-12
-checked_on: 2026-12-12
+read_on: 2026-12-14
+checked_on: 2026-12-14
 etag: "Ta69jcmv6QBHx8bE3b0gSYgQyhQ="
 last_modified: Fri, 04 Dec 2026 08:29:00 GMT
 learn_updated_at: 2026-07-01T22:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/device-configuration/endpoint-security/ref-attack-surface-reduction-settings
-sha256: e6caa661a319bcd781304202bb2f07cedb0d81c29c252790a0b8c6fdfcc5c182
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: 09fa1570c5089841a5b3c2e4fc1b920f6ad7edc22ed1d169eb1f8611df403c79
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Intune endpoint security Attack surface reduction settings - Microsoft Intune
 
@@ -180,7 +180,7 @@ This section details the settings in Attack Surface Reduction Rules profiles cre
 
 For profiles that use the new settings format, Intune no longer maintains a list of each setting by name. Instead, the name of each setting, its configuration options, and its explanatory text you see in the Microsoft Intune admin center are taken directly from the settings authoritative content. That content can provide more information about the use of the setting in its proper context. When viewing a settings information text, you can use its *Learn more* link to open that content.
 
-- **Block persistence through WMI event subscription**[Reduce attack surfaces with attack surface reduction rules](/en-us/defender-endpoint/attack-surface-reduction-rules-reference#block-persistence-through-wmi-event-subscription)
+- **Block persistence through WMI event subscription** [Reduce attack surfaces with attack surface reduction rules](/en-us/defender-endpoint/attack-surface-reduction-rules-reference#block-persistence-through-wmi-event-subscription)
 
     This attack surface reduction (ASR) rule is controlled via the following GUID: e6db77e5-3df2-4cf1-b95a-636979351e5b
 
@@ -192,7 +192,7 @@ For profiles that use the new settings format, Intune no longer maintains a list
     - **Disable** - Turn this rule off. Persistence is not blocked.
 
     To learn more about this setting, see [Block persistence through WMI event subscription](/en-us/defender-endpoint/attack-surface-reduction-rules-reference#block-persistence-through-wmi-event-subscription).
-- **Block credential stealing from the Windows local security authority subsystem (lsass.exe)**[Protect devices from exploits](/en-us/defender-endpoint/attack-surface-reduction-rules-reference#block-credential-stealing-from-the-windows-local-security-authority-subsystem)
+- **Block credential stealing from the Windows local security authority subsystem (lsass.exe)** [Protect devices from exploits](/en-us/defender-endpoint/attack-surface-reduction-rules-reference#block-credential-stealing-from-the-windows-local-security-authority-subsystem)
 
     This attack surface reduction (ASR) rule is controlled via the following GUID: 9e6c4e1f-7d60-472f-ba1a-a39ef669e4b2
 
@@ -201,7 +201,7 @@ For profiles that use the new settings format, Intune no longer maintains a list
     - **Enable** - Attempts to steal credentials via lsass.exe are blocked.
     - **Audit mode** - Users aren't blocked from dangerous domains and Windows events are raised instead.
     - **Warn** - For Windows 10 version 1809 or later and Windows 11, the device user receives a message that they can bypass *Block* of the setting. On devices that run earlier versions of Windows 10, the rule enforces the *Enable* behavior.
-- **Block Adobe Reader from creating child processes**[Reduce attack surfaces with attack surface reduction rules](/en-us/defender-endpoint/attack-surface-reduction-rules-reference#block-adobe-reader-from-creating-child-processes)
+- **Block Adobe Reader from creating child processes** [Reduce attack surfaces with attack surface reduction rules](/en-us/defender-endpoint/attack-surface-reduction-rules-reference#block-adobe-reader-from-creating-child-processes)
 
     This ASR rule is controlled via the following GUID: 7674ba52-37eb-4a4f-a9a1-f0f9a1619a2c
 
@@ -210,7 +210,7 @@ For profiles that use the new settings format, Intune no longer maintains a list
     - **Enable** - Adobe Reader is blocked from creating child processes.
     - **Audit mode** - Windows events are raised instead of blocking child processes.
     - **Warn** - For Windows 10 version 1809 or later and Windows 11, the device user receives a message that they can bypass *Block* of the setting. On devices that run earlier versions of Windows 10, the rule enforces the *Enable* behavior.
-- **Block Office applications from injecting code into other processes**[Protect devices from exploits](/en-us/defender-endpoint/attack-surface-reduction-rules-reference#block-office-applications-from-injecting-code-into-other-processes)
+- **Block Office applications from injecting code into other processes** [Protect devices from exploits](/en-us/defender-endpoint/attack-surface-reduction-rules-reference#block-office-applications-from-injecting-code-into-other-processes)
 
     This ASR rule is controlled via the following GUID: 75668C1F-73B5-4CF0-BB93-3ECF5CB7CC84
 
@@ -219,7 +219,7 @@ For profiles that use the new settings format, Intune no longer maintains a list
     - **Audit mode** - Windows events are raised instead of blocking.
     - **Warn** - For Windows 10 version 1809 or later and Windows 11, the device user receives a message that they can bypass *Block* of the setting. On devices that run earlier versions of Windows 10, the rule enforces the *Enable* behavior.
     - **Disable** - This setting is turned off.
-- **Block Office applications from creating executable content**[Protect devices from exploits](/en-us/defender-endpoint/attack-surface-reduction-rules-reference#block-office-applications-from-creating-executable-content)
+- **Block Office applications from creating executable content** [Protect devices from exploits](/en-us/defender-endpoint/attack-surface-reduction-rules-reference#block-office-applications-from-creating-executable-content)
 
     This ASR rule is controlled via the following GUID: 3B576869-A4EC-4529-8536-B80A7769E899
 
@@ -228,7 +228,7 @@ For profiles that use the new settings format, Intune no longer maintains a list
     - **Audit mode** - Windows events are raised instead of blocking.
     - **Warn** - For Windows 10 version 1809 or later and Windows 11, the device user receives a message that they can bypass *Block* of the setting. On devices that run earlier versions of Windows 10, the rule enforces the *Enable* behavior.
     - **Disable** - This setting is turned off.
-- **Block all Office applications from creating child processes**[Protect devices from exploits](/en-us/defender-endpoint/attack-surface-reduction-rules-reference#block-all-office-applications-from-creating-child-processes)
+- **Block all Office applications from creating child processes** [Protect devices from exploits](/en-us/defender-endpoint/attack-surface-reduction-rules-reference#block-all-office-applications-from-creating-child-processes)
 
     This ASR rule is controlled via the following GUID: D4F940AB-401B-4EFC-AADC-AD5F3C50688A
 
@@ -237,7 +237,7 @@ For profiles that use the new settings format, Intune no longer maintains a list
     - **Audit mode** - Windows events are raised instead of blocking.
     - **Warn** - For Windows 10 version 1809 or later and Windows 11, the device user receives a message that they can bypass *Block* of the setting. On devices that run earlier versions of Windows 10, the rule enforces the *Enable* behavior.
     - **Disable** - This setting is turned off.
-- **Block Win32 API calls from Office macro**[Protect devices from exploits](/en-us/defender-endpoint/attack-surface-reduction-rules-reference#block-win32-api-calls-from-office-macros)
+- **Block Win32 API calls from Office macro** [Protect devices from exploits](/en-us/defender-endpoint/attack-surface-reduction-rules-reference#block-win32-api-calls-from-office-macros)
 
     This ASR rule is controlled via the following GUID: 92E97FA1-2EDF-4476-BDD6-9DD0B4DDDC7B
 
@@ -246,7 +246,7 @@ For profiles that use the new settings format, Intune no longer maintains a list
     - **Audit mode** - Windows events are raised instead of blocking.
     - **Warn** - For Windows 10 version 1809 or later and Windows 11, the device user receives a message that they can bypass *Block* of the setting. On devices that run earlier versions of Windows 10, the rule enforces the *Enable* behavior.
     - **Disable** - This setting is turned off.
-- **Block Office communication apps from creating child processes**[Protect devices from exploits](/en-us/defender-endpoint/attack-surface-reduction-rules-reference#block-office-communication-application-from-creating-child-processes)
+- **Block Office communication apps from creating child processes** [Protect devices from exploits](/en-us/defender-endpoint/attack-surface-reduction-rules-reference#block-office-communication-application-from-creating-child-processes)
 
     This ASR rule is controlled via the following GUID: 26190899-1602-49e8-8b27-eb1d0a1ce869.
 
@@ -255,7 +255,7 @@ For profiles that use the new settings format, Intune no longer maintains a list
     - **Enable** - Office communication applications are blocked from creating child processes.
     - **Audit mode** - Windows events are raised instead of blocking child processes.
     - **Warn** - For Windows 10 version 1809 or later and Windows 11, the device user receives a message that they can bypass *Block* of the setting. On devices that run earlier versions of Windows 10, the rule enforces the *Enable* behavior.
-- **Block execution of potentially obfuscated scripts (js/vbs/ps)**[Protect devices from exploits](/en-us/defender-endpoint/attack-surface-reduction-rules-reference#block-execution-of-potentially-obfuscated-scripts)
+- **Block execution of potentially obfuscated scripts (js/vbs/ps)** [Protect devices from exploits](/en-us/defender-endpoint/attack-surface-reduction-rules-reference#block-execution-of-potentially-obfuscated-scripts)
 
     This ASR rule is controlled via the following GUID: 5BEB7EFE-FD9A-4556-801D-275E5FFC04CC
 
@@ -264,7 +264,7 @@ For profiles that use the new settings format, Intune no longer maintains a list
     - **Audit mode** - Windows events are raised instead of blocking.
     - **Warn** - For Windows 10 version 1809 or later and Windows 11, the device user receives a message that they can bypass *Block* of the setting. On devices that run earlier versions of Windows 10, the rule enforces the *Enable* behavior.
     - **Disable** - This setting is turned off.
-- **Block JavaScript or VBScript from launching downloaded executable content**[Protect devices from exploits](/en-us/defender-endpoint/attack-surface-reduction-rules-reference#block-javascript-or-vbscript-from-launching-downloaded-executable-content)
+- **Block JavaScript or VBScript from launching downloaded executable content** [Protect devices from exploits](/en-us/defender-endpoint/attack-surface-reduction-rules-reference#block-javascript-or-vbscript-from-launching-downloaded-executable-content)
 
     This ASR rule is controlled via the following GUID: D3E037E1-3EB8-44C8-A917-57927947596D
 
@@ -272,7 +272,7 @@ For profiles that use the new settings format, Intune no longer maintains a list
     - **Block** - Defender blocks JavaScript or VBScript files that have been downloaded from the Internet from being executed.
     - **Audit mode** - Windows events are raised instead of blocking.
     - **Disable** - This setting is turned off.
-- **Block process creations originating from PSExec and WMI commands**[Protect devices from exploits](/en-us/defender-endpoint/attack-surface-reduction-rules-reference#block-process-creations-originating-from-psexec-and-wmi-commands)
+- **Block process creations originating from PSExec and WMI commands** [Protect devices from exploits](/en-us/defender-endpoint/attack-surface-reduction-rules-reference#block-process-creations-originating-from-psexec-and-wmi-commands)
 
     This ASR rule is controlled via the following GUID: d1e49aac-8f56-4280-b9ba-993a6d77406c
 
@@ -281,7 +281,7 @@ For profiles that use the new settings format, Intune no longer maintains a list
     - **Audit mode** - Windows events are raised instead of blocking.
     - **Warn** - For Windows 10 version 1809 or later and Windows 11, the device user receives a message that they can bypass *Block* of the setting. On devices that run earlier versions of Windows 10, the rule enforces the *Enable* behavior.
     - **Disable** - This setting is turned off.
-- **Block untrusted and unsigned processes that run from USB**[Protect devices from exploits](/en-us/defender-endpoint/attack-surface-reduction-rules-reference#block-untrusted-and-unsigned-processes-that-run-from-usb)
+- **Block untrusted and unsigned processes that run from USB** [Protect devices from exploits](/en-us/defender-endpoint/attack-surface-reduction-rules-reference#block-untrusted-and-unsigned-processes-that-run-from-usb)
 
     This ASR rule is controlled via the following GUID: b2b3f03d-6a65-4f7b-a9c7-1c7ef74a9ba4
 
@@ -290,7 +290,7 @@ For profiles that use the new settings format, Intune no longer maintains a list
     - **Audit mode** - Windows events are raised instead of blocking.
     - **Warn** - For Windows 10 version 1809 or later and Windows 11, the device user receives a message that they can bypass *Block* of the setting. On devices that run earlier versions of Windows 10, the rule enforces the *Enable* behavior.
     - **Disable** - This setting is turned off.
-- **Block executable files from running unless they meet a prevalence, age, or trusted list criteria**[Protect devices from exploits](/en-us/defender-endpoint/attack-surface-reduction-rules-reference#block-executable-files-from-running-unless-they-meet-a-prevalence-age-or-trusted-list-criterion)
+- **Block executable files from running unless they meet a prevalence, age, or trusted list criteria** [Protect devices from exploits](/en-us/defender-endpoint/attack-surface-reduction-rules-reference#block-executable-files-from-running-unless-they-meet-a-prevalence-age-or-trusted-list-criterion)
 
     This ASR rule is controlled via the following GUID: 01443614-cd74-433a-b99e-2ecdc07bfc25e
 
@@ -299,14 +299,14 @@ For profiles that use the new settings format, Intune no longer maintains a list
     - **Audit mode** - Windows events are raised instead of blocking.
     - **Warn** - For Windows 10 version 1809 or later and Windows 11, the device user receives a message that they can bypass *Block* of the setting. On devices that run earlier versions of Windows 10, the rule enforces the *Enable* behavior.
     - **Disable** - This setting is turned off.
-- **Block executable content download from email and webmail clients**[Protect devices from exploits](/en-us/defender-endpoint/attack-surface-reduction-rules-reference#block-executable-content-from-email-client-and-webmail)
+- **Block executable content download from email and webmail clients** [Protect devices from exploits](/en-us/defender-endpoint/attack-surface-reduction-rules-reference#block-executable-content-from-email-client-and-webmail)
 
     - **Not configured** (*default*) - The setting returns to the Windows default, which is off.
     - **Block** - Executable content downloaded from email and webmail clients is blocked.
     - **Audit mode** - Windows events are raised instead of blocking.
     - **Warn** - For Windows 10 version 1809 or later and Windows 11, the device user receives a message that they can bypass *Block* of the setting. On devices that run earlier versions of Windows 10, the rule enforces the *Enable* behavior.
     - **Disable** - This setting is turned off.
-- **Use advanced protection against ransomware**[Protect devices from exploits](/en-us/defender-endpoint/attack-surface-reduction-rules-reference#use-advanced-protection-against-ransomware)
+- **Use advanced protection against ransomware** [Protect devices from exploits](/en-us/defender-endpoint/attack-surface-reduction-rules-reference#use-advanced-protection-against-ransomware)
 
     This ASR rule is controlled via the following GUID: c1db55ab-c21a-4637-bb3f-a12568109d35
 
@@ -343,7 +343,7 @@ For profiles that use the new settings format, Intune no longer maintains a list
 
 - **Allow hardware device installation by device identifiers**
 
-    - **Not configured***(default)*
+    - **Not configured** *(default)*
     - **Yes** - Windows can install or update any device whose Plug and Play hardware ID or compatible ID appears in the list you create unless another policy setting specifically prevents that installation. If you enable this policy setting on a remote desktop server, the policy setting affects redirection of the specified devices from a remote desktop client to the remote desktop server.
     - **No**
 
@@ -352,7 +352,7 @@ For profiles that use the new settings format, Intune no longer maintains a list
     - **Allow list** - Use *Add*, *Import*, and *Export* to manage a list of device identifiers.
 - **Block hardware device installation by device identifiers** CSP: [AllowInstallationOfMatchingDeviceIDs](/en-us/windows/client-management/mdm/policy-csp-deviceinstallation#deviceinstallation-allowinstallationofmatchingdeviceids)
 
-    - **Not configured***(default)*
+    - **Not configured** *(default)*
     - **Yes** - Specify a list of Plug and Play hardware IDs and compatible IDs for devices that Windows is prevented from installing. This policy takes precedence over any other policy setting that allows Windows to install a device. If you enable this policy setting on a remote desktop server, the policy setting affects redirection of the specified devices from a remote desktop client to the remote desktop server.
     - **No**
 
@@ -361,11 +361,11 @@ For profiles that use the new settings format, Intune no longer maintains a list
     - **Remove matching hardware devices**
 
         - **Yes**
-        - **Not configured***(default)*
+        - **Not configured** *(default)*
     - **Block list** - Use *Add*, *Import*, and *Export* to manage a list of device identifiers.
 - **Allow hardware device installation by setup class**
 
-    - **Not configured***(default)*
+    - **Not configured** *(default)*
     - **Yes** - Windows can install or update device drivers whose device setup class GUIDs appear in the list you create unless another policy setting specifically prevents that installation. If you enable this policy setting on a remote desktop server, the policy setting affects redirection of the specified devices from a remote desktop client to the remote desktop server.
     - **No**
 
@@ -374,7 +374,7 @@ For profiles that use the new settings format, Intune no longer maintains a list
     - **Allow list** - Use *Add*, *Import*, and *Export* to manage a list of device identifiers.
 - **Block hardware device installation by setup classes** CSP: [AllowInstallationOfMatchingDeviceSetupClasses](/en-us/windows/client-management/mdm/policy-csp-deviceinstallation)
 
-    - **Not configured***(default)*
+    - **Not configured** *(default)*
     - **Yes** - Specify a list of device setup class globally unique identifiers (GUIDs) for device drivers that Windows is prevented from installing. This policy setting takes precedence over any other policy setting that allows Windows to install a device. If you enable this policy setting on a remote desktop server, the policy setting affects redirection of the specified devices from a remote desktop client to the remote desktop server.
     - **No**
 
@@ -383,11 +383,11 @@ For profiles that use the new settings format, Intune no longer maintains a list
     - **Remove matching hardware devices**
 
         - **Yes**
-        - **Not configured***(default)*
+        - **Not configured** *(default)*
     - **Block list** - Use *Add*, *Import*, and *Export* to manage a list of device identifiers.
 - **Allow hardware device installation by device instance identifiers**
 
-    - **Not configured***(default)*
+    - **Not configured** *(default)*
     - **Yes** - Windows is allowed to install or update any device whose Plug and Play device instance ID appears in the list you create unless another policy setting specifically prevents that installation. If you enable this policy setting on a remote desktop server, the policy setting affects redirection of the specified devices from a remote desktop client to the remote desktop server.
     - **No**
 
@@ -396,7 +396,7 @@ For profiles that use the new settings format, Intune no longer maintains a list
     - **Allow list** - Use *Add*, *Import*, and *Export* to manage a list of device identifiers.
 - **Block hardware device installation by device instance identifiers** If you enable this policy setting on a remote desktop server, the policy setting affects redirection of the specified devices from a remote desktop client to the remote desktop server.
 
-    - **Not configured***(default)*
+    - **Not configured** *(default)*
     - **Yes** - Specify a list of Plug and Play hardware IDs and compatible IDs for devices that Windows is prevented from installing. This policy takes precedence over any other policy setting that allows Windows to install a device. If you enable this policy setting on a remote desktop server, the policy setting affects redirection of the specified devices from a remote desktop client to the remote desktop server.
     - **No**
 
@@ -405,11 +405,11 @@ For profiles that use the new settings format, Intune no longer maintains a list
     - **Remove matching hardware devices**
 
         - **Yes**
-        - **Not configured***(default)*
+        - **Not configured** *(default)*
     - **Block list** - Use *Add*, *Import*, and *Export* to manage a list of device identifiers.
 - **Block write access to removable storage** CSP: [RemovableDiskDenyWriteAccess](/en-us/windows/client-management/mdm/policy-csp-storage#storage-removablediskdenywriteaccess)
 
-    - **Not configured***(default)*
+    - **Not configured** *(default)*
     - **Yes** - Write access is denied to removable storage.
     - **No** - Write access is allowed.
 - **Scan removable drives during full scan** CSP: [Defender/AllowFullScanRemovableDriveScanning](/en-us/windows/client-management/mdm/policy-csp-defender#defender-allowfullscanremovabledrivescanning)

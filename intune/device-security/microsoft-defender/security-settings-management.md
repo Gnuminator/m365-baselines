@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/intune/device-security/microsoft-defender/security-settings-management
-read_on: 2026-12-12
-checked_on: 2026-12-12
+read_on: 2026-12-14
+checked_on: 2026-12-14
 etag: "zu8G56tbLw5j+HcT2I9EUPVketw="
 last_modified: Fri, 04 Dec 2026 14:41:07 GMT
 learn_updated_at: 2026-12-04T08:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/device-security/microsoft-defender/security-settings-management
-sha256: 857ba6f9508aa47f046e4b476bf369460e3b0743172de3e1c2d81fa013127baa
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: 5e0f9f548b885830ef2cce235dfdfdf9080205a061160ecfd7ddb1a5ccd9c49c
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Learn about using Intune to manage Microsoft Defender settings on devices that aren't enrolled with Intune - Microsoft Intune
 
@@ -334,7 +334,7 @@ In the Microsoft Defender portal, as a security administrator:
 
     Tip
 
-    To ensure your Microsoft Defender portal users have consistent permissions across portals, if not already provided, request that your IT administrator grants them the Microsoft Intune **Endpoint Security Manager**[built-in RBAC role](../../fundamentals/role-based-access-control/overview).
+    To ensure your Microsoft Defender portal users have consistent permissions across portals, if not already provided, request that your IT administrator grants them the Microsoft Intune **Endpoint Security Manager** [built-in RBAC role](../../fundamentals/role-based-access-control/overview).
 
 ### Configure Intune
 

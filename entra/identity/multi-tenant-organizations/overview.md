@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/entra/identity/multi-tenant-organizations/overview
-read_on: 2026-12-12
-checked_on: 2026-12-12
+read_on: 2026-12-14
+checked_on: 2026-12-14
 etag: "LgrLsSRg7W2U9oaaLTAXhjFYsPg="
 last_modified: Sat, 05 Dec 2026 09:54:43 GMT
 learn_updated_at: 2026-03-27T17:14:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/multi-tenant-organizations/overview
-sha256: 73a5590a35a8a9bd9c2b3a6958f37e78c8bd99e37ff7ab5596314aa5555c78e4
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: ee56184bd84622fc1e2d4aa3bb65a26565aa22ee66c29be2fcf464b91415b43b
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Multitenant organization capabilities in Microsoft Entra ID - Microsoft Entra ID
 
@@ -192,14 +192,14 @@ Depending on the needs of your organization, you can use any combination of B2B 
 
 The following table compares the capabilities of each feature. For more information about different external identity scenarios, see [Comparing External ID feature sets](../../external-id/external-identities-overview#comparing-external-identities-feature-sets).
 
-| - | B2B direct connect(Org-to-org external or internal) | B2B collaboration(Org-to-org external or internal) | Cross-tenant synchronization(Org internal) | Multitenant organization(Org internal) |
+| - | B2B direct connect (Org-to-org external or internal) | B2B collaboration (Org-to-org external or internal) | Cross-tenant synchronization (Org internal) | Multitenant organization (Org internal) |
 | --- | --- | --- | --- | --- |
 | **Purpose** | Users can access Teams Connect shared channels hosted in external tenants. | Users can access apps/resources hosted in external tenants, usually with limited guest privileges. Depending on automatic redemption settings, users might need to accept a consent prompt in each tenant. | Users can seamlessly access apps/resources across the same organization, even if they're hosted in different tenants. | Users can more seamlessly collaborate across a multitenant organization in new Teams and Viva Engage. |
 | **Value** | Enables external collaboration within Teams Connect shared channels only. More convenient for administrators because they don't have to manage B2B users. | Enables external collaboration. More control and monitoring for administrators by managing the B2B collaboration users. Administrators can limit the access that these external users have to their apps/resources. | Enables collaboration across organizational tenants. Administrators don't have to manually invite and synchronize users between tenants to ensure continuous access to apps/resources within the organization. | Enables collaboration across organizational tenants. Administrators continue to have full configuration ability using cross-tenant access settings. Optional cross-tenant access templates allow preconfiguration of cross-tenant access settings. |
 | **Primary administrator workflow** | Configure cross-tenant access to provide external users inbound access to tenant the credentials for their home tenant. | Add external users to resource tenant by using the B2B invitation process or build your own onboarding experience using the [B2B collaboration invitation manager](../../external-id/external-identities-overview#azure-ad-microsoft-graph-api-for-b2b-collaboration). | Configure the cross-tenant synchronization engine to synchronize users between multiple tenants as B2B collaboration users. | Create a multitenant organization, add (invite) tenants, join a multitenant organization. Use existing B2B collaboration users or use cross-tenant synchronization to provision B2B collaboration users. |
 | **Trust level** | Mid trust. B2B direct connect users are less easy to track, mandating a certain level of trust with the external organization. | Low to mid trust. User objects can be tracked easily and managed with granular controls. | High trust. All tenants are part of the same organization, and users are typically granted member access to all apps/resources. | High trust. All tenants are part of the same organization, and users are typically granted member access to all apps/resources. |
 | **Effect on users** | Users access the resource tenant using the credentials for their home tenant. User objects aren't created in the resource tenant. | External users are added to a tenant as B2B collaboration users. | Within the same organization, users are synchronized from their home tenant to the resource tenant as B2B collaboration users. | Within the same multitenant organization, B2B collaboration users, particularly member users, benefit from enhanced, seamless collaboration across Microsoft 365. |
-| **User type** | B2B direct connect user- N/A | B2B collaboration user- External member- External guest (default) | B2B collaboration user- External member (default)- External guest | B2B collaboration user- External member (default)- External guest |
+| **User type** | B2B direct connect user- N/A | B2B collaboration user- External member - External guest (default) | B2B collaboration user- External member (default) - External guest | B2B collaboration user- External member (default) - External guest |
 
 The following diagram shows how B2B direct connect, B2B collaboration, and cross-tenant synchronization capabilities could be used together.
 

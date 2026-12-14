@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/intune/device-updates/apple/monitor-reports
-read_on: 2026-12-12
-checked_on: 2026-12-12
+read_on: 2026-12-14
+checked_on: 2026-12-14
 etag: "CUw4v/zVslvAKY3OqPQIV3rYQdA="
 last_modified: Fri, 04 Dec 2026 08:29:47 GMT
 learn_updated_at: 2026-11-12T23:35:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/device-updates/apple/monitor-reports
-sha256: 77cf1b66464c413c42f00cd272285a8280e9d43b1d1be71333bc4479fcea39fc
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: 10162369a1285beecefecd29fd9f4daf56c9135b7d2acc4ced0edded02144c4f
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # View Software Update Reports for Apple Devices - Microsoft Intune
 
@@ -87,7 +87,7 @@ The reports include the option to **Refresh** the report view and to **Export** 
 Intune per-device reports provide a software updates view that focuses on a single device.
 
 1. In the [Microsoft Intune admin center](https://go.microsoft.com/fwlink/?linkid=2109431), select **Devices** &gt; select either **iOS/iPadOS** or **macOS**, then select a device.
-2. On the device **Overview** page, expand **Monitor**and then, depending on the type of device you're viewing, select the report:
+2. On the device **Overview** page, expand **Monitor** and then, depending on the type of device you're viewing, select the report:
     - For iOS and iPadOS, select **iOS software updates**.
     - For macOS, select **macOS software updates**.
 

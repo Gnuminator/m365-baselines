@@ -1,20 +1,20 @@
 ---
 source: https://learn.microsoft.com/entra/identity/enterprise-apps/f5-big-ip-kerberos-advanced
-read_on: 2026-12-12
-checked_on: 2026-12-12
+read_on: 2026-12-14
+checked_on: 2026-12-14
 etag: "VQNaFGOR7kHNDvkVzY0658kFXX8="
 last_modified: Mon, 07 Dec 2026 09:54:08 GMT
 learn_updated_at: 2026-12-07T08:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/enterprise-apps/f5-big-ip-kerberos-advanced
-sha256: 35dd7c3469db4abf3bd5a3ec2e9bc1f6b3dc2fb8b4ce9d43a2ae9d487a191762
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: 041eb0295ce6592ea64277303355e9f30c2b0c80d2112e9dc4ec39c63c7d9f12
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Configure F5 BIG-IP Access Policy Manager for Kerberos authentication - Microsoft Entra ID
 
 In this tutorial, you'll learn to implement secure hybrid access (SHA) with single sign-on (SSO) to Kerberos applications by using the F5 BIG-IP advanced configuration. Enabling BIG-IP published services for Microsoft Entra SSO provides many benefits, including:
 
-- Improved [Zero Trust](https://www.microsoft.com/security/blog/2020/04/02/announcing-microsoft-zero-trust-assessment-tool/)governance through Microsoft Entra preauthentication, and use of the Conditional Access security policy enforcement solution.
+- Improved [Zero Trust](https://www.microsoft.com/security/blog/2020/04/02/announcing-microsoft-zero-trust-assessment-tool/) governance through Microsoft Entra preauthentication, and use of the Conditional Access security policy enforcement solution.
     - See, [What is Conditional Access?](../conditional-access/overview)
 - Full SSO between Microsoft Entra ID and BIG-IP published services
 - Identity management and access from a single control plane, the [Microsoft Entra admin center](https://entra.microsoft.com)
@@ -203,11 +203,11 @@ For the following commands, note the context.
 
 If the web\_svc\_account service runs in the context of a user account, use these commands:
 
-`$big-ip= Get-ADComputer -Identity f5-big-ip -server dc.contoso.com``Set-ADUser -Identity web_svc_account -PrincipalsAllowedToDelegateToAccount``$big-ip Get-ADUser web_svc_account -Properties PrincipalsAllowedToDelegateToAccount`
+`$big-ip= Get-ADComputer -Identity f5-big-ip -server dc.contoso.com` `Set-ADUser -Identity web_svc_account -PrincipalsAllowedToDelegateToAccount` `$big-ip Get-ADUser web_svc_account -Properties PrincipalsAllowedToDelegateToAccount`
 
 If the web\_svc\_account service runs in the context of a computer account, use these commands:
 
-`$big-ip= Get-ADComputer -Identity f5-big-ip -server dc.contoso.com``Set-ADComputer -Identity web_svc_account -PrincipalsAllowedToDelegateToAccount``$big-ip Get-ADComputer web_svc_account -Properties PrincipalsAllowedToDelegateToAccount`
+`$big-ip= Get-ADComputer -Identity f5-big-ip -server dc.contoso.com` `Set-ADComputer -Identity web_svc_account -PrincipalsAllowedToDelegateToAccount` `$big-ip Get-ADComputer web_svc_account -Properties PrincipalsAllowedToDelegateToAccount`
 
 For more information, see [Kerberos Constrained Delegation across domains](/en-us/previous-versions/windows/it-pro/windows-server-2012-R2-and-2012/hh831477%28v=ws.11%29).
 

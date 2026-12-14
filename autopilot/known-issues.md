@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/autopilot/known-issues
-read_on: 2026-12-12
-checked_on: 2026-12-12
+read_on: 2026-12-14
+checked_on: 2026-12-14
 etag: "utt96Mv7wsXebbStC4gk0v4ThcQ="
 last_modified: Fri, 04 Dec 2026 07:39:31 GMT
 learn_updated_at: 2026-11-18T23:37:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/autopilot/known-issues
-sha256: d92aa61a52b7a46d29b9d08bcbaf690b4c0e48bb141c2dc11b260549ef5390a3
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: 562cd489bd4e2d316744b295042d09cc6ae31f684bf0e488303b81af1c76718c
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Windows Autopilot known issues
 
@@ -80,7 +80,7 @@ During Microsoft Entra hybrid join Autopilot deployments, devices might experien
 
 ### Local Autopilot Reset can’t be triggered by local administrator when you deny access from network
 
-**Date added:***January 16, 2026*
+**Date added:** *January 16, 2026*
 
 When a device is configured with an Intune policy that sets **Deny access to this computer from the network** for the local account, the local Windows administrator account can't start a local Windows Autopilot Reset.
 
@@ -164,7 +164,7 @@ Date added: *December 4, 2024*
 In Intune's 2411 release, we've updated the backend infrastructure of the Windows Autopilot deployment report for consistency with other Intune reports. With this change, the Windows Autopilot deployment report and the [AutopilotEvents Microsoft Graph API](/en-us/graph/api/resources/intune-troubleshooting-devicemanagementautopilotevent) now return 50 records at a time. To show more than 50 records at a time:
 
 - Use the `skipToken` parameter to get additional pages of data with the Windows AutopilotEvents Graph API.
-- Use the [export API](/en-us/intune/device-management/reports/export-graph-apis) with `reportName`**AutopilotV1DeploymentStatus** to get all records.
+- Use the [export API](/en-us/intune/device-management/reports/export-graph-apis) with `reportName` **AutopilotV1DeploymentStatus** to get all records.
 
 ### DFCI enrollment fails for Professional editions of Windows 11, version 24H2
 

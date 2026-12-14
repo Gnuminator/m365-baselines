@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/entra/identity/hybrid/connect/how-to-connect-install-prerequisites
-read_on: 2026-12-12
-checked_on: 2026-12-12
+read_on: 2026-12-14
+checked_on: 2026-12-14
 etag: "Meygx5iuXDgp6+fgWXjTL+tpK5o="
 last_modified: Sat, 05 Dec 2026 09:54:09 GMT
 learn_updated_at: 2026-09-29T22:40:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/hybrid/connect/how-to-connect-install-prerequisites
-sha256: 1c5bfda0cd49e5f2c716e1d7dfbede9da44f6bd989202021f9d08fb1dd31febd
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: 1a2ad8325b8db062dad0e2a6f9a39aa251cfa3ebef5113b8173402c30e1a5bc8
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Microsoft Entra Connect: Prerequisites and hardware - Microsoft Entra ID
 
@@ -77,7 +77,7 @@ Microsoft Entra Connect must be installed on a domain-joined server. We recommen
 
         For the installation and configuration of Microsoft Entra Connect, the global administrator or hybrid identity administrator role must be assigned directly to the user. These roles can't be granted through group membership
 - It isn't supported to break and analyze traffic between Microsoft Entra Connect and Microsoft Entra ID. Doing so could disrupt the service.
-- If your Hybrid Identity Administrators have MFA enabled, the URL `https://secure.aadcdn.microsoftonline-p.com`*must* be in the trusted sites list. You're prompted to add this site to the trusted sites list when you're prompted for an MFA challenge and it isn't yet added. You can use Internet Explorer to add it to your trusted sites.
+- If your Hybrid Identity Administrators have MFA enabled, the URL `https://secure.aadcdn.microsoftonline-p.com` *must* be in the trusted sites list. You're prompted to add this site to the trusted sites list when you're prompted for an MFA challenge and it isn't yet added. You can use Internet Explorer to add it to your trusted sites.
 - If you plan to use Microsoft Entra Connect Health for syncing, you need to use a Global Administrator account to install Microsoft Entra Connect Sync. If you use a Hybrid Identity Administrator account, the agent is installed but in a disabled state. For more information, see [Microsoft Entra Connect Health agent installation](how-to-connect-health-agent-install).
 
 ### Harden your Microsoft Entra Connect server
@@ -101,7 +101,7 @@ We recommend that you harden your Microsoft Entra Connect server to decrease the
 
 - Microsoft Entra Connect requires a SQL Server database to store identity data. By default, a SQL Server 2019 Express LocalDB (a light version of SQL Server Express) is installed. SQL Server Express has a 10-GB size limit that enables you to manage approximately 100,000 objects. If you need to manage a higher volume of directory objects, point the installation wizard to a different installation of SQL Server. The type of SQL Server installation can impact the [performance of Microsoft Entra Connect](plan-connect-performance-factors#sql-database-factors).
 - If you use a different installation of SQL Server, these requirements apply:
-    - Microsoft Entra Connect supports mainstream supported SQL Server versions running on Windows up to SQL Server 2022. Refer to the [SQL Server lifecycle article](/en-us/lifecycle/products/?products=sql-server) to verify the support status of your SQL Server version. SQL Server 2012 and SQL Server 2016 are no longer supported. Azure SQL Database *isn't supported*as a database. This includes both Azure SQL Database and Azure SQL Managed Instance.
+    - Microsoft Entra Connect supports mainstream supported SQL Server versions running on Windows up to SQL Server 2022. Refer to the [SQL Server lifecycle article](/en-us/lifecycle/products/?products=sql-server) to verify the support status of your SQL Server version. SQL Server 2012 and SQL Server 2016 are no longer supported. Azure SQL Database *isn't supported* as a database. This includes both Azure SQL Database and Azure SQL Managed Instance.
         - You must use a case-insensitive SQL collation. These collations are identified with a \_CI\_ in their name. Using a case-sensitive collation identified by \_CS\_ in their name *isn't supported*.
         - You can have only one sync engine per SQL instance. Sharing a SQL instance with MIM Sync, DirSync, or Azure AD Sync *isn't supported*.
         - Maintain ODBC Driver for SQL Server version 17 and OLE DB Driver for SQL Server version 18 that are bundled with Microsoft Entra Connect. Upgrading ODBC/OLE DB drivers' major or minor versions isn't supported. Microsoft Entra Connect product group team includes new ODBC/OLE DB drivers as these become available and have a requirement to be updated.

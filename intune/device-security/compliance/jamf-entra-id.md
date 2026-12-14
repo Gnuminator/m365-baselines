@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/intune/device-security/compliance/jamf-entra-id
-read_on: 2026-12-12
-checked_on: 2026-12-12
+read_on: 2026-12-14
+checked_on: 2026-12-14
 etag: "397ijdodQW8/AjrhcY6gYUgOmWk="
 last_modified: Wed, 09 Dec 2026 02:50:16 GMT
 learn_updated_at: 2026-12-08T23:35:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/device-security/compliance/jamf-entra-id
-sha256: 77f72b8d505bcfcf4da0c3014d1a141c2fa038304f487a7558ee952e7ec66eef
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: e99134e65b0b47ddc5e75f4aefa0e1554d3b4be96e96e579765bee8a5c2a1849
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Jamf Managed Device Compliance with Microsoft Entra ID - Microsoft Intune
 
@@ -90,12 +90,12 @@ Create two computer smart groups using the following examples:
 - Display Name:
 
     - In this article, the name is **Jamf-Intune Compliance Group**.
-    - *Option to enable***Send email notification on membership change**.
+    - *Option to enable* **Send email notification on membership change**.
 - Criteria:
 
     - Last Inventory Update, Operator = Less than x days ago, Value = 2
     - **and** Criteria: Application Title, Operator = is, Value = CompanyPortal.app
-    - **and***File Vault 2*, Operator = is, Value = All Partitions Encrypted
+    - **and** *File Vault 2*, Operator = is, Value = All Partitions Encrypted
 
 ### Computer policy
 

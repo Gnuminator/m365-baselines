@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/defender-endpoint/cloud-protection-configure
-read_on: 2026-12-12
-checked_on: 2026-12-12
+read_on: 2026-12-14
+checked_on: 2026-12-14
 etag: "v/2qHXSa0d+vv8Q+B6xJP2gGdKI="
 last_modified: Fri, 04 Dec 2026 05:44:19 GMT
 learn_updated_at: 2026-11-17T23:36:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/defender-endpoint/cloud-protection-configure
-sha256: ef40c191895f1311a559993227bde7844deba466d193719fbb7ea8bd7e43468f
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: 76bcf47b526d3d356478d6cf5149c289318837e04b572b66b7ec9a6b88e3b7b1
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Configure cloud protection in Microsoft Defender Antivirus - Microsoft Defender for Endpoint
 
@@ -39,9 +39,9 @@ The following table summarizes the features and capabilities that depend on clou
 | Feature or capability | Subscription requirement |
 | --- | --- |
 | **Checking against metadata in the cloud**. The Microsoft Defender Antivirus cloud service uses machine learning models as an extra layer of defense. These machine learning models include metadata, so when a suspicious or malicious file is detected, its metadata is checked. To learn more, see [Blog: Get to know the advanced technologies at the core of Microsoft Defender for Endpoint next-generation protection](https://www.microsoft.com/security/blog/2019/06/24/inside-out-get-to-know-the-advanced-technologies-at-the-core-of-microsoft-defender-atp-next-generation-protection/) | Microsoft Defender for Endpoint Plan 1 or Plan 2 (Standalone or included in a plan like Microsoft 365 E3 or E5) |
-| **[Cloud protection and sample submission](cloud-protection-microsoft-antivirus-sample-submission)**. Files and executables can be sent to the Microsoft Defender Antivirus cloud service for detonation and analysis. Automatic sample submission relies on cloud protection, although it can also be configured as a standalone setting.To learn more, see [Cloud protection and sample submission in Microsoft Defender Antivirus](cloud-protection-microsoft-antivirus-sample-submission). | Microsoft Defender for Endpoint Plan 1 or Plan 2 (Standalone or included in a plan like Microsoft 365 E3 or E5) |
+| **[Cloud protection and sample submission](cloud-protection-microsoft-antivirus-sample-submission)**. Files and executables can be sent to the Microsoft Defender Antivirus cloud service for detonation and analysis. Automatic sample submission relies on cloud protection, although it can also be configured as a standalone setting. To learn more, see [Cloud protection and sample submission in Microsoft Defender Antivirus](cloud-protection-microsoft-antivirus-sample-submission). | Microsoft Defender for Endpoint Plan 1 or Plan 2 (Standalone or included in a plan like Microsoft 365 E3 or E5) |
 | **[Tamper protection](tamper-protection-overview)**. Tamper protection helps protect against unwanted changes to your organization's security settings. To learn more, see [Tamper protection overview](tamper-protection-overview). | Microsoft Defender for Endpoint Plan 2 (Standalone or included in a plan like Microsoft 365 E5) |
-| **[Block at first sight](configure-block-at-first-sight-microsoft-defender-antivirus)**Block at first sight detects new malware and blocks it within seconds. When a suspicious or malicious file is detected, block at first sight capabilities queries the cloud protection backend and applies heuristics, machine learning, and automated analysis of the file to determine whether it's a threat.To learn more, see [What is "block at first sight"?](configure-block-at-first-sight-microsoft-defender-antivirus) | Microsoft Defender for Endpoint Plan 1 or Plan 2 (Standalone or included in a plan like Microsoft 365 E3 or E5) |
+| **[Block at first sight](configure-block-at-first-sight-microsoft-defender-antivirus)** Block at first sight detects new malware and blocks it within seconds. When a suspicious or malicious file is detected, block at first sight capabilities queries the cloud protection backend and applies heuristics, machine learning, and automated analysis of the file to determine whether it's a threat. To learn more, see [What is "block at first sight"?](configure-block-at-first-sight-microsoft-defender-antivirus) | Microsoft Defender for Endpoint Plan 1 or Plan 2 (Standalone or included in a plan like Microsoft 365 E3 or E5) |
 | **[Emergency signature updates](microsoft-defender-antivirus-updates#security-intelligence-updates)**. When malicious content is detected, emergency signature updates and fixes are deployed. Rather than wait for the next regular update, you can receive these fixes and updates within minutes. To learn more about updates, see [Microsoft Defender Antivirus security intelligence and product updates](microsoft-defender-antivirus-updates). | Microsoft Defender for Endpoint Plan 2 (Standalone or included in a plan like Microsoft 365 E5) |
 | **[Endpoint detection and response (EDR) in block mode](edr-in-block-mode)**. EDR in block mode provides extra protection when Microsoft Defender Antivirus isn't the primary antivirus product on a device. EDR in block mode remediates artifacts found during EDR-generated scans that the non-Microsoft, primary antivirus solution might have missed. When enabled for devices with Microsoft Defender Antivirus as the primary antivirus solution, EDR in block mode provides the added benefit of automatically remediating artifacts identified during EDR-generated scans. To learn more, see [EDR in block mode](edr-in-block-mode). | Microsoft Defender for Endpoint Plan 2 (Standalone or included in a plan like Microsoft 365 E5) |
 | **[Attack surface reduction (ASR) rules](attack-surface-reduction-rules-overview)**. ASR rules block risky behavior from apps. Some ASR rules require cloud protection. For more information, see [Requirements for ASR rules](attack-surface-reduction-rules-overview#requirements-for-asr-rules). | Microsoft Defender for Endpoint Plan 1 or Plan 2 (Standalone or included in a plan like Microsoft 365 E3 or E5) |
@@ -157,7 +157,7 @@ You can also configure Group Policy locally on individual devices by using the L
 2. In the setting window that opens, configure the following options:
 
     1. Select **Enabled**.
-    2. **Join Microsoft MAPS** in the **Options**section: Select one of the following values:
+    2. **Join Microsoft MAPS** in the **Options** section: Select one of the following values:
         - **Basic MAPS**: Basic membership sends basic information to Microsoft about malware and potentially unwanted software that has been detected on your device. Information includes where the software came from (like URLs and partial paths), the actions taken to resolve the threat, and whether the actions were successful.
         - **Advanced MAPS**: In addition to basic information, advanced membership sends detailed information about malware and potentially unwanted software, including the full path to the software, and detailed information about how the software has affected your device.
 
@@ -169,7 +169,7 @@ You can also configure Group Policy locally on individual devices by using the L
 2. In the setting window that opens, configure the following options:
 
     1. Select **Enabled**.
-    2. **Send file samples when further analysis is required** in the **Options**section: Select one of the following values:
+    2. **Send file samples when further analysis is required** in the **Options** section: Select one of the following values:
         - **Send safe samples**: Most samples are sent automatically. Files that are likely to contain personal information prompt the user for more confirmation.
         - **Send all samples**
 

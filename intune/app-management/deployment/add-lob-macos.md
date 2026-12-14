@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/intune/app-management/deployment/add-lob-macos
-read_on: 2026-12-12
-checked_on: 2026-12-12
+read_on: 2026-12-14
+checked_on: 2026-12-14
 etag: "br4F7PYcgree76ld8BEAyzHqXUc="
 last_modified: Fri, 04 Dec 2026 03:08:47 GMT
 learn_updated_at: 2026-11-12T23:35:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/app-management/deployment/add-lob-macos
-sha256: ad311bf46426a1e42bb7931634a754bb002179ad2350f7db32b2753ddc49fa17
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: f54398c59ce3f56446bde422f85698f5da3d7878c29b525ab97f14025ed4ccd0
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # How to Add macOS Line-of-Business Apps to Microsoft Intune - Microsoft Intune
 
@@ -56,14 +56,14 @@ The *.pkg* file must be signed using "Developer ID Installer" certificate, obtai
 
 ### Set app information
 
-1. In the **App information**page, add the details for your app. Depending on the app that you chose, some of the values in this pane might be automatically filled in.
+1. In the **App information** page, add the details for your app. Depending on the app that you chose, some of the values in this pane might be automatically filled in.
     - **Name**: Enter the name of the app as it appears in the company portal. Make sure all app names that you use are unique. If the same app name exists twice, only one of the apps appears in the company portal.
     - **Description**: Enter the description of the app. The description appears in the company portal.
     - **Publisher**: Enter the name of the publisher of the app.
     - **Minimum Operating System**: From the list, choose the minimum operating system version on which the app can be installed. If you assign the app to a device with an earlier operating system, it won't installed.
     - **Ignore app version**: Select **Yes** to install the app if it's not already installed on the device. Select **No** to install the app only when it's not installed or when the version number doesn't match the version already on the device.
     - **Install as managed**: Select **Yes** to install the Mac LOB app as a managed app on supported devices (macOS 11 and higher). A macOS LOB app can only be installed as managed when the app distributable contains a single app without any nested packages and installs to the */Applications* directory. Managed line-of-business apps are able to be removed using the **uninstall** assignment type on supported devices (macOS 11 and higher). In addition, removing the MDM profile removes all managed apps from the device. The default value is **No**.
-    - **Included apps**: Review and edit the apps that are contained in the uploaded file. Included app bundle IDs and build numbers are used for detecting and monitoring app installation status of the uploaded file. The app listed first is used as the primary app in app reporting. Included apps list should only contain the applications installed by the uploaded file in **Applications** folder on Macs. Any other type of file that isn't an application or an application that isn't installed to **Applications** folder should be removed from the **Included apps** list. If **Included apps** list contains files that aren't applications or if all the listed apps aren't installed, app installation status doesn't report success.Mac Terminal can be used to look up and confirm the included app details of an installed app.For example, to look up the bundle ID and build number of a Company Portal, run the following:*defaults read /Applications/Company\ Portal.app/Contents/Info CFBundleIdentifier*Then, run the following:*defaults read /Applications/Company\ Portal.app/Contents/Info CFBundleShortVersionString*
+    - **Included apps**: Review and edit the apps that are contained in the uploaded file. Included app bundle IDs and build numbers are used for detecting and monitoring app installation status of the uploaded file. The app listed first is used as the primary app in app reporting. Included apps list should only contain the applications installed by the uploaded file in **Applications** folder on Macs. Any other type of file that isn't an application or an application that isn't installed to **Applications** folder should be removed from the **Included apps** list. If **Included apps** list contains files that aren't applications or if all the listed apps aren't installed, app installation status doesn't report success. Mac Terminal can be used to look up and confirm the included app details of an installed app. For example, to look up the bundle ID and build number of a Company Portal, run the following: *defaults read /Applications/Company\ Portal.app/Contents/Info CFBundleIdentifier* Then, run the following: *defaults read /Applications/Company\ Portal.app/Contents/Info CFBundleShortVersionString*
     - **Category**: Select one or more of the built-in app categories, or select a category that you created. Categories make it easier for users to find the app when they browse through the company portal.
     - **Show this as a featured app in the Company Portal**: Display the app prominently on the main page of the company portal when users browse for apps.
     - **Information URL**: Optionally, enter the URL of a website that contains information about this app. The URL appears in the company portal.

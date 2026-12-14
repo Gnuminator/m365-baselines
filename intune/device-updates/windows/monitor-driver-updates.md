@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/intune/device-updates/windows/monitor-driver-updates
-read_on: 2026-12-12
-checked_on: 2026-12-12
+read_on: 2026-12-14
+checked_on: 2026-12-14
 etag: "g0qtHL+LgUlVcihAubwEBnusK7A="
 last_modified: Fri, 04 Dec 2026 04:34:32 GMT
 learn_updated_at: 2026-04-29T12:36:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/device-updates/windows/monitor-driver-updates
-sha256: eec927e6267e6a398c6406d7f88bc12fb2c11b95638209e380fabc9bdda8f651
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: fd5ce72adccce263907385baddadd71ca62075ebc4b76a07560196af57346096
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Reports for Windows Driver Update Policies reports - Microsoft Intune
 
@@ -77,7 +77,7 @@ In the following screen capture, only four drivers remain applicable to devices 
 
 While most of the column details should be clear, the following warrant some explanation:
 
-- **Update State**: This column presents the most recent status of the selected driver update, as reported by each device to which it applies. Further details can be found in the *Update Substrate*column.
+- **Update State**: This column presents the most recent status of the selected driver update, as reported by each device to which it applies. Further details can be found in the *Update Substrate* column.
     - **Cancelled**: The update was paused in the policy that applies to this device.
     - **Offering**: The update is approved, but the device hasn't yet installed it.
     - **Installed**: The update installed successfully.

@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/defender-office-365/quarantine-quarantine-notifications
-read_on: 2026-12-12
-checked_on: 2026-12-12
+read_on: 2026-12-14
+checked_on: 2026-12-14
 etag: "J6btkXMXGQB9fXHyNKqhg7yxVQk="
 last_modified: Sat, 05 Dec 2026 09:23:08 GMT
 learn_updated_at: 2026-12-05T08:32:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/defender-office-365/quarantine-quarantine-notifications
-sha256: 8ccbcc1736908e2608d52dec6b7921ba1a816855ecec27ee2f1c715ea65662d4
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: 6c1f92c7e0d83c89d1fa834dc5426edc7da841419d395a83104aff361ddecb2d
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Quarantine notifications in Microsoft 365 - Microsoft Defender for Office 365
 
@@ -27,7 +27,7 @@ For [supported protection features](quarantine-policies#step-2-assign-a-quaranti
 Quarantine notifications aren't turned on in the default quarantine notifications named AdminOnlyAccessPolicy or DefaultFullAccessPolicy. Quarantine notifications are turned on in the following default quarantine policies:
 
 - **DefaultFullAccessWithNotificationPolicy** that's used in [preset security policies](preset-security-policies).
-- **NotificationEnabledPolicy**[if your organization has it](quarantine-policies#full-access-permissions-and-quarantine-notifications).
+- **NotificationEnabledPolicy** [if your organization has it](quarantine-policies#full-access-permissions-and-quarantine-notifications).
 
 Otherwise, to turn on quarantine notifications in quarantine policies, you need to [create and configure a new quarantine policy](quarantine-policies#step-1-create-quarantine-policies-in-the-microsoft-defender-portal).
 

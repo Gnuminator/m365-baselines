@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/entra/identity/hybrid/cloud-sync/how-to-prerequisites
-read_on: 2026-12-12
-checked_on: 2026-12-12
+read_on: 2026-12-14
+checked_on: 2026-12-14
 etag: "TQ2rBLWyxgxVBfBW8YJhZpxh+/8="
 last_modified: Tue, 08 Dec 2026 10:19:00 GMT
 learn_updated_at: 2026-12-08T08:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/hybrid/cloud-sync/how-to-prerequisites
-sha256: 89a594a4a358b326224a7e6aa4da1340ec5141860371b03840612138254024bf
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: 626f77797c4b2129a4309c18a0b257f93d40e8976a24805fab20cacb0bb0d619
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Prerequisites for Microsoft Entra Cloud Sync in Microsoft Entra ID - Microsoft Entra ID
 
@@ -145,8 +145,8 @@ Group Provision to Active Directory feature's performance is impacted by the siz
 
 | Scoping Mode | Number of in-scope groups | Number of membership links (Direct members only) | Notes |
 | --- | --- | --- | --- |
-| "Selected security groups" mode | Up to 10K groups. The CloudSync pane in Microsoft Entra portal only allows selecting up to 999 groups as well as displaying up to 999 groups. If you need to add more than 1000 groups into scope, see: Expanded group selection via API. | Up to 250K total members across all the groups **in scope**. | Use this scoping mode if your tenant exceeds ANY of these limits 1. Tenant has more than 200k users2. Tenant has more than 40K groups 3. Tenant has more than 1M group memberships. |
-| “All Security groups” mode with at least one attribute scoping filter. | Up to 20K groups. | Up to 500K total members across all the groups **in scope**. | Use this scoping mode if your tenant satisfies ALL the below limits:1. Tenant has less than 200k users2. Tenant has less than 40K groups3. Tenant has less than 1M group memberships. |
+| "Selected security groups" mode | Up to 10K groups. The CloudSync pane in Microsoft Entra portal only allows selecting up to 999 groups as well as displaying up to 999 groups. If you need to add more than 1000 groups into scope, see: Expanded group selection via API. | Up to 250K total members across all the groups **in scope**. | Use this scoping mode if your tenant exceeds ANY of these limits 1. Tenant has more than 200k users 2. Tenant has more than 40K groups 3. Tenant has more than 1M group memberships. |
+| “All Security groups” mode with at least one attribute scoping filter. | Up to 20K groups. | Up to 500K total members across all the groups **in scope**. | Use this scoping mode if your tenant satisfies ALL the below limits: 1. Tenant has less than 200k users 2. Tenant has less than 40K groups 3. Tenant has less than 1M group memberships. |
 
 ### What to do if you exceed limits
 
@@ -257,18 +257,18 @@ If there's a firewall between your servers and Microsoft Entra ID, configure the
 # [Public Cloud](#tab/public-cloud)
 | URL | Description |
 | --- | --- |
-| `*.msappproxy.net``*.servicebus.windows.net` | The agent uses these URLs to communicate with the Microsoft Entra cloud service. |
-| `*.microsoftonline.com``*.microsoft.com``*.msappproxy.com``*.windowsazure.com` | The agent uses these URLs to communicate with the Microsoft Entra cloud service. |
-| `mscrl.microsoft.com:80``crl.microsoft.com:80``ocsp.msocsp.com:80``www.microsoft.com:80` | The agent uses these URLs to verify certificates. |
-| `login.windows.net``login.live.com` | The agent uses these URLs during the registration process. |
-| `aadcdn.msauth.net``aadcdn.msftauth.net``www.msftconnecttest.com` | The agent uses these URLs during the registration process. |
+| `*.msappproxy.net` `*.servicebus.windows.net` | The agent uses these URLs to communicate with the Microsoft Entra cloud service. |
+| `*.microsoftonline.com` `*.microsoft.com` `*.msappproxy.com` `*.windowsazure.com` | The agent uses these URLs to communicate with the Microsoft Entra cloud service. |
+| `mscrl.microsoft.com:80` `crl.microsoft.com:80` `ocsp.msocsp.com:80` `www.microsoft.com:80` | The agent uses these URLs to verify certificates. |
+| `login.windows.net` `login.live.com` | The agent uses these URLs during the registration process. |
+| `aadcdn.msauth.net` `aadcdn.msftauth.net` `www.msftconnecttest.com` | The agent uses these URLs during the registration process. |
 
 # [U.S. Government Cloud](#tab/us-government-cloud)
 | URL | Description |
 | --- | --- |
-| `*.msappproxy.us``*.servicebus.usgovcloudapi.net` | The agent uses these URLs to communicate with the Microsoft Entra cloud service. |
-| `mscrl.microsoft.us:80``crl.microsoft.us:80``ocsp.msocsp.us:80``www.microsoft.us:80` | The agent uses these URLs to verify certificates. |
-| `login.windows.us``secure.aadcdn.microsoftonline-p.com``*.microsoftonline.us``*.microsoftonline-p.us``*.msauth.net``*.msauthimages.net``*.msecnd.net``*.msftauth.net``*.msftauthimages.net``*.phonefactor.net``enterpriseregistration.windows.net``management.azure.com``policykeyservice.dc.ad.msft.net``ctldl.windowsupdate.us:80``aadcdn.msftauthimages.us``*.microsoft.us``msauthimages.us``msftauthimages.us` | The agent uses these URLs during the registration process. |
+| `*.msappproxy.us` `*.servicebus.usgovcloudapi.net` | The agent uses these URLs to communicate with the Microsoft Entra cloud service. |
+| `mscrl.microsoft.us:80` `crl.microsoft.us:80` `ocsp.msocsp.us:80` `www.microsoft.us:80` | The agent uses these URLs to verify certificates. |
+| `login.windows.us` `secure.aadcdn.microsoftonline-p.com` `*.microsoftonline.us` `*.microsoftonline-p.us` `*.msauth.net` `*.msauthimages.net` `*.msecnd.net` `*.msftauth.net` `*.msftauthimages.net` `*.phonefactor.net` `enterpriseregistration.windows.net` `management.azure.com` `policykeyservice.dc.ad.msft.net` `ctldl.windowsupdate.us:80` `aadcdn.msftauthimages.us` `*.microsoft.us` `msauthimages.us` `msftauthimages.us` | The agent uses these URLs during the registration process. |
 
 - If you're unable to add connections, allow access to the [Azure datacenter IP ranges](https://www.microsoft.com/download/details.aspx?id=41653), which are updated weekly.
 

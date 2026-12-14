@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/entra/id-governance/create-access-review
-read_on: 2026-12-12
-checked_on: 2026-12-12
+read_on: 2026-12-14
+checked_on: 2026-12-14
 etag: "hsnWf+QxGtz3bUQSn8AV1w+c7j4="
 last_modified: Tue, 08 Dec 2026 09:12:40 GMT
 learn_updated_at: 2026-12-08T08:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/id-governance/create-access-review
-sha256: 66a68eab31e9394f95caa7bda4ca5d65f886d11731f1ca571be46fd45a51ba95
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: 85e42f464294b616f84b0647330f0bf0246dc42bdadbd480c231bfc101339fcf
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Create an access review of groups and applications - Microsoft Entra ID Governance
 
@@ -220,7 +220,7 @@ Use the following instructions to create an access review on a team with shared 
 
     ![Screenshot that shows setting the review scope to for shared channels review.](media/create-access-review/create-shared-channels-review.png)
 
-    - Choose **All users**to include:
+    - Choose **All users** to include:
         - All internal users
         - B2B collaboration users that are members of the Team
         - B2B direct connect users

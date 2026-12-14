@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/intune/app-management/deployment/add-edge-macos
-read_on: 2026-12-12
-checked_on: 2026-12-12
+read_on: 2026-12-14
+checked_on: 2026-12-14
 etag: "JXmSIHYv3F94/j1nmiN2CezY//U="
 last_modified: Fri, 04 Dec 2026 04:50:50 GMT
 learn_updated_at: 2026-11-12T23:35:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/app-management/deployment/add-edge-macos
-sha256: 3bf2cbd7ac0fb67cc75e9eff283e21000390bc3fffbfb100c08524f4639ac27e
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: ff8913b58a2d321750a9c2f57acff79adf5f1823637b7cf9b54343720f9d322b
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Add Microsoft Edge to macOS Devices Using Microsoft Intune - Microsoft Intune
 
@@ -35,7 +35,7 @@ You can add Microsoft Edge version 77 and later to Intune using the following st
 In this step, you provide information about this app deployment. This information helps you identify the app in Intune, and it helps users find the app in the company portal.
 
 1. Click **App information** to display the **App information** pane.
-2. In the **App information**pane, you provide information about this app deployment. This information helps you identify the app in Intune, and it helps users find the app in the company portal.
+2. In the **App information** pane, you provide information about this app deployment. This information helps you identify the app in Intune, and it helps users find the app in the company portal.
     - **Name**: Enter the name of the app as it will be displayed in the company portal. Make sure that all names are unique. If the same app name exists twice, only one of the apps is displayed to users in the company portal.
     - **Description**: Enter a description for the app. For example, you could list the targeted users in the description.
     - **Publisher**: Microsoft appears as the publisher.

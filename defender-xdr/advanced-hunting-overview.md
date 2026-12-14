@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/defender-xdr/advanced-hunting-overview
-read_on: 2026-12-12
-checked_on: 2026-12-12
+read_on: 2026-12-14
+checked_on: 2026-12-14
 etag: "nkeMrDCPN4EYZJmskJQbbf4ODC4="
 last_modified: Sat, 05 Dec 2026 08:37:42 GMT
 learn_updated_at: 2026-12-05T08:32:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/defender-xdr/advanced-hunting-overview
-sha256: 3a811ffc6916b5cc27fbbdf67b9838f2a2ba052f05f2e7a493cbe7542e5ac18d
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: 7ff2b0c90cf392559e7b9df4ba6578e4836c8fb098b45d1247fa89f20344aed3
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Advanced hunting overview in Microsoft Defender - Microsoft Defender XDR
 
@@ -38,7 +38,7 @@ You need to be assigned permissions before you can run advanced hunting queries.
 
 - [Microsoft Defender unified role-based access control (URBAC)](manage-rbac):
 
-    - **Advanced Hunting access (Email & Collaboration tables)**: Membership assigned with the **Security operations** &gt; **Raw data** &gt; **Email & collaboration metadata (read)**URBAC permission. This permission provides access to:
+    - **Advanced Hunting access (Email & Collaboration tables)**: Membership assigned with the **Security operations** &gt; **Raw data** &gt; **Email & collaboration metadata (read)** URBAC permission. This permission provides access to:
         - **EmailEvents**
         - **EmailUrlInfo**
         - **EmailAttachmentInfo**
@@ -97,7 +97,7 @@ The following table describes the available quotas and usage parameters.
 | Result set | 100,000 rows | Every query | Each query can return up to 100,000 records. |
 | Timeout | 10 minutes | Every query | Each query can run for up to 10 minutes. If it doesn't complete within 10 minutes, the service displays an error. |
 | CPU resources | Based on tenant size | Every 15 minutes | The portal displays a warning whenever a query runs and the tenant consumes over 10% of allocated resources. [Queries are blocked](advanced-hunting-errors) if the tenant reaches 100% until after the next 15-minute cycle. |
-| Results size limit | 64 MB | Every query | The limit for overall size of the results data, which doesn't just refer to the number of records. Factors such as the number of columns, data types, and field lengths also contribute to the result size.If the query result exceeds the 64-MB size limit, the portal returns the maximum number of records it can within this limit and displays a message indicating that the displayed results are partial due to size constraints. |
+| Results size limit | 64 MB | Every query | The limit for overall size of the results data, which doesn't just refer to the number of records. Factors such as the number of columns, data types, and field lengths also contribute to the result size. If the query result exceeds the 64-MB size limit, the portal returns the maximum number of records it can within this limit and displays a message indicating that the displayed results are partial due to size constraints. |
 
 In the unified Microsoft Defender portal, you can run queries over Microsoft Sentinel tables by onboarding a workspace. [Log Analytics workspace limits](/en-us/azure/azure-monitor/service-limits#log-analytics-workspaces) and the configured analytics-tier retention therefore also apply. Data stored exclusively in the Microsoft Sentinel data lake isn't available in advanced hunting. Use [data lake exploration](/en-us/azure/sentinel/datalake/sentinel-mcp-data-exploration-tool) to query that data.
 

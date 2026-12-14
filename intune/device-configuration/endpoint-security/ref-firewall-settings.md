@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/intune/device-configuration/endpoint-security/ref-firewall-settings
-read_on: 2026-12-12
-checked_on: 2026-12-12
+read_on: 2026-12-14
+checked_on: 2026-12-14
 etag: "GmhGGDcg6Vkc87AsU8eo8AUqUhs="
 last_modified: Fri, 04 Dec 2026 04:39:06 GMT
 learn_updated_at: 2026-07-01T22:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/device-configuration/endpoint-security/ref-firewall-settings
-sha256: 2e5446678ac94091d8920c5b02265cb672cabd2bfa01a454e293af9cdd0b53cd
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: ec3515c38cd2a258c71fe154e3b41d9c6ee772d63cb26275787061a4190f2785
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Intune endpoint security firewall settings - Microsoft Intune
 
@@ -147,22 +147,22 @@ The following settings are configured as [Endpoint Security policy for Windows F
 
         By default, stealth mode is enabled on devices. It helps prevent malicious users from discovering information about network devices and the services they run. Disabling stealth mode can make devices vulnerable to attack.
 
-        - **Not configured***(default)*
+        - **Not configured** *(default)*
         - **Yes**
         - **No**
     - **Enable shielded mode** CSP: [Shielded](/en-us/windows/client-management/mdm/firewall-csp#shielded)
 
-        - **Not configured***(default)* - Use the client default, which is to disable shielded mode.
+        - **Not configured** *(default)* - Use the client default, which is to disable shielded mode.
         - **Yes** - The machine is put into *shielded mode*, which isolates it from the network. All traffic is blocked.
         - **No**
     - **Block unicast responses to multicast broadcasts** CSP: [DisableUnicastResponsesToMulticastBroadcast](/en-us/windows/client-management/mdm/firewall-csp#disableunicastresponsestomulticastbroadcast)
 
-        - **Not configured***(default)* - The setting returns to the client default, which is to allow unicast responses.
+        - **Not configured** *(default)* - The setting returns to the client default, which is to allow unicast responses.
         - **Yes** - Unicast responses to multicast broadcasts are blocked.
         - **No** - Enforce the client default, which is to allow unicast responses.
     - **Disable inbound notifications** CSP [DisableInboundNotifications](/en-us/windows/client-management/mdm/firewall-csp#disableinboundnotifications)
 
-        - **Not configured***(default)* - The setting returns to the client default, which is to allow the user notification.
+        - **Not configured** *(default)* - The setting returns to the client default, which is to allow the user notification.
         - **Yes** - User notification is suppressed when an application is blocked by an inbound rule.
         - **No** - User notifications are allowed.
     - **Block outbound connections**
@@ -171,34 +171,34 @@ The following settings are configured as [Endpoint Security policy for Windows F
 
         This rule is evaluated at the very end of the rule list.
 
-        - **Not configured***(default)* - The setting returns to the client default, which is to allow connections.
+        - **Not configured** *(default)* - The setting returns to the client default, which is to allow connections.
         - **Yes** - All outbound connections that don't match an outbound rule are blocked.
         - **No** - All connections that don't match an outbound rule are allowed.
     - **Block inbound connections** CSP: [DefaultInboundAction](/en-us/windows/client-management/mdm/firewall-csp#defaultinboundaction)
 
         This rule is evaluated at the very end of the rule list.
 
-        - **Not configured***(default)* - The setting returns to the client default, which is to block connections.
+        - **Not configured** *(default)* - The setting returns to the client default, which is to block connections.
         - **Yes** - All inbound connections that don't match an inbound rule are blocked.
         - **No** - All connections that don't match an inbound rule are allowed.
     - **Ignore authorized application firewall rules** CSP: [AuthAppsAllowUserPrefMerge](/en-us/windows/client-management/mdm/firewall-csp#authappsallowuserprefmerge)
 
-        - **Not configured***(default)* - The setting returns to the client default, which is to honor the local rules.
+        - **Not configured** *(default)* - The setting returns to the client default, which is to honor the local rules.
         - **Yes** - Authorized application firewall rules in the local store are ignored.
         - **No** - Authorized application firewall rules are honored.
     - **Ignore global port firewall rules** CSP: [GlobalPortsAllowUserPrefMerge](/en-us/windows/client-management/mdm/firewall-csp#globalportsallowuserprefmerge)
 
-        - **Not configured***(default)* - The setting returns to the client default, which is to honor the local rules.
+        - **Not configured** *(default)* - The setting returns to the client default, which is to honor the local rules.
         - **Yes** - Global port firewall rules in the local store are ignored.
         - **No** - The global port firewall rules are honored.
     - **Ignore all local firewall rules** CSP: [IPsecExempt](/en-us/windows/client-management/mdm/firewall-csp#allowlocalpolicymerge)
 
-        - **Not configured***(default)* - The setting returns to the client default, which is to honor the local rules.
+        - **Not configured** *(default)* - The setting returns to the client default, which is to honor the local rules.
         - **Yes** - All firewall rules in the local store are ignored.
         - **No** - The firewall rules in the local store are honored.
     - **Ignore connection security rules** CSP: [AllowLocalIpsecPolicyMerge](/en-us/windows/client-management/mdm/firewall-csp#allowlocalipsecpolicymerge)
 
-        - **Not configured***(default)* - The setting returns to the client default, which is to honor the local rules.
+        - **Not configured** *(default)* - The setting returns to the client default, which is to honor the local rules.
         - **Yes** - IPsec firewall rules in the local store are ignored.
         - **No** - IPsec firewall rules in the local store are honored.
 - **Turn on Windows Firewall for private networks** CSP: [EnableFirewall](/en-us/windows/client-management/mdm/firewall-csp#enablefirewall)
@@ -213,22 +213,22 @@ The following settings are configured as [Endpoint Security policy for Windows F
 
         By default, stealth mode is enabled on devices. It helps prevent malicious users from discovering information about network devices and the services they run. Disabling stealth mode can make devices vulnerable to attack.
 
-        - **Not configured***(default)*
+        - **Not configured** *(default)*
         - **Yes**
         - **No**
     - **Enable shielded mode** CSP: [Shielded](/en-us/windows/client-management/mdm/firewall-csp#shielded)
 
-        - **Not configured***(default)* - Use the client default, which is to disable shielded mode.
+        - **Not configured** *(default)* - Use the client default, which is to disable shielded mode.
         - **Yes** - The machine is put into *shielded mode*, which isolates it from the network. All traffic is blocked.
         - **No**
     - **Block unicast responses to multicast broadcasts** CSP: [DisableUnicastResponsesToMulticastBroadcast](/en-us/windows/client-management/mdm/firewall-csp#disableunicastresponsestomulticastbroadcast)
 
-        - **Not configured***(default)* - The setting returns to the client default, which is to allow unicast responses.
+        - **Not configured** *(default)* - The setting returns to the client default, which is to allow unicast responses.
         - **Yes** - Unicast responses to multicast broadcasts are blocked.
         - **No** - Enforce the client default, which is to allow unicast responses.
     - **Disable inbound notifications** CSP [DisableInboundNotifications](/en-us/windows/client-management/mdm/firewall-csp#disableinboundnotifications)
 
-        - **Not configured***(default)* - The setting returns to the client default, which is to allow the user notification.
+        - **Not configured** *(default)* - The setting returns to the client default, which is to allow the user notification.
         - **Yes** - User notification is suppressed when an application is blocked by an inbound rule.
         - **No** - User notifications are allowed.
     - **Block outbound connections**
@@ -237,34 +237,34 @@ The following settings are configured as [Endpoint Security policy for Windows F
 
         This rule is evaluated at the very end of the rule list.
 
-        - **Not configured***(default)* - The setting returns to the client default, which is to allow connections.
+        - **Not configured** *(default)* - The setting returns to the client default, which is to allow connections.
         - **Yes** - All outbound connections that don't match an outbound rule are blocked.
         - **No** - All connections that don't match an outbound rule are allowed.
     - **Block inbound connections** CSP: [DefaultInboundAction](/en-us/windows/client-management/mdm/firewall-csp#defaultinboundaction)
 
         This rule is evaluated at the very end of the rule list.
 
-        - **Not configured***(default)* - The setting returns to the client default, which is to block connections.
+        - **Not configured** *(default)* - The setting returns to the client default, which is to block connections.
         - **Yes** - All inbound connections that don't match an inbound rule are blocked.
         - **No** - All connections that don't match an inbound rule are allowed.
     - **Ignore authorized application firewall rules** CSP: [AuthAppsAllowUserPrefMerge](/en-us/windows/client-management/mdm/firewall-csp#authappsallowuserprefmerge)
 
-        - **Not configured***(default)* - The setting returns to the client default, which is to honor the local rules.
+        - **Not configured** *(default)* - The setting returns to the client default, which is to honor the local rules.
         - **Yes** - Authorized application firewall rules in the local store are ignored.
         - **No** - Authorized application firewall rules are honored.
     - **Ignore global port firewall rules** CSP: [GlobalPortsAllowUserPrefMerge](/en-us/windows/client-management/mdm/firewall-csp#globalportsallowuserprefmerge)
 
-        - **Not configured***(default)* - The setting returns to the client default, which is to honor the local rules.
+        - **Not configured** *(default)* - The setting returns to the client default, which is to honor the local rules.
         - **Yes** - Global port firewall rules in the local store are ignored.
         - **No** - The global port firewall rules are honored.
     - **Ignore all local firewall rules** CSP: [IPsecExempt](/en-us/windows/client-management/mdm/firewall-csp#allowlocalpolicymerge)
 
-        - **Not configured***(default)* - The setting returns to the client default, which is to honor the local rules.
+        - **Not configured** *(default)* - The setting returns to the client default, which is to honor the local rules.
         - **Yes** - All firewall rules in the local store are ignored.
         - **No** - The firewall rules in the local store are honored.
     - **Ignore connection security rules** CSP: [AllowLocalIpsecPolicyMerge](/en-us/windows/client-management/mdm/firewall-csp#allowlocalipsecpolicymerge)
 
-        - **Not configured***(default)* - The setting returns to the client default, which is to honor the local rules.
+        - **Not configured** *(default)* - The setting returns to the client default, which is to honor the local rules.
         - **Yes** - IPsec firewall rules in the local store are ignored.
         - **No** - IPsec firewall rules in the local store are honored.
 - **Turn on Windows Firewall for public networks** CSP: [EnableFirewall](/en-us/windows/client-management/mdm/firewall-csp#enablefirewall)
@@ -279,22 +279,22 @@ The following settings are configured as [Endpoint Security policy for Windows F
 
         By default, stealth mode is enabled on devices. It helps prevent malicious users from discovering information about network devices and the services they run. Disabling stealth mode can make devices vulnerable to attack.
 
-        - **Not configured***(default)*
+        - **Not configured** *(default)*
         - **Yes**
         - **No**
     - **Enable shielded mode** CSP: [Shielded](/en-us/windows/client-management/mdm/firewall-csp#shielded)
 
-        - **Not configured***(default)* - Use the client default, which is to disable shielded mode.
+        - **Not configured** *(default)* - Use the client default, which is to disable shielded mode.
         - **Yes** - The machine is put into *shielded mode*, which isolates it from the network. All traffic is blocked.
         - **No**
     - **Block unicast responses to multicast broadcasts** CSP: [DisableUnicastResponsesToMulticastBroadcast](/en-us/windows/client-management/mdm/firewall-csp#disableunicastresponsestomulticastbroadcast)
 
-        - **Not configured***(default)* - The setting returns to the client default, which is to allow unicast responses.
+        - **Not configured** *(default)* - The setting returns to the client default, which is to allow unicast responses.
         - **Yes** - Unicast responses to multicast broadcasts are blocked.
         - **No** - Enforce the client default, which is to allow unicast responses.
     - **Disable inbound notifications** CSP [DisableInboundNotifications](/en-us/windows/client-management/mdm/firewall-csp#disableinboundnotifications)
 
-        - **Not configured***(default)* - The setting returns to the client default, which is to allow the user notification.
+        - **Not configured** *(default)* - The setting returns to the client default, which is to allow the user notification.
         - **Yes** - User notification is suppressed when an application is blocked by an inbound rule.
         - **No** - User notifications are allowed.
     - **Block outbound connections**
@@ -303,34 +303,34 @@ The following settings are configured as [Endpoint Security policy for Windows F
 
         This rule is evaluated at the very end of the rule list.
 
-        - **Not configured***(default)* - The setting returns to the client default, which is to allow connections.
+        - **Not configured** *(default)* - The setting returns to the client default, which is to allow connections.
         - **Yes** - All outbound connections that don't match an outbound rule are blocked.
         - **No** - All connections that don't match an outbound rule are allowed.
     - **Block inbound connections** CSP: [DefaultInboundAction](/en-us/windows/client-management/mdm/firewall-csp#defaultinboundaction)
 
         This rule is evaluated at the very end of the rule list.
 
-        - **Not configured***(default)* - The setting returns to the client default, which is to block connections.
+        - **Not configured** *(default)* - The setting returns to the client default, which is to block connections.
         - **Yes** - All inbound connections that don't match an inbound rule are blocked.
         - **No** - All connections that don't match an inbound rule are allowed.
     - **Ignore authorized application firewall rules** CSP: [AuthAppsAllowUserPrefMerge](/en-us/windows/client-management/mdm/firewall-csp#authappsallowuserprefmerge)
 
-        - **Not configured***(default)* - The setting returns to the client default, which is to honor the local rules.
+        - **Not configured** *(default)* - The setting returns to the client default, which is to honor the local rules.
         - **Yes** - Authorized application firewall rules in the local store are ignored.
         - **No** - Authorized application firewall rules are honored.
     - **Ignore global port firewall rules** CSP: [GlobalPortsAllowUserPrefMerge](/en-us/windows/client-management/mdm/firewall-csp#globalportsallowuserprefmerge)
 
-        - **Not configured***(default)* - The setting returns to the client default, which is to honor the local rules.
+        - **Not configured** *(default)* - The setting returns to the client default, which is to honor the local rules.
         - **Yes** - Global port firewall rules in the local store are ignored.
         - **No** - The global port firewall rules are honored.
     - **Ignore all local firewall rules** CSP: [IPsecExempt](/en-us/windows/client-management/mdm/firewall-csp#allowlocalpolicymerge)
 
-        - **Not configured***(default)* - The setting returns to the client default, which is to honor the local rules.
+        - **Not configured** *(default)* - The setting returns to the client default, which is to honor the local rules.
         - **Yes** - All firewall rules in the local store are ignored.
         - **No** - The firewall rules in the local store are honored.
     - **Ignore connection security rules** CSP: [AllowLocalIpsecPolicyMerge](/en-us/windows/client-management/mdm/firewall-csp#allowlocalipsecpolicymerge)
 
-        - **Not configured***(default)* - The setting returns to the client default, which is to honor the local rules.
+        - **Not configured** *(default)* - The setting returns to the client default, which is to honor the local rules.
         - **Yes** - IPsec firewall rules in the local store are ignored.
         - **No** - IPsec firewall rules in the local store are honored.
 
@@ -365,13 +365,13 @@ The following settings are configured as [Endpoint Security policy for Windows F
 
 Applications targeted with this rule:
 
-- **Package family name**[Get-AppxPackage](/en-us/previous-versions/hh856044%28v=technet.10%29)
+- **Package family name** [Get-AppxPackage](/en-us/previous-versions/hh856044%28v=technet.10%29)
 
     Package family names can be retrieved by running the Get-AppxPackage command from PowerShell.
 - **File path** CSP: [FirewallRules/FirewallRuleName/App/FilePath](/en-us/windows/client-management/mdm/firewall-csp#filepath)
 
     To specify the file path of an app, enter the apps location on the client device. For example: `C:\Windows\System\Notepad.exe`
-- **Service name**[FirewallRules/FirewallRuleName/App/ServiceName](/en-us/windows/client-management/mdm/firewall-csp#servicename)
+- **Service name** [FirewallRules/FirewallRuleName/App/ServiceName](/en-us/windows/client-management/mdm/firewall-csp#servicename)
 
     Use a Windows service short name when a service, not an application, is sending or receiving traffic. Service short names are retrieved by running the `Get-Service` command from PowerShell.
 
@@ -394,7 +394,7 @@ Specify the local and remote ports to which this rule applies:
     - **Not configured**
     - **Mobile Broadband** - This option replaces use of the previous entry for Mobile Broadband, which is deprecated and no longer supported.
     - **[Not Supported] Mobile Broadband** - Do not use this option, which is the original Mobile Broadband option. This option no longer functions correctly. Replace use of this option with the newer version of *Mobile Broadband*.
-- **Authorized users**[FirewallRules/FirewallRuleName/LocalUserAuthorizationList](/en-us/windows/client-management/mdm/firewall-csp#localuserauthorizedlist)
+- **Authorized users** [FirewallRules/FirewallRuleName/LocalUserAuthorizationList](/en-us/windows/client-management/mdm/firewall-csp#localuserauthorizedlist)
 
     Specify a list of authorized local users for this rule. A list of authorized users can't be specified if *Service name* in this policy is set as a Windows service. If no authorized user is specified, the default is *all users*.
 

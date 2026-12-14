@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/intune/developer/data-warehouse/ref-devices
-read_on: 2026-12-12
-checked_on: 2026-12-12
+read_on: 2026-12-14
+checked_on: 2026-12-14
 etag: "DdwTYYNym4cTfL2ewwsh9geiatY="
 last_modified: Fri, 04 Dec 2026 04:22:16 GMT
 learn_updated_at: 2026-07-01T22:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/developer/data-warehouse/ref-devices
-sha256: 421ec9a6feda0e2ab3041d763dcb46c64188d3310107a147ad0f46d7573dafde
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: e9cc0985d7d3d528dbd449ac326baecdd38dc480125fd48b3d91f3f6adaec0e3
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Devices - Intune Data Warehouse - Microsoft Intune
 
@@ -258,7 +258,7 @@ The **devices** entity lists all enrolled devices under management and their cor
 | windowsOsEdition | Windows Operating System edition. |
 | ethernetMacAddress | The unique network identifier of this device. |
 | model | The device model. |
-| office365Version | The version of Microsoft 365 that is installed on the device. `Office365Version` is only collected when the Intune management extension agent is installed on a Windows machine. The admin must also create and assign a PowerShell or Win32 App for the agent to be installed. For more information, see [Use PowerShell scripts on Windows 10 devices in Intune](../../device-management/tools/run-powershell-scripts-windows) and [Win32 app management in Microsoft Intune](../../app-management/deployment/win32).<br>**NOTE**:There's a known issue with the Intune Data Warehouse **devices** table. The `office365Version` property for the device record may be null. This property is currently under maintenance and may be subject to deprecation. Therefore, you should consider not using this property value for reporting purposes. |
+| office365Version | The version of Microsoft 365 that is installed on the device. `Office365Version` is only collected when the Intune management extension agent is installed on a Windows machine. The admin must also create and assign a PowerShell or Win32 App for the agent to be installed. For more information, see [Use PowerShell scripts on Windows 10 devices in Intune](../../device-management/tools/run-powershell-scripts-windows) and [Win32 app management in Microsoft Intune](../../app-management/deployment/win32).<br>**NOTE**: There's a known issue with the Intune Data Warehouse **devices** table. The `office365Version` property for the device record may be null. This property is currently under maintenance and may be subject to deprecation. Therefore, you should consider not using this property value for reporting purposes. |
 | SubnetAddressV4Wifi | The subnet address for IPV4 Wifi connection. |
 | IpAddressV4Wifi | The IP address for IPV4 Wifi connection. |
 

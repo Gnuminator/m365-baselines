@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/azure/sentinel/top-workbooks
-read_on: 2026-12-12
-checked_on: 2026-12-12
+read_on: 2026-12-14
+checked_on: 2026-12-14
 etag: "cDNG62zDhdmq5V39/hDpRnqnnHU="
 last_modified: Sat, 05 Dec 2026 08:59:06 GMT
 learn_updated_at: 2026-12-05T08:32:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/azure/sentinel/top-workbooks
-sha256: cc08c7d0e7d14490e24cf209cc8755977883bda122189b9dc734ea480bb1650f
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: 57cc66da1f78b9b8666982f8f28427a8d1f393e99e3802e338dfdabe477b16b3
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Commonly used Microsoft Sentinel workbooks
 
@@ -32,7 +32,7 @@ The following table includes workbooks we recommend and the solution or standalo
 | **Incident Overview** | Designed to help with triage and investigation by providing in-depth information about an incident, including general information, entity data, triage time, mitigation time, and comments. For more information, see [The Toolkit for Data-Driven SOCs](https://techcommunity.microsoft.com/t5/azure-sentinel/the-toolkit-for-data-driven-socs/ba-p/2143152). | SOC Handbook |
 | **Investigation Insights** | Provides analysts with insight into incident, bookmark, and entity data. Common queries and detailed visualizations can help analysts investigate suspicious activities. | SOC Handbook |
 | **Microsoft Defender for Cloud Apps - discovery logs** | Provides details about the cloud apps that are used in your organization, and insights from usage trends and drill-down data for specific users and applications. For more information, see [Microsoft Defender for Cloud Apps connector for Microsoft Sentinel](data-connectors-reference#microsoft-defender-for-cloud-apps). | Microsoft Defender for Cloud Apps |
-| **Microsoft Entra Audit Logs** | Uses the audit logs to gather insights around Microsoft Entra ID scenarios. Learn about user operations, including password and group management, device activities, and top active users and apps.For more information, see [Quickstart: Get started with Microsoft Sentinel](get-visibility). | Microsoft Entra ID |
+| **Microsoft Entra Audit Logs** | Uses the audit logs to gather insights around Microsoft Entra ID scenarios. Learn about user operations, including password and group management, device activities, and top active users and apps. For more information, see [Quickstart: Get started with Microsoft Sentinel](get-visibility). | Microsoft Entra ID |
 | **Microsoft Entra Sign-in logs** | Provides insights to sign-in operations, such as user sign-ins and locations, email addresses, and IP addresses of your users, failed activities, and the errors that triggered the failures. | Microsoft Entra ID |
 | **MITRE ATT&CK Workbook** | Provides details about MITRE ATT&CK coverage for Microsoft Sentinel. | SOC Handbook |
 | **Office 365** | Provides insights into Office 365 by tracing and analyzing all operations and activities. Drill down into SharePoint, OneDrive, Teams, and Exchange data. | Microsoft 365 |

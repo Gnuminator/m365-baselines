@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/intune/device-configuration/templates/ref-kiosk-settings-windows
-read_on: 2026-12-12
-checked_on: 2026-12-12
+read_on: 2026-12-14
+checked_on: 2026-12-14
 etag: "es4VsWVkpMBnEZ1fJtrxTfoUUFA="
 last_modified: Fri, 04 Dec 2026 02:40:52 GMT
 learn_updated_at: 2026-07-01T22:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/device-configuration/templates/ref-kiosk-settings-windows
-sha256: 98b345eb8c8db414d6b3dd4e209eeb3f6270eac203e11dbd7ec80aaffc539da1
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: 7425d0ad1962f54693b88d4b8fae811fe5f6b3ccc32dd919edd96688db7b5661
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Kiosk settings for Windows in Microsoft Intune - Microsoft Intune
 
@@ -98,7 +98,7 @@ Runs only one app on the device, such as a web browser or Store app.
 
             Your sample file should look similar to the following list:
 
-            `http://bing.com``https://bing.com``http://contoso.com``https://contoso.com``office.com`
+            `http://bing.com` `https://bing.com` `http://contoso.com` `https://contoso.com` `office.com`
 
         Note
 

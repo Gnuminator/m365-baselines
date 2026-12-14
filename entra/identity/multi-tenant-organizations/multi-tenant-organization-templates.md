@@ -6,9 +6,9 @@ etag: "RNXyntYX38ZJCdjQNhudjzayEVU="
 last_modified: Sat, 05 Dec 2026 09:54:43 GMT
 learn_updated_at: 2026-03-27T17:14:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/multi-tenant-organizations/multi-tenant-organization-templates
-sha256: 3ce467b7cfbabb32edc9723c112edb6e062cf706cd10bfdb7fae87b1611053eb
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: 5e2481f70cb3624c2afaa8171d885ba949396c1a8f78feac5798bc9a20b1e41d
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Multitenant organization optional policy templates - Microsoft Entra ID
 
@@ -67,7 +67,7 @@ In this context, *new* partners refer to tenants for which you haven't yet confi
 
 Finally, in terms of interpretation of template property values, any template property value of `null` has no effect on the corresponding property value in the targeted cross-tenant access settings, while a defined template property value causes the corresponding property value in the targeted cross-tenant access settings to be amended in accordance with the template. The following table illustrates how template property values are being applied to corresponding cross-tenant access setting values.
 
-| Template Value | Initial Partner Settings Value(Before joining multitenant org) | Final Partner Settings Value(After joining multitenant org) |
+| Template Value | Initial Partner Settings Value (Before joining multitenant org) | Final Partner Settings Value (After joining multitenant org) |
 | --- | --- | --- |
 | `null` | &lt;Partner Settings Value&gt; | &lt;Partner Settings Value&gt; |
 | &lt;Template Value&gt; | &lt;any value&gt; | &lt;Template Value&gt; |

@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/entra/identity/authentication/how-to-register-passkey-authenticator
-read_on: 2026-12-12
-checked_on: 2026-12-12
+read_on: 2026-12-14
+checked_on: 2026-12-14
 etag: "b5iAJWXtqk9Nh5dX9YAI2gaD9xg="
 last_modified: Sat, 05 Dec 2026 08:45:07 GMT
 learn_updated_at: 2026-11-17T08:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/authentication/how-to-register-passkey-authenticator
-sha256: 7712629eaf690b7cfc0001f3e29abc5348dcbb3894d86ac360ff910d66e4067e
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: d7e76aa0668a0c9074746e185a957325406682ad70f9e9419b9496781f10cc5c
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Register passkeys in Authenticator on Android and iOS devices - Microsoft Entra ID
 
@@ -130,7 +130,7 @@ Your organization needs to allow connectivity to endpoints in the following tabl
 | Platform | URL |
 | --- | --- |
 | Android | `cable.ua5v.com` |
-| iOS | `cable.auth.com``app-site-association.cdn-apple.com``app-site-association.networking.apple` |
+| iOS | `cable.auth.com` `app-site-association.cdn-apple.com` `app-site-association.networking.apple` |
 
 1. On **Security info**, when you add a passkey in Authenticator, tap **Having trouble**.
 

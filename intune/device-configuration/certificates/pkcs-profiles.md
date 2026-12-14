@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/intune/device-configuration/certificates/pkcs-profiles
-read_on: 2026-12-12
-checked_on: 2026-12-12
+read_on: 2026-12-14
+checked_on: 2026-12-14
 etag: "WtRpGqAG3VPtTfDlXSVANgePw2w="
 last_modified: Fri, 04 Dec 2026 06:58:55 GMT
 learn_updated_at: 2026-08-07T07:33:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/device-configuration/certificates/pkcs-profiles
-sha256: d35f53309ca30bc86fc0a884d315ea1d5e2f538d03022e891be11954a9933ae1
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: b15b83ba332604424d0bbfabf5994bec3a926d19426dee6bd27afaf9d5070215
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Use a PKCS certificate profile to provision devices with certificates in Microsoft Intune - Microsoft Intune
 
@@ -57,7 +57,7 @@ To use PKCS certificates with Intune, you need the following infrastructure:
 
 ## Update certificate connector: Strong mapping requirements for KB5014754
 
-The Key Distribution Center (KDC) requires a strong mapping format in PKCS certificates deployed by Microsoft Intune and used for certificate-based authentication. The mapping must have a security identifier (SID) extension that maps to the user or device SID. If a certificate doesn't meet the new strong mapping criteria set by the full enforcement mode date, authentication will be denied. For more information about the requirements, see [KB5014754: Certificate-based authentication changes on Windows domain controllers](https://support.microsoft.com/topic/kb5014754-certificate-based-authentication-changes-on-windows-domain-controllers-ad2c23b0-15d8-4340-a468-4d4f3b188f16).
+The Key Distribution Center (KDC) requires a strong mapping format in PKCS certificates deployed by Microsoft Intune and used for certificate-based authentication. The mapping must have a security identifier (SID) extension that maps to the user or device SID. If a certificate doesn't meet the new strong mapping criteria set by the full enforcement mode date, authentication will be denied. For more information about the requirements, see [KB5014754: Certificate-based authentication changes on Windows domain controllers](https://support.microsoft.com/topic/kb5014754-certificate-based-authentication-changes-on-windows-domain-controllers-ad2c23b0-15d8-4340-a468-4d4f3b188f16) .
 
 In the Microsoft Intune Certificate Connector, version 6.2406.0.1001, we released an update that adds the object identifier attribute containing the user or device SID to the certificate, effectively satisfying the strong mapping requirements. This update applies to users and devices synced from an on-premises Active Directory to Microsoft Entra ID, and is available across all platforms, with some differences:
 
@@ -279,7 +279,7 @@ Support and help documentation remain available for some Android 15 and earlier 
     | **Certificate template name** | All | Lists the name of your certificate template. |
     | **Certificate type** | - Android Enterprise (*Corporate-Owned and Personally-Owned Work Profile*)<br>    - iOS<br>    - macOS<br>    - Windows | Select a type:<br>    - **User** certificates can contain both user and device attributes in the subject and subject alternative name (SAN) of the certificate.<br>    - **Device** certificates can only contain device attributes in the subject and SAN of the certificate. Use Device for scenarios such as user-less devices, like kiosks or other shared devices.  This selection affects the Subject name format. For macOS, if this profile is configured to use the device deployment channel, you can select **User** or **Device**. If the profile is configured to use the user deployment channel, you can select only **User**. |
     | **Subject name format** | All | For details on how to configure the subject name format, see Subject name format later in this article. For the following platforms, the Subject name format is determined by the certificate type:<br>    - Android Enterprise (*Work Profile*)<br>    - iOS<br>    - macOS<br>    - Windows |
-    | **Subject alternative name** | All | For *Attribute*, select **User principal name (UPN)** unless otherwise required, configure a corresponding *Value*, and then select **Add**.  You can use variables or static text for the SAN of both certificate types. Use of a variable isn't required.For more information, see Subject name format later in this article. |
+    | **Subject alternative name** | All | For *Attribute*, select **User principal name (UPN)** unless otherwise required, configure a corresponding *Value*, and then select **Add**.  You can use variables or static text for the SAN of both certificate types. Use of a variable isn't required. For more information, see Subject name format later in this article. |
     | **Extended key usage** | - Android device administrator<br>    - Android Enterprise (*Device Owner*, *Corporate-Owned and Personally-Owned Work Profile*)<br>    - Windows | Certificates usually require *Client Authentication* so that the user or device can authenticate to a server. |
     | **Allow all apps access to private key** | macOS | Set to **Enable** to give apps that are configured for the associated mac device access to the PKCS certificate's private key.  For more information on this setting, see *AllowAllAppsAccess* the Certificate Payload section of [Configuration Profile Reference](https://developer.apple.com/business/documentation/Configuration-Profile-Reference.pdf) in the Apple developer documentation. |
     | **Root Certificate** | - Android device administrator<br>    - Android Enterprise (*Device Owner*, *Corporate-Owned and Personally-Owned Work Profile*) | Select a root CA certificate profile that was previously assigned. |
@@ -287,7 +287,7 @@ Support and help documentation remain available for some Android 15 and earlier 
 
     In **Apps**, configure **Certificate access** to manage how certificate access is granted to applications. Choose from:
 
-    - **Require user approval for apps***(default)* – Users must approve use of a certificate by all applications.
+    - **Require user approval for apps** *(default)* – Users must approve use of a certificate by all applications.
     - **Grant silently for specific apps (require user approval for other apps)** – With this option, select **Add apps**. Then select all apps that should silently use the certificate without user interaction.
 9. Select **Next**.
 10. In **Assignments**, select the users and groups you want to include in the assignment. Users and groups receive the profile after you deploy it. Plan to deploy this certificate profile to the same groups that receive:
@@ -368,7 +368,7 @@ For more information about this and other changes introduced with Android 12, se
     - **{{WiFiMacAddress}}**
     - **{{IMEI}}**
     - **{{DeviceName}}**
-    - **{{FullyQualifiedDomainName}}***(Only applicable for Windows and domain-joined devices)*
+    - **{{FullyQualifiedDomainName}}** *(Only applicable for Windows and domain-joined devices)*
     - **{{MEID}}**
 
     You can specify these variables, followed by the text for the variable, in the textbox. For example, the common name for a device named *Device1* can be added as **CN={{DeviceName}}Device1**.

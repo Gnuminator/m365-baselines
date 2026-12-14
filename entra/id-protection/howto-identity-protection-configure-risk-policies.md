@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/entra/id-protection/howto-identity-protection-configure-risk-policies
-read_on: 2026-12-12
-checked_on: 2026-12-12
+read_on: 2026-12-14
+checked_on: 2026-12-14
 etag: "7hUP4lbUMFciO+5BkWmP2Yff2zE="
 last_modified: Tue, 08 Dec 2026 09:00:57 GMT
 learn_updated_at: 2026-12-08T08:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/id-protection/howto-identity-protection-configure-risk-policies
-sha256: c16241dcc80080751cd5e90340d832bb5e7d78fc008753a3859fb273896d9cc9
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: bb72bff7bc5a3affc3a17b20a266a9d6568c12814037be8b2e7f6cffaf7e798e
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Risk policies - Microsoft Entra ID Protection
 
@@ -86,7 +86,7 @@ Before organizations enable these policies, they should take action to [investig
 
 Conditional Access policies are powerful tools. We recommend excluding the following accounts from your policies:
 
-- **Emergency access** or **break-glass**accounts to prevent lockout due to policy misconfiguration. In the unlikely scenario where all administrators are locked out, your emergency access administrative account can be used to sign in and recover access.
+- **Emergency access** or **break-glass** accounts to prevent lockout due to policy misconfiguration. In the unlikely scenario where all administrators are locked out, your emergency access administrative account can be used to sign in and recover access.
     - More information can be found in the article, [Manage emergency access accounts in Microsoft Entra ID](../identity/role-based-access-control/security-emergency-access).
 - **Service accounts** and **Service principals**, such as the Microsoft Entra Connect Sync Account. Service accounts are noninteractive accounts that aren't tied to any specific user. They're typically used by backend services to allow programmatic access to applications, but they're also used to sign in to systems for administrative purposes. Calls made by service principals aren't blocked by Conditional Access policies scoped to users. Use Conditional Access for workload identities to define policies that target service principals.
     - If your organization uses these accounts in scripts or code, replace them with [managed identities](../identity/managed-identities-azure-resources/overview).
@@ -200,9 +200,9 @@ The legacy risk policies configured in Microsoft Entra ID Protection will be ret
 
 ### Migrate to Conditional Access
 
-1. **Create equivalent**user risk-based and sign-in risk-based policies in Conditional Access in report-only mode. You can create a policy with the previous steps or using [Conditional Access templates](../identity/conditional-access/concept-conditional-access-policy-common)based on Microsoft's recommendations and your organizational requirements.
+1. **Create equivalent**user risk-based and sign-in risk-based policies in Conditional Access in report-only mode. You can create a policy with the previous steps or using [Conditional Access templates](../identity/conditional-access/concept-conditional-access-policy-common) based on Microsoft's recommendations and your organizational requirements.
     1. After administrators confirm the settings using [report-only mode](../identity/conditional-access/howto-conditional-access-insights-reporting), they can move the **Enable policy** toggle from **Report-only** to **On**.
-2. **Disable**the old risk policies in ID Protection.
+2. **Disable** the old risk policies in ID Protection.
     1. Browse to **ID Protection** &gt; **Dashboard** &gt; Select the **User risk** or **Sign-in risk** policy.
     2. Set **Enforce policy** to **Disabled**.
 3. Create other risk policies if needed in [Conditional Access](../identity/conditional-access/concept-conditional-access-policy-common).

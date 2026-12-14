@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/entra/identity/monitoring-health/workbook-sensitive-operations-report
-read_on: 2026-12-12
-checked_on: 2026-12-12
+read_on: 2026-12-14
+checked_on: 2026-12-14
 etag: "XM1cmyRP6Nw5TjrBZSpEu8VlXJs="
 last_modified: Mon, 07 Dec 2026 09:56:23 GMT
 learn_updated_at: 2026-12-07T08:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/monitoring-health/workbook-sensitive-operations-report
-sha256: 1591641faeccdd19ae27d0103551f752a1955a9daeb3c90c723ec09554118e3f
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: 6592730db8f6de4d1d5cf4d6fec0e4b710994d06d6e7f02affbcfd600192a6b2
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Sensitive operations report workbook - Microsoft Entra ID
 
@@ -26,7 +26,7 @@ To use Azure Workbooks for Microsoft Entra ID, you need:
 
 ### Log Analytics workspace
 
-You must create a [Log Analytics workspace](/en-us/azure/azure-monitor/logs/quick-create-workspace)*before* you can use Microsoft Entra Workbooks. several factors determine access to Log Analytics workspaces. You need the right roles for the workspace *and* the resources sending the data.
+You must create a [Log Analytics workspace](/en-us/azure/azure-monitor/logs/quick-create-workspace) *before* you can use Microsoft Entra Workbooks. several factors determine access to Log Analytics workspaces. You need the right roles for the workspace *and* the resources sending the data.
 
 For more information, see [Manage access to Log Analytics workspaces](/en-us/azure/azure-monitor/logs/manage-access).
 

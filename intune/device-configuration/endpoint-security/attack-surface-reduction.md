@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/intune/device-configuration/endpoint-security/attack-surface-reduction
-read_on: 2026-12-12
-checked_on: 2026-12-12
+read_on: 2026-12-14
+checked_on: 2026-12-14
 etag: "qrW6nR9Glmm1h/80CE8iZ7hAr/g="
 last_modified: Fri, 04 Dec 2026 07:39:36 GMT
 learn_updated_at: 2026-07-01T22:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/device-configuration/endpoint-security/attack-surface-reduction
-sha256: a5ef19583e4ab52771d933c085a7729836f85e7185ef6413733dbc49a49f77be
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: c58b3155b1442a75879a166056cd5ec42c1f8c6abbbbbef08f198feb49da3d3f
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Manage attack surface reduction settings with Microsoft Intune - Microsoft Intune
 
@@ -129,7 +129,7 @@ When you use the [Security Management for Microsoft Defender for Endpoint](../..
 
 Profiles supported for this scenario include:
 
-- **Attack Surface Reduction Rules**- Configure settings for attack surface reduction rules that target behaviors that malware and malicious apps typically use to infect computers, including:
+- **Attack Surface Reduction Rules** - Configure settings for attack surface reduction rules that target behaviors that malware and malicious apps typically use to infect computers, including:
     - Executable files and scripts used in Office apps or web mail that attempt to download or run files.
     - Obfuscated or otherwise suspicious scripts.
     - Behaviors that apps don't usually start during normal day-to-day work Reducing your attack surface means offering attackers fewer ways to perform attacks.

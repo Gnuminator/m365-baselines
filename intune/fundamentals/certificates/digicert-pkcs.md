@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/intune/fundamentals/certificates/digicert-pkcs
-read_on: 2026-12-12
-checked_on: 2026-12-12
+read_on: 2026-12-14
+checked_on: 2026-12-14
 etag: "Hrm8/flF/D7m9kRxkP2/Nzru9Hw="
 last_modified: Fri, 04 Dec 2026 21:45:50 GMT
 learn_updated_at: 2026-11-12T23:35:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/fundamentals/certificates/digicert-pkcs
-sha256: 362b33666c7ec261cdcbf0a9664375a5d47cf526f0994808c975da8c0a414c45
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: c6daf2e15c9e8606a7ca7aaf5deed3a754b5e6d41df939608e5425302a78799e
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Issue DigiCert PKCS certificates with Microsoft Intune - Microsoft Intune
 
@@ -225,7 +225,7 @@ After you complete the previous steps, Certificate Connector for Microsoft Intun
 | Attribute | Intune supported formats | DigiCert Cloud CA supported formats | result |
 | --- | --- | --- | --- |
 | Subject name | Intune supports the subject name in following three formats only:  1. Common name  2. Common name that includes email  3. Common name as email  For example: `CN = IWUser0 <br><br> E = IWUser0@samplendes.onmicrosoft.com` | The DigiCert CA supports more attributes. If you want to select more attributes, they must be defined with fixed values in the DigiCert certificate profile template. | We use common name or email from the PKCS certificate request.  Any mismatch in attribute selection between the Intune certificate profile and the DigiCert certificate profile template results in no certificates issued from the DigiCert CA. |
-| SAN | Intune supports only the following SAN field values: **AltNameTypeEmail** **AltNameTypeUpn** **AltNameTypeOtherName** (encoded value) | The DigiCert Cloud CA also supports these parameters. If you want to select more attributes, they must be defined with fixed values in the DigiCert certificate profile template. **AltNameTypeEmail**: If this type isn't found in the SAN, the certificate connector uses the value from **AltNameTypeUpn**. If **AltNameTypeUpn** is also not found in the SAN, then the certificate connector uses the value from the subject name if it's in email format. If the type is still not found, the certificate connector fails to issue the certificates.  Example: `RFC822 Name=IWUser0@ndesvenkatb.onmicrosoft.com`**AltNameTypeUpn**: If this type isn't found in the SAN, the certificate connector uses the value from **AltNameTypeEmail**. If **AltNameTypeEmail** is also not found in the SAN, then the certificate connector uses the value from subject name if it's in email format. If the type is still not found, the certificate connector fails to issue the certificates.  Example: `Other Name: Principal Name=IWUser0@ndesvenkatb.onmicrosoft.com`**AltNameTypeOtherName**: If this type isn't found in the SAN, the certificate connector fails to issue the certificates.  Example: `Other Name: DS Object Guid=04 12 b8 ba 65 41 f2 d4 07 41 a9 f7 47 08 f3 e4 28 5c ef 2c` The value of this field is supported only in encoded format (hexadecimal value) by the DigiCert CA. For any value in this field, the certificate connector converts it to base64 encoding before it submits the certificate request. *Certificate Connector for Microsoft Intune doesn't validate whether this value is already encoded or not.* | None |
+| SAN | Intune supports only the following SAN field values: **AltNameTypeEmail** **AltNameTypeUpn** **AltNameTypeOtherName** (encoded value) | The DigiCert Cloud CA also supports these parameters. If you want to select more attributes, they must be defined with fixed values in the DigiCert certificate profile template. **AltNameTypeEmail**: If this type isn't found in the SAN, the certificate connector uses the value from **AltNameTypeUpn**. If **AltNameTypeUpn** is also not found in the SAN, then the certificate connector uses the value from the subject name if it's in email format. If the type is still not found, the certificate connector fails to issue the certificates.  Example: `RFC822 Name=IWUser0@ndesvenkatb.onmicrosoft.com` **AltNameTypeUpn**: If this type isn't found in the SAN, the certificate connector uses the value from **AltNameTypeEmail**. If **AltNameTypeEmail** is also not found in the SAN, then the certificate connector uses the value from subject name if it's in email format. If the type is still not found, the certificate connector fails to issue the certificates.  Example: `Other Name: Principal Name=IWUser0@ndesvenkatb.onmicrosoft.com` **AltNameTypeOtherName**: If this type isn't found in the SAN, the certificate connector fails to issue the certificates.  Example: `Other Name: DS Object Guid=04 12 b8 ba 65 41 f2 d4 07 41 a9 f7 47 08 f3 e4 28 5c ef 2c` The value of this field is supported only in encoded format (hexadecimal value) by the DigiCert CA. For any value in this field, the certificate connector converts it to base64 encoding before it submits the certificate request. *Certificate Connector for Microsoft Intune doesn't validate whether this value is already encoded or not.* | None |
 
 ## Troubleshooting
 

@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/defender-endpoint/microsoft-defender-antivirus-exclusions-overview
-read_on: 2026-12-12
-checked_on: 2026-12-12
+read_on: 2026-12-14
+checked_on: 2026-12-14
 etag: "AlxzjjgvDezPJ5hHRxza1mkXSsE="
 last_modified: Sat, 05 Dec 2026 09:21:43 GMT
 learn_updated_at: 2026-12-05T08:32:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/defender-endpoint/microsoft-defender-antivirus-exclusions-overview
-sha256: 8b1ad120b44c2264529809dcd8ddec94380424010848e355bdcd9a5f3b780d14
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: 95fdb8b48a9615879533e574d0955a2097998c0eca1b7027995948bca12957ea
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Exclusions in Microsoft Defender Antivirus - Microsoft Defender for Endpoint
 
@@ -111,11 +111,11 @@ Use the following methods to exclude a process:
 
 Here are some process exclusion examples:
 
-- `test.exe`excludes any file opened by any process with that name, which includes files opened by the following processes:
+- `test.exe` excludes any file opened by any process with that name, which includes files opened by the following processes:
     - `c:\sample\test.exe`
     - `d:\internal\files\test.exe`
 - `c:\test\test.exe` excludes any files opened by that process only.
-- `c:\test\sample\*`excludes any file opened by any process under that specific folder path. For example:
+- `c:\test\sample\*` excludes any file opened by any process under that specific folder path. For example:
     - `c:\test\sample\test.exe`
     - `c:\test\sample\test2.exe`
     - `c:\test\sample\utility.exe`
@@ -147,9 +147,9 @@ You add the contextual restrictions in the `{}` portion. Each contextual restric
 
 | Contextual restriction type | Keyword | Value |
 | --- | --- | --- |
-| File and folder restriction | `PathType` | `file``folder` |
-| Scan type restriction | `ScanType` | `quick``full` |
-| Scan trigger restriction | `ScanTrigger` | `OnDemand``OnAccess``BM` (Behavior monitoring) |
+| File and folder restriction | `PathType` | `file` `folder` |
+| Scan type restriction | `ScanType` | `quick` `full` |
+| Scan trigger restriction | `ScanTrigger` | `OnDemand` `OnAccess` `BM` (Behavior monitoring) |
 | Process restriction | `Process` | `<path>` |
 
 Important
@@ -251,7 +251,7 @@ You can use the asterisk `*`, question mark `?`, or environment variables as wil
 
 How Microsoft Defender Antivirus interprets wildcards differs from their usual use in other apps and languages:
 
-- The Microsoft Defender Antivirus service runs in the system context using the LocalSystem account. The service gets information from **system** environment variables, not **user**environment variables. Use only the following types of environment variables as wildcards:
+- The Microsoft Defender Antivirus service runs in the system context using the LocalSystem account. The service gets information from **system** environment variables, not **user** environment variables. Use only the following types of environment variables as wildcards:
     - System environment variables.
     - Environment variables that apply to processes running as the NT AUTHORITY\SYSTEM account.
 - You can use a maximum of six wildcards per entry.
@@ -263,7 +263,7 @@ Wildcard behavior for file and folder exclusions is described in the following l
 
 - **`*` (asterisk)**:
     - **In a file name or extension**: Matches any number of characters, but applies only to files in the last folder named in the entry (not subfolders). For example, `C:\MyData\*.txt` excludes `C:\MyData\notes.txt`.
-    - **In a folder path**: Matches a single folder. Use multiple `\*\`instances for nested, unnamed folders. After the named and wildcard folders match, all subfolders are also covered. For example:
+    - **In a folder path**: Matches a single folder. Use multiple `\*\` instances for nested, unnamed folders. After the named and wildcard folders match, all subfolders are also covered. For example:
         - `C:\somepath\*\Data` excludes any file in `C:\somepath\Archives\Data` and its subfolders, and in `C:\somepath\Authorized\Data` and its subfolders.
         - `C:\Serv\*\*\Backup` excludes any file in `C:\Serv\Primary\Denied\Backup` and its subfolders, and in `C:\Serv\Secondary\Allowed\Backup` and its subfolders.
 - **`?` (question mark)**:
@@ -298,20 +298,20 @@ Wildcard behavior for full path process exclusions is described in the following
 
 Because the Microsoft Defender Antivirus service runs as the LocalSystem account, an environment variable in an exclusion resolves to its **system** account location, which is often different from the **user** account location you might expect. The following table lists the most commonly used system environment variables and the default locations they resolve to. The **Same as user location?** column indicates whether the variable points to the same path in a normal user context (**No** means it resolves somewhere different under LocalSystem). For general information about Windows environment variables, see [Recognized environment variables](/en-us/windows/deployment/usmt/usmt-recognized-environment-variables).
 
-| System variable | Resolves to | Same asuser location? | Examples |
+| System variable | Resolves to | Same as user location? | Examples |
 | --- | --- | --- | --- |
-| `%ALLUSERSPROFILE%` | `C:\ProgramData` | Yes | `%ALLUSERSPROFILE%\Microsoft\Windows\Start Menu\Programs``%ALLUSERSPROFILE%\Microsoft\Windows\DeviceMetadataStore``%ALLUSERSPROFILE%\Microsoft\Windows\Templates` |
-| `%APPDATA%` | `C:\Windows\System32\config\systemprofile\AppData\Roaming` | No | `%APPDATA%\Microsoft\Windows\Start Menu``%APPDATA%\Microsoft\Windows\Start Menu\Programs` |
+| `%ALLUSERSPROFILE%` | `C:\ProgramData` | Yes | `%ALLUSERSPROFILE%\Microsoft\Windows\Start Menu\Programs` `%ALLUSERSPROFILE%\Microsoft\Windows\DeviceMetadataStore` `%ALLUSERSPROFILE%\Microsoft\Windows\Templates` |
+| `%APPDATA%` | `C:\Windows\System32\config\systemprofile\AppData\Roaming` | No | `%APPDATA%\Microsoft\Windows\Start Menu` `%APPDATA%\Microsoft\Windows\Start Menu\Programs` |
 | `%CommonProgramFiles%` | `C:\Program Files\Common Files` | Yes |  |
 | `%CommonProgramFiles(x86)%` | `C:\Program Files (x86)\Common Files` | Yes |  |
 | `%LOCALAPPDATA%` | `C:\Windows\System32\config\systemprofile\AppData\Local` | No | `%LOCALAPPDATA%\Microsoft\Windows\History` |
 | `%ProgramData%` | `C:\ProgramData` | Yes |  |
 | `%ProgramFiles%` | `C:\Program Files` | Yes | `%ProgramFiles%\Common Files` |
 | `%ProgramFiles(x86)%` | `C:\Program Files (x86)` | Yes | `%ProgramFiles(x86)%\Common Files` |
-| `%PUBLIC%` | `C:\Users\Public` | Yes | `%PUBLIC%\Desktop``%PUBLIC%\Documents``%PUBLIC%\Pictures` |
-| `%SystemDrive%` | `C:` | Yes | `%SystemDrive%\Program Files``%SystemDrive%\Program Files (x86)``%SystemDrive%\Users` |
+| `%PUBLIC%` | `C:\Users\Public` | Yes | `%PUBLIC%\Desktop` `%PUBLIC%\Documents` `%PUBLIC%\Pictures` |
+| `%SystemDrive%` | `C:` | Yes | `%SystemDrive%\Program Files` `%SystemDrive%\Program Files (x86)` `%SystemDrive%\Users` |
 | `%SystemRoot%` | `C:\Windows` | Yes |  |
 | `%TEMP%` | `C:\Windows\TEMP` | No |  |
 | `%TMP%` | `C:\Windows\TEMP` | No |  |
-| `%USERPROFILE%` | `C:\Windows\System32\config\systemprofile` | No | `%USERPROFILE%\AppData\Local``%USERPROFILE%\AppData\LocalLow``%USERPROFILE%\AppData\Roaming` |
-| `%windir%` | `C:\Windows` | Yes | `%windir%\Fonts``%windir%\System32``%windir%\Resources` |
+| `%USERPROFILE%` | `C:\Windows\System32\config\systemprofile` | No | `%USERPROFILE%\AppData\Local` `%USERPROFILE%\AppData\LocalLow` `%USERPROFILE%\AppData\Roaming` |
+| `%windir%` | `C:\Windows` | Yes | `%windir%\Fonts` `%windir%\System32` `%windir%\Resources` |

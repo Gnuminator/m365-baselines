@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/entra/global-secure-access/how-to-install-windows-client
-read_on: 2026-12-12
-checked_on: 2026-12-12
+read_on: 2026-12-14
+checked_on: 2026-12-14
 etag: "bdnUCAa/Ku7uQE3tnC6paRR1boo="
 last_modified: Sat, 05 Dec 2026 08:50:00 GMT
 learn_updated_at: 2026-12-05T08:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/global-secure-access/how-to-install-windows-client
-sha256: e3831f0966e2cc389b85915062f1dc017f95eb57459191ae0d158280abba853b
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: 8832946adae1d0d6d94fcaea9a2f2cfa7c741de431f271bbeb9fdf8b05fef343
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Install the Global Secure Access Client for Windows - Global Secure Access
 
@@ -197,7 +197,7 @@ For detailed guidance, see [Add a Win32 app to Intune](/en-us/mem/intune/apps/ap
     - **Name**: Enter a name for the client app.
     - **Description**: Enter a description.
     - **Publisher**: Enter **Microsoft**.
-    - **App Version***(optional)*: Enter the client version.
+    - **App Version** *(optional)*: Enter the client version.
 9. Use the default values for the remaining settings.
 
     [![Screenshot of adding app information to install a client.](media/how-to-install-windows-client/add-app.png)](media/how-to-install-windows-client/add-app.png#lightbox)

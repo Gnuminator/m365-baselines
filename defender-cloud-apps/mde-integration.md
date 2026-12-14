@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/defender-cloud-apps/mde-integration
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "ItV3xuHuQEEH8VJdMGgpOwasaiI="
-last_modified: Fri, 04 Dec 2026 03:49:55 GMT
-learn_updated_at: 2026-09-11T07:34:00.0000000Z
+etag: "d3aNOoxBGgQZlJdIlyKOBmzloaE="
+last_modified: Mon, 14 Dec 2026 09:02:11 GMT
+learn_updated_at: 2026-12-14T08:35:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/defender-cloud-apps/mde-integration
 sha256: 6547e5748c2cc2a38a2d2f297662be7af33fbfe253e308d43b5c9dafdec8d56d
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Integrate Microsoft Defender for Endpoint - Microsoft Defender for Cloud Apps
 

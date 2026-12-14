@@ -6,9 +6,9 @@ etag: "fjhZdyP+2lBkkca8rMkHDDZbWI0="
 last_modified: Fri, 04 Dec 2026 04:34:54 GMT
 learn_updated_at: 2026-07-07T17:36:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/azure/defender-for-cloud/secure-score-security-controls
-sha256: 531f48078f440910422c8fc738b3eb31d7e78ca949b73bc57be3129e7c0cf400
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: 3d088b4a506ef651fbcda38c5011c26126b0fe881c872828b8066bf3423e1261
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Cloud Secure Score in Microsoft Defender for Cloud - Microsoft Defender for Cloud
 
@@ -80,8 +80,8 @@ This example illustrates the following fields in the recommendations.
 | **Field** | **Details** |
 | --- | --- |
 | **Remediate vulnerabilities** | A grouping of recommendations for discovering and resolving known vulnerabilities. |
-| **Max score** | The maximum number of points that you can gain by completing all recommendations within a control. The maximum score for a control indicates the relative significance of that control and is fixed for every environment.Use the values in this column to determine which issues to work on first. |
-| **Current score** | The current score for this control. Current score = [Score per resource] \* [Number of healthy resources]Each control contributes to the total score. In this example, the control is contributing 3.33 points to current total score. |
+| **Max score** | The maximum number of points that you can gain by completing all recommendations within a control. The maximum score for a control indicates the relative significance of that control and is fixed for every environment. Use the values in this column to determine which issues to work on first. |
+| **Current score** | The current score for this control. Current score = [Score per resource] \* [Number of healthy resources] Each control contributes to the total score. In this example, the control is contributing 3.33 points to current total score. |
 | **Potential score increase** | The remaining points available to you within the control. If you remediate all the recommendations in this control, your score increases by 4%. Potential score increase = [Score per resource] \* [Number of unhealthy resources] |
 | **Insights** | Extra details for each recommendation, such as: - ![](media/secure-score-security-controls/preview-icon.png)**Preview recommendation**: This recommendation affects the secure score only when it's generally available. - ![](media/secure-score-security-controls/fix-icon.png)**Fix**: Resolve this issue. - ![](media/secure-score-security-controls/enforce-icon.png)**Enforce**: Automatically deploy a policy to fix this issue whenever someone creates a noncompliant resource. - ![](media/secure-score-security-controls/deny-icon.png)**Deny**: Prevent new resources from being created with this issue. |
 
@@ -155,7 +155,7 @@ The following table lists the security controls in Microsoft Defender for Cloud.
 | 4 | **Restrict unauthorized network access**: Azure offers a suite of tools that help you provide high security standards for access across your network. Use these recommendations to manage adaptive network hardening in Defender for Cloud, ensure that you configured [Azure Private Link](/en-us/azure/private-link/private-link-overview) for all relevant platform as a service (PaaS) services, enable [Azure Firewall](/en-us/azure/firewall/overview) on virtual networks, and more. |
 | 3 | **Apply adaptive application control**: Adaptive application control is an intelligent, automated, end-to-end solution to control which applications can run on your machines. It also helps to harden your machines against malware. |
 | 2 | **Protect applications against DDoS attacks**: Advanced networking security solutions in Azure include Azure DDoS Protection, Azure Web Application Firewall, and the Azure Policy add-on for Kubernetes. Use these recommendations to help protect your applications with these tools and others. |
-| 2 | **Enable endpoint protection**: Defender for Cloud checks your organization's endpoints for active threat detection and response solutions, such as Microsoft Defender for Endpoint or any of the major solutions shown in this list. If no endpoint detection and response (EDR) solution is enabled, use these recommendations to deploy Microsoft Defender for Endpoint. Defender for Endpoint is included in the [Defender for Servers plan](defender-for-servers-introduction).Other recommendations in this control help you deploy agents and configure [file integrity monitoring](file-integrity-monitoring-overview). |
+| 2 | **Enable endpoint protection**: Defender for Cloud checks your organization's endpoints for active threat detection and response solutions, such as Microsoft Defender for Endpoint or any of the major solutions shown in this list. If no endpoint detection and response (EDR) solution is enabled, use these recommendations to deploy Microsoft Defender for Endpoint. Defender for Endpoint is included in the [Defender for Servers plan](defender-for-servers-introduction). Other recommendations in this control help you deploy agents and configure [file integrity monitoring](file-integrity-monitoring-overview). |
 | 1 | **Enable auditing and logging**: Detailed logs are a crucial part of incident investigations and many other troubleshooting operations. The recommendations in this control focus on ensuring that you enabled diagnostic logs wherever they're relevant. |
 | 0 | **Enable enhanced security features**: Use these recommendations to enable any Defender for Cloud plans. |
 | 0 | **Implement security best practices**: This collection of recommendations is important for your organizational security but doesn't affect your secure score. |

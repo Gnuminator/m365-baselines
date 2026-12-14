@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/intune/advanced-analytics
-read_on: 2026-12-12
-checked_on: 2026-12-12
+read_on: 2026-12-14
+checked_on: 2026-12-14
 etag: "4/o7wL6KA0imTmxVP54qobR4+pE="
 last_modified: Fri, 04 Dec 2026 08:23:18 GMT
 learn_updated_at: 2026-11-17T18:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/advanced-analytics/
-sha256: ac819ae2ad046d581efd9cc6d7734c030945e836bfa1edd2c6e6db9b0b479b49
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: e726205c45fdb4d28ac86b7fd6fa74c2d7159573aa93cb2fe1482e57320e9485
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Advanced Analytics Overview - Microsoft Intune
 
@@ -119,11 +119,11 @@ Advanced Analytics is built into Microsoft Intune and appears in the **Reports**
 
 After completing the setup tasks, follow these steps to embed Advanced Analytics into daily operations:
 
-1. **Update support processes**to:
+1. **Update support processes** to:
     - Use the [device timeline report](device-timeline) to identify patterns, such as restarts or updates linked to anomalies.
     - Use [device query](device-query) to retrieve live device data for troubleshooting.
     - Use [device query for multiple devices](device-query-multiple-devices) to gain insights across your entire device fleet.
-2. **Schedule regular reviews**of:
+2. **Schedule regular reviews** of:
     - [Anomalies reports](anomalies) after OS or app updates to catch issues early.
     - [Battery health reports](battery-health) to identify devices needing attention for better performance and user experience.
     - [Resource performance reports](resource-performance) to track performance by device, model, and manufacturer—helpful for future purchasing decisions.

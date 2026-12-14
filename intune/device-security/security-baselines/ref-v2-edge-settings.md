@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/intune/device-security/security-baselines/ref-v2-edge-settings
-read_on: 2026-12-12
-checked_on: 2026-12-12
+read_on: 2026-12-14
+checked_on: 2026-12-14
 etag: "7bI064P30/VNgERsOWPjbHyhS/o="
 last_modified: Fri, 04 Dec 2026 08:29:45 GMT
 learn_updated_at: 2026-07-01T22:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/device-security/security-baselines/ref-v2-edge-settings
-sha256: 6fdf50bbe56987f1aec43f7ccd5e3dc1b3b2c57d37333436b6ed2a82015e66d7
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: 87072c1f23d3945d01d6248bb3fce9f8c7ee448e64ef60a86d07a98fb9d11425
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # List of settings for the Microsoft Edge security baseline in Intune - Microsoft Intune
 
@@ -74,7 +74,7 @@ For information about the most recent baseline versions and settings from Micros
 ### HTTP authentication
 
 - **Allow Basic authentication for HTTP** Baseline default: *Disabled*
-- **Supported authentication schemes** Baseline default: *Enabled*[Learn more](/en-us/deployedge/microsoft-edge-policies#authschemes)
+- **Supported authentication schemes** Baseline default: *Enabled* [Learn more](/en-us/deployedge/microsoft-edge-policies#authschemes)
 
     - **Supported authentication schemes (Device)** Baseline default: *ntlm,negotiate*
 
@@ -84,10 +84,10 @@ For information about the most recent baseline versions and settings from Micros
 
 ### SmartScreen settings
 
-- **Configure Microsoft Defender SmartScreen** Baseline default: *Enabled*[Learn more](/en-us/windows/client-management/mdm/policy-csp-browser#browser-allowsmartscreen)
+- **Configure Microsoft Defender SmartScreen** Baseline default: *Enabled* [Learn more](/en-us/windows/client-management/mdm/policy-csp-browser#browser-allowsmartscreen)
 - **Configure Microsoft Defender SmartScreen to block potentially unwanted apps** Baseline default: *Enabled*
-- **Prevent bypassing Microsoft Defender SmartScreen prompts for sites** Baseline default: *Enabled*[Learn more](/en-us/windows/client-management/mdm/policy-csp-browser#browser-preventsmartscreenpromptoverride)
-- **Prevent bypassing of Microsoft Defender SmartScreen warnings about downloads** Baseline default: *Enabled*[Learn more](/en-us/windows/client-management/mdm/policy-csp-browser#browser-preventsmartscreenpromptoverrideforfiles)
+- **Prevent bypassing Microsoft Defender SmartScreen prompts for sites** Baseline default: *Enabled* [Learn more](/en-us/windows/client-management/mdm/policy-csp-browser#browser-preventsmartscreenpromptoverride)
+- **Prevent bypassing of Microsoft Defender SmartScreen warnings about downloads** Baseline default: *Enabled* [Learn more](/en-us/windows/client-management/mdm/policy-csp-browser#browser-preventsmartscreenpromptoverrideforfiles)
 
 ### Typosquatting Checker settings
 
@@ -122,7 +122,7 @@ For information about the most recent baseline versions and settings from Micros
 ### HTTP authentication
 
 - **Allow Basic authentication for HTTP** Baseline default: *Disabled*
-- **Supported authentication schemes** Baseline default: *Enabled*[Learn more](/en-us/deployedge/microsoft-edge-policies#authschemes)
+- **Supported authentication schemes** Baseline default: *Enabled* [Learn more](/en-us/deployedge/microsoft-edge-policies#authschemes)
 
     - **Supported authentication schemes (Device)** Baseline default: *ntlm,negotiate*
 
@@ -136,10 +136,10 @@ For information about the most recent baseline versions and settings from Micros
 
 ### SmartScreen settings
 
-- **Configure Microsoft Defender SmartScreen** Baseline default: *Enabled*[Learn more](/en-us/windows/client-management/mdm/policy-csp-browser#browser-allowsmartscreen)
+- **Configure Microsoft Defender SmartScreen** Baseline default: *Enabled* [Learn more](/en-us/windows/client-management/mdm/policy-csp-browser#browser-allowsmartscreen)
 - **Configure Microsoft Defender SmartScreen to block potentially unwanted apps** Baseline default: *Enabled*
-- **Prevent bypassing Microsoft Defender SmartScreen prompts for sites** Baseline default: *Enabled*[Learn more](/en-us/windows/client-management/mdm/policy-csp-browser#browser-preventsmartscreenpromptoverride)
-- **Prevent bypassing of Microsoft Defender SmartScreen warnings about downloads** Baseline default: *Enabled*[Learn more](/en-us/windows/client-management/mdm/policy-csp-browser#browser-preventsmartscreenpromptoverrideforfiles)
+- **Prevent bypassing Microsoft Defender SmartScreen prompts for sites** Baseline default: *Enabled* [Learn more](/en-us/windows/client-management/mdm/policy-csp-browser#browser-preventsmartscreenpromptoverride)
+- **Prevent bypassing of Microsoft Defender SmartScreen warnings about downloads** Baseline default: *Enabled* [Learn more](/en-us/windows/client-management/mdm/policy-csp-browser#browser-preventsmartscreenpromptoverrideforfiles)
 
 ### Typosquatting Checker settings
 
@@ -172,7 +172,7 @@ For information about the most recent baseline versions and settings from Micros
 ### HTTP authentication
 
 - **Allow Basic authentication for HTTP** Baseline default: *Disabled*
-- **Supported authentication schemes** Baseline default: *Enabled*[Learn more](/en-us/deployedge/microsoft-edge-policies#authschemes)
+- **Supported authentication schemes** Baseline default: *Enabled* [Learn more](/en-us/deployedge/microsoft-edge-policies#authschemes)
 
 ### Native Messaging
 
@@ -184,10 +184,10 @@ For information about the most recent baseline versions and settings from Micros
 
 ### SmartScreen settings
 
-- **Configure Microsoft Defender SmartScreen** Baseline default: *Enabled*[Learn more](/en-us/windows/client-management/mdm/policy-csp-browser#browser-allowsmartscreen)
+- **Configure Microsoft Defender SmartScreen** Baseline default: *Enabled* [Learn more](/en-us/windows/client-management/mdm/policy-csp-browser#browser-allowsmartscreen)
 - **Configure Microsoft Defender SmartScreen to block potentially unwanted apps** Baseline default: *Enabled*
-- **Prevent bypassing Microsoft Defender SmartScreen prompts for sites** Baseline default: *Enabled*[Learn more](/en-us/windows/client-management/mdm/policy-csp-browser#browser-preventsmartscreenpromptoverride)
-- **Prevent bypassing of Microsoft Defender SmartScreen warnings about downloads** Baseline default: *Enabled*[Learn more](/en-us/windows/client-management/mdm/policy-csp-browser#browser-preventsmartscreenpromptoverrideforfiles)
+- **Prevent bypassing Microsoft Defender SmartScreen prompts for sites** Baseline default: *Enabled* [Learn more](/en-us/windows/client-management/mdm/policy-csp-browser#browser-preventsmartscreenpromptoverride)
+- **Prevent bypassing of Microsoft Defender SmartScreen warnings about downloads** Baseline default: *Enabled* [Learn more](/en-us/windows/client-management/mdm/policy-csp-browser#browser-preventsmartscreenpromptoverrideforfiles)
 - **Configure Edge TyposquattingChecker** Baseline default: *Enabled*
 
 ::: zone-end
@@ -219,7 +219,7 @@ For information about the most recent baseline versions and settings from Micros
 ### HTTP authentication
 
 - **Allow Basic authentication for HTTP** Baseline default: *Disabled*
-- **Supported authentication schemes** Baseline default: *Enabled*[Learn more](/en-us/deployedge/microsoft-edge-policies#authschemes)
+- **Supported authentication schemes** Baseline default: *Enabled* [Learn more](/en-us/deployedge/microsoft-edge-policies#authschemes)
 - **Supported authentication schemes (Device)** Baseline default: *ntlm,negotiate*
 
 ### Native Messaging
@@ -228,7 +228,7 @@ For information about the most recent baseline versions and settings from Micros
 
 ### Password manager and protection
 
-- **Enable saving passwords to the password manager** Baseline default: *Disabled*[Learn more](/en-us/windows/client-management/mdm/policy-csp-browser#browser-allowpasswordmanager)
+- **Enable saving passwords to the password manager** Baseline default: *Disabled* [Learn more](/en-us/windows/client-management/mdm/policy-csp-browser#browser-allowpasswordmanager)
 
 ### Private Network Request Settings
 
@@ -236,10 +236,10 @@ For information about the most recent baseline versions and settings from Micros
 
 ### SmartScreen settings
 
-- **Configure Microsoft Defender SmartScreen** Baseline default: *Enabled*[Learn more](/en-us/windows/client-management/mdm/policy-csp-browser#browser-allowsmartscreen)
+- **Configure Microsoft Defender SmartScreen** Baseline default: *Enabled* [Learn more](/en-us/windows/client-management/mdm/policy-csp-browser#browser-allowsmartscreen)
 - **Configure Microsoft Defender SmartScreen to block potentially unwanted apps** Baseline default: *Enabled*
-- **Prevent bypassing Microsoft Defender SmartScreen prompts for sites** Baseline default: *Enabled*[Learn more](/en-us/windows/client-management/mdm/policy-csp-browser#browser-preventsmartscreenpromptoverride)
-- **Prevent bypassing of Microsoft Defender SmartScreen warnings about downloads** Baseline default: *Enabled*[Learn more](/en-us/windows/client-management/mdm/policy-csp-browser#browser-preventsmartscreenpromptoverrideforfiles)
+- **Prevent bypassing Microsoft Defender SmartScreen prompts for sites** Baseline default: *Enabled* [Learn more](/en-us/windows/client-management/mdm/policy-csp-browser#browser-preventsmartscreenpromptoverride)
+- **Prevent bypassing of Microsoft Defender SmartScreen warnings about downloads** Baseline default: *Enabled* [Learn more](/en-us/windows/client-management/mdm/policy-csp-browser#browser-preventsmartscreenpromptoverrideforfiles)
 
 ::: zone-end
 

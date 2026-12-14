@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/intune/device-management/actions/run-remediation
-read_on: 2026-12-12
-checked_on: 2026-12-12
+read_on: 2026-12-14
+checked_on: 2026-12-14
 etag: "xMxSr4mcgO5JS2oLEa/x1lIx8Jk="
 last_modified: Fri, 04 Dec 2026 04:20:16 GMT
 learn_updated_at: 2026-10-20T22:36:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/device-management/actions/run-remediation
-sha256: 01eabca42d907067318a4175e4226d4fc2a605b4bcd6a62632f16a0d06762e80
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: eab69fdf21b8899d351abd820feb2bb42c01df5bcec6324b82e66b2bbe0e09a2
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Device Action: Run Remediation - Microsoft Intune
 
@@ -33,7 +33,7 @@ Use this action to address common problems such as configuration drift, missing 
 >
 > - [Help Desk Operator](/en-us/intune/fundamentals/role-based-access-control/ref-built-in-roles#help-desk-operator)
 > - [School Administrator](/en-us/intune/fundamentals/role-based-access-control/ref-built-in-roles#school-administrator)
-> - [Custom role](/en-us/intune/fundamentals/role-based-access-control/create-custom-role)that includes:
+> - [Custom role](/en-us/intune/fundamentals/role-based-access-control/create-custom-role) that includes:
 >     - The permission **Remote tasks/Run Remediation**
 >     - Permissions that provide visibility into and access to managed devices in Intune (for example, Organization/Read, Managed devices/Read)
 >

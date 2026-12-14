@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/defender-office-365/anti-spoofing-spoof-intelligence
-read_on: 2026-12-12
-checked_on: 2026-12-12
+read_on: 2026-12-14
+checked_on: 2026-12-14
 etag: "RETuHAkVvTSOJLktMVyhTEVdgOk="
 last_modified: Sat, 05 Dec 2026 09:22:56 GMT
 learn_updated_at: 2026-12-05T08:32:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/defender-office-365/anti-spoofing-spoof-intelligence
-sha256: f310b9979fa205426cceeb1cbb3e95bae78d6b4dc573a1bb5b569d067a9f6075
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: 69342650b4721f303eabe0937b59d9135d400b95bb27eb059dce4c6916991129
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Review and manage spoof intelligence insight in Microsoft Defender for Office 365 - Microsoft Defender for Office 365
 
@@ -57,7 +57,7 @@ Note
 
         - *Allow or block spoofed senders or turn on or turn off spoof intelligence*: Membership in one of the following role groups:
             - **Organization Management**
-            - **Security Administrator**and**View-Only Configuration** or **View-Only Organization Management**.
+            - **Security Administrator** and **View-Only Configuration** or **View-Only Organization Management**.
         - *Read-only access to the spoof intelligence insight*: Membership in the **Global Reader**, **Security Reader**, or **View-Only Organization Management** role groups.
     - [Microsoft Entra permissions](/en-us/entra/identity/role-based-access-control/manage-roles-portal): Membership in the **Global Administrator**^\*^, **Security Administrator**, **Global Reader**, or **Security Reader** roles gives users the required permissions *and* permissions for other features in Microsoft 365.
 

@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/defender-xdr/alert-policies
-read_on: 2026-12-12
-checked_on: 2026-12-12
+read_on: 2026-12-14
+checked_on: 2026-12-14
 etag: "18z0LkdNpaN4DN5mw9ftATDdPh8="
 last_modified: Tue, 08 Dec 2026 18:53:43 GMT
 learn_updated_at: 2026-12-08T18:41:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/defender-xdr/alert-policies
-sha256: 83266d934cbc8a8120e4d09a295041e5916036fe3bebe9cbc07aba9a1844956e
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: efcf7cbc9a5aadcb15fb08235c6b7cb6c8e8636e4ac98249e658f0985546ae80
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Alert policies in the Microsoft Defender portal - Microsoft Defender XDR
 
@@ -236,7 +236,7 @@ When multiple events that match the conditions of an alert policy occur with a s
 
 The length of the aggregation interval depends on your Office 365 or Microsoft 365 subscription.
 
-| Subscription | Aggregationinterval |
+| Subscription | Aggregation interval |
 | --- | --- |
 | Office 365 or Microsoft 365 E5/G5 | 1 minute |
 | Defender for Office 365 Plan 2 | 1 minute |
@@ -273,7 +273,7 @@ Tip
 
 For information about permissions in [Microsoft Defender unified role-based access control (RBAC)](/en-us/microsoft-365/security/defender/manage-rbac), see [Alert policies in the Microsoft Defender portal](/en-us/microsoft-365/security/office-365-security/alert-policies-defender-portal).
 
-| Role | Informationgovernance | Data lossprevention | Mailflow | Permissions | Threatmanagement | Others |
+| Role | Information governance | Data loss prevention | Mail flow | Permissions | Threat management | Others |
 | --- | --- | --- | --- | --- | --- | --- |
 | Compliance Administrator | ✔ | ✔ |  | ✔ |  | ✔ |
 | DLP Compliance Management |  | ✔ |  |  |  |  |

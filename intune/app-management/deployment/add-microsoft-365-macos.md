@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/intune/app-management/deployment/add-microsoft-365-macos
-read_on: 2026-12-12
-checked_on: 2026-12-12
+read_on: 2026-12-14
+checked_on: 2026-12-14
 etag: "ax3ofNMnpgivQCyxi6vTHDNTcPw="
 last_modified: Fri, 04 Dec 2026 04:43:50 GMT
 learn_updated_at: 2026-11-12T23:35:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/app-management/deployment/add-microsoft-365-macos
-sha256: 312075848833512be1c923e6bba0c74810d88cf5568e3744fbbe669f0ac17d34
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: 6f3c403bf85cce16375feb46d07716e635dfbe85f806e3e5a54fd6a2c78a2c24
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Install Microsoft 365 Apps to macOS Devices Using Microsoft Intune - Microsoft Intune
 
@@ -42,7 +42,7 @@ Before you begin adding Microsoft 365 apps to macOS devices, understand the foll
 
 In this step, you provide information about the app suite. This information helps you to identify the app suite in Intune, and it helps users to find the app suite in the company portal.
 
-1. In the **App suite information**page, you can confirm or modify the default values:
+1. In the **App suite information** page, you can confirm or modify the default values:
     - **Suite Name**: Enter the name of the app suite as it is displayed in the company portal. Make sure that all suite names that you use are unique. If the same app suite name exists twice, only one of the apps is displayed to users in the company portal.
     - **Suite Description**: Enter a description for the app suite. For example, you could list the apps you've selected to include.
     - **Publisher**: Microsoft appears as the publisher.

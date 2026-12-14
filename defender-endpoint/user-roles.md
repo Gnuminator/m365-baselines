@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/defender-endpoint/user-roles
-read_on: 2026-12-12
-checked_on: 2026-12-12
-etag: "6RVEar8jjT/t5EOXxiFcFz8fVnE="
-last_modified: Sat, 05 Dec 2026 09:06:25 GMT
-learn_updated_at: 2026-12-05T08:32:00.0000000Z
+read_on: 2026-12-14
+checked_on: 2026-12-14
+etag: "mj5pt1agZZbojq6m7HLVZrvqD2g="
+last_modified: Mon, 14 Dec 2026 09:47:59 GMT
+learn_updated_at: 2026-12-14T08:35:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/defender-endpoint/user-roles
-sha256: e755116918a85cd2d1262404ebd9500fc59ea093d5f6698ff5d65d1c24035a99
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: 78ffb6fee2189ce3b2c9edc71845448de52ed16df95ede82ea3f7113bb326026
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Create and manage roles for role-based access control - Microsoft Defender for Endpoint
 
@@ -73,11 +73,11 @@ The following permissions are available when you configure roles:
 - **Manage security settings in Security Center** - Configure alert suppression settings, manage folder exclusions for automation, onboard and offboard devices, manage email notifications, manage evaluation lab, and manage allowed/blocked lists for indicators
 - **Live response capabilities**
 
-    - **Basic**commands:
+    - **Basic** commands:
         - Start a live-response session
         - Perform read-only live-response commands on remote device (excluding file copy and execution)
         - Download a file from the remote device via live response
-    - **Advanced**commands:
+    - **Advanced** commands:
         - Download PE and non-PE files from the file page
         - Upload a file to the remote device
         - View a script from the files library

@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/defender-endpoint/defender-endpoint-plan-1
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "Z+7sDXH+bOlZDK5spDLTYvcyCFs="
-last_modified: Sat, 05 Dec 2026 09:17:59 GMT
-learn_updated_at: 2026-12-05T08:32:00.0000000Z
+etag: "ZjP8CjPcOHkZovS5GF0yCzI6e0I="
+last_modified: Mon, 14 Dec 2026 08:49:49 GMT
+learn_updated_at: 2026-12-14T08:35:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/defender-endpoint/defender-endpoint-plan-1
 sha256: c59173efba1ab8c9459a32183d9f14c355ce0bb6c863adca8838fcc7dc121689
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Overview of Microsoft Defender for Endpoint Plan 1 - Microsoft Defender for Endpoint
 

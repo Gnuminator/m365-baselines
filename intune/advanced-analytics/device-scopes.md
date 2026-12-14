@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/intune/advanced-analytics/device-scopes
-read_on: 2026-12-12
-checked_on: 2026-12-12
+read_on: 2026-12-14
+checked_on: 2026-12-14
 etag: "P/D8x1O3jSUUX0DdCk/FjQUqLTA="
 last_modified: Fri, 04 Dec 2026 08:43:30 GMT
 learn_updated_at: 2026-11-12T18:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/advanced-analytics/device-scopes
-sha256: dd4e4d3b3783f9e74987674e9d6bf86db9ad80089b221a8deeb753f2413379ec
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: e9178490e7102d6be2cbfe3a9599a4488a0ac0669bb806d2c6b30d2b5b56039a
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Device Scopes - Microsoft Intune
 
@@ -36,7 +36,7 @@ Additional prerequisites for custom device scopes:
 > - [Endpoint Security Manager](/en-us/intune/fundamentals/role-based-access-control/ref-built-in-roles#endpoint-security-manager)
 > - [Read Only Operator](/en-us/intune/fundamentals/role-based-access-control/ref-built-in-roles#read-only-operator)
 > - [Intune Role Administrator](/en-us/intune/fundamentals/role-based-access-control/ref-built-in-roles#intune-role-administrator)
-> - [Custom role](/en-us/intune/fundamentals/role-based-access-control/create-custom-role)that includes:
+> - [Custom role](/en-us/intune/fundamentals/role-based-access-control/create-custom-role) that includes:
 >     - The permission **Roles/Read**
 >     - Permissions that provide visibility into and access to managed devices in Intune (for example, Organization/Read, Managed devices/Read)
 >

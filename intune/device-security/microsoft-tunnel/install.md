@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/intune/device-security/microsoft-tunnel/install
-read_on: 2026-12-12
-checked_on: 2026-12-12
+read_on: 2026-12-14
+checked_on: 2026-12-14
 etag: "heASTudd988GU7Jn/FU0rF0wu/E="
 last_modified: Fri, 04 Dec 2026 08:29:37 GMT
 learn_updated_at: 2026-07-01T22:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/device-security/microsoft-tunnel/install
-sha256: 8e7007d06764324ac4b2ec26f3a0792e7ca8fb4287d259edc8b3074ffa190f24
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: 2541e4abb776d2aaa1e1fdd2fc25e26a846b27bc23d7920b556673fb6ace3efc
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Install the Microsoft Tunnel VPN for Microsoft Intune - Microsoft Intune
 
@@ -27,7 +27,7 @@ Use of a *Server configuration* lets you create a configuration a single time an
 
 ### To create a Server configuration
 
-1. Sign in to [Microsoft Intune admin center](https://go.microsoft.com/fwlink/?linkid=2109431) &gt; **Tenant administration** &gt; **Microsoft Tunnel Gateway** &gt; *select the***Server configurations***tab* &gt; **Create new**.
+1. Sign in to [Microsoft Intune admin center](https://go.microsoft.com/fwlink/?linkid=2109431) &gt; **Tenant administration** &gt; **Microsoft Tunnel Gateway** &gt; *select the* **Server configurations** *tab* &gt; **Create new**.
 2. On the **Basics** tab, enter a *Name* and *Description* *(optional)* and select **Next**.
 3. On the **Settings** tab, configure the following items:
 
@@ -38,8 +38,8 @@ Use of a *Server configuration* lets you create a configuration a single time an
         - You can select any client IP address range you want to use if it doesn't conflict with your corporate network IP address ranges.
     - **Server port**: Enter the port that the server listens to for connections.
     - **DNS servers**: These servers are used when a DNS request comes from a device that connects to Tunnel Gateway.
-    - **DNS suffix search***(optional)*: This domain is provided to clients as the default domain when they connect to Tunnel Gateway.
-    - **Disable UDP Connections***(optional)*: When selected, clients only connect to the VPN server using TCP connections. Because the standalone tunnel client requires use of UDP, select the checkbox to disable UDP connections only after you configure your devices to use Microsoft Defender for Endpoint as the tunnel client app.
+    - **DNS suffix search** *(optional)*: This domain is provided to clients as the default domain when they connect to Tunnel Gateway.
+    - **Disable UDP Connections** *(optional)*: When selected, clients only connect to the VPN server using TCP connections. Because the standalone tunnel client requires use of UDP, select the checkbox to disable UDP connections only after you configure your devices to use Microsoft Defender for Endpoint as the tunnel client app.
 4. Also on the **Settings** tab, configure *Split tunneling rules*, which are optional.
 
     You can include or exclude addresses. Included addresses are routed to Tunnel Gateway. Excluded addresses aren't routed to Tunnel Gateway. For example, you might configure an include rule for *255.255.0.0* or *192.168.0.0/16*.
@@ -66,7 +66,7 @@ Sites are logical groups of servers that host Microsoft Tunnel. You assign a Ser
 
 ### To create a Site configuration
 
-1. Sign in to [Microsoft Intune admin center](https://go.microsoft.com/fwlink/?linkid=2109431) &gt; **Tenant administration** &gt; **Microsoft Tunnel Gateway** &gt; *select the***Sites***tab* &gt; **Create**.
+1. Sign in to [Microsoft Intune admin center](https://go.microsoft.com/fwlink/?linkid=2109431) &gt; **Tenant administration** &gt; **Microsoft Tunnel Gateway** &gt; *select the* **Sites** *tab* &gt; **Create**.
 2. On the **Create a site** pane, specify the following properties:
 
     - **Name**: Enter a name for this Site.
@@ -308,7 +308,7 @@ After the Microsoft Tunnel installs and devices install Microsoft Defender for E
     - **Always-on VPN**:
 
         - For *Always-on VPN*, select *Enable* to set the VPN client to automatically connect and reconnect to the VPN. Always-on VPN connections stay connected. If *Per-app VPN* is set to *Enable*, only the traffic from apps you select go through the tunnel.
-    - **Strict Tunnel Mode***(Android only)*:
+    - **Strict Tunnel Mode** *(Android only)*:
 
         - This setting is available when the connection type is Microsoft Tunnel and *Always-on VPN* is set to *Enable*. When enabled, all network traffic is forced through the VPN tunnel. If the VPN connection is unavailable or drops, all network traffic on the device is blocked until the VPN reconnects, preventing apps from accessing the public internet outside of the tunnel.
         - **App exclusion list** — When Strict Tunnel Mode is enabled, you can specify apps that bypass the VPN tunnel. Apps on the exclusion list connect directly to the network regardless of VPN connection status. Apps not on the list are blocked when the VPN is unavailable.
@@ -436,9 +436,9 @@ Use the following information to configure the custom settings in a VPN profile 
 
 | Configuration key | Values | Description |
 | --- | --- | --- |
-| TunnelOnly | **True** – All Defender for Endpoint functionality is disabled. This setting should be used if you're using the app only for Tunnel capabilities. **False***(default)* - Defender for Endpoint functionality is enabled. | Determines whether the Defender app is limited to only Microsoft Tunnel, or if the app also supports the full set of Defender for Endpoint capabilities. |
-| WebProtection | **True***(default)* – Web Protection is enabled, and users can see the web protection tab in the Defender for Endpoint app. **False** – Web Protection is disabled. If a Tunnel VPN profile is deployed, users can only see the Dashboard and Tunnel tabs in the Defender for Endpoint app. | Determines whether Defender for Endpoint Web Protection (anti-phishing functionality) is enabled for the app. By default, this functionality is on. |
-| AutoOnboard | **True** – If Web Protection is enabled, the Defender for Endpoint app is automatically granted permissions for adding VPN connections without prompting the user. A "Connect VPN" On-Demand rule is required. For more information about On-Demand rules, see Automatic VPN settings. **False***(default)* – If Web Protection is enabled, the user is prompted to allow the Defender for Endpoint app to add VPN configurations. | Determines whether Defender for Endpoint Web Protection is enabled without prompting the user to add a VPN connection (because Web Protection functionality requires a local VPN). This setting only applies if *WebProtection* is set to **True**. |
+| TunnelOnly | **True** – All Defender for Endpoint functionality is disabled. This setting should be used if you're using the app only for Tunnel capabilities. **False** *(default)* - Defender for Endpoint functionality is enabled. | Determines whether the Defender app is limited to only Microsoft Tunnel, or if the app also supports the full set of Defender for Endpoint capabilities. |
+| WebProtection | **True** *(default)* – Web Protection is enabled, and users can see the web protection tab in the Defender for Endpoint app. **False** – Web Protection is disabled. If a Tunnel VPN profile is deployed, users can only see the Dashboard and Tunnel tabs in the Defender for Endpoint app. | Determines whether Defender for Endpoint Web Protection (anti-phishing functionality) is enabled for the app. By default, this functionality is on. |
+| AutoOnboard | **True** – If Web Protection is enabled, the Defender for Endpoint app is automatically granted permissions for adding VPN connections without prompting the user. A "Connect VPN" On-Demand rule is required. For more information about On-Demand rules, see Automatic VPN settings. **False** *(default)* – If Web Protection is enabled, the user is prompted to allow the Defender for Endpoint app to add VPN configurations. | Determines whether Defender for Endpoint Web Protection is enabled without prompting the user to add a VPN connection (because Web Protection functionality requires a local VPN). This setting only applies if *WebProtection* is set to **True**. |
 
 ## Configure TunnelOnly mode to comply with the European Union Data Boundary
 
@@ -472,7 +472,7 @@ Before you start the install procedure, use the following link to download the *
 1. Install the auditd library and plugins. Run the following command on the Linux server:
 
     - Ubuntu: `sudo apt install auditd audispd-plugins`
-    - RHEL: `sudo dnf install audit audit-libs audispd-plugins`*(By default, RHEL should already have auditd installed.)*
+    - RHEL: `sudo dnf install audit audit-libs audispd-plugins` *(By default, RHEL should already have auditd installed.)*
 2. Copy the Tunnel mst.rules auditd rules to the Linux server:
 
     - Copy the mst.rules file to your server, and then run the following command to move them to the correct folder: `sudo cp /path/to/mst.rules /etc/audit/rules.d`

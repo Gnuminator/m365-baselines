@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/intune/copilot/faq
-read_on: 2026-12-12
-checked_on: 2026-12-12
+read_on: 2026-12-14
+checked_on: 2026-12-14
 etag: "DWVEpx093fixJmdPL3yYc27agBo="
 last_modified: Fri, 04 Dec 2026 21:44:46 GMT
 learn_updated_at: 2026-07-01T22:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/copilot/faq
-sha256: 8c08a78bff9f4f65501efb99af428d19f8812a1a2f6cdacdb99be247e85994cb
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: bef52b0074d1e253dfbbdb11be44cde829d563aa8c1dc489f9f31f2745e6ab8e
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # FAQ for Microsoft Copilot in Intune - Microsoft Intune
 
@@ -86,7 +86,7 @@ To use Copilot with your Intune data, you can use Copilot in Intune or Security 
 | --- | --- | --- |
 | **Access and data insights** | This Copilot is embedded in the Intune admin center and is scoped to only show Intune data. Intune admins should use Copilot in Intune for Intune-only tasks. | This Copilot is a standalone experience. It can access other embedded services, like Microsoft Defender, Microsoft Entra ID, Microsoft Purview, and Microsoft Intune. It accesses the same Intune capabilities as Copilot in Intune. |
 | **Open prompting** | Intune has built-in prompts you can use and access from Copilot Chat in Intune. In Copilot Chat, you can enter a query. Copilot summarizes the results and recommends built-in prompts based on the text you enter. There isn't an open prompt. There are plans to include an open prompt in the future (no ETA). | Can use open prompts or use [promptbooks](/en-us/copilot/security/using-promptbooks). |
-| **Prompt history** | The prompt/response history isn't available in the Intune admin center. To view the prompt history, use Security Copilot.The prompts can look different compared with the prompts shown in Intune, as Intune enters the prompt for you. | You can review the prompt/response history even when the prompt is submitted in the standalone or embedded experience. |
+| **Prompt history** | The prompt/response history isn't available in the Intune admin center. To view the prompt history, use Security Copilot. The prompts can look different compared with the prompts shown in Intune, as Intune enters the prompt for you. | You can review the prompt/response history even when the prompt is submitted in the standalone or embedded experience. |
 | **Target audience** | Focus is the IT admin/IT Pro. | Focus is the Security Operations Center (SOC) and can be used by IT admins. |
 
 ## Feedback and troubleshooting Copilot

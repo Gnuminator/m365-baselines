@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/azure/sentinel/datalake/kql-jobs-summary-rules-search-jobs
-read_on: 2026-12-12
-checked_on: 2026-12-12
+read_on: 2026-12-14
+checked_on: 2026-12-14
 etag: "hT4qoUboJk3WVGOHOgb7MZNaZmY="
 last_modified: Sat, 05 Dec 2026 09:20:02 GMT
 learn_updated_at: 2026-12-05T08:32:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/azure/sentinel/datalake/kql-jobs-summary-rules-search-jobs
-sha256: 2e63a49c2cb5be709e8561e3eb2c8f8d63e97d24a1f6a85c5dd209fd2bbfaf4c
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: a17d3354d8545f2e665a88e5602845a721316ac4694c41dcadf6dd98b978d9c4
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # KQL Jobs, Summary Rules, and Search Jobs - Microsoft Security
 
@@ -63,4 +63,4 @@ The following table compares KQL jobs, summary rules, and search jobs across sco
 | **Timeout** | 1 hour | 10 minutes | 24 hours |
 | **Maximum number of results** | Dependent on query timeout | 500,000 records | 100 million records |
 | **Pricing model** | GB of data analyzed | Analytics tier: free; Basic and auxiliary tier: Data scan (Log Analytics pricing model) | GB of data analyzed |
-| **Template support** / Health monitoring | Template Support: NoHealth Monitoring: No | Template Support: Yes (Content Hub, ARM)Health Monitoring: LASummaryLogs | Template Support: NoHealth Monitoring: No |
+| **Template support** / Health monitoring | Template Support: No Health Monitoring: No | Template Support: Yes (Content Hub, ARM) Health Monitoring: LASummaryLogs | Template Support: No Health Monitoring: No |

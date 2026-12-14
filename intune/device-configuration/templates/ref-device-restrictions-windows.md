@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/intune/device-configuration/templates/ref-device-restrictions-windows
-read_on: 2026-12-12
-checked_on: 2026-12-12
+read_on: 2026-12-14
+checked_on: 2026-12-14
 etag: "LOk6aitiT2fNYp4oTMKqQo+Gxos="
 last_modified: Fri, 04 Dec 2026 03:02:44 GMT
 learn_updated_at: 2026-07-01T22:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/device-configuration/templates/ref-device-restrictions-windows
-sha256: 67ee972661adb626b52fdbb390cd0b56e7568f12238aaf56d9ec07c2a94cd54b
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: 372b87ffe00052e2cfe017c4c8795b40f05f38e281ec0bb09bbb09124ddc4c69
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Device restriction settings for Windows devices in Microsoft Intune - Microsoft Intune
 
@@ -148,7 +148,7 @@ Blocking or disabling these Microsoft account settings can impact enrollment sce
 - **Microsoft account**: **Block** prevents users from associating a Microsoft account with the device. **Block** may also affect some enrollment scenarios that rely on users to complete the enrollment process. When set to **Not configured** (default), Intune doesn't change or update this setting. By default, the OS might allow adding and using a Microsoft account.
 - **Non-Microsoft account**: **Block** prevents users from adding non-Microsoft accounts using the user interface. When set to **Not configured** (default), Intune doesn't change or update this setting. By default, the OS might allow users to add email accounts that aren't associated with a Microsoft account.
 - **Settings synchronization for Microsoft account**: **Block** prevents device and app settings associated with a Microsoft account to synchronize between devices. When set to **Not configured** (default), Intune doesn't change or update this setting. By default, the OS might allow this synchronization.
-- **Microsoft Account sign-in assistant**: This OS service allows users to sign in to their Microsoft account. By default, the OS might allow users to start and stop the **Microsoft Account Sign-In Assistant**(wlidsvc) service.
+- **Microsoft Account sign-in assistant**: This OS service allows users to sign in to their Microsoft account. By default, the OS might allow users to start and stop the **Microsoft Account Sign-In Assistant** (wlidsvc) service.
     - **Not configured** (default): Intune doesn't change or update this setting. By default, the OS might allow users to start and stop the **Microsoft Account Sign-In Assistant** (wlidsvc) service.
     - **Disabled**: Sets the Microsoft Sign-in Assistant service (wlidsvc) to Disabled, and prevents users from manually starting it.
 
@@ -171,7 +171,7 @@ After you setup a [Windows Server Hybrid Cloud Print](/en-us/windows-server/admi
 
 ## Control Panel and Settings
 
-- **Settings app**: **Block** prevents users from accessing to the Windows settings app. When set to **Not configured**(default), Intune doesn't change or update this setting. By default, the OS might allow users to open the Settings app on the device.
+- **Settings app**: **Block** prevents users from accessing to the Windows settings app. When set to **Not configured** (default), Intune doesn't change or update this setting. By default, the OS might allow users to open the Settings app on the device.
     - **System**: **Block** prevents access to the System area of the Settings app. When set to **Not configured** (default), Intune doesn't change or update this setting.
 
         - **Power and sleep settings modification** (desktop only): **Block** prevents users from changing the power and sleep settings on the device. **Not configured** (default) allows users to change power and sleep settings.
@@ -1037,7 +1037,7 @@ These settings use the [defender policy CSP](/en-us/windows/client-management/md
     - If you only want one quick scan daily (no full scan), then use either setting: **Time to perform a daily quick scan** or **Type of system scan to perform**. For example, to run a quick scan every Tuesday at 6 AM, configure the **Type of system scan to perform** setting.
     - Don't configure the **Time to perform a daily quick scan** setting simultaneously with the **Type of system scan to perform** set to **Quick scan**. These settings may conflict, and a scan may not run.
 
-    [Defender/ScanParameter CSP](/en-us/windows/client-management/mdm/policy-csp-defender#defender-scanparameter)[Defender/ScheduleScanDay CSP](/en-us/windows/client-management/mdm/policy-csp-defender#defender-schedulescanday)[Defender/ScheduleScanTime CSP](/en-us/windows/client-management/mdm/policy-csp-defender#defender-schedulescantime)
+    [Defender/ScanParameter CSP](/en-us/windows/client-management/mdm/policy-csp-defender#defender-scanparameter) [Defender/ScheduleScanDay CSP](/en-us/windows/client-management/mdm/policy-csp-defender#defender-schedulescanday) [Defender/ScheduleScanTime CSP](/en-us/windows/client-management/mdm/policy-csp-defender#defender-schedulescantime)
 - **Detect potentially unwanted applications**: This feature identifies and blocks potentially unwanted applications (PUA) from downloading and installing in your network. These applications aren't considered viruses, malware, or other types of threats. But, they can run actions on endpoints that might affect their performance or use. Choose the level of protection when Windows detects PUAs. Your options:
 
     - **Not configured** (default): Intune doesn't change or update this setting. By default, Microsoft Defender might disable this feature.

@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/intune/app-management/deployment/enable-win32-s-mode
-read_on: 2026-12-12
-checked_on: 2026-12-12
+read_on: 2026-12-14
+checked_on: 2026-12-14
 etag: "hTOg3tEghvzBaGade/GjpsyiwP4="
 last_modified: Fri, 04 Dec 2026 07:25:25 GMT
 learn_updated_at: 2026-11-12T23:35:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/app-management/deployment/enable-win32-s-mode
-sha256: 59b6827833da3df6d2828d6573d16690167a721914661ecd9a705d435d5dceb5
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: b85116b602ac9d107c2f410ce8327900956ade4d8e896c536e8f9a1dc8faaef4
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Enable Win32 Apps on S Mode Devices - Microsoft Intune
 
@@ -47,7 +47,7 @@ To create a Windows S mode supplemental policy, use the following steps:
 3. Before adding the **Policy file**, you must create and sign it. For more information, see:
 
     - [Create a WDAC policy using PowerShell tools and convert it to a binary format](/en-us/windows/security/threat-protection/windows-defender-application-control/lob-win32-apps-on-s)
-    - [Sign using Device Guard Signing Service](/en-us/microsoft-store/device-guard-signing-portal)**(recommended)**
+    - [Sign using Device Guard Signing Service](/en-us/microsoft-store/device-guard-signing-portal) **(recommended)**
 4. On the **Basics** page, add the following values:
 
     | Value | Description |

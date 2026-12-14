@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/defender-endpoint/attack-surface-reduction-faq
-read_on: 2026-12-12
-checked_on: 2026-12-12
+read_on: 2026-12-14
+checked_on: 2026-12-14
 etag: "e5+o9DU3XFD2SMY8MAJ8ZYoPMiQ="
 last_modified: Sat, 05 Dec 2026 09:21:38 GMT
 learn_updated_at: 2026-12-05T08:32:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/defender-endpoint/attack-surface-reduction-faq
-sha256: 313675d5fdebcbf6dd47d58639c3899890b8de0bcd8bc415ca660fc42bbe5fb7
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: 49ad4c74e5f2cef1c5ae5b2d36488e3bbbf02c5af2bbac3cd134723e6a4381df
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Attack surface reduction frequently asked questions (FAQ) - Microsoft Defender for Endpoint
 
@@ -76,8 +76,8 @@ Generally, we recommend enabling all rules, but with the following consideration
 - Typically, you can enable the following **standard protection rules** in **Block** mode without testing in **Audit** mode:
 
     - [Block abuse of exploited vulnerable signed drivers (Device)](attack-surface-reduction-rules-reference#block-abuse-of-exploited-vulnerable-signed-drivers)
-    - [Block credential stealing from the Windows local security authority subsystem](attack-surface-reduction-rules-reference#block-credential-stealing-from-the-windows-local-security-authority-subsystem)**Note**: If you enabled [Local Security Authority (LSA) protection](/en-us/windows-server/security/credentials-protection-and-management/configuring-additional-lsa-protection) (which we recommend, along with [Credential Guard](/en-us/windows/security/identity-protection/credential-guard)), this rule is redundant.
-    - [Block persistence through WMI event subscription](attack-surface-reduction-rules-reference#block-persistence-through-wmi-event-subscription)**Note**: The Microsoft Configuration Manager (or previous versions) client relies heavily on WMI, so we recommend extensive testing in **Audit** mode before you activate this rule in **Block** mode.
+    - [Block credential stealing from the Windows local security authority subsystem](attack-surface-reduction-rules-reference#block-credential-stealing-from-the-windows-local-security-authority-subsystem) **Note**: If you enabled [Local Security Authority (LSA) protection](/en-us/windows-server/security/credentials-protection-and-management/configuring-additional-lsa-protection) (which we recommend, along with [Credential Guard](/en-us/windows/security/identity-protection/credential-guard)), this rule is redundant.
+    - [Block persistence through WMI event subscription](attack-surface-reduction-rules-reference#block-persistence-through-wmi-event-subscription) **Note**: The Microsoft Configuration Manager (or previous versions) client relies heavily on WMI, so we recommend extensive testing in **Audit** mode before you activate this rule in **Block** mode.
 
     For details about each of these rules, see [Standard protection rules](attack-surface-reduction-rules-reference#standard-protection-rules).
 - All other rules require testing in **Audit** mode before you activate them in **Block** mode. For details about each of these rules, see [Other ASR rules](attack-surface-reduction-rules-reference#other-asr-rules).

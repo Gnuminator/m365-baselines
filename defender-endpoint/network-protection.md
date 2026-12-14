@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/defender-endpoint/network-protection
-read_on: 2026-12-12
-checked_on: 2026-12-12
-etag: "msi9TiWhUHrPNNmFDSBeRicNZ2c="
-last_modified: Sat, 05 Dec 2026 08:45:55 GMT
-learn_updated_at: 2026-12-05T08:32:00.0000000Z
+read_on: 2026-12-14
+checked_on: 2026-12-14
+etag: "7uLIdMdai68xwrYFsyzG/fPxq/s="
+last_modified: Mon, 14 Dec 2026 09:16:20 GMT
+learn_updated_at: 2026-12-14T08:35:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/defender-endpoint/network-protection
-sha256: 30be7df6c341956f6d2de4a688b0554a6c4dbff3357a5d887fd881452eef1d06
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: e41c6100918dad5c8f4a9e48098c4351388a7c8610e46938a1541ee51dcef3b4
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Use network protection to help prevent connections to malicious or suspicious sites - Microsoft Defender for Endpoint
 
@@ -38,7 +38,7 @@ To turn on network protection, see [Turn on network protection](enable-network-p
 
 The following table summarizes network protection areas of coverage:
 
-| Feature | Microsoft Edge | Non-Microsoft browsers | Nonbrowser processes(for example, PowerShell) |
+| Feature | Microsoft Edge | Non-Microsoft browsers | Nonbrowser processes (for example, PowerShell) |
 | --- | --- | --- | --- |
 | [Web Threat Protection](web-threat-protection) | SmartScreen must be enabled | Network protection must be in block mode | Network protection must be in block mode |
 | [Custom Indicators](indicators-overview) | SmartScreen must be enabled | Network protection must be in block mode | Network protection must be in block mode |

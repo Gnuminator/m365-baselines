@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/entra/identity-platform/howto-update-permissions
-read_on: 2026-12-12
-checked_on: 2026-12-12
+read_on: 2026-12-14
+checked_on: 2026-12-14
 etag: "YUFvvGsA77OY7Y2YrQxGdIbozto="
 last_modified: Mon, 07 Dec 2026 18:58:15 GMT
 learn_updated_at: 2026-12-07T18:41:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity-platform/howto-update-permissions
-sha256: 2a4736522e0990397591bcce34963559e59d0c8cd27337987aad39f0d8d8b285
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: 55ecad2e9bf93742b4e47106d449ffb351623e5f70093cf87b4de92a7afaa4e9
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Update an app's requested permissions in Microsoft Entra ID - Microsoft identity platform
 
@@ -63,7 +63,7 @@ You can add permissions to static consent in two different ways in the Microsoft
 1. Sign in to the [Microsoft Entra admin center](https://entra.microsoft.com) as at least a [Cloud Application Administrator](../identity/role-based-access-control/permissions-reference#cloud-application-administrator) or application owner.
 2. Browse to **Entra ID** &gt; **App registrations** &gt; **All applications**.
 3. Find the app registration that you want to add permissions to and select it. You can add permissions in two different ways:
-4. Add permissions in **API permissions**pane.
+4. Add permissions in **API permissions** pane.
     1. Locate the **API permissions** pane and select **Add a permission**.
     2. Select the API that you want to access and the permission that you want to request from the list of available options and select **Add permissions**.
 
@@ -177,7 +177,7 @@ You can remove permissions from static consent in two different ways in the Micr
 1. Sign in to the [Microsoft Entra admin center](https://entra.microsoft.com) as at least a [Cloud Application Administrator](../identity/role-based-access-control/permissions-reference#cloud-application-administrator) or application owner.
 2. Browse to **Entra ID** &gt; **App registrations** &gt; **All applications**.
 3. Find the app registration that you want to remove permissions from and select it.
-4. Remove the permissions from the **API permissions**pane:
+4. Remove the permissions from the **API permissions** pane:
     1. Locate the **API permissions** pane and find the permissions you want to remove.
     2. Select the API that you want to remove and select **Revoke admin consent** first and **remove permission** next. It ensures that the granted permission is removed from your tenant.
 

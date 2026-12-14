@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/intune/endpoint-analytics/troubleshoot
-read_on: 2026-12-12
-checked_on: 2026-12-12
+read_on: 2026-12-14
+checked_on: 2026-12-14
 etag: "EHkCxvn6j2emBz3GQrQpilpuYM4="
 last_modified: Fri, 04 Dec 2026 21:45:47 GMT
 learn_updated_at: 2026-04-09T22:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/endpoint-analytics/troubleshoot
-sha256: 02c296a6e87b2a9c6b89fc5de23cf2b2cb6d3c4a4b78687014fc9b787e4797c9
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: a126bc47f1e86f0262d9b62d5829310e25efee2f370108670c3062303af78afa
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Troubleshooting Endpoint Analytics - Microsoft Intune
 
@@ -22,9 +22,9 @@ The following APIs support a limited set of OData query operators. If you use un
 
 | API | Unsupported operators | Supported operators |
 | --- | --- | --- |
-| `UserExperienceAnalyticsDeviceStartupHistory` | - `Top`- `Skip`- `Count`- `OrderBy`- `SkipToken`- `Expand` | - `Select`- `Filter` |
-| `UserExperienceAnalyticsDeviceStartupProcesses` | - `Top`- `Skip`- `Count`- `SkipToken`- `Expand` | - `Select`- `Filter`- `OrderBy` |
-| `SummarizeDevicePerformanceDevices` | - `Top`- `Skip`- `Count`- `OrderBy`- `SkipToken`- `Expand` | - `Select`- `Expand` |
+| `UserExperienceAnalyticsDeviceStartupHistory` | - `Top`- `Skip`- `Count` - `OrderBy` - `SkipToken` - `Expand` | - `Select` - `Filter` |
+| `UserExperienceAnalyticsDeviceStartupProcesses` | - `Top`- `Skip`- `Count` - `SkipToken` - `Expand` | - `Select` - `Filter` - `OrderBy` |
+| `SummarizeDevicePerformanceDevices` | - `Top`- `Skip`- `Count` - `OrderBy` - `SkipToken` - `Expand` | - `Select` - `Expand` |
 
 ### Exported csv files display numerical values
 
@@ -40,7 +40,7 @@ When reporting data is exported to a `.csv` file, the exported data doesn't use 
 - A value of `-1` or `-2` in the `EndpointAnalyticsScore`, `StartupPerformanceScore`, and `AppReliabilityScore` columns means the associated score is unavailable
 - Health status:
 
-    | HealthStatus`.csv`value | Report value |
+    | HealthStatus `.csv` value | Report value |
     | --- | --- |
     | 0 | Unknown |
     | 1 | Insufficient data |
@@ -55,7 +55,7 @@ The `CoreBootTime`, `GPBootTime`, `CoreLogonTime`, `GPLogonTime`, `DesktopUsable
 
 - Column name in `.csv` file: UpgradeEligibility  Report column name: Windows 11 readiness status
 
-    | `.csv`value | Report value |
+    | `.csv` value | Report value |
     | --- | --- |
     | 0 | Upgraded |
     | 1 | Unknown |

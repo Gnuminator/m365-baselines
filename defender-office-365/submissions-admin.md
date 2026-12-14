@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/defender-office-365/submissions-admin
-read_on: 2026-12-12
-checked_on: 2026-12-12
+read_on: 2026-12-14
+checked_on: 2026-12-14
 etag: "fCLHgVj1fz73Z8OBhh5MaE3J020="
 last_modified: Sat, 05 Dec 2026 09:23:13 GMT
 learn_updated_at: 2026-12-05T08:32:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/defender-office-365/submissions-admin
-sha256: e861eddfaae7369451fc165bad71647578bff4cf5a3a79d8b45d9e6acc9453cd
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: 2b699fd356f5b4d82cb612eb968a942af8930d0aaa712dab5acdc219a9293ee1
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Submit messages, URLs, and attachments for analysis in the Microsoft Defender portal - Microsoft Defender for Office 365
 
@@ -568,7 +568,7 @@ The next sections in the details flyout are related to Teams submissions:
 
 - **Submission results** section:
 
-    - **Result**: Contains the **Result**value for the submission. For example:
+    - **Result**: Contains the **Result** value for the submission. For example:
         - **Should have been blocked**
         - **We did not receive the submission, please fix the problem and resubmit**
     - **Recommended steps for email submissions**: Contains links to related actions. For example:
@@ -666,7 +666,7 @@ The next sections in the details flyout are related to email attachment submissi
 
 - **Result details** section:
 
-    - **Result**: Contains the **Result**value for the submission. For example:
+    - **Result**: Contains the **Result** value for the submission. For example:
         - **Should have been blocked**
         - **Should not have been blocked**
     - **Recommended steps for email submissions**: Contains links to related actions. For example:
@@ -810,10 +810,10 @@ AI-powered Submissions Response provides generative AI explanations for admin an
 
 When you disagree with the verdict of an email or URL you submitted to Microsoft, you can dispute the verdict for eligible items. *Disputing* the item is different from *resubmitting* the item:
 
-- **Dispute**: Select ![](media/defender-portal-icon-create.png)**Dispute submission result**to dispute eligible items.
+- **Dispute**: Select ![](media/defender-portal-icon-create.png)**Dispute submission result** to dispute eligible items.
     - The original verdict and history are retained.
     - You can dispute an item only once.
-- **Resubmit**: Select ![](media/defender-portal-icon-create.png)**Submit to Microsoft for analysis**to resubmit eligible items.
+- **Resubmit**: Select ![](media/defender-portal-icon-create.png)**Submit to Microsoft for analysis** to resubmit eligible items.
     - The analysis starts over with no previous verdict or history.
     - You can resubmit an item multiple times.
 
@@ -1004,7 +1004,7 @@ The next sections in the details flyout are related to user reported submissions
 
 - **Result details** section:
 
-    - **Result**: Contains the **Result**value for the submission. For example:
+    - **Result**: Contains the **Result** value for the submission. For example:
         - **Should not have been blocked**
         - **Allowed due to user overrides**
         - **Allowed due to a rule**
@@ -1030,7 +1030,7 @@ If the **Result** value is **Phish simulation**, the details flyout might contai
 
 - **Result details** section
 - **Reported message details** section
-- **Email details**section with the following values:
+- **Email details** section with the following values:
     - **Network Message ID**
     - **Sender**
     - **Sent date**
@@ -1058,7 +1058,7 @@ The next sections in the details flyout are related to user reported Teams submi
 
 - **Submission results** section:
 
-    - **Result**: Contains the **Result**value for the submission. For example:
+    - **Result**: Contains the **Result** value for the submission. For example:
         - **Should not have been blocked**
         - **Not submitted to Microsoft**
     - **Recommended steps for email submissions**: Contains links to related actions. For example:
@@ -1083,7 +1083,7 @@ If the **Result** value is **Phish simulation**, the details flyout might contai
 
 - **Result details** section
 - **Reported message details** section
-- **Email details**section with the following values:
+- **Email details** section with the following values:
     - **Network Message ID**
     - **Sender**
     - **Sent date**

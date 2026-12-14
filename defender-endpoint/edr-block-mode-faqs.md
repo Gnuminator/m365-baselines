@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/defender-endpoint/edr-block-mode-faqs
-read_on: 2026-12-12
-checked_on: 2026-12-12
+read_on: 2026-12-14
+checked_on: 2026-12-14
 etag: "waySKUi2bO3Mg9It91iewVWc/v8="
 last_modified: Sat, 05 Dec 2026 08:37:56 GMT
 learn_updated_at: 2026-12-05T08:32:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/defender-endpoint/edr-block-mode-faqs
-sha256: 151c522ba73cdf975c271a6780c10aa55eb1b81b395088c8f64e7429fa54477a
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: 5cdcc9064e27b1ebb6c2b2fa1d1cbf3aeae7f60f556a19ae230d672336a821f8
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Endpoint detection and response (EDR) in block mode frequently asked questions (FAQ) - Microsoft Defender for Endpoint
 
@@ -55,7 +55,7 @@ To confirm whether Microsoft Defender Antivirus is running in active or passive 
 
 | Method | Procedure |
 | --- | --- |
-| PowerShell | 1. Select the Start menu, begin typing `PowerShell`, and then open Windows PowerShell in the results.2. Type `Get-MpComputerStatus`.3. In the list of results, in the **AMRunningMode** row, look for one of the following values:- `Normal`- `Passive Mode`To learn more, see [Get-MpComputerStatus](/en-us/powershell/module/defender/get-mpcomputerstatus). |
+| PowerShell | 1. Select the Start menu, begin typing `PowerShell`, and then open Windows PowerShell in the results. 2. Type `Get-MpComputerStatus`.3. In the list of results, in the **AMRunningMode** row, look for one of the following values: - `Normal` - `Passive Mode` To learn more, see [Get-MpComputerStatus](/en-us/powershell/module/defender/get-mpcomputerstatus). |
 | Command Prompt | 1. Select the Start menu, begin typing `Command Prompt`, and then open Windows Command Prompt in the results.<br>2. Type `sc query windefend`.<br>3. In the list of results, in the **STATE** row, confirm that the service is running. |
 
 ## How do I confirm that EDR in block mode is turned on with Microsoft Defender Antivirus in passive mode?

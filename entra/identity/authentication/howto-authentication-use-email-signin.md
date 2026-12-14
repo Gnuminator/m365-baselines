@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/entra/identity/authentication/howto-authentication-use-email-signin
-read_on: 2026-12-12
-checked_on: 2026-12-12
+read_on: 2026-12-14
+checked_on: 2026-12-14
 etag: "sE2kgCyFqjDrk4r+AKs+kY9skCY="
 last_modified: Sat, 05 Dec 2026 09:53:03 GMT
 learn_updated_at: 2026-02-13T06:06:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/authentication/howto-authentication-use-email-signin
-sha256: 41103468125ada46d2bd7cb7bcc8263ebef306b4d21c93ac50457911042874a3
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: 61f320fea5b363958c428241cb9b683fb441a6df1c34d5878a4c1bb113632ec1
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Sign-in to Microsoft Entra ID with email as an alternate login ID - Microsoft Entra ID
 
@@ -36,7 +36,7 @@ Here's what you need to know about email as an alternate login ID:
 
 - The feature is available in Microsoft Entra ID Free edition and higher.
 - The feature enables sign-in with *ProxyAddresses*, in addition to UPN, for cloud-authenticated Microsoft Entra users. More on how this applies to Microsoft Entra business-to-business (B2B) collaboration in the B2B section.
-- When a user signs in with a non-UPN email, the `unique_name` and `preferred_username` claims (if present) in the [ID token](../../identity-platform/id-tokens)will return the non-UPN email.
+- When a user signs in with a non-UPN email, the `unique_name` and `preferred_username` claims (if present) in the [ID token](../../identity-platform/id-tokens) will return the non-UPN email.
     - If the non-UPN email in use becomes stale (no longer belongs to the user), these claims will return the UPN instead.
 - The feature supports managed authentication with Password Hash Sync (PHS) or Pass-Through Authentication (PTA).
 - There are two options for configuring the feature:

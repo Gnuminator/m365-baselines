@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/azure/sentinel/create-manage-use-automation-rules
-read_on: 2026-12-12
-checked_on: 2026-12-12
+read_on: 2026-12-14
+checked_on: 2026-12-14
 etag: "LA8eqXsMWGOrNIPY06DKuXHGjX8="
 last_modified: Sat, 05 Dec 2026 08:55:01 GMT
 learn_updated_at: 2026-12-05T08:32:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/azure/sentinel/create-manage-use-automation-rules
-sha256: c1f94bcdd05374688defd02d3d9e2c76436e9d6a5abc61b99e19a8bbbc68cf5a
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: 167d095685cb0ca8de4c79ea0dc770d561b66df216bc043a960f86c6ad09c2a3
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Create and use Microsoft Sentinel automation rules to manage response
 
@@ -51,8 +51,8 @@ The following table shows the different possible scenarios that cause an automat
 
 | Trigger type | Events that cause the rule to run |
 | --- | --- |
-| **When incident is created** | **Microsoft Defender portal:**- A new incident is created in the Microsoft Defender portal.**Microsoft Sentinel not onboarded to the Defender portal:**- A new incident is created by an analytics rule.- An incident is ingested from Microsoft Defender XDR.- A new incident is created manually. |
-| **When incident is updated** | - An incident's status is changed (closed/reopened/triaged).- An incident's owner is assigned or changed.- An incident's severity is raised or lowered.- Alerts are added to an incident.- Comments, tags, or tactics are added to an incident. |
+| **When incident is created** | **Microsoft Defender portal:** - A new incident is created in the Microsoft Defender portal. **Microsoft Sentinel not onboarded to the Defender portal:** - A new incident is created by an analytics rule. - An incident is ingested from Microsoft Defender XDR.- A new incident is created manually. |
+| **When incident is updated** | - An incident's status is changed (closed/reopened/triaged). - An incident's owner is assigned or changed. - An incident's severity is raised or lowered. - Alerts are added to an incident. - Comments, tags, or tactics are added to an incident. |
 | **When alert is created** | - An alert is created by a Microsoft Sentinel **Scheduled** or **NRT** analytics rule. |
 
 Note
@@ -155,23 +155,23 @@ To define your conditions:
 
     | Property | Operator set |
     | --- | --- |
-    | - Title- Description- All listed entity properties (see [supported entity properties](automation-rule-reference)) | - Equals/Does not equal- Contains/Does not contain- Starts with/Does not start with- Ends with/Does not end with |
-    | - Tag (See [individual vs. collection](automate-incident-handling-with-automation-rules#tag-property-individual-vs-collection)) | Any individual tag:- Equals/Does not equal- Contains/Does not contain- Starts with/Does not start with- Ends with/Does not end withCollection of all tags:- Contains/Does not contain |
-    | - Severity- Status- Custom details key | - Equals/Does not equal |
-    | - Tactics- Alert product names- Custom details value- Analytic rule name | - Contains/Does not contain |
+    | - Title - Description - All listed entity properties (see [supported entity properties](automation-rule-reference)) | - Equals/Does not equal - Contains/Does not contain - Starts with/Does not start with- Ends with/Does not end with |
+    | - Tag (See [individual vs. collection](automate-incident-handling-with-automation-rules#tag-property-individual-vs-collection)) | Any individual tag:- Equals/Does not equal - Contains/Does not contain - Starts with/Does not start with- Ends with/Does not end with Collection of all tags: - Contains/Does not contain |
+    | - Severity - Status - Custom details key | - Equals/Does not equal |
+    | - Tactics - Alert product names - Custom details value - Analytic rule name | - Contains/Does not contain |
 
 #### Conditions available with the update trigger
 
     | Property | Operator set |
     | --- | --- |
-    | - Title- Description- All listed entity properties (see [supported entity properties](automation-rule-reference)) | - Equals/Does not equal- Contains/Does not contain- Starts with/Does not start with- Ends with/Does not end with |
-    | - Tag (See [individual vs. collection](automate-incident-handling-with-automation-rules#tag-property-individual-vs-collection)) | Any individual tag:- Equals/Does not equal- Contains/Does not contain- Starts with/Does not start with- Ends with/Does not end withCollection of all tags:- Contains/Does not contain |
-    | - Tag (in addition to above)- Alerts- Comments | - Added |
-    | - Severity- Status | - Equals/Does not equal- Changed- Changed from- Changed to |
+    | - Title - Description - All listed entity properties (see [supported entity properties](automation-rule-reference)) | - Equals/Does not equal - Contains/Does not contain - Starts with/Does not start with- Ends with/Does not end with |
+    | - Tag (See [individual vs. collection](automate-incident-handling-with-automation-rules#tag-property-individual-vs-collection)) | Any individual tag:- Equals/Does not equal - Contains/Does not contain - Starts with/Does not start with- Ends with/Does not end with Collection of all tags: - Contains/Does not contain |
+    | - Tag (in addition to above) - Alerts - Comments | - Added |
+    | - Severity - Status | - Equals/Does not equal - Changed - Changed from- Changed to |
     | - Owner | - Changed. If an incident's owner is updated via API, you must include the [*userPrincipalName* or *ObjectID*](/en-us/rest/api/securityinsights/automation-rules/get#incidentownerinfo) for the change to be detected by automation rules. |
     | - Updated by- Custom details key | - Equals/Does not equal |
-    | - Tactics | - Contains/Does not contain- Added |
-    | - Alert product names- Custom details value- Analytic rule name | - Contains/Does not contain |
+    | - Tactics | - Contains/Does not contain - Added |
+    | - Alert product names - Custom details value - Analytic rule name | - Contains/Does not contain |
 
 #### Conditions available with the alert trigger
 
@@ -315,5 +315,5 @@ Playbook actions within an automation rule might be treated differently under so
 | Playbook run time | Automation rule advances to the next action... |
 | --- | --- |
 | Less than a second | Immediately after playbook is completed |
-| Less than two minutes | Up to two minutes after playbook began running,but no more than 10 seconds after the playbook is completed |
-| More than two minutes | Two minutes after playbook began running,regardless of whether or not it was completed |
+| Less than two minutes | Up to two minutes after playbook began running, but no more than 10 seconds after the playbook is completed |
+| More than two minutes | Two minutes after playbook began running, regardless of whether or not it was completed |

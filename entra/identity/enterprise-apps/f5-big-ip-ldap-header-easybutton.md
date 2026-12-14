@@ -1,20 +1,20 @@
 ---
 source: https://learn.microsoft.com/entra/identity/enterprise-apps/f5-big-ip-ldap-header-easybutton
-read_on: 2026-12-12
-checked_on: 2026-12-12
+read_on: 2026-12-14
+checked_on: 2026-12-14
 etag: "ddNJShD6J7uyAzSbovhGUpQ+MKI="
 last_modified: Mon, 07 Dec 2026 09:54:09 GMT
 learn_updated_at: 2026-12-07T08:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/enterprise-apps/f5-big-ip-ldap-header-easybutton
-sha256: 78512ed6c9eada198cbb01848e7d5940520da05f74c905837103bef6815b89b9
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: 157a82e665e7158a915584f648b8b691dd53052db5ccab17db1d3fc4ba60e108
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Configure the F5 BIG-IP Easy Button for Header-based and LDAP SSO - Microsoft Entra ID
 
 In this article, you can learn to secure header and LDAP-based applications using Microsoft Entra ID, by using the F5 BIG-IP Easy Button Guided Configuration 16.1. Integrating a BIG-IP with Microsoft Entra ID provides many benefits:
 
-- Improved governance: See, [Zero Trust framework to enable remote work](https://www.microsoft.com/security/blog/2020/04/02/announcing-microsoft-zero-trust-assessment-tool/)and learn more about Microsoft Entra pre-authentication
+- Improved governance: See, [Zero Trust framework to enable remote work](https://www.microsoft.com/security/blog/2020/04/02/announcing-microsoft-zero-trust-assessment-tool/) and learn more about Microsoft Entra pre-authentication
     - See also, [What is Conditional Access?](../conditional-access/overview) to learn about how it helps enforce organizational policies
 - Full single sign-on (SSO) between Microsoft Entra ID and BIG-IP published services
 - Manage identities and access from one control plane, the [Microsoft Entra admin center](https://entra.microsoft.com)

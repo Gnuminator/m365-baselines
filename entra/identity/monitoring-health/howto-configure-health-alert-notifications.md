@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/entra/identity/monitoring-health/howto-configure-health-alert-notifications
-read_on: 2026-12-12
-checked_on: 2026-12-12
+read_on: 2026-12-14
+checked_on: 2026-12-14
 etag: "WCUyXufTKcAXwDkS+Zj5r3C/NVg="
 last_modified: Mon, 07 Dec 2026 09:55:38 GMT
 learn_updated_at: 2026-12-07T08:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/monitoring-health/howto-configure-health-alert-notifications
-sha256: 7533185a124c065c1e89a671971768e73f9f81537f34e40c51bc97c786178995
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: 6e6a1f605e5b5fdfc17cb105a8cbeac5b8d2143e46c52b8ad09b65e0862ec444
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # How to configure Health notifications (preview) - Microsoft Entra ID
 
@@ -25,7 +25,7 @@ Microsoft Entra Health scenario monitoring and alerts are currently in PREVIEW. 
 There are different roles, permissions, and license requirements to view health monitoring signals and configure and receive alerts. We recommend using a role with least privilege access to align with the [Zero Trust guidance](/en-us/security/zero-trust/zero-trust-overview).
 
 - A tenant with a [Microsoft Entra P1 or P2 license](../../fundamentals/get-started-premium) is required to *view* the Microsoft Entra health scenario monitoring signals.
-- A tenant with both a non-trial [Microsoft Entra P1 or P2 license](../../fundamentals/get-started-premium)*and* at least 100 monthly active users is required to *view alerts* and *receive alert notifications*.
+- A tenant with both a non-trial [Microsoft Entra P1 or P2 license](../../fundamentals/get-started-premium) *and* at least 100 monthly active users is required to *view alerts* and *receive alert notifications*.
 - The [Reports Reader](../role-based-access-control/permissions-reference#reports-reader) role is the least privileged role required to *view scenario monitoring signals, alerts, and alert configurations*.
 - The [Helpdesk Administrator](../role-based-access-control/permissions-reference#helpdesk-administrator) is the least privileged role required to *update alerts* and *update alert notification configurations*.
 - The `Group.Read.All` permission is the least privileged permission required to *view groups*.

@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/entra/identity/devices/troubleshoot-device-dsregcmd
-read_on: 2026-12-12
-checked_on: 2026-12-12
+read_on: 2026-12-14
+checked_on: 2026-12-14
 etag: "hocs6ZQOAWq4E3mENhI8lj6U1yY="
 last_modified: Tue, 08 Dec 2026 08:50:31 GMT
 learn_updated_at: 2026-12-08T08:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/devices/troubleshoot-device-dsregcmd
-sha256: 3fe8208736cebac9808e9a87d8698a30523a289a888961249e529d3304177755
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: a421a86dd724ff8a35fa47e6bdf703fbbbdf4d40cefcee6af0645ead6efb4938
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Troubleshoot devices by using the dsregcmd command - Microsoft Entra ID
 
@@ -193,7 +193,7 @@ The following PRT diagnostics fields were added in the Windows 10 May 2021 updat
 - The diagnostics information that's displayed in the **AzureAdPrt** field is for Microsoft Entra PRT acquisition or refresh, and the diagnostics information that's displayed in the **EnterprisePrt** field is for Enterprise PRT acquisition or refresh.
 - The diagnostics information is displayed only if the acquisition or refresh failure happened after the last successful PRT update time (AzureAdPrtUpdateTime/EnterprisePrtUpdateTime). On a shared device, this diagnostics information could be from a different user's login attempt.
 
-- **AcquirePrtDiagnostics**: Set the state to *PRESENT*if the acquired PRT diagnostics information is present in the logs.
+- **AcquirePrtDiagnostics**: Set the state to *PRESENT* if the acquired PRT diagnostics information is present in the logs.
     - This field is skipped if no diagnostics information is available.
 - **Previous Prt Attempt**: The local time, in UTC, at which the failed PRT attempt occurred.
 - **Attempt Status**: The client error code that's returned (HRESULT).
@@ -206,7 +206,7 @@ The following PRT diagnostics fields were added in the Windows 10 May 2021 updat
 - **HTTP Status**: The HTTP status returned by the endpoint.
 - **Server Error Code**: The error code from the server.
 - **Server Error Description**: The error message from the server.
-- **RefreshPrtDiagnostics**: Set the state to *PRESENT*if the acquired PRT diagnostics information is present in the logs.
+- **RefreshPrtDiagnostics**: Set the state to *PRESENT* if the acquired PRT diagnostics information is present in the logs.
     - This field is skipped if no diagnostics information is available.
     - The diagnostics information fields are same as **AcquirePrtDiagnostics**.
 

@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/entra/identity/conditional-access/concept-conditional-access-users-groups
-read_on: 2026-12-12
-checked_on: 2026-12-12
+read_on: 2026-12-14
+checked_on: 2026-12-14
 etag: "4X1QHYBw1WQTaxnVALzJ+O+728w="
 last_modified: Sat, 05 Dec 2026 08:46:27 GMT
 learn_updated_at: 2026-05-18T22:35:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/conditional-access/concept-conditional-access-users-groups
-sha256: 568ceda412b7d71ce9017e38e0258fd1149794acd14d42a97042f36d642f6977
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: fb015a9e476415c28b544a14a7f08a5c3a09939a1ddb85dc1e2b9c16d4fc31d5
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Conditional Access Setup: Users, Groups, Agents, and Workload Identities - Microsoft Entra ID
 
@@ -37,7 +37,7 @@ The following options are available when creating a Conditional Access policy.
             - Other external users, or users not represented by the other user type selections
         - One or more tenants can be specified for the selected user types, or you can specify all tenants.
     - Directory roles
-        - Lets admins select specific [built-in directory roles](../role-based-access-control/permissions-reference)to determine policy assignment. For example, organizations might create a more restrictive policy on users actively assigned a privileged role. Other role types aren't supported, including administrative unit-scoped roles and custom roles.
+        - Lets admins select specific [built-in directory roles](../role-based-access-control/permissions-reference) to determine policy assignment. For example, organizations might create a more restrictive policy on users actively assigned a privileged role. Other role types aren't supported, including administrative unit-scoped roles and custom roles.
             - Conditional Access allows admins to select some [roles that are listed as deprecated](../role-based-access-control/permissions-reference#deprecated-roles). These roles still appear in the underlying API and we allow admins to apply policy to them.
     - Users and groups
         - Allows targeting of specific sets of users. For example, organizations can select a group that contains all members of the HR department when an HR app is selected as the cloud app. A group can be any type of user group in Microsoft Entra ID, including dynamic or assigned security and distribution groups. Policy is applied to nested users and groups.

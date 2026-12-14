@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/entra/identity/hybrid/connect/how-to-connect-health-agent-install
-read_on: 2026-12-12
-checked_on: 2026-12-12
+read_on: 2026-12-14
+checked_on: 2026-12-14
 etag: "KT4iX0dmN4j6zuVngsJYakCuKS4="
 last_modified: Sat, 05 Dec 2026 09:54:07 GMT
 learn_updated_at: 2026-10-02T17:47:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/hybrid/connect/how-to-connect-health-agent-install
-sha256: 07c7560073683861e753636c9708a5b6df882cafe311457f825af4198abb2d00
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: f27f1d53ae96a2c6f69f8b2cde6fa7bf319ab475c46f55d20c87504628e446d4
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Install the Microsoft Entra Connect Health agents in Microsoft Entra ID - Microsoft Entra ID
 
@@ -34,7 +34,7 @@ The following table lists requirements for using Microsoft Entra Connect Health:
 | Outbound connectivity is based on IP addresses. | For information about firewall filtering based on IP addresses, see [Azure IP ranges](https://www.microsoft.com/download/details.aspx?id=56519). |
 | TLS inspection for outbound traffic is filtered or disabled. | The agent registration step or data upload operations might fail if there's TLS inspection or termination for outbound traffic at the network layer. For more information, see [Set up TLS inspection](/en-us/previous-versions/tn-archive/ee796230%28v=technet.10%29). |
 | Firewall ports on the server are running the agent. | The agent requires the following firewall ports to be open so that it can communicate with the Microsoft Entra Connect Health service endpoints: - TCP port 443 - TCP port 5671 The latest version of the agent doesn't require port 5671. Upgrade to the latest version so that only port 443 is required. For more information, see [Hybrid identity required ports and protocols](reference-connect-ports). |
-| If Internet Explorer enhanced security is enabled, allow specified websites. | If Internet Explorer enhanced security is enabled, allow the following websites on the server where you install the agent:- `https://login.microsoftonline.com`- `https://secure.aadcdn.microsoftonline-p.com`- `https://login.windows.net`- `https://aadcdn.msftauth.net`- The federation server for your organization that's trusted by Microsoft Entra ID (for example, `https://sts.contoso.com`). For more information, see [How to configure Internet Explorer](https://support.microsoft.com/help/815141/internet-explorer-enhanced-security-configuration-changes-the-browsing). If you have a proxy in your network, see the note that appears at the end of this table. |
+| If Internet Explorer enhanced security is enabled, allow specified websites. | If Internet Explorer enhanced security is enabled, allow the following websites on the server where you install the agent: - `https://login.microsoftonline.com` - `https://secure.aadcdn.microsoftonline-p.com` - `https://login.windows.net` - `https://aadcdn.msftauth.net` - The federation server for your organization that's trusted by Microsoft Entra ID (for example, `https://sts.contoso.com`). For more information, see [How to configure Internet Explorer](https://support.microsoft.com/help/815141/internet-explorer-enhanced-security-configuration-changes-the-browsing). If you have a proxy in your network, see the note that appears at the end of this table. |
 | PowerShell version 5.0 or later is installed. | Windows Server 2016 includes PowerShell version 5.0. |
 
 Important
@@ -63,8 +63,8 @@ These URLs allow communication with Microsoft Entra Connect Health service endpo
 
 | Domain environment | Required Azure service endpoints |
 | --- | --- |
-| General public | - `*.blob.core.windows.net`- `*.aadconnecthealth.azure.com`- `*.servicebus.windows.net` - Port: 5671 (If 5671 is blocked, the agent falls back to 443, but we recommend that you use port 5671. This endpoint isn't required in the latest version of the agent.)- `*.adhybridhealth.azure.com/`- `https://management.azure.com`- `https://login.windows.net`- `https://login.microsoftonline.com`- `https://secure.aadcdn.microsoftonline-p.com`- `https://www.office.com` (This endpoint is used only for discovery purposes during registration.)- `https://aadcdn.msftauth.net`- `https://aadcdn.msauth.net`- `https://autoupdate.msappproxy.net`- `http://www.microsoft.com`- `https://www.microsoft.com` |
-| Azure Government | - `*.blob.core.usgovcloudapi.net`- `*.servicebus.usgovcloudapi.net`- `*.aadconnecthealth.microsoftazure.us`- `https://management.usgovcloudapi.net`- `https://login.microsoftonline.us`- `https://secure.aadcdn.microsoftonline-p.com`- `https://www.office.com` (This endpoint is used only for discovery purposes during registration.)- `https://aadcdn.msftauth.net`- `https://aadcdn.msauth.net`- `https://autoupdate.msappproxy.us`- `http://www.microsoft.com`- `https://www.microsoft.com` |
+| General public | - `*.blob.core.windows.net` - `*.aadconnecthealth.azure.com` - `*.servicebus.windows.net` - Port: 5671 (If 5671 is blocked, the agent falls back to 443, but we recommend that you use port 5671. This endpoint isn't required in the latest version of the agent.) - `*.adhybridhealth.azure.com/` - `https://management.azure.com` - `https://login.windows.net` - `https://login.microsoftonline.com` - `https://secure.aadcdn.microsoftonline-p.com` - `https://www.office.com` (This endpoint is used only for discovery purposes during registration.) - `https://aadcdn.msftauth.net` - `https://aadcdn.msauth.net` - `https://autoupdate.msappproxy.net` - `http://www.microsoft.com` - `https://www.microsoft.com` |
+| Azure Government | - `*.blob.core.usgovcloudapi.net` - `*.servicebus.usgovcloudapi.net` - `*.aadconnecthealth.microsoftazure.us` - `https://management.usgovcloudapi.net` - `https://login.microsoftonline.us` - `https://secure.aadcdn.microsoftonline-p.com` - `https://www.office.com` (This endpoint is used only for discovery purposes during registration.) - `https://aadcdn.msftauth.net` - `https://aadcdn.msauth.net` - `https://autoupdate.msappproxy.us` - `http://www.microsoft.com` - `https://www.microsoft.com` |
 
 ## Download the agents
 

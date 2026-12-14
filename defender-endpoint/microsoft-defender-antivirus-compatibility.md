@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/defender-endpoint/microsoft-defender-antivirus-compatibility
-read_on: 2026-12-12
-checked_on: 2026-12-12
+read_on: 2026-12-14
+checked_on: 2026-12-14
 etag: "njpdlJo9LcPHBUrXTKBumv5CcvU="
 last_modified: Fri, 04 Dec 2026 02:32:26 GMT
 learn_updated_at: 2026-11-17T23:36:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/defender-endpoint/microsoft-defender-antivirus-compatibility
-sha256: 529a685ac3762aec10f71659afad25b62abf9bf702f49431b3dbf66b57ff09b3
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: c4b8e17249c5c7ae3226ea76b858be09e122b38446b5c6674f93f672b7d02421
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Microsoft Defender Antivirus compatibility with other security products - Microsoft Defender for Endpoint
 
@@ -45,8 +45,8 @@ The following table summarizes what to expect:
 | --- | --- | --- |
 | Windows 10 Windows 11 | Microsoft Defender Antivirus | Active mode |
 | Windows 10 Windows 11 | A non-Microsoft antivirus/antimalware solution | Disabled mode (happens automatically)  Note that in Windows 11, if SmartAppControl is enabled, you may observe that Microsoft Defender Antivirus goes into passive mode instead of remaining in disabled mode. However, Microsoft Defender Antivirus entering passive mode because of SmartAppControl is not the same as passive mode on devices onboarded to Microsoft Defender for Endpoint. |
-| Windows Server 2025 Windows Server 2022 Windows Server 2019Windows Server, version 1803, or newer Windows Server 2016 Windows Server 2012 R2 Azure Stack HCI OS, version 23H2 and later | Microsoft Defender Antivirus | Active mode |
-| Windows Server 2025 Windows Server 2022 Windows Server 2019Windows Server, version 1803, or newer Windows Server 2016 Azure Stack HCI OS, version 23H2 and later | A non-Microsoft antivirus/antimalware solution | Disabled(set manually; see the note that follows this table) |
+| Windows Server 2025 Windows Server 2022 Windows Server 2019 Windows Server, version 1803, or newer Windows Server 2016 Windows Server 2012 R2 Azure Stack HCI OS, version 23H2 and later | Microsoft Defender Antivirus | Active mode |
+| Windows Server 2025 Windows Server 2022 Windows Server 2019 Windows Server, version 1803, or newer Windows Server 2016 Azure Stack HCI OS, version 23H2 and later | A non-Microsoft antivirus/antimalware solution | Disabled (set manually; see the note that follows this table) |
 
 If the device is onboarded to Microsoft Defender for Endpoint, you can use Microsoft Defender Antivirus in passive mode. For more information, see Requirements for Microsoft Defender Antivirus to run in passive mode.
 
@@ -151,7 +151,7 @@ Important
 - The following table summarizes the features and capabilities that are actively working or not, according to whether Microsoft Defender Antivirus is in active mode, passive mode, or disabled/uninstalled. This table is designed to be informational only.
 - **Do not turn off capabilities**, such as real-time protection, cloud-delivered protection, or limited periodic scanning if you are using Microsoft Defender Antivirus in passive mode, or if you are using [EDR in block mode](edr-in-block-mode), which works behind the scenes to detect and remediate malicious artifacts that were detected post-breach.
 
-| Protection | Microsoft Defender Antivirus(*Active mode*) | Microsoft Defender Antivirus(*Passive mode*) | Microsoft Defender Antivirus(*Disabled or uninstalled*) |
+| Protection | Microsoft Defender Antivirus (*Active mode*) | Microsoft Defender Antivirus (*Passive mode*) | Microsoft Defender Antivirus (*Disabled or uninstalled*) |
 | --- | --- | --- | --- |
 | [Real-time protection](configure-real-time-protection-microsoft-defender-antivirus) | Yes | See note 1 | No |
 | [Cloud-delivered protection](cloud-protection-configure) | Yes | No | No |

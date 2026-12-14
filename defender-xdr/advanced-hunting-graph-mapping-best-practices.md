@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/defender-xdr/advanced-hunting-graph-mapping-best-practices
-read_on: 2026-12-12
-checked_on: 2026-12-12
-etag: "6r90RuKs7V1XPCtt2Udz7M+LsXo="
-last_modified: Sat, 05 Dec 2026 09:23:31 GMT
-learn_updated_at: 2026-12-05T08:32:00.0000000Z
+read_on: 2026-12-14
+checked_on: 2026-12-14
+etag: "Xl6FQoHaji867/JBRJTMJ3YpAWc="
+last_modified: Mon, 14 Dec 2026 13:40:28 GMT
+learn_updated_at: 2026-12-14T08:35:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/defender-xdr/advanced-hunting-graph-mapping-best-practices
-sha256: b02c3e54603d4901b24eff0344baa89b754ae844481a6765dfb44fbb55ecc23a
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: b5c955f92036008a4de6b56a90b4a057ca7c7180d86f05d5ac00cf98477ac061
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Best practices for graph mapping in advanced hunting - Microsoft Defender XDR
 
@@ -96,7 +96,7 @@ Each edge supports one optional condition. For every result row, the edge is cre
 
 Tip
 
-**Example**: Set the condition to `RemoteIP`**not empty** to create `ConnectedTo` edges only for rows that contain a remote IP address.
+**Example**: Set the condition to `RemoteIP` **not empty** to create `ConnectedTo` edges only for rows that contain a remote IP address.
 
 If the decision requires several checks, create one derived column in the query and apply the edge condition to that column.
 

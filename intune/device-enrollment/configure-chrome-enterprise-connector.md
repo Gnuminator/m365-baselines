@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/intune/device-enrollment/configure-chrome-enterprise-connector
-read_on: 2026-12-12
-checked_on: 2026-12-12
+read_on: 2026-12-14
+checked_on: 2026-12-14
 etag: "CkbPrzQch6Yz3/KXtsSUVCWXG+E="
 last_modified: Fri, 04 Dec 2026 21:45:15 GMT
 learn_updated_at: 2026-11-11T08:32:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/device-enrollment/configure-chrome-enterprise-connector
-sha256: 780deb6b758276078b7d04dc9ef5d559c085dec323ee2e9f58a8b6596770965a
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: 6d13bffa5eca93878d58c4526711a57a36ca8aca8dec6422b65436cd23091ecf
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Configure ChromeOS connector for Microsoft Intune - Microsoft Intune
 
@@ -47,7 +47,7 @@ Devices must be enrolled before you can see them in the admin center. Enrollment
     3. Select **MANAGE DOMAIN WIDE DELEGATION**.
     4. Select **Add new** to create the API client for your connection.
     5. In the Microsoft Intune admin center, copy the Client ID and OAuth Scopes.
-    6. Return to the Google Admin console and paste each value in the **Client ID** and **OAutho scopes (comma-delimited)** spaces, respectively. Intune requires the following scopes: `https://www.googleapis.com/auth/admin.directory.device.chromeos``https://www.googleapis.com/auth/admin.directory.user.readonly``https://www.googleapis.com/auth/admin.directory.orgunit.readonly`
+    6. Return to the Google Admin console and paste each value in the **Client ID** and **OAutho scopes (comma-delimited)** spaces, respectively. Intune requires the following scopes: `https://www.googleapis.com/auth/admin.directory.device.chromeos` `https://www.googleapis.com/auth/admin.directory.user.readonly` `https://www.googleapis.com/auth/admin.directory.orgunit.readonly`
     7. Select **Authorize** to save all changes.
 5. Return to the Microsoft Intune admin center and select **Launch Google to connect now.**
 6. When prompted to authenticate with your organization's Google Enterprise domain, use your Google Admin account. The Google Admin account appears in Google Workspace audit logs for all actions applied to ChromeOS devices in the Intune admin center. Your account must have:

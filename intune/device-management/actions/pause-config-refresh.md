@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/intune/device-management/actions/pause-config-refresh
-read_on: 2026-12-12
-checked_on: 2026-12-12
+read_on: 2026-12-14
+checked_on: 2026-12-14
 etag: "suLInQ6lSzWnMHdrfGg1RGqFNBs="
 last_modified: Fri, 04 Dec 2026 08:29:24 GMT
 learn_updated_at: 2026-09-28T17:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/device-management/actions/pause-config-refresh
-sha256: 630aa5b94f883e89d8489a166db1f659a9f1d442ecbbdfb1272b05460344eb93
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: fe844e1b5aa9dd027c9b30e8174ef8732d34599012c77ccd4905d46702a5382d
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Device Action: Pause Config Refresh - Microsoft Intune
 
@@ -44,7 +44,7 @@ With the pause Config Refresh action, IT admins can suspend policy refresh for a
 > To run this action, use an account with at least one of the following roles:
 >
 > - [Intune Administrator](/en-us/entra/identity/role-based-access-control/permissions-reference#intune-administrator)
-> - [Custom role](/en-us/intune/fundamentals/role-based-access-control/create-custom-role)that includes:
+> - [Custom role](/en-us/intune/fundamentals/role-based-access-control/create-custom-role) that includes:
 >     - The permission **Remote tasks/Run Pause Configuration Refresh**
 >     - Permissions that provide visibility into and access to managed devices in Intune (for example, Organization/Read, Managed devices/Read)
 >

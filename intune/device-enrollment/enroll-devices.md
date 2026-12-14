@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/intune/device-enrollment/enroll-devices
-read_on: 2026-12-12
-checked_on: 2026-12-12
+read_on: 2026-12-14
+checked_on: 2026-12-14
 etag: "N8LOMskIkWbOUVisGQDcYboWI0w="
 last_modified: Fri, 04 Dec 2026 02:37:51 GMT
 learn_updated_at: 2026-11-12T08:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/device-enrollment/enroll-devices
-sha256: 3aa3200ca9227212d35d774f1c1aabed675d0290a289d3da195d3d0fa24bb0cc
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: c8c4614616a17ce0b3bcf8a5e1c2ab0bd9f0117c47702b30d9f473d3578d7322
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Step 5 – Enroll devices in Microsoft Intune - Microsoft Intune
 
@@ -80,7 +80,7 @@ Use this feature in the Microsoft Intune admin center to restrict certain device
 - Device platform restrictions: Restrict devices based on device platform, version, manufacturer, or ownership type.
 - Device limit restrictions: Restrict the number of devices a user can enroll in Intune.
 
-Enrollment restrictions aren't available for Linux and some Windows enrollment scenarios. For more information, see [Overview of enrollment restrictions](restrictions).
+Enrollment restrictions aren't available for Linux and some Windows enrollment scenarios. For more information, see [Overview of enrollment restrictions](restrictions) .
 
 ### Create terms and conditions policy
 

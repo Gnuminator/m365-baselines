@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/entra/identity/users/clean-up-stale-guest-accounts
-read_on: 2026-12-12
-checked_on: 2026-12-12
+read_on: 2026-12-14
+checked_on: 2026-12-14
 etag: "uOI+6pyo+f7ksHf1FNfaaGbEbpY="
 last_modified: Sat, 05 Dec 2026 09:59:03 GMT
 learn_updated_at: 2026-11-19T23:37:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/users/clean-up-stale-guest-accounts
-sha256: b86469b6ba8fb100a84e8854be1e864e77ea12d456bd94adee5d695aa01b09cd
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: d2c4b1a31e40688d6f47cd5a8ad92b343d1ba92327a21c1c4f6c9435103307c7
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Monitor and clean up stale guest accounts - Microsoft Entra ID
 
@@ -81,7 +81,7 @@ The report with guest insights can be downloaded by using **Download all data**.
     | Stage duration (in days) | Enter the number of days |
     | **Second stage review** |  |
     | Select reviewers | **Group owner(s)** or **Selected user(s) or group(s)** |
-    | Stage duration (in days) | Enter the number of days.(Optional) Specify a fallback reviewer. |
+    | Stage duration (in days) | Enter the number of days. (Optional) Specify a fallback reviewer. |
     | **Specify recurrence of review** |  |
     | Review recurrence | Select your preference from the drop-down |
     | Start date | Select a date |
@@ -138,7 +138,7 @@ The report with guest insights can be downloaded by using **Download all data**.
     | Property | Value |
     | --- | --- |
     | **Specify reviewers** |  |
-    | Select reviewers | Select **Group owner(s)** or a user or group.(Optional) To enable the process to remain automated, select a reviewer who will take no action. |
+    | Select reviewers | Select **Group owner(s)** or a user or group. (Optional) To enable the process to remain automated, select a reviewer who will take no action. |
     | **Specify recurrence of review** |  |
     | Duration (in days) | Enter or select a value based on your preference |
     | Review recurrence | Select your preference from the drop-down |

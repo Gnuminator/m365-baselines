@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/intune/advanced-analytics/ref-data-platform-schema
-read_on: 2026-12-12
-checked_on: 2026-12-12
+read_on: 2026-12-14
+checked_on: 2026-12-14
 etag: "JoEp7CNroa2iAaEBYzZIDSuW7O4="
 last_modified: Fri, 04 Dec 2026 05:00:56 GMT
 learn_updated_at: 2026-10-27T17:33:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/advanced-analytics/ref-data-platform-schema
-sha256: a98e75e82465b13b29f049286169ae6c6edb8c94a345923ff2d2f4c1bd5ede09
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: 16b4afbdf993a8e7d959cd92c4cf870d5c01e6e4bbe13a171da5b1aec8d8ffb4
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Intune Data Platform Schema - Microsoft Intune
 
@@ -31,7 +31,7 @@ For entities that include Android data, the following platforms are supported:
 ## `AppleAccessibility`
 
 >
-> **Description**: Reports accessibility settings on Apple devices.**Supported platforms**: iOS, iPadOS
+> **Description**: Reports accessibility settings on Apple devices. **Supported platforms**: iOS, iPadOS
 
 These properties are available on supervised devices running iOS 16 or later or iPadOS 16 or later.
 
@@ -49,7 +49,7 @@ These properties are available on supervised devices running iOS 16 or later or 
 ## `AppleAutoSetupAdminAccounts`
 
 >
-> **Description**: Provides basic account information on Apple devices**Supported platforms**: iOS, iPadOS, macOS**Supported for**: Device query for multiple devices.
+> **Description**: Provides basic account information on Apple devices **Supported platforms**: iOS, iPadOS, macOS **Supported for**: Device query for multiple devices.
 
 | Property | Type | Description | Platform |
 | --- | --- | --- | --- |
@@ -59,7 +59,7 @@ These properties are available on supervised devices running iOS 16 or later or 
 ## `AppleContentCache`
 
 >
-> **Description**: Reports content caching configuration, storage usage, and service status.**Supported platforms**: macOS
+> **Description**: Reports content caching configuration, storage usage, and service status. **Supported platforms**: macOS
 
 These properties require macOS 27 or later.
 
@@ -88,7 +88,7 @@ These properties require macOS 27 or later.
 ## `AppleContentCacheParent`
 
 >
-> **Description**: Reports information about parent content caches.**Supported platforms**: macOS
+> **Description**: Reports information about parent content caches. **Supported platforms**: macOS
 
 These properties require macOS 27 or later.
 
@@ -103,7 +103,7 @@ These properties require macOS 27 or later.
 ## `AppleContentCachePeer`
 
 >
-> **Description**: Reports information about peer content caches.**Supported platforms**: macOS
+> **Description**: Reports information about peer content caches. **Supported platforms**: macOS
 
 These properties require macOS 27 or later.
 
@@ -119,7 +119,7 @@ These properties require macOS 27 or later.
 ## `AppleDeviceStates`
 
 >
-> **Description**: Apple device state information**Supported platforms**: iOS, iPadOS, macOS**Supported for**: Device query for multiple devices.
+> **Description**: Apple device state information **Supported platforms**: iOS, iPadOS, macOS **Supported for**: Device query for multiple devices.
 
 | Property | Type | Description | Platform |
 | --- | --- | --- | --- |
@@ -136,7 +136,7 @@ These properties require macOS 27 or later.
 ## `AppleEnhancedLogging`
 
 >
-> **Description**: Reports enhanced logging status and session information.**Supported platforms**: iOS, iPadOS, macOS
+> **Description**: Reports enhanced logging status and session information. **Supported platforms**: iOS, iPadOS, macOS
 
 These properties require supervised devices running iOS 27 or later, iPadOS 27 or later, or macOS 27 or later.
 
@@ -149,7 +149,7 @@ These properties require supervised devices running iOS 27 or later, iPadOS 27 o
 ## `AppleMdmStatus`
 
 >
-> **Description**: Reports mobile device management enrollment and configuration status.**Supported platforms**: iOS, iPadOS, macOS
+> **Description**: Reports mobile device management enrollment and configuration status. **Supported platforms**: iOS, iPadOS, macOS
 
 | Property | Type | Description | Platform |
 | --- | --- | --- | --- |
@@ -161,7 +161,7 @@ These properties require supervised devices running iOS 27 or later, iPadOS 27 o
 ## `AppleSecurity`
 
 >
-> **Description**: Reports security settings on Apple devices.**Supported platforms**: iOS, iPadOS, macOS
+> **Description**: Reports security settings on Apple devices. **Supported platforms**: iOS, iPadOS, macOS
 
 | Property | Type | Description | Platform |
 | --- | --- | --- | --- |
@@ -176,7 +176,7 @@ Note
 ## `AppleSystemHealthStatus`
 
 >
-> **Description**: Reports the health status of device hardware components.**Supported platforms**: iOS, iPadOS
+> **Description**: Reports the health status of device hardware components. **Supported platforms**: iOS, iPadOS
 
 These properties require supervised devices running iOS 27 or later or iPadOS 27 or later. Only components that are present and reportable on the device return a value.
 
@@ -193,7 +193,7 @@ These properties require supervised devices running iOS 27 or later or iPadOS 27
 ## `AppleUpdateSettings`
 
 >
-> **Description**: Determines update settings for Apple devices**Supported platforms**: iOS, iPadOS, macOS**Supported for**: Device query for multiple devices.
+> **Description**: Determines update settings for Apple devices **Supported platforms**: iOS, iPadOS, macOS **Supported for**: Device query for multiple devices.
 
 | Property | Type | Description | Platform |
 | --- | --- | --- | --- |
@@ -211,7 +211,7 @@ These properties require supervised devices running iOS 27 or later or iPadOS 27
 ## `Battery`
 
 >
-> **Description**: Provides details about battery and battery health.**Supported platforms**: Android, iOS, iPadOS, macOS, Windows.**Supported for**: Device query for multiple devices, Inventory.
+> **Description**: Provides details about battery and battery health. **Supported platforms**: Android, iOS, iPadOS, macOS, Windows. **Supported for**: Device query for multiple devices, Inventory.
 
 | Property | Type | Description | Platform |
 | --- | --- | --- | --- |
@@ -231,7 +231,7 @@ On Android, the following Battery properties are available only on Zebra devices
 ## `BiosInfo`
 
 >
-> **Description**: Provides basic BIOS information.**Supported platforms**: Windows**Supported for**: Device query for multiple devices, single device query on-demand, inventory.
+> **Description**: Provides basic BIOS information. **Supported platforms**: Windows **Supported for**: Device query for multiple devices, single device query on-demand, inventory.
 
 | Property | Type | Description | Platform |
 | --- | --- | --- | --- |
@@ -251,7 +251,7 @@ Note
 ## `Bluetooth`
 
 >
-> **Description**: Provides Bluetooth device information.**Supported platforms**: iOS, iPadOS, macOS**Supported for**: Device query for multiple devices.
+> **Description**: Provides Bluetooth device information. **Supported platforms**: iOS, iPadOS, macOS **Supported for**: Device query for multiple devices.
 
 | Property | Type | Description | Supported platforms |
 | --- | --- | --- | --- |
@@ -260,7 +260,7 @@ Note
 ## `Cellular`
 
 >
-> **Description**: Provides cellular information about mobile devices.**Supported platforms**: Android, iOS, iPadOS, macOS**Supported for**: Device query for multiple devices.
+> **Description**: Provides cellular information about mobile devices. **Supported platforms**: Android, iOS, iPadOS, macOS **Supported for**: Device query for multiple devices.
 
 | Property | Type | Description | Supported platforms |
 | --- | --- | --- | --- |
@@ -273,7 +273,7 @@ Note
 ## `Certificate`
 
 >
-> **Description**: Certificate Authorities installed in Keychains/ca-bundles. Only certificates for computers are returned.**Supported platforms**: Windows**Supported for**: Device query for single device (on-demand).
+> **Description**: Certificate Authorities installed in Keychains/ca-bundles. Only certificates for computers are returned. **Supported platforms**: Windows **Supported for**: Device query for single device (on-demand).
 
 | Property | Type | Description | Supported platforms |
 | --- | --- | --- | --- |
@@ -295,7 +295,7 @@ Note
 ## `CPU`
 
 >
-> **Description**: Retrieves CPU hardware info on the machine.**Supported platforms**: Windows**Supported for**: Device query for multiple devices, Single device query on-demand, Inventory.
+> **Description**: Retrieves CPU hardware info on the machine. **Supported platforms**: Windows **Supported for**: Device query for multiple devices, Single device query on-demand, Inventory.
 
 | Property | Type | Description | Supported platforms |
 | --- | --- | --- | --- |
@@ -316,7 +316,7 @@ Note
 ## `DeviceStorage`
 
 >
-> **Description**: Provides basic information about device storage.**Supported platforms**: Android, iOS, iPadOS, macOS**Supported for**: Device query for multiple devices, Inventory.
+> **Description**: Provides basic information about device storage. **Supported platforms**: Android, iOS, iPadOS, macOS **Supported for**: Device query for multiple devices, Inventory.
 
 | Property | Type | Description | Supported platforms |
 | --- | --- | --- | --- |
@@ -326,7 +326,7 @@ Note
 ## `DiskDrive`
 
 >
-> **Description**: Retrieves basic information about the physical disks of a system.**Supported platforms**: Windows**Supported for**: Device query for multiple devices, Single device query on-demand, Inventory.
+> **Description**: Retrieves basic information about the physical disks of a system. **Supported platforms**: Windows **Supported for**: Device query for multiple devices, Single device query on-demand, Inventory.
 
 | Property | Type | Description | Supported platforms |
 | --- | --- | --- | --- |
@@ -345,7 +345,7 @@ Note
 ## `EncryptableVolume`
 
 >
-> **Description**: Retrieves encryptable volume status of the machine.**Supported platforms**: Windows**Supported for**: Device query for multiple devices, Single device query on-demand, Inventory.
+> **Description**: Retrieves encryptable volume status of the machine. **Supported platforms**: Windows **Supported for**: Device query for multiple devices, Single device query on-demand, Inventory.
 
 | Property | Type | Description | Supported platforms |
 | --- | --- | --- | --- |
@@ -360,7 +360,7 @@ Note
 ## `FileInfo`
 
 >
-> **Description**: Lists all file info of the passed file or files under the passed directory.**Supported platforms**: Windows**Supported for**: single device query on-demand.
+> **Description**: Lists all file info of the passed file or files under the passed directory. **Supported platforms**: Windows **Supported for**: single device query on-demand.
 
 Note
 
@@ -385,7 +385,7 @@ This is a parameterized entity where you must pass in the path of the File you w
 ## `LocalGroup`
 
 >
-> **Description**: Lists local user groups.**Supported platforms**: Windows**Supported for**: Single device query on-demand.
+> **Description**: Lists local user groups. **Supported platforms**: Windows **Supported for**: Single device query on-demand.
 
 | Property | Type | Description | Supported platforms |
 | --- | --- | --- | --- |
@@ -396,7 +396,7 @@ This is a parameterized entity where you must pass in the path of the File you w
 ## `LocalUserAccount`
 
 >
-> **Description**: Lists local user accounts.**Supported platforms**: Windows**Supported for**: single device query on-demand.
+> **Description**: Lists local user accounts. **Supported platforms**: Windows **Supported for**: single device query on-demand.
 
 | Property | Type | Description | Supported platforms |
 | --- | --- | --- | --- |
@@ -409,7 +409,7 @@ This is a parameterized entity where you must pass in the path of the File you w
 ## `LogicalDrive`
 
 >
-> **Description**: Details for logical drives on the system. A logical drive generally represents a single partition.**Supported platforms**: Windows**Supported for**: Device query for multiple devices, Single device query on-demand, Inventory.
+> **Description**: Details for logical drives on the system. A logical drive generally represents a single partition. **Supported platforms**: Windows **Supported for**: Device query for multiple devices, Single device query on-demand, Inventory.
 
 | Property | Type | Description | Supported platforms |
 | --- | --- | --- | --- |
@@ -423,7 +423,7 @@ This is a parameterized entity where you must pass in the path of the File you w
 ## `MemoryInfo`
 
 >
-> **Description**: Memory Information.**Supported platforms**: Windows**Supported for**: Device query for multiple devices, Single device query on-demand, Inventory. PhysicalMemoryFreeBytes and VirtualMemoryFreeBytes properties are only supported for single device query on-demand.
+> **Description**: Memory Information. **Supported platforms**: Windows **Supported for**: Device query for multiple devices, Single device query on-demand, Inventory. PhysicalMemoryFreeBytes and VirtualMemoryFreeBytes properties are only supported for single device query on-demand.
 
 | Property | Type | Description | Supported platforms |
 | --- | --- | --- | --- |
@@ -435,7 +435,7 @@ This is a parameterized entity where you must pass in the path of the File you w
 ## `NetworkAdapter`
 
 >
-> **Description**: Provides basic network adapter information.**Supported Features**: Inventory, Device query for multiple devices.**Supported platforms**: Android, iOS, iPadOS, macOS, Windows
+> **Description**: Provides basic network adapter information. **Supported Features**: Inventory, Device query for multiple devices. **Supported platforms**: Android, iOS, iPadOS, macOS, Windows
 
 | Property | Type | Description | Supported platforms |
 | --- | --- | --- | --- |
@@ -456,7 +456,7 @@ On Android Enterprise personally owned devices with a work profile (BYOD), only 
 ## `OsVersion`
 
 >
-> **Description**: A single record containing the operating system name and version of the device.**Supported platforms**: Android, iOS, iPadOS, macOS, Windows**Supported for**: Device query for multiple devices, Single device query on-demand (Windows only), Inventory.
+> **Description**: A single record containing the operating system name and version of the device. **Supported platforms**: Android, iOS, iPadOS, macOS, Windows **Supported for**: Device query for multiple devices, Single device query on-demand (Windows only), Inventory.
 
 | Property | Type | Description | Supported platforms |
 | --- | --- | --- | --- |
@@ -475,7 +475,7 @@ On Android Enterprise personally owned devices with a work profile (BYOD), only 
 ## `Process`
 
 >
-> **Description**: All running processes on the host system.**Supported platforms**: Windows**Supported for**: single device query on-demand.
+> **Description**: All running processes on the host system. **Supported platforms**: Windows **Supported for**: single device query on-demand.
 
 | Property | Type | Description | Supported platforms |
 | --- | --- | --- | --- |
@@ -503,7 +503,7 @@ On Android Enterprise personally owned devices with a work profile (BYOD), only 
 ## `SharediPad`
 
 >
-> **Description**: Details for Shared iPad devices.**Supported platforms**: iPadOS**Supported for**: Device query for multiple devices.
+> **Description**: Details for Shared iPad devices. **Supported platforms**: iPadOS **Supported for**: Device query for multiple devices.
 
 | Property | Type | Description | Supported platforms |
 | --- | --- | --- | --- |
@@ -521,7 +521,7 @@ On Android Enterprise personally owned devices with a work profile (BYOD), only 
 ## `SimInfo`
 
 >
-> **Description**: Information on the SIM cards found on the device**Supported platforms**: Android, iOS, iPadOS, macOS, Windows**Supported for**: Device query for multiple devices, Inventory.
+> **Description**: Information on the SIM cards found on the device **Supported platforms**: Android, iOS, iPadOS, macOS, Windows **Supported for**: Device query for multiple devices, Inventory.
 
 | Property | Type | Description | Supported platforms |
 | --- | --- | --- | --- |
@@ -550,7 +550,7 @@ Note
 ## `SystemEnclosure`
 
 >
-> **Description**: Displays information pertaining to the chassis and its security status.**Supported platforms**: Windows**Supported for**: Device query for multiple devices, Single device query on-demand, Inventory.
+> **Description**: Displays information pertaining to the chassis and its security status. **Supported platforms**: Windows **Supported for**: Device query for multiple devices, Single device query on-demand, Inventory.
 
 Note
 
@@ -575,7 +575,7 @@ Chassis Types property is currently not supported for Inventory or Device query 
 ## `SystemInfo`
 
 >
-> **Description**: System information of the device.**Supported platforms**: Android, iOS, iPadOS, macOS, Windows**Supported for**: single device query on-demand, Device query for multiple devices, Inventory.
+> **Description**: System information of the device. **Supported platforms**: Android, iOS, iPadOS, macOS, Windows **Supported for**: single device query on-demand, Device query for multiple devices, Inventory.
 
 The Apple properties listed in this table aren't supported for device queries.
 
@@ -598,7 +598,7 @@ The Apple properties listed in this table aren't supported for device queries.
 ## `Time`
 
 >
-> **Description**: Provides basic time information.**Supported Features**: Inventory, device query for multiple devices.**Supported platforms**: Windows
+> **Description**: Provides basic time information. **Supported Features**: Inventory, device query for multiple devices. **Supported platforms**: Windows
 
 | Property | Type | Description | Supported platforms |
 | --- | --- | --- | --- |
@@ -607,7 +607,7 @@ The Apple properties listed in this table aren't supported for device queries.
 ## `TPM`
 
 >
-> **Description**: Provides TPM related information of the device.**Supported platforms**: Windows**Supported for**: Device query for multiple devices, Single device query on-demand, Inventory.
+> **Description**: Provides TPM related information of the device. **Supported platforms**: Windows **Supported for**: Device query for multiple devices, Single device query on-demand, Inventory.
 
 | Property | Type | Description | Supported platforms |
 | --- | --- | --- | --- |
@@ -624,7 +624,7 @@ The Apple properties listed in this table aren't supported for device queries.
 ## `VideoController`
 
 >
-> **Description**: Provides video controller and graphics information.**Supported Features**: Inventory, Device query for multiple devices.**Supported platforms**: Windows
+> **Description**: Provides video controller and graphics information. **Supported Features**: Inventory, Device query for multiple devices. **Supported platforms**: Windows
 
 | Property | Type | Description | Supported platforms |
 | --- | --- | --- | --- |
@@ -638,7 +638,7 @@ The Apple properties listed in this table aren't supported for device queries.
 ## `WindowsAppCrashEvent`
 
 >
-> **Description**: Provides App Crash info in Windows event log file Application in look back time.**Supported platforms**: Windows**Supported for**: single device query on-demand.
+> **Description**: Provides App Crash info in Windows event log file Application in look back time. **Supported platforms**: Windows **Supported for**: single device query on-demand.
 
 | Property | Type | Description | Supported platforms |
 | --- | --- | --- | --- |
@@ -652,7 +652,7 @@ The Apple properties listed in this table aren't supported for device queries.
 ## `WindowsDriver`
 
 >
-> **Description**: Details for in-use Windows device drivers. This doesn't display installed but unused drivers.**Supported platforms**: Windows**Supported for**: single device query on-demand.
+> **Description**: Details for in-use Windows device drivers. This doesn't display installed but unused drivers. **Supported platforms**: Windows **Supported for**: single device query on-demand.
 
 | Property | Type | Description | Supported platforms |
 | --- | --- | --- | --- |
@@ -664,13 +664,13 @@ The Apple properties listed in this table aren't supported for device queries.
 | `Class` | string (max 256 characters) | Device/driver class name | Windows |
 | `ProviderName` | string (max 256 characters) | Driver provider | Windows |
 | `Manufacturer` | string (max 256 characters) | Device manufacturer | Windows |
-| `BuildDate`[Win32\PnPSignedDriver class](/en-us/previous-versions/windows/desktop/legacy/aa394354%28v=vs.85%29) | datetime(UTC) | Driver date | Windows |
+| `BuildDate` [Win32\PnPSignedDriver class](/en-us/previous-versions/windows/desktop/legacy/aa394354%28v=vs.85%29) | datetime(UTC) | Driver date | Windows |
 | `Signed` | bool | Whether the driver is signed or not | Windows |
 
 ## `WindowsEvent`
 
 >
-> **Description**: Get Windows Event logs in the specified log name and look back in time.**Supported platforms**: Windows**Supported for**: Single device query on-demand.
+> **Description**: Get Windows Event logs in the specified log name and look back in time. **Supported platforms**: Windows **Supported for**: Single device query on-demand.
 
 Note
 
@@ -689,7 +689,7 @@ When constructing the query, you must specify the log name and look back time, f
 ## `WindowsQfe`
 
 >
-> **Description**: Information about security patches on the device.**Supported platforms**: Windows**Supported for**: Device query for multiple devices, Single device query on-demand, Inventory.
+> **Description**: Information about security patches on the device. **Supported platforms**: Windows **Supported for**: Device query for multiple devices, Single device query on-demand, Inventory.
 
 | Property | Type | Description | **Supported platforms** |
 | --- | --- | --- | --- |
@@ -704,7 +704,7 @@ When constructing the query, you must specify the log name and look back time, f
 ## `WindowsRegistry`
 
 >
-> **Description**: Lists registry under the passed registry key.**Supported platforms**: Windows**Supported for**: single device query on-demand.
+> **Description**: Lists registry under the passed registry key. **Supported platforms**: Windows **Supported for**: single device query on-demand.
 
 Note
 
@@ -720,7 +720,7 @@ You must pass in the registry key you're trying to query. For example, `WindowsR
 ## `WindowsService`
 
 >
-> **Description**: Lists all installed Windows services and their key properties.**Supported platforms**: Windows**Supported for**: Single device query on-demand.
+> **Description**: Lists all installed Windows services and their key properties. **Supported platforms**: Windows **Supported for**: Single device query on-demand.
 
 | Property | Type | Description | Supported platforms |
 | --- | --- | --- | --- |

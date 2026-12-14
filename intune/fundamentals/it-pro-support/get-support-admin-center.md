@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/intune/fundamentals/it-pro-support/get-support-admin-center
-read_on: 2026-12-12
-checked_on: 2026-12-12
+read_on: 2026-12-14
+checked_on: 2026-12-14
 etag: "z/c6KGd2s51DuR02729h/F/193g="
 last_modified: Fri, 04 Dec 2026 08:29:57 GMT
 learn_updated_at: 2026-11-17T23:35:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/fundamentals/it-pro-support/get-support-admin-center
-sha256: 20f6a1295061cfe674376563c440fc59d19924ee2dd9fd109428b61b684df5e3
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: f8beea017918bf42525f15520b4484a9036adf7914833dbcb64628b4c1560427
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Get Support in the Microsoft Intune Admin Center - Microsoft Intune
 
@@ -100,7 +100,7 @@ When you select a support scenario, the admin center displays the **Help and Sup
 
 Note
 
-To access support scenarios in the Intune admin center, your account must have an Azure Active Directory (Azure AD) role that includes the *action***microsoft.office365.supportTickets**.
+To access support scenarios in the Intune admin center, your account must have an Azure Active Directory (Azure AD) role that includes the *action* **microsoft.office365.supportTickets**.
 
 ![Screenshot that shows the How can we help window in the Intune admin center.](media/get-support-admin-center/confirm-management-selection.png)
 

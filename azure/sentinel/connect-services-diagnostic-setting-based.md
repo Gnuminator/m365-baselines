@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/azure/sentinel/connect-services-diagnostic-setting-based
-read_on: 2026-12-12
-checked_on: 2026-12-12
+read_on: 2026-12-14
+checked_on: 2026-12-14
 etag: "PNoyqqzWdkXC3anytIIbhnMqyDc="
 last_modified: Sat, 05 Dec 2026 08:58:28 GMT
 learn_updated_at: 2026-12-05T08:32:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/azure/sentinel/connect-services-diagnostic-setting-based
-sha256: 50f9ac9e24b3b2d7c99c7dcbbc2750d9fa5f231048889ad5c893e67f337e1e13
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: 9e793b61e6ab4e6531702395c2fd7e2200949a919934fb0bdb01a2ff90f6cede
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Connect Microsoft Sentinel to other Microsoft services by using diagnostic settings-based connections
 
@@ -31,9 +31,9 @@ To ingest data into Microsoft Sentinel using diagnostic settings-based connector
 
     | Data connector | Licensing, costs, and other information |
     | --- | --- |
-    | **Azure Activity** | This connector now uses the diagnostic settings pipeline. If you're using the legacy method, you must disconnect the existing subscriptions from the legacy method before setting up the new Azure Activity log connector.1. From the Microsoft Sentinel navigation menu, select **Data connectors**. From the list of connectors, select **Azure Activity**, and then select the **Open connector page** button on the lower right.2. Under the **Instructions** tab, in the **Configuration** section, in step 1, review the list of your existing subscriptions that are connected to the legacy method, and disconnect them all at once by clicking the **Disconnect All** button below.3. Continue setting up the new connector with the instructions in Connect via a standalone diagnostic settings-based connector. |
-    | **Azure DDoS Protection** | - Configured [Azure DDoS Standard protection plan](/en-us/azure/ddos-protection/manage-ddos-protection#create-a-ddos-protection-plan).- Configured [virtual network with Azure DDoS Standard enabled](/en-us/azure/ddos-protection/manage-ddos-protection#enable-ddos-protection-for-a-virtual-network)- Other charges may apply- The **Status** for Azure DDoS Protection Data Connector changes to **Connected** only when the protected resources are under a DDoS attack. |
-    | **Azure Storage Account** | The storage account (parent) resource has within it other (child) resources for each type of storage: files, tables, queues, and blobs. When configuring diagnostics for a storage account, you must select and configure: - The parent account resource, exporting the **Transaction** metric.- Each of the child storage-type resources, exporting all the logs and metrics.You'll only see the storage types that you actually have defined resources for. |
+    | **Azure Activity** | This connector now uses the diagnostic settings pipeline. If you're using the legacy method, you must disconnect the existing subscriptions from the legacy method before setting up the new Azure Activity log connector. 1. From the Microsoft Sentinel navigation menu, select **Data connectors**. From the list of connectors, select **Azure Activity**, and then select the **Open connector page** button on the lower right. 2. Under the **Instructions** tab, in the **Configuration** section, in step 1, review the list of your existing subscriptions that are connected to the legacy method, and disconnect them all at once by clicking the **Disconnect All** button below. 3. Continue setting up the new connector with the instructions in Connect via a standalone diagnostic settings-based connector. |
+    | **Azure DDoS Protection** | - Configured [Azure DDoS Standard protection plan](/en-us/azure/ddos-protection/manage-ddos-protection#create-a-ddos-protection-plan).- Configured [virtual network with Azure DDoS Standard enabled](/en-us/azure/ddos-protection/manage-ddos-protection#enable-ddos-protection-for-a-virtual-network) - Other charges may apply - The **Status** for Azure DDoS Protection Data Connector changes to **Connected** only when the protected resources are under a DDoS attack. |
+    | **Azure Storage Account** | The storage account (parent) resource has within it other (child) resources for each type of storage: files, tables, queues, and blobs. When configuring diagnostics for a storage account, you must select and configure: - The parent account resource, exporting the **Transaction** metric. - Each of the child storage-type resources, exporting all the logs and metrics. You'll only see the storage types that you actually have defined resources for. |
 
 ## Connect via a standalone diagnostic settings-based connector
 

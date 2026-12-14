@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/entra/identity/hybrid/connect/how-to-connect-sync-change-the-configuration
-read_on: 2026-12-12
-checked_on: 2026-12-12
+read_on: 2026-12-14
+checked_on: 2026-12-14
 etag: "lOmSpsRaTte8JzeegJndVehURnU="
 last_modified: Sat, 05 Dec 2026 09:54:12 GMT
 learn_updated_at: 2026-02-26T18:16:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/hybrid/connect/how-to-connect-sync-change-the-configuration
-sha256: db7ffa1887612e6322912191c941b824fb6296757ee9a5a2cd8a4d74ee0a6355
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: 9ec853cad1ca597c06b20b3f0bb334adfb492f6f83b5b3ac69772d152fcb56c5
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Microsoft Entra Connect Sync: Make a change to the default configuration - Microsoft Entra ID
 
@@ -121,19 +121,19 @@ This is the result for the same object with this custom rule:![Attribute flow 4]
 
 ### Length of attributes
 
-String attributes are indexable by default, and the maximum length is 448 characters. If you are working with string attributes that might contain more, make sure to include the following in the attribute flow:`attributeName` &lt;- `Left([attributeName],448)`.
+String attributes are indexable by default, and the maximum length is 448 characters. If you are working with string attributes that might contain more, make sure to include the following in the attribute flow: `attributeName` &lt;- `Left([attributeName],448)`.
 
 ### Changing the userPrincipalSuffix
 
 The userPrincipalName attribute in Active Directory is not always known by the users and might not be suitable as the sign-in ID. With the Microsoft Entra Connect sync installation wizard, you can choose a different attribute--for example, *mail*. But in some cases, the attribute must be calculated.
 
-For example, the company Contoso has two Microsoft Entra directories, one for production and one for testing. They want the users in their test tenant to use another suffix in the sign-in ID:`Word([userPrincipalName],1,"@") & "@contosotest.com"`.
+For example, the company Contoso has two Microsoft Entra directories, one for production and one for testing. They want the users in their test tenant to use another suffix in the sign-in ID: `Word([userPrincipalName],1,"@") & "@contosotest.com"`.
 
 In this expression, take everything left of the first @-sign (Word) and concatenate with a fixed string.
 
 ### Convert a multi-value attribute to single value
 
-Some attributes in Active Directory are multi-valued in the schema, even though they look single-valued in Active Directory Users and Computers. An example is the description attribute:`description` &lt;- `IIF(IsNullOrEmpty([description]),NULL,Left(Trim(Item([description],1)),448))`.
+Some attributes in Active Directory are multi-valued in the schema, even though they look single-valued in Active Directory Users and Computers. An example is the description attribute: `description` &lt;- `IIF(IsNullOrEmpty([description]),NULL,Left(Trim(Item([description],1)),448))`.
 
 In this expression, if the attribute has a value, take the first item (*Item*) in the attribute, remove leading and trailing spaces (*Trim*), and then keep the first 448 characters (*Left*) in the string.
 

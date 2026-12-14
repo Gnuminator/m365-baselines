@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/defender-xdr/advanced-hunting-find-ransomware
-read_on: 2026-12-12
-checked_on: 2026-12-12
-etag: "POs/rfPSND91h8PwE3IV5T3Fpvk="
-last_modified: Sat, 05 Dec 2026 09:23:30 GMT
-learn_updated_at: 2026-12-05T08:32:00.0000000Z
+read_on: 2026-12-14
+checked_on: 2026-12-14
+etag: "hgIXRdCn6A/LJHPnOeOe6TNJPWU="
+last_modified: Mon, 14 Dec 2026 09:49:37 GMT
+learn_updated_at: 2026-12-14T08:35:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/defender-xdr/advanced-hunting-find-ransomware
-sha256: 7019980c0179b47e67cc66559b2e4ca53992b916da4eb3defcdc8629b7fa091c
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: 43ca129d0ff3ec5aa675b4b3ec3e0207d17778fb8b824edc3bd421abbb1db5e3
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Find Ransomware with Advanced Hunting - Microsoft Defender XDR
 
@@ -31,7 +31,7 @@ Microsoft security researchers have observed various common yet subtle artifacts
 | Ransomware activity | Common tools | Intent |
 | --- | --- | --- |
 | Stop processes | *taskkill.exe*, *net stop* | Ensure files targeted for encryption aren't locked by various applications. |
-| Turn off services | *sc.exe* | - Ensure files targeted for encryption aren't locked by various applications.- Prevent security software from disrupting encryption and other ransomware activity.- Stop backup software from creating recoverable copies. |
+| Turn off services | *sc.exe* | - Ensure files targeted for encryption aren't locked by various applications. - Prevent security software from disrupting encryption and other ransomware activity. - Stop backup software from creating recoverable copies. |
 | Delete logs and files | *cipher.exe*, *wevtutil*, *fsutil.exe* | Remove forensic evidence. |
 | Delete shadow copies | *vssadmin.exe*, *wmic.exe* | Remove drive shadow copies that can be used to recover encrypted files. |
 | Delete and stop backups | *wbadmin.exe* | Delete existing backups and stop scheduled backup tasks, preventing recovery after encryption. |

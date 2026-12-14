@@ -1,18 +1,18 @@
 ---
 source: https://learn.microsoft.com/intune/device-security/certificates/derived-credentials
-read_on: 2026-12-12
-checked_on: 2026-12-12
+read_on: 2026-12-14
+checked_on: 2026-12-14
 etag: "NbuHlTELiM/2Hb0+Xy6Sf6n5q2k="
 last_modified: Fri, 04 Dec 2026 21:24:18 GMT
 learn_updated_at: 2026-09-17T17:35:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/device-security/certificates/derived-credentials
-sha256: 863c2504e5ca89a2af86d6cc9036a00bf0faff3dee7c6a6fba74408121f1664b
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: 1500812d605af645babf523dc3d4a6ed6c11ab4c1a12c1a22d0ba8d1dd700695
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Use derived credentials for mobile devices with Microsoft Intune - Microsoft Intune
 
-Derived credentials are an implementation of the National Institute of Standards and Technology (NIST) guidelines for Derived Personal Identity Verification (PIV) credentials as part of [Special Publication (SP) 800-157](https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-157.pdf)*(Link opens a .pdf file on nvlpubs.nist.gov)*.
+Derived credentials are an implementation of the National Institute of Standards and Technology (NIST) guidelines for Derived Personal Identity Verification (PIV) credentials as part of [Special Publication (SP) 800-157](https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-157.pdf) *(Link opens a .pdf file on nvlpubs.nist.gov)*.
 
 Organizations that require use of smart cards for authentication or encryption and signing can use Intune to provision mobile devices with a certificate that's derived from a user's smart card. That certificate is called a *derived credential*. Intune supports several derived credential issuers, but use of only one issuer per tenant.
 
@@ -153,7 +153,7 @@ Review the platform-specific user workflow for the devices you'll use with deriv
 - When changes are made to a policy that uses derived credentials, such as creating a new Wi-Fi profile:
 
     - **iOS and iPadOS** - Users are notified to open the Company Portal app.
-    - **Android Enterprise***Corporate-Owned Work Profile* or *Fully managed devices* - The Company Portal app doesn't need to open.
+    - **Android Enterprise** *Corporate-Owned Work Profile* or *Fully managed devices* - The Company Portal app doesn't need to open.
 - Users are notified to open the applicable app when they need to renew their derived credential.
 
     The renewal process happens like this:
@@ -186,7 +186,7 @@ Review the platform-specific user workflow for the devices you'll use with deriv
 - When changes are made to a policy that uses derived credentials, such as creating a new Wi-Fi profile:
 
     - **iOS and iPadOS** - Users are notified to open the Company Portal app.
-    - **Android Enterprise***Corporate-Owned Work Profile* or *Fully managed devices* - The Company Portal app doesn't need to open.
+    - **Android Enterprise** *Corporate-Owned Work Profile* or *Fully managed devices* - The Company Portal app doesn't need to open.
 - Users are notified to open the applicable app when they need to renew their derived credential.
 
     The renewal process happens like this:
@@ -308,8 +308,8 @@ Use derived credentials for certificate-based authentication to web sites and ap
     - For *Platform*. select **Android Enterprise**, and then for *Profile type*, under *Fully Managed, Dedicated, and Corporate-Owned Work Profile*, select **Derived credential**. Select **Create** to continue.
     - For *Name*, enter a descriptive name for the profile. Name your profiles so you can easily identify them later. For example, a good profile name is **Derived credential for Android Enterprise devices profile**.
     - For *Description*, enter a description that gives an overview of the setting, and any other important details.
-    - On the *Apps* page, configure **Certificate access**to manage how certificate access is granted to applications. Choose from:
-        - **Require user approval for apps***(default)* – Users must approve use of a certificate by all applications.
+    - On the *Apps* page, configure **Certificate access** to manage how certificate access is granted to applications. Choose from:
+        - **Require user approval for apps** *(default)* – Users must approve use of a certificate by all applications.
         - **Grant silently for specific apps (require user approval for other apps**) – With this option, select **Add apps**, and then select one or more apps that will silently use the certificate without user interaction.
 4. On the **Assignments** page, select the groups that should receive the policy.
 5. When finished, select **Create** to create the Intune profile. When complete, your profile is shown in the **Devices - Configuration profiles** list.

@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/intune/device-updates/windows/manage-feature-updates
-read_on: 2026-12-12
-checked_on: 2026-12-12
+read_on: 2026-12-14
+checked_on: 2026-12-14
 etag: "1rzPZnao6npVPhBINELWgRw75C0="
 last_modified: Fri, 04 Dec 2026 05:00:52 GMT
 learn_updated_at: 2026-04-09T22:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/device-updates/windows/manage-feature-updates
-sha256: 45ba6ea3d5479f5c545931e2066852845884d61d50ce3dcb640d0d72f474f791
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: 12b07299315106f8c2611d8b81b71e3c57a1e25c0b7b0cb7a6761b95918ebff0
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Manage Windows Feature Updates - Microsoft Intune
 
@@ -92,7 +92,7 @@ Feature update policies allow you to **lock devices to a specific Windows releas
 > To manage this feature, use an account with at least one of the following roles:
 >
 > - [Policy and Profile manager](../../fundamentals/role-based-access-control/ref-built-in-roles#policy-and-profile-manager)
-> - [Custom role](../../fundamentals/role-based-access-control/create-custom-role)that includes:
+> - [Custom role](../../fundamentals/role-based-access-control/create-custom-role) that includes:
 >     - The **Device configurations** permissions **Assign**,**Create**,**Delete**,**View Reports**,**Update**, and **Read**
 >     - Permissions that provide visibility into and access to managed devices in Intune (for example, Organization/Read, Managed devices/Read)
 >

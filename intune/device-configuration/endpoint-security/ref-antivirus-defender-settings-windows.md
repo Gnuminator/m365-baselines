@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/intune/device-configuration/endpoint-security/ref-antivirus-defender-settings-windows
-read_on: 2026-12-12
-checked_on: 2026-12-12
+read_on: 2026-12-14
+checked_on: 2026-12-14
 etag: "7lXCyUAU8EpNWmBX3m1p2Etnp64="
 last_modified: Fri, 04 Dec 2026 17:54:42 GMT
 learn_updated_at: 2026-08-21T07:35:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/device-configuration/endpoint-security/ref-antivirus-defender-settings-windows
-sha256: 16c4931c12cae13155d7f88e4551fc7fcb70277ed2b949014d73e5ec33c3a046
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: 1c938bfdd84e88b1093e4f57bda51e521ff1d11232cdb537637a4f521371771b
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Windows Antivirus policy settings for Microsoft Defender Antivirus for Intune - Microsoft Intune
 
@@ -61,7 +61,7 @@ The following settings are available in the Microsoft Defender Antivirus profile
 
     This setting controls if exclusion list settings that are configured by a local administrator merge with managed settings from Intune policy. This setting applies to lists such as threats and exclusions.
 
-    - **Not configured***(default)* - Unique items defined in preference settings that are configured by a local administrator merge into the resulting effective policy. If there are conflicts, management settings from Intune policy override local preference settings.
+    - **Not configured** *(default)* - Unique items defined in preference settings that are configured by a local administrator merge into the resulting effective policy. If there are conflicts, management settings from Intune policy override local preference settings.
     - **No** - Behavior is the same as *Not configured*.
     - **Yes** - Only items defined by management are used in the resulting effective policy. Managed settings override preference settings that are configured by the local administrator.
 

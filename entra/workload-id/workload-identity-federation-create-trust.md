@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/entra/workload-id/workload-identity-federation-create-trust
-read_on: 2026-12-12
-checked_on: 2026-12-12
+read_on: 2026-12-14
+checked_on: 2026-12-14
 etag: "SylD9wOJ37dcvzlf+NwCt9NuQNU="
 last_modified: Sat, 05 Dec 2026 08:58:41 GMT
 learn_updated_at: 2026-02-26T06:11:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/workload-id/workload-identity-federation-create-trust
-sha256: 7f7633b64a191d6730861f43c10365fc1a6440d9ff563366acce6ef63e6e4e80
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: f6d408e170c856e398369064974113e897c02d67b68b437b409d7d2d2431fd9f
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Create a trust relationship between an app and an external identity provider - Microsoft Entra Workload ID
 
@@ -361,7 +361,7 @@ Run the [New-AzADAppFederatedCredential](/en-us/powershell/module/az.resources/n
 
 - *ApplicationObjectId*: the object ID of the app (not the application (client) ID) you previously registered in Microsoft Entra ID.
 - *Issuer* identifies GitHub as the external token issuer.
-- *Subject*identifies the GitHub organization, repo, and environment for your GitHub Actions workflow. When the GitHub Actions workflow requests Microsoft identity platform to exchange a GitHub token for an access token, the values in the federated identity credential are checked against the provided GitHub token.
+- *Subject* identifies the GitHub organization, repo, and environment for your GitHub Actions workflow. When the GitHub Actions workflow requests Microsoft identity platform to exchange a GitHub token for an access token, the values in the federated identity credential are checked against the provided GitHub token.
     - For Jobs tied to an environment: `repo:< Organization/Repository >:environment:< Name >`
     - For Jobs not tied to an environment, include the ref path for branch/tag based on the ref path used for triggering the workflow: `repo:< Organization/Repository >:ref:< ref path>`. For example, `repo:n-username/ node_express:ref:refs/heads/my-branch` or `repo:n-username/ node_express:ref:refs/tags/my-tag`.
     - For workflows triggered by a pull request event: `repo:< Organization/Repository >:pull-request`.

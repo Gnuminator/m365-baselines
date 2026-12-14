@@ -1,16 +1,16 @@
 ---
 source: https://learn.microsoft.com/intune/device-enrollment/android/setup-samsung-knox-mobile
-read_on: 2026-12-12
-checked_on: 2026-12-12
-etag: "WYvvX08Xmh+wl/SZhLfQVzdj+m8="
-last_modified: Fri, 04 Dec 2026 07:13:46 GMT
-learn_updated_at: 2026-11-12T08:34:00.0000000Z
+read_on: 2026-12-14
+checked_on: 2026-12-14
+etag: "DaDzyaZ9wetVNWloIHKmeHfed38="
+last_modified: Mon, 14 Dec 2026 19:07:01 GMT
+learn_updated_at: 2026-12-14T18:35:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/device-enrollment/android/setup-samsung-knox-mobile
-sha256: 18aba365fd0c377b21156aa3ed0fdb9c273c73f8f07b340db95fd7df785095b7
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: bf736f5514311a0a2b4f28c8bb70d01654190755cbaa8774b1b4c5414522565b
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
-# Automatically enroll devices with Samsung Knox Mobile Enrollment - Microsoft Intune
+# Automatically Enroll Devices with Samsung Knox Mobile Enrollment - Microsoft Intune
 
 Important
 
@@ -18,7 +18,7 @@ Android device administrator (DA) management is deprecated. It's no longer avail
 
 Support and help documentation remain available for some Android 15 and earlier devices without GMS. For more information, see [Ending support for Android device administrator on GMS devices](https://techcommunity.microsoft.com/t5/intune-customer-success/microsoft-intune-ending-support-for-android-device-administrator/ba-p/3915443).
 
-Use Samsung Knox Mobile Enrollment as a tool to bulk enroll enterprise devices in Microsoft Intune. Knox Mobile Enrollment enables device enrollment to happen straight out-of-the-box after you turn on the device. Enrollment is supported for the following Android Enterprise device types:
+Use Samsung Knox Mobile Enrollment to bulk enroll enterprise devices in Intune. Knox Mobile Enrollment enables device enrollment to happen straight out-of-the-box after you turn on the device. Enrollment is supported for the following Android Enterprise device types:
 
 - Dedicated devices
 - Fully managed devices
@@ -32,9 +32,11 @@ To use Microsoft Intune and Knox Mobile Enrollment together, create a profile in
 
 **Custom JSON data** appears optional in the Knox Admin Portal, but Microsoft Intune requires it for a successful enrollment. Enter the following JSON data:
 
-`{"com.google.android.apps.work.clouddpc.EXTRA_ENROLLMENT_TOKEN": "enter Intune enrollment token string"}`
+```json
+{"com.google.android.apps.work.clouddpc.EXTRA_ENROLLMENT_TOKEN": "enter Intune enrollment token string"}
+```
 
-Add your enrollment token to the string where indicated. Additionally, configure these device settings in the profile:
+Add your enrollment token to the string where indicated. Also, configure these device settings in the profile:
 
 - **QR code for enrollment** (optional): Add a QR code to speed up device enrollment.
 - **System applications**: Leave all system apps enabled to ensure all apps are available in the profile. If you don't select this value, some default system apps are excluded from the apps tray.
@@ -42,14 +44,7 @@ Add your enrollment token to the string where indicated. Additionally, configure
 
 ## Upload devices
 
-Assign your profile to Android devices uploaded in the Knox Admin Portal. Supported upload methods include:
+Assign your profile to Android devices you upload in the Knox Admin Portal. Supported upload methods include:
 
 - Samsung-approved resellers: A Samsung-approved reseller can automatically upload your organization's purchased devices in the Knox Admin Portal, where you can manage them. Use this option if you purchase devices through a Samsung-approved reseller.
-- Knox Deployment App: You don't need to work with a reseller to upload devices in the Knox Deployment App. We recommend using the app for enrolling existing devices that were previously set up in Knox Mobile Enrollment. You can use Bluetooth or NFC to add devices to the Knox Admin Portal.
-
-## Resources
-
-For more information about Knox Mobile Enrollment setup and requirements, see:
-
-- [Get started with Knox Mobile Enrollment](https://docs.samsungknox.com/admin/knox-mobile-enrollment/get-started/get-started-with-knox-mobile-enrollment/)
-- [About Knox Deployment App](https://docs.samsungknox.com/admin/knox-mobile-enrollment/about-kda.htm)
+- Knox Deployment App: You don't need to work with a reseller to upload devices in the Knox Deployment App. Use the app to enroll existing devices that you previously set up in Knox Mobile Enrollment. Use Bluetooth or NFC to add devices to the Knox Admin Portal.

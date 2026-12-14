@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/azure/sentinel/investigate-with-ueba
-read_on: 2026-12-12
-checked_on: 2026-12-12
+read_on: 2026-12-14
+checked_on: 2026-12-14
 etag: "63VfNqQxCyNnZ4agoLbLDjElcK0="
 last_modified: Sat, 05 Dec 2026 09:20:13 GMT
 learn_updated_at: 2026-12-05T08:32:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/azure/sentinel/investigate-with-ueba
-sha256: cf31e297b5b6129e0338f2d4b92b521a2d233dab7e9a1d7a6541b59595f61ace
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: b6480b2544b4397b3e4590728211f83ca157e2fd62be04064e8acaa79390d7e2
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Investigate Incidents with UEBA Data
 
@@ -65,7 +65,7 @@ For example, the following steps follow the investigation of a user who connecte
     | **Note the description on the right** | Each anomaly has a description, with a link to learn more in the [MITRE ATT&CK knowledge base](https://attack.mitre.org/). For example: ***Initial Access*** *The adversary is trying to get into your network.* *Initial Access consists of techniques that use various entry vectors to gain their initial foothold within a network. Techniques used to gain a foothold include targeted spear phishing and exploiting weaknesses on public-facing web servers. Footholds gained through initial access may allow for continued access, like valid accounts and use of external remote services, or may be limited-use due to changing passwords.* |
     | **Note the text in the Description column** | In the anomaly row, scroll to the right to view an additional description. Select the link to view the full text. For example: *Adversaries may steal the credentials of a specific user or service account using Credential Access techniques or capture credentials earlier in their reconnaissance process through social engineering for means of gaining Initial Access. APT33, for example, has used valid accounts for initial access. The query below generates an output of successful Sign-in performed by a user from a new geo location he has never connected from before, and none of his peers as well.* |
     | **Note the UsersInsights data** | Scroll further to the right in the anomaly row to view the user insight data, such as the account display name and the account object ID. Select the text to view the full data on the right. |
-    | **Note the Evidence data** | Scroll further to the right in the anomaly row to view the evidence data for the anomaly. Select the text view the full data on the right, such as the following fields: - **ActionUncommonlyPerformedByUser**- **UncommonHighVolumeOfActions**- **FirstTimeUserConnectedFromCountry**- **CountryUncommonlyConnectedFromAmongPeers**- **FirstTimeUserConnectedViaISP**- **ISPUncommonlyUsedAmongPeers**- **CountryUncommonlyConnectedFromInTenant**- **ISPUncommonlyUsedInTenant** |
+    | **Note the Evidence data** | Scroll further to the right in the anomaly row to view the evidence data for the anomaly. Select the text view the full data on the right, such as the following fields: - **ActionUncommonlyPerformedByUser** - **UncommonHighVolumeOfActions** - **FirstTimeUserConnectedFromCountry** - **CountryUncommonlyConnectedFromAmongPeers** - **FirstTimeUserConnectedViaISP** - **ISPUncommonlyUsedAmongPeers** - **CountryUncommonlyConnectedFromInTenant** - **ISPUncommonlyUsedInTenant** |
 
 Use the data found in the **User and Entity Behavior Analytics** workbook to determine whether the user activity is suspicious and requires further action.
 
@@ -163,7 +163,7 @@ For example, to investigate a password spray incident with UEBA insights, you mi
 
 Tip
 
-You can also run the **Anomalous Failed Logon**[hunting query](hunting) to monitor all of an organization's anomalous failed logins. Use the results from the query to start investigations into possible password spray attacks.
+You can also run the **Anomalous Failed Logon** [hunting query](hunting) to monitor all of an organization's anomalous failed logins. Use the results from the query to start investigations into possible password spray attacks.
 
 ## URL detonation (Public preview)
 

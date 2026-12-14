@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/defender-xdr/advanced-hunting-defender-use-custom-rules
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "/o2xIpiePlTzaBtUTF2m6/V6m4Q="
-last_modified: Sat, 05 Dec 2026 08:40:48 GMT
-learn_updated_at: 2026-12-05T08:32:00.0000000Z
+etag: "r3dWXULAobqMKD4MhC6BpDXNzDo="
+last_modified: Mon, 14 Dec 2026 09:23:47 GMT
+learn_updated_at: 2026-12-14T08:35:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/defender-xdr/advanced-hunting-defender-use-custom-rules
 sha256: 4b95f0c019f946e050f9a483bd3f4b9aa79199e1a561ce1f29f3148511dc9598
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Use Microsoft Sentinel custom functions in advanced hunting in Microsoft Defender - Microsoft Defender XDR
 

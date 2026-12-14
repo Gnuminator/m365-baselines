@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/entra/identity/conditional-access/policy-admin-phish-resistant-mfa
-read_on: 2026-12-12
-checked_on: 2026-12-12
+read_on: 2026-12-14
+checked_on: 2026-12-14
 etag: "N+mvTBb+PFJ6wyhOQLLJL20EaVY="
 last_modified: Sat, 05 Dec 2026 09:01:57 GMT
 learn_updated_at: 2026-03-25T05:05:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/conditional-access/policy-admin-phish-resistant-mfa
-sha256: 2b92050b077f1a1ba88d8f412004ed6a149c308ea166d7e2d7d03c04b50739dd
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: a835285764dc11b98490f970e6b6aa68f6ec967360586868c3359c71290dee36
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Require phishing-resistant multifactor authentication for Microsoft Entra administrator roles - Microsoft Entra ID
 
@@ -57,7 +57,7 @@ For external user scenarios, the MFA authentication methods that a resource tena
 
 Conditional Access policies are powerful tools. We recommend excluding the following accounts from your policies:
 
-- **Emergency access** or **break-glass**accounts to prevent lockout due to policy misconfiguration. In the unlikely scenario where all administrators are locked out, your emergency access administrative account can be used to sign in and recover access.
+- **Emergency access** or **break-glass** accounts to prevent lockout due to policy misconfiguration. In the unlikely scenario where all administrators are locked out, your emergency access administrative account can be used to sign in and recover access.
     - More information can be found in the article, [Manage emergency access accounts in Microsoft Entra ID](../role-based-access-control/security-emergency-access).
 - **Service accounts** and **Service principals**, such as the Microsoft Entra Connect Sync Account. Service accounts are noninteractive accounts that aren't tied to any specific user. They're typically used by backend services to allow programmatic access to applications, but they're also used to sign in to systems for administrative purposes. Calls made by service principals aren't blocked by Conditional Access policies scoped to users. Use Conditional Access for workload identities to define policies that target service principals.
     - If your organization uses these accounts in scripts or code, replace them with [managed identities](../managed-identities-azure-resources/overview).

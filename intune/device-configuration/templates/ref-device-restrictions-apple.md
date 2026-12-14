@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/intune/device-configuration/templates/ref-device-restrictions-apple
-read_on: 2026-12-12
-checked_on: 2026-12-12
+read_on: 2026-12-14
+checked_on: 2026-12-14
 etag: "otf2JUGXZOXmEEAFPjyEyqkRMeY="
 last_modified: Fri, 04 Dec 2026 04:39:37 GMT
 learn_updated_at: 2026-10-29T22:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/device-configuration/templates/ref-device-restrictions-apple
-sha256: db08dbd9adcb486646ecfae6594fb0662dc34dc6dab7e9820380d01a8532b9d2
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: 9009fb4604eeddf89578086fd1ff3387b02a64f57438250975ce1fabb3e1e466
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Apple device restriction settings in Microsoft Intune - Microsoft Intune
 
@@ -917,7 +917,7 @@ When you allow apps using a policy, these apps aren't shown in System settings (
 
 ### Settings apply to: User approved device enrollment, Automated device enrollment
 
-- **Apps and processes**: **Add**apps or processes to configure access. Also enter:
+- **Apps and processes**: **Add** apps or processes to configure access. Also enter:
     - **Name**: Enter a name for your app or process. For example, enter `Microsoft Remote Desktop` or `Microsoft 365`.
     - **Identifier type**: Your options:
 

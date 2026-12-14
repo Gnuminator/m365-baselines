@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/entra/workload-id/workload-identities-flexible-federated-identity-credentials
-read_on: 2026-12-12
-checked_on: 2026-12-12
+read_on: 2026-12-14
+checked_on: 2026-12-14
 etag: "Xq6h9QD3OYUuzxEXuWO1HBXoHU8="
 last_modified: Sat, 05 Dec 2026 08:51:13 GMT
 learn_updated_at: 2026-09-30T17:42:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/workload-id/workload-identities-flexible-federated-identity-credentials
-sha256: b6260eee7c335fd4af9c09c3dc5e0869fefe3ff69eb7818788be60f45dfce379
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: a795de0b5ab69ee9ef96e729817fb635c0d4e3b4a8bb66c6651b24c92a768be8
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Flexible federated identity credentials (preview) - Microsoft Entra Workload ID
 
@@ -62,7 +62,7 @@ Flexible federated identity credentials currently support the use of a few opera
 
 | Operator | Description | Example |
 | --- | --- | --- |
-| `matches` | Enables the use of single-character (denoted by `?`) and multi-character (denoted by `*`) wildcard matching for the specified claim | • `"claims['sub'] matches 'repo:contoso/contoso-repo:ref:refs/heads/*' and claims['repository_id'] eq '456789'"`• `"claims['sub'] matches 'repo:contoso/contoso-repo-*:ref:refs/heads/????' and claims['repository_owner_id'] eq '123456'"` |
+| `matches` | Enables the use of single-character (denoted by `?`) and multi-character (denoted by `*`) wildcard matching for the specified claim | • `"claims['sub'] matches 'repo:contoso/contoso-repo:ref:refs/heads/*' and claims['repository_id'] eq '456789'"` • `"claims['sub'] matches 'repo:contoso/contoso-repo-*:ref:refs/heads/????' and claims['repository_owner_id'] eq '123456'"` |
 | `eq` | Used for explicitly matching against a specified claim | • `"claims['sub'] eq 'repo:contoso/contoso-repo:ref:refs/heads/main' and claims['repository_id'] eq '456789'"` |
 | `and` | Boolean operator for combining expressions against multiple claims | • `"claims['sub'] eq 'repo:contoso/contoso-repo:ref:refs/heads/main' and claims['repository_id'] eq '456789' and claims['job_workflow_ref'] matches 'foo-org/bar-repo/.github/workflows/*@refs/heads/main'"` |
 

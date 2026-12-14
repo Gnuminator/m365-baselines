@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/intune/device-management/actions/update-cellular-data-plan
-read_on: 2026-12-12
-checked_on: 2026-12-12
+read_on: 2026-12-14
+checked_on: 2026-12-14
 etag: "vuOtGxBPH0rbISOFD/2vOtcnXYA="
 last_modified: Wed, 09 Dec 2026 05:06:22 GMT
 learn_updated_at: 2026-12-08T23:35:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/device-management/actions/update-cellular-data-plan
-sha256: 40315e4e28cbb347c55643535ba66151cc6b1af423623c609d53592772b0c561
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: 804e8857ab145d6260b4516220b45d5811df8e7d10ff577843a789cf4a8b43b4
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Manage eSIM plans in Microsoft Intune - Microsoft Intune
 
@@ -33,7 +33,7 @@ The **Update cellular data plan** action lets you remotely activate an eSIM cell
 >
 > - [Help Desk Operator](/en-us/intune/fundamentals/role-based-access-control/ref-built-in-roles#help-desk-operator)
 > - [School Administrator](/en-us/intune/fundamentals/role-based-access-control/ref-built-in-roles#school-administrator)
-> - [Custom role](/en-us/intune/fundamentals/role-based-access-control/create-custom-role)that includes:
+> - [Custom role](/en-us/intune/fundamentals/role-based-access-control/create-custom-role) that includes:
 >     - The permission **Remote tasks/Update cellular data plan**
 >     - Permissions that provide visibility into and access to managed devices in Intune (for example, Organization/Read, Managed devices/Read)
 >
@@ -54,8 +54,8 @@ The devices must support eSIM. Get the activation code from your carrier before 
 
 The Android `activationCode` must follow the GSMA SGP.22 format, not an `https://` URL. Use one of the following formats:
 
-- **With a Matching ID (standard):**`LPA:1$<SM-DP+_address>$<Matching_ID>`. For example, `LPA:1$smdp.example.com$<Matching_ID>`.
-- **Without a Matching ID:**`LPA:1$<SM-DP+_address>$`. For example, `LPA:1$smdp.example.com$`.
+- **With a Matching ID (standard):** `LPA:1$<SM-DP+_address>$<Matching_ID>`. For example, `LPA:1$smdp.example.com$<Matching_ID>`.
+- **Without a Matching ID:** `LPA:1$<SM-DP+_address>$`. For example, `LPA:1$smdp.example.com$`.
 
 Don't include `https://` in the SM-DP+ address. Keep the `LPA:1$` prefix and `$` delimiters, including the trailing `$` when there's no Matching ID. Use this format for both single-device and bulk activation.
 
@@ -65,7 +65,7 @@ To use an eSIM device action, at a minimum, use an account that has one of the f
 
 - [Help Desk Operator](/en-us/intune/fundamentals/role-based-access-control/ref-built-in-roles#help-desk-operator)
 - [School Administrator](/en-us/intune/fundamentals/role-based-access-control/ref-built-in-roles#school-administrator)
-- [Custom role](/en-us/intune/fundamentals/role-based-access-control/create-custom-role)that includes:
+- [Custom role](/en-us/intune/fundamentals/role-based-access-control/create-custom-role) that includes:
     - **Remote tasks/Update cellular data plan** to activate one or more eSIMs
     - **Remote tasks/Remove eSIM** to remove an eSIM
     - Permissions that provide visibility into and access to managed devices in Intune (for example, Organization/Read, Managed devices/Read)

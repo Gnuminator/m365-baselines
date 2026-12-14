@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/defender-xdr/m365d-autoir-results
-read_on: 2026-12-12
-checked_on: 2026-12-12
+read_on: 2026-12-14
+checked_on: 2026-12-14
 etag: "c13SJaUsVF5UkSuoBOkntzIK3kA="
 last_modified: Sat, 05 Dec 2026 09:23:54 GMT
 learn_updated_at: 2026-12-05T08:32:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/defender-xdr/m365d-autoir-results
-sha256: b81ca14a04dabfa8e5cc8b0e24a812aa4cbedce141bb591de5302b82abbb8c7f
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: ab34e467be05b249f6d7f947da747aafff2ccc0a94ff9fd29bca62ac596f9461
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Details and results of an automated investigation - Microsoft Defender XDR
 
@@ -78,7 +78,7 @@ The specific tabs you see in an investigation details page depends on what your 
 
 | Tab | Description |
 | --- | --- |
-| **Investigation graph** | Provides a visual representation of the investigation. Depicts entities and lists threats found, along with alerts and whether any actions are awaiting approval.You can select an item on the graph to view more details. For example, selecting the **Evidence** icon takes you to the **Evidence** tab, where you can see detected entities and their verdicts. |
+| **Investigation graph** | Provides a visual representation of the investigation. Depicts entities and lists threats found, along with alerts and whether any actions are awaiting approval. You can select an item on the graph to view more details. For example, selecting the **Evidence** icon takes you to the **Evidence** tab, where you can see detected entities and their verdicts. |
 | **Alerts** | Lists alerts associated with the investigation. Alerts can come from threat protection features on a user's device, in Office apps, Microsoft Defender for Cloud Apps, and other Microsoft Defender XDR features.  If you see *Unsupported alert type*, it means that automated investigation capabilities cannot pick up that alert to run an automated investigation. However, you can [investigate these alerts manually](investigate-incidents#alerts). |
 | **Devices** | Lists devices included in the investigation along with their remediation level. (Remediation levels correspond to [the automation level for device groups](m365d-configure-auto-investigation-response#review-or-change-the-automation-level-for-device-groups).) |
 | **Mailboxes** | Lists mailboxes that are impacted by detected threats. |

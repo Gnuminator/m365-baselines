@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/intune/app-management/deployment/assign-groups
-read_on: 2026-12-12
-checked_on: 2026-12-12
+read_on: 2026-12-14
+checked_on: 2026-12-14
 etag: "2ASe/PUZDgeMwftvuqhANHK1jwM="
 last_modified: Fri, 04 Dec 2026 03:52:19 GMT
 learn_updated_at: 2026-11-12T23:35:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/app-management/deployment/assign-groups
-sha256: 2e8335ed618356df21c42f332776c271b98d23d70bc095aa278250116cb88c3e
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: f35dc5d9b01b18ca1359898d76b0533eff189bc06e3b74e4e6337f1117c2e624
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Assign Apps to Groups in Microsoft Intune - Microsoft Intune
 
@@ -138,7 +138,7 @@ If there are assignment conflicts for applications, the assignment filter might 
 | User Required | Device Required | Both exist, Intune treats Required |
 | User Required | Device Uninstall | Both exist, Intune resolves Required |
 | User Available | Device Required | Both exist, Intune resolves Required (Required and Available) |
-| User Available | Device Uninstall | Both exist, Intune resolves Available.App appears in the Company Portal.If the app is already installed (as a required app with previous intent), the app is uninstalled.If the user selects **Install from the Company Portal**, the app is installed, and the uninstall intent isn't honored. |
+| User Available | Device Uninstall | Both exist, Intune resolves Available. App appears in the Company Portal. If the app is already installed (as a required app with previous intent), the app is uninstalled. If the user selects **Install from the Company Portal**, the app is installed, and the uninstall intent isn't honored. |
 | User Uninstall | Device Required | Both exist, Intune resolves Required |
 | User Uninstall | Device Uninstall | Both exist, Intune resolves Uninstall |
 | Device Required | Device Uninstall | Required |
@@ -152,7 +152,7 @@ If there are assignment conflicts for applications, the assignment filter might 
 | User Available without enrollment | User Required | Required |
 | User Available without enrollment | User Available | Available |
 | User Available without enrollment | Device Required | Required and Available without enrollment |
-| User Available without enrollment | Device Uninstall | Uninstall and Available without enrollment.If the user didn't install the app from the Company Portal, the uninstall is honored.If the user installs the app from the Company Portal, the install is prioritized over the uninstall. |
+| User Available without enrollment | Device Uninstall | Uninstall and Available without enrollment. If the user didn't install the app from the Company Portal, the uninstall is honored. If the user installs the app from the Company Portal, the install is prioritized over the uninstall. |
 
 Note
 

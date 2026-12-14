@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/entra/identity/authentication/concept-fido2-compatibility
-read_on: 2026-12-12
-checked_on: 2026-12-12
+read_on: 2026-12-14
+checked_on: 2026-12-14
 etag: "3I9+1LrBE6qInWjcTiNaCdx1IrY="
 last_modified: Sat, 05 Dec 2026 09:03:47 GMT
 learn_updated_at: 2026-09-10T22:43:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/authentication/concept-fido2-compatibility
-sha256: 5f68a13bf0dc128855e72c5f93a2581d3d8f3ec6c9997d5a1114fe18b43af00b
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: 3be976dd7da5519853be554d9180fe81bff3d97f533088cd6322e640cca1d590
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Passkey (FIDO2) authentication matrix with Microsoft Entra ID - Microsoft Entra ID
 
@@ -135,7 +135,7 @@ For more information, see the following Apple documentation:
 
 - Sign-in with FIDO2 security key to native apps requires Windows 10 version 1903 or later.
 - Sign-in with passkey in Microsoft Authenticator to native apps requires Windows 11 version 22H2 or later.
-- [Microsoft Graph PowerShell](/en-us/powershell/microsoftgraph/overview)supports passkey (FIDO2). Some PowerShell modules that use Internet Explorer instead of Edge aren't capable of performing FIDO2 authentication. For example, PowerShell modules for SharePoint Online or Teams, or any PowerShell scripts that require admin credentials, don't prompt for FIDO2.
+- [Microsoft Graph PowerShell](/en-us/powershell/microsoftgraph/overview) supports passkey (FIDO2). Some PowerShell modules that use Internet Explorer instead of Edge aren't capable of performing FIDO2 authentication. For example, PowerShell modules for SharePoint Online or Teams, or any PowerShell scripts that require admin credentials, don't prompt for FIDO2.
     - As a workaround, most vendors can put certificates on the FIDO2 security keys. Certificate-based authentication (CBA) works in all browsers. If you can enable CBA for those admin accounts, you can require CBA instead of FIDO2 in the interim.
 
 #### iOS

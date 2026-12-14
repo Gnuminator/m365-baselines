@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/defender-endpoint/attack-surface-reduction-rules-configure
-read_on: 2026-12-12
-checked_on: 2026-12-12
-etag: "2mWeyv/vytVf/4eG6Uvu4AtyiDE="
-last_modified: Sat, 05 Dec 2026 08:58:43 GMT
-learn_updated_at: 2026-12-05T08:32:00.0000000Z
+read_on: 2026-12-14
+checked_on: 2026-12-14
+etag: "MVCfYIk5DkEGMabFpe8oGUi3OIw="
+last_modified: Mon, 14 Dec 2026 08:51:26 GMT
+learn_updated_at: 2026-12-14T08:35:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/defender-endpoint/attack-surface-reduction-rules-configure
-sha256: 79ca72f33e75aa8ef570916997d6ecd87af204057753f06c79d8840b87f6e8eb
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: b5e5ce4ca209a775596816e1518c2459468b6bd0023cf60756c1c4ddd78edf99
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Configure ASR rules and exclusions - Microsoft Defender for Endpoint
 
@@ -31,9 +31,9 @@ When the same ASR rule is configured through more than one method, precedence is
     - A value of `0` (the default) means the Group Policy setting takes precedence.
     - A value of `1` means the MDM setting applies and the conflicting Group Policy setting is blocked.
 
-    You can configure *MDMWinsOverGP***only** through Policy CSP, for example, by using an Intune custom profile with an OMA-URI or in another MDM solution. There's no Group Policy setting or PowerShell cmdlet for it. In an Intune custom profile, use the following setting:
+    You can configure *MDMWinsOverGP* **only** through Policy CSP, for example, by using an Intune custom profile with an OMA-URI or in another MDM solution. There's no Group Policy setting or PowerShell cmdlet for it. In an Intune custom profile, use the following setting:
 
-    **OMA-URI**: `./Device/Vendor/MSFT/Policy/Config/ControlPolicyConflict/MDMWinsOverGP`**Data type**: Integer**Value**: `1`
+    **OMA-URI**: `./Device/Vendor/MSFT/Policy/Config/ControlPolicyConflict/MDMWinsOverGP` **Data type**: Integer **Value**: `1`
 
     Note
 
@@ -188,10 +188,10 @@ The Policy configuration service provider (CSP) enables enterprise organizations
 
 You can configure ASR rules using the [AttackSurfaceReductionRules](/en-us/windows/client-management/mdm/policy-csp-defender#attacksurfacereductionrules) CSP with the following settings:
 
-**OMA-URI path**: `./Vendor/MSFT/Policy/Config/Defender/AttackSurfaceReductionRules`**Value**: `<RuleGuid1>=<ModeForRuleGuid1>|<RuleGuid2>=<ModeForRuleGuid2>|...<RuleGuidN>=<ModeForRuleGuidN>`
+**OMA-URI path**: `./Vendor/MSFT/Policy/Config/Defender/AttackSurfaceReductionRules` **Value**: `<RuleGuid1>=<ModeForRuleGuid1>|<RuleGuid2>=<ModeForRuleGuid2>|...<RuleGuidN>=<ModeForRuleGuidN>`
 
 - GUID values for ASR rules are available at [ASR rules](attack-surface-reduction-rules-overview#asr-rules)
-- The following [rule modes](attack-surface-reduction-rules-overview#modes-for-asr-rules)are available:
+- The following [rule modes](attack-surface-reduction-rules-overview#modes-for-asr-rules) are available:
     - `0`: Off
     - `1`: Block
     - `2`: Audit
@@ -210,7 +210,7 @@ Be sure to enter OMA-URI values without spaces.
 
 You can use the Policy CSP to configure global ASR rule path and path and filename exclusions using the [AttackSurfaceReductionOnlyExclusions](/en-us/windows/client-management/mdm/policy-csp-defender#attacksurfacereductiononlyexclusions) CSP with the following settings:
 
-**OMA-URI path**: `./Device/Vendor/MSFT/Policy/Config/Defender/AttackSurfaceReductionOnlyExclusions`**Value**: `<PathOrPathAndFilename1>=0|<PathOrPathAndFilename1>=0|...<PathOrPathAndFilenameN>=0`
+**OMA-URI path**: `./Device/Vendor/MSFT/Policy/Config/Defender/AttackSurfaceReductionOnlyExclusions` **Value**: `<PathOrPathAndFilename1>=0|<PathOrPathAndFilename1>=0|...<PathOrPathAndFilenameN>=0`
 
 For example, `C:\folder|%ProgramFiles%\folder\file.exe|C:\path`
 
@@ -276,9 +276,9 @@ Use the following steps to configure ASR rules and their modes in the Group Poli
 
     1. Select **Enabled**.
     2. **Set the state for each ASR rule**: Select **Show...**.
-    3. In the **Set the state for each ASR rule**dialog that opens, configure the following settings:
+    3. In the **Set the state for each ASR rule** dialog that opens, configure the following settings:
         - **Value name**: Enter the [GUID value of the ASR rule](attack-surface-reduction-rules-overview#asr-rules).
-        - **Value**: Enter one of the following [rule mode](attack-surface-reduction-rules-overview#modes-for-asr-rules)values:
+        - **Value**: Enter one of the following [rule mode](attack-surface-reduction-rules-overview#modes-for-asr-rules) values:
             - `0`: Off
             - `1`: Block
             - `2`: Audit
@@ -344,7 +344,7 @@ On the target device, use the following PowerShell command syntax in an elevated
 <Add-MpPreference | Set-MpPreference | Remove-MpPreference> -AttackSurfaceReductionRules_Ids <RuleGuid1>,<RuleGuid2>,...<RuleGuidN> -AttackSurfaceReductionRules_Actions <ModeForRuleGuid1>,<ModeForRuleGuid2>,...<ModeForRuleGuidN>
 ```
 
-- **Set-MpPreference***overwrites* any existing rules and their corresponding modes with the values you specify. To display the ASR rules currently configured on the device along with their assigned actions, run the following command:
+- **Set-MpPreference** *overwrites* any existing rules and their corresponding modes with the values you specify. To display the ASR rules currently configured on the device along with their assigned actions, run the following command:
 
     ```powershell
     $p = Get-MpPreference;0..([math]::Min($p.AttackSurfaceReductionRules_Ids.Count,$p.AttackSurfaceReductionRules_Actions.Count)-1) | % {[pscustomobject]@{Id=$p.AttackSurfaceReductionRules_Ids[$_];Action=$p.AttackSurfaceReductionRules_Actions[$_]}} | Format-Table -AutoSize
@@ -374,7 +374,7 @@ On the target device, use the following PowerShell command syntax in an elevated
 <Add-MpPreference | Set-MpPreference | Remove-MpPreference> -AttackSurfaceReductionOnlyExclusions "<PathOrPathAndFilename1>","<PathOrPathAndFilename2>",..."<PathOrPathAndFilenameN>"
 ```
 
-- **Set-MpPreference***overwrites* any existing ASR rule exclusions with the values you specify. To display the ASR rule exclusions currently configured on the device, run the following command:
+- **Set-MpPreference** *overwrites* any existing ASR rule exclusions with the values you specify. To display the ASR rule exclusions currently configured on the device, run the following command:
 
     ```powershell
     (Get-MpPreference).AttackSurfaceReductionOnlyExclusions

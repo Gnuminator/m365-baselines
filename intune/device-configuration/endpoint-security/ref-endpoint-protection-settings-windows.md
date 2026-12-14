@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/intune/device-configuration/endpoint-security/ref-endpoint-protection-settings-windows
-read_on: 2026-12-12
-checked_on: 2026-12-12
+read_on: 2026-12-14
+checked_on: 2026-12-14
 etag: "gzjcY99e2DFKA1l0ndawwHkFw0Y="
 last_modified: Fri, 04 Dec 2026 21:44:55 GMT
 learn_updated_at: 2026-05-21T12:36:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/device-configuration/endpoint-security/ref-endpoint-protection-settings-windows
-sha256: d19c0c1c35ad5cd2c05b46ccacec54bc51d1e908becb60f8c0db98aa41742dd1
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: 83dfb8b91c0009a5923313a28ce28cdb22d968b4f8aa001c7f76e0e5787998a3
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Settings you can manage with Intune Endpoint Protection profiles for Windows devices - Microsoft Intune
 
@@ -62,7 +62,7 @@ Application Guard is only available for 64-bit Windows devices. Using this profi
 
     When you *Allow* printing, you then can configure the following setting:
 
-    - **Printing type(s)**Select one or more of the following options:
+    - **Printing type(s)** Select one or more of the following options:
         - PDF
         - XPS
         - Local printers
@@ -284,7 +284,7 @@ Specify the local and remote addresses to which this rule applies.
 
 Specify the local and remote ports to which this rule applies.
 
-- **Protocol** **Default**: Any Firewall CSP: [FirewallRules/*FirewallRuleName*/Protocol](/en-us/windows/client-management/mdm/firewall-csp#protocol)Select from the following, and complete any required configurations:
+- **Protocol** **Default**: Any Firewall CSP: [FirewallRules/*FirewallRuleName*/Protocol](/en-us/windows/client-management/mdm/firewall-csp#protocol) Select from the following, and complete any required configurations:
     - **All** – No configuration is available.
     - **TCP**– Configure local and remote ports. Both options support All ports or Specified ports. Enter Specified ports by using a comma-separated list.
         - **Local ports** - Firewall CSP: [FirewallRules/*FirewallRuleName*/LocalPortRanges](/en-us/windows/client-management/mdm/firewall-csp#localportranges)
@@ -326,7 +326,7 @@ Microsoft Edge must be installed on the device.
 
 - **Encrypt devices** **Default**: Not configured BitLocker CSP: [RequireDeviceEncryption](/en-us/windows/client-management/mdm/bitlocker-csp#requiredeviceencryption)
 
-    - **Require**- Prompt users to enable device encryption. Depending on the Windows edition and system configuration, users may be asked:
+    - **Require** - Prompt users to enable device encryption. Depending on the Windows edition and system configuration, users may be asked:
         - To confirm that encryption from another provider isn't enabled.
         - Be required to turn off BitLocker Drive Encryption, and then turn BitLocker back on.
     - **Not configured**
@@ -348,7 +348,7 @@ Base settings are universal BitLocker settings for all types of data drives. The
 
     When set to *Block*, you can then configure the following setting:
 
-    - **Allow standard users to enable encryption during Microsoft Entra join***This setting only applies to Microsoft Entra joined (Azure ADJ) devices, and depends on the previous setting, `Warning for other disk encryption`.***Default**: Not configured BitLocker CSP: [AllowStandardUserEncryption](/en-us/windows/client-management/mdm/bitlocker-csp#allowstandarduserencryption)
+    - **Allow standard users to enable encryption during Microsoft Entra join** *This setting only applies to Microsoft Entra joined (Azure ADJ) devices, and depends on the previous setting, `Warning for other disk encryption`.* **Default**: Not configured BitLocker CSP: [AllowStandardUserEncryption](/en-us/windows/client-management/mdm/bitlocker-csp#allowstandarduserencryption)
 
         - **Allow** - Standard users (non-administrators) can enable BitLocker encryption when signed in.
         - **Not configured** only Administrators can enable BitLocker encryption on the device.
@@ -796,7 +796,7 @@ Choose apps to be audited by or that are trusted to be run by Microsoft Defender
 
 Microsoft Defender Credential Guard protects against credential theft attacks. It isolates secrets so that only privileged system software can access them.
 
-- **Credential Guard** **Default**: Disable[DeviceGuard CSP](/en-us/windows/client-management/mdm/policy-csp-deviceguard)
+- **Credential Guard** **Default**: Disable [DeviceGuard CSP](/en-us/windows/client-management/mdm/policy-csp-deviceguard)
 
     - **Disable** - Turn off Credential Guard remotely, if it was previously turned on with the **Enabled without UEFI lock** option.​
     - **Enable with UEFI lock** - Credential Guard can't be disabled remotely by using a registry key or group policy.

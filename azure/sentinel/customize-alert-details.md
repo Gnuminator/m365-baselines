@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/azure/sentinel/customize-alert-details
-read_on: 2026-12-12
-checked_on: 2026-12-12
+read_on: 2026-12-14
+checked_on: 2026-12-14
 etag: "TtJ3Z7U+mCJoENGnz1e4NY++Bic="
 last_modified: Sat, 05 Dec 2026 09:19:59 GMT
 learn_updated_at: 2026-12-05T08:32:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/azure/sentinel/customize-alert-details
-sha256: bdbfacede4dd921d3bbb99374a6cd6fc9d94ca9aaa6f8d5524fc7a9269f6202c
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: 64111b06c09d277564e041407e9b70e0d3e3ed3d15013cb8b93b44a4fb164c17
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Customize alert details in Microsoft Sentinel
 
@@ -61,8 +61,8 @@ From the Microsoft Defender navigation menu, select **Investigation & response**
         | --- | --- |
         | **AlertName** | String. Supports plain text only. |
         | **Description** | String. Supports plain text only, if Microsoft Sentinel is onboarded to Defender portal. |
-        | **AlertSeverity** | One of the following values: - **Informational**- **Low**- **Medium**- **High** |
-        | **Tactics** | One of the following values: - **Reconnaissance**- **ResourceDevelopment**- **InitialAccess**- **Execution**- **Persistence**- **PrivilegeEscalation**- **DefenseEvasion**- **CredentialAccess**- **Discovery**- **LateralMovement**- **Collection**- **Exfiltration**- **CommandAndControl**- **Impact**- **PreAttack**- **ImpairProcessControl**- **InhibitResponseFunction** |
+        | **AlertSeverity** | One of the following values: - **Informational** - **Low**- **Medium** - **High** |
+        | **Tactics** | One of the following values: - **Reconnaissance** - **ResourceDevelopment** - **InitialAccess** - **Execution** - **Persistence** - **PrivilegeEscalation** - **DefenseEvasion** - **CredentialAccess** - **Discovery** - **LateralMovement** - **Collection** - **Exfiltration** - **CommandAndControl** - **Impact** - **PreAttack** - **ImpairProcessControl** - **InhibitResponseFunction** |
         | **Techniques** (Preview) | A string that matches the following regular expression: `^T(?<Digits>\d{4})$`. For example: **T1234** |
         | **AlertLink** (Preview) | String |
         | **ConfidenceLevel** (Preview) | One of the following values: - **Low**- **High**- **Unknown** |

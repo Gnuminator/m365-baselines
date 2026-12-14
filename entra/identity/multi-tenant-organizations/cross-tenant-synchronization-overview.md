@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/entra/identity/multi-tenant-organizations/cross-tenant-synchronization-overview
-read_on: 2026-12-12
-checked_on: 2026-12-12
+read_on: 2026-12-14
+checked_on: 2026-12-14
 etag: "ydro9pR5nh+FvduVOCwGVNd5c0M="
 last_modified: Sat, 05 Dec 2026 08:55:42 GMT
 learn_updated_at: 2026-11-04T18:39:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/multi-tenant-organizations/cross-tenant-synchronization-overview
-sha256: 26f214e85656e5e1f47a0e72d6a73907244dcf2714864e0f44e4d1afada86c2e
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: 6d9d7e5bfa30b745f56286da496396259d3badde2a19845571102f412c6da35a
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # What is cross-tenant synchronization in Microsoft Entra ID? - Microsoft Entra ID
 
@@ -66,7 +66,7 @@ When you configure cross-tenant synchronization, you define a trust relationship
 
 The following table shows the parts of cross-tenant synchronization and which tenant they're configured for.
 
-| Tenant | Cross-tenantaccess settings | Automatic redemption | Sync settingsconfiguration | Users in scope |
+| Tenant | Cross-tenant access settings | Automatic redemption | Sync settings configuration | Users in scope |
 | --- | --- | --- | --- | --- |
 | ![Icon for the source tenant.](../../media/common/icons/entra-id-purple.png)Source tenant |  | ✔️ | ✔️ | ✔️ |
 | ![Icon for the target tenant.](../../media/common/icons/entra-id.png)Target tenant | ✔️ | ✔️ |  |  |
@@ -85,7 +85,7 @@ To configure these settings by using Microsoft Graph, see the [Update crossTenan
 
 ## Automatic redemption setting
 
-The automatic redemption setting is an inbound and outbound organizational trust setting to automatically redeem invitations. With this setting, users don't have to accept the consent prompt the first time they access the resource or target tenant. This setting is a checkbox with the name **Automatically redeem invitations with the tenant***tenant name*.
+The automatic redemption setting is an inbound and outbound organizational trust setting to automatically redeem invitations. With this setting, users don't have to accept the consent prompt the first time they access the resource or target tenant. This setting is a checkbox with the name **Automatically redeem invitations with the tenant** *tenant name*.
 
 [![Screenshot that shows the checkbox for inbound automatic redemption.](../../media/external-identities/inbound-consent-prompt-setting.png)](../../media/external-identities/inbound-consent-prompt-setting.png#lightbox)
 
@@ -209,7 +209,7 @@ Cross-cloud synchronization supports these cloud pairs:
 | --- | --- | --- | --- |
 | Azure commercial | Azure Government | Users | `portal.azure.com` --&gt; `portal.azure.us` |
 | Azure Government | Azure commercial | Users | `portal.azure.us` --&gt; `portal.azure.com` |
-| Azure commercial | Azure operated by 21Vianet(Azure in China) | Users | `portal.azure.com` --&gt; `portal.azure.cn` |
+| Azure commercial | Azure operated by 21Vianet (Azure in China) | Users | `portal.azure.com` --&gt; `portal.azure.cn` |
 
 #### What are the differences between cross-tenant synchronization and cross-cloud synchronization?
 
@@ -321,8 +321,8 @@ If a group exists in the target tenant (created outside cross-tenant synchroniza
 
 | Support | Source | Target |
 | --- | --- | --- |
-| Supported | Security group (static and dynamic)Microsoft 365 group | Security group (static) |
-| Not supported | All other group types, such as:- Mail-enabled security groups- Shared mailbox- Dynamic distribution groups- Distribution groups | All other group types, such as:- Microsoft 365 groups- Mail-enabled security groups- Shared mailbox- Dynamic distribution groups- Distribution groups |
+| Supported | Security group (static and dynamic) Microsoft 365 group | Security group (static) |
+| Not supported | All other group types, such as:- Mail-enabled security groups - Shared mailbox - Dynamic distribution groups - Distribution groups | All other group types, such as:- Microsoft 365 groups - Mail-enabled security groups - Shared mailbox - Dynamic distribution groups - Distribution groups |
 
 #### Can I synchronize role-assignable groups?
 

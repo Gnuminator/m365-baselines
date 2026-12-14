@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/entra/identity/enterprise-apps/secure-hybrid-access-integrations
-read_on: 2026-12-12
-checked_on: 2026-12-12
+read_on: 2026-12-14
+checked_on: 2026-12-14
 etag: "fh1tvlv9oEGEnNkDmvHnRGK61JA="
 last_modified: Mon, 07 Dec 2026 09:54:59 GMT
 learn_updated_at: 2026-12-07T08:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/enterprise-apps/secure-hybrid-access-integrations
-sha256: 404098829ac66846ec880f9abda1bda1b1d96fe9af2b9080fb523dc335658038
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: 6c70f6c231b8412ec808d654f7c65979808904f83997a2537df6f797346b0940
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Secure hybrid access with Microsoft Entra integration - Microsoft Entra ID
 
@@ -30,9 +30,9 @@ ISVs can help customers discover and migrate software as a service (SaaS) applic
 
 The solution that you build can include the following parts:
 
-- **App discovery**- Often, customers aren't aware of every application in use
+- **App discovery** - Often, customers aren't aware of every application in use
     - Application discovery finds applications, facilitating app integrating with Microsoft Entra ID
-- **App migration**- Create a workflow to integrate apps with Microsoft Entra ID without using the Microsoft Entra admin center
+- **App migration** - Create a workflow to integrate apps with Microsoft Entra ID without using the Microsoft Entra admin center
     - Integrate apps that customers use today
 - **Legacy authentication support** - Connect apps with legacy authentication methods and single sign-on (SSO)
 - **Conditional Access** - Enable customers to apply Microsoft Entra policies to apps in your solution without using the Microsoft Entra admin center

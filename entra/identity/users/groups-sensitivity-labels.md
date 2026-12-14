@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/entra/identity/users/groups-sensitivity-labels
-read_on: 2026-12-12
-checked_on: 2026-12-12
+read_on: 2026-12-14
+checked_on: 2026-12-14
 etag: "CO8jOnVlQePWwvrc03avSyxDVnY="
 last_modified: Sat, 05 Dec 2026 09:59:07 GMT
 learn_updated_at: 2026-06-15T17:40:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/users/groups-sensitivity-labels
-sha256: d546bbd330f835ca407342b6eefeb4d32ad0ecb45809db3d9758ac9710d29835
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: 34effa9a0f4686f41be2b19c9653a42d923b25f72d229ae157d977b969fc1673
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Assign sensitivity labels to Microsoft Entra security groups (preview) - Microsoft Entra ID
 
@@ -60,7 +60,7 @@ During preview, the following limitations apply:
 - **High-privilege bypass:** The following admin roles and application permissions can bypass label policy enforcement when adding members. This behavior might change before general availability.
 
     - **Admin roles:** Global Administrator, User Administrator, Groups Administrator, Directory Writers, Exchange Administrator, SharePoint Administrator, SharePoint Advanced Management Administrator, Teams Administrator, Yammer Administrator, Helpdesk Administrator, Service Support Administrator
-    - **Application permissions:**`Group.ReadWrite.All`, `Directory.ReadWrite.All`, `Directory.ReadWriteAdvanced.All`, `GroupMember.ReadWrite.All`
+    - **Application permissions:** `Group.ReadWrite.All`, `Directory.ReadWrite.All`, `Directory.ReadWriteAdvanced.All`, `GroupMember.ReadWrite.All`
 - **No nested group labeling:** You can't apply a label to a security group that contains nested groups. Remove all nested groups first, apply the label, label the child groups individually, and then add them back. Child group labels must be compatible with the parent.
 - **Dynamic membership groups:** You can't apply sensitivity labels to security groups with dynamic membership in this release. While there are certain edge cases where you can apply a label to a dynamic group, the associated label policy isn't enforced.
 - **On-premises and Exchange-managed groups:** Security groups synced from on-premises Active Directory and Exchange-managed security groups aren't supported.

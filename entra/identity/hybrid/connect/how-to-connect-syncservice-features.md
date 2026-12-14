@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/entra/identity/hybrid/connect/how-to-connect-syncservice-features
-read_on: 2026-12-12
-checked_on: 2026-12-12
+read_on: 2026-12-14
+checked_on: 2026-12-14
 etag: "iyXaTWjQ7w6Jejt1aHDuYsAwjA8="
 last_modified: Tue, 08 Dec 2026 11:25:11 GMT
 learn_updated_at: 2026-12-08T08:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/hybrid/connect/how-to-connect-syncservice-features
-sha256: 646f5667a1a3b689720bd25f87e1bca5e19de2f774af312f3a60da3d5beaa103
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: b076101c00562646c4fb72c052e21ffd6a708a52ea24e91814332df0b0ee7ca1
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Microsoft Entra Connect Sync service features and configuration - Microsoft Entra ID
 
@@ -65,7 +65,7 @@ The following settings are configured in Microsoft Entra Connect:
 | SynchronizeUpnForManagedUsers | Allows the sync engine to update the userPrincipalName attribute for managed/licensed (nonfederated) users. |
 | DeviceWriteback | [Microsoft Entra Connect: Enabling device writeback](how-to-connect-device-writeback) |
 | DirectoryExtensions | [Microsoft Entra Connect Sync: Directory extensions](how-to-connect-sync-feature-directory-extensions) |
-| DuplicateProxyAddressResiliencyDuplicateUPNResiliency | Allows an attribute to be quarantined when it's a duplicate of another object rather than failing the entire object during export. |
+| DuplicateProxyAddressResiliency DuplicateUPNResiliency | Allows an attribute to be quarantined when it's a duplicate of another object rather than failing the entire object during export. |
 | Password Hash Sync | [Implementing password hash synchronization with Microsoft Entra Connect Sync](how-to-connect-password-hash-synchronization) |
 | Password Writeback | Not supported. This service feature is discontinued. To configure Password Writeback see [Enable password writeback in Microsoft Entra Connect](../../authentication/tutorial-enable-sspr-writeback#enable-password-writeback-in-microsoft-entra-connect) |
 | Pass-through Authentication | [User sign-in with Microsoft Entra pass-through authentication](how-to-connect-pta) |

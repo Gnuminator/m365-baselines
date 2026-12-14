@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/defender-office-365/safe-links-policies-configure
-read_on: 2026-12-12
-checked_on: 2026-12-12
+read_on: 2026-12-14
+checked_on: 2026-12-14
 etag: "1VW3Kt60JJheySarGuu2aYVTrpY="
 last_modified: Sat, 05 Dec 2026 09:23:10 GMT
 learn_updated_at: 2026-12-05T08:32:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/defender-office-365/safe-links-policies-configure
-sha256: a8fa8529bc75c5a1e43e951d7e0a978d7317a09b63c311f39dabf4f625f702b6
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: ab80d978006e8a8405240b932543d362f113d8e2373937a56b5d9a0b6bf3e5ec
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Set up Safe Links policies in Microsoft Defender for Office 365 - Microsoft Defender for Office 365
 
@@ -105,7 +105,7 @@ You configure Safe Links policies in the Microsoft Defender portal or in Exchang
         - Users: `romain@contoso.com`
         - Groups: Executives
 
-        The policy is applied to `romain@contoso.com`*only* if he's also a member of the Executives group. Otherwise, the policy isn't applied to him.
+        The policy is applied to `romain@contoso.com` *only* if he's also a member of the Executives group. Otherwise, the policy isn't applied to him.
     - **Exclude these users, groups, and domains**: To add exceptions for the internal recipients that the policy applies to (recipient exceptions), select this option and configure the exceptions. The settings and behavior are exactly like the conditions.
 
         You can use an exception only once, but the exception can contain multiple values:
@@ -341,7 +341,7 @@ Note
 - You can create a new safe links rule and assign an existing, unassociated safe links policy to it. A safe links rule can't be associated with more than one safe links policy.
 - You can configure the following settings on new safe links policies in PowerShell that aren't available in the Microsoft Defender portal until after you create the policy:
 
-    - Create the new policy as disabled (*Enabled*`$false` on the **New-SafeLinksRule** cmdlet).
+    - Create the new policy as disabled (*Enabled* `$false` on the **New-SafeLinksRule** cmdlet).
     - Set the priority of the policy during creation (*Priority* *&lt;Number&gt;*) on the **New-SafeLinksRule** cmdlet).
 - A new safe links policy that you create in PowerShell isn't visible in the Microsoft Defender portal until you assign the policy to a safe links rule.
 

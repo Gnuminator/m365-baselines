@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/defender-xdr/advanced-hunting-extend-data
-read_on: 2026-12-12
-checked_on: 2026-12-12
-etag: "iHUHmFFxCqGnx0s6qmxQgxLpjss="
-last_modified: Sat, 05 Dec 2026 09:23:29 GMT
-learn_updated_at: 2026-12-05T08:32:00.0000000Z
+read_on: 2026-12-14
+checked_on: 2026-12-14
+etag: "l13vK46c25Z80wqKpjfkx7nu/RQ="
+last_modified: Mon, 14 Dec 2026 11:59:05 GMT
+learn_updated_at: 2026-12-14T08:35:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/defender-xdr/advanced-hunting-extend-data
-sha256: 760e55f1fd319a35b0db09613ac2c3cebb2099e8601d8058a08b0058664d78d3
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: 23f648309e22e3af24b677ef08a82d97988dbec163ead6db6429baeec036cf2d
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Extend advanced hunting coverage with the right settings - Microsoft Defender XDR
 
@@ -32,7 +32,7 @@ If you're running Active Directory on premises, you need to install the Microsof
 
 | Data | Description | Schema table | How to configure |
 | --- | --- | --- | --- |
-| Domain controller | Data from on-premises Active Directory sent to Microsoft Defender for Identity, enriching identity-related information, such as account details, logon activity, and Active Directory queries | Multiple tables, including [IdentityInfo](advanced-hunting-identityinfo-table), [IdentityLogonEvents](advanced-hunting-identitylogonevents-table), and [IdentityQueryEvents](advanced-hunting-identityqueryevents-table) | - [Install the Microsoft Defender for Identity sensor](/en-us/azure-advanced-threat-protection/install-atp-step4)- [Turn on relevant Windows Events](/en-us/azure-advanced-threat-protection/configure-event-collection) |
+| Domain controller | Data from on-premises Active Directory sent to Microsoft Defender for Identity, enriching identity-related information, such as account details, logon activity, and Active Directory queries | Multiple tables, including [IdentityInfo](advanced-hunting-identityinfo-table), [IdentityLogonEvents](advanced-hunting-identitylogonevents-table), and [IdentityQueryEvents](advanced-hunting-identityqueryevents-table) | - [Install the Microsoft Defender for Identity sensor](/en-us/azure-advanced-threat-protection/install-atp-step4) - [Turn on relevant Windows Events](/en-us/azure-advanced-threat-protection/configure-event-collection) |
 
 Note
 

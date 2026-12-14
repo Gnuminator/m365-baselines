@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/defender-xdr/incident-queue
-read_on: 2026-12-12
-checked_on: 2026-12-12
+read_on: 2026-12-14
+checked_on: 2026-12-14
 etag: "t3Gmom0IgKI9ptYUDuJ3PhmKd9s="
 last_modified: Sat, 05 Dec 2026 08:43:29 GMT
 learn_updated_at: 2026-12-05T08:32:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/defender-xdr/incident-queue
-sha256: 931dd0c7e80d2ce5d120bd1a5e2da88bb5c282124b4a64ec0898898b27ad132a
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: c02f2ddcb0b67ff28de53b5bae99e08e7f2b7a44fdf21505eb544b1f15cb98c3
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Prioritize incidents in the Microsoft Defender portal (Legacy) - Microsoft Defender XDR
 
@@ -100,10 +100,10 @@ The following table lists the available filters.
 | Filter name | Description/Conditions |
 | --- | --- |
 | **Status** | Select **New**, **In progress**, or **Resolved**. |
-| **Alert severityIncident severity** | The severity of an alert or incident is indicative of the impact it can have on your assets. The higher the severity, the bigger the impact and typically requires the most immediate attention. Select **High**, **Medium**, **Low**, or **Informational**. |
+| **Alert severity Incident severity** | The severity of an alert or incident is indicative of the impact it can have on your assets. The higher the severity, the bigger the impact and typically requires the most immediate attention. Select **High**, **Medium**, **Low**, or **Informational**. |
 | **Incident assignment** | Select the assigned user or users. |
 | **Multiple service sources** | Specify whether the filter is for more than one service source. |
-| **Service/detection sources** | Specify incidents that contain alerts from one or more of the following:- Microsoft Defender for Identity<br>- Microsoft Defender for Cloud Apps<br>- Microsoft Defender for Endpoint<br>- Microsoft Defender XDR<br>- Microsoft Defender for Office 365<br>- App Governance<br>- Microsoft Entra ID Protection<br>- Microsoft Data Loss Prevention<br>- Microsoft Defender for Cloud<br>- Microsoft Sentinel<br>- Microsoft Purview Insider Risk ManagementMany of these services can be expanded in the menu to reveal further choices of detection sources within a given service. |
+| **Service/detection sources** | Specify incidents that contain alerts from one or more of the following:- Microsoft Defender for Identity<br>- Microsoft Defender for Cloud Apps<br>- Microsoft Defender for Endpoint<br>- Microsoft Defender XDR<br>- Microsoft Defender for Office 365<br>- App Governance<br>- Microsoft Entra ID Protection<br>- Microsoft Data Loss Prevention<br>- Microsoft Defender for Cloud<br>- Microsoft Sentinel<br>- Microsoft Purview Insider Risk Management Many of these services can be expanded in the menu to reveal further choices of detection sources within a given service. |
 | **Tags** | Select one or multiple tag names from the list. |
 | **Multiple category** | Specify whether the filter is for more than one category. |
 | **Categories** | Choose categories to focus on specific tactics, techniques, or attack components seen. |

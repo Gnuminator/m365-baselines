@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/entra/identity/multi-tenant-organizations/cross-tenant-synchronization-configure
-read_on: 2026-12-12
-checked_on: 2026-12-12
+read_on: 2026-12-14
+checked_on: 2026-12-14
 etag: "txr63ymhuVD2Mc3WSST+RQdPu+4="
 last_modified: Sat, 05 Dec 2026 08:36:19 GMT
 learn_updated_at: 2026-11-25T23:48:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/multi-tenant-organizations/cross-tenant-synchronization-configure
-sha256: cc710c3af671906ae655a8641602156709fdc8069ccb00b3e0ba6623371ab9c4
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: 61913dc147dcf701d34271c1436ec4aa3bb362ad1a3b5bf5cdb4b68dc3679bcf
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Configure cross-tenant synchronization - Microsoft Entra ID
 
@@ -56,7 +56,7 @@ Cross-cloud synchronization supports these cloud pairs:
 | --- | --- | --- | --- |
 | Azure commercial | Azure Government | Users | `portal.azure.com` --&gt; `portal.azure.us` |
 | Azure Government | Azure commercial | Users | `portal.azure.us` --&gt; `portal.azure.com` |
-| Azure commercial | Azure operated by 21Vianet(Azure in China) | Users | `portal.azure.com` --&gt; `portal.azure.cn` |
+| Azure commercial | Azure operated by 21Vianet (Azure in China) | Users | `portal.azure.com` --&gt; `portal.azure.cn` |
 
 ::: zone-end
 

@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/entra/identity/monitoring-health/howto-customize-filter-logs
-read_on: 2026-12-12
-checked_on: 2026-12-12
+read_on: 2026-12-14
+checked_on: 2026-12-14
 etag: "9LyJBSTj5sx1RhIstk7QdZ4HQgk="
 last_modified: Sat, 05 Dec 2026 08:50:30 GMT
 learn_updated_at: 2026-02-26T06:11:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/monitoring-health/howto-customize-filter-logs
-sha256: 2e5f77aab25f9692b88172a63eee97788af36bd2513146adf4f53f4a001143f3
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: edb23bf4511cca0c10c20a90f5a9a083becbfc5219e31790b3aaa1d0d11c7c41
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Customize and filter activity logs in Microsoft Entra ID - Microsoft Entra ID
 
@@ -20,7 +20,7 @@ This article shows you how to customize the columns and then filter the logs to 
 
 - A working Microsoft Entra tenant with the appropriate Microsoft Entra license associated with it.
     - For a full list of license requirements, see [Microsoft Entra monitoring and health licensing](../../fundamentals/licensing#microsoft-entra-monitoring-and-health).
-- [Reports Reader](../role-based-access-control/permissions-reference#reports-reader)is the least privileged role required to access the activity logs.
+- [Reports Reader](../role-based-access-control/permissions-reference#reports-reader) is the least privileged role required to access the activity logs.
     - For a full list of roles, see [Least privileged role by task](../role-based-access-control/delegate-by-task#monitoring-and-health---audit-and-sign-in-logs-least-privileged-roles).
 
 ## How to access the activity logs in the Microsoft Entra admin center

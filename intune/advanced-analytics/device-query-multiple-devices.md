@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/intune/advanced-analytics/device-query-multiple-devices
-read_on: 2026-12-12
-checked_on: 2026-12-12
+read_on: 2026-12-14
+checked_on: 2026-12-14
 etag: "KsTTII9UitkTd4HYr61eh8NEpdI="
 last_modified: Fri, 04 Dec 2026 05:00:57 GMT
 learn_updated_at: 2026-09-02T17:33:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/advanced-analytics/device-query-multiple-devices
-sha256: d83f066b6b2553eacc9bb492543ceb7055178fbb4a6a38f46858b41676536e7a
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: 81aa517408139a57d6c086670c08c76b5b181dc3ef21c28845a3714f0243eb7d
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Device Query for Multiple Devices - Microsoft Intune
 
@@ -58,7 +58,7 @@ Additional prerequisites for device query for multiple devices:
 1. In the [Microsoft Intune admin center](https://go.microsoft.com/fwlink/?linkid=2109431), select [**Devices**](https://go.microsoft.com/fwlink/?linkid=2109431#view/Microsoft_Intune_DeviceSettings/DevicesMenu/%7E/overview) &gt; [**Device query**](https://go.microsoft.com/fwlink/?linkid=2109431#view/Microsoft_Intune_DeviceSettings/DevicesMenu/%7E/DeviceQuery).
 2. Enter a query in the query box by using the supported properties and operators.
 3. Select **Run** to execute the query.
-4. View the results in the **Results**tab.
+4. View the results in the **Results** tab.
     - To run part of a query or a single query when multiple queries are present, highlight the query you want to run and select **Run**. Only the highlighted query runs.
 
 You can expand the view on the left side to see all available properties that you can query. Select a property to insert it into your query. You can also resize the left pane and the query window to adjust the layout.
@@ -181,7 +181,7 @@ Table operators can be used to filter, summarize, and transform data streams. Th
 | --- | --- |
 | `count` | Returns a table with a single record containing the number of records. |
 | `distinct` | Produces a table with distinct combinations of the provided columns from the input table. |
-| `join` | Merges rows from two tables to form a new table based on matching values in the specified columns. The following join types are supported:- `innerunique` (default)- `inner`- `leftouter`- `rightouter`- `fullouter`- `leftsemi`- `rightsemi`- `leftanti`- `rightanti`Join statements support an optional `on` clause. In device query scenarios, you typically use `on Device` when joining tables that contain a `Device` entity. Common syntax for `join` is: `LeftTable | join [hints] (RightTable) on Conditions`.**Important:** Joins that use `on Device.DeviceID` are no longer supported. Queries that currently specify `on Device.DeviceId` should switch to using `on Device`, or omit the `on` clause when joining on the `Device` entity.For more information, see [Join operator](/en-us/kusto/query/join-operator). |
+| `join` | Merges rows from two tables to form a new table based on matching values in the specified columns. The following join types are supported: - `innerunique` (default) - `inner` - `leftouter` - `rightouter` - `fullouter` - `leftsemi` - `rightsemi` - `leftanti` - `rightanti` Join statements support an optional `on` clause. In device query scenarios, you typically use `on Device` when joining tables that contain a `Device` entity. Common syntax for `join` is: `LeftTable | join [hints] (RightTable) on Conditions`. **Important:** Joins that use `on Device.DeviceID` are no longer supported. Queries that currently specify `on Device.DeviceId` should switch to using `on Device`, or omit the `on` clause when joining on the `Device` entity. For more information, see [Join operator](/en-us/kusto/query/join-operator). |
 | `order by` | Sorts the rows of the input table by one or more columns. |
 | `project` | Selects columns to include, rename, or drop, and inserts new computed columns. |
 | `take` | Returns up to the specified number of rows. |

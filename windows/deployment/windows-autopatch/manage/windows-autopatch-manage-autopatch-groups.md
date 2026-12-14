@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/windows/deployment/windows-autopatch/manage/windows-autopatch-manage-autopatch-groups
-read_on: 2026-12-12
-checked_on: 2026-12-12
+read_on: 2026-12-14
+checked_on: 2026-12-14
 etag: "O/5brJH3/DxLOY0D2PW8PNjHeAg="
 last_modified: Fri, 04 Dec 2026 05:42:39 GMT
 learn_updated_at: 2026-10-28T23:32:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/windows/deployment/windows-autopatch/manage/windows-autopatch-manage-autopatch-groups
-sha256: b83c2b6b5493968234aa3463f2d4dc13b97db73c9a9a6956db3f79f077557c92
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: 32fffbc5b1d5953b67ca670d5dcd7e8854b5547d1db9f6cd338da82ba33a05c3
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Manage Windows Autopatch groups
 
@@ -43,7 +43,7 @@ For more information on workloads supported by Windows Autopatch groups, see [Su
 6. In the **Deployment rings** page, select **Add deployment ring** to add the number of deployment rings to the Autopatch group. When you add a new ring, its default deferral and deadline are spaced with existing rings to maintain deferral and deadline period compliance. Therefore, the deferral and deadline period of the new ring might be before or after the previous ring. Adding a new ring doesn’t modify the deferral or deadline of already existing rings. Autopatch doesn’t set deadlines on Sundays. The deadline is scheduled for the following Monday.
 7. Each new deployment ring added must have either a Microsoft Entra device group assigned to it, or a Microsoft Entra group that is dynamically distributed across your deployments rings using defined percentages.
     1. In the **Dynamic groups** area, select **Add groups** to select one or more existing device-based Microsoft Entra groups to be used for Dynamic group distribution.
-    2. In the **Dynamic group distribution**column, select the desired deployment ring checkbox. Then, either:
+    2. In the **Dynamic group distribution** column, select the desired deployment ring checkbox. Then, either:
         1. Enter the percentage of devices that should be added from the Microsoft Entra groups selected in step 9. The percentage calculation for devices must equal 100%, or
         2. Select **Apply default dynamic group distribution** to use the default values.
 8. In the **Assigned group** column, select **Add group to ring** to add an existing Microsoft Entra group to any of the defined deployment rings. The **Test** and **Last** deployment rings only support Assigned group distribution. These deployment rings don't support Dynamic distribution.
@@ -57,7 +57,7 @@ For more information on workloads supported by Windows Autopatch groups, see [Su
     1. The target version for feature updates
     2. The approval method for driver updates
     3. The channel for Microsoft Edge updates
-11. Select **Next: Release schedules**. In this page, select one of the following release schedule presets from the **Select a release schedule preset**dropdown menu:
+11. Select **Next: Release schedules**. In this page, select one of the following release schedule presets from the **Select a release schedule preset** dropdown menu:
     1. **Information worker**: Single-user devices that you use in most workplaces
     2. **Shared device**: Devices that multiple users use over a period of time
     3. **Kiosks and billboards**: High uptime devices used to accomplish a specific task that hides notifications and restart at specific times

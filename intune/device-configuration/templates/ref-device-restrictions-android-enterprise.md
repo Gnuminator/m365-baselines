@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/intune/device-configuration/templates/ref-device-restrictions-android-enterprise
-read_on: 2026-12-12
-checked_on: 2026-12-12
+read_on: 2026-12-14
+checked_on: 2026-12-14
 etag: "1VtT09s/oTkL2bp41pw4rXrlnAs="
 last_modified: Fri, 04 Dec 2026 05:02:49 GMT
 learn_updated_at: 2026-12-03T23:33:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/device-configuration/templates/ref-device-restrictions-android-enterprise
-sha256: 48a8b2dd1b0479836cd5ccc5984c1fb5587b0595c34fdbec887276cfb234046f
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: 0381bc96aa08bfc898fdf381a06a876989d2cd2832b1efd03261e3bb08fad7f4
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Device restriction settings for Android in Microsoft Intune - Microsoft Intune
 
@@ -108,7 +108,7 @@ For corporate-owned devices with a work profile, some settings only apply in the
 
     Factory reset protection (FRP) helps prevent unauthorized access to your device after it's been factory reset. If the device is reset without your permission, in some situations, only the email addresses you enter can unlock the device. When the **Factory reset protection emails** setting is configured, there is different factory reset protection (FRP) behavior:
 
-    | Enrollment method | Settings &gt; Factory data reset | Settings &gt; Recovery/bootloader | Intune[wipe](../../device-management/actions/wipe) |
+    | Enrollment method | Settings &gt; Factory data reset | Settings &gt; Recovery/bootloader | Intune [wipe](../../device-management/actions/wipe) |
     | --- | --- | --- | --- |
     | **Corporate-owned devices with work profile** (COPE) | ![check-icon](../../media/icons/16/check.svg) factory reset protection | ![check-icon](../../media/icons/16/check.svg) factory reset protection | ![error-icon](../../media/icons/16/error.svg) no factory reset protection |
     | **Fully managed** (COBO) | ![error-icon](../../media/icons/16/error.svg) no factory reset protection | ![check-icon](../../media/icons/16/check.svg) factory reset protection | ![error-icon](../../media/icons/16/error.svg) no factory reset protection |
@@ -480,7 +480,7 @@ Use these settings to configure a kiosk-style experience on your dedicated or fu
 
                 - **Set custom URL background for sign-in screen**: Enter the URL of the URL background for the sign-in screen. The sign-in screen must be enabled to configure this setting.
                 - **Set custom URL branding logo for sign-in screen and session pin page**: Enter the URL branding logo for the sign-in screen and session pin page.
-                - **Require user to set a PIN for sign-in session**: When set to **Enable**, the user must set a PIN for their sign-in session. When set to **Not configured**(default), the user isn't required to set a PIN. This setting must be enabled to show the subsettings.
+                - **Require user to set a PIN for sign-in session**: When set to **Enable**, the user must set a PIN for their sign-in session. When set to **Not configured** (default), the user isn't required to set a PIN. This setting must be enabled to show the subsettings.
                     - **Choose complexity of PIN for sign-in session**: Select the complexity of the session PIN. Your options:
 
                         - **Not configured**: Intune doesn't change or update this setting. By default, MHS requires at least one character in the session PIN.
@@ -491,7 +491,7 @@ Use these settings to configure a kiosk-style experience on your dedicated or fu
                     - **Require user to enter session PIN if screensaver has appeared**: Select **Enable** to require the user to enter their session PIN to resume using the Managed Home Screen after the screensaver shows.
 
                         To delay the PIN requirement until a specific period of total device inactivity, configure **Minimum inactive time before session PIN is required** in a [Managed Home Screen app configuration policy](../../app-management/configuration/configure-managed-home-screen). This timer begins when the device becomes inactive, not when the screen saver appears. For example, if the screen saver appears after 300 seconds and the minimum inactive time is 600 seconds, the session PIN is required after 600 seconds of total inactivity.
-                - **Automatically sign-out of MHS and Shared device mode applications after inactivity**: Select **Enable**to auto sign out of the Managed Home Screen based on inactivity. This setting must be enabled to show the subsettings.
+                - **Automatically sign-out of MHS and Shared device mode applications after inactivity**: Select **Enable** to auto sign out of the Managed Home Screen based on inactivity. This setting must be enabled to show the subsettings.
                     - **Number of seconds device is inactive before automatically signing user out​**: Define the period of inactivity, in seconds, before user is automatically signed out from Managed Home Screen. By default, this value is set to 300 seconds.
                     - **Number of seconds to give user notice before automatically signing them out**: Define the amount of time, in seconds, for user to have option to resume their session before getting automatically signed out from Managed Home Screen. By default, this value is set to 60 seconds.
 

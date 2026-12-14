@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/entra/id-protection/howto-identity-protection-investigate-risk
-read_on: 2026-12-12
-checked_on: 2026-12-12
+read_on: 2026-12-14
+checked_on: 2026-12-14
 etag: "tuJ4BNA7uAKuIH6qG5mGHtgckXY="
 last_modified: Sat, 05 Dec 2026 09:24:19 GMT
 learn_updated_at: 2026-11-17T08:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/id-protection/howto-identity-protection-investigate-risk
-sha256: 11099ae3552f87e5cb52b4f30cdd7c45d14cca3ca1484e6e86d36c7c7176a7e1
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: aaa20203878f4e9e9d65c70767b60bc25a6378b7910063cfc20a08bda09d3cd6
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Investigate risk with Microsoft Entra ID Protection - Microsoft Entra ID Protection
 
@@ -120,7 +120,7 @@ To investigate a Microsoft Entra threat intelligence risk detection, follow thes
 
 ### Atypical travel detections
 
-- If you confirm the activity was *not*performed by a legitimate user:
+- If you confirm the activity was *not* performed by a legitimate user:
     1. Mark the sign-in as compromised, and invoke a password reset if not already performed by self-remediation.
     2. Block the user if attacker has access to reset password or perform MFA and reset password.
 - If a user is known to use the IP address in the scope of their duties, confirm sign-in as safe.

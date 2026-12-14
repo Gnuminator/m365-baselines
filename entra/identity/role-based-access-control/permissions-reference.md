@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/entra/identity/role-based-access-control/permissions-reference
-read_on: 2026-12-12
-checked_on: 2026-12-12
+read_on: 2026-12-14
+checked_on: 2026-12-14
 etag: "/YcTfJgSWqTflUP3M34XNKxslKA="
 last_modified: Wed, 09 Dec 2026 23:41:36 GMT
 learn_updated_at: 2026-11-12T18:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/role-based-access-control/permissions-reference
-sha256: b50c31b4993951a1a338fd4150046c4ab599a9a879fd11f9ff5a639511ce1779
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: 4ed660f6ba387724f2eb691ed2651a13e40ab8e11bc55ba07a8fbef3cf602c80
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Microsoft Entra Built-in Roles - Microsoft Entra ID
 
@@ -1041,11 +1041,11 @@ Users with this role have permissions to manage compliance-related features in t
 
 | In | Can do |
 | --- | --- |
-| [Microsoft Purview portal](/en-us/purview/purview-portal) | Protect and manage your organization's data across Microsoft 365 servicesManage compliance alerts |
+| [Microsoft Purview portal](/en-us/purview/purview-portal) | Protect and manage your organization's data across Microsoft 365 services Manage compliance alerts |
 | [Microsoft Purview Compliance Manager](/en-us/purview/compliance-manager) | Track, assign, and verify your organization's regulatory compliance activities |
-| [Microsoft Defender portal](/en-us/microsoft-365/security/defender/microsoft-365-defender-portal) | Manage data governancePerform legal and data investigationManage Data Subject RequestThis role has the same permissions as the [Compliance Administrator role group](/en-us/microsoft-365/security/office-365-security/scc-permissions) in Microsoft Defender portal role-based access control. |
+| [Microsoft Defender portal](/en-us/microsoft-365/security/defender/microsoft-365-defender-portal) | Manage data governance Perform legal and data investigation Manage Data Subject Request This role has the same permissions as the [Compliance Administrator role group](/en-us/microsoft-365/security/office-365-security/scc-permissions) in Microsoft Defender portal role-based access control. |
 | [Intune](/en-us/mem/intune/fundamentals/role-based-access-control) | View all Intune audit data |
-| [Microsoft Defender for Cloud Apps](/en-us/defender-cloud-apps/manage-admins) | Has read-only permissions and can manage alertsCan create and modify file policies and allow file governance actionsCan view all the built-in reports under Data Management |
+| [Microsoft Defender for Cloud Apps](/en-us/defender-cloud-apps/manage-admins) | Has read-only permissions and can manage alerts Can create and modify file policies and allow file governance actions Can view all the built-in reports under Data Management |
 
 | Actions | Description |
 | --- | --- |
@@ -1063,11 +1063,11 @@ Users with this role have permissions to track data in the Microsoft Purview por
 
 | In | Can do |
 | --- | --- |
-| [Microsoft Purview portal](/en-us/purview/purview-portal) | Monitor compliance-related policies across Microsoft 365 servicesManage compliance alerts |
+| [Microsoft Purview portal](/en-us/purview/purview-portal) | Monitor compliance-related policies across Microsoft 365 services Manage compliance alerts |
 | [Microsoft Purview Compliance Manager](/en-us/purview/compliance-manager) | Track, assign, and verify your organization's regulatory compliance activities |
-| [Microsoft 365 Defender portal](/en-us/microsoft-365/security/defender/microsoft-365-defender-portal) | Manage data governancePerform legal and data investigationManage Data Subject RequestThis role has the same permissions as the [Compliance Data Administrator role group](/en-us/microsoft-365/security/office-365-security/scc-permissions) in Microsoft 365 Defender portal role-based access control. |
+| [Microsoft 365 Defender portal](/en-us/microsoft-365/security/defender/microsoft-365-defender-portal) | Manage data governance Perform legal and data investigation Manage Data Subject Request This role has the same permissions as the [Compliance Data Administrator role group](/en-us/microsoft-365/security/office-365-security/scc-permissions) in Microsoft 365 Defender portal role-based access control. |
 | [Intune](/en-us/mem/intune/fundamentals/role-based-access-control) | View all Intune audit data |
-| [Microsoft Defender for Cloud Apps](/en-us/defender-cloud-apps/manage-admins) | Has read-only permissions and can manage alertsCan create and modify file policies and allow file governance actionsCan view all the built-in reports under Data Management |
+| [Microsoft Defender for Cloud Apps](/en-us/defender-cloud-apps/manage-admins) | Has read-only permissions and can manage alerts Can create and modify file policies and allow file governance actions Can view all the built-in reports under Data Management |
 
 | Actions | Description |
 | --- | --- |
@@ -2997,12 +2997,12 @@ This is a [privileged role](privileged-roles-permissions). Users with this role 
 
 | In | Can do |
 | --- | --- |
-| [Microsoft Defender portal](/en-us/microsoft-365/security/defender/microsoft-365-defender-portal) | Monitor security-related policies across Microsoft 365 servicesManage security threats and alertsView reports |
-| [Microsoft Entra ID Protection](../../id-protection/overview-identity-protection) | All permissions of the Security Reader rolePerform all ID Protection operations except for resetting passwords |
-| [Privileged Identity Management](../../id-governance/privileged-identity-management/pim-configure) | All permissions of the Security Reader role**Cannot** manage Microsoft Entra role assignments or settings |
-| [Microsoft Purview portal](/en-us/purview/purview-portal) | Manage security policiesView, investigate, and respond to security threatsView reports |
+| [Microsoft Defender portal](/en-us/microsoft-365/security/defender/microsoft-365-defender-portal) | Monitor security-related policies across Microsoft 365 services Manage security threats and alerts View reports |
+| [Microsoft Entra ID Protection](../../id-protection/overview-identity-protection) | All permissions of the Security Reader role Perform all ID Protection operations except for resetting passwords |
+| [Privileged Identity Management](../../id-governance/privileged-identity-management/pim-configure) | All permissions of the Security Reader role **Cannot** manage Microsoft Entra role assignments or settings |
+| [Microsoft Purview portal](/en-us/purview/purview-portal) | Manage security policies View, investigate, and respond to security threats View reports |
 | Azure Advanced Threat Protection | Monitor and respond to suspicious security activity |
-| [Microsoft Defender for Endpoint](/en-us/microsoft-365/security/defender-endpoint/prepare-deployment) | Assign rolesManage machine groupsConfigure endpoint threat detection and automated remediationView, investigate, and respond to alertsView machines/device inventory |
+| [Microsoft Defender for Endpoint](/en-us/microsoft-365/security/defender-endpoint/prepare-deployment) | Assign roles Manage machine groups Configure endpoint threat detection and automated remediation View, investigate, and respond to alerts View machines/device inventory |
 | [Intune](/en-us/mem/intune/fundamentals/role-based-access-control) | Maps to the [Intune Endpoint Security Manager role](/en-us/mem/intune/fundamentals/role-based-access-control-reference) |
 | [Microsoft Defender for Cloud Apps](/en-us/defender-cloud-apps/manage-admins) | Add admins, add policies and settings, upload logs and perform governance actions |
 | [Microsoft 365 service health](/en-us/microsoft-365/enterprise/view-service-health) | View the health of Microsoft 365 services |
@@ -3106,13 +3106,13 @@ This is a [privileged role](privileged-roles-permissions). Users with this role 
 
 | In | Can do |
 | --- | --- |
-| [Microsoft Defender portal](/en-us/microsoft-365/security/defender/microsoft-365-defender-portal) | All permissions of the Security Reader roleView, investigate, and respond to security threats alertsPerform identity containment actions for security incidents  Manage security settings in Microsoft Defender portal |
-| [Microsoft Entra ID Protection](../../id-protection/overview-identity-protection) | All permissions of the Security Reader rolePerform all ID Protection operations except for configuring or changing risk-based policies, resetting passwords, and configuring alert e-mails. |
+| [Microsoft Defender portal](/en-us/microsoft-365/security/defender/microsoft-365-defender-portal) | All permissions of the Security Reader role View, investigate, and respond to security threats alerts Perform identity containment actions for security incidents  Manage security settings in Microsoft Defender portal |
+| [Microsoft Entra ID Protection](../../id-protection/overview-identity-protection) | All permissions of the Security Reader role Perform all ID Protection operations except for configuring or changing risk-based policies, resetting passwords, and configuring alert e-mails. |
 | [Privileged Identity Management](../../id-governance/privileged-identity-management/pim-configure) | All permissions of the Security Reader role |
-| [Microsoft Purview portal](/en-us/purview/purview-portal) | All permissions of the Security Reader roleView, investigate, and respond to security alerts |
-| [Microsoft Defender for Endpoint](/en-us/microsoft-365/security/defender-endpoint/prepare-deployment) | All permissions of the Security Reader roleView, investigate, and respond to security alertsWhen you turn on role-based access control in Microsoft Defender for Endpoint, users with read-only permissions such as the Security Reader role lose access until they're assigned a Microsoft Defender for Endpoint role. |
+| [Microsoft Purview portal](/en-us/purview/purview-portal) | All permissions of the Security Reader role View, investigate, and respond to security alerts |
+| [Microsoft Defender for Endpoint](/en-us/microsoft-365/security/defender-endpoint/prepare-deployment) | All permissions of the Security Reader role View, investigate, and respond to security alerts When you turn on role-based access control in Microsoft Defender for Endpoint, users with read-only permissions such as the Security Reader role lose access until they're assigned a Microsoft Defender for Endpoint role. |
 | [Intune](/en-us/mem/intune/fundamentals/role-based-access-control) | All permissions of the Security Reader role |
-| [Microsoft Defender for Cloud Apps](/en-us/defender-cloud-apps/manage-admins) | All permissions of the Security Reader roleView, investigate, and respond to security alerts |
+| [Microsoft Defender for Cloud Apps](/en-us/defender-cloud-apps/manage-admins) | All permissions of the Security Reader role View, investigate, and respond to security alerts |
 | [Microsoft 365 service health](/en-us/microsoft-365/enterprise/view-service-health) | View the health of Microsoft 365 services |
 
 | Actions | Description |
@@ -3143,11 +3143,11 @@ This is a [privileged role](privileged-roles-permissions). Users with this role 
 
 | In | Can do |
 | --- | --- |
-| [Microsoft Defender portal](/en-us/microsoft-365/security/defender/microsoft-365-defender-portal) | View security-related policies across Microsoft 365 servicesView security threats and alertsView reports |
+| [Microsoft Defender portal](/en-us/microsoft-365/security/defender/microsoft-365-defender-portal) | View security-related policies across Microsoft 365 services View security threats and alerts View reports |
 | [Microsoft Entra ID Protection](../../id-protection/overview-identity-protection) | View all ID Protection reports and Overview |
-| [Privileged Identity Management](../../id-governance/privileged-identity-management/pim-configure) | Has read-only access to all information surfaced in Microsoft Entra Privileged Identity Management: Policies and reports for Microsoft Entra role assignments and security reviews.**Cannot** sign up for Microsoft Entra Privileged Identity Management or make any changes to it. In the Privileged Identity Management portal or via PowerShell, someone in this role can activate additional roles (for example, Privileged Role Administrator), if the user is eligible for them. |
-| [Microsoft Purview portal](/en-us/purview/purview-portal) | View security policiesView and investigate security threatsView reports |
-| [Microsoft Defender for Endpoint](/en-us/microsoft-365/security/defender-endpoint/prepare-deployment) | View and investigate alertsWhen you turn on role-based access control in Microsoft Defender for Endpoint, users with read-only permissions such as the Security Reader role lose access until they're assigned a Microsoft Defender for Endpoint role. |
+| [Privileged Identity Management](../../id-governance/privileged-identity-management/pim-configure) | Has read-only access to all information surfaced in Microsoft Entra Privileged Identity Management: Policies and reports for Microsoft Entra role assignments and security reviews. **Cannot** sign up for Microsoft Entra Privileged Identity Management or make any changes to it. In the Privileged Identity Management portal or via PowerShell, someone in this role can activate additional roles (for example, Privileged Role Administrator), if the user is eligible for them. |
+| [Microsoft Purview portal](/en-us/purview/purview-portal) | View security policies View and investigate security threats View reports |
+| [Microsoft Defender for Endpoint](/en-us/microsoft-365/security/defender-endpoint/prepare-deployment) | View and investigate alerts When you turn on role-based access control in Microsoft Defender for Endpoint, users with read-only permissions such as the Security Reader role lose access until they're assigned a Microsoft Defender for Endpoint role. |
 | [Intune](/en-us/mem/intune/fundamentals/role-based-access-control) | Views user, device, enrollment, configuration, and application information. Cannot make changes to Intune. |
 | [Microsoft Defender for Cloud Apps](/en-us/defender-cloud-apps/manage-admins) | Has read permissions. |
 | [Microsoft 365 service health](/en-us/microsoft-365/enterprise/view-service-health) | View the health of Microsoft 365 services |

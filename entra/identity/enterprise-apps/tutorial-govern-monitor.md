@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/entra/identity/enterprise-apps/tutorial-govern-monitor
-read_on: 2026-12-12
-checked_on: 2026-12-12
+read_on: 2026-12-14
+checked_on: 2026-12-14
 etag: "iDvqqAFe4rLlG0Q6E4YdYzCs9/4="
 last_modified: Mon, 07 Dec 2026 09:55:06 GMT
 learn_updated_at: 2026-12-07T08:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/enterprise-apps/tutorial-govern-monitor
-sha256: 40896db3837d3bb487b9f6356c967f861faf573033c23480c30441c8d7c5d164
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: a3e0f6cd786095ad011fa57b5d4a3cbf1230592d754ebced7f5348d2eec28a6e
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Tutorial: Govern and monitor applications - Microsoft Entra ID
 
@@ -43,7 +43,7 @@ To create an access review:
     - **All users** - This option scopes the access review to all user objects associated with the resource. Select **All users**.
 7. Select **Next: Reviews**.
 8. In the **Specify reviewers** section, in the Select reviewers box, select **Selected user(s) or group(s)**, select **+ Select reviewers**, and then select the user account that is assigned to the application.
-9. In the **Specify recurrence of review**section, specify the following selections:
+9. In the **Specify recurrence of review** section, specify the following selections:
     - **Duration (in days)** - Accept the default value of **3**.
     - **Review recurrence** - select **One time**.
     - **Start date** - Accept today's date as the start date.

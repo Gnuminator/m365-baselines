@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/intune/device-configuration/templates/deploy-oemconfig-zebra-android
-read_on: 2026-12-12
-checked_on: 2026-12-12
+read_on: 2026-12-14
+checked_on: 2026-12-14
 etag: "EKAfofVD7plCPrYTrbZSgK6jFpo="
 last_modified: Fri, 04 Dec 2026 08:29:08 GMT
 learn_updated_at: 2026-11-11T08:32:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/device-configuration/templates/deploy-oemconfig-zebra-android
-sha256: d6b081a106eee08a69a695f41a8101f06cd64a29bb9e0b666ddcf1445abe3480
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: 582dc0162340ba84b1597e1a86f5f7f7e898c2f4f8b61a752dc2e2ab403867a4
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Deploy OEMConfig profiles to Zebra devices using Microsoft Intune - Microsoft Intune
 
@@ -35,7 +35,7 @@ To manage Zebra devices, there are two versions of the OEMConfig app:
 
 | OEMConfig app | Supported Android versions | Multiple profile support |
 | --- | --- | --- |
-| **Zebra OEMConfig Powered by MX** (new app) | - Android 13 and later  - Android 11 | ![](../../media/icons/16/error.svg) This new app aligns closely with Google's standards. It's suggested to deploy one profile with all the required configuration settings.If you use multiple OEMConfig profiles, then don't configure the same top parent group or bundle in multiple profiles. It can cause conflicts. For more important information, go to [OEMConfig overview - Before you begin](configure-oemconfig-android#before-you-begin)For more information on the new **Zebra OEMConfig Powered by MX** app, go to [New Zebra OEMConfig app for Android](https://techcommunity.microsoft.com/t5/intune-customer-success/new-zebra-oemconfig-app-for-android-11-and-later/ba-p/3846730). |
+| **Zebra OEMConfig Powered by MX** (new app) | - Android 13 and later  - Android 11 | ![](../../media/icons/16/error.svg) This new app aligns closely with Google's standards. It's suggested to deploy one profile with all the required configuration settings. If you use multiple OEMConfig profiles, then don't configure the same top parent group or bundle in multiple profiles. It can cause conflicts. For more important information, go to [OEMConfig overview - Before you begin](configure-oemconfig-android#before-you-begin) For more information on the new **Zebra OEMConfig Powered by MX** app, go to [New Zebra OEMConfig app for Android](https://techcommunity.microsoft.com/t5/intune-customer-success/new-zebra-oemconfig-app-for-android-11-and-later/ba-p/3846730). |
 | **Legacy Zebra OEMConfig** | - Android 11 and earlier | ![](../../media/icons/16/check.svg) You can split your Zebra OEMConfig settings into smaller profiles. For example, create a baseline profile that affects all devices. Then, create more profiles that configure settings specific to a device. |
 
 ## Multiple profiles using the Legacy Zebra OEMConfig app

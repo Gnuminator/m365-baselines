@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/entra/identity/authentication/how-to-plan-rdp-phishing-resistant-passwordless-authentication
-read_on: 2026-12-12
-checked_on: 2026-12-12
+read_on: 2026-12-14
+checked_on: 2026-12-14
 etag: "p28iHM54yKpr7npqUzyJbI3MsEQ="
 last_modified: Mon, 07 Dec 2026 19:21:17 GMT
 learn_updated_at: 2026-12-07T18:41:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/authentication/how-to-plan-rdp-phishing-resistant-passwordless-authentication
-sha256: 9d4ed0948858d9b65a7c2bb8471e4b82abd3f5893dc3a0df4aa2b31266e41004
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: a47c064a85dc33e9a2b54b8b30eb3f6e16d66be73c589c474ac3e6fb333b4b3b
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Considerations for Remote Desktop Connections in a phishing-resistant passwordless authentication deployment in Microsoft Entra ID - Microsoft Entra ID
 
@@ -48,7 +48,7 @@ Support for phishing-resistant passwordless and remote desktop connection depend
 | Client Platform | FIDO Support | Microsoft Entra CBA | Notes |
 | --- | --- | --- | --- |
 | Windows 10+ | Yes | Yes |  |
-| Windows Server | Partial | Yes | Windows Server isn't recommended for client computing devices.Windows Server jump servers may impede FIDO-based phishing-resistant passwordless. If you use jump servers, then CBA is recommended instead of FIDO |
+| Windows Server | Partial | Yes | Windows Server isn't recommended for client computing devices. Windows Server jump servers may impede FIDO-based phishing-resistant passwordless. If you use jump servers, then CBA is recommended instead of FIDO |
 | macOS | Yes | Yes | Not all Apple web frameworks support FIDO |
 | iOS | Yes | Yes | Not all Apple web frameworks support FIDO |
 | Android | Yes | Yes |  |
@@ -121,7 +121,7 @@ Support for phishing-resistant passwordless and remote desktop connection depend
 | Client Platform | FIDO Support | Microsoft Entra CBA | Notes |
 | --- | --- | --- | --- |
 | Windows 10+ | Yes | Yes |  |
-| Windows Server | Partial | Yes | Windows Server isn't recommended for client computing devices.Windows Server jump servers may impede FIDO-based phishing-resistant passwordless. If you use jump servers, then CBA is recommended instead of FIDO |
+| Windows Server | Partial | Yes | Windows Server isn't recommended for client computing devices. Windows Server jump servers may impede FIDO-based phishing-resistant passwordless. If you use jump servers, then CBA is recommended instead of FIDO |
 | macOS | Yes | Yes | Not all Apple web frameworks support FIDO |
 | iOS | Yes | Yes | Not all Apple web frameworks support FIDO |
 | Android | Yes | Yes |  |

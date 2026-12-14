@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/entra/identity/conditional-access/how-to-migrate-custom-controls-external-mfa
-read_on: 2026-12-12
-checked_on: 2026-12-12
+read_on: 2026-12-14
+checked_on: 2026-12-14
 etag: "baro3rH3W/gFMN6ltR8N4MYrxJk="
 last_modified: Mon, 07 Dec 2026 22:29:17 GMT
 learn_updated_at: 2026-12-07T18:41:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/conditional-access/how-to-migrate-custom-controls-external-mfa
-sha256: f3bdf1841ad13cf8df9f5289240d41dfa3175c0d3880ce5d02b8bb0f41159555
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: c12c7ef48d43d8231bf5e89af434a34388a09511d6696d9ec17a4e59de4966dc
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Migrate from custom controls to external MFA in Conditional Access - Microsoft Entra ID
 
@@ -243,7 +243,7 @@ Due to caching and replication, it might take up to a few hours for a new policy
         - **Exclude**: Your break-glass/emergency access accounts.
     - **Target resources:**
         - **Cloud apps**: Select the same apps that your existing custom control policy targets (for example, Office 365, or specific line-of-business apps).
-    - **Conditions**(Optionally mirror your existing custom control policy):
+    - **Conditions** (Optionally mirror your existing custom control policy):
         - Client apps, device platforms, locations, and so on.
     - **Grant:**
         - Select **Grant access**.
@@ -260,7 +260,7 @@ Don't use **Require authentication strength** for external MFA. Use the standard
 
 1. Have a test user sign in to one of the targeted apps.
 2. Browse to **Protection** &gt; **Sign-in logs**.
-3. Find the test user's sign-in and check the **Conditional Access**tab:
+3. Find the test user's sign-in and check the **Conditional Access** tab:
     - Confirm the new policy shows as **Report-only: Not applied** or **Report-only: Success**.
     - Verify the MFA method is listed as your external authentication method.
 

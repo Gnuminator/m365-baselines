@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/entra/identity/multi-tenant-organizations/multi-tenant-organization-known-issues
-read_on: 2026-12-12
-checked_on: 2026-12-12
+read_on: 2026-12-14
+checked_on: 2026-12-14
 etag: "a6tIbAN6DIhVdzouAphkI0sIBlM="
 last_modified: Sat, 05 Dec 2026 09:54:42 GMT
 learn_updated_at: 2026-05-08T22:24:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/multi-tenant-organizations/multi-tenant-organization-known-issues
-sha256: a5273551757a834bbbe85a7f2980392dc551c7b7c1973af433f2fb17582a74e2
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: da49a069e44489393d699264efe46d543e7e13b4d319dff40de50498c083c472
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Limitations in multitenant organizations - Microsoft Entra ID
 
@@ -22,10 +22,10 @@ The limitations described in this article have the following scope.
 
 | Scope | Description |
 | --- | --- |
-| In scope | - Microsoft Entra administrator limitations related to multitenant organizations to support seamless collaboration experiences in new Microsoft Teams, with reciprocally provisioned B2B members- Microsoft Entra administrator limitations related to multitenant organizations to support seamless collaboration experiences in Microsoft Viva Engage, with centrally provisioned B2B members |
-| Related scope | - Microsoft 365 admin center limitations related to multitenant organizations- Microsoft 365 multitenant organization people search experiences- Cross-tenant synchronization limitations related to Microsoft 365 |
-| Out of scope | - Cross-tenant synchronization unrelated to Microsoft 365- End user experiences in Viva Engage- Tenant migration or consolidation |
-| Unsupported scenarios | - Multitenant organizations across education tenants involving student scenarios- Multitenant organizations in Microsoft 365 Government- Seamless collaboration experience across multitenant organizations in classic Teams- Self-service for multitenant organizations larger than 100 tenants- Multitenant organizations in Azure Government or Microsoft Azure operated by 21Vianet- Multitenant organizations is available within GCC, GCC-H, and DOD clouds. However, the multitenant organizations tenants can ONLY have tenants which are within the same cloud. Cross-cloud multitenant organizations isn't supported. |
+| In scope | - Microsoft Entra administrator limitations related to multitenant organizations to support seamless collaboration experiences in new Microsoft Teams, with reciprocally provisioned B2B members - Microsoft Entra administrator limitations related to multitenant organizations to support seamless collaboration experiences in Microsoft Viva Engage, with centrally provisioned B2B members |
+| Related scope | - Microsoft 365 admin center limitations related to multitenant organizations - Microsoft 365 multitenant organization people search experiences - Cross-tenant synchronization limitations related to Microsoft 365 |
+| Out of scope | - Cross-tenant synchronization unrelated to Microsoft 365- End user experiences in Viva Engage - Tenant migration or consolidation |
+| Unsupported scenarios | - Multitenant organizations across education tenants involving student scenarios - Multitenant organizations in Microsoft 365 Government - Seamless collaboration experience across multitenant organizations in classic Teams - Self-service for multitenant organizations larger than 100 tenants - Multitenant organizations in Azure Government or Microsoft Azure operated by 21Vianet - Multitenant organizations is available within GCC, GCC-H, and DOD clouds. However, the multitenant organizations tenants can ONLY have tenants which are within the same cloud. Cross-cloud multitenant organizations isn't supported. |
 
 ## Create or join a multitenant organization using the Microsoft 365 admin center
 

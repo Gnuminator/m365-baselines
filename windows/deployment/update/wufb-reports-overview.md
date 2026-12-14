@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/windows/deployment/update/wufb-reports-overview
-read_on: 2026-12-12
-checked_on: 2026-12-12
+read_on: 2026-12-14
+checked_on: 2026-12-14
 etag: "Qw6NGcYyN0xnuo+lu2SJwc9+MOc="
 last_modified: Fri, 04 Dec 2026 05:10:26 GMT
 learn_updated_at: 2025-10-02T15:02:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/windows/deployment/update/wufb-reports-overview
-sha256: 28eee1565a7e18e3e0229de0b3747cc7d20d9e32785589cbfa4e5d831883db01
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: dd71a5843d69cfe16f3c4b57ebb833e761332cae345f4c08032b9f68fb42e8fc
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Windows Update for Business reports overview - Windows Update for Business reports
 
@@ -63,7 +63,7 @@ Since the data from your clients is stored in a Log Analytics workspace, you can
 
 - Using the data in [custom workbooks](/en-us/azure/azure-monitor/visualize/workbooks-overview) that you create
 - Building [custom Kusto (KQL) queries](/en-us/azure/azure-monitor/logs/log-query-overview)
-- Developing your own custom views by integrating the [Log Analytics data](/en-us/azure/azure-monitor/visualize/tutorial-logs-dashboards)into other tools such as:
+- Developing your own custom views by integrating the [Log Analytics data](/en-us/azure/azure-monitor/visualize/tutorial-logs-dashboards) into other tools such as:
     - [Operations Management Suite](/en-us/azure/azure-monitor/agents/om-agents)
     - [Power BI](/en-us/azure/azure-monitor/logs/log-powerbi)
     - Other tools for [querying the data](/en-us/azure/azure-monitor/logs/log-query-overview)

@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/intune/endpoint-analytics
-read_on: 2026-12-12
-checked_on: 2026-12-12
+read_on: 2026-12-14
+checked_on: 2026-12-14
 etag: "oLJPLnEGsznR9LxXbCrxfilj3sI="
 last_modified: Fri, 04 Dec 2026 19:01:44 GMT
 learn_updated_at: 2026-05-21T12:36:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/endpoint-analytics/
-sha256: 4de23220c1bafd32289529b76869fb52a560df93b8bdad789e8d75e75865e2ca
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: 31218f304ebeecf12709ffb7314220e32a8eedbd8945b871226bb2a50cf1276d
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Endpoint analytics overview - Microsoft Intune
 
@@ -139,7 +139,7 @@ To use endpoint analytics, ensure your environment meets the following prerequis
 > To [configure endpoint analytics](configure), you need an account with at least one of the following Intune roles:
 >
 > - [School Administrator](/en-us/intune/fundamentals/role-based-access-control/ref-built-in-roles#school-administrator): Grants read/write permissions to endpoint analytics.
-> - A [custom role](/en-us/intune/fundamentals/role-based-access-control/create-custom-role)that includes:
+> - A [custom role](/en-us/intune/fundamentals/role-based-access-control/create-custom-role) that includes:
 >     - **Endpoint Analytics/Read** — View scores and performance reports.
 >     - **Endpoint Analytics/Create, Update, Delete** — Manage settings and baselines.
 >     - **Organization/Read** and **Managed Devices/Read** — Required for device visibility.
@@ -152,7 +152,7 @@ To use endpoint analytics, ensure your environment meets the following prerequis
 > - [Read Only Operator](/en-us/intune/fundamentals/role-based-access-control/ref-built-in-roles#read-only-operator): Grants read permissions to endpoint analytics.
 > - [Endpoint Security Manager](/en-us/intune/fundamentals/role-based-access-control/ref-built-in-roles#endpoint-security-manager): Grants read permissions to endpoint analytics.
 > - [School Administrator](/en-us/intune/fundamentals/role-based-access-control/ref-built-in-roles#school-administrator): Grants read/write permissions to endpoint analytics.
-> - [Custom role](/en-us/intune/fundamentals/role-based-access-control/create-custom-role)that includes:
+> - [Custom role](/en-us/intune/fundamentals/role-based-access-control/create-custom-role) that includes:
 >     - **Endpoint Analytics/Read** — View scores and performance reports.
 >     - **Organization/Read** and **Managed Devices/Read** — Required for device visibility.
 >

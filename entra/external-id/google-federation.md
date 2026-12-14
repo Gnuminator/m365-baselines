@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/entra/external-id/google-federation
-read_on: 2026-12-12
-checked_on: 2026-12-12
+read_on: 2026-12-14
+checked_on: 2026-12-14
 etag: "BkWqe8tzNfmPo/W/sWXdnDfuKnM="
 last_modified: Sat, 05 Dec 2026 08:58:48 GMT
 learn_updated_at: 2026-04-25T05:05:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/external-id/google-federation
-sha256: 4b3a562dfbfba656542c7c394dd61b51f1c72eec0bcabb0751fee4e38ed10713
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: c846db99672e8f6d3538d3b29f77e0c9d85aae5b5960b21c45cdd0265025ea49
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Google identity provider - Microsoft Entra External ID
 
@@ -155,8 +155,8 @@ First, create a new project in the Google Developers Console to obtain a client 
 15. In the Application type menu, select **Web application**. Give the application a suitable name, like `Microsoft Entra B2B`. Under **Authorized redirect URIs**, add the following URIs:
 
     - `https://login.microsoftonline.com`
-    - `https://login.microsoftonline.com/te/<tenant ID>/oauth2/authresp`(where `<tenant ID>` is your tenant ID)
-    - `https://login.microsoftonline.com/te/<tenant name>.onmicrosoft.com/oauth2/authresp`(where `<tenant name>` is your tenant name)
+    - `https://login.microsoftonline.com/te/<tenant ID>/oauth2/authresp` (where `<tenant ID>` is your tenant ID)
+    - `https://login.microsoftonline.com/te/<tenant name>.onmicrosoft.com/oauth2/authresp` (where `<tenant name>` is your tenant name)
 
     Note
 

@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/entra/identity/hybrid/connect/howto-troubleshoot-upn-changes
-read_on: 2026-12-12
-checked_on: 2026-12-12
+read_on: 2026-12-14
+checked_on: 2026-12-14
 etag: "XNqPRW0n9EBrmUXZKEpEpMTue40="
 last_modified: Tue, 08 Dec 2026 11:14:17 GMT
 learn_updated_at: 2026-12-08T08:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/hybrid/connect/howto-troubleshoot-upn-changes
-sha256: f6a25a19fcd7aa922fa3050a612ff38b82fb8586c76532c7ff140706febae108
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: 6330585ed235ee0b5c5cec69c05e0c091493af9e78b3871c4dd37048ad6704c7
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Plan and troubleshoot User Principal Name changes in Microsoft Entra ID - Microsoft Entra ID
 
@@ -169,7 +169,7 @@ Learn [how to use Authenticator](https://support.microsoft.com/account-billing/h
 Authenticator app has four main functions:
 
 - **Multifactor authentication** with push notification or verification code
-- **Authentication broker**on iOS and Android devices for SSO on applications using brokered authentication
+- **Authentication broker** on iOS and Android devices for SSO on applications using brokered authentication
     - [Enable cross-app SSO on Android using Microsoft Authentication Library (MSAL)](../../../identity-platform/msal-android-single-sign-on)
 - **Device registration** or workplace join, to Microsoft Entra ID, which is a requirement for Intune App Protection and Device Enrolment/Management
 - **Phone sign in**, which requires MFA and device registration

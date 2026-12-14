@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/intune/app-management/deployment/add-defender-macos
-read_on: 2026-12-12
-checked_on: 2026-12-12
+read_on: 2026-12-14
+checked_on: 2026-12-14
 etag: "1GoEVyJKeu126WxdiSd0n/NnQgc="
 last_modified: Fri, 04 Dec 2026 04:10:22 GMT
 learn_updated_at: 2026-06-22T22:36:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/app-management/deployment/add-defender-macos
-sha256: be6fae772d00b69a2a21c0f3c1592ab5da0785b9a76cc846d1130ed26f7c0191
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: 91d5ef7eccd9a62681ec80ed7f5d44bd0a9bf2b32240a9af505c4376943d1d57
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Add Microsoft Defender for Endpoint to macOS Devices Using Microsoft Intune - Microsoft Intune
 
@@ -36,7 +36,7 @@ Currently, Apple does not provide a way for Intune to uninstall Microsoft Defend
 In this step, you provide information about this app deployment. This information helps you identify the app in Intune, and it helps users find the app in the company portal.
 
 1. Click **App information** to display the **App information** pane.
-2. In the **App information**pane, you provide information about this app deployment. This information helps you identify the app in Intune, and it helps users find the app in the company portal.
+2. In the **App information** pane, you provide information about this app deployment. This information helps you identify the app in Intune, and it helps users find the app in the company portal.
     - **Name**: Enter the name of the app as it will be displayed in the company portal. Make sure that all names are unique. If the same app name exists twice, only one of the apps is displayed to users in the company portal.
     - **Description**: Enter a description for the app. For example, you could list the targeted users in the description.
     - **Publisher**: Microsoft appears as the publisher.

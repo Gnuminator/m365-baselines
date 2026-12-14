@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/entra/identity/hybrid/connect/whatis-azure-ad-connect
-read_on: 2026-12-12
-checked_on: 2026-12-12
+read_on: 2026-12-14
+checked_on: 2026-12-14
 etag: "H6zFwmal0loj5FzlCWb/1enLh9k="
 last_modified: Tue, 08 Dec 2026 08:36:43 GMT
 learn_updated_at: 2026-12-08T08:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/hybrid/connect/whatis-azure-ad-connect
-sha256: 9cde92bfdf5ac7fce8f2ef1a8a5cdb27a21644f7172e112156d929f2b0b84fc7
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: 7645f18baa37e6f6c4eec33f98df5b9ced14a66343b5b8c28ece57a3d670da9b
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # What is Microsoft Entra Connect and Connect Health. - Microsoft Entra ID
 
@@ -66,11 +66,11 @@ Key benefits and best practices:
 
 | Key Benefits | Best Practices |
 | --- | --- |
-| Enhanced security | [Extranet lockout trends](how-to-connect-health-adfs#usage-analytics-for-ad-fs)[Failed sign-ins report](how-to-connect-health-adfs-risky-ip)[In privacy compliant](reference-connect-health-user-privacy) |
-| Get alerted on [all critical ADFS system issues](how-to-connect-health-alert-catalog#alerts-for-active-directory-federation-services) | Server configuration and availability[Performance and connectivity](how-to-connect-health-adfs#performance-monitoring-for-ad-fs)Regular maintenance |
-| Easy to deploy and manage | [Quick agent installation](how-to-connect-health-agent-install#install-the-agent-for-ad-fs)Agent auto upgrade to the latestData available in portal within minutes |
-| Rich [usage metrics](how-to-connect-health-adfs#usage-analytics-for-ad-fs) | Top applications usageNetwork locations and TCP connectionToken requests per server |
-| Great user experience | Dashboard fashion from [Microsoft Entra admin center](https://entra.microsoft.com)[Alerts through emails](how-to-connect-health-adfs#alerts-for-ad-fs) |
+| Enhanced security | [Extranet lockout trends](how-to-connect-health-adfs#usage-analytics-for-ad-fs) [Failed sign-ins report](how-to-connect-health-adfs-risky-ip) [In privacy compliant](reference-connect-health-user-privacy) |
+| Get alerted on [all critical ADFS system issues](how-to-connect-health-alert-catalog#alerts-for-active-directory-federation-services) | Server configuration and availability [Performance and connectivity](how-to-connect-health-adfs#performance-monitoring-for-ad-fs) Regular maintenance |
+| Easy to deploy and manage | [Quick agent installation](how-to-connect-health-agent-install#install-the-agent-for-ad-fs) Agent auto upgrade to the latest Data available in portal within minutes |
+| Rich [usage metrics](how-to-connect-health-adfs#usage-analytics-for-ad-fs) | Top applications usage Network locations and TCP connection Token requests per server |
+| Great user experience | Dashboard fashion from [Microsoft Entra admin center](https://entra.microsoft.com) [Alerts through emails](how-to-connect-health-adfs#alerts-for-ad-fs) |
 
 ## License requirements for using Microsoft Entra Connect
 

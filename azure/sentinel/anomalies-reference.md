@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/azure/sentinel/anomalies-reference
-read_on: 2026-12-12
-checked_on: 2026-12-12
+read_on: 2026-12-14
+checked_on: 2026-12-14
 etag: "MCCZSD9IjygomZDUvYFH6NS9x9s="
 last_modified: Mon, 07 Dec 2026 19:11:21 GMT
 learn_updated_at: 2026-12-07T18:36:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/azure/sentinel/anomalies-reference
-sha256: 7ebd2e2b276f82618c1e69f0a3442166c01ab085f605acd80a9c8fe1f80f8df3
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: 30a497fb8f1f7926599fba3bb5b390947842ecfabb83833fb1d2bad39300cb34
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Anomalies detected by the Microsoft Sentinel machine learning engine
 
@@ -112,7 +112,7 @@ Sentinel uses enriched data from the BehaviorAnalytics table to identify UEBA an
 | **Data sources:** | Azure Activity logs |
 | **MITRE ATT&CK tactics:** | Impact |
 | **MITRE ATT&CK techniques:** | T1531 - Account Access Removal |
-| **Activity:** | Microsoft.Authorization/roleAssignments/deleteLog Out |
+| **Activity:** | Microsoft.Authorization/roleAssignments/delete Log Out |
 
 Back to UEBA anomalies list | Back to top
 
@@ -295,7 +295,7 @@ Back to UEBA anomalies list | Back to top
 | **Data sources:** | Microsoft Entra audit logs |
 | **MITRE ATT&CK tactics:** | Impact |
 | **MITRE ATT&CK techniques:** | T1531 - Account Access Removal |
-| **Activity:** | Core Directory/UserManagement/Delete userCore Directory/Device/Delete userCore Directory/UserManagement/Delete user |
+| **Activity:** | Core Directory/UserManagement/Delete user Core Directory/Device/Delete user Core Directory/UserManagement/Delete user |
 
 Back to UEBA anomalies list | Back to top
 
@@ -337,7 +337,7 @@ Back to UEBA anomalies list | Back to top
 | **Data sources:** | Okta Cloud Logs (Okta\_CL and OktaV2\_CL) |
 | **MITRE ATT&CK tactics:** | Persistence, Privilege Escalation |
 | **MITRE ATT&CK techniques:** | T1098 - Account Manipulation, T1556 - Modify Authentication Process |
-| **Activity:** | user.session.impersonation.grantuser.session.impersonation.initiateuser.session.startapp.oauth2.admin.consent.grant\_successapp.oauth2.authorize.code\_successdevice.desktop\_mfa.recovery\_pin.generateuser.authentication.auth\_via\_mfauser.mfa.attempt\_bypassuser.mfa.factor.deactivateuser.mfa.factor.reset\_alluser.mfa.factor.suspenduser.mfa.okta\_verify |
+| **Activity:** | user.session.impersonation.grant user.session.impersonation.initiate user.session.start app.oauth2.admin.consent.grant\_successapp.oauth2.authorize.code\_successdevice.desktop\_mfa.recovery\_pin.generate user.authentication.auth\_via\_mfauser.mfa.attempt\_bypassuser.mfa.factor.deactivate user.mfa.factor.reset\_alluser.mfa.factor.suspend user.mfa.okta\_verify |
 
 Back to UEBA anomalies list | Back to top
 
@@ -380,7 +380,7 @@ Back to UEBA anomalies list | Back to top
 | **Data sources:** | Azure Activity logs |
 | **MITRE ATT&CK tactics:** | Impact |
 | **MITRE ATT&CK techniques:** | T1485 - Data Destruction |
-| **Activity:** | Microsoft.Compute/disks/deleteMicrosoft.Compute/galleries/images/deleteMicrosoft.Compute/hostGroups/deleteMicrosoft.Compute/hostGroups/hosts/deleteMicrosoft.Compute/images/deleteMicrosoft.Compute/virtualMachines/deleteMicrosoft.Compute/virtualMachineScaleSets/deleteMicrosoft.Compute/virtualMachineScaleSets/virtualMachines/deleteMicrosoft.Devices/digitalTwins/DeleteMicrosoft.Devices/iotHubs/DeleteMicrosoft.KeyVault/vaults/deleteMicrosoft.Logic/integrationAccounts/delete Microsoft.Logic/integrationAccounts/maps/delete Microsoft.Logic/integrationAccounts/schemas/delete Microsoft.Logic/integrationAccounts/partners/delete Microsoft.Logic/integrationServiceEnvironments/deleteMicrosoft.Logic/workflows/deleteMicrosoft.Resources/subscriptions/resourceGroups/deleteMicrosoft.Sql/instancePools/deleteMicrosoft.Sql/managedInstances/deleteMicrosoft.Sql/managedInstances/administrators/deleteMicrosoft.Sql/managedInstances/databases/deleteMicrosoft.Storage/storageAccounts/deleteMicrosoft.Storage/storageAccounts/blobServices/containers/blobs/deleteMicrosoft.Storage/storageAccounts/fileServices/fileshares/files/deleteMicrosoft.Storage/storageAccounts/blobServices/containers/deleteMicrosoft.AAD/domainServices/delete |
+| **Activity:** | Microsoft.Compute/disks/delete Microsoft.Compute/galleries/images/delete Microsoft.Compute/hostGroups/delete Microsoft.Compute/hostGroups/hosts/delete Microsoft.Compute/images/delete Microsoft.Compute/virtualMachines/delete Microsoft.Compute/virtualMachineScaleSets/delete Microsoft.Compute/virtualMachineScaleSets/virtualMachines/delete Microsoft.Devices/digitalTwins/Delete Microsoft.Devices/iotHubs/Delete Microsoft.KeyVault/vaults/delete Microsoft.Logic/integrationAccounts/delete Microsoft.Logic/integrationAccounts/maps/delete Microsoft.Logic/integrationAccounts/schemas/delete Microsoft.Logic/integrationAccounts/partners/delete Microsoft.Logic/integrationServiceEnvironments/delete Microsoft.Logic/workflows/delete Microsoft.Resources/subscriptions/resourceGroups/delete Microsoft.Sql/instancePools/delete Microsoft.Sql/managedInstances/delete Microsoft.Sql/managedInstances/administrators/delete Microsoft.Sql/managedInstances/databases/delete Microsoft.Storage/storageAccounts/delete Microsoft.Storage/storageAccounts/blobServices/containers/blobs/delete Microsoft.Storage/storageAccounts/fileServices/fileshares/files/delete Microsoft.Storage/storageAccounts/blobServices/containers/delete Microsoft.AAD/domainServices/delete |
 
 Back to UEBA anomalies list | Back to top
 
@@ -408,8 +408,8 @@ Back to UEBA anomalies list | Back to top
 | **Data sources:** | Azure Activity logs |
 | **MITRE ATT&CK tactics:** | Defense Evasion |
 | **MITRE ATT&CK techniques:** | T1562 - Impair Defenses |
-| **MITRE ATT&CK sub-techniques:** | Disable or Modify ToolsDisable or Modify Cloud Firewall |
-| **Activity:** | Microsoft.Sql/managedInstances/databases/vulnerabilityAssessments/rules/baselines/deleteMicrosoft.Sql/managedInstances/databases/vulnerabilityAssessments/deleteMicrosoft.Network/networkSecurityGroups/securityRules/deleteMicrosoft.Network/networkSecurityGroups/deleteMicrosoft.Network/ddosProtectionPlans/deleteMicrosoft.Network/ApplicationGatewayWebApplicationFirewallPolicies/deleteMicrosoft.Network/applicationSecurityGroups/deleteMicrosoft.Authorization/policyAssignments/deleteMicrosoft.Sql/servers/firewallRules/deleteMicrosoft.Network/firewallPolicies/deleteMicrosoft.Network/azurefirewalls/delete |
+| **MITRE ATT&CK sub-techniques:** | Disable or Modify Tools Disable or Modify Cloud Firewall |
+| **Activity:** | Microsoft.Sql/managedInstances/databases/vulnerabilityAssessments/rules/baselines/delete Microsoft.Sql/managedInstances/databases/vulnerabilityAssessments/delete Microsoft.Network/networkSecurityGroups/securityRules/delete Microsoft.Network/networkSecurityGroups/delete Microsoft.Network/ddosProtectionPlans/delete Microsoft.Network/ApplicationGatewayWebApplicationFirewallPolicies/delete Microsoft.Network/applicationSecurityGroups/delete Microsoft.Authorization/policyAssignments/delete Microsoft.Sql/servers/firewallRules/delete Microsoft.Network/firewallPolicies/delete Microsoft.Network/azurefirewalls/delete |
 
 Back to UEBA anomalies list | Back to top
 
@@ -420,10 +420,10 @@ Back to UEBA anomalies list | Back to top
 | Attribute | Value |
 | --- | --- |
 | **Anomaly type:** | UEBA |
-| **Data sources:** | Microsoft Entra sign-in logsWindows Security logs |
+| **Data sources:** | Microsoft Entra sign-in logs Windows Security logs |
 | **MITRE ATT&CK tactics:** | Credential Access |
 | **MITRE ATT&CK techniques:** | T1110 - Brute Force |
-| **Activity:** | **Microsoft Entra ID:** Sign-in activity**Windows Security:** Failed login (Event ID 4625) |
+| **Activity:** | **Microsoft Entra ID:** Sign-in activity **Windows Security:** Failed login (Event ID 4625) |
 
 Back to UEBA anomalies list | Back to top
 
@@ -507,7 +507,7 @@ Back to UEBA anomalies list | Back to top
 | **Data sources:** | Okta Cloud Logs (Okta\_CL and OktaV2\_CL) |
 | **MITRE ATT&CK tactics:** | Persistence, Privilege Escalation |
 | **MITRE ATT&CK techniques:** | T1078 - Valid Accounts, T1556 - Modify Authentication Process |
-| **Activity:** | app.oauth2.admin.consent.grant\_successapp.oauth2.authorize.code\_successdevice.desktop\_mfa.recovery\_pin.generateuser.authentication.auth\_via\_mfauser.mfa.attempt\_bypassuser.mfa.factor.deactivateuser.mfa.factor.reset\_alluser.mfa.factor.suspenduser.mfa.okta\_verify |
+| **Activity:** | app.oauth2.admin.consent.grant\_successapp.oauth2.authorize.code\_successdevice.desktop\_mfa.recovery\_pin.generate user.authentication.auth\_via\_mfauser.mfa.attempt\_bypassuser.mfa.factor.deactivate user.mfa.factor.reset\_alluser.mfa.factor.suspend user.mfa.okta\_verify |
 
 Back to UEBA anomalies list | Back to top
 
@@ -578,7 +578,7 @@ Back to UEBA anomalies list | Back to top
 | **Data sources:** | AWS CloudTrail logs |
 | **MITRE ATT&CK tactics:** | Credential Access, Collection |
 | **MITRE ATT&CK techniques:** | T1555 - Credentials from Password Stores |
-| **Activity:** | GetSecretValueBatchGetSecretValue ListKeysListSecretsPutSecretValueCreateSecretUpdateSecretDeleteSecretCreateKeyPutKeyPolicy |
+| **Activity:** | GetSecretValue BatchGetSecretValue ListKeys ListSecrets PutSecretValue CreateSecret UpdateSecret DeleteSecret CreateKey PutKeyPolicy |
 
 Back to UEBA anomalies list | Back to top
 
@@ -603,10 +603,10 @@ Back to UEBA anomalies list | Back to top
 | Attribute | Value |
 | --- | --- |
 | **Anomaly type:** | UEBA |
-| **Data sources:** | Microsoft Entra sign-in logsWindows Security logs |
+| **Data sources:** | Microsoft Entra sign-in logs Windows Security logs |
 | **MITRE ATT&CK tactics:** | Persistence |
 | **MITRE ATT&CK techniques:** | T1078 - Valid Accounts |
-| **Activity:** | **Microsoft Entra ID:** Sign-in activity**Windows Security:** Successful login (Event ID 4624) |
+| **Activity:** | **Microsoft Entra ID:** Sign-in activity **Windows Security:** Successful login (Event ID 4624) |
 
 Back to UEBA anomalies list | Back to top
 
@@ -620,7 +620,7 @@ Back to UEBA anomalies list | Back to top
 | **Data sources:** | AWS CloudTrail logs |
 | **MITRE ATT&CK tactics:** | Privilege Escalation, Defense Evasion |
 | **MITRE ATT&CK techniques:** | T1548 - Abuse Elevation Control Mechanism, T1078 - Valid Accounts |
-| **Activity:** | AssumeRoleAssumeRoleWithSAMLAssumeRoleWithWebIdentityAssumeRoot |
+| **Activity:** | AssumeRole AssumeRoleWithSAML AssumeRoleWithWebIdentity AssumeRoot |
 
 Back to UEBA anomalies list | Back to top
 
@@ -702,8 +702,8 @@ Back to Machine learning-based anomalies list | Back to top
 | --- | --- |
 | **Anomaly type:** | Customizable machine learning |
 | **Data sources:** | Office Activity log (Exchange) |
-| **MITRE ATT&CK tactics:** | PersistenceCollection |
-| **MITRE ATT&CK techniques:** | **Collection:**T1114 - Email CollectionT1213 - Data from Information Repositories **Persistence:**T1098 - Account ManipulationT1136 - Create AccountT1137 - Office Application StartupT1505 - Server Software Component |
+| **MITRE ATT&CK tactics:** | Persistence Collection |
+| **MITRE ATT&CK techniques:** | **Collection:** T1114 - Email Collection T1213 - Data from Information Repositories **Persistence:** T1098 - Account Manipulation T1136 - Create Account T1137 - Office Application Startup T1505 - Server Software Component |
 
 Back to Machine learning-based anomalies list | Back to top
 
@@ -776,7 +776,7 @@ Back to Machine learning-based anomalies list | Back to top
 | **Anomaly type:** | Customizable machine learning |
 | **Data sources:** | CommonSecurityLog (PAN) |
 | **MITRE ATT&CK tactics:** | Command and Control |
-| **MITRE ATT&CK techniques:** | T1071 - Application Layer ProtocolT1132 - Data EncodingT1001 - Data ObfuscationT1568 - Dynamic ResolutionT1573 - Encrypted ChannelT1008 - Fallback ChannelsT1104 - Multi-Stage ChannelsT1095 - Non-Application Layer ProtocolT1571 - Non-Standard PortT1572 - Protocol TunnelingT1090 - ProxyT1205 - Traffic SignalingT1102 - Web Service |
+| **MITRE ATT&CK techniques:** | T1071 - Application Layer Protocol T1132 - Data Encoding T1001 - Data Obfuscation T1568 - Dynamic Resolution T1573 - Encrypted Channel T1008 - Fallback Channels T1104 - Multi-Stage Channels T1095 - Non-Application Layer Protocol T1571 - Non-Standard Port T1572 - Protocol Tunneling T1090 - Proxy T1205 - Traffic Signaling T1102 - Web Service |
 
 Back to Machine learning-based anomalies list | Back to top
 
@@ -802,7 +802,7 @@ Back to Machine learning-based anomalies list | Back to top
 | **Anomaly type:** | Customizable machine learning |
 | **Data sources:** | CommonSecurityLog (PAN VPN) |
 | **MITRE ATT&CK tactics:** | Exfiltration |
-| **MITRE ATT&CK techniques:** | T1030 - Data Transfer Size LimitsT1041 - Exfiltration Over C2 ChannelT1011 - Exfiltration Over Other Network MediumT1567 - Exfiltration Over Web ServiceT1029 - Scheduled TransferT1537 - Transfer Data to Cloud Account |
+| **MITRE ATT&CK techniques:** | T1030 - Data Transfer Size Limits T1041 - Exfiltration Over C2 Channel T1011 - Exfiltration Over Other Network Medium T1567 - Exfiltration Over Web Service T1029 - Scheduled Transfer T1537 - Transfer Data to Cloud Account |
 
 Back to Machine learning-based anomalies list | Back to top
 
@@ -815,7 +815,7 @@ Back to Machine learning-based anomalies list | Back to top
 | **Anomaly type:** | Customizable machine learning |
 | **Data sources:** | CommonSecurityLog (PAN VPN) |
 | **MITRE ATT&CK tactics:** | Exfiltration |
-| **MITRE ATT&CK techniques:** | T1030 - Data Transfer Size LimitsT1041 - Exfiltration Over C2 ChannelT1011 - Exfiltration Over Other Network MediumT1567 - Exfiltration Over Web ServiceT1029 - Scheduled TransferT1537 - Transfer Data to Cloud Account |
+| **MITRE ATT&CK techniques:** | T1030 - Data Transfer Size Limits T1041 - Exfiltration Over C2 Channel T1011 - Exfiltration Over Other Network Medium T1567 - Exfiltration Over Web Service T1029 - Scheduled Transfer T1537 - Transfer Data to Cloud Account |
 
 Back to Machine learning-based anomalies list | Back to top
 

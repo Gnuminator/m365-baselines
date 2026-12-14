@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/entra/identity/hybrid/connect/how-to-connect-health-diagnose-sync-errors
-read_on: 2026-12-12
-checked_on: 2026-12-12
+read_on: 2026-12-14
+checked_on: 2026-12-14
 etag: "U3AxM5C4nTaG+WvsK3vSebNr0oc="
 last_modified: Tue, 08 Dec 2026 15:52:57 GMT
 learn_updated_at: 2026-12-08T08:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/hybrid/connect/how-to-connect-health-diagnose-sync-errors
-sha256: 06b97efb02ae03cc5ad33ded5683dc2882d24aef7e3063632cc6a50b5dbadff6
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: e13fbbc9494daa4375a591571dedfb418d679b91161869a506f519063921c9fd
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Microsoft Entra Connect Health - Diagnose duplicated attribute synchronization errors - Microsoft Entra ID
 
@@ -144,12 +144,12 @@ After the preceding steps, the user can access the original resource, which is a
 
 ## FAQ
 
-**Q.** What happens if execution of the **Apply Fix** fails?**A.** If execution fails, it's possible that Microsoft Entra Connect is running an export error. Refresh the portal page and retry after the next sync. The default sync cycle is 30 minutes.
+**Q.** What happens if execution of the **Apply Fix** fails? **A.** If execution fails, it's possible that Microsoft Entra Connect is running an export error. Refresh the portal page and retry after the next sync. The default sync cycle is 30 minutes.
 
-**Q.** What if the **existing object** should be the object to be deleted?**A.** If the **existing object** should be deleted, the process doesn't involve a change of **Source Anchor**. Usually, you can fix it from on-premises Active Directory.
+**Q.** What if the **existing object** should be the object to be deleted? **A.** If the **existing object** should be deleted, the process doesn't involve a change of **Source Anchor**. Usually, you can fix it from on-premises Active Directory.
 
-**Q.** What permission does a user need to apply the fix?**A.** **Contributor** from Azure RBAC, has permissions to access the diagnostic and troubleshooting process. This is the minimum permission you need.
+**Q.** What permission does a user need to apply the fix? **A.** **Contributor** from Azure RBAC, has permissions to access the diagnostic and troubleshooting process. This is the minimum permission you need.
 
-**Q.** Do I have to configure Microsoft Entra Connect or update the Microsoft Entra Connect Health agent for this feature?**A.** No, the diagnosis process is a complete cloud-based feature.
+**Q.** Do I have to configure Microsoft Entra Connect or update the Microsoft Entra Connect Health agent for this feature? **A.** No, the diagnosis process is a complete cloud-based feature.
 
-**Q.** If the existing object is soft deleted, will the diagnosis process make the object active again?**A.** No, the fix won't update object attributes other than **Source Anchor**.
+**Q.** If the existing object is soft deleted, will the diagnosis process make the object active again? **A.** No, the fix won't update object attributes other than **Source Anchor**.

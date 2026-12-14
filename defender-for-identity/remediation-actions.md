@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/defender-for-identity/remediation-actions
-read_on: 2026-12-12
-checked_on: 2026-12-12
+read_on: 2026-12-14
+checked_on: 2026-12-14
 etag: "H7fjttyHGMzkj1nx87wlQTBYm4g="
 last_modified: Sat, 05 Dec 2026 09:04:31 GMT
 learn_updated_at: 2026-12-03T18:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/defender-for-identity/remediation-actions
-sha256: fc9b144c17a9d05707214300e0dc517d3928c68a5cf5e6ce332a33511fa3504d
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: 1a2acc5587e9cf7f2ee104668563d03d1710473e106081d759bc56953e78f0c2
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Remediate compromised identities in Microsoft Defender - Microsoft Defender for Identity
 
@@ -34,8 +34,8 @@ After authorization, the action is executed by the identity system that manages 
     Make sure the **Automatically use the sensor's local system account** option is selected. This is required for sensor v3.x and recommended for all environments, including mixed (v2.x and v3.x) deployments. To verify, in the [Microsoft Defender portal](https://security.microsoft.com), go to **Settings** &gt; **Identities** &gt; **Microsoft Defender for Identity** &gt; **Manage action accounts**.
 - **Microsoft Entra ID**: Microsoft Defender for Identity creates and uses a Microsoft‑managed enterprise application to execute remediation actions in Entra ID.
 
-    - **Application name:***Microsoft Defender for Identity*. In older tenants, the application might appear with the name *Radius Aad Syncer*.
-    - **Application ID:**`60ca1954-583c-4d1f-86de-39d835f3e452`
+    - **Application name:** *Microsoft Defender for Identity*. In older tenants, the application might appear with the name *Radius Aad Syncer*.
+    - **Application ID:** `60ca1954-583c-4d1f-86de-39d835f3e452`
 - **Supported non‑Microsoft identity sources and connected apps**: Actions are executed through the source's connector, including identity provider connectors and Microsoft Defender for Cloud Apps app connectors, using the credentials configured for the integration.
 
 Remediation actions are recorded by the identity system where the action is executed and are visible in Microsoft Defender audit logs.

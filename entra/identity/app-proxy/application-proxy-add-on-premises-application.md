@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/entra/identity/app-proxy/application-proxy-add-on-premises-application
-read_on: 2026-12-12
-checked_on: 2026-12-12
+read_on: 2026-12-14
+checked_on: 2026-12-14
 etag: "z8CP68X49Tls0YOgDMZk5CFA20A="
 last_modified: Sat, 05 Dec 2026 09:17:48 GMT
 learn_updated_at: 2026-07-10T17:36:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/app-proxy/application-proxy-add-on-premises-application
-sha256: f7b1b53f338d509aed147a3fece43dd569e93369c3b1a53f35bfbf5aadc90973
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: 8874014ae38733a7bb1c7950af2567b4ea07b564b9ecf6195c0739ec1e450449
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Add an on-premises application for remote access through application proxy in Microsoft Entra ID - Microsoft Entra ID
 
@@ -69,9 +69,9 @@ Add on-premises applications to Microsoft Entra ID.
     | --- | --- |
     | **Name** | The name of the application that appears on My Apps and in the Microsoft Entra admin center. |
     | **Maintenance Mode** | Select if you would like to enable maintenance mode and temporarily disable access for all users to the application. |
-    | **Internal URL** | The URL for accessing the application from inside your private network. You can provide a specific path on the backend server to publish, while the rest of the server is unpublished. In this way, you can publish different sites on the same server as different apps, and give each one its own name and access rules.If you publish a path, make sure that it includes all the necessary images, scripts, and style sheets for your application. For example, if your app is at `https://yourapp/app` and uses images located at `https://yourapp/media`, then you should publish `https://yourapp/` as the path. This internal URL doesn't have to be the landing page your users see. For more information, see [Set a custom home page for published apps](application-proxy-configure-custom-home-page). |
+    | **Internal URL** | The URL for accessing the application from inside your private network. You can provide a specific path on the backend server to publish, while the rest of the server is unpublished. In this way, you can publish different sites on the same server as different apps, and give each one its own name and access rules. If you publish a path, make sure that it includes all the necessary images, scripts, and style sheets for your application. For example, if your app is at `https://yourapp/app` and uses images located at `https://yourapp/media`, then you should publish `https://yourapp/` as the path. This internal URL doesn't have to be the landing page your users see. For more information, see [Set a custom home page for published apps](application-proxy-configure-custom-home-page). |
     | **External URL** | The address for users to access the app from outside your network. If you don't want to use the default application proxy domain, read about [custom domains in Microsoft Entra application proxy](how-to-configure-custom-domain). |
-    | **Pre Authentication** | How application proxy verifies users before giving them access to your application.**Microsoft Entra ID** - Application proxy redirects users to sign in with Microsoft Entra ID, which authenticates their permissions for the directory and application. **Keep this as the default option** so that you can take advantage of Microsoft Entra security features like Conditional Access and multifactor authentication. **Microsoft Entra ID** is required for monitoring the application with Microsoft Defender for Cloud Apps.**Passthrough** - Users don't have to authenticate against Microsoft Entra ID to access the application. You can still set up authentication requirements on the backend. |
+    | **Pre Authentication** | How application proxy verifies users before giving them access to your application. **Microsoft Entra ID** - Application proxy redirects users to sign in with Microsoft Entra ID, which authenticates their permissions for the directory and application. **Keep this as the default option** so that you can take advantage of Microsoft Entra security features like Conditional Access and multifactor authentication. **Microsoft Entra ID** is required for monitoring the application with Microsoft Defender for Cloud Apps. **Passthrough** - Users don't have to authenticate against Microsoft Entra ID to access the application. You can still set up authentication requirements on the backend. |
     | **Connector Group** | Connectors process the remote access to your application, and connector groups help you organize connectors and apps by region, network, or purpose. If you don't have any connector groups created yet, your app is assigned to **Default**.If your application uses WebSockets to connect, all connectors in the group must be version 1.5.612.0 or later. |
 6. If necessary, configure **Additional settings**. For most applications, you should keep these settings in their default states.
 
@@ -81,7 +81,7 @@ Add on-premises applications to Microsoft Entra ID.
     | **Use HTTP-Only Cookie** | Select to have application proxy cookies include the HTTPOnly flag in the HTTP response header. If using Remote Desktop Services, keep the option unselected. |
     | **Use Persistent Cookie** | Keep the option unselected. Only use this setting for applications that can't share cookies between processes. For more information about cookie settings, see [Cookie settings for accessing on-premises applications in Microsoft Entra ID](application-proxy-configure-cookie-settings). |
     | **Translate URLs in Headers** | Keep the option selected unless your application requires the original host header in the authentication request. |
-    | **Translate URLs in Application Body** | Keep the option unselected unless HTML links are hardcoded to other on-premises applications and don't use custom domains. For more information, see [Link translation with application proxy](application-proxy-configure-hard-coded-link-translation).Select if you plan to monitor this application with Microsoft Defender for Cloud Apps. For more information, see [Configure real-time application access monitoring with Microsoft Defender for Cloud Apps and Microsoft Entra ID](application-proxy-integrate-with-microsoft-cloud-application-security). |
+    | **Translate URLs in Application Body** | Keep the option unselected unless HTML links are hardcoded to other on-premises applications and don't use custom domains. For more information, see [Link translation with application proxy](application-proxy-configure-hard-coded-link-translation). Select if you plan to monitor this application with Microsoft Defender for Cloud Apps. For more information, see [Configure real-time application access monitoring with Microsoft Defender for Cloud Apps and Microsoft Entra ID](application-proxy-integrate-with-microsoft-cloud-application-security). |
     | **Validate Backend TLS Certificate** | Select to enable backend Transport Layer Security (TLS) certificate validation for the application. |
 7. Select **Add**.
 

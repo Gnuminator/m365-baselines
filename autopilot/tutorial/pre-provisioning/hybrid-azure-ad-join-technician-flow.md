@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/autopilot/tutorial/pre-provisioning/hybrid-azure-ad-join-technician-flow
-read_on: 2026-12-12
-checked_on: 2026-12-12
+read_on: 2026-12-14
+checked_on: 2026-12-14
 etag: "tOlb9Ds4iD2y/xwVuF4SCAYuzOI="
 last_modified: Fri, 04 Dec 2026 08:23:14 GMT
 learn_updated_at: 2026-02-05T18:36:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/autopilot/tutorial/pre-provisioning/hybrid-azure-ad-join-technician-flow
-sha256: 0936dc54d0b3bd6651d16bbd3ce2d8ee4eb1d7b50912b940c621f2ae98d1f8ef
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: b2b66bd231ddd59aa7090f750e843a0fc1300d6b268770947437199172fdcc47
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Windows Autopilot for pre-provisioned deployment Microsoft Entra hybrid join - Step 9 of 11 - Technician flow
 
@@ -109,7 +109,7 @@ To start the technician flow, select a device that's part of the device group yo
 
     These assignments ensure proper testing of the Windows Autopilot deployment during both the device ESP phase and user ESP phase of the ESP. This configuration might also prevent possible issues when there are either no policies or no applications assigned to the devices or the users.
 
-- Depending on how you configure the Windows Autopilot profile at the **Create and assign Windows Autopilot profile**step, you might see more screens during the Windows Autopilot deployment before the Microsoft Entra sign-in page, such as:
+- Depending on how you configure the Windows Autopilot profile at the **Create and assign Windows Autopilot profile** step, you might see more screens during the Windows Autopilot deployment before the Microsoft Entra sign-in page, such as:
     - **Language**/**Country**/**Region**
     - **Keyboard**
     - **License Terms**

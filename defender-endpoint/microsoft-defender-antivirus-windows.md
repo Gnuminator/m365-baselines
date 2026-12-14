@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/defender-endpoint/microsoft-defender-antivirus-windows
-read_on: 2026-12-12
-checked_on: 2026-12-12
+read_on: 2026-12-14
+checked_on: 2026-12-14
 etag: "Qm1dvjHTgu2ZrGpwJyihvZ+KpEo="
 last_modified: Fri, 04 Dec 2026 03:32:46 GMT
 learn_updated_at: 2026-11-17T23:36:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/defender-endpoint/microsoft-defender-antivirus-windows
-sha256: 30b6f9124222c0d64f42d20b068074c631257a8506d1d86f0baca27565535445
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: f254e1be38b870ee17f64bbcbf17311c7bbe9b37a873fed7a04724a5d5c6adac
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Microsoft Defender Antivirus in Windows Overview - Microsoft Defender for Endpoint
 
@@ -48,9 +48,9 @@ The following table summarizes Microsoft Defender Antivirus processes and servic
 
 | Process or service | Where to view its status |
 | --- | --- |
-| **Microsoft Defender Antivirus Core service**(`MdCoreSvc`) | - **Processes** tab: `Antimalware Core Service`<br>- **Details** tab: `MpDefenderCoreService.exe`<br>- **Services** tab: `Microsoft Defender Core Service` |
-| **Microsoft Defender Antivirus service**(`WinDefend`) | - **Processes** tab: `Antimalware Service Executable`<br>- **Details** tab: `MsMpEng.exe`<br>- **Services** tab: `Microsoft Defender Antivirus` |
-| **Microsoft Defender Antivirus Network Realtime Inspection service**(`WdNisSvc`) | - **Processes** tab: `Microsoft Network Realtime Inspection Service`<br>- **Details** tab: `NisSrv.exe`<br>- **Services** tab: `Microsoft Defender Antivirus Network Inspection Service` |
+| **Microsoft Defender Antivirus Core service** (`MdCoreSvc`) | - **Processes** tab: `Antimalware Core Service`<br>- **Details** tab: `MpDefenderCoreService.exe`<br>- **Services** tab: `Microsoft Defender Core Service` |
+| **Microsoft Defender Antivirus service** (`WinDefend`) | - **Processes** tab: `Antimalware Service Executable`<br>- **Details** tab: `MsMpEng.exe`<br>- **Services** tab: `Microsoft Defender Antivirus` |
+| **Microsoft Defender Antivirus Network Realtime Inspection service** (`WdNisSvc`) | - **Processes** tab: `Microsoft Network Realtime Inspection Service`<br>- **Details** tab: `NisSrv.exe`<br>- **Services** tab: `Microsoft Defender Antivirus Network Inspection Service` |
 | **Microsoft Defender Clipboard Protection** | - **Processes** tab: N/A<br>- **Details** tab: `DefenderSessionHelper.exe`<br>- **Services** tab: N/A |
 | **Microsoft Defender Antivirus command-line utility** | - **Processes** tab: N/A<br>- **Details** tab: `MpCmdRun.exe`<br>- **Services** tab: N/A |
 | **Microsoft Security Client Policy Configuration Tool** | - **Processes** tab: N/A<br>- **Details** tab: `ConfigSecurityPolicy.exe`<br>- **Services** tab: N/A |
@@ -61,7 +61,7 @@ For [Microsoft Endpoint Data Loss Prevention](/en-us/purview/endpoint-dlp-gettin
 
 | Process or service | Where to view its status |
 | --- | --- |
-| **Microsoft Endpoint DLP service**(`MDDlpSvc`) | - **Processes** tab: `MpDlpService.exe`<br>- **Details** tab: `MpDlpService.exe`<br>- **Services** tab: `Microsoft Data Loss Prevention Service` |
+| **Microsoft Endpoint DLP service** (`MDDlpSvc`) | - **Processes** tab: `MpDlpService.exe`<br>- **Details** tab: `MpDlpService.exe`<br>- **Services** tab: `Microsoft Data Loss Prevention Service` |
 | **Microsoft Endpoint DLP command-line utility** | - **Processes** tab: N/A<br>- **Details** tab: `MpDlpCmd.exe`<br>- **Services** tab: N/A |
 
 ## Comparing active mode, passive mode, and disabled mode

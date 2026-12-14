@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/entra/identity/monitoring-health/howto-access-activity-logs
-read_on: 2026-12-12
-checked_on: 2026-12-12
+read_on: 2026-12-14
+checked_on: 2026-12-14
 etag: "Ua4x/d2IO5edOtMECjNFa4F4NBE="
 last_modified: Mon, 07 Dec 2026 09:09:42 GMT
 learn_updated_at: 2026-12-07T08:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/monitoring-health/howto-access-activity-logs
-sha256: 20dffc077186f71039d4fb83eaa764328e4276db1ccf7ea63a3dcdc82db2fc4f
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: 10a1d68efb45a6f46631afe909738fc44f6fd3e48535bff8191e3eaa18bb826d
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Access activity logs in Microsoft Entra ID - Microsoft Entra ID
 
@@ -105,7 +105,7 @@ The SIEM tools you can integrate with your event hub can provide analysis and mo
 1. Sign in to the [Microsoft Entra admin center](https://entra.microsoft.com) as at least a [Security Administrator](../role-based-access-control/permissions-reference#security-administrator).
 2. Create an Event Hubs namespace and event hub.
 3. Browse to **Entra ID** &gt; **Monitoring & health** &gt; **Diagnostic settings**.
-4. Choose the logs you want to stream, select the **Stream to an event hub**option, and complete the fields.
+4. Choose the logs you want to stream, select the **Stream to an event hub** option, and complete the fields.
     - [Set up an Event Hubs namespace and an event hub](/en-us/azure/event-hubs/event-hubs-create)
     - [Learn more about streaming activity logs to an event hub](howto-stream-logs-to-event-hub)
 
@@ -132,7 +132,7 @@ Microsoft Graph allows you to access data from multiple services that impose the
 1. [Configure the prerequisites](howto-configure-prerequisites-for-reporting-api).
 2. Sign in to [Graph Explorer](https://aka.ms/ge).
 3. Set the HTTP method and API version.
-4. Add a query then select the **Run query**button.
+4. Add a query then select the **Run query** button.
     - [Familiarize yourself with the Microsoft Graph properties for directory audits](/en-us/graph/api/resources/directoryaudit)
     - [Complete the MS Graph Quickstart guide](quickstart-access-log-with-graph-api)
 
@@ -154,7 +154,7 @@ Integrating Microsoft Entra logs with Azure Monitor logs provides a centralized 
 2. [Create a Log Analytics workspace](/en-us/azure/azure-monitor/logs/quick-create-workspace).
 3. Browse to **Entra ID** &gt; **Monitoring & health** &gt; **Diagnostic settings**.
 4. Choose the logs you want to stream, select the **Send to Log Analytics workspace** option, and complete the fields.
-5. Browse to **Entra ID** &gt; **Monitoring & health** &gt; **Log Analytics**and begin querying the data.
+5. Browse to **Entra ID** &gt; **Monitoring & health** &gt; **Log Analytics** and begin querying the data.
     - [Integrate Microsoft Entra logs with Azure Monitor logs](howto-integrate-activity-logs-with-azure-monitor-logs)
     - [Learn how to query using Log Analytics](howto-analyze-activity-logs-log-analytics)
 
@@ -209,7 +209,7 @@ Use the following basic steps to archive or download your activity logs.
 1. Sign in to the [Microsoft Entra admin center](https://entra.microsoft.com) as at least a [Security Administrator](../role-based-access-control/permissions-reference#security-administrator).
 2. Create a storage account.
 3. Browse to **Entra ID** &gt; **Monitoring & health** &gt; **Diagnostic settings**.
-4. Choose the logs you want to stream, select the **Archive to a storage account**option, and complete the fields.
+4. Choose the logs you want to stream, select the **Archive to a storage account** option, and complete the fields.
     - [Review the data retention policies](reference-reports-data-retention)
 
 # [Manually download activity logs](#tab/manually-download-activity-logs)

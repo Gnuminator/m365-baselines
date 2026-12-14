@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/intune/device-configuration/templates/configure-vpn
-read_on: 2026-12-12
-checked_on: 2026-12-12
+read_on: 2026-12-14
+checked_on: 2026-12-14
 etag: "Uc8arEAI7+qvGi6HbJE8k0xscbM="
 last_modified: Fri, 04 Dec 2026 09:14:56 GMT
 learn_updated_at: 2026-11-15T23:38:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/device-configuration/templates/configure-vpn
-sha256: 58227780c374e27aadfbb115fd7d53ece5157a7210dbb4e0f133e3c092bb4189
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: af1f403af7b16809a42eae316b5ef01435e3bb622cb43cd5f177af55702bbcf4
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Add VPN settings to devices in Microsoft Intune - Microsoft Intune
 
@@ -61,8 +61,8 @@ You can create VPN profiles using the following VPN connection types:
 | VPN connection type | Supported platforms |
 | --- | --- |
 | Automatic | - Windows |
-| Check Point Capsule VPN | - Android DA - Android Enterprise personally owned devices with a work profile- iOS/iPadOS- macOS- Windows  Use [app configuration policy](../../app-management/configuration/configure-vpn-android) on: - Android Enterprise fully managed and corporate-owned work profile |
-| Cisco AnyConnect | - Android DA - Android Enterprise personally owned devices with a work profile  - Android Enterprise fully managed and corporate-owned work profile - iOS/iPadOS- macOS- Windows |
+| Check Point Capsule VPN | - Android DA - Android Enterprise personally owned devices with a work profile - iOS/iPadOS - macOS - Windows  Use [app configuration policy](../../app-management/configuration/configure-vpn-android) on: - Android Enterprise fully managed and corporate-owned work profile |
+| Cisco AnyConnect | - Android DA - Android Enterprise personally owned devices with a work profile  - Android Enterprise fully managed and corporate-owned work profile - iOS/iPadOS - macOS - Windows |
 | Cisco (IPSec) | - iOS/iPadOS |
 | Citrix SSO | - Android DA - iOS/iPadOS - Windows  Use [app configuration policy](../../app-management/configuration/configure-vpn-android) on:  - Android Enterprise personally owned devices with a work profile  - Android Enterprise fully managed and corporate-owned work profiles |
 | Custom VPN | - iOS/iPadOS - macOS  Create custom VPN profiles using URI settings in [Create a profile with custom settings](configure-custom-settings). |

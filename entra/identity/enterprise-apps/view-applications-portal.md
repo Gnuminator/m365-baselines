@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/entra/identity/enterprise-apps/view-applications-portal
-read_on: 2026-12-12
-checked_on: 2026-12-12
+read_on: 2026-12-14
+checked_on: 2026-12-14
 etag: "41K3Cg0YzeAF1PE1HUMzFAkjk2g="
 last_modified: Sat, 05 Dec 2026 08:50:28 GMT
 learn_updated_at: 2026-02-19T12:04:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/enterprise-apps/view-applications-portal
-sha256: fede5d02b889530f9bc618081d0bd66458c5a0d9545f62feb43c06b3e4d0b7f6
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: 21de6d53ddb01a6644999c8a07b18f28c6171de19614a79e1229dbcf9888d2b2
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Quickstart: View enterprise applications - Microsoft Entra ID
 
@@ -53,7 +53,7 @@ Select options according to what you're looking for:
     - **All Applications** shows both non-Microsoft and Microsoft applications.
 3. Under **Application ID starts with**, enter the first few digits of the application ID if you know the application ID.
 4. After choosing the options you want, select **Apply**.
-5. Select **Add filters**to add more options for filtering the search results. The other options include:
+5. Select **Add filters** to add more options for filtering the search results. The other options include:
     - **Application Status**
     - **Application Visibility**
     - **Created on**

@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/intune/device-management/actions/send-custom-notification
-read_on: 2026-12-12
-checked_on: 2026-12-12
+read_on: 2026-12-14
+checked_on: 2026-12-14
 etag: "We10OuNolIXFwHuDJVDiFmwdzzU="
 last_modified: Fri, 04 Dec 2026 17:26:52 GMT
 learn_updated_at: 2026-05-05T17:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/device-management/actions/send-custom-notification
-sha256: d79bb9ea1f58b82a10873a0830582da818400a2545022f638dec140a71274e54
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: 31f477ba62d6b757a16528a05022c642112946cecf1566743bed95f46f43cb8b
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Device Action: Send Custom Notification - Microsoft Intune
 
@@ -64,7 +64,7 @@ You can send notifications to individual devices or to users in groups. Custom n
 > To run this action, use an account with at least one of the following roles:
 >
 > - [Help Desk Operator](/en-us/intune/fundamentals/role-based-access-control/ref-built-in-roles#help-desk-operator)
-> - [Custom role](/en-us/intune/fundamentals/role-based-access-control/create-custom-role)that includes:
+> - [Custom role](/en-us/intune/fundamentals/role-based-access-control/create-custom-role) that includes:
 >     - The permission **Remote tasks/Send custom notifications**—to send notifications to devices
 >     - The permission **Organization/Update**—to send notifications to groups
 >     - Permissions that provide visibility into and access to managed devices in Intune (for example, Organization/Read, Managed devices/Read)
@@ -94,7 +94,7 @@ Other apps might have access to the data in your custom notifications. Avoid usi
 1. In the [Microsoft Intune admin center](https://go.microsoft.com/fwlink/?linkid=2109431), select [**Devices**](https://go.microsoft.com/fwlink/?linkid=2109431#view/Microsoft_Intune_DeviceSettings/DevicesMenu/%7E/overview) &gt; [**All devices**](https://go.microsoft.com/fwlink/?linkid=2109431#view/Microsoft_Intune_DeviceSettings/DevicesMenu/%7E/allDevices).
 2. From the devices list, select a device.
 3. At the top of the device overview pane, find the row of action icons. Select **Send Custom Notification**.
-4. On the **Send Custom Notification**pane, specify the following message details:
+4. On the **Send Custom Notification** pane, specify the following message details:
     - **Title**: Specify a title for this notification. Titles are limited to 50 characters.
     - **Body**: Specify the message. Messages are limited to 500 characters.
 5. Select **Send** to send the custom notification to the device. Unlike notifications you send to groups, you don't configure an assignment or review the message before sending it.
@@ -106,7 +106,7 @@ Intune processes the message immediately. The only confirmation is a notificatio
 Group notifications target users, not devices. Each supported device enrolled by the user receives the message. Devices that are member of the group are ignored.
 
 1. In the [Microsoft Intune admin center](https://go.microsoft.com/fwlink/?linkid=2109431), select **Tenant administration** &gt; **Custom notifications**.
-2. On the **Basics** tab, specify the following, and then select **Next**to continue.
+2. On the **Basics** tab, specify the following, and then select **Next** to continue.
     - **Title**: Specify a title for this notification. Titles are limited to 50 characters.
     - **Body**: Specify the message. Messages are limited to 500 characters.
 3. On the **Assignments** tab, select the groups to which you'd like to send this custom notification, and then select **Next** to continue.

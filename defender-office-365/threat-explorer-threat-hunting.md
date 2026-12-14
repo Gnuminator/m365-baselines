@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/defender-office-365/threat-explorer-threat-hunting
-read_on: 2026-12-12
-checked_on: 2026-12-12
+read_on: 2026-12-14
+checked_on: 2026-12-14
 etag: "M77tyS671hhwCqgj8OxFB6XuJFo="
 last_modified: Sat, 05 Dec 2026 09:23:15 GMT
 learn_updated_at: 2026-12-05T08:32:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/defender-office-365/threat-explorer-threat-hunting
-sha256: bb21934cfc51a963937b6c1ebc8a55544f154f5363e87222d1d4bcc65450732e
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: c8a44c0d7fd3b31688cbb2e0d6b9af901d1e3c30a34ddfef7415f8996df32a86
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Threat hunting in Threat Explorer and Real-time detections - Microsoft Defender for Office 365
 
@@ -202,7 +202,7 @@ The **Take action** wizard includes the following pages and options:
 
         - **I've confirmed it's clean**: Select this value if you're sure that the message is clean. The following options appear:
 
-            - **Allow messages like this**: If you select this value, allow entries are added to the [Tenant Allow/Block List](tenant-allow-block-list-about)for the sender and any related URLs or attachments in the message. The following options also appear:
+            - **Allow messages like this**: If you select this value, allow entries are added to the [Tenant Allow/Block List](tenant-allow-block-list-about) for the sender and any related URLs or attachments in the message. The following options also appear:
                 - **Remove entry after**: The default value is **1 day**, but you can also select **7 days**, **30 days**, or a **Specific date** that's less than 30 days.
                 - **Allow entry note**: Enter an optional note that contains additional information.
         - **It appears clean** or **It appears suspicious**: Select one of these values if you're unsure and you want a verdict from Microsoft.
@@ -337,19 +337,19 @@ In Defender for Office 365 Plan 2, if you use [user tags](user-tags-about) to ma
 
 User tags are available in the following locations in Threat Explorer:
 
-- **All email**view:
+- **All email** view:
     - [Filterable properties in the All email view](threat-explorer-real-time-detections-about#filterable-properties-in-the-all-email-view-in-threat-explorer).
     - [Email view for the details area of the All email view in Threat Explorer](threat-explorer-real-time-detections-about#email-view-for-the-details-area-of-the-all-email-view-in-threat-explorer).
     - [Email details from the Email view of the details area in the All email view](threat-explorer-real-time-detections-about#email-details-from-the-email-view-of-the-details-area-in-the-all-email-view)
-- **Malware**view:
+- **Malware** view:
     - [Filterable properties in the Malware view](threat-explorer-real-time-detections-about#malware-view-in-threat-explorer-and-real-time-detections).
     - [Email view for the details area of the Malware view in Threat Explorer and Real-time detections](threat-explorer-real-time-detections-about#email-view-for-the-details-area-of-the-malware-view-in-threat-explorer-and-real-time-detections).
     - [Email details from the Email view of the details area in the All email view](threat-explorer-real-time-detections-about#email-details-from-the-email-view-of-the-details-area-in-the-all-email-view)
-- **Phish**view:
+- **Phish** view:
     - [Filterable properties in the Phish view](threat-explorer-real-time-detections-about#phish-view-in-threat-explorer-and-real-time-detections).
     - [Email view for the details area of the Phish view](threat-explorer-real-time-detections-about#email-view-for-the-details-area-of-the-phish-view-in-threat-explorer-and-real-time-detections).
     - [The email details flyout from an entry in the **Email** tab (view)](threat-explorer-real-time-detections-about#email-details-from-the-email-view-of-the-details-area-in-the-all-email-view)
-- **URL clicks**view:
+- **URL clicks** view:
     - [Filterable properties in the URL clicks view in Threat Explorer](threat-explorer-real-time-detections-about#url-clicks-view-in-threat-explorer).
     - [Results view for the details area of the URL clicks view in Threat Explorer](threat-explorer-real-time-detections-about#results-view-for-the-details-area-of-the-url-clicks-view-in-threat-explorer).
 

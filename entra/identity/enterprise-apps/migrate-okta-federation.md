@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/entra/identity/enterprise-apps/migrate-okta-federation
-read_on: 2026-12-12
-checked_on: 2026-12-12
+read_on: 2026-12-14
+checked_on: 2026-12-14
 etag: "kjcgJvCYdZhJsUNgDS5QAy1ZDn0="
 last_modified: Mon, 07 Dec 2026 09:54:38 GMT
 learn_updated_at: 2026-12-07T08:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/enterprise-apps/migrate-okta-federation
-sha256: 3376469e0cdfc514f1eda4adb6e3b57c4a0e7aa7047ae12e7cdb36e8ad302c33
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: 536274f7d418f90b7edc779b57b16093547eebc0d0a1f74da5c2a0c8189cd2bf
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Migrate Okta federation to Microsoft Entra authentication - Microsoft Entra ID
 
@@ -32,11 +32,11 @@ Customers that federate their Office 365 domains with Okta might not have a vali
 
 Set up the sign-in method:
 
-- **Password hash synchronization**- an extension of the directory synchronization feature implemented by Microsoft Entra Connect server or cloud-provisioning agents
+- **Password hash synchronization** - an extension of the directory synchronization feature implemented by Microsoft Entra Connect server or cloud-provisioning agents
     - Use this feature to sign in to Microsoft Entra services like Microsoft 365
     - Sign in to the service with the password to sign in to the on-premises Active Directory instance
     - See, [What is password hash synchronization with Microsoft Entra ID?](../hybrid/connect/whatis-phs)
-- **Pass-through authentication**- sign in to on-premises and cloud applications with the same passwords
+- **Pass-through authentication** - sign in to on-premises and cloud applications with the same passwords
     - When users sign in through Microsoft Entra ID, the pass-through authentication agent validates passwords against the on-premises AD
     - See, [User sign-in with Microsoft Entra pass-through authentication](../hybrid/connect/how-to-connect-pta)
 - **Seamless SSO**- signs in users on corporate desktops connected to the corporate network

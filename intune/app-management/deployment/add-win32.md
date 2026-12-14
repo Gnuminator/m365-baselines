@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/intune/app-management/deployment/add-win32
-read_on: 2026-12-12
-checked_on: 2026-12-12
+read_on: 2026-12-14
+checked_on: 2026-12-14
 etag: "/8/m66ndQlSICjUU7Bvd0QS/Ggk="
 last_modified: Fri, 04 Dec 2026 02:35:15 GMT
 learn_updated_at: 2026-11-17T18:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/app-management/deployment/add-win32
-sha256: b77d61da5a3a413236662a36809ae5baf634bd037ee486a10d25dedd41f6442b
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: 7a3b1d9a27b16e0dc39f27689a01e327e2b2102fc0bb8d0a046368d26efb2416
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Add and Assign Win32 Apps to Microsoft Intune - Microsoft Intune
 
@@ -156,7 +156,7 @@ Techniques that attempt to force interaction with the signed-in user session (fo
     - **Intune will force a mandatory device restart**: Choose this option to always restart the device after a successful app installation.
 - **Specify return codes to indicate post-installation behavior**: Add the return codes that are used to specify either app installation retry behavior or post-installation behavior. Return code entries are added by default during app creation. However, you can add more return codes or change existing return codes.
 
-    1. In the **Code type** column, set the **Code type**to one of the following:
+    1. In the **Code type** column, set the **Code type** to one of the following:
         - **Failed**: The return value that indicates an app installation failure.
         - **Hard reboot**: The hard reboot return code doesn't allow the next Win32 app to be installed on the client without reboot.
         - **Soft reboot**: The soft reboot return code allows the next Win32 app to be installed without requiring a client reboot. Reboot is necessary to complete installation of the current application.
@@ -177,18 +177,18 @@ On the **Requirements** page, specify the requirements that devices must meet be
 - **Minimum number of logical processors required**: Optionally, add the minimum number of logical processors required to install the app.
 - **Minimum CPU speed required (MHz)**: Optionally, add the minimum CPU speed required to install the app.
 - **Configure additional requirement rules**:
-    1. Select **Add** to display the **Add a Requirement rule** pane and configure more requirement rules. Select the **Requirement type**value to choose the type of rule that you'll use to determine how a requirement is validated. Requirement rules can be based on file system information, registry values, or PowerShell scripts.
-        - **File**: When you choose **File** as the **Requirement type**value, the requirement rule must detect a file or folder, date, version, or size.
+    1. Select **Add** to display the **Add a Requirement rule** pane and configure more requirement rules. Select the **Requirement type** value to choose the type of rule that you'll use to determine how a requirement is validated. Requirement rules can be based on file system information, registry values, or PowerShell scripts.
+        - **File**: When you choose **File** as the **Requirement type** value, the requirement rule must detect a file or folder, date, version, or size.
             - **Path**: The full path of the folder that contains the file or folder to detect.
             - **File or folder**: The file or folder to detect.
             - **Property**: Select the type of rule used to validate the presence of the app.
             - **Associated with a 32-bit app on 64-bit clients**: Select **Yes** to expand any path environment variables in the 32-bit context on 64-bit clients. Select **No** (default) to expand any path variables in the 64-bit context on 64-bit clients. 32-bit clients will always use the 32-bit context.
-        - **Registry**: When you choose **Registry** as the **Requirement type**value, the requirement rule must detect a registry setting based on value, string, integer, or version.
+        - **Registry**: When you choose **Registry** as the **Requirement type** value, the requirement rule must detect a registry setting based on value, string, integer, or version.
             - **Key path**: The full path of the registry entry that contains the value to detect.
             - **Value name**: The name of the registry value to detect. If this value is empty, the detection will happen on the key. The (default) value of a key will be used as detection value if the detection method is other than file or folder existence.
             - **Registry key requirement**: Select the type of registry key comparison that's used to determine how the requirement rule is validated.
             - **Associated with a 32-bit app on 64-bit clients**: Select **Yes** to search the 32-bit registry on 64-bit clients. Select **No** (default) to search the 64-bit registry on 64-bit clients. 32-bit clients will always search the 32-bit registry.
-        - **Script**: Choose **Script** as the **Requirement type**value when you can't create a requirement rule based on file, registry, or any other method available to you in the Microsoft Intune admin center.
+        - **Script**: Choose **Script** as the **Requirement type** value when you can't create a requirement rule based on file, registry, or any other method available to you in the Microsoft Intune admin center.
             - **Script file**: For a rule based on a PowerShell script requirement, if the existing code is 0, we'll detect the standard output (STDOUT) in more detail. For example, we can detect STDOUT as an integer that has a value of 1.
             - **Run script as 32-bit process on 64-bit clients**: Select **Yes** to run the script in a 32-bit process on 64-bit clients. Select **No** (default) to run the script in a 64-bit process on 64-bit clients. 32-bit clients run the script in a 32-bit process.
             - **Run this script using the logged on credentials**: Select **Yes** to run the script by using the signed-in device credentials.

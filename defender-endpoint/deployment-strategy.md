@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/defender-endpoint/deployment-strategy
-read_on: 2026-12-12
-checked_on: 2026-12-12
-etag: "pwMMGtxXj93lBu/hGWGc9u6GPrc="
-last_modified: Sat, 05 Dec 2026 09:21:51 GMT
-learn_updated_at: 2026-12-05T08:32:00.0000000Z
+read_on: 2026-12-14
+checked_on: 2026-12-14
+etag: "yHZRf3CHP2te7t6u1ikiZ7JEfnE="
+last_modified: Mon, 14 Dec 2026 13:38:47 GMT
+learn_updated_at: 2026-12-14T08:35:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/defender-endpoint/deployment-strategy
-sha256: bb50b597bf91aad2d836adec130e72715aae811b015d33cf3c1c0634d24aefc4
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: 0dd05f67d7588eb1cf24a02ea65aa62976b353e53f400cbf0f97b195824ef734
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Identify your architecture and select a deployment method for Defender for Endpoint - Microsoft Defender for Endpoint
 
@@ -41,12 +41,12 @@ Once you have determined the architecture of your environment and have created a
 
 | Endpoint | Deployment tool |
 | --- | --- |
-| **Windows client devices** | [Defender deployment tool](defender-deployment-tool-windows)[Microsoft Intune / Mobile Device Management (MDM)](configure-endpoints-mdm)[Microsoft Configuration Manager](configure-endpoints-sccm)[Local script (up to 10 devices)](configure-endpoints-script)[Group Policy](configure-endpoints-gp)[Non-persistent virtual desktop infrastructure (VDI) devices](configure-endpoints-vdi)[Azure Virtual Desktop](onboard-windows-multi-session-device)[Defender deployment tool](defender-deployment-tool-windows), [System Center Endpoint Protection](onboard-downlevel), and [Microsoft Monitoring Agent](onboard-downlevel) (Windows 8.1) |
-| **Windows Server**(Requires a server plan) | [Local script](configure-endpoints-script)[Integration with Microsoft Defender for Cloud](azure-server-integration)[Guidance for Windows Server with SAP](mde-sap-windows-server)[Defender deployment tool](defender-deployment-tool-windows) for Windows Server 2008 R2 SP1 |
+| **Windows client devices** | [Defender deployment tool](defender-deployment-tool-windows) [Microsoft Intune / Mobile Device Management (MDM)](configure-endpoints-mdm) [Microsoft Configuration Manager](configure-endpoints-sccm) [Local script (up to 10 devices)](configure-endpoints-script) [Group Policy](configure-endpoints-gp) [Non-persistent virtual desktop infrastructure (VDI) devices](configure-endpoints-vdi) [Azure Virtual Desktop](onboard-windows-multi-session-device) [Defender deployment tool](defender-deployment-tool-windows), [System Center Endpoint Protection](onboard-downlevel), and [Microsoft Monitoring Agent](onboard-downlevel) (Windows 8.1) |
+| **Windows Server** (Requires a server plan) | [Local script](configure-endpoints-script) [Integration with Microsoft Defender for Cloud](azure-server-integration) [Guidance for Windows Server with SAP](mde-sap-windows-server) [Defender deployment tool](defender-deployment-tool-windows) for Windows Server 2008 R2 SP1 |
 | **macOS** | [Choose a macOS deployment method](microsoft-defender-endpoint-mac#deploy-defender-for-endpoint-on-macos) |
-| **Linux server**(Requires a server plan) | [Defender deployment tool](linux-install-with-defender-deployment-tool)[Installer script based deployment](linux-installer-script)[Ansible](linux-install-with-ansible)[Chef](linux-deploy-defender-for-endpoint-with-chef)[Puppet](linux-install-with-puppet)[Saltstack](linux-install-with-saltack)[Manual deployment](linux-install-manually)[Direct onboarding with Defender for Cloud](/en-us/azure/defender-for-cloud/onboard-machines-with-defender-for-endpoint)[Guidance for Linux with SAP](mde-linux-deployment-on-sap) |
+| **Linux server** (Requires a server plan) | [Defender deployment tool](linux-install-with-defender-deployment-tool) [Installer script based deployment](linux-installer-script) [Ansible](linux-install-with-ansible) [Chef](linux-deploy-defender-for-endpoint-with-chef) [Puppet](linux-install-with-puppet) [Saltstack](linux-install-with-saltack) [Manual deployment](linux-install-manually) [Direct onboarding with Defender for Cloud](/en-us/azure/defender-for-cloud/onboard-machines-with-defender-for-endpoint) [Guidance for Linux with SAP](mde-linux-deployment-on-sap) |
 | **Android** | [Microsoft Intune](/en-us/intune/intune-service/protect/microsoft-defender-deploy-android) |
-| **iOS** | [Microsoft Intune](ios-install)[Mobile Application Manager](ios-install-unmanaged) |
+| **iOS** | [Microsoft Intune](ios-install) [Mobile Application Manager](ios-install-unmanaged) |
 
 Note
 

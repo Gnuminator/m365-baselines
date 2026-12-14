@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/azure/sentinel/audit-track-tasks
-read_on: 2026-12-12
-checked_on: 2026-12-12
+read_on: 2026-12-14
+checked_on: 2026-12-14
 etag: "fQfldSbwXg+wOdwtJ/r9FzF6rzk="
 last_modified: Sat, 05 Dec 2026 09:19:48 GMT
 learn_updated_at: 2026-12-05T08:32:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/azure/sentinel/audit-track-tasks
-sha256: 8a1fda948a5d412c48b8d8124f0e3b48309fdf146348c596c807b3c5fb5fd8b2
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: b6bc2d8a6735292361128101f4e544a86527226bf7c0c5b69ef68c8a62b66cab
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Audit and track changes to incident tasks in Microsoft Sentinel in the Azure portal
 
@@ -28,10 +28,10 @@ The detailed information added to the **Tasks** field consists of key-value pair
 
 | Key | Value description |
 | --- | --- |
-| **createdBy** | The identity that created the task:**- email**: email address of identity**- name**: name of the identity**- objectId**: GUID of the identity**- userPrincipalName**: UPN of the identity |
+| **createdBy** | The identity that created the task: **- email**: email address of identity **- name**: name of the identity **- objectId**: GUID of the identity **- userPrincipalName**: UPN of the identity |
 | **createdTimeUtc** | Time the task was created, in UTC. |
 | **lastCompletedTimeUtc** | Time the task was marked complete, in UTC. |
-| **lastModifiedBy** | The identity that last modified the task:**- email**: email address of identity**- name**: name of the identity**- objectId**: GUID of the identity**- userPrincipalName**: UPN of the identity |
+| **lastModifiedBy** | The identity that last modified the task: **- email**: email address of identity **- name**: name of the identity **- objectId**: GUID of the identity **- userPrincipalName**: UPN of the identity |
 | **lastModifiedTimeUtc** | Time the task was last modified, in UTC. |
 | **status** | Current status of the task: New, Completed, Deleted. |
 | **taskId** | Resource ID of the task. |

@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/entra/identity/hybrid/connect/tshoot-connect-sync-errors
-read_on: 2026-12-12
-checked_on: 2026-12-12
+read_on: 2026-12-14
+checked_on: 2026-12-14
 etag: "PozL08eCKk4Xj/AXi9JjFuU2mlQ="
 last_modified: Tue, 08 Dec 2026 12:08:20 GMT
 learn_updated_at: 2026-12-08T08:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/hybrid/connect/tshoot-connect-sync-errors
-sha256: 4e7f10e817ce9b23c62b6ad9a3b527dba00d1b8b41e18b3cab3d0f134729ff0d
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: 1d5223d81823c8b10e860e92a0beba5e854dfe32103df3c3f984390c8584b902
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Microsoft Entra Connect: Troubleshoot errors during synchronization - Microsoft Entra ID
 
@@ -154,14 +154,14 @@ If Microsoft Entra attribute duplicate attribute resiliency is enabled for your 
 1. Bob Smith is a synced user in Microsoft Entra ID from the on-premises Active Directory of *contoso.com*.
 2. Bob Smith's user principal name is set as bobs@contoso.com.
 3. The **sourceAnchor** attribute of **"abcdefghijklmnopqrstuv=="** is calculated by Microsoft Entra Connect by using Bob Smith's **objectGUID** attribute from on-premises Active Directory. This attribute is the **immutableId** attribute for Bob Smith in Microsoft Entra ID.
-4. Bob also has the following values for the **proxyAddresses**attribute:
+4. Bob also has the following values for the **proxyAddresses** attribute:
     - smtp: bobs@contoso.com
     - smtp: bob.smith@contoso.com
     - smtp: bob@contoso.com
 5. A new user, Bob Taylor, is added to the on-premises Active Directory.
 6. Bob Taylor's user principal name is set as bobt@contoso.com.
 7. The **sourceAnchor** attribute of **"abcdefghijkl0123456789=="** is calculated by Microsoft Entra Connect by using Bob Taylor's **objectGUID** attribute from on-premises Active Directory.
-8. Bob Taylor has the following values for the **proxyAddresses**attribute:
+8. Bob Taylor has the following values for the **proxyAddresses** attribute:
     - smtp: bobt@contoso.com
     - smtp: bob.taylor@contoso.com
     - smtp: bob@contoso.com
@@ -239,17 +239,17 @@ A duplicate value is assigned to an already synced object, which conflicts with 
 
 1. Bob Smith is a synced user in Microsoft Entra ID from the on-premises Active Directory of contoso.com.
 2. Bob Smith's user principal name on-premises is set as bobs@contoso.com.
-3. Bob also has the following values for the **proxyAddresses**attribute:
+3. Bob also has the following values for the **proxyAddresses** attribute:
     - smtp: bobs@contoso.com
     - smtp: bob.smith@contoso.com
     - smtp: bob@contoso.com
 4. A new user, Bob Taylor, is added to on-premises Active Directory.
 5. Bob Taylor's user principal name is set as bobt@contoso.com.
-6. Bob Taylor has the following values for the **proxyAddresses**attribute:
+6. Bob Taylor has the following values for the **proxyAddresses** attribute:
     - smtp: bobt@contoso.com
     - smtp: bob.taylor@contoso.com
 7. Bob Taylor's object is synced with Microsoft Entra ID successfully.
-8. The admin decided to update Bob Taylor's **proxyAddresses**attribute with the following value:
+8. The admin decided to update Bob Taylor's **proxyAddresses** attribute with the following value:
     - smtp: bob@contoso.com
 9. Microsoft Entra ID attempts to update Bob Taylor's object in Microsoft Entra ID with the preceding value, but that operation fails because that **proxyAddresses** value is already assigned to Bob Smith. The result is an AttributeValueMustBeUnique error.
 

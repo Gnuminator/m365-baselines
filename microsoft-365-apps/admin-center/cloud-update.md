@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/microsoft-365-apps/admin-center/cloud-update
-read_on: 2026-12-12
-checked_on: 2026-12-12
+read_on: 2026-12-14
+checked_on: 2026-12-14
 etag: "RolGEc38YxSGZ3D8daporfbn8Lg="
 last_modified: Fri, 04 Dec 2026 03:21:59 GMT
 learn_updated_at: 2026-06-15T07:15:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/microsoft-365-apps/admin-center/cloud-update
-sha256: 5bf7e651f263b114bc6341a6a197d7ca6df6073e981570bb44073ddac4d5984b
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: 0b12e63d030b152f8812c524ffdd41b62702095c86dac108031df2acaca810f8
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Overview of cloud update in the Microsoft 365 Apps admin center - Microsoft 365 Apps
 
@@ -37,15 +37,15 @@ The [new profile assignment and channel experience](/en-us/microsoft-365-apps/ad
 
 | Feature | Profile availability | Description |
 | --- | --- | --- |
-| Profiles | CurrentMonthly Enterprise | Profiles define the update settings and rollout plan for Microsoft 365 Apps updates. |
-| Channel management | CurrentMonthly Enterprise | Update channels for Microsoft 365 Apps are assigned by the cloud update profile, simplifying channel management. |
+| Profiles | Current Monthly Enterprise | Profiles define the update settings and rollout plan for Microsoft 365 Apps updates. |
+| Channel management | Current Monthly Enterprise | Update channels for Microsoft 365 Apps are assigned by the cloud update profile, simplifying channel management. |
 | Rollout waves | Monthly Enterprise | Rollout waves let you control the order in which devices receive updates. |
-| Update progress | CurrentMonthly Enterprise | Track update rollout progress across devices, including devices that haven't started, are in progress, completed successfully, or failed. |
-| Update health | CurrentMonthly Enterprise | Identify update issues and review aggregated reporting for update failures. |
+| Update progress | Current Monthly Enterprise | Track update rollout progress across devices, including devices that haven't started, are in progress, completed successfully, or failed. |
+| Update health | Current Monthly Enterprise | Identify update issues and review aggregated reporting for update failures. |
 | Exclusion windows | Monthly Enterprise | Exclusion windows stop update activity during defined time periods. |
 | Pause | Monthly Enterprise | Pause stops update actions for a profile until an admin resumes. |
 | Rollback | Monthly Enterprise | Rollback enables you to quickly return a device to a previous version. |
-| Exclusions | CurrentMonthly Enterprise | Exclusions enable you to block cloud update management for select devices. |
+| Exclusions | Current Monthly Enterprise | Exclusions enable you to block cloud update management for select devices. |
 
 ## Stay informed
 

@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/defender-endpoint/controlled-folder-access-configure
-read_on: 2026-12-12
-checked_on: 2026-12-12
-etag: "cUV1ORWK4RLm4s/oAPMT52CBGQw="
-last_modified: Sat, 05 Dec 2026 09:21:47 GMT
-learn_updated_at: 2026-12-05T08:32:00.0000000Z
+read_on: 2026-12-14
+checked_on: 2026-12-14
+etag: "9us3dNrP8kuFn+CIgtXcb1e7eM0="
+last_modified: Mon, 14 Dec 2026 09:45:51 GMT
+learn_updated_at: 2026-12-14T08:35:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/defender-endpoint/controlled-folder-access-configure
-sha256: ec31b796d6280864465634a44377ae8f19334648ceb86adb8e42b1d640b37d81
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: a751ec712395cacbcf084485270be2fcb7a1fa44a47a1b3ae4475834182e463f
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Configure controlled folder access - Microsoft Defender for Endpoint
 
@@ -97,7 +97,7 @@ Use the following CSPs from the [Policy CSP - Defender](/en-us/windows/client-ma
 
 Use the [EnableControlledFolderAccess](/en-us/windows/client-management/mdm/policy-csp-defender#enablecontrolledfolderaccess) CSP to configure CFA and select the protection mode.
 
-**OMA-URI path**: `./Device/Vendor/MSFT/Policy/Config/Defender/EnableControlledFolderAccess`**Value**: Enter one of the following [mode values](controlled-folder-access-overview#modes-for-cfa):
+**OMA-URI path**: `./Device/Vendor/MSFT/Policy/Config/Defender/EnableControlledFolderAccess` **Value**: Enter one of the following [mode values](controlled-folder-access-overview#modes-for-cfa):
 
 - `0`: Disabled (default).
 - `1`: Enabled (block).
@@ -109,7 +109,7 @@ Use the [EnableControlledFolderAccess](/en-us/windows/client-management/mdm/poli
 
 CFA protects [an unmodifiable list of common folders](controlled-folder-access-overview#default-folders-protected-by-cfa). To add more folders that get CFA protection, use the [ControlledFolderAccessProtectedFolders](/en-us/windows/client-management/mdm/policy-csp-defender#controlledfolderaccessprotectedfolders) CSP:
 
-**OMA-URI path**: `./Device/Vendor/MSFT/Policy/Config/Defender/ControlledFolderAccessProtectedFolders`**Value**: Enter one or more folder paths separated by the pipe (`|`) character.
+**OMA-URI path**: `./Device/Vendor/MSFT/Policy/Config/Defender/ControlledFolderAccessProtectedFolders` **Value**: Enter one or more folder paths separated by the pipe (`|`) character.
 
 For example, `C:\Data\Reports|C:\Data\Finance`.
 
@@ -117,7 +117,7 @@ For example, `C:\Data\Reports|C:\Data\Finance`.
 
 Use the [ControlledFolderAccessAllowedApplications](/en-us/windows/client-management/mdm/policy-csp-defender#controlledfolderaccessallowedapplications) CSP to allow more apps to make changes to files in protected folders.
 
-**OMA-URI path**: `./Device/Vendor/MSFT/Policy/Config/Defender/ControlledFolderAccessAllowedApplications`**Value**: Enter one or more app paths separated by the pipe (`|`) character. The path of each app can include environment variables and wildcards, as described in [Allow apps to modify files in protected folders](controlled-folder-access-overview#allow-apps-to-modify-files-in-protected-folders).
+**OMA-URI path**: `./Device/Vendor/MSFT/Policy/Config/Defender/ControlledFolderAccessAllowedApplications` **Value**: Enter one or more app paths separated by the pipe (`|`) character. The path of each app can include environment variables and wildcards, as described in [Allow apps to modify files in protected folders](controlled-folder-access-overview#allow-apps-to-modify-files-in-protected-folders).
 
 For example, `C:\Apps\app1.exe|%ProgramFiles%\Fabrikam\DriveManager\*\DriveService.exe`
 
@@ -230,7 +230,7 @@ Get-MpPreference | Format-Table EnableControlledFolderAccess
 
 Note
 
-- In the following subsections, **Set-MpPreference***overwrites* any existing protected folders or allowed apps with the values you specify. To see the list of existing values, run the following commands in an elevated PowerShell session:
+- In the following subsections, **Set-MpPreference** *overwrites* any existing protected folders or allowed apps with the values you specify. To see the list of existing values, run the following commands in an elevated PowerShell session:
 
     ```powershell
     $cfa = Get-MpPreference; "ProtectedFolders:"; "-"*25; $cfa.ControlledFolderAccessProtectedFolders | Sort-Object; "`n`n"; "AllowedApplications:"; "-"*25; $cfa.ControlledFolderAccessAllowedApplications | Sort-Object
@@ -273,7 +273,7 @@ You can use the [Windows Security app](https://support.microsoft.com/Windows/Sec
 
 Note
 
-The Windows Security app supports only **On** (equivalent to the **Enabled**[mode](controlled-folder-access-overview#modes-for-cfa)) and **Off** (the **Disabled** mode). To use **Audit Mode** or the disk modification modes, use one of the other methods described in this article.
+The Windows Security app supports only **On** (equivalent to the **Enabled** [mode](controlled-folder-access-overview#modes-for-cfa)) and **Off** (the **Disabled** mode). To use **Audit Mode** or the disk modification modes, use one of the other methods described in this article.
 
 1. In the **Windows security** app on the device, go to **Virus & threat protection**.
 2. In the **Virus & threat protection** pane, in the **Virus & threat protection settings** section, select **Manage settings**.

@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/entra/identity/hybrid/how-to-source-of-authority-self-service-group-management
-read_on: 2026-12-12
-checked_on: 2026-12-12
+read_on: 2026-12-14
+checked_on: 2026-12-14
 etag: "nNBQUY3jaHlhatSRI1IHmJbfYcE="
 last_modified: Sat, 05 Dec 2026 09:54:23 GMT
 learn_updated_at: 2026-06-15T17:40:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/hybrid/how-to-source-of-authority-self-service-group-management
-sha256: e6f976d3fef76a6ce044b2ff590e1823a95f54f219d65b761e7a44a0fe49eec2
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: 5c953facccdf362704765066559ad9b581a02de63365f4840210a45a76256844
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Set up self-service group management after Group SOA conversion - Microsoft Entra ID
 
@@ -89,7 +89,7 @@ Distribution groups can't be used with Microsoft Entra Governance features, such
 | Group type | Self-service in My Groups | Management experience | Governance support | Recommended action |
 | --- | --- | --- | --- | --- |
 | Security group | Yes | Microsoft Entra admin center, Graph, My Groups | Yes | Populate owners, convert SOA, use self-service group management |
-| Mail-enabled security group | No (read-only) | Exchange Online, PowerShellNo self-service experience for end users | No | Convert to security group if needed |
+| Mail-enabled security group | No (read-only) | Exchange Online, PowerShell No self-service experience for end users | No | Convert to security group if needed |
 | Distribution group | No | Exchange Admin Center, Exchange Self-Service Portal | No | Convert to Microsoft 365 group if possible |
 
 ## Key takeaways for admins

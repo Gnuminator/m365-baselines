@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/entra/identity/authentication/concept-fido2-hardware-vendor
-read_on: 2026-12-12
-checked_on: 2026-12-12
+read_on: 2026-12-14
+checked_on: 2026-12-14
 etag: "vi75cWBGUjyaN+JLDsEwojtMhhc="
 last_modified: Sat, 05 Dec 2026 08:49:16 GMT
 learn_updated_at: 2026-11-18T23:37:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/authentication/concept-fido2-hardware-vendor
-sha256: 46ebaef0da3424aa97c7e1083a1e8230a2be35c246a88f6d6a40f51e72134dad
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: f3ad62c4a30374835c565729b0aa83dbb36d9cd16fd3bd8b55d8e26493e2b061
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Microsoft Entra ID attestation for FIDO2 security key vendors - Microsoft Entra ID
 
@@ -31,7 +31,7 @@ The specific requirements vary based on how an administrator configures attestat
 | Attestation | Description |
 | --- | --- |
 | Enforced | The vendor must provide a valid *packed* attestation statement and a complete certificate that chains back to the attestation roots extracted from the FIDO Alliance MDS, so that Microsoft can validate the key's metadata. |
-| Not enforced | The vendor must provide one of the following valid attestation statements:- "none"- "tpm"- "packed" (AttCA)- Custom attestation formats &lt;= 32 characters |
+| Not enforced | The vendor must provide one of the following valid attestation statements: - "none" - "tpm" - "packed" (AttCA) - Custom attestation formats &lt;= 32 characters |
 
 Note
 

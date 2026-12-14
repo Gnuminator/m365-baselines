@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/entra/global-secure-access/how-to-configure-quick-access
-read_on: 2026-12-12
-checked_on: 2026-12-12
+read_on: 2026-12-14
+checked_on: 2026-12-14
 etag: "98eIXXItu3RomQ4cNDEfNHCTtJA="
 last_modified: Sat, 05 Dec 2026 09:50:41 GMT
 learn_updated_at: 2026-03-25T22:09:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/global-secure-access/how-to-configure-quick-access
-sha256: 5c0560d6a11a267747d5564181b7b91f736dae38960d107ac27de71308bee0d2
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: cfb4dce78cbf1e74fd4c7e34558bb1840dd4cccd0fc9ddb34c113ef6777f204c
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # How to configure Quick Access for Global Secure Access - Global Secure Access
 
@@ -89,7 +89,7 @@ You can add fully qualified domain names (FQDN), IP addresses, and IP address ra
     - **IP address**:
         - Internet Protocol version 4 (IPv4) address, such as 192.168.2.1, that identifies a device on the network.
         - Provide the ports that you want to include.
-    - **Fully qualified domain name**(including wildcard FQDNs):
+    - **Fully qualified domain name** (including wildcard FQDNs):
         - Domain name that specifies the exact location of a computer or a host in the Domain Name System (DNS).
         - Provide the ports to include.
         - Wildcard FQDNs must be specified in the format `*.contoso.com`.

@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/defender-endpoint/defender-endpoint-exclusions-overview
-read_on: 2026-12-12
-checked_on: 2026-12-12
+read_on: 2026-12-14
+checked_on: 2026-12-14
 etag: "JLNyMMJAIhAM3CKINq4WCbwgOp0="
 last_modified: Sat, 05 Dec 2026 09:21:51 GMT
 learn_updated_at: 2026-12-05T08:32:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/defender-endpoint/defender-endpoint-exclusions-overview
-sha256: 571fea2a4df21c9de26365c2e9ea2ba3ce2ef8b46f86eccbd564841a853959f4
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: 456fa72c9b169bbd71568a988c596b2763daa28e7cf3489fd98308f323fea59f
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Overview of exclusions and indicators in Microsoft Defender for Endpoint - Microsoft Defender for Endpoint
 
@@ -38,9 +38,9 @@ The following tables summarize the types of exclusions you can define, grouped b
 
     | Exclusion type | Scope | Use cases |
     | --- | --- | --- |
-    | Custom exclusions | AntivirusAttack surface reduction (ASR) rulesNetwork Protection | A file, folder, or process is identified as malicious, even though it's not a threat.An application encounters unexpected performance or application compatibility issues when running with Defender for Endpoint.In Windows, [some ASR rules](attack-surface-reduction-rules-overview#file-and-folder-exclusions-for-asr-rules) honor Microsoft Defender Antivirus file and folder (path) exclusions. |
-    | [File and certificate allow indicators](indicator-certificates) | AntivirusASR rulesControlled folder access (CFA) | A file or process signed by a certificate is identified as malicious even though it's not. |
-    | [Domain/URL and IP address indicators](indicator-ip-domain) | Network ProtectionSmartScreenWeb Content Filtering | SmartScreen reports a false positive.You want to override a Web Content Filtering block on a specific site. |
+    | Custom exclusions | Antivirus Attack surface reduction (ASR) rules Network Protection | A file, folder, or process is identified as malicious, even though it's not a threat. An application encounters unexpected performance or application compatibility issues when running with Defender for Endpoint. In Windows, [some ASR rules](attack-surface-reduction-rules-overview#file-and-folder-exclusions-for-asr-rules) honor Microsoft Defender Antivirus file and folder (path) exclusions. |
+    | [File and certificate allow indicators](indicator-certificates) | Antivirus ASR rules Controlled folder access (CFA) | A file or process signed by a certificate is identified as malicious even though it's not. |
+    | [Domain/URL and IP address indicators](indicator-ip-domain) | Network Protection SmartScreen Web Content Filtering | SmartScreen reports a false positive. You want to override a Web Content Filtering block on a specific site. |
 - **Windows-only exclusions**: These exclusions are available on Windows devices only.
 
     | Exclusion type | Scope | Use cases |

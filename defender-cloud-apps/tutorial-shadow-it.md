@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/defender-cloud-apps/tutorial-shadow-it
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "eol+dAPziSgQSH2yG/+ZGXVsmUo="
-last_modified: Fri, 04 Dec 2026 08:22:44 GMT
-learn_updated_at: 2025-09-17T04:15:00.0000000Z
+etag: "rITTcHM6GstzObtylUMn7Rp6X6w="
+last_modified: Mon, 14 Dec 2026 11:07:35 GMT
+learn_updated_at: 2026-12-14T08:35:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/defender-cloud-apps/tutorial-shadow-it
 sha256: 7a0cf8e3d451643c9feaaf3a4b9a2468ece456ca4fd5d1607abf2549d5168fff
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Discover and manage Shadow IT - Microsoft Defender for Cloud Apps
 

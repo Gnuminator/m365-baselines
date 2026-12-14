@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/azure/sentinel/connect-services-api-based
-read_on: 2026-12-12
-checked_on: 2026-12-12
+read_on: 2026-12-14
+checked_on: 2026-12-14
 etag: "/h7Gk4SK++Nrh/9fkIZLsYoonWY="
 last_modified: Sat, 05 Dec 2026 08:58:27 GMT
 learn_updated_at: 2026-12-05T08:32:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/azure/sentinel/connect-services-api-based
-sha256: 777cf354e65f20fa16cfec1d939df74afb592677ac1292b354ae9c9cb52a9400
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: 0ae9a3ca8dce61cf4706e63c3b273b9c975207a765303d8899d03cdf125326e1
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Connect Microsoft Sentinel to other Microsoft services with an API-based data connector
 
@@ -31,14 +31,14 @@ Before you connect a service, make sure you meet the following prerequisites:
     | Data connector | Licensing, costs, and other prerequisites |
     | --- | --- |
     | Microsoft Entra ID Protection | - [Microsoft Entra ID P2 subscription](https://azure.microsoft.com/pricing/details/active-directory/) - Other charges may apply |
-    | Dynamics 365 | - [Microsoft Dynamics 365 production license](/en-us/office365/servicedescriptions/microsoft-dynamics-365-online-service-description). Not available for sandbox environments.- At least one user assigned a Microsoft/Office 365 [E1 or greater](/en-us/power-platform/admin/enable-use-comprehensive-auditing#requirements) license. - Audit logging enabled in [Microsoft Purview](/en-us/purview/purview). See [Turn auditing on or off](/en-us/purview/audit-log-enable-disable). - Audit logging enabled in your Microsoft Dataverse environment. See [Microsoft Dataverse and model-driven apps activity logging](/en-us/power-platform/admin/enable-use-comprehensive-auditing). - Other charges may apply. |
+    | Dynamics 365 | - [Microsoft Dynamics 365 production license](/en-us/office365/servicedescriptions/microsoft-dynamics-365-online-service-description). Not available for sandbox environments. - At least one user assigned a Microsoft/Office 365 [E1 or greater](/en-us/power-platform/admin/enable-use-comprehensive-auditing#requirements) license. - Audit logging enabled in [Microsoft Purview](/en-us/purview/purview). See [Turn auditing on or off](/en-us/purview/audit-log-enable-disable). - Audit logging enabled in your Microsoft Dataverse environment. See [Microsoft Dataverse and model-driven apps activity logging](/en-us/power-platform/admin/enable-use-comprehensive-auditing). - Other charges may apply. |
     | Microsoft Defender for Cloud Apps | For Cloud Discovery logs, [enable Microsoft Sentinel as your SIEM in Microsoft Defender for Cloud Apps](/en-us/cloud-app-security/siem-sentinel) |
     | Microsoft Defender for Endpoint | Valid license for [Microsoft Defender for Endpoint deployment](/en-us/microsoft-365/security/defender-endpoint/production-deployment) |
     | Microsoft Defender for Office 365 | Valid license for [Office 365 ATP Plan 2](/en-us/microsoft-365/security/office-365-security/office-365-atp#office-365-atp-plan-1-and-plan-2) |
-    | Microsoft 365 | - Your Microsoft 365 deployment must be on the same tenant as your Microsoft Sentinel workspace.- Other charges may apply. |
-    | Microsoft Power BI | - Your Office 365 deployment must be on the same tenant as your Microsoft Sentinel workspace.- Other charges may apply. |
-    | Microsoft Purview Information Protection | - Your Office 365 deployment must be on the same tenant as your Microsoft Sentinel workspace.- Other charges may apply. |
-    | Microsoft Purview Insider Risk Management (IRM) | - Valid subscription for Microsoft 365 E5/A5/G5, or their accompanying Compliance or IRM add-ons.- [Microsoft Purview Insider Risk Management](/en-us/microsoft-365/compliance/insider-risk-management) fully onboarded, and [IRM policies](/en-us/microsoft-365/compliance/insider-risk-management-policies) defined and producing alerts.- [Insider Risk Management settings for exporting alerts](/en-us/microsoft-365/compliance/insider-risk-management-settings#export-alerts-preview) configured to enable the export of IRM alerts to the Office 365 Management Activity API in order to receive the alerts through the Microsoft Sentinel connector. |
+    | Microsoft 365 | - Your Microsoft 365 deployment must be on the same tenant as your Microsoft Sentinel workspace. - Other charges may apply. |
+    | Microsoft Power BI | - Your Office 365 deployment must be on the same tenant as your Microsoft Sentinel workspace. - Other charges may apply. |
+    | Microsoft Purview Information Protection | - Your Office 365 deployment must be on the same tenant as your Microsoft Sentinel workspace. - Other charges may apply. |
+    | Microsoft Purview Insider Risk Management (IRM) | - Valid subscription for Microsoft 365 E5/A5/G5, or their accompanying Compliance or IRM add-ons. - [Microsoft Purview Insider Risk Management](/en-us/microsoft-365/compliance/insider-risk-management) fully onboarded, and [IRM policies](/en-us/microsoft-365/compliance/insider-risk-management-policies) defined and producing alerts. - [Insider Risk Management settings for exporting alerts](/en-us/microsoft-365/compliance/insider-risk-management-settings#export-alerts-preview) configured to enable the export of IRM alerts to the Office 365 Management Activity API in order to receive the alerts through the Microsoft Sentinel connector. |
 
 ## Connect to Microsoft services via API-based connectors
 

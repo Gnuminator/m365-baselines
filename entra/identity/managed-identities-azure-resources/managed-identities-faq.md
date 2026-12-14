@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/entra/identity/managed-identities-azure-resources/managed-identities-faq
-read_on: 2026-12-12
-checked_on: 2026-12-12
+read_on: 2026-12-14
+checked_on: 2026-12-14
 etag: "OyAV5qXuNIi9qag52qEzhC7bi28="
 last_modified: Sat, 05 Dec 2026 08:46:19 GMT
 learn_updated_at: 2026-10-06T17:42:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/managed-identities-azure-resources/managed-identities-faq
-sha256: 3f4827f9f98fb7b5c76dd83cfc5ff0fe94c0e6b5ea5865614e1066541de26c68
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: a9ece0f3344597070b8c8b26bd3faa76ded280ba3e3ed1596e2816011e0f187f
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Managed identities for Azure resources frequently asked questions - Managed identities for Azure resources
 
@@ -61,7 +61,7 @@ After creating the policy, assign it to the resource group that you would like t
 2. Find the resource group that you're using for testing.
 3. Choose **Policies** from the left menu.
 4. Select **Assign policy**
-5. In the **Basics**section, provide:
+5. In the **Basics** section, provide:
     1. **Scope** The resource group that we're using for testing
     2. **Policy definition**: The policy that we created earlier.
 6. Leave all other settings at their defaults and choose **Review + Create**

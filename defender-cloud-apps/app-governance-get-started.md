@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/defender-cloud-apps/app-governance-get-started
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "ydm0ute100jrgiez2XbILXvDNRA="
-last_modified: Fri, 04 Dec 2026 21:34:38 GMT
-learn_updated_at: 2026-12-04T08:40:00.0000000Z
+etag: "oNhccOb3s4CCk8pNy8v0ru9Xg1Y="
+last_modified: Mon, 14 Dec 2026 13:37:51 GMT
+learn_updated_at: 2026-12-14T08:35:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/defender-cloud-apps/app-governance-get-started
 sha256: d67025fb7a3e654c59183be9a6dfef4b284e7ef171a12f014e1883aeb569cba6
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Turn on app governance in Microsoft Defender for Cloud Apps - Microsoft Defender for Cloud Apps
 

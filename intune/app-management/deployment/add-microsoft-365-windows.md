@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/intune/app-management/deployment/add-microsoft-365-windows
-read_on: 2026-12-12
-checked_on: 2026-12-12
+read_on: 2026-12-14
+checked_on: 2026-12-14
 etag: "oXbHATui/z/J8DR2O7wCJ1i0s4k="
 last_modified: Fri, 04 Dec 2026 04:50:33 GMT
 learn_updated_at: 2026-11-11T08:32:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/app-management/deployment/add-microsoft-365-windows
-sha256: 00f46f97ccced5f338df3b667c04f08d12982fa346e20ca7fbe6f775489458bb
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: 870ddaa6b89fa49f048c86287936038d0fb2fd59144ee739333ae689e0980f62
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Add Microsoft 365 Apps to Windows Devices Using Microsoft Intune - Microsoft Intune
 
@@ -50,7 +50,7 @@ If there are .msi Microsoft 365 apps on the end-user device, you must use the **
 
 In this step, you provide information about the app suite. This information helps you identify the app suite in Intune, and it helps users find the app suite in the company portal.
 
-1. In the **App suite information**page, you can confirm or modify the default values:
+1. In the **App suite information** page, you can confirm or modify the default values:
     - **Suite Name**: Enter the name of the app suite as it appears in the company portal. Make sure that all suite names that you use are unique. If the same app suite name exists twice, only one of the apps is displayed to users in the company portal.
     - **Suite Description**: Enter a description for the app suite. For example, you can list the apps you selected to include.
     - **Publisher**: Microsoft appears as the publisher.
@@ -177,14 +177,14 @@ Once you confirm that both Intune and the network infrastructure work as expecte
 
 - The target device must run on Windows Creators Update or later.
 - No existing Microsoft 365 apps are opened while Intune deploys the applications.
-- Existing MSI versions of Office are properly removed from the device. Intune uses Office Click-to-Run, which isn't compatible with Office MSI. This behavior is further mentioned in this document:[Office installed with Click-to-Run and Windows Installer on same computer isn't supported](https://support.office.com/article/office-installed-with-click-to-run-and-windows-installer-on-same-computer-isn-t-supported-30775ef4-fa77-4f47-98fb-c5826a6926cd)
+- Existing MSI versions of Office are properly removed from the device. Intune uses Office Click-to-Run, which isn't compatible with Office MSI. This behavior is further mentioned in this document: [Office installed with Click-to-Run and Windows Installer on same computer isn't supported](https://support.office.com/article/office-installed-with-click-to-run-and-windows-installer-on-same-computer-isn-t-supported-30775ef4-fa77-4f47-98fb-c5826a6926cd)
 - The signed-in user has permission to install applications on the device.
 - Confirm there are no issues in the Windows Event Viewer log **Windows Logs** &gt; **Applications**.
 - Capture Office installation verbose logs during the installation. To do this, follow these steps:
-    1. Activate verbose logging for Office installation on the target machines. To do this, run the following command to modify the registry:`reg add HKLM\SOFTWARE\Microsoft\ClickToRun\OverRide /v LogLevel /t REG_DWORD /d 3`
+    1. Activate verbose logging for Office installation on the target machines. To do this, run the following command to modify the registry: `reg add HKLM\SOFTWARE\Microsoft\ClickToRun\OverRide /v LogLevel /t REG_DWORD /d 3`
     2. Deploy the Microsoft 365 Apps to the target devices again.
     3. Wait approximately 15 to 20 minutes and go to the **%temp%** folder and the **%windir%\temp** folder, sort by **Date Modified**, pick the *{Machine Name}-{TimeStamp}.log* files that are modified according to your repro time.
-    4. Run the following command to disable verbose log:`reg delete HKLM\SOFTWARE\Microsoft\ClickToRun\OverRide /v LogLevel /f` The verbose logs can provide further detailed information on the installation process.
+    4. Run the following command to disable verbose log: `reg delete HKLM\SOFTWARE\Microsoft\ClickToRun\OverRide /v LogLevel /f` The verbose logs can provide further detailed information on the installation process.
 
 ## Errors during installation of the app suite
 

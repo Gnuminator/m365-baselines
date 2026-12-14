@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/intune/device-security/compliance/ref-android-enterprise-settings
-read_on: 2026-12-12
-checked_on: 2026-12-12
+read_on: 2026-12-14
+checked_on: 2026-12-14
 etag: "aPXBGaOK/KVaV/Vl9gl+dVLpqs4="
 last_modified: Fri, 04 Dec 2026 11:52:17 GMT
 learn_updated_at: 2026-07-01T22:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/device-security/compliance/ref-android-enterprise-settings
-sha256: 0a6838e656e06a53d1bdd5d7a22db3638478618740145edd55ed79386289f93c
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: 9c3b9bf008e916ca9c71e180b8dc40f223dda98bb91f1bf0f51fdda694538e00
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Android Enterprise compliance settings in Microsoft Intune - Microsoft Intune
 
@@ -170,7 +170,7 @@ This section describes the compliance profile settings available for personal de
 
 ### Microsoft Defender for Endpoint - *for personally owned work profile*
 
-- **Require the device to be at or under the machine risk score**Select the maximum allowed machine risk score for devices evaluated by Microsoft Defender for Endpoint. Devices that exceed this score get marked as noncompliant.
+- **Require the device to be at or under the machine risk score** Select the maximum allowed machine risk score for devices evaluated by Microsoft Defender for Endpoint. Devices that exceed this score get marked as noncompliant.
     - **Not configured** (*default*)
     - **Clear**
     - **Low**
@@ -274,7 +274,7 @@ Configure device security requirements for the personally owned work profile.
 - **Company Portal app runtime integrity**
 
     - **Not configured** (*default*) - This setting isn't evaluated for compliance or noncompliance.
-    - **Require** - Choose *Require*to confirm the Company Portal app meets all the following requirements:
+    - **Require** - Choose *Require* to confirm the Company Portal app meets all the following requirements:
         - Has the default runtime environment installed
         - Is properly signed
         - Isn't in debug-mode
@@ -363,7 +363,7 @@ Google has deprecated the **Required password type** and **Minimum password leng
 
 Configure password requirements for work profile security. If you don't, the use of a work profile password is optional and left up to users to configure.
 
-- **Require a password to unlock work profile**Require device users to have a password-protected work profile. Your options:
+- **Require a password to unlock work profile** Require device users to have a password-protected work profile. Your options:
     - **Not configured** (*default*) - This setting isn't evaluated for compliance or noncompliance.
     - **Require** - Users must enter a password to access their work profile.
 
@@ -411,7 +411,7 @@ Important
 
 Google has deprecated the **Required password type** and **Minimum password length** settings for Android 12 and later. In place of those settings, use the password complexity setting under **Android 12 and later**. If you continue to use the deprecated settings without configuring the password complexity setting, new devices running Android 12 or later will default to *high* password complexity. For more information about this change and how it affects work profile passwords on new and existing devices, see the work profile security settings for Android 12 and later in this article.
 
-- **Required password type**Require users to use a certain type of password. Your options:
+- **Required password type** Require users to use a certain type of password. Your options:
     - **Device default** - To evaluate password compliance, be sure to select a password strength other than *Device default*. The OS might not require a work profile password by default, so it's better to select a different password type for greater control and consistency across all devices.
     - **Low security biometric**: For more information about this password type, see [strong vs. weak biometrics](https://android-developers.googleblog.com/2018/06/better-biometrics-in-android-p.html) (opens Android Developers Blog).
     - **At least numeric** (*default*): Require numeric characters, such as `123456789`.

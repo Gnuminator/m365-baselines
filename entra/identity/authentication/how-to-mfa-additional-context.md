@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/entra/identity/authentication/how-to-mfa-additional-context
-read_on: 2026-12-12
-checked_on: 2026-12-12
+read_on: 2026-12-14
+checked_on: 2026-12-14
 etag: "7x0RvpxR+mmBpLCwDC7E4GrQRfI="
 last_modified: Sat, 05 Dec 2026 09:25:48 GMT
 learn_updated_at: 2026-06-15T17:40:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/authentication/how-to-mfa-additional-context
-sha256: ad6d2104b0dc4332cf598eba0fb14ab15a7ccfcd294408ab56a794281aeea6c9
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: 41e77f14405df12a3dfcb5951bf264d30947de0a304f10f7980cc4c97e0c0dd5
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Use additional context in Authenticator notifications - Microsoft Entra ID
 
@@ -301,7 +301,7 @@ Only users who are enabled for Authenticator under `includeTargets` see the appl
 
 ### Turn off additional context
 
-To turn off additional context, you need to `PATCH``displayAppInformationRequiredState` and `displayLocationInformationRequiredState` from `enabled` to `disabled`/`default`. You can also turn off only one of the features.
+To turn off additional context, you need to `PATCH` `displayAppInformationRequiredState` and `displayLocationInformationRequiredState` from `enabled` to `disabled`/`default`. You can also turn off only one of the features.
 
 ```json
 {

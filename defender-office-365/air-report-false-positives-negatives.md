@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/defender-office-365/air-report-false-positives-negatives
-read_on: 2026-12-12
-checked_on: 2026-12-12
+read_on: 2026-12-14
+checked_on: 2026-12-14
 etag: "LYytDEmBDO/YpTsQ6m4Ngo1GaFw="
 last_modified: Tue, 08 Dec 2026 18:53:16 GMT
 learn_updated_at: 2026-12-08T18:41:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/defender-office-365/air-report-false-positives-negatives
-sha256: 6706f3a399aa786af2dad9c7fcb8e67ea4ef6cf493c68b38481d4e7a474a5eaa
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: 2c2d63f2d1c18de82729fe529e41995274fc6f697444ffe8eefbe19e73ea80f6
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Report false positives or false negatives following automated investigation and response - Microsoft Defender for Office 365
 
@@ -45,7 +45,7 @@ SecOps personnel can often use ![](media/defender-portal-icon-take-actions.png)*
 
 For details about the available actions in ![](media/defender-portal-icon-take-actions.png)**Take action**, see the [Take action wizard](threat-explorer-threat-hunting#the-take-action-wizard).
 
-- To take action on messages that were moved to the Junk Email folder in the mailbox, use **Take action** &gt; **Move to mailbox folder**and then select one of the following destinations:
+- To take action on messages that were moved to the Junk Email folder in the mailbox, use **Take action** &gt; **Move to mailbox folder** and then select one of the following destinations:
     - **Inbox** for false positives.
     - **Deleted Items**, **Soft deleted items**, or **Hard deleted items** for false negatives.
 - To take action on messages that were quarantined, do one of the following steps:

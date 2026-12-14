@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/intune/governance/admin-tasks
-read_on: 2026-12-12
-checked_on: 2026-12-12
+read_on: 2026-12-14
+checked_on: 2026-12-14
 etag: "SCyKFgaJ4SsLKyXZrRfZaT5b12o="
 last_modified: Fri, 04 Dec 2026 21:45:23 GMT
 learn_updated_at: 2026-12-01T18:35:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/governance/admin-tasks
-sha256: 435a8d3fe130dae5a41abb95d070b1cdaaad43c8bcbd2d43644ab49c26ea41a2
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: f013f4aa2c59d6445763604a22c2c07f88bb3dac939adc0850150c686a00bfad
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Centrally manage Admin Tasks - Microsoft Intune
 
@@ -48,7 +48,7 @@ The list of available tasks includes the following columns of information:
 
 - **Task** – The name of the task. Select it to open a flyout pane with task details and management options.
 - **Source** – Identifies the task type, like a Defender security task, Endpoint Privilege Management elevation request, or Multi Admin Approval request.
-- **Status**– Indicates the current state of the task. Values include:
+- **Status** – Indicates the current state of the task. Values include:
     - **Active** – The task hasn't been managed yet.
     - **Pending** – The task has been accepted but not resolved. For example, a Defender task might require remediation before being marked as complete
     - **Completed** – The task is complete and no further action is needed.

@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/intune/remote-help/deploy
-read_on: 2026-12-12
-checked_on: 2026-12-12
-etag: "NQxs82TJ8vFnQGxEdMPDm2a29aY="
-last_modified: Fri, 04 Dec 2026 02:40:44 GMT
-learn_updated_at: 2026-08-25T22:33:00.0000000Z
+read_on: 2026-12-14
+checked_on: 2026-12-14
+etag: "O7IHddQMDjlR3fuEHW1XOd2V3zA="
+last_modified: Mon, 14 Dec 2026 19:51:46 GMT
+learn_updated_at: 2026-12-14T18:35:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/remote-help/deploy
-sha256: ba44a7c8e9a729c722799c741918676616cb38cc3d1a53e842448601ba8a6bb1
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: f094cbaea70dbf55b4d50e18bb509e38eedf431322003148bfd157614dd8900f
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Deploy Remote Help with Microsoft Intune - Microsoft Intune
 
@@ -64,7 +64,7 @@ Attended support refers to sessions in which an end user participates and grants
 
 Directly download the latest version of Remote Help from Microsoft at https://aka.ms/downloadremotehelp.
 
-The most recent version of Remote Help is **5.2.1037.0**.
+The most recent version of Remote Help for Windows attended support is **5.2.1284.0**.
 
 #### Unattended support
 
@@ -283,8 +283,8 @@ On macOS, apps that access and control the screen require permission. The defaul
 
 | Permission | MDM control capabilities |
 | --- | --- |
-| Accessibility | ✅ Allow✅ Allow Standard user To Set System ServicemacOS allows this property to be set on behalf of the user to **Allow**, reducing the number of steps required to use the Remote Help native client |
-| Screen sharing | ✅ Allow Standard User To Set System ServiceThis permission's default requires administrator privileges to allow it. macOS doesn't allow this property to be set to **Allow** by MDM but you can enable the ability for standard users to accept this permission. |
+| Accessibility | ✅ Allow ✅ Allow Standard user To Set System Service macOS allows this property to be set on behalf of the user to **Allow**, reducing the number of steps required to use the Remote Help native client |
+| Screen sharing | ✅ Allow Standard User To Set System Service This permission's default requires administrator privileges to allow it. macOS doesn't allow this property to be set to **Allow** by MDM but you can enable the ability for standard users to accept this permission. |
 
 With settings catalog, we can streamline the end users' experience for allowing these permissions.
 

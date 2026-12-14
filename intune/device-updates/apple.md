@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/intune/device-updates/apple
-read_on: 2026-12-12
-checked_on: 2026-12-12
+read_on: 2026-12-14
+checked_on: 2026-12-14
 etag: "YmgVhHp3aKKzVJ1SnLEfu1B/mRM="
 last_modified: Fri, 04 Dec 2026 04:39:15 GMT
 learn_updated_at: 2026-11-12T23:35:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/device-updates/apple/
-sha256: d1a5bf6ca4db59155c9655a1b7c0d3ab6f4e95f972224eb66c06a052f090176f
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: f58d54722f744de1adefa78ff5f52a5480d2c54376938b5d531eac2012a7a378
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Configure Update Policies for Apple Devices - Microsoft Intune
 
@@ -76,7 +76,7 @@ When designing your Apple device update strategy, align with your organization's
     | --- | --- |
     | **Declarative Device Management** &gt; **Software Update** | **Details URL** Enter a web page URL that has more information on the update. Typically, this URL is a web page hosted by your organization that users can select if they need organization-specific help with the update. |
     | **Declarative Device Management** &gt; **Software Update** | **Target Build Version** Enter the target build version to update the device to, like `25A354`. The build version can include a supplemental version identifier, like `25A354a`.If the build version you enter isn't consistent with the **Target OS Version** value you enter, then the **Target OS Version** value takes precedence. |
-    | **Declarative Device Management** &gt; **Software Update** | **Target Date Time** Select or manually enter the date and the time that specifies when to force the installation of the software update.The **Target Date Time** setting schedules the update using the local timezone of the device. For example, an admin configures an update to install at 2PM. The policy schedules the update to happen at 2PM in the local timezone of devices that receive the policy.If the user doesn't trigger the software update before this time, then a one-minute countdown prompt is shown to the user. When the countdown ends, the device force installs the update and forces a restart.If the device is powered off when the deadline is met, when the device powers back on, there's a one hour grace period. When the grace period ends, the device force installs the update and forces a restart. |
+    | **Declarative Device Management** &gt; **Software Update** | **Target Date Time** Select or manually enter the date and the time that specifies when to force the installation of the software update. The **Target Date Time** setting schedules the update using the local timezone of the device. For example, an admin configures an update to install at 2PM. The policy schedules the update to happen at 2PM in the local timezone of devices that receive the policy. If the user doesn't trigger the software update before this time, then a one-minute countdown prompt is shown to the user. When the countdown ends, the device force installs the update and forces a restart. If the device is powered off when the deadline is met, when the device powers back on, there's a one hour grace period. When the grace period ends, the device force installs the update and forces a restart. |
     | **Declarative Device Management** &gt; **Software Update** | **Target OS Version** Select or manually enter the target OS version to update the device to. This value is the OS version number, like `26.0`. You can also include a supplemental version identifier, like `26.0.1`. |
 2. [Assign the policy](../../device-configuration/assign-device-profile) to a group to target users or devices.
 

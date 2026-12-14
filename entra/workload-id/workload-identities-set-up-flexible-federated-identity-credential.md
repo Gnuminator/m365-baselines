@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/entra/workload-id/workload-identities-set-up-flexible-federated-identity-credential
-read_on: 2026-12-12
-checked_on: 2026-12-12
+read_on: 2026-12-14
+checked_on: 2026-12-14
 etag: "Fcu9EVTuY/Iq2zRCFqGEN+/XISc="
 last_modified: Sat, 05 Dec 2026 10:05:10 GMT
 learn_updated_at: 2026-09-23T07:33:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/workload-id/workload-identities-set-up-flexible-federated-identity-credential
-sha256: a994f0990cac4de2db022997c97545d3f99f51e992cdbca283783601e44d271f
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: 8f5d3fa7e8ba86d16d415bc7db18a0e06d593b7dd3968a11bdee1fced23ed368
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Set up a Flexible Federated identity credential (preview) - Microsoft Entra Workload ID
 
@@ -48,7 +48,7 @@ To create the credential in the Azure portal:
 - In the left-hand navigation pane, select **Certificates & secrets**.
 - Under the **Federated credentials** tab, select **+ Add credential**.
 - In the **Add a credential** window that appears, from the dropdown menu next to **Federated credential scenario**, select **Other issuer**.
-- Under **Connect your account**, enter the **Issuer**URL of the external identity provider. For example:
+- Under **Connect your account**, enter the **Issuer** URL of the external identity provider. For example:
     - GitHub: `https://token.actions.githubusercontent.com`
     - GitLab: `https://gitlab.example.com`
     - Terraform Cloud: `https://app.terraform.io`
@@ -84,7 +84,7 @@ To create the credential for a user-assigned managed identity in the Azure porta
 - Under **Settings**, select **Federated credentials**.
 - Select **Add credential**.
 - For **Federated credential scenario**, select **Other issuer**.
-- Enter the **Issuer**URL of the external identity provider. For example:
+- Enter the **Issuer** URL of the external identity provider. For example:
     - GitHub: `https://token.actions.githubusercontent.com`
     - GitLab: `https://gitlab.example.com`
     - Terraform Cloud: `https://app.terraform.io`

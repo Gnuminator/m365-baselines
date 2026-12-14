@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/windows/deployment/usmt/usmt-requirements
-read_on: 2026-12-12
-checked_on: 2026-12-12
+read_on: 2026-12-14
+checked_on: 2026-12-14
 etag: "FLYmRwlmi2roI8WBoQdSqebCAws="
 last_modified: Fri, 04 Dec 2026 02:33:40 GMT
 learn_updated_at: 2025-06-04T22:40:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/windows/deployment/usmt/usmt-requirements
-sha256: 50040cda4030c5e165580ffdd5a44ad79651087df2b8434805f0d76a3a4c9eba
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: d7b90432125d8240188e5deafba5e2eeec8e490972092de383f89cd011d36ed2
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # USMT Requirements
 
@@ -18,7 +18,7 @@ The User State Migration Tool (USMT) doesn't have any explicit RAM or CPU speed 
 
 The following table lists the operating systems supported in USMT.
 
-| OperatingSystems | ScanState(SourceDevice) | LoadState(DestinationDevice) |
+| Operating Systems | ScanState (Source Device) | LoadState (Destination Device) |
 | --- | --- | --- |
 | Windows 7 | ✅ | ❌ |
 | Windows 8 | ✅ | ❌ |

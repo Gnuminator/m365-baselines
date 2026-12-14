@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/azure/sentinel/automation/automate-responses-with-playbooks
-read_on: 2026-12-12
-checked_on: 2026-12-12
+read_on: 2026-12-14
+checked_on: 2026-12-14
 etag: "W0U2o5+bd1GCz36/VvXQfrxxiL8="
 last_modified: Sat, 05 Dec 2026 08:54:58 GMT
 learn_updated_at: 2026-12-05T08:32:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/azure/sentinel/automation/automate-responses-with-playbooks
-sha256: 3e188f7298c5b57de37b8067121b8125ce4b5d1a0c9bf2247f0f96799e01dd88
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: 32168a79b1cc5d6b12cc808df79b0b75c58564b0108256c9c2da03d5aaed4f27
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Automate Threat Response with Playbooks in Microsoft Sentinel
 
@@ -88,7 +88,7 @@ Get playbook templates from these sources:
 | Location | Description |
 | --- | --- |
 | **Microsoft Sentinel Automation page** | The **Playbook templates** tab shows all installed playbooks. Create one or more active playbooks using the same template. When a new version of a template is published, any active playbooks created from that template get an extra label in the **Active playbooks** tab to show that an update is available. |
-| **Microsoft Sentinel Content hub page** | Playbook templates are part of product solutions or standalone content you install from the **Content hub**. For more information, see: [About Microsoft Sentinel content and solutions](../sentinel-solutions)[Discover and manage Microsoft Sentinel out-of-the-box content](../sentinel-solutions-deploy) |
+| **Microsoft Sentinel Content hub page** | Playbook templates are part of product solutions or standalone content you install from the **Content hub**. For more information, see: [About Microsoft Sentinel content and solutions](../sentinel-solutions) [Discover and manage Microsoft Sentinel out-of-the-box content](../sentinel-solutions-deploy) |
 | **GitHub** | The [Microsoft Sentinel GitHub repository](https://github.com/Azure/Azure-Sentinel/tree/master/Playbooks) has many other playbook templates. Select **Deploy to Azure** to deploy a template to your Azure subscription. |
 
 A playbook template is an [Azure Resource Manager (ARM) template](/en-us/azure/azure-resource-manager/templates/) that includes several resources: an Azure Logic Apps workflow and API connections for each connection involved.

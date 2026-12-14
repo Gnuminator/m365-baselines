@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/intune/device-security/microsoft-tunnel/mam-ios
-read_on: 2026-12-12
-checked_on: 2026-12-12
+read_on: 2026-12-14
+checked_on: 2026-12-14
 etag: "bIBFtbqOnVVU3NF13/QSKXMQnlM="
 last_modified: Fri, 04 Dec 2026 07:01:28 GMT
 learn_updated_at: 2026-07-01T22:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/device-security/microsoft-tunnel/mam-ios
-sha256: d69236568ca75c54dadeffa0c88e25ab83db37cc19637c0cc916514cd1df6d3b
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: ef884bbddf5a47995b4c25902e5f38a2388099cedfd94d077a33f75432a56da2
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Use Microsoft Tunnel VPN with iOS/iPad devices that don't enroll with Microsoft Intune - Microsoft Intune
 
@@ -156,11 +156,11 @@ If you already have an app configuration policy created for your LOB App, you ca
 
     | Name | Description |
     | --- | --- |
-    | `com.microsoft.intune.mam.managedbrowser.StrictTunnelMode`**Value**: `True` | When set to `True`, it provides **Strict Tunnel Mode** support to Edge. When users sign in to Edge with an organization account, if the VPN isn't connected, then **Strict Tunnel Mode** blocks internet traffic.  When the VPN reconnects, internet browsing is available again. |
-    | `com.microsoft.intune.mam.managedbrowser.TunnelAvailable.IntuneMAMOnly`**Value**: `True` | When set to `True`, it provides **Identity switch** support to Edge.  When users sign in with **Work account or School account**, Edge automatically connects to the VPN. When users enable in-private browsing, Edge switches to a **Personal account** and disconnects the VPN. |
+    | `com.microsoft.intune.mam.managedbrowser.StrictTunnelMode` **Value**: `True` | When set to `True`, it provides **Strict Tunnel Mode** support to Edge. When users sign in to Edge with an organization account, if the VPN isn't connected, then **Strict Tunnel Mode** blocks internet traffic.  When the VPN reconnects, internet browsing is available again. |
+    | `com.microsoft.intune.mam.managedbrowser.TunnelAvailable.IntuneMAMOnly` **Value**: `True` | When set to `True`, it provides **Identity switch** support to Edge.  When users sign in with **Work account or School account**, Edge automatically connects to the VPN. When users enable in-private browsing, Edge switches to a **Personal account** and disconnects the VPN. |
     |  |  |
     | **Federated Microsoft Entra tenants only** |  |
-    | `com.microsoft.tunnel.custom_configuration`**Value**: `{"bypassedUrls":["Company'sSTSURL"]}` | Used by federated Microsoft Entra tenants. To make sure that Edge can authenticate and access required resources, this setting is required. It bypasses the URL of the publicly available secure token service.  The `bypassedUrl` value should include the federation STS endpoint. For example, the value might be like `{"bypassedUrls":["ipcustomer.com", "whatsmyip.org"]}`. |
+    | `com.microsoft.tunnel.custom_configuration` **Value**: `{"bypassedUrls":["Company'sSTSURL"]}` | Used by federated Microsoft Entra tenants. To make sure that Edge can authenticate and access required resources, this setting is required. It bypasses the URL of the publicly available secure token service.  The `bypassedUrl` value should include the federation STS endpoint. For example, the value might be like `{"bypassedUrls":["ipcustomer.com", "whatsmyip.org"]}`. |
 
     The following image shows the `bypassedUrl` setting in an app configuration policy for Microsoft Edge:
 
@@ -307,7 +307,7 @@ When you already have an app registration, you can choose to update it instead o
 - Token configuration
 - Integration assistant
 
-1. In the [Microsoft Entra admin center](https://entra.microsoft.com/), expand **Applications**, and then select **App registrations**. Next, select the app registration that you want to review and update to open its *Overview* pane. Record the values for the *Application (client) ID* and the *Directory (tenant) ID*.
+1. In the [Microsoft Entra admin center](https://entra.microsoft.com/) , expand **Applications**, and then select **App registrations**. Next, select the app registration that you want to review and update to open its *Overview* pane. Record the values for the *Application (client) ID* and the *Directory (tenant) ID*.
 
     These values must exactly match the following values in your Xcode app project:
 

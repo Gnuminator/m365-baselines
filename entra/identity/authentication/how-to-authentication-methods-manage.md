@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/entra/identity/authentication/how-to-authentication-methods-manage
-read_on: 2026-12-12
-checked_on: 2026-12-12
+read_on: 2026-12-14
+checked_on: 2026-12-14
 etag: "XUqNB0Nu4kNeqLwG8VCz9rw8Qb0="
 last_modified: Sat, 05 Dec 2026 08:51:16 GMT
 learn_updated_at: 2026-03-27T05:06:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/authentication/how-to-authentication-methods-manage
-sha256: 7717c66744a94d08246682bd90c7cb1d264b87c6f1e88771ace9c2d8a70161fe
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: ae2d84553c24ffb559c988d8b8a4994c20ecc70ffd9edb0a08b3defb495b5773
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # How to migrate to the Authentication methods policy - Microsoft Entra ID
 
@@ -72,7 +72,7 @@ For each method, note whether or not it's enabled for the tenant. The following 
 | Call to phone | Voice calls |
 | Text message to phone | SMS |
 | Notification through mobile app | Microsoft Authenticator |
-| Verification code from mobile app or hardware token | Third party software OATH tokensHardware OATH tokensMicrosoft Authenticator |
+| Verification code from mobile app or hardware token | Third party software OATH tokens Hardware OATH tokens Microsoft Authenticator |
 
 ### Review the legacy SSPR policy
 
@@ -85,9 +85,9 @@ Record which users are in scope for SSPR (either all users, one specific group, 
 | SSPR authentication methods | Authentication method policy |
 | --- | --- |
 | Mobile app notification | Microsoft Authenticator |
-| Mobile app code | Microsoft AuthenticatorSoftware OATH tokens |
+| Mobile app code | Microsoft Authenticator Software OATH tokens |
 | Email | Email OTP |
-| Mobile phone | Voice callsSMS |
+| Mobile phone | Voice calls SMS |
 | Office phone | Voice calls &gt; Configure tab |
 | Security questions | Not yet available; copy questions for later use |
 

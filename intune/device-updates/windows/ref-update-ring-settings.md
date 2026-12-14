@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/intune/device-updates/windows/ref-update-ring-settings
-read_on: 2026-12-12
-checked_on: 2026-12-12
+read_on: 2026-12-14
+checked_on: 2026-12-14
 etag: "NtT3GdZ/n4EBfMKtHDS8sqvyZMo="
 last_modified: Fri, 04 Dec 2026 04:35:34 GMT
 learn_updated_at: 2026-11-13T23:39:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/device-updates/windows/ref-update-ring-settings
-sha256: 8f3b8047232255e39e66cc582e7a1e886a2a64ac696ccfe55483b14467db034d
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: e4b2e0545a0114773d9ee20069d686940b602cd6255286bf92a66e28b3460580
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Update Rings Policy Settings - Microsoft Intune
 
@@ -169,7 +169,7 @@ User experience settings control the end-user experience for device restart and 
 
 >
 > - **Allow**: Perform restart checks: Battery level = 40%, User presence, Display Needed, Presentation mode, Full screen mode, phone call state, game mode, and so on.
-> - **Skip**: Restrict updates to download and install outside of Active Hours. Updates start even if there's a signed-in user or the device is on battery power, providing there's more than 70% battery capacity. Windows schedules the device to wake from sleep one hour after the [Active Hours End](/en-us/windows/client-management/mdm/policy-csp-update#activehoursend) time with a 60-minute random delay. Devices reboot immediately after the updates are installed. If there are still pending updates, the device continues to retry every hour for four hours.This option is designed for education devices that remain in carts overnight that are left in sleep mode. It's not designed for 1:1 devices.
+> - **Skip**: Restrict updates to download and install outside of Active Hours. Updates start even if there's a signed-in user or the device is on battery power, providing there's more than 70% battery capacity. Windows schedules the device to wake from sleep one hour after the [Active Hours End](/en-us/windows/client-management/mdm/policy-csp-update#activehoursend) time with a 60-minute random delay. Devices reboot immediately after the updates are installed. If there are still pending updates, the device continues to retry every hour for four hours. This option is designed for education devices that remain in carts overnight that are left in sleep mode. It's not designed for 1:1 devices.
 >
 >
 > Note
@@ -199,7 +199,7 @@ User experience settings control the end-user experience for device restart and 
 **Change notification update level**
 
 >
-> Specify what level of Windows Update notifications users see. This setting doesn't control how and when updates are downloaded and installed.Supported options:
+> Specify what level of Windows Update notifications users see. This setting doesn't control how and when updates are downloaded and installed. Supported options:
 >
 > - **Not configured**
 > - **Use the default Windows Update notifications**

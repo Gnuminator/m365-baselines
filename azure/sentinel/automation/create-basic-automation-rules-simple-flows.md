@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/azure/sentinel/automation/create-basic-automation-rules-simple-flows
-read_on: 2026-12-12
-checked_on: 2026-12-12
+read_on: 2026-12-14
+checked_on: 2026-12-14
 etag: "UK4ekp/r9WimVMNSAmuSE8bv8mY="
 last_modified: Sat, 05 Dec 2026 09:19:49 GMT
 learn_updated_at: 2026-12-05T08:32:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/azure/sentinel/automation/create-basic-automation-rules-simple-flows
-sha256: cd6c343d706ac964a86689b4551bafeb4df0a6a8ccf5de6060d6d4d3436e3d42
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: f91f5817b5166a9416ca02a94f8d3e17fddab311fd3c4c1484163ce61581f707
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Create basic automation rules with Simple Flows in the Microsoft Defender portal (preview)
 
@@ -66,7 +66,7 @@ Simple Flows adds two new triggers to the automation rules engine. The pre-exist
 | --- | --- | --- | --- |
 | **Case created** | A new case is created manually, automatically from XDR correlation, through the API, or by another automation rule. | Case ID, Title, Severity, Status, Owner, Description, Tags, Source, Creation time, plus any case custom fields defined in your tenant. | Public preview |
 | **Case updated** | An existing case is changed: status, severity, owner, tags, tasks, or other case fields. | Case ID, Title, Severity (old and new), Status (old and new), Owner, Tags, Update time, plus any case custom fields defined in your tenant. | Public preview |
-| **Alert created***(existing)* | A new alert is created in Microsoft Sentinel or Microsoft Defender XDR. | Alert ID, Title, Severity, Status, Provider, Tactics, Entities. | Generally available |
+| **Alert created** *(existing)* | A new alert is created in Microsoft Sentinel or Microsoft Defender XDR. | Alert ID, Title, Severity, Status, Provider, Tactics, Entities. | Generally available |
 
 ### Trigger behaviors to know
 
@@ -121,9 +121,9 @@ Automatically resolve informational alerts from a specific provider as benign po
 1. Select **+ Create** &gt; **Automation rule**.
 2. Under **Trigger**, select **When an alert is created**.
 3. Under **Conditions**, add:
-    - **Provider***Equals***Microsoft Defender for Endpoint**
-    - **Severity***Equals***Informational**
-4. Under **Actions**, add **Update Alert**with:
+    - **Provider** *Equals* **Microsoft Defender for Endpoint**
+    - **Severity** *Equals* **Informational**
+4. Under **Actions**, add **Update Alert** with:
     - **Classification:** Benign positive
     - **Status:** Resolved
 5. Save the rule.
@@ -134,7 +134,7 @@ Add a stage-appropriate checklist the moment an analyst starts investigating.
 
 1. Create a new automation rule.
 2. Under **Trigger**, select **When a case is updated**.
-3. Under **Conditions**, add: **Status***Changed to***Investigating**.
+3. Under **Conditions**, add: **Status** *Changed to* **Investigating**.
 4. Under **Actions**, add **Add Task** with the tasks you want the analyst to follow during the investigation phase.
 5. Save the rule.
 

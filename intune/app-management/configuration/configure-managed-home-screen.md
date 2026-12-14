@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/intune/app-management/configuration/configure-managed-home-screen
-read_on: 2026-12-12
-checked_on: 2026-12-12
+read_on: 2026-12-14
+checked_on: 2026-12-14
 etag: "DwHYPoFx6B70R1Ahivm3q1OnQYE="
 last_modified: Fri, 04 Dec 2026 08:43:52 GMT
 learn_updated_at: 2026-12-03T23:33:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/app-management/configuration/configure-managed-home-screen
-sha256: 266ccddc27d0c3f2f78ecdceac8d4b49b19a497b764b180490aec0c60c145f73
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: ef4e9f9a37fa4857607d57a6c5797390971687b14d5c624591b2049a81316fc3
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Configure the Microsoft Managed Home Screen App - Microsoft Intune
 
@@ -251,10 +251,10 @@ In addition to the list of configurable settings listed in the **Configuration D
 
 | Configuration Key | Value Type | Details | Description |
 | --- | --- | --- | --- |
-| Set allow-listed applications | bundleArray | See JSON Data Examples. | Allows you to define the set of apps visible on the home screen from all the apps installed on the device. You can define the apps by entering the app package name of the apps that you want to make visible. For example, `com.android.settings` would make settings accessible on the home screen. The apps that you allowlist in this section should already be installed on the device to be visible on the home screen.Additionally, for each app you can configure `enable_app_offline` and `app_available_prior_to_sign_in`. |
+| Set allow-listed applications | bundleArray | See JSON Data Examples. | Allows you to define the set of apps visible on the home screen from all the apps installed on the device. You can define the apps by entering the app package name of the apps that you want to make visible. For example, `com.android.settings` would make settings accessible on the home screen. The apps that you allowlist in this section should already be installed on the device to be visible on the home screen. Additionally, for each app you can configure `enable_app_offline` and `app_available_prior_to_sign_in`. |
 | Set pinned web links | bundleArray | See JSON Data Examples. | Allows you to pin websites as quick launch icons on the home screen. With this configuration, you can define the URL and add it to the home screen for the end user to launch in the browser with a single tap. **Note:** We recommend that you create, assign, and approve [Managed Google Play web links](../deployment/add-managed-google-play#managed-google-play-web-links) to your devices. When you do, they're treated like allow-listed applications. |
-| Configure offline app access | bundleArray | See JSON Data Examples | Allows you to specify which apps are available when users can't sign in due to network issues. Users must sign in once network access returns. You can configure per-app by setting `"enable_app_offline: true"` within each application's managedProperty bundle.**Note:** This setting can only be used if **Enable sign in** is set to true. |
-| Configure app access without sign in | bundleArray | See JSON Data Examples | Allows you to specify which apps are available to users from the sign-in screen before signing in to Managed Home Screen. These apps are available via entry point on the top bar regardless of network status. You can configure per-app by setting `"app_available_prior_to_sign_in: true"` within each application's managedProperty bundle.**Note:** This setting can only be used if **Enable sign in** is set to true. |
+| Configure offline app access | bundleArray | See JSON Data Examples | Allows you to specify which apps are available when users can't sign in due to network issues. Users must sign in once network access returns. You can configure per-app by setting `"enable_app_offline: true"` within each application's managedProperty bundle. **Note:** This setting can only be used if **Enable sign in** is set to true. |
+| Configure app access without sign in | bundleArray | See JSON Data Examples | Allows you to specify which apps are available to users from the sign-in screen before signing in to Managed Home Screen. These apps are available via entry point on the top bar regardless of network status. You can configure per-app by setting `"app_available_prior_to_sign_in: true"` within each application's managedProperty bundle. **Note:** This setting can only be used if **Enable sign in** is set to true. |
 | Create Managed Folder for grouping apps | bundleArray | See JSON Data Examples. | Allows you to create and name folders and group apps within these folders. End users can't move folders, rename the folders, or move the apps within the folders. Folders appear in the order created, and apps within the folders appear alphabetically.<br>**Note:** All apps that you group into folders must be assigned as required to the device and added to the Managed Home Screen. |
 | Widget | bundleArray | See JSON Data Examples. | Allows you to add widgets to the home screen. Managed Home Screen provides and maintains a **Time** and **Weather** widget. You can also add a custom LOB widget or a non-Microsoft widget using JSON data. You can define the widget to be exposed by entering the app package name and widget class name. For example, to expose the **Time** widget, define the package name as `com.microsoft.launcher.enterprise` and widget class as **Time**. |
 

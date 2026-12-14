@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/azure/sentinel/datalake/custom-graphs-overview
-read_on: 2026-12-12
-checked_on: 2026-12-12
+read_on: 2026-12-14
+checked_on: 2026-12-14
 etag: "8d/pn2zoXilA+XAf3bLv77lEgS0="
 last_modified: Sat, 05 Dec 2026 09:20:01 GMT
 learn_updated_at: 2026-12-05T08:32:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/azure/sentinel/datalake/custom-graphs-overview
-sha256: 3cf303a9142e6eb09909761d67e9ccc29ebcf2c6a36fb019a872ad50a7e37196
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: 0f2fff8b0487a0a9414b5dbc94eb378b316d51a06a96526cd84e96538fe7afcb
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Custom Graphs in Microsoft Sentinel Overview (Preview)
 
@@ -20,9 +20,9 @@ These scenarios show a sample of what’s possible with custom graphs. You can m
 
 | Scenario | Key questions that graph can help answer |
 | --- | --- |
-| **Phishing email kill chain with enriched business context** | - Who received the phishing email, who clicked on the links, and which clicks were actually allowed by the proxy?- Which emails point to the same URL, revealing waves using shared infrastructure ? Follow attachment → download → process execution → device to show the chain from inbox to compromise. |
-| **DNS C2 beacon hunter** | - Show device to domain activity that exhibits beaconing behavior (low interval variance and high time coverage), separating automated traffic from human browsing.- Follow the full evidence chain from device → DNS query → resolved IP → threat indicator. |
-| **Behavioral attack chain detection** | - Show all IPs/users that touch behaviors mapped to 3 or more different MITRE techniques.- Follow the full path from a threat indicator through the matched IP through all associated behaviors to every affected user. |
+| **Phishing email kill chain with enriched business context** | - Who received the phishing email, who clicked on the links, and which clicks were actually allowed by the proxy? - Which emails point to the same URL, revealing waves using shared infrastructure ? Follow attachment → download → process execution → device to show the chain from inbox to compromise. |
+| **DNS C2 beacon hunter** | - Show device to domain activity that exhibits beaconing behavior (low interval variance and high time coverage), separating automated traffic from human browsing. - Follow the full evidence chain from device → DNS query → resolved IP → threat indicator. |
+| **Behavioral attack chain detection** | - Show all IPs/users that touch behaviors mapped to 3 or more different MITRE techniques. - Follow the full path from a threat indicator through the matched IP through all associated behaviors to every affected user. |
 | **OAuth privilege escalation** | - Show service principals that granted permissions to themselves, then chained those permissions to reach a Tier Zero directory role. Self escalation cycle signature. |
 
 ## Building custom graphs in Microsoft Sentinel
@@ -39,9 +39,9 @@ The following table summarizes the steps to build custom graphs in Microsoft Sen
 
 | Step | Description |
 | --- | --- |
-| **1. Create and investigate a graph in an interactive notebook session** | - Jupyter notebooks in Microsoft Sentinel provide an interactive environment for exploring and analyzing data in the Microsoft Sentinel data lake.- The Microsoft Sentinel extension includes the `sentinel_graph` Python library.- Use a Jupyter notebook to define nodes and edges with data from the Microsoft Sentinel data lake and create graphs.- Use the `sentinel_graph` library to query a graph with Graph Query Language (GQL). |
-| **2. Schedule a graph job to materialize your graph** | - Materialize your graph in your tenant for continued access and collaboration.- Use Sentinel jobs to tailor how often you want to refresh a materialized graph with Lake data.- Query and visualize materialized graphs in graph experience in Microsoft Sentinel. |
-| **3. Run advanced graph algorithms** | - Use Jupyter notebooks for accessing built-in support for GraphFrames analytics and graph traversal functions.- Use purpose-built Sentinel graph algorithms for common security use cases. |
+| **1. Create and investigate a graph in an interactive notebook session** | - Jupyter notebooks in Microsoft Sentinel provide an interactive environment for exploring and analyzing data in the Microsoft Sentinel data lake. - The Microsoft Sentinel extension includes the `sentinel_graph` Python library. - Use a Jupyter notebook to define nodes and edges with data from the Microsoft Sentinel data lake and create graphs. - Use the `sentinel_graph` library to query a graph with Graph Query Language (GQL). |
+| **2. Schedule a graph job to materialize your graph** | - Materialize your graph in your tenant for continued access and collaboration. - Use Sentinel jobs to tailor how often you want to refresh a materialized graph with Lake data. - Query and visualize materialized graphs in graph experience in Microsoft Sentinel. |
+| **3. Run advanced graph algorithms** | - Use Jupyter notebooks for accessing built-in support for GraphFrames analytics and graph traversal functions. - Use purpose-built Sentinel graph algorithms for common security use cases. |
 
 For detailed instructions on how to build custom graphs in Microsoft Sentinel, see [Custom graphs in Microsoft Sentinel](create-custom-graphs).
 

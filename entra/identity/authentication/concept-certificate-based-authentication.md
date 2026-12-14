@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/entra/identity/authentication/concept-certificate-based-authentication
-read_on: 2026-12-12
-checked_on: 2026-12-12
+read_on: 2026-12-14
+checked_on: 2026-12-14
 etag: "A723eBjRFHy/Ska207rfoXb2aiA="
 last_modified: Sat, 05 Dec 2026 09:52:51 GMT
 learn_updated_at: 2026-06-15T17:40:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/authentication/concept-certificate-based-authentication
-sha256: ff5ef0caedd3c45884b8733e820a002d5436881917ba85f9684c44d7b05371d3
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: 91b0fa11fe0a4ccdcd8aac09729b12307fbaa59d9094268a133219327fe6af73
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Microsoft Entra CBA Overview - Microsoft Entra ID
 
@@ -35,8 +35,8 @@ The next figures show how Microsoft Entra CBA simplifies your environment by eli
 | Benefit | Description |
 | --- | --- |
 | Improved user experience | - Users who need CBA can now directly authenticate against Microsoft Entra ID and not have to invest in federated AD FS.- You can use the admin center to easily map certificate fields to user object attributes to look up the user in the tenant ([certificate username bindings](concept-certificate-based-authentication-technical-deep-dive#username-binding-policy))- Use the admin center to [configure authentication policies](concept-certificate-based-authentication-technical-deep-dive#authentication-binding-policy) to help determine which certificates are single-factor versus multifactor. |
-| Easy to deploy and administer | - Microsoft Entra CBA is a free feature. You don't need any paid editions of Microsoft Entra ID to use it. - No need for complex on-premises deployments or network configuration.- Directly authenticate against Microsoft Entra ID. |
-| Secure | - On-premises passwords don't need to be stored in the cloud in any form.- Protects your user accounts by working seamlessly with Microsoft Entra Conditional Access policies, including phishing-resistant [multifactor authentication (MFA)](concept-mfa-howitworks). MFA requires a [licensed edition](concept-mfa-licensing) and blocking legacy authentication.- Strong authentication support. Admins can define authentication policies through the certificate fields, such as issuer or policy object identifier (policy OID), to determine which certificates qualify as single-factor versus multifactor.- The feature works seamlessly with [Conditional Access features](../conditional-access/overview) and authentication strength capability to enforce MFA to help secure your users. |
+| Easy to deploy and administer | - Microsoft Entra CBA is a free feature. You don't need any paid editions of Microsoft Entra ID to use it. - No need for complex on-premises deployments or network configuration. - Directly authenticate against Microsoft Entra ID. |
+| Secure | - On-premises passwords don't need to be stored in the cloud in any form. - Protects your user accounts by working seamlessly with Microsoft Entra Conditional Access policies, including phishing-resistant [multifactor authentication (MFA)](concept-mfa-howitworks). MFA requires a [licensed edition](concept-mfa-licensing) and blocking legacy authentication. - Strong authentication support. Admins can define authentication policies through the certificate fields, such as issuer or policy object identifier (policy OID), to determine which certificates qualify as single-factor versus multifactor. - The feature works seamlessly with [Conditional Access features](../conditional-access/overview) and authentication strength capability to enforce MFA to help secure your users. |
 
 ## Supported scenarios
 

@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/intune/device-security/microsoft-defender/configure-integration
-read_on: 2026-12-12
-checked_on: 2026-12-12
+read_on: 2026-12-14
+checked_on: 2026-12-14
 etag: "o878x7Fd57ObrJtGS/JKzVqFKzw="
 last_modified: Fri, 04 Dec 2026 08:16:06 GMT
 learn_updated_at: 2026-07-01T22:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/device-security/microsoft-defender/configure-integration
-sha256: f241ada66c80f257f4e0e2f4b79fb02cda40c889e5feb1dd998e4ac11892e9b1
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: 2ad9a7c2eb83065dc23d0c30e1dd315dc7c74de9582649bf71846004522f261f
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Configure Microsoft Defender for Endpoint with Intune and onboard devices - Microsoft Intune
 
@@ -395,7 +395,7 @@ Follow the [application protection policy creation guide](../../app-management/p
         - **Low**: Only low-level threats permitted
         - **Medium**: Low and medium threats permitted
         - **High**: All threat levels permitted (reporting only)
-    - **Actions**when threshold exceeded:
+    - **Actions** when threshold exceeded:
         - **Block access**: Prevent app access
         - **Wipe data**: Remove corporate data from the app
 - **Assignments**: Assign to groups of users. The policy evaluates their devices for app-level protection.
@@ -434,7 +434,7 @@ A policy that requires device compliance for all cloud apps affects every user i
 4. **Resource protection:**
 
     - **Target resources**: Select **Cloud apps**.
-    - **Include**: Choose **Select apps**and add:
+    - **Include**: Choose **Select apps** and add:
         - Office 365 SharePoint Online
         - Office 365 Exchange Online
         - Other corporate applications as needed

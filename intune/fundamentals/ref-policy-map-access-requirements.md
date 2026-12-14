@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/intune/fundamentals/ref-policy-map-access-requirements
-read_on: 2026-12-12
-checked_on: 2026-12-12
+read_on: 2026-12-14
+checked_on: 2026-12-14
 etag: "SAtJqX+eaRHU/UlODnMfIqqNHyk="
 last_modified: Fri, 04 Dec 2026 08:29:59 GMT
 learn_updated_at: 2026-07-01T22:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/fundamentals/ref-policy-map-access-requirements
-sha256: 2f2944177737d0a96d1256646820c6900af684a9a97f724da10a2bdcbafbcb87
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: 662a26676230b62a89ffd8103e90735046eeec3a31de18c2be0a3edbf8944caa
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Access requirements policy mapping from Basic Mobility and Security to Intune - Microsoft Intune
 
@@ -133,7 +133,7 @@ Three compliance policies:
 - **Devices** &gt; **By platform** &gt; **iOS/iPadOS** &gt; **Manage devices** &gt; **Compliance** &gt; policy name\_O365\_i &gt; **Properties** &gt; **Compliance settings Edit** &gt; **System Security** &gt; **Minimum password length**
 - **Devices** &gt; **By platform** &gt; **Android** &gt; **Manage devices** &gt; **Compliance** &gt; policy name\_O365\_A &gt; **Properties** &gt; **Compliance settings Edit** &gt; **System Security** &gt; **Required password type** and **Minimum password length**.
 
-    | Office value for**Require an alphanumeric password** | Intune value for**Required password type** |
+    | Office value for **Require an alphanumeric password** | Intune value for **Required password type** |
     | --- | --- |
     | Selected | At least **Numeric** (based on other Office settings) |
     | Not selected | At least **Numeric** (based on other Office settings) |
@@ -204,7 +204,7 @@ Three compliance policies:
 - **Devices** &gt; **By platform** &gt; **iOS/iPadOS** &gt; **Manage devices** &gt; **Compliance** &gt; policy name\_O365\_i &gt; **Properties** &gt; **Compliance settings Edit** &gt; **System Security** &gt; **Number of previous passwords to prevent reuse**
 - **Devices** &gt; **By platform** &gt; **Android** &gt; **Manage devices** &gt; **Compliance** &gt; policy name\_O365\_A &gt; **Properties** &gt; **Compliance settings Edit** &gt; **System Security** &gt; **Number of previous passwords to prevent reuse** and **Required password type**
 
-    | Office value for**Require an alphanumeric password** | Intune value for**Required password type** |
+    | Office value for **Require an alphanumeric password** | Intune value for **Required password type** |
     | --- | --- |
     | Selected | At least **Numeric** (based on other Office settings) |
     | Not selected | At least **Numeric** (based on other Office settings) |

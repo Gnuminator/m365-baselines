@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/entra/identity/hybrid/connect/reference-connect-accounts-permissions
-read_on: 2026-12-12
-checked_on: 2026-12-12
+read_on: 2026-12-14
+checked_on: 2026-12-14
 etag: "ap9du2FoBbbwm/INWjv/l9NA5yk="
 last_modified: Sat, 05 Dec 2026 09:54:16 GMT
 learn_updated_at: 2026-02-26T18:16:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/hybrid/connect/reference-connect-accounts-permissions
-sha256: 6146b835aaa65e71a56f3ac521567915b0cec13fbe04338a68ca06cb6cc0c56c
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: 742fa0ddeffb8936585956436b11e734b5a77089487df1d599916594c0b0980f
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Microsoft Entra Connect: Accounts and permissions - Microsoft Entra ID
 
@@ -75,7 +75,7 @@ The AD DS Connector account is created to read and write to Windows Server AD. T
 
 | Permission | Used for |
 | --- | --- |
-| - Replicate Directory Changes- Replicate Directory Changes All | Password hash sync |
+| - Replicate Directory Changes - Replicate Directory Changes All | Password hash sync |
 | Read/Write all properties User | Import and Exchange hybrid |
 | Read/Write all properties iNetOrgPerson | Import and Exchange hybrid |
 | Read/Write all properties Group | Import and Exchange hybrid |
@@ -108,9 +108,9 @@ The following table is a summary of the custom settings wizard pages, the creden
 
 | Wizard page | Credentials collected | Permissions required | Purpose |
 | --- | --- | --- | --- |
-| N/A | The user that's running the installation wizard. | - Administrator of the local server.- If using an instance of full SQL Server, the user must be System Administrator (sysadmin) in SQL Server. | By default, used to create the local account that's used as the sync engine service account. The account is created only when the admin doesn't specify an account. |
+| N/A | The user that's running the installation wizard. | - Administrator of the local server. - If using an instance of full SQL Server, the user must be System Administrator (sysadmin) in SQL Server. | By default, used to create the local account that's used as the sync engine service account. The account is created only when the admin doesn't specify an account. |
 | Install synchronization services, service account option | The Windows Server AD or local user account credentials. | User and permissions are granted by the installation wizard. | If the admin specifies an account, this account is used as the service account for the sync service. |
-| Connect to Microsoft Entra ID | Microsoft Entra directory credentials. | Hybrid Identity Administrator role in Microsoft Entra ID. | - Used to enable sync in the Microsoft Entra directory.- Used to create the Microsoft Entra Connector account that's used for ongoing sync operations in Microsoft Entra ID. |
+| Connect to Microsoft Entra ID | Microsoft Entra directory credentials. | Hybrid Identity Administrator role in Microsoft Entra ID. | - Used to enable sync in the Microsoft Entra directory. - Used to create the Microsoft Entra Connector account that's used for ongoing sync operations in Microsoft Entra ID. |
 | Connect your directories | Windows Server AD credentials for each forest that is connected to Microsoft Entra ID. | The permissions depend on which features you enable and can be found in Create the AD DS Connector account. | This account is used to read and write directory information during sync. |
 | AD FS Servers | For each server in the list, the wizard collects credentials when the sign-in credentials of the user running the wizard are insufficient to connect. | The Domain Administrator account. | Used during installation and configuration of the Active Directory Federation Services (AD FS) server role. |
 | Web application proxy servers | For each server in the list, the wizard collects credentials when the sign-in credentials of the user running the wizard are insufficient to connect. | Local admin on the target machine. | Used during installation and configuration of the web application proxy (WAP) server role. |
@@ -134,7 +134,7 @@ Which permissions you require depends on the optional features you enable. If yo
 | Feature | Permissions |
 | --- | --- |
 | ms-DS-ConsistencyGuid feature | Write permissions to the `ms-DS-ConsistencyGuid` attribute documented in [Design Concepts - Using ms-DS-ConsistencyGuid as sourceAnchor](plan-connect-design-concepts#using-ms-ds-consistencyguid-as-sourceanchor). |
-| Password hash sync | - Replicate Directory Changes- Replicate Directory Changes All |
+| Password hash sync | - Replicate Directory Changes - Replicate Directory Changes All |
 | Exchange hybrid deployment | Write permissions to the attributes documented in [Exchange hybrid writeback](reference-connect-sync-attributes-synchronized#exchange-hybrid-writeback) for users, groups, and contacts. |
 | Exchange Mail Public Folder | Read permissions to the attributes documented in [Exchange Mail Public Folder](reference-connect-sync-attributes-synchronized#exchange-mail-public-folder) for public folders. |
 | Password writeback | Write permissions to the attributes documented in [Getting started with password management](../../authentication/tutorial-enable-sspr-writeback) for users. |
@@ -197,10 +197,10 @@ Legend:
 - sMSA = [standalone managed service account](../../../architecture/service-accounts-on-premises)
 - gMSA = [group managed service account](/en-us/windows-server/security/group-managed-service-accounts/group-managed-service-accounts-overview)
 
-| - | Local databaseExpress | Local database/Local SQL ServerCustom | Remote SQL ServerCustom |
+| - | Local database Express | Local database/Local SQL Server Custom | Remote SQL Server Custom |
 | --- | --- | --- | --- |
-| **domain-joined machine** | **VSA**Local account (2008) | **VSA**Local account (2008)Local accountDomain accountsMSA, gMSA | **gMSA**Domain account |
-| **Domain controller** | **Domain account** | *gMSA***Domain account**sMSA | *gMSA***Domain account** |
+| **domain-joined machine** | **VSA** Local account (2008) | **VSA** Local account (2008) Local account Domain account sMSA, gMSA | **gMSA** Domain account |
+| **Domain controller** | **Domain account** | *gMSA* **Domain account** sMSA | *gMSA* **Domain account** |
 
 #### VSA
 

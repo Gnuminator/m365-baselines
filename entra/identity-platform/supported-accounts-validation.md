@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/entra/identity-platform/supported-accounts-validation
-read_on: 2026-12-12
-checked_on: 2026-12-12
+read_on: 2026-12-14
+checked_on: 2026-12-14
 etag: "mBjAzqMm9Bsinb8v3D2ZY0U/R+w="
 last_modified: Sat, 05 Dec 2026 08:48:32 GMT
 learn_updated_at: 2026-12-05T08:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity-platform/supported-accounts-validation
-sha256: f7888e906ccc960ad3bd31e802135e3dcfa7e4f3a18ec3f4a153f4a90e9dabac
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: 699d0c9afd5ea2aed2b41350e75af8932aa8acd7f3ba8f47f09b66b24e30625e
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Validation differences by supported account types - Microsoft identity platform
 
@@ -16,7 +16,7 @@ When registering an application with the Microsoft identity platform for develop
 
 After the application has been registered, you can check or change the account type that the application supports at any time. Under the **Manage** pane of your application, search for **Manifest** and find the `signInAudience` value. The different account types, and the corresponding `signInAudience` are shown in the following table:
 
-| Supported account types (Register an application) | `signInAudience`(Manifest) |
+| Supported account types (Register an application) | `signInAudience` (Manifest) |
 | --- | --- |
 | Accounts in this organizational directory only (Single tenant) | `AzureADMyOrg` |
 | Accounts in any organizational directory (Any Microsoft Entra directory - Multitenant) | `AzureADMultipleOrgs` |
@@ -29,7 +29,7 @@ If you change this property you may need to change other properties first.
 
 See the following table for the validation differences of various properties for different supported account types.
 
-| Property | `AzureADMyOrg` | `AzureADMultipleOrgs` | `AzureADandPersonalMicrosoftAccount`and`PersonalMicrosoftAccount` |
+| Property | `AzureADMyOrg` | `AzureADMultipleOrgs` | `AzureADandPersonalMicrosoftAccount` and `PersonalMicrosoftAccount` |
 | --- | --- | --- | --- |
 | Application ID URI (`identifierURIs`) | Must be unique in the tenant `urn://` schemes are supported  Wildcards aren't supported  Query strings and fragments are supported  Maximum length of 255 characters  No limit\* on number of identifierURIs | Must be globally unique `urn://` schemes are supported  Wildcards aren't supported  Query strings and fragments are supported  Maximum length of 255 characters  No limit\* on number of identifierURIs | Must be globally unique `urn://` schemes aren't supported  Wildcards, fragments, and query strings aren't supported  Maximum length of 120 characters  Maximum of 50 identifierURIs |
 | National clouds | Supported | Supported | Not supported |

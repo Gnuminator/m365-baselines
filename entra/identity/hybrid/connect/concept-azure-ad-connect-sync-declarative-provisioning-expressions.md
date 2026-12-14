@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/entra/identity/hybrid/connect/concept-azure-ad-connect-sync-declarative-provisioning-expressions
-read_on: 2026-12-12
-checked_on: 2026-12-12
+read_on: 2026-12-14
+checked_on: 2026-12-14
 etag: "c18Xa8h4Trc+vYIdj/BwuU0r4Sk="
 last_modified: Tue, 08 Dec 2026 19:52:42 GMT
 learn_updated_at: 2026-12-08T08:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/hybrid/connect/concept-azure-ad-connect-sync-declarative-provisioning-expressions
-sha256: c3f941f15956f11decad8c7be556032d5eace5891dc59e73a167c9ac5a8f62fe
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: 74f96b2e3691fee9705d994354b5976ce662a2bcc847cf3b683ece12f9bd1e79
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Microsoft Entra Connect: Declarative Provisioning Expressions - Microsoft Entra ID
 
@@ -53,9 +53,9 @@ The Active Directory Connector provided the following parameters for inbound Syn
 | Forest.FQDN | FQDN format of the forest name currently being imported, for example fabrikam.com |
 | Forest.LDAP | LDAP format of the forest name currently being imported, for example DC=fabrikam,DC=com |
 
-The system provides the following parameter, which is used to get the identifier of the Connector currently running:`Connector.ID`
+The system provides the following parameter, which is used to get the identifier of the Connector currently running: `Connector.ID`
 
-Here's an example that populates the metaverse attribute domain with the netbios name of the domain where the user is located:`domain` &lt;- `%Domain.Netbios%`
+Here's an example that populates the metaverse attribute domain with the netbios name of the domain where the user is located: `domain` &lt;- `%Domain.Netbios%`
 
 ### Operators
 
@@ -73,4 +73,4 @@ Operators are evaluated left to right and have the same evaluation priority. Tha
 
 The functions can operate on both single-valued and multi-valued attributes. For multi-valued attributes, the function operates over every value and applies the same function to every value.
 
-For example:`Trim([proxyAddresses])` Do a Trim of every value in the proxyAddress attribute.`Word([proxyAddresses],1,"@") & "@contoso.com"` For every value with an @-sign, replace the domain with @contoso.com.`IIF(InStr([proxyAddresses],"SIP:")=1,NULL,[proxyAddresses])` Look for the SIP-address and remove it from the values.
+For example: `Trim([proxyAddresses])` Do a Trim of every value in the proxyAddress attribute. `Word([proxyAddresses],1,"@") & "@contoso.com"` For every value with an @-sign, replace the domain with @contoso.com. `IIF(InStr([proxyAddresses],"SIP:")=1,NULL,[proxyAddresses])` Look for the SIP-address and remove it from the values.

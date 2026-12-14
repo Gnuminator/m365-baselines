@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/microsoft-365/admin/manage/manage-group-licenses
-read_on: 2026-12-12
-checked_on: 2026-12-12
+read_on: 2026-12-14
+checked_on: 2026-12-14
 etag: "0AZuDAYrTnX2linEnus1uV1ZjwY="
 last_modified: Fri, 04 Dec 2026 02:36:25 GMT
 learn_updated_at: 2026-10-15T23:36:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/microsoft-365/admin/manage/manage-group-licenses?view=o365-worldwide
-sha256: 7310eea0b15c490d890977dfb0a816f3a964f60c3f7e34b06f1a63cbd7dfaff7
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: 73a858f244854fbb359738e56367c9aeff7615b11c9ef1d52d8f27400afb5a81
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Assign or unassign licenses to a group in the Microsoft 365 admin center - Microsoft 365 admin
 
@@ -103,14 +103,14 @@ The following table provides common group-based and user-specific licensing issu
 | Issue | Problem | Fix |
 | --- | --- | --- |
 | Not enough licenses | There aren’t enough available licenses for one of the products assigned to the group. | Buy more licenses, remove unused direct assignments, or free licenses from other groups or users. |
-| Conflicting service plans | A service plan in one product conflicts with a service plan already assigned to the user through another product.<br>**Example:**A user has **Office 365 E1** directly assigned, and then receives **Office 365 E3** through a group. Some plans overlap or conflict, such as:<br><br>- Exchange Online Plan 1<br>- Exchange Online Plan 2 | Disable one conflicting plan, remove the redundant direct license, or adjust the group license assignment. |
-| Other products depend on this license | A license or service plan can’t be removed because another assigned product depends on it.<br>**Example:**Audio Conferencing depends on Skype for Business. If a group license containing Skype for Business is removed, but the user still has Audio Conferencing directly assigned, removal can fail or the inherited license can be converted to direct. | Ensure the dependent service is removed or reassigned before removing the prerequisite. |
+| Conflicting service plans | A service plan in one product conflicts with a service plan already assigned to the user through another product.<br>**Example:** A user has **Office 365 E1** directly assigned, and then receives **Office 365 E3** through a group. Some plans overlap or conflict, such as:<br><br>- Exchange Online Plan 1<br>- Exchange Online Plan 2 | Disable one conflicting plan, remove the redundant direct license, or adjust the group license assignment. |
+| Other products depend on this license | A license or service plan can’t be removed because another assigned product depends on it.<br>**Example:** Audio Conferencing depends on Skype for Business. If a group license containing Skype for Business is removed, but the user still has Audio Conferencing directly assigned, removal can fail or the inherited license can be converted to direct. | Ensure the dependent service is removed or reassigned before removing the prerequisite. |
 | Usage location isn’t allowed | Some Microsoft services aren’t available in all countries or regions. A user’s **Usage location** is either missing or set to an unsupported location. | Complete the following actions:<br>- Set the correct usage location on the user.<br>- Remove users in unsupported locations from the licensed group.<br>- Ensure user location is populated during user creation.<br><br><br>If a user has no usage location, group-based licensing uses the tenant location. |
 | Duplicate proxy addresses | Exchange Online licensing can fail if two users have the same proxy address. | Correct the duplicate proxy address, then reprocess the user or group license assignment. |
 | Mail and ProxyAddresses attribute changes | Updating license assignment can trigger recalculation of the user’s mail and proxyAddresses attributes. | Review how proxy addresses are populated in Azure AD / Entra ID and correct the underlying source of the change. |
 | LicenseAssignmentAttributeConcurrencyException in audit logs | A user may show LicenseAssignmentAttributeConcurrencyException when multiple groups try to assign the same license concurrently. | No action required. Azure AD retries processing and resolves the issue automatically. |
 | More than one product license assigned to a group | If a group has multiple products assigned, Azure AD tries to apply all of them to each user. If one product fails because of insufficient licenses, conflicts, or dependency issues, the other products in that group might not be assigned either. | Inspect the affected users and determine which product caused the failure. |
-| Licensed group is deleted | Before deleting a group, all licenses assigned to it must be removed. During removal, dependency or proxy address issues can block cleanup.<br>If a user has a direct license that depends on a service plan inherited from the group, Azure AD might convert the inherited license into a direct assignment so the dependent service keeps working.<br><br>**Example:**A group has Office 365 E3/E5 with Skype for Business enabled. Some users also have Audio Conferencing directly assigned. When the group is deleted, the E3/E5 license might be converted to direct assignment for those users because Audio Conferencing depends on Skype for Business. | Check affected users for direct assignment of license. |
+| Licensed group is deleted | Before deleting a group, all licenses assigned to it must be removed. During removal, dependency or proxy address issues can block cleanup.<br>If a user has a direct license that depends on a service plan inherited from the group, Azure AD might convert the inherited license into a direct assignment so the dependent service keeps working.<br><br>**Example:** A group has Office 365 E3/E5 with Skype for Business enabled. Some users also have Audio Conferencing directly assigned. When the group is deleted, the E3/E5 license might be converted to direct assignment for those users because Audio Conferencing depends on Skype for Business. | Check affected users for direct assignment of license. |
 | Products with prerequisites or add-ons | Some products are add-ons and require a prerequisite service plan.<br>**Example:** Microsoft Workplace Analytics requires one of the following plans:<br><br>- Exchange Online Plan 1<br>- Exchange Online Plan 2<br><br><br>If you assign the add-on alone to a group, licensing fails. | Assign the prerequisite and the add-on in the same group. For example:<br>- Office 365 E3 with only Exchange Online Plan 2 enabled<br>- Microsoft Workplace Analytics<br><br><br>This lets users receive the add-on without consuming extra full-suite licenses if they already receive E3 elsewhere. |
 
 ### Force license processing

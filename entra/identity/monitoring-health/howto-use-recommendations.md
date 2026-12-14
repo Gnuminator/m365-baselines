@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/entra/identity/monitoring-health/howto-use-recommendations
-read_on: 2026-12-12
-checked_on: 2026-12-12
+read_on: 2026-12-14
+checked_on: 2026-12-14
 etag: "l7sKCANG8XpfhfNo2p4tHQl5gnk="
 last_modified: Sat, 05 Dec 2026 09:54:35 GMT
 learn_updated_at: 2026-02-26T06:11:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/monitoring-health/howto-use-recommendations
-sha256: 26d57a4e320b1708c09542b45f7aa2dbca4827f8cc064333315723eb0e5f063f
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: 2446085896629a5762db67820060588cc00296240c158bbbf44e1aba2baf8d62
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # How to use Microsoft Entra recommendations - Microsoft Entra ID
 
@@ -102,13 +102,13 @@ You can update the status of a recommendation and any related resource in the Mi
 
     ![Screenshot of the Mark as options, to highlight the difference from the resource menu.](media/howto-use-recommendations/recommendation-mark-as-options.png)
 
-    - Mark a recommendation as **Dismissed**if you think the recommendation is irrelevant or the data is wrong.
+    - Mark a recommendation as **Dismissed** if you think the recommendation is irrelevant or the data is wrong.
         - In the panel that opens, select a dismissed reason so we can improve the service.
-    - Mark a recommendation as **Postponed**if you want to address the recommendation at a later time.
+    - Mark a recommendation as **Postponed** if you want to address the recommendation at a later time.
         - In the panel that opens, select a date within the next year to postpone the recommendation.
         - The recommendation becomes active when the selected date occurs.
     - Mark a dismissed, postponed, or completed recommendation as **Active** to reassess the resources and resolve the issue.
-    - Recommendations change to **Completed**when all impacted resources were addressed.
+    - Recommendations change to **Completed** when all impacted resources were addressed.
         - If the service identifies an active resource for a completed recommendation the next time the service runs, the recommendation automatically changes back to **Active**.
         - Completing a recommendation is the only action collected in the audit log. To view these logs, go to **Microsoft Entra ID** &gt; **Audit logs** and filter the service to "Microsoft Entra recommendations."
 6. If you need to manually change the status of an impacted resource, select the checkbox for that resource in the **Impacted resources** table and select the status from the menu.

@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/intune/whats-new/archive
-read_on: 2026-12-12
-checked_on: 2026-12-12
+read_on: 2026-12-14
+checked_on: 2026-12-14
 etag: "8Wn53S77kjz8IAszpy1SKpvIrM0="
 last_modified: Fri, 04 Dec 2026 04:40:28 GMT
 learn_updated_at: 2026-12-01T18:35:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/whats-new/archive
-sha256: 98c0cc09574c434244eee656c8ba5dfbb8d554c6cb711b468e0b6efa9b2356d1
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: ffb1d4629c3b2994c6e9e270bdc5bf78b5858e44bd137e130d4b0a5c5c0371e1
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # What's new in previous months in the Microsoft Intune - Microsoft Intune
 
@@ -775,12 +775,12 @@ Applies to:
 
 Device query for multiple devices now includes expanded operator support, clearer query validation, and improved results to make building and interpreting queries easier.
 
-- **New join types supported**You can now use the following join types when querying across entities:
+- **New join types supported** You can now use the following join types when querying across entities:
     - `leftsemi`
     - `rightsemi`
     - `leftanti`
     - `rightanti`
-- **Updated join behavior** Joins that use `on Device.DeviceId`are no longer supported. Queries should instead:
+- **Updated join behavior** Joins that use `on Device.DeviceId` are no longer supported. Queries should instead:
     - Use `on Device`, or
     - Omit the on clause entirely when joining on the device entity.
 - **Updated device references in operators** Using Device by itself is no longer supported in operators such as `distinct`, `summarize`, or `order by`. Queries must reference a specific device property.
@@ -2884,11 +2884,11 @@ The following new settings are available: *(Each setting name is a link that ope
 
 The following settings have new options available:
 
-- [Password Complexity](/en-us/windows/client-management/mdm/laps-csp#policiespasswordcomplexity)– The following are new options available for this setting:
+- [Password Complexity](/en-us/windows/client-management/mdm/laps-csp#policiespasswordcomplexity) – The following are new options available for this setting:
     - Passphrase (long words)
     - Passphrase (short words)
     - Passphrase (short words with unique prefixes)
-- [Post Authentication Actions](/en-us/windows/client-management/mdm/laps-csp#policiespostauthenticationactions)- The following option is now available for this setting:
+- [Post Authentication Actions](/en-us/windows/client-management/mdm/laps-csp#policiespostauthenticationactions) - The following option is now available for this setting:
     - Reset the password, log off the managed account, and terminate any remaining processes: upon expiration of the grace period, the managed account password is reset, any interactive logon sessions using the managed account are logged off, and any remaining processes are terminated.
 
 By default, each setting in LAPS policies is set to *Not configured*, which means the addition of these new settings won't change the behavior of your existing policies. To make use of the new settings and options, you can create new profiles or edit your existing profiles.
@@ -4517,7 +4517,7 @@ For more information, see:
 
 #### New granular RBAC controls for Intune endpoint security
 
-We've begun to replace the role-based access control (RBAC) rights to endpoint security policies that are granted by the *Security baselines* permission with a series of more granular permissions for specific endpoint security tasks. This change can help you assign the specific rights your Intune admins require to do specific jobs instead of relying on either the [built-in](../fundamentals/role-based-access-control/overview#built-in-roles)*Endpoint Security Manager* role or a [custom role](../fundamentals/role-based-access-control/create-custom-role) that includes the *Security baseline* permission. Prior to this change, the *Security baseline* permission grants rights across all endpoint security policies.
+We've begun to replace the role-based access control (RBAC) rights to endpoint security policies that are granted by the *Security baselines* permission with a series of more granular permissions for specific endpoint security tasks. This change can help you assign the specific rights your Intune admins require to do specific jobs instead of relying on either the [built-in](../fundamentals/role-based-access-control/overview#built-in-roles) *Endpoint Security Manager* role or a [custom role](../fundamentals/role-based-access-control/create-custom-role) that includes the *Security baseline* permission. Prior to this change, the *Security baseline* permission grants rights across all endpoint security policies.
 
 The following new RBAC permissions are available for endpoint security workloads:
 
@@ -6324,7 +6324,7 @@ For information about the settings catalog, see [Use the settings catalog to con
 
 #### Mvision Mobile is now Trellix Mobile Security
 
-The Intune [Mobile Threat Defense partner](../device-security/mobile-threat-defense/overview)**Mvision Mobile** has transitioned to **Trellix Mobile Security**. With this change, we've updated our documentation and the Intune admin center UI. For example, the *Mvision Mobile connector* is now *Trellix Mobile Security*. Existing installs of the Mvision Mobile connector also update to Trellix Mobile Security.
+The Intune [Mobile Threat Defense partner](../device-security/mobile-threat-defense/overview) **Mvision Mobile** has transitioned to **Trellix Mobile Security**. With this change, we've updated our documentation and the Intune admin center UI. For example, the *Mvision Mobile connector* is now *Trellix Mobile Security*. Existing installs of the Mvision Mobile connector also update to Trellix Mobile Security.
 
 If you have questions about this change, reach out to your Trellix Mobile Security representative.
 
@@ -6685,7 +6685,7 @@ When updating or deploying new certificate profiles to take advantage of this ne
 
 With this update, be aware of the following limitations on Windows devices:
 
-- 4096-bit key storage is supported only in the *Software Key Storage Provider*(KSP). The following don't support storing keys of this size:
+- 4096-bit key storage is supported only in the *Software Key Storage Provider* (KSP). The following don't support storing keys of this size:
     - The hardware TPM (Trusted Platform Module). As a workaround you can use the Software KSP for key storage.
     - Windows Hello for Business. There isn't a workaround at this time.
 

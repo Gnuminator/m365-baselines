@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/intune/endpoint-analytics/app-reliability
-read_on: 2026-12-12
-checked_on: 2026-12-12
+read_on: 2026-12-14
+checked_on: 2026-12-14
 etag: "Ej6P5XpXeZxv0IYLoW/vjkMFh/I="
 last_modified: Fri, 04 Dec 2026 08:29:50 GMT
 learn_updated_at: 2026-04-16T16:28:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/endpoint-analytics/app-reliability
-sha256: 47ebd23a8c3cab84582c23cb571b4c77772b3c760d76a850bc8a642fb10754a8
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: 6068f9c460a6bdeb13b3a6288151dc107ed044b90d01401e0e50a51a4c2897f1
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Application Reliability Report in Endpoint Analytics - Microsoft Intune
 
@@ -53,7 +53,7 @@ For each application in the report, the following data is provided:
 - **App display name**: The `friendly name` of the application reported in the file manifest. This column is hidden by default since the data isn't always available.
 - **App publisher**: The publisher of the executable reported in the file manifest. Limited cleanup occurs on the app publisher. For instance, `Microsoft Corporation` and `microsoft corporation` are collapsed during cleanup. However, app metadata isn't added or modified in cases where it's unavailable, null, or potentially inaccurate.
 - **Active devices (14 days)**: The total number of your tenant's enrolled devices that have launched this app at least once in the past 14 days.
-- **Total usage duration (14 days)**: The cumulative usage duration of the application across all your tenant's enrolled devices over the past 14 days. **Engagement time** is used to determine usage duration. **Engagement time**is composed of both:
+- **Total usage duration (14 days)**: The cumulative usage duration of the application across all your tenant's enrolled devices over the past 14 days. **Engagement time** is used to determine usage duration. **Engagement time** is composed of both:
     - Interactive time: The time when the user is actively engaging with an application, such as browsing the web
     - Keep-alive time: Time when the application is requesting a keep-alive from the OS, such as when presenting a PowerPoint or watching a video.
 - **Total crashes (14 days)**: The total number of application crash events reported across all enrolled devices in your tenant over the past 14 days.

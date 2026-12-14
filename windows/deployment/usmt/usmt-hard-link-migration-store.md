@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/windows/deployment/usmt/usmt-hard-link-migration-store
-read_on: 2026-12-12
-checked_on: 2026-12-12
+read_on: 2026-12-14
+checked_on: 2026-12-14
 etag: "jgJh9VXHbIHEz/P5vNqlHtiQW3I="
 last_modified: Sat, 05 Dec 2026 09:00:23 GMT
 learn_updated_at: 2025-06-04T22:40:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/windows/deployment/usmt/usmt-hard-link-migration-store
-sha256: f718e2d69245941cc23e76e3c0eaedc2212106ab8918495dea650e2827c0b822
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: 938ac4b0170c53baee457ac22040e1717bef81a84d47e78db80c40f4a1f3e0d7
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Hard-Link Migration Store
 
@@ -139,8 +139,8 @@ A new section in the `Config.xml` file allows optional configuration of some of 
 | **&lt;Policies&gt;** | This element contains elements that describe the policies that USMT follows while creating a migration store. |
 | **&lt;HardLinkStoreControl&gt;** | This element contains elements that describe how to handle files during the creation of a hard link migration store. |
 | **&lt;fileLocked&gt;** | This element contains elements that describe how to handle files that are locked for editing. |
-| **&lt;createHardLink&gt;** | This element defines a standard MigXML pattern that describes file paths where hard links should be created, even if the file is locked for editing by another application.Syntax: `<createHardLink>` [pattern] `</createHardLink>` |
-| **&lt;errorHardLink&gt;** | This element defines a standard MigXML pattern that describes file paths where hard links shouldn't be created, if the file is locked for editing by another application.`<errorHardLink>` [pattern] `</errorHardLink>` |
+| **&lt;createHardLink&gt;** | This element defines a standard MigXML pattern that describes file paths where hard links should be created, even if the file is locked for editing by another application. Syntax: `<createHardLink>` [pattern] `</createHardLink>` |
+| **&lt;errorHardLink&gt;** | This element defines a standard MigXML pattern that describes file paths where hard links shouldn't be created, if the file is locked for editing by another application. `<errorHardLink>` [pattern] `</errorHardLink>` |
 
 Important
 

@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/intune/solutions/end-to-end-guides/macos-endpoints-get-started
-read_on: 2026-12-12
-checked_on: 2026-12-12
+read_on: 2026-12-14
+checked_on: 2026-12-14
 etag: "QA4t5N7eT02XPOSM2MbxkWM5QTE="
 last_modified: Fri, 04 Dec 2026 02:50:41 GMT
 learn_updated_at: 2026-11-06T18:35:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/solutions/end-to-end-guides/macos-endpoints-get-started
-sha256: bafc5fa04f6e0fbe5e6d052c0112ac62cdf5097c60c7c5d24735ec1a56da9be8
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: a5dc5fc73c65b18e54e0be901044930f0c0fb05cff21242bf46b0cf2e9649928
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Get started with macOS endpoints - Microsoft Intune
 
@@ -209,7 +209,7 @@ To create these policies, in the [Microsoft Intune admin center](https://go.micr
         | Extension Identifier | `com.microsoft.CompanyPortalMac.ssoextension` |
         | Team Identifier | `UBF8T346G9` |
         | Type | Redirect |
-        | URLs | `https://login.microsoftonline.com``https://login.microsoft.com``https://sts.windows.net``https://login.partner.microsoftonline.cn``https://login.chinacloudapi.cn``https://login.microsoftonline.us``https://login-us.microsoftonline.com` |
+        | URLs | `https://login.microsoftonline.com` `https://login.microsoft.com` `https://sts.windows.net` `https://login.partner.microsoftonline.cn` `https://login.chinacloudapi.cn` `https://login.microsoftonline.us` `https://login-us.microsoftonline.com` |
     - Configure the following optional settings:
 
         | Key | Type | Value |

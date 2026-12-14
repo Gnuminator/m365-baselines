@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/azure/sentinel/roles
-read_on: 2026-12-12
-checked_on: 2026-12-12
+read_on: 2026-12-14
+checked_on: 2026-12-14
 etag: "8LQgRS1H0xp6O6M6vlnykkrGOaY="
 last_modified: Sat, 05 Dec 2026 08:38:51 GMT
 learn_updated_at: 2026-12-05T08:32:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/azure/sentinel/roles
-sha256: 035e405f35a24ef04184848a044d6e2573e843ce3cc946b0365f7a2f31a993af
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: e0db8181839792b91de0fb92147320640ba6fbec24b3232c9ad0629b941a298a
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Roles and permissions in the Microsoft Sentinel platform
 
@@ -75,15 +75,15 @@ Users with particular job requirements might need to be assigned other roles or 
 | **Manage content from Content hub** | [Microsoft Sentinel Contributor](/en-us/azure/role-based-access-control/built-in-roles#microsoft-sentinel-contributor) at the resource group level |
 | **Automate responses with playbooks** | [Microsoft Sentinel Playbook Operator](/en-us/azure/role-based-access-control/built-in-roles#microsoft-sentinel-playbook-operator), to run playbooks, and [Logic App Contributor](/en-us/azure/role-based-access-control/built-in-roles/integration#logic-app-contributor) to create/edit playbooks.  Microsoft Sentinel uses playbooks for automated threat response. Playbooks are built on Azure Logic Apps, and are a separate Azure resource. For specific members of your security operations team, you might want to assign the ability to use Logic Apps for Security Orchestration, Automation, and Response (SOAR) operations. |
 | **Allow Microsoft Sentinel to run playbooks via automation** | Service account needs explicit permissions to playbook resource group; your account needs [Owner](/en-us/azure/role-based-access-control/built-in-roles#owner) permissions to assign these. Microsoft Sentinel uses a special service account to run incident-trigger playbooks manually or to call them from automation rules. The use of this account (as opposed to your user account) increases the security level of the service. For an automation rule to run a playbook, this account must be granted explicit permissions to the resource group where the playbook resides. At that point, any automation rule can run any playbook in that resource group. |
-| **Guest users assign incidents** | [Directory Reader](/en-us/entra/identity/role-based-access-control/permissions-reference) AND [Microsoft Sentinel Responder](/en-us/azure/role-based-access-control/built-in-roles#microsoft-sentinel-responder)The Directory Reader role isn't an Azure role but a Microsoft Entra ID role, and regular (nonguest) users have this role assigned by default. |
+| **Guest users assign incidents** | [Directory Reader](/en-us/entra/identity/role-based-access-control/permissions-reference) AND [Microsoft Sentinel Responder](/en-us/azure/role-based-access-control/built-in-roles#microsoft-sentinel-responder) The Directory Reader role isn't an Azure role but a Microsoft Entra ID role, and regular (nonguest) users have this role assigned by default. |
 | **Create/delete workbooks** | [Microsoft Sentinel Contributor](/en-us/azure/role-based-access-control/built-in-roles#microsoft-sentinel-contributor) or a lesser Microsoft Sentinel role AND [Workbook Contributor](/en-us/azure/role-based-access-control/built-in-roles#workbook-contributor) |
 
 ### Other Azure and Log Analytics roles
 
 When you assign Microsoft Sentinel-specific Azure roles, you might come across other Azure and Log Analytics roles that might be assigned to users for other purposes. These roles grant a wider set of permissions that include access to your Microsoft Sentinel workspace and other resources:
 
-- **Azure roles:**[Owner](/en-us/azure/role-based-access-control/built-in-roles#owner), [Contributor](/en-us/azure/role-based-access-control/built-in-roles#contributor), [Reader](/en-us/azure/role-based-access-control/built-in-roles#reader) – grant broad access across Azure resources.
-- **Log Analytics roles:**[Log Analytics Contributor](/en-us/azure/role-based-access-control/built-in-roles#log-analytics-contributor), [Log Analytics Reader](/en-us/azure/role-based-access-control/built-in-roles#log-analytics-reader) – grant access to Log Analytics workspaces.
+- **Azure roles:** [Owner](/en-us/azure/role-based-access-control/built-in-roles#owner), [Contributor](/en-us/azure/role-based-access-control/built-in-roles#contributor), [Reader](/en-us/azure/role-based-access-control/built-in-roles#reader) – grant broad access across Azure resources.
+- **Log Analytics roles:** [Log Analytics Contributor](/en-us/azure/role-based-access-control/built-in-roles#log-analytics-contributor), [Log Analytics Reader](/en-us/azure/role-based-access-control/built-in-roles#log-analytics-reader) – grant access to Log Analytics workspaces.
 
 Important
 
@@ -109,14 +109,14 @@ Microsoft Entra ID roles provide broad access across all content in the data lak
 
 | Permission type | Supported roles |
 | --- | --- |
-| **Read access across all workspaces** | Use any of the following Microsoft Entra ID roles: - [Global reader](/en-us/entra/identity/role-based-access-control/permissions-reference#global-reader)- [Security reader](/en-us/azure/role-based-access-control/built-in-roles/security#security-reader)- [Security operator](/en-us/entra/identity/role-based-access-control/permissions-reference#security-operator) - [Security administrator](/en-us/entra/identity/role-based-access-control/permissions-reference#security-administrator) - [Global administrator](/en-us/entra/identity/role-based-access-control/permissions-reference#global-administrator) |
+| **Read access across all workspaces** | Use any of the following Microsoft Entra ID roles: - [Global reader](/en-us/entra/identity/role-based-access-control/permissions-reference#global-reader) - [Security reader](/en-us/azure/role-based-access-control/built-in-roles/security#security-reader) - [Security operator](/en-us/entra/identity/role-based-access-control/permissions-reference#security-operator) - [Security administrator](/en-us/entra/identity/role-based-access-control/permissions-reference#security-administrator) - [Global administrator](/en-us/entra/identity/role-based-access-control/permissions-reference#global-administrator) |
 
 Alternatively, you might want to assign the ability to read tables from within a specific workspace. In such cases, use one of the following:
 
 | Tasks | Permissions |
 | --- | --- |
-| **Read permissions on the [system tables](https://go.microsoft.com/fwlink/?linkid=2325420)** | Use a [custom Microsoft Defender XDR unified RBAC role with](/en-us/defender-xdr/custom-permissions-details)*[security data basics (read)](/en-us/defender-xdr/custom-permissions-details)* permissions over the Microsoft Sentinel data collection. |
-| **Read permissions on any other workspace enabled for Microsoft Sentinel in the data lake** | Use one of the following built-in roles in Azure RBAC for permissions on that workspace: - [Log Analytics Reader](/en-us/azure/role-based-access-control/built-in-roles/monitor#log-analytics-reader)- [Log Analytics Contributor](/en-us/azure/role-based-access-control/built-in-roles/monitor#log-analytics-contributor)- [Microsoft Sentinel Contributor](/en-us/azure/role-based-access-control/built-in-roles/security#microsoft-sentinel-contributor)- [Microsoft Sentinel Reader](/en-us/azure/role-based-access-control/built-in-roles/security#microsoft-sentinel-reader)- [Reader](/en-us/azure/role-based-access-control/built-in-roles/general#reader)- [Contributor](/en-us/azure/role-based-access-control/built-in-roles/privileged#contributor)- [Owner](/en-us/azure/role-based-access-control/built-in-roles/privileged#owner) |
+| **Read permissions on the [system tables](https://go.microsoft.com/fwlink/?linkid=2325420)** | Use a [custom Microsoft Defender XDR unified RBAC role with](/en-us/defender-xdr/custom-permissions-details) *[security data basics (read)](/en-us/defender-xdr/custom-permissions-details)* permissions over the Microsoft Sentinel data collection. |
+| **Read permissions on any other workspace enabled for Microsoft Sentinel in the data lake** | Use one of the following built-in roles in Azure RBAC for permissions on that workspace: - [Log Analytics Reader](/en-us/azure/role-based-access-control/built-in-roles/monitor#log-analytics-reader) - [Log Analytics Contributor](/en-us/azure/role-based-access-control/built-in-roles/monitor#log-analytics-contributor) - [Microsoft Sentinel Contributor](/en-us/azure/role-based-access-control/built-in-roles/security#microsoft-sentinel-contributor) - [Microsoft Sentinel Reader](/en-us/azure/role-based-access-control/built-in-roles/security#microsoft-sentinel-reader) - [Reader](/en-us/azure/role-based-access-control/built-in-roles/general#reader) - [Contributor](/en-us/azure/role-based-access-control/built-in-roles/privileged#contributor) - [Owner](/en-us/azure/role-based-access-control/built-in-roles/privileged#owner) |
 
 ### Microsoft Sentinel data lake write permissions
 
@@ -124,15 +124,15 @@ Microsoft Entra ID roles provides broad access across all workspaces in the data
 
 | Permission type | Supported roles |
 | --- | --- |
-| **Write to tables in the analytics tier using KQL jobs or notebooks** | Use one of the following Microsoft Entra ID roles:  - [Security operator](/en-us/entra/identity/role-based-access-control/permissions-reference#security-operator)- [Security administrator](/en-us/entra/identity/role-based-access-control/permissions-reference#security-administrator)- [Global administrator](/en-us/entra/identity/role-based-access-control/permissions-reference#global-administrator) |
-| **Write to tables in the Microsoft Sentinel data lake** | Use one of the following Microsoft Entra ID roles: - [Security operator](/en-us/entra/identity/role-based-access-control/permissions-reference#security-operator)- [Security administrator](/en-us/entra/identity/role-based-access-control/permissions-reference#security-administrator)- [Global administrator](/en-us/entra/identity/role-based-access-control/permissions-reference#global-administrator) |
+| **Write to tables in the analytics tier using KQL jobs or notebooks** | Use one of the following Microsoft Entra ID roles:  - [Security operator](/en-us/entra/identity/role-based-access-control/permissions-reference#security-operator) - [Security administrator](/en-us/entra/identity/role-based-access-control/permissions-reference#security-administrator) - [Global administrator](/en-us/entra/identity/role-based-access-control/permissions-reference#global-administrator) |
+| **Write to tables in the Microsoft Sentinel data lake** | Use one of the following Microsoft Entra ID roles: - [Security operator](/en-us/entra/identity/role-based-access-control/permissions-reference#security-operator) - [Security administrator](/en-us/entra/identity/role-based-access-control/permissions-reference#security-administrator) - [Global administrator](/en-us/entra/identity/role-based-access-control/permissions-reference#global-administrator) |
 
 Alternatively, you might want to assign the ability to write output to a specific workspace. This can include the ability to configure connectors to that workspace, modifying retention settings for tables in the workspace, or creating, updating, and deleting custom tables in that workspace. In such cases, use one of the following:
 
 | Tasks | Permissions |
 | --- | --- |
-| **Update [system tables](https://go.microsoft.com/fwlink/?linkid=2325420) in the data lake** | Use a [custom Microsoft Defender XDR unified RBAC role with](https://aka.ms/data-lake-custom-urbac)*[data (manage)](https://aka.ms/data-lake-custom-urbac)* permissions over the Microsoft Sentinel data collection. |
-| **For any other Microsoft Sentinel workspace in the data lake** | Use any built-in or custom role that includes the following Azure RBAC [Microsoft operational insights](/en-us/azure/role-based-access-control/permissions/monitor#microsoftoperationalinsights) permissions on that workspace: - *microsoft.operationalinsights/workspaces/write* - *microsoft.operationalinsights/workspaces/tables/write* - *microsoft.operationalinsights/workspaces/tables/delete*For example, built-in roles that include these permissions [Log Analytics Contributor](/en-us/azure/role-based-access-control/built-in-roles/monitor#log-analytics-contributor), [Owner](/en-us/azure/role-based-access-control/built-in-roles/privileged#owner), and [Contributor](/en-us/azure/role-based-access-control/built-in-roles/privileged#contributor). |
+| **Update [system tables](https://go.microsoft.com/fwlink/?linkid=2325420) in the data lake** | Use a [custom Microsoft Defender XDR unified RBAC role with](https://aka.ms/data-lake-custom-urbac) *[data (manage)](https://aka.ms/data-lake-custom-urbac)* permissions over the Microsoft Sentinel data collection. |
+| **For any other Microsoft Sentinel workspace in the data lake** | Use any built-in or custom role that includes the following Azure RBAC [Microsoft operational insights](/en-us/azure/role-based-access-control/permissions/monitor#microsoftoperationalinsights) permissions on that workspace: - *microsoft.operationalinsights/workspaces/write* - *microsoft.operationalinsights/workspaces/tables/write* - *microsoft.operationalinsights/workspaces/tables/delete* For example, built-in roles that include these permissions [Log Analytics Contributor](/en-us/azure/role-based-access-control/built-in-roles/monitor#log-analytics-contributor), [Owner](/en-us/azure/role-based-access-control/built-in-roles/privileged#owner), and [Contributor](/en-us/azure/role-based-access-control/built-in-roles/privileged#contributor). |
 
 ### Manage jobs in the Microsoft Sentinel data lake
 

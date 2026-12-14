@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/defender-endpoint/mac-install-with-intune
-read_on: 2026-12-12
-checked_on: 2026-12-12
-etag: "qSClXuoz51YqDvnbwinXi8IDShE="
-last_modified: Sat, 05 Dec 2026 09:22:06 GMT
-learn_updated_at: 2026-12-05T08:32:00.0000000Z
+read_on: 2026-12-14
+checked_on: 2026-12-14
+etag: "v0XIrFIRQDhXJkGLIK/aJBdBitM="
+last_modified: Mon, 14 Dec 2026 09:31:39 GMT
+learn_updated_at: 2026-12-14T08:35:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/defender-endpoint/mac-install-with-intune
-sha256: 80936f22f789dd4018e99e4b3f306b420c6ae1bac00211e71ddbb520581326c7
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: 2b6db410f318c03e3a92b035747ed1b1e11cace523dc71fa460f710b375b74a9
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Deploy Microsoft Defender for Endpoint on macOS with Intune - Microsoft Defender for Endpoint
 
@@ -86,9 +86,9 @@ macOS supports only one network filter `.mobileconfig` file. Adding multiple net
 
 Create a **custom configuration profile** by using the common settings described in Create system configuration profiles. Use these profile-specific settings:
 
-- **Basics**tab:
+- **Basics** tab:
     - **Name**: Enter a descriptive name, such as `macOS network filter`.
-- **Configuration settings**tab:
+- **Configuration settings** tab:
     - **Configuration profile name**: Enter a descriptive name for the profile.
     - **Deployment channel**: Select **Device channel**.
     - **Configuration profile file**: Select the `netfilter.mobileconfig` file that you downloaded.
@@ -105,9 +105,9 @@ Download [fulldisk.mobileconfig](https://raw.githubusercontent.com/microsoft/mda
 
 Create a **custom configuration profile** by using the common settings described in Create system configuration profiles. Use these profile-specific settings:
 
-- **Basics**tab:
+- **Basics** tab:
     - **Name**: Enter a descriptive name, such as `macOS full disk access`.
-- **Configuration settings**tab:
+- **Configuration settings** tab:
     - **Configuration profile name**: Enter a descriptive name for the profile.
     - **Deployment channel**: Select **Device channel**.
     - **Configuration profile file**: Select the `fulldisk.mobileconfig` file that you downloaded.
@@ -126,9 +126,9 @@ Download [background_services.mobileconfig](https://raw.githubusercontent.com/mi
 
 Create a **custom configuration profile** by using the common settings described in Create system configuration profiles. Use these profile-specific settings:
 
-- **Basics**tab:
+- **Basics** tab:
     - **Name**: Enter a descriptive name, such as `macOS background services`.
-- **Configuration settings**tab:
+- **Configuration settings** tab:
     - **Configuration profile name**: Enter a descriptive name for the profile.
     - **Deployment channel**: Select **Device channel**.
     - **Configuration profile file**: Select the `background_services.mobileconfig` file that you downloaded.
@@ -145,9 +145,9 @@ To hide notifications from users, change `ShowInNotificationCenter` from `true` 
 
 Create a **custom configuration profile** by using the common settings described in Create system configuration profiles. Use these profile-specific settings:
 
-- **Basics**tab:
+- **Basics** tab:
     - **Name**: Enter a descriptive name, such as `macOS notifications consent`.
-- **Configuration settings**tab:
+- **Configuration settings** tab:
     - **Configuration profile name**: Enter a descriptive name for the profile.
     - **Deployment channel**: Select **Device channel**.
     - **Configuration profile file**: Select the `notif.mobileconfig` file that you downloaded.
@@ -160,9 +160,9 @@ Download [accessibility.mobileconfig](https://raw.githubusercontent.com/microsof
 
 Create a **custom configuration profile** by using the common settings described in Create system configuration profiles. Use these profile-specific settings:
 
-- **Basics**tab:
+- **Basics** tab:
     - **Name**: Enter a descriptive name, such as `macOS accessibility settings`.
-- **Configuration settings**tab:
+- **Configuration settings** tab:
     - **Configuration profile name**: Enter a descriptive name for the profile.
     - **Deployment channel**: Select **Device channel**.
     - **Configuration profile file**: Select the `accessibility.mobileconfig` file that you downloaded.
@@ -177,9 +177,9 @@ Download [bluetooth.mobileconfig](https://raw.githubusercontent.com/microsoft/md
 
 Create a **custom configuration profile** by using the common settings described in Create system configuration profiles. Use these profile-specific settings:
 
-- **Basics**tab:
+- **Basics** tab:
     - **Name**: Enter a descriptive name, such as `macOS Bluetooth consent`.
-- **Configuration settings**tab:
+- **Configuration settings** tab:
     - **Configuration profile name**: Enter a descriptive name for the profile.
     - **Deployment channel**: Select **Device channel**.
     - **Configuration profile file**: Select the `bluetooth.mobileconfig` file that you downloaded.
@@ -206,9 +206,9 @@ The sample `com.microsoft.autoupdate2.mobileconfig` file is configured for Curre
 
 Create a **custom configuration profile** by using the common settings described in Create system configuration profiles. Use these profile-specific settings:
 
-- **Basics**tab:
+- **Basics** tab:
     - **Name**: Enter a descriptive name, such as `macOS Microsoft AutoUpdate`.
-- **Configuration settings**tab:
+- **Configuration settings** tab:
     - **Configuration profile name**: Enter a descriptive name for the profile.
     - **Deployment channel**: Select **Device channel**.
     - **Configuration profile file**: Select the `com.microsoft.autoupdate2.mobileconfig` file that you downloaded.
@@ -245,9 +245,9 @@ To create this profile, copy the code for the [Intune recommended profile](mac-p
 
 Create a custom configuration profile by using the common settings described in Create system configuration profiles. Use these profile-specific settings:
 
-- **Basics**tab:
+- **Basics** tab:
     - **Name**: Enter a descriptive name, such as `macOS Microsoft Defender preferences`.
-- **Configuration settings**tab:
+- **Configuration settings** tab:
     - **Configuration profile name**: Enter `com.microsoft.wdav`.
     - **Deployment channel**: Select **Device channel**.
     - **Configuration profile file**: Select the `com.microsoft.wdav.xml` file that you created.
@@ -326,9 +326,9 @@ This profile contains license information for Microsoft Defender for Endpoint.
 
 Create a **custom configuration profile** by using the common settings described in Create system configuration profiles. Use these profile-specific settings:
 
-- **Basics**tab:
+- **Basics** tab:
     - **Name**: Enter a descriptive name, such as `Microsoft Defender for Endpoint onboarding for macOS`.
-- **Configuration settings**tab:
+- **Configuration settings** tab:
     - **Configuration profile name**: Enter a descriptive name for the profile.
     - **Deployment channel**: Select **Device channel**.
     - **Configuration profile file**: Select the `WindowsDefenderATPOnboarding.xml` file that you extracted from the onboarding package.

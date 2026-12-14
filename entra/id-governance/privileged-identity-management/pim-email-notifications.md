@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/entra/id-governance/privileged-identity-management/pim-email-notifications
-read_on: 2026-12-12
-checked_on: 2026-12-12
+read_on: 2026-12-14
+checked_on: 2026-12-14
 etag: "4mvPdhrVNmaCMdWXobmVoAemaHE="
 last_modified: Sat, 05 Dec 2026 09:51:21 GMT
 learn_updated_at: 2026-04-24T05:08:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/id-governance/privileged-identity-management/pim-email-notifications
-sha256: ab837dbb754e12b1ea10054f9d783e2cfa2748092855e71717f4580f884be863
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: 0a42428eae4199bb767f67a554733652b8649af4c68f4abf7d36f0b708750041
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Email notifications in Privileged Identity Management (PIM) - Microsoft Entra ID Governance
 
@@ -62,9 +62,9 @@ Who receives these emails for Microsoft Entra roles depends on your role, the ev
 
 | User | Role activation is pending approval | Role activation request is completed | PIM is enabled |
 | --- | --- | --- | --- |
-| Privileged Role Administrator(Activated) | Yes(only if no explicit approvers are specified) | Yes\* | Yes |
-| Security Administrator(Activated) | No | Yes\* | Yes |
-| Global Administrator(Activated) | No | Yes\* | Yes |
+| Privileged Role Administrator (Activated) | Yes (only if no explicit approvers are specified) | Yes\* | Yes |
+| Security Administrator (Activated) | No | Yes\* | Yes |
+| Global Administrator (Activated) | No | Yes\* | Yes |
 
 \* If the [**Notifications** setting](pim-how-to-change-default-settings) is set to **Enable**.
 

@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/azure/sentinel/geographical-availability-data-residency
-read_on: 2026-12-12
-checked_on: 2026-12-12
+read_on: 2026-12-14
+checked_on: 2026-12-14
 etag: "Z0l83UB1rRvwTS+HVBo2OEvCSU4="
 last_modified: Tue, 08 Dec 2026 00:23:14 GMT
 learn_updated_at: 2026-12-07T23:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/azure/sentinel/geographical-availability-data-residency
-sha256: f52a72c9081c2d0122b1fa7ce3e4a6b1e88ef2f33712d7924ba8f5dddc98ea77
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: 22f4b3271da326f8b6b2c63cf2d727e1a3281b28fae1ed565ce9ff4cc17d89dd
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Geographical availability and data residency in Microsoft Sentinel
 
@@ -49,25 +49,25 @@ For September 2026 onboarding, use the column that matches the onboarding experi
 
 | Continent | Country/Region | SIEM supported region | Data lake: separate onboarding, September 2025 to September 2026 | Data lake: workspace built-in lake tier onboarding, on or after September 2026 |
 | --- | --- | --- | --- | --- |
-| **North America** | **Canada** | • Canada Central• Canada East | • Canada Central | • Canada Central• Canada East |
-|  | **United States** | • Central US• East US• East US 2• East US 2 EUAP• North Central US• South Central US• West US• West US 2• West US 3• West Central US**Azure government**• USGov Arizona• USGov Virginia• USNat East• USNat West• USSec East• USSec West | • Central US• East US• East US 2• East US 2 EUAP• North Central US• South Central US• West US 2 | • Central US• East US• East US 2• East US 2 EUAP• North Central US• South Central US• West US• West US 2• West US 3 |
-| **South America** | **Brazil** | • Brazil South• Brazil Southeast | Not supported | • Brazil South• Brazil Southeast |
+| **North America** | **Canada** | • Canada Central • Canada East | • Canada Central | • Canada Central • Canada East |
+|  | **United States** | • Central US• East US• East US 2• East US 2 EUAP• North Central US• South Central US• West US• West US 2• West US 3• West Central US **Azure government** • USGov Arizona • USGov Virginia • USNat East• USNat West• USSec East• USSec West | • Central US• East US• East US 2• East US 2 EUAP• North Central US• South Central US• West US 2 | • Central US• East US• East US 2• East US 2 EUAP• North Central US• South Central US• West US• West US 2• West US 3 |
+| **South America** | **Brazil** | • Brazil South • Brazil Southeast | Not supported | • Brazil South • Brazil Southeast |
 | **Asia and Middle East** |  | • East Asia• Southeast Asia | • Southeast Asia | • East Asia• Southeast Asia |
-|  | **India** | • Central India• Jio India West• Jio India Central | • Central India | • Central India• Jio India West |
+|  | **India** | • Central India • Jio India West• Jio India Central | • Central India | • Central India • Jio India West |
 |  | **Israel** | • Israel Central | • Israel Central | • Israel Central |
 |  | **Japan** | • Japan East• Japan West | • Japan East | • Japan East• Japan West |
-|  | **Korea** | • Korea Central• Korea South | Not supported | • Korea Central• Korea South |
+|  | **Korea** | • Korea Central • Korea South | Not supported | • Korea Central • Korea South |
 |  | **Qatar** | • Qatar Central | Not supported | Not supported |
-|  | **UAE** | • UAE Central• UAE North | • UAE North | • UAE Central• UAE North |
-| **Europe** |  | • North Europe• West Europe | • North Europe• West Europe | • North Europe• West Europe |
-|  | **France** | • France Central• France South | • France Central | • France Central• France South |
+|  | **UAE** | • UAE Central • UAE North | • UAE North | • UAE Central • UAE North |
+| **Europe** |  | • North Europe • West Europe | • North Europe • West Europe | • North Europe • West Europe |
+|  | **France** | • France Central • France South | • France Central | • France Central • France South |
 |  | **Germany** | • Germany West Central | • Germany West Central | • Germany West Central |
 |  | **Italy** | • Italy North | • Italy North | • Italy North |
 |  | **Norway** | • Norway East• Norway West | Not supported | • Norway East• Norway West |
 |  | **Sweden** | • Sweden Central | • Sweden Central | • Sweden Central |
-|  | **Switzerland** | • Switzerland North• Switzerland West | • Switzerland North | • Switzerland North• Switzerland West |
-|  | **UK** | • UK South• UK West | • UK South | • UK South• UK West |
-| **Australia** | **Australia** | • Australia CentralAustralia Central 2• Australia East• Australia Southeast | • Australia East | • Australia Central• Australia Central 2• Australia East• Australia Southeast |
+|  | **Switzerland** | • Switzerland North • Switzerland West | • Switzerland North | • Switzerland North • Switzerland West |
+|  | **UK** | • UK South • UK West | • UK South | • UK South • UK West |
+| **Australia** | **Australia** | • Australia Central Australia Central 2• Australia East• Australia Southeast | • Australia East | • Australia Central • Australia Central 2• Australia East• Australia Southeast |
 | **Africa** | **South Africa** | • South Africa North | • South Africa North | • South Africa North |
 
 Important

@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/entra/identity/users/groups-troubleshooting
-read_on: 2026-12-12
-checked_on: 2026-12-12
+read_on: 2026-12-14
+checked_on: 2026-12-14
 etag: "J5bTwJ0UIfkdhNaRacoiqtSK6ss="
 last_modified: Sat, 05 Dec 2026 09:42:53 GMT
 learn_updated_at: 2026-03-25T05:05:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/users/groups-troubleshooting
-sha256: 6f134062cf8f95980f21a29683078a9d99c75a996fcae4091f9ccd1e819b5ac2
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: d2a81d1fe81b5acc5f1ee94eac5ab6eafb339d783cd63b41dccbea6d1c5e31f3
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Fix problems with dynamic membership groups - Microsoft Entra ID
 
@@ -74,6 +74,6 @@ Typically, directories with small numbers of users see the dynamic membership gr
 
 | Rule parser error | Error usage | Corrected usage |
 | --- | --- | --- |
-| Error: Attribute not supported. | (user.invalidProperty -eq "Value") | (user.department -eq "value")Make sure the attribute is on the [supported properties list](groups-dynamic-membership#supported-properties). |
-| Error: Operator isn't supported on attribute. | (user.accountEnabled -contains true) | (user.accountEnabled -eq true)The operator used isn't supported for the property type (in this example, -contains can't be used on type boolean). Use the correct operators for the property type. |
-| Error: Query compilation error. | 1. (user.department -eq "Sales") (user.department -eq "Marketing")2. (user.userPrincipalName -match "\*@domain.ext") | 1. Missing operator. Use -and or -or to join predicates(user.department -eq "Sales") -or (user.department -eq "Marketing")2. Error in regular expression used with -match(user.userPrincipalName -match ".\*@domain.ext")or alternatively: (user.userPrincipalName -match "@domain.ext$") |
+| Error: Attribute not supported. | (user.invalidProperty -eq "Value") | (user.department -eq "value") Make sure the attribute is on the [supported properties list](groups-dynamic-membership#supported-properties). |
+| Error: Operator isn't supported on attribute. | (user.accountEnabled -contains true) | (user.accountEnabled -eq true) The operator used isn't supported for the property type (in this example, -contains can't be used on type boolean). Use the correct operators for the property type. |
+| Error: Query compilation error. | 1. (user.department -eq "Sales") (user.department -eq "Marketing") 2. (user.userPrincipalName -match "\*@domain.ext") | 1. Missing operator. Use -and or -or to join predicates (user.department -eq "Sales") -or (user.department -eq "Marketing") 2. Error in regular expression used with -match (user.userPrincipalName -match ".\*@domain.ext") or alternatively: (user.userPrincipalName -match "@domain.ext$") |

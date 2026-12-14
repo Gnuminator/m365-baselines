@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/autopilot/dfci-management
-read_on: 2026-12-12
-checked_on: 2026-12-12
+read_on: 2026-12-14
+checked_on: 2026-12-14
 etag: "aye0TY4zVKcxfG/+fGJbcWvndFo="
 last_modified: Fri, 04 Dec 2026 05:35:56 GMT
 learn_updated_at: 2026-11-12T23:35:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/autopilot/dfci-management
-sha256: be67e8e18dddd5c8b7f7899d9da1a0f627731ad10c2aef2789bf7df064d351b3
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: be5a2bac0c05555a8bcaea83b1a2a5e2f96d2af5c9a9868fc4309c922db43363
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # DFCI Management
 
@@ -71,7 +71,7 @@ To identify whether a device is DFCI ready, the following Intune Graph API call 
 
 `managedDevice/deviceFirmwareConfigurationInterfaceManaged`
 
-For more information, see [Intune devices and apps API overview](/en-us/graph/intune-concept-overview) and [Working with Intune in Microsoft Graph](/en-us/graph/api/resources/intune-graph-overview).
+For more information, see [Intune devices and apps API overview](/en-us/graph/intune-concept-overview) and [Working with Intune in Microsoft Graph](/en-us/graph/api/resources/intune-graph-overview) .
 
 ## OEMs that support DFCI
 

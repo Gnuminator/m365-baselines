@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/entra/identity/conditional-access/concept-conditional-access-cloud-apps
-read_on: 2026-12-12
-checked_on: 2026-12-12
+read_on: 2026-12-14
+checked_on: 2026-12-14
 etag: "S1GEIiazoZUS0MWDqIo+or3/0lA="
 last_modified: Sat, 05 Dec 2026 08:55:08 GMT
 learn_updated_at: 2026-11-17T08:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/conditional-access/concept-conditional-access-cloud-apps
-sha256: 24101889cfd07ba843adc03882734bd5b4f9b3b7e652aa88770242c92c0dab33
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: 7364a6e4fd4d9876454b14752a5fdb0abee18512e0915298e362cf4f72d73d38
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Targeting Resources in Conditional Access Policies - Microsoft Entra ID
 
@@ -159,7 +159,7 @@ Most apps have a similar dependency, which is why these low privilege scopes wer
 - Native clients and Single page applications (SPAs) have access to the following low privilege scopes:
     - Azure AD Graph: `email`, `offline_access`, `openid`, `profile`, `User.Read`
     - Microsoft Graph: `email`, `offline_access`, `openid`, `profile`, `User.Read`, `People.Read`
-- Confidential clients have access to the following low privilege scopes, if they're excluded from an **All resources**policy:
+- Confidential clients have access to the following low privilege scopes, if they're excluded from an **All resources** policy:
     - Azure AD Graph: `email`, `offline_access`, `openid`, `profile`, `User.Read`, `User.Read.All`,`User.ReadBasic.All`
     - Microsoft Graph: `email`, `offline_access`, `openid`, `profile`, `User.Read`, `User.Read.All`, `User.ReadBasic.All`, `People.Read`, `People.Read.All`, `GroupMember.Read.All`, `Member.Read.Hidden`
 
@@ -224,8 +224,8 @@ Note
 
 If admins apply a policy targeting user actions for registering security information and the user account is a guest from a [Microsoft personal account (MSA)](../../external-id/microsoft-account), the 'Require multifactor authentication' control requires the MSA user to register security information with the organization. If the guest user is from another provider such as [Google](../../external-id/google-federation), access is blocked.
 
-- **Register or join devices**: This user action enables admins to enforce Conditional Access policy when users [register](../devices/concept-device-registration) or [join](../devices/concept-directory-join)devices to Microsoft Entra ID. It lets admins configure multifactor authentication for registering or joining devices with more granularity than a tenant-wide policy. There are three key considerations with this user action:
-    - `Require multifactor authentication` and `Require auth strength`are the only access controls available with this user action and all others are disabled. This restriction prevents conflicts with access controls that are either dependent on Microsoft Entra device registration or not applicable to Microsoft Entra device registration.
+- **Register or join devices**: This user action enables admins to enforce Conditional Access policy when users [register](../devices/concept-device-registration) or [join](../devices/concept-directory-join) devices to Microsoft Entra ID. It lets admins configure multifactor authentication for registering or joining devices with more granularity than a tenant-wide policy. There are three key considerations with this user action:
+    - `Require multifactor authentication` and `Require auth strength` are the only access controls available with this user action and all others are disabled. This restriction prevents conflicts with access controls that are either dependent on Microsoft Entra device registration or not applicable to Microsoft Entra device registration.
         - Windows Hello for Business and device-bound passkeys aren't supported because those scenarios require the device to be already registered.
     - `Client apps`, `Filters for devices`, and `Device state` conditions aren't available with this user action because they're dependent on Microsoft Entra device registration to enforce Conditional Access policies.
 

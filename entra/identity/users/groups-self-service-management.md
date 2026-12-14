@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/entra/identity/users/groups-self-service-management
-read_on: 2026-12-12
-checked_on: 2026-12-12
+read_on: 2026-12-14
+checked_on: 2026-12-14
 etag: "2gvRT19clJB9uLt71jJiOUXJEYI="
 last_modified: Sat, 05 Dec 2026 09:19:08 GMT
 learn_updated_at: 2026-04-23T17:30:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/users/groups-self-service-management
-sha256: 5acfc110846248d5b5176803923bfd3ac55d47d4ea871d57cbe0ff628d0da9f6
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: fed53956fe1125979b8904da7696c03ca7ea0592224f5e255b635a7d3ebf5eaa
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Set up self-service group management - Microsoft Entra ID
 
@@ -28,9 +28,9 @@ Microsoft 365 groups provide collaboration opportunities for your users. You can
 
 | Groups created in | Security group default behavior | Microsoft 365 group default behavior |
 | --- | --- | --- |
-| [Microsoft Graph PowerShell](/en-us/entra/identity/users/groups-settings-v2-cmdlets) | Only owners can add members.Visible but not available to join in MyApp Groups Access Panel. | Open to join for all users. |
-| [Azure portal](https://portal.azure.com) | Only owners can add members.Visible but not available to join in My Groups portal.Owner isn't assigned automatically at group creation. | Open to join for all users. |
-| [My Groups portal](https://myaccount.microsoft.com/groups) | Users can manage groups and request access to join groups here.Membership options can be changed when a group is created. | Open to join for all users.Membership options can be changed when a group is created. |
+| [Microsoft Graph PowerShell](/en-us/entra/identity/users/groups-settings-v2-cmdlets) | Only owners can add members. Visible but not available to join in MyApp Groups Access Panel. | Open to join for all users. |
+| [Azure portal](https://portal.azure.com) | Only owners can add members. Visible but not available to join in My Groups portal. Owner isn't assigned automatically at group creation. | Open to join for all users. |
+| [My Groups portal](https://myaccount.microsoft.com/groups) | Users can manage groups and request access to join groups here. Membership options can be changed when a group is created. | Open to join for all users. Membership options can be changed when a group is created. |
 
 ## Self-service group management scenarios
 

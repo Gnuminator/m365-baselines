@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/defender-office-365/anti-spam-protection-about
-read_on: 2026-12-12
-checked_on: 2026-12-12
+read_on: 2026-12-14
+checked_on: 2026-12-14
 etag: "T2DVhOKbJ6coyxCUr1tQOuyfESE="
 last_modified: Sat, 05 Dec 2026 09:04:30 GMT
 learn_updated_at: 2026-12-05T08:32:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/defender-office-365/anti-spam-protection-about
-sha256: faf83055dddf3701b8ae41caa38c68c6b1364100278fefad33f83a86179d8848
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: 8412ab1a67444639db7a43dc8431b38f2c8bd8a9847ed4b3d7d7ef13855bbe10
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Anti-spam protection - Microsoft Defender for Office 365
 
@@ -85,7 +85,7 @@ You can use a condition or exception only once, but the condition or exception c
     - Users: `romain@contoso.com`
     - Groups: Executives
 
-    The policy is applied to `romain@contoso.com`*only* if he's also a member of the Executives group. Otherwise, the policy isn't applied to him.
+    The policy is applied to `romain@contoso.com` *only* if he's also a member of the Executives group. Otherwise, the policy isn't applied to him.
 
 ### Bulk complaint threshold (BCL) in anti-spam policies
 
@@ -122,7 +122,7 @@ These settings aren't configured in the default anti-spam policy by default, or 
     - A check mark (✔) indicates the action is available (not all actions are available for all verdicts).
     - An asterisk (^\*^) after the check mark indicates the default action for the spam filtering verdict.
 
-    | Action | Spam | Highconfidencespam | Phishing | Highconfidencephishing | Bulk |
+    | Action | Spam | High confidence spam | Phishing | High confidence phishing | Bulk |
     | --- | --- | --- | --- | --- | --- |
     | **Move message to Junk Email folder**: The message is delivered to the Junk Email folder in the mailbox.¹ | ✔^\*^ | ✔^\*^ | ✔ | ² | ✔^\*^ |
     | **Add X-header**: Adds an X-header to the message header and delivers the message to the mailbox.  You enter the X-header field name (not the value) in the available **Add this X-header text** box.  For **Spam** and **High confidence spam** verdicts, the message is moved to the Junk Email folder.¹ ³ | ✔ | ✔ | ✔ |  | ✔ |

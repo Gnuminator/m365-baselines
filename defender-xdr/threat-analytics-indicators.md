@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/defender-xdr/threat-analytics-indicators
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "8H5Al89LOFYeSarNmSMn/IfqTTQ="
-last_modified: Sat, 05 Dec 2026 09:24:09 GMT
-learn_updated_at: 2026-12-05T08:32:00.0000000Z
+etag: "30c30Rn6rfJ6+yCA6wZYq3FCHLY="
+last_modified: Mon, 14 Dec 2026 13:41:06 GMT
+learn_updated_at: 2026-12-14T08:35:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/defender-xdr/threat-analytics-indicators
 sha256: 8dd2891554c3eb0063ef535d104ddeecbe69bad6e3c27c8c4eb44e0b312f2eb3
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Access indicators in threat analytics in Microsoft Defender (preview) - Microsoft Defender XDR
 

@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/azure/sentinel/hunting
-read_on: 2026-12-12
-checked_on: 2026-12-12
+read_on: 2026-12-14
+checked_on: 2026-12-14
 etag: "X9H611GW3coZ7c+7ik2YTpOxYMY="
 last_modified: Sat, 05 Dec 2026 09:20:11 GMT
 learn_updated_at: 2026-12-05T08:32:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/azure/sentinel/hunting
-sha256: 5cfc9e4e56e7fc9fa3a99bef384cfe9858567fb981036bbf22a5ed2adf8684ba
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: e5ffd11babc4569b7f13c873de49c2ed1556e211b17dd4e5594aaba6fb2b99e6
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Hunting Capabilities in Microsoft Sentinel
 
@@ -163,9 +163,9 @@ The following table describes some methods of using Jupyter notebooks to help yo
 | Method | Description |
 | --- | --- |
 | **Data persistence, repeatability, and backtracking** | If you're working with many queries and results sets, you're likely to have some dead ends. You need to decide which queries and results to keep, and how to accumulate the useful results in a single report.  Use Jupyter Notebooks to save queries and data as you go, use variables to rerun queries with different values or dates, or save your queries to rerun on future investigations. |
-| **Scripting and programming** | Use Jupyter Notebooks to add programming to your queries, including: - *Declarative* languages like [Kusto Query Language (KQL)](/en-us/azure/kusto/query/) or SQL, to encode your logic in a single, possibly complex, statement.- *Procedural* programming languages, to run logic in a series of steps. Split your logic into steps to help you see and debug intermediate results, add functionality that might not be available in the query language, and reuse partial results in later processing steps. |
-| **Links to external data** | While Microsoft Sentinel tables have most telemetry and event data, Jupyter Notebooks can link to any data that's accessible over your network or from a file. Using Jupyter Notebooks allows you to include data such as: - Data in external services that you don't own, such as geolocation data or threat intelligence sources- Sensitive data that's stored only within your organization, such as human resource databases or lists of high-value assets- Data that you haven't yet migrated to the cloud. |
-| **Specialized data processing, machine learning, and visualization tools** | Jupyter Notebooks provides more visualizations, machine learning libraries, and data processing and transformation features. For example, use Jupyter Notebooks with the following [Python](https://python.org) capabilities:- [pandas](https://pandas.pydata.org/) for data processing, cleanup, and engineering- [Matplotlib](https://matplotlib.org), [HoloViews](https://holoviews.org), and [Plotly](https://plot.ly) for visualization- [NumPy](https://www.numpy.org) and [SciPy](https://www.scipy.org) for advanced numerical and scientific processing- [scikit-learn](https://scikit-learn.org/stable/index.html) for machine learning- [TensorFlow](https://www.tensorflow.org/), [PyTorch](https://pytorch.org), and [Keras](https://keras.io/) for deep learning**Tip**: Jupyter Notebooks supports multiple language kernels. Use *magics* to mix languages within the same notebook, by allowing the execution of individual cells using another language. For example, you can retrieve data using a PowerShell script cell, process the data in Python, and use JavaScript to render a visualization. |
+| **Scripting and programming** | Use Jupyter Notebooks to add programming to your queries, including: - *Declarative* languages like [Kusto Query Language (KQL)](/en-us/azure/kusto/query/) or SQL, to encode your logic in a single, possibly complex, statement. - *Procedural* programming languages, to run logic in a series of steps. Split your logic into steps to help you see and debug intermediate results, add functionality that might not be available in the query language, and reuse partial results in later processing steps. |
+| **Links to external data** | While Microsoft Sentinel tables have most telemetry and event data, Jupyter Notebooks can link to any data that's accessible over your network or from a file. Using Jupyter Notebooks allows you to include data such as: - Data in external services that you don't own, such as geolocation data or threat intelligence sources - Sensitive data that's stored only within your organization, such as human resource databases or lists of high-value assets - Data that you haven't yet migrated to the cloud. |
+| **Specialized data processing, machine learning, and visualization tools** | Jupyter Notebooks provides more visualizations, machine learning libraries, and data processing and transformation features. For example, use Jupyter Notebooks with the following [Python](https://python.org) capabilities: - [pandas](https://pandas.pydata.org/) for data processing, cleanup, and engineering - [Matplotlib](https://matplotlib.org), [HoloViews](https://holoviews.org), and [Plotly](https://plot.ly) for visualization - [NumPy](https://www.numpy.org) and [SciPy](https://www.scipy.org) for advanced numerical and scientific processing - [scikit-learn](https://scikit-learn.org/stable/index.html) for machine learning - [TensorFlow](https://www.tensorflow.org/), [PyTorch](https://pytorch.org), and [Keras](https://keras.io/) for deep learning **Tip**: Jupyter Notebooks supports multiple language kernels. Use *magics* to mix languages within the same notebook, by allowing the execution of individual cells using another language. For example, you can retrieve data using a PowerShell script cell, process the data in Python, and use JavaScript to render a visualization. |
 
 ### MSTIC, Jupyter, and Python security tools
 

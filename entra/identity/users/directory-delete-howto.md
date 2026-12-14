@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/entra/identity/users/directory-delete-howto
-read_on: 2026-12-12
-checked_on: 2026-12-12
+read_on: 2026-12-14
+checked_on: 2026-12-14
 etag: "uRNeQ0ZdFn71HsXIm0/ky4ibzDU="
 last_modified: Sat, 05 Dec 2026 09:17:25 GMT
 learn_updated_at: 2026-03-25T05:05:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/users/directory-delete-howto
-sha256: 467d4fb7d57b735b32632d01a99a68e08e70f9effb56208bb553a57b91f1bff8
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: 7c8bfffeb756a492b8a1a18ecd11e0dafb8e2e8eaa275d4df9fe88e544681c21
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Delete a Microsoft Entra tenant - Microsoft Entra ID
 
@@ -56,10 +56,10 @@ For what to expect when a trial Microsoft 365 subscription expires (not includin
 
 | Subscription state | Data | Access to data |
 | --- | --- | --- |
-| **Active** (30 days for trial) | Data is accessible to all. | Users have normal access to Microsoft 365 files or apps.Admins have normal access to the Microsoft 365 admin center and resources. |
-| **Expired** (30 days) | Data is accessible to all. | Users have normal access to Microsoft 365 files or apps.Admins have normal access to the Microsoft 365 admin center and resources. |
-| **Disabled** (30 days) | Data is accessible to admins only. | Users can't access Microsoft 365 files or apps.Admins can access the Microsoft 365 admin center but can't assign licenses to or update users. |
-| **Deprovisioned** (30 days after **Disabled**) | Data is deleted (automatically deleted if no other services are in use). | Users can't access Microsoft 365 files or apps.Admins can access the Microsoft 365 admin center to purchase and manage other subscriptions. |
+| **Active** (30 days for trial) | Data is accessible to all. | Users have normal access to Microsoft 365 files or apps. Admins have normal access to the Microsoft 365 admin center and resources. |
+| **Expired** (30 days) | Data is accessible to all. | Users have normal access to Microsoft 365 files or apps. Admins have normal access to the Microsoft 365 admin center and resources. |
+| **Disabled** (30 days) | Data is accessible to admins only. | Users can't access Microsoft 365 files or apps. Admins can access the Microsoft 365 admin center but can't assign licenses to or update users. |
+| **Deprovisioned** (30 days after **Disabled**) | Data is deleted (automatically deleted if no other services are in use). | Users can't access Microsoft 365 files or apps. Admins can access the Microsoft 365 admin center to purchase and manage other subscriptions. |
 
 ## Delete an Office 365 or Microsoft 365 subscription
 
@@ -170,8 +170,8 @@ For what to expect when a trial Microsoft 365 subscription expires (not includin
 
 | Product state | Data | Access to data |
 | --- | --- | --- |
-| **Active** (30 days for trial) | Data is accessible to all. | Users have normal access to self-service sign-up products, files, or apps.Admins have normal access to the Microsoft 365 admin center and resources. |
-| **Deleted** | Data is deleted. | Users can't access self-service sign-up products, files, or apps.Admins can access the Microsoft 365 admin center to purchase and manage other subscriptions. |
+| **Active** (30 days for trial) | Data is accessible to all. | Users have normal access to self-service sign-up products, files, or apps. Admins have normal access to the Microsoft 365 admin center and resources. |
+| **Deleted** | Data is deleted. | Users can't access self-service sign-up products, files, or apps. Admins can access the Microsoft 365 admin center to purchase and manage other subscriptions. |
 
 ## Delete a self-service sign-up product
 

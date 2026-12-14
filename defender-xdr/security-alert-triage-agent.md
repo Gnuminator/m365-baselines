@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/defender-xdr/security-alert-triage-agent
-read_on: 2026-12-12
-checked_on: 2026-12-12
+read_on: 2026-12-14
+checked_on: 2026-12-14
 etag: "Bka4OJgAYUzw+vR2CQ03q5Fp+6M="
 last_modified: Tue, 08 Dec 2026 18:51:08 GMT
 learn_updated_at: 2026-12-08T18:41:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/defender-xdr/security-alert-triage-agent
-sha256: e29f6c933a553390fb1cae2e77842f077011e28c22026b53d8e7a77df1f32ee4
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: 87efcf9d5db578ce2c955dfa91ee9e3a87182dc35e9bbe2decb15f434dd705f0
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Microsoft Security Copilot Security Alert Triage Agent in Microsoft Defender (Preview) - Microsoft Defender XDR
 
@@ -133,10 +133,10 @@ Users who interact with the Security Alert Triage Agent need these permissions:
 | User action | Required permissions |
 | --- | --- |
 | **View agent results** | The same permissions as the agent (or higher), as described in Security Alert Triage Agent required permissions. |
-| **View agent settings** | **Security Copilot (read)** and **Security data basics (read)** under the **Security operations** permissions group in the Defender portal.**OR** **Security Administrator** in **Microsoft Entra ID**. |
+| **View agent settings** | **Security Copilot (read)** and **Security data basics (read)** under the **Security operations** permissions group in the Defender portal. **OR** **Security Administrator** in **Microsoft Entra ID**. |
 | **Manage agent settings** (set up, pause, remove the agent, and manage agent identity) | **Security Administrator** in **Microsoft Entra ID**. |
 | **Teach agent through feedback** | The same permissions as the agent (or higher), as described in Security Alert Triage Agent required permissions. |
-| **View feedback page** | **Security Copilot (read)**, **Security data basics (read)**, and **Email & collaboration metadata (read)** under the **Security operations** permissions group in the Defender portal.**OR** **Security Administrator** in **Microsoft Entra ID**. |
+| **View feedback page** | **Security Copilot (read)**, **Security data basics (read)**, and **Email & collaboration metadata (read)** under the **Security operations** permissions group in the Defender portal. **OR** **Security Administrator** in **Microsoft Entra ID**. |
 | **Reject feedback** | **Security Administrator** in **Microsoft Entra ID**. |
 
 For more information about unified RBAC in the Defender portal, see [Microsoft Defender Unified role-based access control (RBAC)](/en-us/defender-xdr/manage-rbac).
@@ -332,7 +332,7 @@ Here are examples of failures you might encounter when writing feedback to the a
 | --- | --- |
 | [![Screenshot the error message about irrelevant information in the feedback provided](media/security-alert-triage-agent/feedback-irrelevant.png)](media/security-alert-triage-agent/feedback-irrelevant.png#lightbox) Part of the feedback provided can't be addressed as the agent currently doesn't support this type of input and therefore couldn't be translated to a lesson at all. | Rewrite your feedback and ensure that it follows the best practices. Select **Evaluate feedback** to try again. |
 | [![Screenshot the error message about unsupported features in the feedback provided](media/security-alert-triage-agent/feedback-unsupported.png)](media/security-alert-triage-agent/feedback-unsupported.png#lightbox) The feedback contains input that the agent can support but it's not relevant to the email at hand and therefore couldn't be translated into an actionable lesson to be saved in the memory. | Rewrite your feedback and ensure that it addresses descriptions of the email that it can support. Then select **Evaluate feedback** to try again. |
-| [![Screenshot the error message about conflicting data in the feedback provided](media/security-alert-triage-agent/feedback-conflict.png)](media/security-alert-triage-agent/feedback-conflict.png#lightbox) The given feedback conflicts with previous feedback given to a similar email. | In the feedback management page search for the feedback ID to view the feedback that it conflicts with. Based on your review, you can:- Reject the previous feedback in the feedback management page. Thereafter, select **Evaluate** to try inserting your feedback again.- Rewrite your given feedback in a way that isn't conflicting and then select **Evaluate feedback** for the agent to reevaluate your new input. |
+| [![Screenshot the error message about conflicting data in the feedback provided](media/security-alert-triage-agent/feedback-conflict.png)](media/security-alert-triage-agent/feedback-conflict.png#lightbox) The given feedback conflicts with previous feedback given to a similar email. | In the feedback management page search for the feedback ID to view the feedback that it conflicts with. Based on your review, you can:- Reject the previous feedback in the feedback management page. Thereafter, select **Evaluate** to try inserting your feedback again. - Rewrite your given feedback in a way that isn't conflicting and then select **Evaluate feedback** for the agent to reevaluate your new input. |
 
 Note
 

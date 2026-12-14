@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/intune/governance/configure-cleanup-rules
-read_on: 2026-12-12
-checked_on: 2026-12-12
+read_on: 2026-12-14
+checked_on: 2026-12-14
 etag: "1P4MkFvlPdbT0VyhJJHypVqQzpU="
 last_modified: Fri, 04 Dec 2026 06:02:37 GMT
 learn_updated_at: 2026-07-01T22:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/governance/configure-cleanup-rules
-sha256: 6a39661d8febdfe3e44840542fa71f8e2ebd6a83d7dbaa460bcb50bb029c9903
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: 5dc9aa162b41f6f26beccfaa7e8bfc829136f6b71326ef7fba3fbe1fb7ae19ae
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Automatically Hide Devices With Cleanup Rules - Microsoft Intune
 
@@ -30,7 +30,7 @@ Device cleanup rules in Intune run on a schedule and automatically hide records 
 > To configure device cleanup rules, use an account with at least one of the following roles:
 >
 > - [Intune Administrator](/en-us/entra/identity/role-based-access-control/permissions-reference#intune-administrator)
-> - [Custom role](/en-us/intune/fundamentals/role-based-access-control/create-custom-role)that includes:
+> - [Custom role](/en-us/intune/fundamentals/role-based-access-control/create-custom-role) that includes:
 >     - The permission **Managed Device Cleanup Rules/Update**
 >     - The permission **Managed Device Cleanup Settings/Update**
 >     - Permissions that provide visibility into and access to managed devices in Intune (for example, Organization/Read, Managed devices/Read)

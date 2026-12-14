@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/defender-office-365/mdo-email-entity-page
-read_on: 2026-12-12
-checked_on: 2026-12-12
+read_on: 2026-12-14
+checked_on: 2026-12-14
 etag: "X5Hjzu11ihKDlM0LEJbBZ24wqQs="
 last_modified: Fri, 04 Dec 2026 08:17:22 GMT
 learn_updated_at: 2026-11-03T13:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/defender-office-365/mdo-email-entity-page
-sha256: 505eb91f02e9a21267307940e39f223ba86999077952048a53e7aa1b076c74c7
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: c58e31a27e5757bd8ed8df1a08edb412b1ec794c65d0f924f001eb17fe57c09c
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # The Email entity page in Defender for Office 365 - Microsoft Defender for Office 365
 
@@ -301,7 +301,7 @@ Use ![](media/defender-portal-icon-download.png)**Export** to export the data in
 
 If you select an entry in the **Attachments** view by clicking on the **Attachment filename** value, a details flyout opens that contains the following information:
 
-- **Deep analysis** tab: Information is available on this tab if [Safe Attachments](safe-attachments-about)scanned (detonated) the attachment and it is identified as malicious through detonation. You can identify these messages in Threat Explorer using the following methods:
+- **Deep analysis** tab: Information is available on this tab if [Safe Attachments](safe-attachments-about) scanned (detonated) the attachment and it is identified as malicious through detonation. You can identify these messages in Threat Explorer using the following methods:
     - **Detection technology** query filter with the value **File detonation**.
     - **Detonation available** indicator in the **Details** column.
     - The detonation count shown in the Email Summary Panel.
@@ -336,7 +336,7 @@ If you select an entry in the **Attachments** view by clicking on the **Attachme
         - **Target**
         - **Details**
         - **Result**
-- **File info** tab: The **File details**section contains the following information:
+- **File info** tab: The **File details** section contains the following information:
     - **File name**
     - **SHA256**
     - **File size** (in bytes)
@@ -384,7 +384,7 @@ Use ![](media/defender-portal-icon-download.png)**Export** to export the data in
 
 If you select an entry in the **URL** view by clicking on the **URL** value, a details flyout opens that contains the following information:
 
-- **Deep analysis** tab: Information is available on this tab if [Safe Links](safe-links-about)scanned (detonated) the URL and it is identified as malicious through detonation. You can identify these messages in Threat Explorer using the following methods:
+- **Deep analysis** tab: Information is available on this tab if [Safe Links](safe-links-about) scanned (detonated) the URL and it is identified as malicious through detonation. You can identify these messages in Threat Explorer using the following methods:
     - **Detection technology** query filter with the value **URL detonation**.
     - **Detonation available** indicator in the **Details** column.
     - The detonation count shown in the Email Summary Panel.
@@ -417,7 +417,7 @@ If you select an entry in the **URL** view by clicking on the **URL** value, a d
         - **Target**
         - **Details**
         - **Result**
-- **URL info** tab: The **URL details**section contains the following information:
+- **URL info** tab: The **URL details** section contains the following information:
     - **URL**
     - **Threat**
 

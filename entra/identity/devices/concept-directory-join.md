@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/entra/identity/devices/concept-directory-join
-read_on: 2026-12-12
-checked_on: 2026-12-12
+read_on: 2026-12-14
+checked_on: 2026-12-14
 etag: "3d/8HZ8rsT1Ibb6ZpmiNYWWoxWI="
 last_modified: Tue, 08 Dec 2026 09:08:06 GMT
 learn_updated_at: 2026-12-08T08:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/devices/concept-directory-join
-sha256: 4c64e295dc3f9efbfc3acd141ce361b26fbad8abb94c477dbfa0455227310043
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: 457bba074c7bacd3ed3209c53b56e8765a9aa202318ff9843fda9a5129afcb75
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # What is a Microsoft Entra joined device? - Microsoft Entra ID
 
@@ -29,7 +29,7 @@ Any organization can deploy Microsoft Entra joined devices no matter the size or
 
 The following are the supported sign-in options for Microsoft Entra joined devices. The availability of these options depends on the device's operating system and configuration. For example, Windows Hello for Business requires additional setup and may not be available on all devices.
 
-| Platform | Password | SmartCard | Microsoft Authenticatorphone sign-in | [Windows Hello for Business](/en-us/windows/security/identity-protection/hello-for-business/hello-planning-guide)/[Platform Credentials](macos-psso) | Web Sign-In | FIDO2 |
+| Platform | Password | SmartCard | Microsoft Authenticator phone sign-in | [Windows Hello for Business](/en-us/windows/security/identity-protection/hello-for-business/hello-planning-guide) / [Platform Credentials](macos-psso) | Web Sign-In | FIDO2 |
 | --- | --- | --- | --- | --- | --- | --- |
 | Windows 10/11 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | macOS 13+ | ✅ | ✅ |  | ✅ |  |  |

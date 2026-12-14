@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/intune/device-security/security-baselines/monitor-baselines
-read_on: 2026-12-12
-checked_on: 2026-12-12
+read_on: 2026-12-14
+checked_on: 2026-12-14
 etag: "WAV2h+aoEn/7ImLyKfAfQHJb4OU="
 last_modified: Fri, 04 Dec 2026 07:28:06 GMT
 learn_updated_at: 2026-11-17T18:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/device-security/security-baselines/monitor-baselines
-sha256: 8b466be8f6f3ddc659b5e745d6042b037836045246097562b115f366ced6c75e
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: ece27c51179ac4bf9d8597c178b5a9f9d2b4292ba7d6a2541f6493ff824bf70a
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Monitor security baselines deployed by Microsoft Intune - Microsoft Intune
 
@@ -137,7 +137,7 @@ When you drill-in to the two preceding views, you can view the following details
 From the *Version* view, you can select **Device Status**. The Device Status view displays a list of the devices that receive this baseline and includes the following details:
 
 - *USER PRINCIPAL NAME* - The user profile associated with the baseline on the device.
-- *SECURITY BASELINE POSTURE*- This column displays the devices state:
+- *SECURITY BASELINE POSTURE* - This column displays the devices state:
     - **Succeeded**: Policy is applied.
     - **Error**: The policy failed to apply. The message typically displays with an error code that links to an explanation.
     - **Conflict**: Two settings are applied to the same device, and Intune can't sort out the conflict. An administrator should review.

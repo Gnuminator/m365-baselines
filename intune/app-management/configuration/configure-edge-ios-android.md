@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/intune/app-management/configuration/configure-edge-ios-android
-read_on: 2026-12-12
-checked_on: 2026-12-12
+read_on: 2026-12-14
+checked_on: 2026-12-14
 etag: "f3aBKqifts8SdJh5Nib6UvJ5lS8="
 last_modified: Fri, 04 Dec 2026 02:36:02 GMT
 learn_updated_at: 2026-11-11T08:32:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/app-management/configuration/configure-edge-ios-android
-sha256: 3f0fbaf13768bb70967d1d8fbbc833f257c8b485d09850557e9b0a40a7850d20
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: bb97bd4ac366e0bff04c99af3159520fc376cdc175dae1be9fa83243534f3d59
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Manage Microsoft Edge on iOS and Android With Intune - Microsoft Intune
 
@@ -197,7 +197,7 @@ You can configure the New Tab Page experience within Microsoft Edge for iOS and 
 
 | Key | Value |
 | --- | --- |
-| com.microsoft.intune.mam.managedbrowser.NewTabPage.IndustryNews | **true** shows Industry News on the New Tab Page**false** (default) hides Industry News from the New Tab Page |
+| com.microsoft.intune.mam.managedbrowser.NewTabPage.IndustryNews | **true** shows Industry News on the New Tab Page **false** (default) hides Industry News from the New Tab Page |
 
 #### Homepage instead of New Tab Page experience
 
@@ -205,7 +205,7 @@ Microsoft Edge for iOS and Android allows organizations to disable the New Tab P
 
 | Key | Value |
 | --- | --- |
-| com.microsoft.intune.mam.managedbrowser.NewTabPage.CustomURL | Specify a valid URL. If no URL is specified, the app uses the New Tab Page experience. Incorrect URLs are blocked as a security measure.For example: `https://www.bing.com` |
+| com.microsoft.intune.mam.managedbrowser.NewTabPage.CustomURL | Specify a valid URL. If no URL is specified, the app uses the New Tab Page experience. Incorrect URLs are blocked as a security measure. For example: `https://www.bing.com` |
 
 ### Bookmark experiences
 
@@ -223,7 +223,7 @@ For ease of access, you can configure bookmarks that you'd like your users to ha
 
 | Key | Value |
 | --- | --- |
-| com.microsoft.intune.mam.managedbrowser.bookmarks  This policy name is replaced by the UI of **Managed bookmarks** under Microsoft Edge Configuration settings | The value for this configuration is a list of bookmarks. Each bookmark consists of the bookmark title and the bookmark URL. Separate the title and URL with the `|` character.For example: `Microsoft Bing|https://www.bing.com`To configure multiple bookmarks, separate each pair with the double character `||`.For example: `Microsoft Bing|https://www.bing.com||Contoso|https://www.contoso.com` |
+| com.microsoft.intune.mam.managedbrowser.bookmarks  This policy name is replaced by the UI of **Managed bookmarks** under Microsoft Edge Configuration settings | The value for this configuration is a list of bookmarks. Each bookmark consists of the bookmark title and the bookmark URL. Separate the title and URL with the `|` character. For example: `Microsoft Bing|https://www.bing.com` To configure multiple bookmarks, separate each pair with the double character `||`.For example: `Microsoft Bing|https://www.bing.com||Contoso|https://www.contoso.com` |
 
 #### My Apps bookmark
 
@@ -394,7 +394,7 @@ Organizations can specify dedicated proxy via MDM policy for users to sign in to
 
 | Key | Value |
 | --- | --- |
-| EdgeOneAuthProxy | The corresponding value is a string **Example**`http://MyProxy.com:8080` |
+| EdgeOneAuthProxy | The corresponding value is a string **Example** `http://MyProxy.com:8080` |
 
 ### Microsoft Defender SmartScreen
 
@@ -438,7 +438,7 @@ If this policy isn't configured, the value from the **DefaultPopupsSetting** pol
 
 | Key | Value |
 | --- | --- |
-| com.microsoft.intune.mam.managedbrowser.PopupsAllowedForUrls | The corresponding value for the key is a list of URLs. You enter all the URLs you want to block as a single value, separated by a pipe `|` character. **Examples:**`URL1|URL2|URL3``http://www.contoso.com/|https://www.bing.com/|https://[*.]contoso.com` |
+| com.microsoft.intune.mam.managedbrowser.PopupsAllowedForUrls | The corresponding value for the key is a list of URLs. You enter all the URLs you want to block as a single value, separated by a pipe `|` character. **Examples:** `URL1|URL2|URL3` `http://www.contoso.com/|https://www.bing.com/|https://[*.]contoso.com` |
 
 For more information about the URLs format, see [Enterprise policy URL pattern format](/en-us/deployedge/edge-learnmore-ent-policy-url-patterns).
 
@@ -448,7 +448,7 @@ If this policy isn't configured, the value from the **DefaultPopupsSetting** pol
 
 | Key | Value |
 | --- | --- |
-| com.microsoft.intune.mam.managedbrowser.PopupsBlockedForUrls | The corresponding value for the key is a list of URLs. You enter all the URLs you want to block as a single value, separated by a pipe `|` character. **Examples:**`URL1|URL2|URL3``http://www.contoso.com/|https://www.bing.com/|https://[*.]contoso.com` |
+| com.microsoft.intune.mam.managedbrowser.PopupsBlockedForUrls | The corresponding value for the key is a list of URLs. You enter all the URLs you want to block as a single value, separated by a pipe `|` character. **Examples:** `URL1|URL2|URL3` `http://www.contoso.com/|https://www.bing.com/|https://[*.]contoso.com` |
 
 For more information about the URLs format, see [Enterprise policy URL pattern format](/en-us/deployedge/edge-learnmore-ent-policy-url-patterns).
 
@@ -466,8 +466,8 @@ Organizations can configure a search provider for users. To configure a search p
 
 | Key | Value |
 | --- | --- |
-| com.microsoft.intune.mam.managedbrowser.DefaultSearchProviderName | The corresponding value is a string **Example**`My Intranet Search` |
-| com.microsoft.intune.mam.managedbrowser.DefaultSearchProviderSearchURL | The corresponding value is a string **Example**`https://search.my.company/search?q={searchTerms}` |
+| com.microsoft.intune.mam.managedbrowser.DefaultSearchProviderName | The corresponding value is a string **Example** `My Intranet Search` |
+| com.microsoft.intune.mam.managedbrowser.DefaultSearchProviderSearchURL | The corresponding value is a string **Example** `https://search.my.company/search?q={searchTerms}` |
 
 ### Copilot
 
@@ -542,8 +542,8 @@ Use the following key/value pairs to configure either an allowed or blocked site
 
 | Key | Value |
 | --- | --- |
-| com.microsoft.intune.mam.managedbrowser.AllowListURLs  This policy name has been replaced by the UI of **Allowed URLs** under Microsoft Edge Configuration settings | The corresponding value for the key is a list of URLs. You enter all the URLs you want to allow as a single value, separated by a pipe `|` character. This policy is limited to 1000 entries; subsequent entries are ignored. **Examples:**`URL1|URL2|URL3``http://www.contoso.com/|https://www.bing.com/|https://expenses.contoso.com` |
-| com.microsoft.intune.mam.managedbrowser.BlockListURLs  This policy name has been replaced by the UI of **Blocked URLs** under Microsoft Edge Configuration settings | The corresponding value for the key is a list of URLs. You enter all the URLs you want to block as a single value, separated by a pipe `|` character. This policy is limited to 1000 entries; subsequent entries are ignored. **Examples:**`URL1|URL2|URL3``http://www.contoso.com/|https://www.bing.com/|https://expenses.contoso.com` |
+| com.microsoft.intune.mam.managedbrowser.AllowListURLs  This policy name has been replaced by the UI of **Allowed URLs** under Microsoft Edge Configuration settings | The corresponding value for the key is a list of URLs. You enter all the URLs you want to allow as a single value, separated by a pipe `|` character. This policy is limited to 1000 entries; subsequent entries are ignored. **Examples:** `URL1|URL2|URL3` `http://www.contoso.com/|https://www.bing.com/|https://expenses.contoso.com` |
+| com.microsoft.intune.mam.managedbrowser.BlockListURLs  This policy name has been replaced by the UI of **Blocked URLs** under Microsoft Edge Configuration settings | The corresponding value for the key is a list of URLs. You enter all the URLs you want to block as a single value, separated by a pipe `|` character. This policy is limited to 1000 entries; subsequent entries are ignored. **Examples:** `URL1|URL2|URL3` `http://www.contoso.com/|https://www.bing.com/|https://expenses.contoso.com` |
 | com.microsoft.intune.mam.managedbrowser.AllowTransitionOnBlock  This policy name has been replaced by the UI of **Redirect restricted sites to personal context** under Microsoft Edge Configuration settings | **true** (default) allows Microsoft Edge for iOS and Android to transition restricted sites. When personal accounts aren't disabled, users are prompted to either switch to the personal context to open the restricted site, or to add a personal account. If com.microsoft.intune.mam.managedbrowser.openInPrivateIfBlocked is set to true, users have the capability of opening the restricted site in the InPrivate context. **false** prevents Microsoft Edge for iOS and Android from transitioning users. Users see a message stating that the site they're trying to access is blocked. |
 | com.microsoft.intune.mam.managedbrowser.openInPrivateIfBlocked | **true** allows restricted sites to be opened in the Microsoft Entra account's InPrivate context. If the Microsoft Entra account is the only account configured in Microsoft Edge for iOS and Android, the restricted site is opened automatically in the InPrivate context. If the user has a personal account configured, the user is prompted to choose between opening InPrivate or switch to the personal account. **false** (default) requires the restricted site to be opened in the user's personal account. If personal accounts are disabled, then the site is blocked. In order for this setting to take effect, com.microsoft.intune.mam.managedbrowser.AllowTransitionOnBlock must be set to true. |
 | com.microsoft.intune.mam.managedbrowser.durationOfOpenInPrivateSnackBar | Enter the number of seconds that users see the snack bar notification "Access to this site is blocked by your organization. We've opened it in InPrivate mode for you to access the site." By default, the snack bar notification is shown for 7 seconds. |
@@ -564,7 +564,7 @@ When attempting to access blocked websites, users are prompted to use either swi
 
 | Key | Value |
 | --- | --- |
-| com.microsoft.intune.mam.managedbrowser.AutoTransitionModeOnBlock | **0**: (Default) Always show the popup window for user to choose.**1**: Automatically switch to personal account when personal account is signed in. If personal account isn't signed in, the behavior is changed to value 2. **2**:Automatically switch to InPrivate if InPrivate switch is allowed by com.microsoft.intune.mam.managedbrowser.openInPrivateIfBlocked=true. |
+| com.microsoft.intune.mam.managedbrowser.AutoTransitionModeOnBlock | **0**: (Default) Always show the popup window for user to choose. **1**: Automatically switch to personal account when personal account is signed in. If personal account isn't signed in, the behavior is changed to value 2. **2**:Automatically switch to InPrivate if InPrivate switch is allowed by com.microsoft.intune.mam.managedbrowser.openInPrivateIfBlocked=true. |
 
 ### Control the behavior of the post request when account switch
 
@@ -572,7 +572,7 @@ When attempting to access blocked websites, users are prompted to use either swi
 
 | Key | Value |
 | --- | --- |
-| com.microsoft.intune.mam.managedbrowser.IgnorePostRequestOnAutoTransition | **false**: (Default) Continue the post request when URL blocked switches to private mode or personal account.**true**: Ignore the post request when URL blocked switches to private mode or personal account, and show the blocked message. |
+| com.microsoft.intune.mam.managedbrowser.IgnorePostRequestOnAutoTransition | **false**: (Default) Continue the post request when URL blocked switches to private mode or personal account. **true**: Ignore the post request when URL blocked switches to private mode or personal account, and show the blocked message. |
 
 ### Control the behavior of switching personal profile to work profile
 
@@ -582,7 +582,7 @@ You can configure a policy to enhance users' experience. Consider using this pol
 
 | Key | Value |
 | --- | --- |
-| com.microsoft.intune.mam.managedbrowser.ProfileAutoSwitchToWork | **1**: (Default) Switch to work profile even if the URL is blocked by Microsoft Edge policy.**2**: The blocked URLs open under personal profile if personal profile is signed in. If a personal profile isn't signed in, the blocked URL opens in InPrivate mode. |
+| com.microsoft.intune.mam.managedbrowser.ProfileAutoSwitchToWork | **1**: (Default) Switch to work profile even if the URL is blocked by Microsoft Edge policy. **2**: The blocked URLs open under personal profile if personal profile is signed in. If a personal profile isn't signed in, the blocked URL opens in InPrivate mode. |
 
 #### Manage Sub Resource Blocking
 
@@ -592,7 +592,7 @@ To further restrict these sub resources, you can configure a policy to block the
 
 | Key | Value |
 | --- | --- |
-| com.microsoft.intune.mam.managedbrowser.ManageRestrictedSubresourceEnabled | **false**: (Default) Sub resource URLs aren't blocked even if the sub resource URLs are blocked.**true**: Sub resource URLs are blocked if they're listed as blocked. |
+| com.microsoft.intune.mam.managedbrowser.ManageRestrictedSubresourceEnabled | **false**: (Default) Sub resource URLs aren't blocked even if the sub resource URLs are blocked. **true**: Sub resource URLs are blocked if they're listed as blocked. |
 
 Note
 
@@ -614,17 +614,17 @@ You can use various URL formats to build your allowed/blocked sites lists. These
 
     | URL | Details | Matches | Doesn't match |
     | --- | --- | --- | --- |
-    | `http://www.contoso.com` | Matches a single page | `www.contoso.com` | `host.contoso.com``www.contoso.com/images``contoso.com/` |
-    | `http://contoso.com` | Matches a single page | `contoso.com/` | `host.contoso.com``www.contoso.com/images``www.contoso.com` |
-    | `http://www.contoso.com/*` | Matches all URLs that begin with `www.contoso.com` | `www.contoso.com``www.contoso.com/images``www.contoso.com/videos/tvshows` | `host.contoso.com``host.contoso.com/images` |
-    | `http://*.contoso.com/*` | Matches all subdomains under `contoso.com` | `developer.contoso.com/resources``news.contoso.com/images``news.contoso.com/videos` | `contoso.host.com``news-contoso.com` |
-    | `http://*contoso.com/*` | Matches all subdomains ending with `contoso.com/` | `news-contoso.com``news-contoso.com/daily` | `news-contoso.host.com``news.contoso.com` |
+    | `http://www.contoso.com` | Matches a single page | `www.contoso.com` | `host.contoso.com` `www.contoso.com/images` `contoso.com/` |
+    | `http://contoso.com` | Matches a single page | `contoso.com/` | `host.contoso.com` `www.contoso.com/images` `www.contoso.com` |
+    | `http://www.contoso.com/*` | Matches all URLs that begin with `www.contoso.com` | `www.contoso.com` `www.contoso.com/images` `www.contoso.com/videos/tvshows` | `host.contoso.com` `host.contoso.com/images` |
+    | `http://*.contoso.com/*` | Matches all subdomains under `contoso.com` | `developer.contoso.com/resources` `news.contoso.com/images` `news.contoso.com/videos` | `contoso.host.com` `news-contoso.com` |
+    | `http://*contoso.com/*` | Matches all subdomains ending with `contoso.com/` | `news-contoso.com` `news-contoso.com/daily` | `news-contoso.host.com` `news.contoso.com` |
     | `http://www.contoso.com/images` | Matches a single folder | `www.contoso.com/images` | `www.contoso.com/images/dogs` |
     | `http://www.contoso.com:80` | Matches a single page, by using a port number | `www.contoso.com:80` |  |
     | `https://www.contoso.com` | Matches a single, secure page | `www.contoso.com` | `www.contoso.com/images` |
-    | `http://www.contoso.com/images/*` | Matches a single folder and all subfolders | `www.contoso.com/images/dogs``www.contoso.com/images/cats` | `www.contoso.com/videos` |
-    | `http://contoso.com:*` | Matches any port number for a single page | `contoso.com:80``contoso.com:8080` |  |
-    | `10.0.0.0/24` | Matches a range of IP addresses from 10.0.0.0 to 10.0.0.255 | `10.0.0.0``10.0.0.100` | `192.168.1.1` |
+    | `http://www.contoso.com/images/*` | Matches a single folder and all subfolders | `www.contoso.com/images/dogs` `www.contoso.com/images/cats` | `www.contoso.com/videos` |
+    | `http://contoso.com:*` | Matches any port number for a single page | `contoso.com:80` `contoso.com:8080` |  |
+    | `10.0.0.0/24` | Matches a range of IP addresses from 10.0.0.0 to 10.0.0.255 | `10.0.0.0` `10.0.0.100` | `192.168.1.1` |
 
     - The following are examples of some of the inputs that you can't specify:
     - `*.com`
@@ -642,7 +642,7 @@ You can disable Microsoft Edge internal pages such as `Edge://flags` and `Edge:/
 
 | Key | Value |
 | --- | --- |
-| com.microsoft.intune.mam.managedbrowser.InternalPagesBlockList | The corresponding value for the key is a list of page names. You can enter the internal pages you want to block as a single value, separated by a pipe `|` character. **Examples:**`flags|net-export` |
+| com.microsoft.intune.mam.managedbrowser.InternalPagesBlockList | The corresponding value for the key is a list of page names. You can enter the internal pages you want to block as a single value, separated by a pipe `|` character. **Examples:** `flags|net-export` |
 
 ### Manage websites to allow upload files
 
@@ -650,8 +650,8 @@ There might be scenarios where users are only allowed to view websites, without 
 
 | Key | Value |
 | --- | --- |
-| com.microsoft.intune.mam.managedbrowser.FileUploadAllowedForUrls | The corresponding value for the key is a list of URLs. You enter all the URLs you want to block as a single value, separated by a pipe `|` character. **Examples:**`URL1|URL2|URL3``https://contoso.com/|http://contoso.com/|https://[*.]contoso.com|[*.]contoso.com` |
-| com.microsoft.intune.mam.managedbrowser.FileUploadBlockedForUrls | The corresponding value for the key is a list of URLs. You enter all the URLs you want to block as a single value, separated by a pipe `|` character. **Examples:**`URL1|URL2|URL3``https://external.filesupload1.com/|http://external.filesupload2.com/|https://[*.]external.filesupload1.com|[*.]filesupload1.com` |
+| com.microsoft.intune.mam.managedbrowser.FileUploadAllowedForUrls | The corresponding value for the key is a list of URLs. You enter all the URLs you want to block as a single value, separated by a pipe `|` character. **Examples:** `URL1|URL2|URL3` `https://contoso.com/|http://contoso.com/|https://[*.]contoso.com|[*.]contoso.com` |
+| com.microsoft.intune.mam.managedbrowser.FileUploadBlockedForUrls | The corresponding value for the key is a list of URLs. You enter all the URLs you want to block as a single value, separated by a pipe `|` character. **Examples:** `URL1|URL2|URL3` `https://external.filesupload1.com/|http://external.filesupload2.com/|https://[*.]external.filesupload1.com|[*.]filesupload1.com` |
 
 The example to block all websites, including internal websites, from uploading files
 
@@ -711,7 +711,7 @@ In addition, the wildcard symbol (\*) isn't supported when configuring proxy ser
 
 | Key | Value |
 | --- | --- |
-| com.microsoft.intune.mam.managedbrowser.NTLMSSOURLs | The corresponding value for the key is a list of URLs. You enter all the URLs you want to allow as a single value, separated by a pipe `|` character. **Examples:**`URL1|URL2``http://app.contoso.com/|https://expenses.contoso.com`For more information on the types of URL formats that are supported, see URL formats for allowed and blocked site list. |
+| com.microsoft.intune.mam.managedbrowser.NTLMSSOURLs | The corresponding value for the key is a list of URLs. You enter all the URLs you want to allow as a single value, separated by a pipe `|` character. **Examples:** `URL1|URL2` `http://app.contoso.com/|https://expenses.contoso.com` For more information on the types of URL formats that are supported, see URL formats for allowed and blocked site list. |
 | com.microsoft.intune.mam.managedbrowser.durationOfNTLMSSO | Number of hours to cache credentials, default is 720 hours |
 
 #### Manage the Microsoft Edge startup web page option
@@ -720,7 +720,7 @@ Organizations can manage the Microsoft Edge startup web page option by setting t
 
 | Key | Value |
 | --- | --- |
-| com.microsoft.intune.mam.managedbrowser.RestoreBrowsingOption | **0**: (default) no configure**1**: Continue browsing where I left off**2**: Always Start with a Fresh New Tab |
+| com.microsoft.intune.mam.managedbrowser.RestoreBrowsingOption | **0**: (default) no configure **1**: Continue browsing where I left off**2**: Always Start with a Fresh New Tab |
 
 #### Manage interactive mode for Web single sign-on
 
@@ -728,7 +728,7 @@ Organizations have the option to enable or disable interactive mode for Web sing
 
 | Key | Value |
 | --- | --- |
-| com.microsoft.intune.mam.managedbrowser.EnableInteractiveModeForWebSSO | **false**: (default) disable**true**: enable |
+| com.microsoft.intune.mam.managedbrowser.EnableInteractiveModeForWebSSO | **false**: (default) disable **true**: enable |
 
 #### Support Web single sign-on in iframe requests
 
@@ -736,7 +736,7 @@ Organizations have the option to enable or disable Web single sign-on (SSO) in i
 
 | Key | Value |
 | --- | --- |
-| com.microsoft.intune.mam.managedbrowser.experiments.EnableWebSSOInIframe | **false**: (default) disable**true**: enable |
+| com.microsoft.intune.mam.managedbrowser.experiments.EnableWebSSOInIframe | **false**: (default) disable **true**: enable |
 
 ### Manage Desktop View in Mobile
 
@@ -744,7 +744,7 @@ This policy determines the default view mode for websites. Organizations can spe
 
 | Key | Value |
 | --- | --- |
-| DefaultDesktopSiteSetting | **1**: All websites open in desktop view by default.**2**: (default) All websites open in mobile view by default. |
+| DefaultDesktopSiteSetting | **1**: All websites open in desktop view by default. **2**: (default) All websites open in mobile view by default. |
 | DesktopSiteForceForUrls | Specify a list of site URL patterns that will always open in desktop view. If the policy isn't configured, the default behavior defined by "DefaultDesktopSiteSetting" will apply. For more information about valid URL patterns, see [Filter format for URL list-based policies](https://go.microsoft.com/fwlink/?linkid=2095322). |
 | MobileSiteForceForUrls | Specify a list of site URL patterns that will always open in mobile view. If the policy isn't configured, the default behavior defined by "DefaultDesktopSiteSetting" will apply. For more information about valid URL patterns, see [Filter format for URL list-based policies](https://go.microsoft.com/fwlink/?linkid=2095322). |
 

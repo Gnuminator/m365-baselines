@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/entra/identity/monitoring-health/howto-manage-inactive-user-accounts
-read_on: 2026-12-12
-checked_on: 2026-12-12
+read_on: 2026-12-14
+checked_on: 2026-12-14
 etag: "9urqdtqAoXzdjHpWIDD3FhI9/e8="
 last_modified: Sat, 05 Dec 2026 09:16:23 GMT
 learn_updated_at: 2026-05-05T22:37:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/monitoring-health/howto-manage-inactive-user-accounts
-sha256: 54e61ab050c10b99b62845702fe42062bb890f164e6bb4c8d211fecdfa07a0a4
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: 0144b15a7be8cfb282e140b060075df585568d96b22ceb4fdb22aa25f0416441
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # How to manage inactive user accounts - Microsoft Entra ID
 
@@ -30,7 +30,7 @@ For inactive **guest** accounts, see [Monitor and clean up stale guest accounts]
 - You need to grant the app the following Microsoft Graph permissions:
     - AuditLog.Read.All
     - User.Read.All
-- [Reports Reader](../role-based-access-control/permissions-reference#reports-reader)is the least privileged role required to access the activity logs.
+- [Reports Reader](../role-based-access-control/permissions-reference#reports-reader) is the least privileged role required to access the activity logs.
     - For a full list of roles, see [Least privileged role by task](../role-based-access-control/delegate-by-task#monitoring-and-health---audit-and-sign-in-logs-least-privileged-roles).
 
 ## What are inactive user accounts?
@@ -90,7 +90,7 @@ Generate a report of the last sign-in date of *all users*. The response provides
 
 ### Last successful sign-in date and time
 
-This query is similar to adding the last sign-in date to the user list and filtering by a specific date in the Microsoft Entra admin center. You can request a list of users with a `lastSuccessfulSignInDateTime` or `lastSignInDateTime`*before* a specified date. The response for this query provides the user's details, but doesn't provide the user's sign-in activity. To see those details, try the query in the **Users by name** scenario.
+This query is similar to adding the last sign-in date to the user list and filtering by a specific date in the Microsoft Entra admin center. You can request a list of users with a `lastSuccessfulSignInDateTime` or `lastSignInDateTime` *before* a specified date. The response for this query provides the user's details, but doesn't provide the user's sign-in activity. To see those details, try the query in the **Users by name** scenario.
 
 - `https://graph.microsoft.com/v1.0/users?$filter=signInActivity/lastSuccessfulSignInDateTime le 2024-06-01T00:00:00Z`
 - `https://graph.microsoft.com/v1.0/users?$filter=signInActivity/lastSignInDateTime le 2024-06-01T00:00:00Z`

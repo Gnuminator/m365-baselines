@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/entra/identity/hybrid/how-to-group-source-of-authority-configure
-read_on: 2026-12-12
-checked_on: 2026-12-12
+read_on: 2026-12-14
+checked_on: 2026-12-14
 etag: "oQeoy+ypYqhmWs1wmDmPh/9hGgA="
 last_modified: Sat, 05 Dec 2026 09:54:23 GMT
 learn_updated_at: 2026-11-02T23:36:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/hybrid/how-to-group-source-of-authority-configure
-sha256: 495a6fec6a07e5f92af0ad47043b62b464a54b29523de32465a9224e8fca8732
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: f378e6c615374302ede5ab49d09b70956d87c9d9e9fa63371589a47f1d2347ae
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Configure Group Source of Authority (SOA) in Microsoft Entra ID - Microsoft Entra ID
 
@@ -18,7 +18,7 @@ This article explains the prerequisites and steps to configure Group Source of A
 
 | Requirement | Description |
 | --- | --- |
-| **Roles** | [Hybrid Administrator](/en-us/entra/identity/role-based-access-control/permissions-reference#hybrid-administrator) is required to call the Microsoft Graph APIs to read and update SOA of groups.[Application Administrator](/en-us/entra/identity/role-based-access-control/permissions-reference#application-administrator) or [Cloud Application Administrator](/en-us/entra/identity/role-based-access-control/permissions-reference#cloud-application-administrator) is required to grant user consent to the required permissions to Microsoft Graph Explorer or the app used to call the Microsoft Graph APIs. |
+| **Roles** | [Hybrid Administrator](/en-us/entra/identity/role-based-access-control/permissions-reference#hybrid-administrator) is required to call the Microsoft Graph APIs to read and update SOA of groups. [Application Administrator](/en-us/entra/identity/role-based-access-control/permissions-reference#application-administrator) or [Cloud Application Administrator](/en-us/entra/identity/role-based-access-control/permissions-reference#cloud-application-administrator) is required to grant user consent to the required permissions to Microsoft Graph Explorer or the app used to call the Microsoft Graph APIs. |
 | **Permissions** | For apps calling into the onPremisesSyncBehavior Microsoft Graph API, the Group-OnPremisesSyncBehavior.ReadWrite.All permission scope needs to be granted. For more information, see how to grant this permission to Graph Explorer or an existing app in your tenant. |
 | **License needed** | Microsoft Entra Free license. |
 | **Sync client** | Before applying SOA, make sure you are on a supported version of your sync client so the client will honor the SOA setting. If you use Connect Sync, upgrade to the minimum version [2.5.76.0](/en-us/entra/identity/hybrid/connect/reference-connect-version-history#25760). If you use Cloud Sync, upgrade to minimum version [1.1.1370.0](/en-us/entra/identity/hybrid/cloud-sync/reference-version-history#1113700). |

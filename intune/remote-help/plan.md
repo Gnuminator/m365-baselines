@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/intune/remote-help/plan
-read_on: 2026-12-12
-checked_on: 2026-12-12
-etag: "mE88DE1W4oWYJJOKWL2a5HsJxjo="
-last_modified: Fri, 04 Dec 2026 03:07:28 GMT
-learn_updated_at: 2026-10-09T22:34:00.0000000Z
+read_on: 2026-12-14
+checked_on: 2026-12-14
+etag: "lJvwsdal5uf/mySun51EfHoz7yI="
+last_modified: Mon, 14 Dec 2026 18:53:05 GMT
+learn_updated_at: 2026-12-14T18:35:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/remote-help/plan
-sha256: d808883fd4eb402ccb634347a6df13565d9f5b401c44d8c63cd4859a59c26176
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: bf563df1a2f30cface42c65ba7e134dc5b218968cbe6504b7ef01f91f6f4f9b8
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Plan for Remote Help with Microsoft Intune - Microsoft Intune
 
@@ -72,13 +72,13 @@ These are the different modes:
 
 This table shows the mode support by helper app and sharer app.
 
-| - | Helping from:Windows native | Helping from:Windows web | Helping from:macOS web |
+| - | Helping from: Windows native | Helping from: Windows web | Helping from: macOS web |
 | --- | --- | --- | --- |
-| **Sharing from:Windows native** | ✅ View only✅ Full control✅ Elevation | ✅ Unattended | Unsupported |
-| **Sharing from:macOS native** | Unsupported | ✅ View only✅ Full control | ✅ View only✅ Full control |
-| **Sharing from:Android native** | Unsupported | ✅ View only✅ Full control✅ Unattended | ✅ View only✅ Full control✅ Unattended |
-| **Sharing from:macOS webapp** | Unsupported | ✅ View only | ✅ View only |
-| **Sharing from:Windows webapp** | Unsupported | ✅ View only | ✅ View only |
+| **Sharing from: Windows native** | ✅ View only✅ Full control ✅ Elevation | ✅ Unattended | Unsupported |
+| **Sharing from: macOS native** | Unsupported | ✅ View only✅ Full control | ✅ View only✅ Full control |
+| **Sharing from: Android native** | Unsupported | ✅ View only✅ Full control ✅ Unattended | ✅ View only✅ Full control ✅ Unattended |
+| **Sharing from: macOS webapp** | Unsupported | ✅ View only | ✅ View only |
+| **Sharing from: Windows webapp** | Unsupported | ✅ View only | ✅ View only |
 
 Note
 
@@ -137,6 +137,7 @@ Remote Help has the following limitations:
 
 - You can't establish a Remote Help session from one tenant to a different tenant.
 - Remote Help might not be available in all markets or localizations.
+- Remote Help isn't supported on Windows Server.
 - Windows unattended remote sign-in isn't available for tenants in the Switzerland North datacenter region.
 - Remote Help is supported in Government Community Cloud (GCC) and GCC High environments on the following platforms:
     - Windows
@@ -158,7 +159,7 @@ For attended control, Remote Help supports:
 - Windows 365
 - Azure Virtual Desktop (desktop and RemoteApp sessions)
 
-For unattended control, additional requirements apply. The target device must be a physical, Intune-managed, corporate-owned Windows device running an x64-based operating system and be Microsoft Entra joined or Microsoft Entra hybrid joined. Virtual devices, including Windows 365 and Azure Virtual Desktop, as well as unenrolled and personally owned (BYOD) devices, aren't supported for unattended control. Devices that don't meet these requirements can still receive attended support.
+For unattended control, additional requirements apply. The target device must be a physical, Intune-managed, corporate-owned Windows device running an x64-based operating system and be Microsoft Entra joined or Microsoft Entra hybrid joined. Windows Education and Windows Pro Education editions aren't supported for unattended control. Virtual devices, including Windows 365 and Azure Virtual Desktop, as well as unenrolled and personally owned (BYOD) devices, aren't supported for unattended control. Devices that don't meet the unattended control requirements can still receive attended support if they meet the requirements for attended control.
 
 To receive Remote Help notifications and unattended support requests, ensure that the target device has the Intune Management Extension (IME) installed. We also recommend keeping Windows and the Intune Management Extension up to date to ensure the most reliable experience. For more information, see [Intune management extension](../device-management/tools/management-extension-windows).
 

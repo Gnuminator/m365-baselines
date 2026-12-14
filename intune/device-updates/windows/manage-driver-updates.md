@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/intune/device-updates/windows/manage-driver-updates
-read_on: 2026-12-12
-checked_on: 2026-12-12
+read_on: 2026-12-14
+checked_on: 2026-12-14
 etag: "8HRBKUOUiGMianb29jSELWbbSnI="
 last_modified: Fri, 04 Dec 2026 02:47:51 GMT
 learn_updated_at: 2026-04-09T22:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/device-updates/windows/manage-driver-updates
-sha256: 76fb1f79cc80d004d404d6b00e17dc602c583c0d16c6789c62c6ac38422a1baa
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: 4267289f92672f7933a80f6c22114ebc0ecc233fdf2b2b6c42598b86da915f2c
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Manage Windows Driver Updates - Microsoft Intune
 
@@ -92,7 +92,7 @@ Driver update policies support **automatic or manual approval workflows**, allow
 > To manage this feature, use an account with at least one of the following roles:
 >
 > - [Policy and Profile manager](../../fundamentals/role-based-access-control/ref-built-in-roles#policy-and-profile-manager)
-> - [Custom role](../../fundamentals/role-based-access-control/create-custom-role)that includes:
+> - [Custom role](../../fundamentals/role-based-access-control/create-custom-role) that includes:
 >     - The **Device configurations** permissions **Assign**,**Create**,**Delete**,**View Reports**,**Update**, and **Read**
 >     - Permissions that provide visibility into and access to managed devices in Intune (for example, Organization/Read, Managed devices/Read)
 >

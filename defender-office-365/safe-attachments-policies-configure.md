@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/defender-office-365/safe-attachments-policies-configure
-read_on: 2026-12-12
-checked_on: 2026-12-12
+read_on: 2026-12-14
+checked_on: 2026-12-14
 etag: "LjWL6GNYj2C4A8VuBrrjoLmEUu0="
 last_modified: Sat, 05 Dec 2026 09:23:08 GMT
 learn_updated_at: 2026-12-05T08:32:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/defender-office-365/safe-attachments-policies-configure
-sha256: d84eac1381dac251309b3752e9f4ff6ffae10a3f105790d30a427057a1615b05
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: 71fbed91937ab69a3d104347d4117f96f91774c44c5906a81d1944f7ae2cb4c5
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Set up Safe Attachments policies in Microsoft Defender for Office 365 - Microsoft Defender for Office 365
 
@@ -108,7 +108,7 @@ Verify the following prerequisites before you configure Safe Attachments policie
         - Users: `romain@contoso.com`
         - Groups: Executives
 
-        The policy is applied to `romain@contoso.com`*only* if he's also a member of the Executives group. Otherwise, the policy isn't applied to him.
+        The policy is applied to `romain@contoso.com` *only* if he's also a member of the Executives group. Otherwise, the policy isn't applied to him.
     - **Exclude these users, groups, and domains**: To add exceptions for the internal recipients that the policy applies to (recipient exceptions), select this option and configure the exceptions.
 
         You can use an exception only once, but the exception can contain multiple values:
@@ -307,7 +307,7 @@ Creating a Safe Attachments policy in PowerShell is a two-step process:
 - You can create a new safe attachment rule and assign an existing, unassociated safe attachment policy to it. A safe attachment rule can't be associated with more than one safe attachment policy.
 - You can configure the following settings on new safe attachment policies in PowerShell that aren't available in the Microsoft Defender portal until after you create the policy:
 
-    - Create the new policy as disabled (*Enabled*`$false` on the **New-SafeAttachmentRule** cmdlet).
+    - Create the new policy as disabled (*Enabled* `$false` on the **New-SafeAttachmentRule** cmdlet).
     - Set the priority of the policy during creation (*Priority* *&lt;Number&gt;*) on the **New-SafeAttachmentRule** cmdlet).
 - A new safe attachment policy that you create in PowerShell isn't visible in the Microsoft Defender portal until you assign the policy to a safe attachment rule.
 

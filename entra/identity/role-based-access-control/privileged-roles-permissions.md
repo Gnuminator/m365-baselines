@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/entra/identity/role-based-access-control/privileged-roles-permissions
-read_on: 2026-12-12
-checked_on: 2026-12-12
+read_on: 2026-12-14
+checked_on: 2026-12-14
 etag: "C9SM5qPRt/VI2IquluJX27+0/sw="
 last_modified: Sat, 05 Dec 2026 08:46:08 GMT
 learn_updated_at: 2026-09-03T22:42:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/role-based-access-control/privileged-roles-permissions
-sha256: ec7e9082906ffd3deefb9a93fc6ebc763486510928c440bcb67b7ea002c4fcbd
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: a3966199a77e4ebbdee0a09636392603a4731f981a0091c30973f11aa70446ac
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Privileged roles and permissions in Microsoft Entra ID (preview) - Microsoft Entra ID
 
@@ -477,8 +477,8 @@ The following table is for roles assigned at the scope of a tenant. For roles as
 | Privileged Auth Admin |  |  |  |  | ✅ | ✅ |
 | Privileged Role Admin |  |  |  |  | ✅ | ✅ |
 | Reports Reader |  | ✅ | ✅ | ✅ | ✅ | ✅ |
-| User(no admin role) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| User(no admin role, but member or owner of a [role-assignable group](groups-concept)) |  |  |  |  | ✅ | ✅ |
+| User (no admin role) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| User (no admin role, but member or owner of a [role-assignable group](groups-concept)) |  |  |  |  | ✅ | ✅ |
 | User with a role scoped to a [restricted management administrative unit](admin-units-restricted-management) |  |  |  |  | ✅ | ✅ |
 | User Admin |  |  |  | ✅ | ✅ | ✅ |
 | User Experience Success Manager |  | ✅ | ✅ | ✅ | ✅ | ✅ |
@@ -529,8 +529,8 @@ The following table is for roles assigned at the scope of a tenant. For roles as
 | Privileged Auth Admin |  |  | ✅ | ✅ |
 | Privileged Role Admin |  |  | ✅ | ✅ |
 | Reports Reader | ✅ | ✅ | ✅ | ✅ |
-| User(no admin role) | ✅ | ✅ | ✅ | ✅ |
-| User(no admin role, but member or owner of a [role-assignable group](groups-concept)) |  |  | ✅ | ✅ |
+| User (no admin role) | ✅ | ✅ | ✅ | ✅ |
+| User (no admin role, but member or owner of a [role-assignable group](groups-concept)) |  |  | ✅ | ✅ |
 | User with a role scoped to a [restricted management administrative unit](admin-units-restricted-management) |  |  | ✅ | ✅ |
 | User Admin |  | ✅ | ✅ | ✅ |
 | User Experience Success Manager | ✅ | ✅ | ✅ | ✅ |

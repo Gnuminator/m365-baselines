@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/entra/identity/authentication/concept-sspr-howitworks
-read_on: 2026-12-12
-checked_on: 2026-12-12
+read_on: 2026-12-14
+checked_on: 2026-12-14
 etag: "e/tXBPK+ULV9Rvj33pUx1n76Dwg="
 last_modified: Wed, 09 Dec 2026 23:49:00 GMT
 learn_updated_at: 2026-12-09T23:39:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/authentication/concept-sspr-howitworks
-sha256: e5ea59e80596b041a4780d64633fbc13542de7cdfa8edb4127404b866c30ad22
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: 442190a6a1120dc86cb00b48da29ee4ee14c928a04740fb883b79a7feb9529ce
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Self-service password reset deep dive - Microsoft Entra ID
 
@@ -31,7 +31,7 @@ A user can reset or change their password using the [SSPR portal](https://aka.ms
 When a user selects the **Can't access your account** link from an application or page, or goes directly to [https://aka.ms/sspr](https://passwordreset.microsoftonline.com), the language used in the SSPR portal is based on the following options:
 
 - By default, the browser locale is used to display the SSPR in the appropriate language. The password reset experience is localized into the same languages that [Microsoft 365 supports](https://support.microsoft.com/office/what-languages-is-office-available-in-26d30382-9fba-45dd-bf55-02ab03e2a7ec).
-- If you want to link to the SSPR in a specific localized language, append `?mkt=`to the end of the password reset URL along with the required locale.
+- If you want to link to the SSPR in a specific localized language, append `?mkt=` to the end of the password reset URL along with the required locale.
     - For example, to specify the Spanish *es-us* locale, use `?mkt=es-us` - https://passwordreset.microsoftonline.com/?mkt=es-us.
 
 After the SSPR portal is displayed in the required language, the user is prompted to enter a user ID and pass a captcha. Microsoft Entra ID now verifies that the user is able to use SSPR by doing the following checks:

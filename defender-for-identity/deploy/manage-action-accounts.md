@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/defender-for-identity/deploy/manage-action-accounts
-read_on: 2026-12-12
-checked_on: 2026-12-12
+read_on: 2026-12-14
+checked_on: 2026-12-14
 etag: "it8JxCRRiy7PqmQ3epdZ3neHAVA="
 last_modified: Sat, 05 Dec 2026 09:13:00 GMT
 learn_updated_at: 2026-11-17T18:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/defender-for-identity/deploy/manage-action-accounts
-sha256: 00b6c6a00e4c5cc3eb3990212c67d74dfb82dab85cde2cd1aeffde1561d01a9f
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: 821f1d11209147e0de1728d06ac452e32ed2c93a00ead756eb27300db76e1bdc
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Manage action accounts in Microsoft Defender for Identity - Microsoft Defender for Identity
 
@@ -74,8 +74,8 @@ To create and configure a dedicated gMSA action account, perform the following s
 
         | Action | Permissions | Properties |
         | --- | --- | --- |
-        | **Enable force password reset** | Reset password | - `Read pwdLastSet`- `Write pwdLastSet` |
-        | **To disable user** | - | - `Read userAccountControl`- `Write userAccountControl` |
+        | **Enable force password reset** | Reset password | - `Read pwdLastSet` - `Write pwdLastSet` |
+        | **To disable user** | - | - `Read userAccountControl` - `Write userAccountControl` |
     8. (Optional) In the **Applies to** field, select **Descendant Group objects** and set the following properties:
 
         - `Read members`

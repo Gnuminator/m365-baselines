@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/entra/identity/authentication/concept-mandatory-multifactor-authentication
-read_on: 2026-12-12
-checked_on: 2026-12-12
+read_on: 2026-12-14
+checked_on: 2026-12-14
 etag: "nT1/M2lH9tgTsQBL/Gi9tchrnrQ="
 last_modified: Sat, 05 Dec 2026 08:44:55 GMT
 learn_updated_at: 2026-10-06T17:42:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/authentication/concept-mandatory-multifactor-authentication
-sha256: 012e8127c48fd75ea138af333ec75358e7f0850e4a42383fdc6763204e9b30f7
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: be67b59bdf5bfa3ea3f91679de3c09db5dd515e331677ed3d8f038515575193e
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Plan for mandatory Microsoft Entra multifactor authentication (MFA) - Microsoft Entra ID
 
@@ -77,7 +77,7 @@ Workload identities, such as managed identities and service principals, aren't i
 The OAuth 2.0 Resource Owner Password Credentials (ROPC) token grant flow is incompatible with MFA. After MFA is enabled in your Microsoft Entra tenant, ROPC-based APIs used in your applications throw exceptions. For more information about how to migrate from ROPC-based APIs in [Microsoft Authentication Libraries (MSAL)](/en-us/entra/msal/), see [How to migrate away from ROPC](/en-us/entra/identity-platform/v2-oauth-ropc#how-to-migrate-away-from-ropc). For language-specific MSAL guidance, see the following tabs.
 
 # [.NET](#tab/dotnet)
-Changes are required if you use the [Microsoft.Identity.Client](https://www.nuget.org/packages/Microsoft.Identity.Client) package and one of the following APIs in your application. The public client API is **deprecated**[as of the 4.74.0 release](https://github.com/AzureAD/microsoft-authentication-library-for-dotnet/blob/main/CHANGELOG.md):
+Changes are required if you use the [Microsoft.Identity.Client](https://www.nuget.org/packages/Microsoft.Identity.Client) package and one of the following APIs in your application. The public client API is **deprecated** [as of the 4.74.0 release](https://github.com/AzureAD/microsoft-authentication-library-for-dotnet/blob/main/CHANGELOG.md):
 
 - [IByUsernameAndPassword.AcquireTokenByUsernamePassword](/en-us/dotnet/api/microsoft.identity.client.ibyusernameandpassword.acquiretokenbyusernamepassword) (confidential client API)
 - [PublicClientApplication.AcquireTokenByUsernamePassword](/en-us/dotnet/api/microsoft.identity.client.publicclientapplication.acquiretokenbyusernamepassword) (public client API) [deprecated]
@@ -112,7 +112,7 @@ The same general MSAL guidance applies to the Azure Identity libraries. The `Use
 # [.NET](#tab/dotnet)
 Changes are required if you use the [Azure.Identity](https://www.nuget.org/packages/Azure.Identity) package and do one of the following things in your application:
 
-- Use [DefaultAzureCredential](/en-us/dotnet/api/azure.identity.defaultazurecredential) or [EnvironmentCredential](/en-us/dotnet/api/azure.identity.environmentcredential)with the following two environment variables set:
+- Use [DefaultAzureCredential](/en-us/dotnet/api/azure.identity.defaultazurecredential) or [EnvironmentCredential](/en-us/dotnet/api/azure.identity.environmentcredential) with the following two environment variables set:
     - `AZURE_USERNAME`
     - `AZURE_PASSWORD`
 - Using `UsernamePasswordCredential` ([**deprecated** as of the `1.14.0-beta.2` release](https://github.com/Azure/azure-sdk-for-net/blob/main/sdk/identity/Azure.Identity/CHANGELOG.md#1140-beta2-2025-03-11))
@@ -120,7 +120,7 @@ Changes are required if you use the [Azure.Identity](https://www.nuget.org/packa
 # [Go](#tab/go)
 Changes are required if you use the [azidentity](https://pkg.go.dev/github.com/Azure/azure-sdk-for-go/sdk/azidentity) module and do one of the following things in your application:
 
-- Use [DefaultAzureCredential](https://pkg.go.dev/github.com/Azure/azure-sdk-for-go/sdk/azidentity#DefaultAzureCredential) or [EnvironmentCredential](https://pkg.go.dev/github.com/Azure/azure-sdk-for-go/sdk/azidentity#EnvironmentCredential)with the following two environment variables set:
+- Use [DefaultAzureCredential](https://pkg.go.dev/github.com/Azure/azure-sdk-for-go/sdk/azidentity#DefaultAzureCredential) or [EnvironmentCredential](https://pkg.go.dev/github.com/Azure/azure-sdk-for-go/sdk/azidentity#EnvironmentCredential) with the following two environment variables set:
     - `AZURE_USERNAME`
     - `AZURE_PASSWORD`
 - Using [UsernamePasswordCredential](https://pkg.go.dev/github.com/Azure/azure-sdk-for-go/sdk/azidentity#UsernamePasswordCredential) ([**deprecated** as of the `1.9.0` release](https://github.com/Azure/azure-sdk-for-go/blob/main/sdk/azidentity/CHANGELOG.md#190-2025-04-08))
@@ -128,7 +128,7 @@ Changes are required if you use the [azidentity](https://pkg.go.dev/github.com/A
 # [Java](#tab/java)
 Changes are required if you use the [azure-identity](https://central.sonatype.com/artifact/com.azure/azure-identity) package and do one of the following things in your application:
 
-- Use [DefaultAzureCredential](/en-us/java/api/com.azure.identity.defaultazurecredential) or [EnvironmentCredential](/en-us/java/api/com.azure.identity.environmentcredential)with the following two environment variables set:
+- Use [DefaultAzureCredential](/en-us/java/api/com.azure.identity.defaultazurecredential) or [EnvironmentCredential](/en-us/java/api/com.azure.identity.environmentcredential) with the following two environment variables set:
     - `AZURE_USERNAME`
     - `AZURE_PASSWORD`
 - Using [UsernamePasswordCredential](/en-us/java/api/com.azure.identity.usernamepasswordcredential) ([**deprecated** as of the `1.16.0-beta.1` release](https://github.com/Azure/azure-sdk-for-java/blob/main/sdk/identity/azure-identity/CHANGELOG.md#1160-beta1-2025-03-13))
@@ -136,7 +136,7 @@ Changes are required if you use the [azure-identity](https://central.sonatype.co
 # [Node.js](#tab/js)
 Changes are required if you use the [@azure/identity](https://www.npmjs.com/package/@azure/identity) package and do one of the following things in your application:
 
-- Use [DefaultAzureCredential](/en-us/javascript/api/@azure/identity/defaultazurecredential) or [EnvironmentCredential](/en-us/javascript/api/@azure/identity/environmentcredential)with the following two environment variables set:
+- Use [DefaultAzureCredential](/en-us/javascript/api/@azure/identity/defaultazurecredential) or [EnvironmentCredential](/en-us/javascript/api/@azure/identity/environmentcredential) with the following two environment variables set:
     - `AZURE_USERNAME`
     - `AZURE_PASSWORD`
 - Using [UsernamePasswordCredential](/en-us/javascript/api/@azure/identity/usernamepasswordcredential) ([**deprecated** as of the `4.8.0` release](https://github.com/Azure/azure-sdk-for-js/blob/main/sdk/identity/identity/CHANGELOG.md#480-2025-03-11))
@@ -144,7 +144,7 @@ Changes are required if you use the [@azure/identity](https://www.npmjs.com/pack
 # [Python](#tab/python)
 Changes are required if you use the [azure-identity](https://pypi.org/project/azure-identity) package and do one of the following things in your application:
 
-- Use [DefaultAzureCredential](/en-us/python/api/azure-identity/azure.identity.defaultazurecredential) or [EnvironmentCredential](/en-us/python/api/azure-identity/azure.identity.environmentcredential)with the following two environment variables set:
+- Use [DefaultAzureCredential](/en-us/python/api/azure-identity/azure.identity.defaultazurecredential) or [EnvironmentCredential](/en-us/python/api/azure-identity/azure.identity.environmentcredential) with the following two environment variables set:
     - `AZURE_USERNAME`
     - `AZURE_PASSWORD`
 - Using [UsernamePasswordCredential](/en-us/python/api/azure-identity/azure.identity.usernamepasswordcredential) ([**deprecated** as of the `1.21.0` release](https://github.com/Azure/azure-sdk-for-python/blob/main/sdk/identity/azure-identity/CHANGELOG.md#1210-2025-03-11))

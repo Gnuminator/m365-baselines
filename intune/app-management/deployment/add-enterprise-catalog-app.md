@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/intune/app-management/deployment/add-enterprise-catalog-app
-read_on: 2026-12-12
-checked_on: 2026-12-12
+read_on: 2026-12-14
+checked_on: 2026-12-14
 etag: "HOn2C8wK7O+itXz/uWbWttk7tRc="
 last_modified: Fri, 04 Dec 2026 04:50:44 GMT
 learn_updated_at: 2026-11-12T23:35:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/app-management/deployment/add-enterprise-catalog-app
-sha256: 19bd13dcfb20d3c28982cf62be7a9cd2fa580fc0b82b241768b2728bf3182d44
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: c6ee3611e8f2180ea9ca0703592dc625e32460708476a8e598dbf63313c11629
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Add an Enterprise App Catalog App to Microsoft Intune - Microsoft Intune
 
@@ -129,7 +129,7 @@ The **Program** step provides the following options:
 - **Specify return codes to indicate post-installation behavior**: Add the return codes that are used to specify either app installation retry behavior or post-installation behavior. Return code entries are added by default during app creation. However, you can add more return codes or change existing return codes.
 
     1. In the **Return code** column, add the return code.
-    2. In the **Code type** column, set the **Code type**to one of the following:
+    2. In the **Code type** column, set the **Code type** to one of the following:
         - **Failed**: The return value that indicates an app installation failure.
         - **Hard reboot**: The hard reboot return code doesn't allow the next Windows catalog app (Win32) to be installed on the client without reboot.
         - **Soft reboot**: The soft reboot return code allows the next Windows catalog app (Win32) to be installed without requiring a client reboot. Reboot is necessary to complete installation of the current application.
@@ -162,17 +162,17 @@ The **Requirements** step provides the following options:
 - **Configure additional requirement rules**:
     1. Select **Add** to display the **Add a Requirement rule** pane and create and configure requirement rules.
     2. **Requirement type**: (Required) Choose the type of rule that you use to determine how a requirement is validated. Requirement rules can be based on file system information, registry values, or PowerShell scripts.
-        - **File**: When you choose **File** as the **Requirement type**value, the requirement rule must detect a file or folder, date, version, or size.
+        - **File**: When you choose **File** as the **Requirement type** value, the requirement rule must detect a file or folder, date, version, or size.
             - **Path**: (Required) The full path of the folder that contains the file or folder to detect.
             - **File or folder**: (Required) The file or folder to detect.
             - **Property**: (Required) Select the type of rule used to validate the presence of the app.
             - **Associated with a 32-bit app on 64-bit clients**: Select **Yes** to expand any path environment variables in the 32-bit context on 64-bit clients. Select **No** (default) to expand any path variables in the 64-bit context on 64-bit clients. 32-bit clients will always use the 32-bit context.
-        - **Registry**: When you choose **Registry** as the **Requirement type**value, the requirement rule must detect a registry setting based on value, string, integer, or version.
+        - **Registry**: When you choose **Registry** as the **Requirement type** value, the requirement rule must detect a registry setting based on value, string, integer, or version.
             - **Key path**: (Required) The full path of the registry entry that contains the value to detect.
             - **Value name**: The name of the registry value to detect. If this value is empty, the detection happens on the key. The (default) value of a key will be used as detection value if the detection method is other than file or folder existence.
             - **Registry key requirement**: (Required) Select the type of registry key comparison that's used to determine how the requirement rule is validated.
             - **Associated with a 32-bit app on 64-bit clients**: Select **Yes** to search the 32-bit registry on 64-bit clients. Select **No** (default) to search the 64-bit registry on 64-bit clients. 32-bit clients will always search the 32-bit registry.
-        - **Script**: Choose **Script** as the **Requirement type**value when you can't create a requirement rule based on file, registry, or any other method available to you in the Microsoft Intune admin center.
+        - **Script**: Choose **Script** as the **Requirement type** value when you can't create a requirement rule based on file, registry, or any other method available to you in the Microsoft Intune admin center.
             - **Script name**: (Required) Add a script name used to identify the script.
             - **Script file**: For a rule based on a PowerShell script requirement, if the existing code is 0, we detect the standard output (STDOUT) in more detail. For example, we can detect STDOUT as an integer that has a value of 1.
             - **Script content**: Add the script to your requirement rule.

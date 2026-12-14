@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/entra/identity/conditional-access/plan-conditional-access
-read_on: 2026-12-12
-checked_on: 2026-12-12
+read_on: 2026-12-14
+checked_on: 2026-12-14
 etag: "CSrSDll0g/4BBLw7pjr09PzybXU="
 last_modified: Mon, 07 Dec 2026 18:48:39 GMT
 learn_updated_at: 2026-12-07T18:41:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/conditional-access/plan-conditional-access
-sha256: 1d326d7abb17a42d262d37a981a120ede69df7a540ed4511318b44d55e6e0075
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: ffb24a23e30ac54b678b30c50652a2fd62f7e967cb09aff60b30b2234e3b1498
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Plan Your Microsoft Entra Conditional Access Deployment - Microsoft Entra ID
 
@@ -28,7 +28,7 @@ Microsoft provides [security defaults](../../fundamentals/security-defaults) tha
 
 - A working Microsoft Entra tenant with Microsoft Entra ID P1, P2, or a trial license enabled. If needed, [create one for free](https://azure.microsoft.com/pricing/purchase-options/azure-account?cid=msft_learn).
     - Microsoft Entra ID P2 is required to include Microsoft Entra ID Protection risk in Conditional Access policies.
-- Admins who interact with Conditional Access need one of the following role assignments, depending on the tasks they're performing. To follow the [Zero Trust principle of least privilege](/en-us/security/zero-trust/), consider using [Privileged Identity Management (PIM)](../../id-governance/privileged-identity-management/pim-configure)to activate privileged role assignments just in time.
+- Admins who interact with Conditional Access need one of the following role assignments, depending on the tasks they're performing. To follow the [Zero Trust principle of least privilege](/en-us/security/zero-trust/), consider using [Privileged Identity Management (PIM)](../../id-governance/privileged-identity-management/pim-configure) to activate privileged role assignments just in time.
     - Read Conditional Access policies and configurations.
         - [Security Reader](../role-based-access-control/permissions-reference#security-reader)
     - Create, modify, or restore soft-deleted Conditional Access policies.
@@ -54,7 +54,7 @@ Conditional Access policies determine who can access your resources, what resour
 
 Conditional Access policies are powerful tools. We recommend excluding the following accounts from your policies:
 
-- **Emergency access** or **break-glass**accounts to prevent lockout due to policy misconfiguration. In the unlikely scenario where all administrators are locked out, your emergency access administrative account can be used to sign in and recover access.
+- **Emergency access** or **break-glass** accounts to prevent lockout due to policy misconfiguration. In the unlikely scenario where all administrators are locked out, your emergency access administrative account can be used to sign in and recover access.
     - More information can be found in the article, [Manage emergency access accounts in Microsoft Entra ID](../role-based-access-control/security-emergency-access).
 - **Service accounts** and **Service principals**, such as the Microsoft Entra Connect Sync Account. Service accounts are noninteractive accounts that aren't tied to any specific user. They're typically used by backend services to allow programmatic access to applications, but they're also used to sign in to systems for administrative purposes. Calls made by service principals aren't blocked by Conditional Access policies scoped to users. Use Conditional Access for workload identities to define policies that target service principals.
     - If your organization uses these accounts in scripts or code, replace them with [managed identities](../managed-identities-azure-resources/overview).

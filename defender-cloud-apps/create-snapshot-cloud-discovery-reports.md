@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/defender-cloud-apps/create-snapshot-cloud-discovery-reports
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "99OJiE9jerxpCmE8gwJLpAG1aws="
-last_modified: Fri, 04 Dec 2026 05:54:10 GMT
-learn_updated_at: 2026-08-08T07:35:00.0000000Z
+etag: "G+rg/25asGyRPMJmt0zOKwbEXxs="
+last_modified: Mon, 14 Dec 2026 13:37:56 GMT
+learn_updated_at: 2026-12-14T08:35:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/defender-cloud-apps/create-snapshot-cloud-discovery-reports
 sha256: a4a9fd9114d48d2c6776a2fa9f99b6a3e214b753f803faff2be33491909edeb0
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Create snapshot cloud discovery reports - Microsoft Defender for Cloud Apps
 

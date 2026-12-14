@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/intune/device-enrollment/configure-multifactor-authentication
-read_on: 2026-12-12
-checked_on: 2026-12-12
+read_on: 2026-12-14
+checked_on: 2026-12-14
 etag: "LsddfCiEpUuKctxogZvmStSfaNM="
 last_modified: Tue, 08 Dec 2026 08:52:31 GMT
 learn_updated_at: 2026-12-08T08:35:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/device-enrollment/configure-multifactor-authentication
-sha256: 376acee3c54093f0d22481c78898b707f62855d0436f1bc0ba3511f4fb244886
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: 47ecc126d61d09dd71727a6e7d4bec18364715b812de9428fb90ea66d1ad792d
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Require Multifactor Authentication for Intune Device Enrollment - Microsoft Intune
 
@@ -73,7 +73,7 @@ Don't configure **Device based access rules** for Microsoft Intune enrollment.
 
         | Cloud app | MFA prompt location | Automated Device Enrollment notes |
         | --- | --- | --- |
-        | **Microsoft Intune** | Setup Assistant,Company Portal app | By using this option, MFA is required during enrollment and each time the user signs into the Company Portal app or website. The MFA prompts appear on the Company Portal sign-in page. |
+        | **Microsoft Intune** | Setup Assistant, Company Portal app | By using this option, MFA is required during enrollment and each time the user signs into the Company Portal app or website. The MFA prompts appear on the Company Portal sign-in page. |
         | **Microsoft Intune Enrollment** | Setup Assistant | By using this option, MFA is required during device enrollment and appears as a one-time MFA prompt on the Company Portal sign-in page. |
 
         Note

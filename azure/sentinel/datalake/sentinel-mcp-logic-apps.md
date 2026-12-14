@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/azure/sentinel/datalake/sentinel-mcp-logic-apps
-read_on: 2026-12-12
-checked_on: 2026-12-12
+read_on: 2026-12-14
+checked_on: 2026-12-14
 etag: "N+gk34nVsihklouNr7Hc8+5VIoY="
 last_modified: Sat, 05 Dec 2026 09:20:05 GMT
 learn_updated_at: 2026-12-05T08:32:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/azure/sentinel/datalake/sentinel-mcp-logic-apps
-sha256: 67ed6b6c0782747bc7e1ea0b031985a772a02fde62776d805790e5564ab053a5
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: 3e3a54bfc5d83241f9282066f013da542f6f202fab012c606d96f608a11c6d93
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Build Azure Logic Apps with Microsoft Sentinel MCP tools - Microsoft Security
 
@@ -81,7 +81,7 @@ To add the entity analyzer tool by using an existing logic app:
 
     - **Workspace ID** - Microsoft Sentinel data lake workspace ID (GUID)
     - **Look Back Days** - How far back this tool searches (depending on your use case)
-    - **Properties**- Any of the following options:
+    - **Properties** - Any of the following options:
         - For URL entity:
 
             ```

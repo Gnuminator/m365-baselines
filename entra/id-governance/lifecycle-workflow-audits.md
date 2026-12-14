@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/entra/id-governance/lifecycle-workflow-audits
-read_on: 2026-12-12
-checked_on: 2026-12-12
+read_on: 2026-12-14
+checked_on: 2026-12-14
 etag: "CvldALSk9I/L174ZYwZyuoT566M="
 last_modified: Sat, 05 Dec 2026 09:51:14 GMT
 learn_updated_at: 2026-04-09T05:04:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/id-governance/lifecycle-workflow-audits
-sha256: ddc76ef664d9fe56ee16ea98ffb6905384613ec08c75f13c166c6ecc78e1df45
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: d021635794928916cc98e54ada95e8433f69b49a0e978034ba748f95ddb59f0e
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Auditing Lifecycle Workflows - Microsoft Entra ID Governance
 
@@ -27,7 +27,7 @@ On the **Audit Log** page, you're presented with a sequential list, by date, of 
 | Date | You can filter a specific range for the audit logs from as short as 24 hours up to 30 days. |
 | Date option | You can filter by your tenant's local time, or by UTC. |
 | Service | The Lifecycle Workflow service. |
-| Category | Categories of the event being logged. Separated into: **Other**- Events related to custom tasks.**TaskManagement**- Task related events logged by Lifecycle Workflows. **WorkflowManagement**- Events dealing with the workflow itself. |
+| Category | Categories of the event being logged. Separated into: **Other**- Events related to custom tasks. **TaskManagement**- Task related events logged by Lifecycle Workflows. **WorkflowManagement**- Events dealing with the workflow itself. |
 | Activity | You can filter based on specific activities, which are based on categories. |
 
 After filtering this information, you're also able to see other information in the log such as:

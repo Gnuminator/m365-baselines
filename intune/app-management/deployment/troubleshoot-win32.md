@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/intune/app-management/deployment/troubleshoot-win32
-read_on: 2026-12-12
-checked_on: 2026-12-12
+read_on: 2026-12-14
+checked_on: 2026-12-14
 etag: "XRUv8uQMMrd5qpF/urar8/A7r4M="
 last_modified: Fri, 04 Dec 2026 08:23:27 GMT
 learn_updated_at: 2026-11-12T23:35:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/app-management/deployment/troubleshoot-win32
-sha256: 178388261488a1d69b90218e6045e8073e374310c6526debc9af1f82a5ac3785
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: 6fec4bd612fec237f54b37be5ef654e827f726052d18ab77192d8c89de72ae0e
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Troubleshoot Win32 Apps in Microsoft Intune - Microsoft Intune
 
@@ -56,9 +56,9 @@ Important
 
 To allow proper installation and execution of LOB Win32 apps, antimalware settings should exclude the following directories from being scanned:
 
-**On x64 client machines**:*C:\Program Files (x86)\Microsoft Intune Management Extension\Content* *C:\windows\IMECache*
+**On x64 client machines**: *C:\Program Files (x86)\Microsoft Intune Management Extension\Content* *C:\windows\IMECache*
 
-**On x86 client machines**:*C:\Program Files\Microsoft Intune Management Extension\Content* *C:\windows\IMECache*
+**On x86 client machines**: *C:\Program Files\Microsoft Intune Management Extension\Content* *C:\windows\IMECache*
 
 For more information, see [Virus scanning recommendations for enterprise computers that are running currently supported versions of Windows](https://support.microsoft.com/help/822158/virus-scanning-recommendations-for-enterprise-computers).
 

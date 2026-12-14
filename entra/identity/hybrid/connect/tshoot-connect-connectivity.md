@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/entra/identity/hybrid/connect/tshoot-connect-connectivity
-read_on: 2026-12-12
-checked_on: 2026-12-12
+read_on: 2026-12-14
+checked_on: 2026-12-14
 etag: "s/SY1vWeRn69Wf/dZGQLz9g9neA="
 last_modified: Sat, 05 Dec 2026 09:54:19 GMT
 learn_updated_at: 2026-03-19T17:21:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/hybrid/connect/tshoot-connect-connectivity
-sha256: a2123f94e6e52eecf5f8acba89bd8edb876545f6ce70ab3d57b644abd50fa02e
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: cc3ca39a65c84ce150d7aa33b1143e42be5bc2373ed09658ab9f58810749ca9f
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Microsoft Entra Connect: Troubleshoot Microsoft Entra connectivity issues - Microsoft Entra ID
 
@@ -41,7 +41,7 @@ Of these URLs, the URLs listed in the following table are the absolute bare mini
 | `mscrl.microsoft.com` | HTTP/80 | Used to download certificate revocation list (CRL) lists. |
 | `*.verisign.com` | HTTP/80 | Used to download CRL lists. |
 | `*.entrust.net` | HTTP/80 | Used to download CRL lists for multifactor authentication (MFA). |
-| `*.management.core.windows.net` (Azure Storage)`*.graph.windows.net` (Azure AD Graph) | HTTPS/443 | Used for the various Azure services. |
+| `*.management.core.windows.net` (Azure Storage) `*.graph.windows.net` (Azure AD Graph) | HTTPS/443 | Used for the various Azure services. |
 | `secure.aadcdn.microsoftonline-p.com` | HTTPS/443 | Used for MFA. |
 | `graph.microsoft.com` | HTTPS/443 | Used in 2.4.18.0 or later. |
 | `*.microsoftonline.com` | HTTPS/443 | Used to configure your Microsoft Entra directory and import/export data. |

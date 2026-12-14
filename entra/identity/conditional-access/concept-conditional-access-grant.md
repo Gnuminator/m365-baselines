@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/entra/identity/conditional-access/concept-conditional-access-grant
-read_on: 2026-12-12
-checked_on: 2026-12-12
+read_on: 2026-12-14
+checked_on: 2026-12-14
 etag: "uc9JUx203da3tRDembHwKugFefk="
 last_modified: Sat, 05 Dec 2026 09:09:15 GMT
 learn_updated_at: 2026-11-17T08:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/conditional-access/concept-conditional-access-grant
-sha256: 2a4c12f9008ff8f119cec4a9570cca4c4c2c3b8681b9dcdeba676fe9c811905b
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: 16f8e7febaa7c8c20656ae7c4dee758b1ec2e2d25ec30d9174165de06fab46d2
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # How to Configure Grant Controls in Microsoft Entra - Microsoft Entra ID
 
@@ -147,7 +147,7 @@ The following client apps support this setting. This list isn't exhaustive and i
 #### Remarks
 
 - The approved client apps support the Intune mobile application management feature.
-- The **Require approved client app**requirement:
+- The **Require approved client app** requirement:
     - Only supports the iOS and Android for device platform condition.
     - Requires a broker app to register the device. The broker app can be Microsoft Authenticator for iOS, or either Microsoft Authenticator or Microsoft Company Portal for Android devices.
 - Conditional Access can't consider Microsoft Edge in InPrivate mode an approved client app.

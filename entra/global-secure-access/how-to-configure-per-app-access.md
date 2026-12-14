@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/entra/global-secure-access/how-to-configure-per-app-access
-read_on: 2026-12-12
-checked_on: 2026-12-12
+read_on: 2026-12-14
+checked_on: 2026-12-14
 etag: "6Z1NTuuDjVLtoIrHvzrBP3eJwSE="
 last_modified: Sat, 05 Dec 2026 09:07:48 GMT
 learn_updated_at: 2026-07-23T22:36:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/global-secure-access/how-to-configure-per-app-access
-sha256: 269ab69d032c32035e0979557151a55699b452920306925fd18249f085191bb9
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: 1aaa2d5b95536ca242dd462f5392ca3d5dc468befe706ea71589f7d7b22d02e7
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # How to configure per-app access using Global Secure Access applications - Global Secure Access
 
@@ -97,7 +97,7 @@ You can add fully qualified domain names (FQDN), IP addresses, and IP address ra
     - **IP address**:
         - Internet Protocol version 4 (IPv4) address, such as 192.168.2.1, that identifies a device on the network.
         - Provide the ports that you want to include.
-    - **Fully qualified domain name**(including wildcard FQDNs):
+    - **Fully qualified domain name** (including wildcard FQDNs):
         - Domain name that specifies the exact location of a computer or a host in the Domain Name System (DNS).
         - Provide the ports that you want to include.
         - NetBIOS isn't supported. For example, use `contoso.local/app1` instead of `contoso/app1.`
@@ -159,7 +159,7 @@ You can add or update the FQDNs and IP addresses included in your app at any tim
 1. Sign in to the [Microsoft Entra admin center](https://entra.microsoft.com).
 2. Browse to **Global Secure Access** &gt; **Applications** &gt; **Enterprise applications**.
 3. Search for and select your application.
-4. Select **Network access properties**from the side menu.
+4. Select **Network access properties** from the side menu.
     - To add a new FQDN or IP address, select **Add application segment**.
     - To edit an existing app, select it from the **Destination type** column.
 

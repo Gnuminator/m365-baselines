@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/entra/identity/conditional-access/concept-conditional-access-policy-common
-read_on: 2026-12-12
-checked_on: 2026-12-12
+read_on: 2026-12-14
+checked_on: 2026-12-14
 etag: "qs318/+gPEICceh2G1MivHo2x2U="
 last_modified: Sat, 05 Dec 2026 09:18:00 GMT
 learn_updated_at: 2026-07-02T22:40:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/conditional-access/concept-conditional-access-policy-common
-sha256: c88467eee3002b17cf0685c5396490b4bdbca54131b43d162502cf34634f757b
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: 4084af1888880b88ab6f32d53890c12e7f7763c7d335e42c40af594a426d0fb2
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Conditional Access Templates: Simplify Security - Microsoft Entra ID
 
@@ -43,14 +43,14 @@ These policies help support a [Zero Trust architecture](/en-us/security/zero-tru
 - [Require multifactor authentication for all users](policy-all-users-mfa-strength)
 - [Require multifactor authentication for guest access](policy-old-require-mfa-guest)
 - [Require multifactor authentication for Azure management](policy-old-require-mfa-azure-mgmt)
-- [Require multifactor authentication for risky sign-ins](policy-risk-based-sign-in)**Requires Microsoft Entra ID P2**
-- [Require password change for high-risk users](policy-risk-based-user)**Requires Microsoft Entra ID P2**
+- [Require multifactor authentication for risky sign-ins](policy-risk-based-sign-in) **Requires Microsoft Entra ID P2**
+- [Require password change for high-risk users](policy-risk-based-user) **Requires Microsoft Entra ID P2**
 - [Block access for unknown or unsupported device platform](policy-all-users-device-unknown-unsupported)
 - [No persistent browser session](policy-all-users-persistent-browser)
 - [Require approved client apps or app protection policies](policy-all-users-device-compliance)
 - [Require compliant or Microsoft Entra hybrid joined device or multifactor authentication for all users](policy-alt-all-users-compliant-hybrid-or-mfa)
 - [Require multifactor authentication for admins accessing Microsoft admin portals](policy-old-require-mfa-admin-portals)
-- [Block access for users with insider risk](policy-risk-based-insider-block)**Requires Microsoft Purview**
+- [Block access for users with insider risk](policy-risk-based-insider-block) **Requires Microsoft Purview**
 
 # [Remote work](#tab/remote-work)
 These policies help secure organizations with remote workers.
@@ -59,8 +59,8 @@ These policies help secure organizations with remote workers.
 - [Block legacy authentication](policy-block-legacy-authentication)
 - [Require multifactor authentication for all users](policy-all-users-mfa-strength)
 - [Require multifactor authentication for guest access](policy-old-require-mfa-guest)
-- [Require multifactor authentication for risky sign-ins](policy-risk-based-sign-in)**Requires Microsoft Entra ID P2**
-- [Require password change for high-risk users](policy-risk-based-user)**Requires Microsoft Entra ID P2**
+- [Require multifactor authentication for risky sign-ins](policy-risk-based-sign-in) **Requires Microsoft Entra ID P2**
+- [Require password change for high-risk users](policy-risk-based-user) **Requires Microsoft Entra ID P2**
 - [Require compliant or Microsoft Entra hybrid joined device for administrators](policy-alt-admin-device-compliand-hybrid)
 - [Block access for unknown or unsupported device platform](policy-all-users-device-unknown-unsupported)
 - [No persistent browser session](policy-all-users-persistent-browser)
@@ -119,7 +119,7 @@ Organizations can select individual policy templates and:
 
 Conditional Access policies are powerful tools. We recommend excluding the following accounts from your policies:
 
-- **Emergency access** or **break-glass**accounts to prevent lockout due to policy misconfiguration. In the unlikely scenario where all administrators are locked out, your emergency access administrative account can be used to sign in and recover access.
+- **Emergency access** or **break-glass** accounts to prevent lockout due to policy misconfiguration. In the unlikely scenario where all administrators are locked out, your emergency access administrative account can be used to sign in and recover access.
     - More information can be found in the article, [Manage emergency access accounts in Microsoft Entra ID](../role-based-access-control/security-emergency-access).
 - **Service accounts** and **Service principals**, such as the Microsoft Entra Connect Sync Account. Service accounts are noninteractive accounts that aren't tied to any specific user. They're typically used by backend services to allow programmatic access to applications, but they're also used to sign in to systems for administrative purposes. Calls made by service principals aren't blocked by Conditional Access policies scoped to users. Use Conditional Access for workload identities to define policies that target service principals.
     - If your organization uses these accounts in scripts or code, replace them with [managed identities](../managed-identities-azure-resources/overview).

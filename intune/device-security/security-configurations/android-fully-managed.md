@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/intune/device-security/security-configurations/android-fully-managed
-read_on: 2026-12-12
-checked_on: 2026-12-12
+read_on: 2026-12-14
+checked_on: 2026-12-14
 etag: "MkjkXdOwh+lZAgiP9ygC00yScdc="
 last_modified: Fri, 04 Dec 2026 21:45:41 GMT
 learn_updated_at: 2026-07-01T22:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/device-security/security-configurations/android-fully-managed
-sha256: 8bf78ad9e7df40b0b3d77ddafd2e377b543391ae9936f671b2517a544072ada5
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: 5d8c627464900796c6dd513d6cdbcfd01ffed87d3311d375aed54d76ef105088
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Android Enterprise security configurations for corporate-owned fully managed profiles - Microsoft Intune
 
@@ -38,7 +38,7 @@ Tables in the following sections list only the settings that are included in the
 | Section | Setting | Value | Notes |
 | --- | --- | --- | --- |
 | Device Health | Play Integrity Verdict | Check basic integrity | This setting requires devices to pass Google's Play Integrity API's basic integrity check. It verifies that the device is in a reasonably secure state, which means it isn't rooted or running a custom ROM. |
-| Device Properties | Minimum OS version | Format: Major.MinorExample: 9.0 | Microsoft recommends configuring the minimum Android major version to match the supported Android versions for Microsoft apps. OEMs and devices adhering to Android Enterprise recommended requirements must support the current shipping release + one letter upgrade. Currently, Android recommends Android 9.0 and later for knowledge workers.  For Android's latest recommendations, see [Android Enterprise Recommended requirements](https://www.android.com/enterprise/recommended/requirements/). |
+| Device Properties | Minimum OS version | Format: Major.Minor Example: 9.0 | Microsoft recommends configuring the minimum Android major version to match the supported Android versions for Microsoft apps. OEMs and devices adhering to Android Enterprise recommended requirements must support the current shipping release + one letter upgrade. Currently, Android recommends Android 9.0 and later for knowledge workers.  For Android's latest recommendations, see [Android Enterprise Recommended requirements](https://www.android.com/enterprise/recommended/requirements/). |
 | Device Properties | Minimum security patch level | Not configured | Android devices can receive monthly security patches, but the release is dependent on OEMs and/or carriers. Organizations should ensure that deployed Android devices do receive security updates before implementing this setting. For the latest patch releases, see [Android Security Bulletins](https://source.android.com/security/bulletin/). |
 | System Security | Require a password to unlock mobile devices | Require |  |
 | System Security | Required password type | Numeric Complex | Organizations might need to update this setting to match their password policy. |
@@ -124,7 +124,7 @@ The level 3 settings include all the policy settings recommended for level 2. Ho
 | --- | --- | --- | --- |
 | Microsoft Defender for Endpoint | Require the device to be at or under the machine risk score | Clear | This setting requires Microsoft Defender for Endpoint. For more information, see Enforce compliance for [Microsoft Defender for Endpoint with Conditional Access in Intune](../microsoft-defender/overview).<br> Customers should consider implementing Microsoft Defender for Endpoint or a mobile threat defense solution. It isn't necessary to deploy both. |
 | Device Health | Require the device to be at or under the Device Threat Level | Secured | This setting requires a mobile threat defense product. For more information, see [Mobile Threat Defense for enrolled devices](../mobile-threat-defense/create-compliance-policy).<br>Customers should consider implementing Microsoft Defender for Endpoint or a mobile threat defense solution. It isn't necessary to deploy both. |
-| Device Properties | Minimum OS version | Format: Major.MinorExample: 11.0 | Microsoft recommends configuring the minimum Android major version to match the supported Android versions for Microsoft apps. OEMs and devices adhering to Android Enterprise recommended requirements must support the current shipping release + one letter upgrade. Currently, Android recommends Android 9.0 and later for knowledge workers.  For Android's latest recommendations, see [Android Enterprise Recommended requirements](https://www.android.com/enterprise/recommended/requirements/). |
+| Device Properties | Minimum OS version | Format: Major.Minor Example: 11.0 | Microsoft recommends configuring the minimum Android major version to match the supported Android versions for Microsoft apps. OEMs and devices adhering to Android Enterprise recommended requirements must support the current shipping release + one letter upgrade. Currently, Android recommends Android 9.0 and later for knowledge workers.  For Android's latest recommendations, see [Android Enterprise Recommended requirements](https://www.android.com/enterprise/recommended/requirements/). |
 
 ### Device restrictions (level 3)
 

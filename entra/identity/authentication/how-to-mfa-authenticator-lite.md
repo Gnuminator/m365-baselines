@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/entra/identity/authentication/how-to-mfa-authenticator-lite
-read_on: 2026-12-12
-checked_on: 2026-12-12
+read_on: 2026-12-14
+checked_on: 2026-12-14
 etag: "P9/25tQEzQr+wKE1I9SdpsiAN88="
 last_modified: Sat, 05 Dec 2026 09:25:33 GMT
 learn_updated_at: 2026-05-14T22:18:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/authentication/how-to-mfa-authenticator-lite
-sha256: 74e3d97724897aba5a8a9e0b1948ff197d0c1c921adce08e55b627934b94973f
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: 487b60abe3ff7105c9dea588291da07aa96db1cb0094768f920236c16ee326b3
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Enable Authenticator Lite for Outlook mobile - Microsoft Entra ID
 
@@ -66,7 +66,7 @@ You can continue to manage the remainder of your authentication methods in the p
 | --- | --- | --- |
 | `excludeTarget` | `featureTarget` | A single entity that's excluded from this feature. You can exclude only one group from Authenticator Lite, which can be a dynamic or nested group. |
 | `includeTarget` | `featureTarget` | A single entity that's included in this feature. You can include only one group for Authenticator Lite, which can be a dynamic or nested group. |
-| `State` | `advancedConfigState` | Possible values:**Enabled** explicitly enables the feature for the selected group.**Disabled** explicitly disables the feature for the selected group.**Default** allows Microsoft Entra ID to manage whether the feature is enabled or not for the selected group. |
+| `State` | `advancedConfigState` | Possible values: **Enabled** explicitly enables the feature for the selected group. **Disabled** explicitly disables the feature for the selected group. **Default** allows Microsoft Entra ID to manage whether the feature is enabled or not for the selected group. |
 
 After you identify the single target group, use the following API endpoint to change the `CompanionAppsAllowedState` property under `featureSettings`.
 

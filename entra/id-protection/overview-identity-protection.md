@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/entra/id-protection/overview-identity-protection
-read_on: 2026-12-12
-checked_on: 2026-12-12
+read_on: 2026-12-14
+checked_on: 2026-12-14
 etag: "sxqyPJJY1X/S2j7ALK6hc4tX2ZI="
 last_modified: Tue, 08 Dec 2026 08:46:05 GMT
 learn_updated_at: 2026-12-08T08:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/id-protection/overview-identity-protection
-sha256: d31c2499ebabfbab2a3d2983ac1f090233ae91874cb81d3059b4f76b8dbf8e34
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: bcca6fd57eea564a381cb7b9c393c8143a98602837adf7850dd8175bb92091ee
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # What is Microsoft Entra ID Protection? - Microsoft Entra ID Protection
 
@@ -35,7 +35,7 @@ Any risks detected on an identity are tracked with reporting. ID Protection prov
 
 - **Risk detections:** Each risk detected is reported as a risk detection.
 - **Risky sign-ins:** A risky sign-in is reported when there are one or more risk detections reported for that sign-in.
-- **Risky users:**A Risky user is reported when either or both of the following are true:
+- **Risky users:** A Risky user is reported when either or both of the following are true:
     - The user has one or more Risky sign-ins.
     - One or more risk detections are reported.
 
@@ -91,7 +91,7 @@ Using this feature requires Microsoft Entra ID P2 licenses. To find the right li
 
 | Capability | Details | Microsoft Entra ID Free / Microsoft 365 Apps | Microsoft Entra ID P1 | Microsoft Entra ID P2 / Microsoft Entra Suite |
 | --- | --- | --- | --- | --- |
-| Risk policies | Sign-in and user risk policies (via ID Protection or Conditional Access)Includes Microsoft managed remediation policies | No | No | Yes |
+| Risk policies | Sign-in and user risk policies (via ID Protection or Conditional Access) Includes Microsoft managed remediation policies | No | No | Yes |
 | Security reports | Overview | No | No | Yes |
 | Security reports | Risky users | Limited Information. Only users with medium and high risk are shown. No details drawer or risk history. | Limited Information. Only users with medium and high risk are shown. No details drawer or risk history. | Full access |
 | Security reports | Risky sign-ins | Limited Information. No risk detail or risk level is shown. | Limited Information. No risk detail or risk level is shown. | Full access |

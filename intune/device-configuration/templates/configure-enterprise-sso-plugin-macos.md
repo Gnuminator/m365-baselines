@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/intune/device-configuration/templates/configure-enterprise-sso-plugin-macos
-read_on: 2026-12-12
-checked_on: 2026-12-12
+read_on: 2026-12-14
+checked_on: 2026-12-14
 etag: "0RXOx8ZuYVIO+poqR3Ye4EMqUDU="
 last_modified: Fri, 04 Dec 2026 08:37:22 GMT
 learn_updated_at: 2026-12-02T23:35:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/device-configuration/templates/configure-enterprise-sso-plugin-macos
-sha256: 4d680c4a2953bced3fcb3ba64e0d6e6bec3342847615dcbeb33b52efd51ad864
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: c1be5f6e45460cd762d9dae5e2096ec74118cde3d8df4a3fea1785162b08ebbc
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Configure macOS Enterprise SSO App Extension with MDMs - Microsoft Intune
 
@@ -146,7 +146,7 @@ In the [Microsoft Intune admin center](https://go.microsoft.com/fwlink/?linkid=2
 
         | Key | Type | Description |
         | --- | --- | --- |
-        | **AppPrefixAllowList** | String | **Recommended value**: `com.microsoft.,com.apple.` Enter a list of prefixes for apps that don't support MSAL **and** are allowed to use SSO. For example, enter `com.microsoft.,com.apple.` to allow all Microsoft and Apple apps.Be sure these apps [meet the allowlist requirements](/en-us/entra/identity-platform/apple-sso-plugin#enable-sso-for-apps-that-dont-use-msal). |
+        | **AppPrefixAllowList** | String | **Recommended value**: `com.microsoft.,com.apple.` Enter a list of prefixes for apps that don't support MSAL **and** are allowed to use SSO. For example, enter `com.microsoft.,com.apple.` to allow all Microsoft and Apple apps. Be sure these apps [meet the allowlist requirements](/en-us/entra/identity-platform/apple-sso-plugin#enable-sso-for-apps-that-dont-use-msal). |
         | **browser\_sso\_interaction\_enabled** | Integer | **Recommended value**: `1` When set to `1`, users can sign in from Safari browser, and from apps that don't support MSAL. Enabling this setting allows users to bootstrap the extension from Safari or other apps. |
         | **disable\_explicit\_app\_prompt** | Integer | **Recommended value**: `1` Some apps might incorrectly enforce end-user prompts at the protocol layer. If you see this problem, users are prompted to sign in, even though the Microsoft Enterprise SSO plug-in works for other apps. When set to `1` (one), you reduce these prompts. |
 
@@ -221,7 +221,7 @@ In the Jamf Pro portal, create a Computer configuration profile. This profile in
 
     | Key | Type | Description |
     | --- | --- | --- |
-    | **AppPrefixAllowList** | String | **Recommended value**: `com.microsoft.,com.apple.,com.jamf.,com.jamfsoftware.` Enter a list of prefixes for apps that don't support MSAL **and** are allowed to use SSO. For example, enter `com.microsoft.,com.apple.,com.jamf.,com.jamfsoftware.` to allow all Microsoft, Apple, and Jamf Pro apps.Be sure these apps [meet the allowlist requirements](/en-us/entra/identity-platform/apple-sso-plugin#enable-sso-for-apps-that-dont-use-msal). |
+    | **AppPrefixAllowList** | String | **Recommended value**: `com.microsoft.,com.apple.,com.jamf.,com.jamfsoftware.` Enter a list of prefixes for apps that don't support MSAL **and** are allowed to use SSO. For example, enter `com.microsoft.,com.apple.,com.jamf.,com.jamfsoftware.` to allow all Microsoft, Apple, and Jamf Pro apps. Be sure these apps [meet the allowlist requirements](/en-us/entra/identity-platform/apple-sso-plugin#enable-sso-for-apps-that-dont-use-msal). |
     | **disable\_explicit\_app\_prompt** | Integer | **Recommended value**: `1` Some apps might incorrectly enforce end-user prompts at the protocol layer. If you see this problem, users are prompted to sign in, even though the Microsoft Enterprise SSO plug-in works for other apps. When set to `1` (one), you reduce these prompts. |
 
     Tip
@@ -255,7 +255,7 @@ In the MDM portal, create a device configuration profile. This profile includes 
 
     | Key | Type | Description |
     | --- | --- | --- |
-    | **AppPrefixAllowList** | String | **Recommended value**: `com.microsoft.,com.apple.` Enter a list of prefixes for apps that don't support MSAL **and** are allowed to use SSO. For example, enter `com.microsoft.,com.apple.` to allow all Microsoft and Apple apps.Be sure these apps [meet the allowlist requirements](/en-us/entra/identity-platform/apple-sso-plugin#enable-sso-for-apps-that-dont-use-msal). |
+    | **AppPrefixAllowList** | String | **Recommended value**: `com.microsoft.,com.apple.` Enter a list of prefixes for apps that don't support MSAL **and** are allowed to use SSO. For example, enter `com.microsoft.,com.apple.` to allow all Microsoft and Apple apps. Be sure these apps [meet the allowlist requirements](/en-us/entra/identity-platform/apple-sso-plugin#enable-sso-for-apps-that-dont-use-msal). |
     | **browser\_sso\_interaction\_enabled** | Integer | **Recommended value**: `1` When set to `1`, users can sign in from Safari browser, and from apps that don't support MSAL. Enabling this setting allows users to bootstrap the extension from Safari or other apps. |
     | **disable\_explicit\_app\_prompt** | Integer | **Recommended value**: `1` Some apps might incorrectly enforce end-user prompts at the protocol layer. If you see this problem, users are prompted to sign in, even though the Microsoft Enterprise SSO plug-in works for other apps. When set to `1` (one), you reduce these prompts. |
 

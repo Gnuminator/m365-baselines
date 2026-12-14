@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/intune/app-management/deployment/add-lob-windows
-read_on: 2026-12-12
-checked_on: 2026-12-12
+read_on: 2026-12-14
+checked_on: 2026-12-14
 etag: "xJbfnR0DylicjoQJyoGegpwyirA="
 last_modified: Fri, 04 Dec 2026 02:51:28 GMT
 learn_updated_at: 2026-11-12T23:35:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/app-management/deployment/add-lob-windows
-sha256: 55f23b65b45b2854ac48968e73554fef711f79129fbfab6715b23cb0d150b210
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: c22bd6e946cb502cfcd862145f5fc2121cda578c40afe996ee1d47ea18e78df6
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Add a Windows Line-of-Business App to Microsoft Intune - Microsoft Intune
 
@@ -41,7 +41,7 @@ Although Windows Autopilot doesn't support mixing of Win32 and line-of-business 
 
 ### Set app information
 
-1. In the **App information**page, add the details for your app. Depending on the app that you chose, some of the values in this pane might be automatically filled in.
+1. In the **App information** page, add the details for your app. Depending on the app that you chose, some of the values in this pane might be automatically filled in.
     - **Name**: Enter the name of the app as it appears in the company portal. Make sure all app names that you use are unique. If the same app name exists twice, only one of the apps appears in the company portal.
     - **Description**: Enter the description of the app. The description appears in the company portal.
     - **Publisher**: Enter the name of the publisher of the app.

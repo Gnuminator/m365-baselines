@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/intune/fundamentals/certificates/scep-infrastructure
-read_on: 2026-12-12
-checked_on: 2026-12-12
+read_on: 2026-12-14
+checked_on: 2026-12-14
 etag: "obHAeaUwL+m4nDAldDCD3ni3pSU="
 last_modified: Fri, 04 Dec 2026 04:33:16 GMT
 learn_updated_at: 2026-11-17T23:35:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/fundamentals/certificates/scep-infrastructure
-sha256: baa01dbb5400e9fe383876a0c9f100a4d31048e56ba087f9abaa2826814b04ff
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: 88fdacc2868c77c46ee1fdaf8de0ecf259442bd651e94e538f646c17798be6d4
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Configure Infrastructure to Support SCEP Certificate Profiles with Microsoft Intune - Microsoft Intune
 
@@ -165,7 +165,7 @@ The following sections require knowledge of Windows Server 2012 R2 or later, and
 ### Access your issuing CA
 
 1. Sign in to your issuing CA with a domain account that has rights to manage the CA.
-2. Open the Certification Authority Microsoft Management Console (MMC). Either **Run**`certsrv.msc` or, in **Server Manager**, select **Tools**, and then **Certification Authority**.
+2. Open the Certification Authority Microsoft Management Console (MMC). Either **Run** `certsrv.msc` or, in **Server Manager**, select **Tools**, and then **Certification Authority**.
 3. Select the **Certificate Templates** node, select **Action** &gt; **Manage**.
 
 ### Create the SCEP certificate template

@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/intune/device-management/actions/retire
-read_on: 2026-12-12
-checked_on: 2026-12-12
+read_on: 2026-12-14
+checked_on: 2026-12-14
 etag: "p6rZ1g+bj2+ZbdrBtSXLUn5ynX4="
 last_modified: Fri, 04 Dec 2026 05:56:35 GMT
 learn_updated_at: 2026-09-28T17:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/device-management/actions/retire
-sha256: ec775bdae4e879b491a3be8bbe9ead89ea8474fd9f397f0e5987a27fd72e2d36
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: 6c7a8c582620e0a2d81dc1d020ae869c4b47076b4fe4275361de88158e19aa20
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Device Action: Retire - Microsoft Intune
 
@@ -56,7 +56,7 @@ Before retiring a Microsoft Entra joined device, make sure to back up any critic
 >
 > - [Help Desk Operator](/en-us/intune/fundamentals/role-based-access-control/ref-built-in-roles#help-desk-operator)
 > - [School Administrator](/en-us/intune/fundamentals/role-based-access-control/ref-built-in-roles#school-administrator)
-> - [Custom role](/en-us/intune/fundamentals/role-based-access-control/create-custom-role)that includes:
+> - [Custom role](/en-us/intune/fundamentals/role-based-access-control/create-custom-role) that includes:
 >     - The permission **Remote tasks/Retire**
 >     - Permissions that provide visibility into and access to managed devices in Intune (for example, Organization/Read, Managed devices/Read)
 >
@@ -150,13 +150,13 @@ The following table shows what data is removed and what remains on the device af
 
 | Data type | Windows |
 | --- | --- |
-| Company apps and associated data installed by Intune | - Apps are uninstalled-Sideloading keys are removed Microsoft 365 Apps aren't removed- Intune management extension installed Win32 apps aren't uninstalled on unenrolled devices. Admins can use assignment exclusion to not offer Win32 apps to BYOD Devices. |
+| Company apps and associated data installed by Intune | - Apps are uninstalled -Sideloading keys are removed Microsoft 365 Apps aren't removed - Intune management extension installed Win32 apps aren't uninstalled on unenrolled devices. Admins can use assignment exclusion to not offer Win32 apps to BYOD Devices. |
 | Settings | Configurations set by Intune policy are no longer enforced. Users can change the settings. |
 | Wi-Fi and VPN profile settings | Removed. |
 | Certificate profile settings | Certificates are removed and revoked. |
 | Email | Removes email that's EFS-enabled including emails and attachments in the Mail app for Windows. Removes mail accounts provisioned by Intune |
-| Microsoft Entra join status | - If the device is Microsoft Entra joined, the device is unjoined from Microsoft Entra.- If the device is Microsoft Entra registered, the work or school account is disconnected and the device is unregistered from Microsoft Entra ID. |
-| Microsoft Entra device record | - If the device is registered in Autopilot, the Microsoft Entra ID record is not removed.- If the device is Microsoft Entra joined, the record is removed.- If the device is Microsoft Entra registered, the record is removed. |
+| Microsoft Entra join status | - If the device is Microsoft Entra joined, the device is unjoined from Microsoft Entra. - If the device is Microsoft Entra registered, the work or school account is disconnected and the device is unregistered from Microsoft Entra ID. |
+| Microsoft Entra device record | - If the device is registered in Autopilot, the Microsoft Entra ID record is not removed. - If the device is Microsoft Entra joined, the record is removed. - If the device is Microsoft Entra registered, the record is removed. |
 
 For Microsoft Entra ID joined devices, after the **Retire** command is executed, you can't sign in wih a Microsoft Entra account. Follow the steps to [start your PC in Safe mode on the Microsoft Support site](https://support.microsoft.com/topic/1af6ec8c-4d4a-4b23-adb7-e76eef0b847f) to sign in with a local admin account and regain access to the user's local data.
 

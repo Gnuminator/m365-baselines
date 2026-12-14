@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/entra/identity/conditional-access/policy-all-users-windows-app-protection
-read_on: 2026-12-12
-checked_on: 2026-12-12
-etag: "7njMZvWi04e02XRZvByz+jnjBDk="
-last_modified: Sat, 05 Dec 2026 09:53:16 GMT
-learn_updated_at: 2026-11-18T23:37:00.0000000Z
+read_on: 2026-12-14
+checked_on: 2026-12-14
+etag: "IiTsyb3U8SQgL59oDyZSYk0K5jI="
+last_modified: Mon, 14 Dec 2026 13:56:02 GMT
+learn_updated_at: 2026-12-14T13:44:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/conditional-access/policy-all-users-windows-app-protection
-sha256: 093c5f704428a3b104829790616ac22d0c1752e891834e73242c1d1057240a56
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: e6f2482ce11a9752ce2930103f0bc6368ff6cf82ea59f57b4e3d453740bb6139
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Conditional Access - Require app protection policy for Windows - Microsoft Entra ID
 
@@ -18,7 +18,7 @@ App protection policies apply [mobile application management (MAM)](/en-us/mem/i
 
 ::![Screenshot of a browser requiring the user to sign in to their Microsoft Edge profile to access an application.](media/policy-all-users-windows-app-protection/browser-sign-in-with-edge-profile.png)
 
-[!IMPORTANT] Windows App support for Windows MAM and app protection policies is in preview. Availability and supported environments can differ from generally available scenarios. For more information about the Windows App on Windows public preview, including configuration requirements and supported scenarios, see [Require local client device security compliance](/en-us/windows-app/require-device-security-compliance-intune.md).
+[!IMPORTANT] Windows App support for Windows MAM and app protection policies is in preview. Availability and supported environments can differ from generally available scenarios. For more information about the Windows App on Windows public preview, including configuration requirements and supported scenarios, see [Require local client device security compliance](/en-us/windows-app/require-device-security-compliance-intune).
 
 ## Prerequisites
 
@@ -30,7 +30,7 @@ App protection policies apply [mobile application management (MAM)](/en-us/mem/i
 
 Conditional Access policies are powerful tools. We recommend excluding the following accounts from your policies:
 
-- **Emergency access** or **break-glass**accounts to prevent lockout due to policy misconfiguration. In the unlikely scenario where all administrators are locked out, your emergency access administrative account can be used to sign in and recover access.
+- **Emergency access** or **break-glass** accounts to prevent lockout due to policy misconfiguration. In the unlikely scenario where all administrators are locked out, your emergency access administrative account can be used to sign in and recover access.
     - More information can be found in the article, [Manage emergency access accounts in Microsoft Entra ID](../role-based-access-control/security-emergency-access).
 - **Service accounts** and **Service principals**, such as the Microsoft Entra Connect Sync Account. Service accounts are noninteractive accounts that aren't tied to any specific user. They're typically used by backend services to allow programmatic access to applications, but they're also used to sign in to systems for administrative purposes. Calls made by service principals aren't blocked by Conditional Access policies scoped to users. Use Conditional Access for workload identities to define policies that target service principals.
     - If your organization uses these accounts in scripts or code, replace them with [managed identities](../managed-identities-azure-resources/overview).
@@ -65,7 +65,7 @@ App protection policies (MAM) support unmanaged devices:
         3. Select **Done**.
     2. **Client apps** set **Configure** to **Yes**.
         1. Select **Browser** only.
-        2. For Windows App preview, select **Mobile apps and desktop clients**. For more information about the Windows App and MAM on Windows preview, including configuration requirements and supported scenarios, see [Require local client device security compliance](/en-us/windows-app/require-device-security-compliance-intune.md).
+        2. For Windows App preview, select **Mobile apps and desktop clients**. For more information about the Windows App and MAM on Windows preview, including configuration requirements and supported scenarios, see [Require local client device security compliance](/en-us/windows-app/require-device-security-compliance-intune).
 8. Under **Access controls** &gt; **Grant**, select **Grant access**.
     1. Select **Require app protection policy** and **Require device to be marked as compliant**.
     2. **For multiple controls**, select **Require one of the selected controls**

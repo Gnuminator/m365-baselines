@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/entra/identity/users/groups-settings-cmdlets
-read_on: 2026-12-12
-checked_on: 2026-12-12
+read_on: 2026-12-14
+checked_on: 2026-12-14
 etag: "MvHrElxetrFw+9F++5QVQqgoR9w="
 last_modified: Mon, 07 Dec 2026 09:09:17 GMT
 learn_updated_at: 2026-12-07T08:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/users/groups-settings-cmdlets
-sha256: ab2da4f26d4e87fae4249b019163d5685355a0b0bd6a11a93b779f5858d0e2dd
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: 9a5bd9f67f02b3fb60c71728144247cc11a7760c93426020f2a56d5867fd855b
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Configure group settings using PowerShell - Microsoft Entra ID
 
@@ -192,21 +192,21 @@ Here are the settings defined in the `Group.Unified SettingsTemplate`. Unless ot
 
 | **Setting** | **Description** |
 | --- | --- |
-| **EnableGroupCreation**Type: `Boolean`Default: `True` | This flag indicates whether nonadmin users can create Microsoft 365 groups in the directory. This setting doesn't require a Microsoft Entra ID P1 license. |
-| **GroupCreationAllowedGroupId**Type: `String`Default: `""` | GUID of the security group for which the members are allowed to create Microsoft 365 groups even when `EnableGroupCreation == false`. |
-| **UsageGuidelinesUrl**Type: `String`Default: `""` | A link to the Group Usage Guidelines. |
-| **ClassificationDescriptions**Type: `String`Default: `""` | A comma-delimited list of classification descriptions. The value of `ClassificationDescriptions` is only valid in this format:`$setting["ClassificationDescriptions"] ="Classification:Description,Classification:Description"`where Classification matches an entry in the ClassificationList.This setting doesn't apply when `EnableMIPLabels == True`.Character limit for property `ClassificationDescriptions` is 300, and commas can't be escaped. |
-| **DefaultClassification**Type: `String`Default: `""` | The classification that is to be used as the default classification for a group if none was specified.This setting doesn't apply when `EnableMIPLabels == True`. This value can only be set when `ClassificationList` is set in the same call. |
-| **PrefixSuffixNamingRequirement**Type: `String`Default: `""` | String of a maximum length of 64 characters that defines the naming convention configured for Microsoft 365 groups. For more information, see [Enforce a naming policy for Microsoft 365 groups](groups-naming-policy). |
-| **CustomBlockedWordsList**Type: `String`Default: `""` | Comma-separated string of phrases that users aren't allowed to use in group names or aliases. For more information, see [Enforce a naming policy for Microsoft 365 groups](groups-naming-policy). |
-| **EnableMSStandardBlockedWords**Type: `Boolean`Default: `False` | Deprecated. Don't use. |
-| **AllowGuestsToBeGroupOwner**Type: `Boolean`Default: `False` | Boolean indicating whether or not a guest user can be an owner of groups. |
-| **AllowGuestsToAccessGroups**Type: `Boolean`Default: `True` | Boolean indicating whether or not a guest user can have access to Microsoft 365 groups content. This setting doesn't require a Microsoft Entra ID P1 license. |
-| **GuestUsageGuidelinesUrl**Type: `String`Default: `""` | The URL of a link to the guest usage guidelines. |
-| **AllowToAddGuests**Type: `Boolean`Default: `True` | A boolean indicating whether or not it is allowed to add guests to this directory. This setting might be overridden and become read-only if `EnableMIPLabels` is set to *True* and a guest policy is associated with the sensitivity label assigned to the group.If the `AllowToAddGuests` setting is set to False at the organization level, any `AllowToAddGuests` setting at the group level is ignored. If you want to enable guest access for only a few groups, you must set `AllowToAddGuests` to be true at the organization level, and then selectively disable it for specific groups. |
-| **ClassificationList**Type: `String`Default: `""` | A comma-delimited list of valid classification values that can be applied to Microsoft 365 groups. This setting doesn't apply when EnableMIPLabels == True. |
-| **EnableMIPLabels**Type: `Boolean`Default: `False` | The flag indicating whether sensitivity labels published in Microsoft Purview portal can be applied to Microsoft 365 groups. For more information, see [Assign Sensitivity Labels for Microsoft 365 groups](groups-assign-sensitivity-labels). |
-| **NewUnifiedGroupWritebackDefault**Type: `Boolean`Default: `True` | The flag that allows an admin to create new Microsoft 365 groups without setting the groupWritebackConfiguration resource type in the request payload. This setting is applicable when group writeback is configured in Microsoft Entra Connect. `NewUnifiedGroupWritebackDefault` is a global Microsoft 365 group setting. Default value is true. Updating the setting value to false changes the default writeback behavior for newly created Microsoft 365 groups, and doesn't change the **isEnabled** property value for existing Microsoft 365 groups. Group admin needs to explicitly update the group isEnabled property value to change the writeback state for existing Microsoft 365 groups. |
+| **EnableGroupCreation** Type: `Boolean` Default: `True` | This flag indicates whether nonadmin users can create Microsoft 365 groups in the directory. This setting doesn't require a Microsoft Entra ID P1 license. |
+| **GroupCreationAllowedGroupId** Type: `String` Default: `""` | GUID of the security group for which the members are allowed to create Microsoft 365 groups even when `EnableGroupCreation == false`. |
+| **UsageGuidelinesUrl** Type: `String` Default: `""` | A link to the Group Usage Guidelines. |
+| **ClassificationDescriptions** Type: `String` Default: `""` | A comma-delimited list of classification descriptions. The value of `ClassificationDescriptions` is only valid in this format: `$setting["ClassificationDescriptions"] ="Classification:Description,Classification:Description"` where Classification matches an entry in the ClassificationList. This setting doesn't apply when `EnableMIPLabels == True`. Character limit for property `ClassificationDescriptions` is 300, and commas can't be escaped. |
+| **DefaultClassification** Type: `String` Default: `""` | The classification that is to be used as the default classification for a group if none was specified. This setting doesn't apply when `EnableMIPLabels == True`. This value can only be set when `ClassificationList` is set in the same call. |
+| **PrefixSuffixNamingRequirement** Type: `String` Default: `""` | String of a maximum length of 64 characters that defines the naming convention configured for Microsoft 365 groups. For more information, see [Enforce a naming policy for Microsoft 365 groups](groups-naming-policy). |
+| **CustomBlockedWordsList** Type: `String` Default: `""` | Comma-separated string of phrases that users aren't allowed to use in group names or aliases. For more information, see [Enforce a naming policy for Microsoft 365 groups](groups-naming-policy). |
+| **EnableMSStandardBlockedWords** Type: `Boolean` Default: `False` | Deprecated. Don't use. |
+| **AllowGuestsToBeGroupOwner** Type: `Boolean` Default: `False` | Boolean indicating whether or not a guest user can be an owner of groups. |
+| **AllowGuestsToAccessGroups** Type: `Boolean` Default: `True` | Boolean indicating whether or not a guest user can have access to Microsoft 365 groups content. This setting doesn't require a Microsoft Entra ID P1 license. |
+| **GuestUsageGuidelinesUrl** Type: `String` Default: `""` | The URL of a link to the guest usage guidelines. |
+| **AllowToAddGuests** Type: `Boolean` Default: `True` | A boolean indicating whether or not it is allowed to add guests to this directory. This setting might be overridden and become read-only if `EnableMIPLabels` is set to *True* and a guest policy is associated with the sensitivity label assigned to the group. If the `AllowToAddGuests` setting is set to False at the organization level, any `AllowToAddGuests` setting at the group level is ignored. If you want to enable guest access for only a few groups, you must set `AllowToAddGuests` to be true at the organization level, and then selectively disable it for specific groups. |
+| **ClassificationList** Type: `String` Default: `""` | A comma-delimited list of valid classification values that can be applied to Microsoft 365 groups. This setting doesn't apply when EnableMIPLabels == True. |
+| **EnableMIPLabels** Type: `Boolean` Default: `False` | The flag indicating whether sensitivity labels published in Microsoft Purview portal can be applied to Microsoft 365 groups. For more information, see [Assign Sensitivity Labels for Microsoft 365 groups](groups-assign-sensitivity-labels). |
+| **NewUnifiedGroupWritebackDefault** Type: `Boolean` Default: `True` | The flag that allows an admin to create new Microsoft 365 groups without setting the groupWritebackConfiguration resource type in the request payload. This setting is applicable when group writeback is configured in Microsoft Entra Connect. `NewUnifiedGroupWritebackDefault` is a global Microsoft 365 group setting. Default value is true. Updating the setting value to false changes the default writeback behavior for newly created Microsoft 365 groups, and doesn't change the **isEnabled** property value for existing Microsoft 365 groups. Group admin needs to explicitly update the group isEnabled property value to change the writeback state for existing Microsoft 365 groups. |
 
 ## Example: Configure Guest policy for groups at the directory level
 

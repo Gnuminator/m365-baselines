@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/defender-cloud-apps/manage-app-permissions
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "9pU03EQsuiURWlKnLLDz3ZX2XQA="
-last_modified: Fri, 04 Dec 2026 08:22:35 GMT
-learn_updated_at: 2026-11-18T13:39:00.0000000Z
+etag: "wHdjlQY+4nX801ZJww9ifIC8GrU="
+last_modified: Mon, 14 Dec 2026 09:12:48 GMT
+learn_updated_at: 2026-12-14T08:35:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/defender-cloud-apps/manage-app-permissions
 sha256: 612cebf759c57ee464dd5f659ba6652ed2b9de771aa0d50c6b887011ad779d1a
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Manage OAuth apps - Microsoft Defender for Cloud Apps
 

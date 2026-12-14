@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/azure/sentinel/datalake/kql-troubleshoot
-read_on: 2026-12-12
-checked_on: 2026-12-12
+read_on: 2026-12-14
+checked_on: 2026-12-14
 etag: "rk3ibHTyB1PHwQmsRwvsSQlZB4Q="
 last_modified: Sat, 05 Dec 2026 09:20:03 GMT
 learn_updated_at: 2026-12-05T08:32:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/azure/sentinel/datalake/kql-troubleshoot
-sha256: ef894251580e39a0e6823b93ff2b180868e2697613e32b15cf188ddb42079469
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: d8a9acd2528f9b76d36ba6cb0a4d7c4ee702770cdfd69564cf8fea66ac4aa2cd
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Troubleshoot KQL Queries for the Data Lake - Microsoft Security
 
@@ -44,12 +44,12 @@ The following table lists common KQL query error messages, their causes, and rec
 | **Queries timing out at Gateway.** | Long-running queries without time filters. | Enforce time filters or apply extra filters. |
 | **No time range set. Add a time parameter to control query cost and avoid timeouts.** | Queries that have unrestricted lookback, can cause timeouts. | Enforce time filters or apply extra filters. |
 | **Unsupported function. Modify your query to remove functions that are not supported in the data lake: ingestion\_time().** | Queries on the data lake don't support the `ingestion_time()` function. | Remove `ingestion_time()` from your query and try again. |
-| **Query execution took longer than the assigned timeout and has been aborted.** | • The query may be overly complex or retrieving a large dataset, causing it to exceed the allowed execution time.• Inefficient query structure, such as unnecessary joins or excessive filtering may contribute to slow performance. | Optimize your query and try again. |
-| **401-Unauthorized: This normally represents a permanent error, and retrying is unlikely to help. Error details: DataSource={clusterUri}, DatabaseName={databaseName}.** | • The authentication token used to access the data lake may be invalid or expired.• You don't have the necessary permissions to query the specified database. | Reauthenticate and verify access permissions. |
+| **Query execution took longer than the assigned timeout and has been aborted.** | • The query may be overly complex or retrieving a large dataset, causing it to exceed the allowed execution time. • Inefficient query structure, such as unnecessary joins or excessive filtering may contribute to slow performance. | Optimize your query and try again. |
+| **401-Unauthorized: This normally represents a permanent error, and retrying is unlikely to help. Error details: DataSource={clusterUri}, DatabaseName={databaseName}.** | • The authentication token used to access the data lake may be invalid or expired. • You don't have the necessary permissions to query the specified database. | Reauthenticate and verify access permissions. |
 | **The query called an external URL. Calling an external URL is not supported for queries in Lake.** | KQL queries executed in the data lake environment don't support calling external endpoints. | Remove the external URL call from the query. |
 | **Query execution has exceeded the allowed limits.** | KQL interactive queries in the data lake are limited to 500,000 rows. | Run the query in a KQL job or use Notebooks. |
-| **Table(s) could not be found or may not have data. Please check if table(s) exists, has data, or user has permissions.** | • The specified tables might not exist in the database.• You may not have permissions to access the tables.• The tables might exist but have no data, resulting in no meaningful output. | Confirm table existence, data availability, and user permissions. |
-| **The query text exceeded the maximum allowable length after internal expansion. This might occur when the `in()` operator is used with a variable that contains a large list of items.** | • The `in()` operator might be used with a large list, causing the expanded query to exceed query limits.• The query may contain dynamically generated content that results in excessive length. | Reduce the size of the list or simplify the query. |
+| **Table(s) could not be found or may not have data. Please check if table(s) exists, has data, or user has permissions.** | • The specified tables might not exist in the database. • You may not have permissions to access the tables. • The tables might exist but have no data, resulting in no meaningful output. | Confirm table existence, data availability, and user permissions. |
+| **The query text exceeded the maximum allowable length after internal expansion. This might occur when the `in()` operator is used with a variable that contains a large list of items.** | • The `in()` operator might be used with a large list, causing the expanded query to exceed query limits. • The query may contain dynamically generated content that results in excessive length. | Reduce the size of the list or simplify the query. |
 | **Query execution has exceeded the allowed limits.** |  | Optimize your query and try again. |
 | Semantic and syntax errors, for example:<br>- **Semantic error: 'project' operator: Failed to resolve scalar expression named 'Timestamp'**<br>- **Semantic error: 'where' operator: Failed to resolve scalar expression named 'Type'**<br>- **Syntax error: The operator cannot be the first operator in a query.**<br>- **Syntax error: Missing expression**<br>- **Failed to execute KQL query with validation errors: The incomplete fragment is unexpected.** | The query is malformed and is referencing tables or columns that don’t exist, or it's using invalid scalar functions. | Check your query and try again. |
 | **Client does not have access to any workspaces or client provided invalid workspace(s) in the scope.** | The query uses an invalid workspace ID. | Enter the correct workspace ID and try again. |

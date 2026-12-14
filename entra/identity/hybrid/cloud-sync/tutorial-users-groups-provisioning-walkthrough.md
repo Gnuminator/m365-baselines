@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/entra/identity/hybrid/cloud-sync/tutorial-users-groups-provisioning-walkthrough
-read_on: 2026-12-12
-checked_on: 2026-12-12
+read_on: 2026-12-14
+checked_on: 2026-12-14
 etag: "aOaTj1PWeP9Xu1NyrYCPf1mQ5vo="
 last_modified: Tue, 08 Dec 2026 19:16:21 GMT
 learn_updated_at: 2026-12-08T08:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/hybrid/cloud-sync/tutorial-users-groups-provisioning-walkthrough
-sha256: 327b3b29259d1efca917834135c721340f4059353f19d2849ab83432bdf9e975
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: 51d4e51acb7fc1d4c50703c08152c6cfef666098f6430860824d24b4ffca8af4
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Tutorial: Govern access to an on-premises app (Preview) - Microsoft Entra ID
 
@@ -111,7 +111,7 @@ Attribute value filtering scopes by attribute value, so the scope keeps up with 
     - **Value**: `Finance`
 
     Ada Whitfield and Marco Trevisan match the filter and are provisioned, because they're cloud-managed. Britta Simon and Lola Jacobson aren't provisioned even if they also match, because their Source of Authority (SOA) is on-premises and Active Directory remains authoritative for them. They already have the AD DS accounts that the group references.
-3. Under the **Groups** object type, add a filter that selects the group, for example **displayName**`EQUALS``Expense approvers`.
+3. Under the **Groups** object type, add a filter that selects the group, for example **displayName** `EQUALS` `Expense approvers`.
 4. Select **Save**.
 
 Clauses within one filter combine with `AND`, and multiple filters combine with `OR`. For the operator list and regular-expression filtering, see [Attribute value filtering](how-to-configure-entra-to-active-directory#attribute-value-filtering).
@@ -194,7 +194,7 @@ With enforcement on, Microsoft Entra ID is the sole source of authority for the 
 This tutorial starts with users who already exist in Microsoft Entra ID. In a full deployment the lifecycle starts earlier, and provisioning to AD DS becomes the last step in a chain that begins with your HR system:
 
 1. **Joiner.** Your HR system provisions the user into Microsoft Entra ID, so the HR record is the source of truth for who exists. See [HR-driven provisioning](../../app-provisioning/what-is-hr-driven-provisioning).
-2. **Access assignment.**[Entitlement management](/en-us/entra/id-governance/entitlement-management-overview) grants the person an access package, or a dynamic group rule adds them, which puts them in **Expense approvers**.
+2. **Access assignment.** [Entitlement management](/en-us/entra/id-governance/entitlement-management-overview) grants the person an access package, or a dynamic group rule adds them, which puts them in **Expense approvers**.
 3. **Provisioning to AD DS.** The user is created in AD DS and the member reference is written, so the expense application authorizes them.
 4. **Mover.** An attribute change in HR flows to Microsoft Entra ID and on to AD DS on the next cycle. If the change removes them from the group, their application access is removed too.
 5. **Leaver.** HR marks the termination, [lifecycle workflows](/en-us/entra/id-governance/what-are-lifecycle-workflows) run the offboarding tasks, and the AD DS account is disabled. For the full delete and disable behavior, see [How deletes work](how-provisioning-to-active-directory-works#how-deletes-work).

@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/entra/identity/authentication/concept-sspr-policy
-read_on: 2026-12-12
-checked_on: 2026-12-12
+read_on: 2026-12-14
+checked_on: 2026-12-14
 etag: "dNQuhhj4p20mghUnxdO5Q9kLb9M="
 last_modified: Sat, 05 Dec 2026 08:43:15 GMT
 learn_updated_at: 2026-09-17T17:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/authentication/concept-sspr-policy
-sha256: 74f31659a4d9dcdbb898fb0041388a31b770329649c33ba83a6f5f551ebad8fe
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: ff0d9207b67481d6e0b131a15400bdb1da4359a4567652e91c547c9e2c65ca6a
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Self-service password reset policies - Microsoft Entra ID
 
@@ -26,9 +26,9 @@ The following table outlines the username policies that apply to both on-premise
 
 | Property | UserPrincipalName requirements |
 | --- | --- |
-| Characters allowed | A-Za-z0-9' . - \_ ! # ^ ~ |
-| Characters not allowed | Any "@" character that's not separating the username from the domain.Can't contain a period character "." immediately preceding the "@" symbol |
-| Length constraints | The total length must not exceed 113 charactersThere can be up to 64 characters before the "@" symbolThere can be up to 48 characters after the "@" symbol |
+| Characters allowed | A-Z a-z 0-9' . - \_ ! # ^ ~ |
+| Characters not allowed | Any "@" character that's not separating the username from the domain. Can't contain a period character "." immediately preceding the "@" symbol |
+| Length constraints | The total length must not exceed 113 characters There can be up to 64 characters before the "@" symbol There can be up to 48 characters after the "@" symbol |
 
 ## Microsoft Entra password policies
 
@@ -40,11 +40,11 @@ The following Microsoft Entra password policy options are defined. Unless noted,
 
 | Property | Requirements |
 | --- | --- |
-| Characters allowed | A-Za-z0-9@ # $ % ^ & \* - \_ ! + = [ ] { } | \ : ' , . ? / ` ~ " ( ) ; &lt; &gt;Blank space |
+| Characters allowed | A-Z a-z 0-9@ # $ % ^ & \* - \_ ! + = [ ] { } | \ : ' , . ? / ` ~ " ( ) ; &lt; &gt; Blank space |
 | Characters not allowed | Unicode characters |
-| Password restrictions | A minimum of 8 characters and a maximum of 256 characters.Requires three out of four of the following types of characters:- Lowercase characters- Uppercase characters- Numbers (0-9)- Symbols (see the previous password restrictions) |
+| Password restrictions | A minimum of 8 characters and a maximum of 256 characters. Requires three out of four of the following types of characters: - Lowercase characters - Uppercase characters - Numbers (0-9) - Symbols (see the previous password restrictions) |
 | Password expiry duration (Maximum password age) | Default value: **No expiration**. If the tenant was created before 2021, it has a **90** day expiration value by default. You can check current policy with [Get-MgDomain](/en-us/powershell/module/microsoft.graph.identity.directorymanagement/get-mgdomain).The value is configurable by using the [Update-MgDomain](/en-us/powershell/module/microsoft.graph.identity.directorymanagement/update-mgdomain) cmdlet from the Microsoft Graph module for PowerShell. |
-| Password expiry (Let passwords never expire) | Default value: **false** (indicates that passwords have an expiration date).The value can be configured for individual user accounts by using the [Update-MgUser](/en-us/powershell/module/microsoft.graph.users/update-mguser) cmdlet. |
+| Password expiry (Let passwords never expire) | Default value: **false** (indicates that passwords have an expiration date). The value can be configured for individual user accounts by using the [Update-MgUser](/en-us/powershell/module/microsoft.graph.users/update-mguser) cmdlet. |
 | Password change history | The last password *can't* be used again when the user changes a password. |
 | Password reset history | The last password *can* be used again when the user resets a forgotten password. |
 

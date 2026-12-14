@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/defender-endpoint/microsoft-defender-antivirus-exclusions-configure
-read_on: 2026-12-12
-checked_on: 2026-12-12
+read_on: 2026-12-14
+checked_on: 2026-12-14
 etag: "bw7PtKSh0qe2odRN+9LfVsCZn/w="
 last_modified: Sat, 05 Dec 2026 08:55:11 GMT
 learn_updated_at: 2026-12-05T08:32:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/defender-endpoint/microsoft-defender-antivirus-exclusions-configure
-sha256: 260e752c7adfd4c66f15c2986fec6b21b57e141cf402c355a3207639fe970a18
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: 61bed389e4d80bdc21311910acb7efe862dda3bd57ba31fca8317db4088f747d
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Configure custom exclusions for Microsoft Defender Antivirus - Microsoft Defender for Endpoint
 
@@ -110,14 +110,14 @@ Use the following CSP settings to configure exclusions. Separate each value in a
 
 - **Excluded extensions**: Use the [ExcludedExtensions](/en-us/windows/client-management/mdm/policy-csp-defender#excludedextensions) CSP with the following settings:
 
-    **OMA-URI path**: `./Device/Vendor/MSFT/Policy/Config/Defender/ExcludedExtensions`**Value**: `<Extension1>|<Extension2>|...<ExtensionN>`
+    **OMA-URI path**: `./Device/Vendor/MSFT/Policy/Config/Defender/ExcludedExtensions` **Value**: `<Extension1>|<Extension2>|...<ExtensionN>`
 
     For example, `lib|obj`.
 
     For more information, see [File and folder exclusions](microsoft-defender-antivirus-exclusions-overview#file-and-folder-exclusions).
 - **Excluded paths**: Use the [ExcludedPaths](/en-us/windows/client-management/mdm/policy-csp-defender#excludedpaths) CSP with the following settings:
 
-    **OMA-URI path**: `./Device/Vendor/MSFT/Policy/Config/Defender/ExcludedPaths`**Value**: `<FileOrFolderExclusion1>|<FileOrFolderExclusion2>|...<FileOrFolderExclusionN>`
+    **OMA-URI path**: `./Device/Vendor/MSFT/Policy/Config/Defender/ExcludedPaths` **Value**: `<FileOrFolderExclusion1>|<FileOrFolderExclusion2>|...<FileOrFolderExclusionN>`
 
     A value can be a specific file, an entire folder, or a path with wildcards. For example, in `C:\Example|C:\Example\sample.exe|C:\Example\*.test`:
 
@@ -134,7 +134,7 @@ Use the following CSP settings to configure exclusions. Separate each value in a
     For more information, see [Contextual exclusions](microsoft-defender-antivirus-exclusions-overview#contextual-exclusions).
 - **Excluded processes**: Use the [ExcludedProcesses](/en-us/windows/client-management/mdm/policy-csp-defender#excludedprocesses) CSP with the following settings:
 
-    **OMA-URI path**: `./Device/Vendor/MSFT/Policy/Config/Defender/ExcludedProcesses`**Value**: `<Process1>|<Process2>|...<ProcessN>`
+    **OMA-URI path**: `./Device/Vendor/MSFT/Policy/Config/Defender/ExcludedProcesses` **Value**: `<Process1>|<Process2>|...<ProcessN>`
 
     For example, `C:\Example.exe|C:\Example1.exe` excludes any files opened by those processes. To exclude the files themselves, you need an **Excluded paths** entry for the process executable itself.
 

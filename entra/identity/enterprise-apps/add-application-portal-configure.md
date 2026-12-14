@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/entra/identity/enterprise-apps/add-application-portal-configure
-read_on: 2026-12-12
-checked_on: 2026-12-12
+read_on: 2026-12-14
+checked_on: 2026-12-14
 etag: "YfIp6mXP871l9znevYGkRCTM73c="
 last_modified: Mon, 07 Dec 2026 08:42:03 GMT
 learn_updated_at: 2026-12-07T08:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/enterprise-apps/add-application-portal-configure
-sha256: c16f804e3c000fd7ff6212748f886ea20aafbe99fade6e572939b9fe69ae971c
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: 2063b6996bd1104a8b49115d18730cee4bc8f124389d4586cc48244523e17876
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Configure enterprise application properties - Microsoft Entra ID
 
@@ -35,7 +35,7 @@ To configure the application properties:
 2. Browse to **Entra ID** &gt; **Enterprise apps** &gt; **All applications**.
 3. Search for and select the application that you want to use.
 4. In the **Manage** section, select **Properties** to open the **Properties** pane for editing.
-5. On the **Properties**pane, you might want to configure the following properties for your application.
+5. On the **Properties** pane, you might want to configure the following properties for your application.
     - Logo
     - User sign in options
     - App visibility to users

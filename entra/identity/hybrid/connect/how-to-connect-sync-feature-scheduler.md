@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/entra/identity/hybrid/connect/how-to-connect-sync-feature-scheduler
-read_on: 2026-12-12
-checked_on: 2026-12-12
+read_on: 2026-12-14
+checked_on: 2026-12-14
 etag: "zVpm5PCwvH4E4Jp0fWnxMZAhtsI="
 last_modified: Tue, 08 Dec 2026 08:49:58 GMT
 learn_updated_at: 2026-12-08T08:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/hybrid/connect/how-to-connect-sync-feature-scheduler
-sha256: 44e5df699c1e5e081b25650a9e7f91636677fce565acf68a75820aca54ddab0c
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: 931c37587c4198db3b07b6c947a3437777c6f72cecba686ed1399f139654c32d
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Microsoft Entra Connect Sync: Scheduler - Microsoft Entra ID
 
@@ -123,7 +123,7 @@ Different configuration changes require different sync steps to ensure the chang
     - A Full Import is required on the Connector for that source directory
 - Made changes to the Synchronization rules
     - A Full Sync is required on the Connector for the changed Synchronization rules
-- Changed [filtering](how-to-connect-sync-configure-filtering)so a different number of objects should be included
+- Changed [filtering](how-to-connect-sync-configure-filtering) so a different number of objects should be included
     - A Full Import is required on the Connector for each AD Connector. The exception is if you're using Attribute-based filtering based on attributes that are already being imported into the sync engine
 
 ### Customizing a sync cycle run the right mix of Delta and Full sync steps

@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/azure/role-based-access-control/rbac-and-directory-admin-roles
-read_on: 2026-12-12
-checked_on: 2026-12-12
+read_on: 2026-12-14
+checked_on: 2026-12-14
 etag: "QAyf69g6NI2t7NfybZVwyck+eic="
 last_modified: Wed, 09 Dec 2026 23:31:57 GMT
 learn_updated_at: 2026-11-26T06:13:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/azure/role-based-access-control/rbac-and-directory-admin-roles
-sha256: 7bb550b2d5bfb3eb2991286c33d4e1c92c06f37a758ec9efb99099e82988ec6d
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: 648d44b319bb5193af257c9af55e164c1a3864f298675767fb7c2517cd917eca
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Azure roles, Microsoft Entra roles, and classic subscription administrator roles
 
@@ -32,7 +32,7 @@ The following diagram is a high-level view of how the Azure roles, Microsoft Ent
 
 | Azure role | Permissions | Notes |
 | --- | --- | --- |
-| [Owner](built-in-roles#owner) | - Grants full access to manage all resources<br>- Assign roles in Azure RBAC | The Service Administrator and Co-Administrators are assigned the Owner role at the subscription scopeApplies to all resource types. |
+| [Owner](built-in-roles#owner) | - Grants full access to manage all resources<br>- Assign roles in Azure RBAC | The Service Administrator and Co-Administrators are assigned the Owner role at the subscription scope Applies to all resource types. |
 | [Contributor](built-in-roles#contributor) | - Grants full access to manage all resources<br>- Can't assign roles in Azure RBAC<br>- Can't manage assignments in Azure Blueprints or share image galleries | Applies to all resource types. |
 | [Reader](built-in-roles#reader) | - View Azure resources | Applies to all resource types. |
 | [Role Based Access Control Administrator](built-in-roles#role-based-access-control-administrator) | - Manage user access to Azure resources<br>- Assign roles in Azure RBAC<br>- Assign themselves or others the Owner role<br>- Can't manage access using other ways, such as Azure Policy |  |
@@ -98,7 +98,7 @@ Account Administrator, Service Administrator, and Co-Administrator are the three
 | Classic subscription administrator | Limit | Permissions | Notes |
 | --- | --- | --- | --- |
 | Account Administrator | 1 per Azure account | - Can access the [Azure portal](https://portal.azure.com/#blade/Microsoft_Azure_Billing/SubscriptionsBlade) and manage billing<br>- Manage billing for all subscriptions in the account<br>- Create new subscriptions<br>- Cancel subscriptions<br>- Change the billing for a subscription<br>- Change the Service Administrator<br>- Can't cancel subscriptions unless they have the Service Administrator or subscription Owner role | Conceptually, the billing owner of the subscription. |
-| Service Administrator | 1 per Azure subscription | - Manage services in the [Azure portal](https://portal.azure.com)<br>- Cancel the subscription<br>- Assign users to the Co-Administrator role | By default, for a new subscription, the Account Administrator is also the Service Administrator.The Service Administrator has the equivalent access of a user who is assigned the Owner role at the subscription scope.The Service Administrator has full access to the Azure portal. |
+| Service Administrator | 1 per Azure subscription | - Manage services in the [Azure portal](https://portal.azure.com)<br>- Cancel the subscription<br>- Assign users to the Co-Administrator role | By default, for a new subscription, the Account Administrator is also the Service Administrator. The Service Administrator has the equivalent access of a user who is assigned the Owner role at the subscription scope. The Service Administrator has full access to the Azure portal. |
 | Co-Administrator | 200 per subscription | - Same access privileges as the Service Administrator, but can’t change the association of subscriptions to Microsoft Entra directories<br>- Assign users to the Co-Administrator role, but can't change the Service Administrator | The Co-Administrator has the equivalent access of a user who is assigned the Owner role at the subscription scope. |
 
 For more information, see [Azure classic subscription administrators](classic-administrators).

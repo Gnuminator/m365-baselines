@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/entra/identity/authentication/tutorial-enable-cloud-sync-sspr-writeback
-read_on: 2026-12-12
-checked_on: 2026-12-12
+read_on: 2026-12-14
+checked_on: 2026-12-14
 etag: "iVCYt6GMgmNqabcVfLj/aujLowY="
 last_modified: Sat, 05 Dec 2026 09:53:09 GMT
 learn_updated_at: 2026-03-04T23:08:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/authentication/tutorial-enable-cloud-sync-sspr-writeback
-sha256: e72e18af0f811ecb65a7f904d5c064d11e51a9d8f0d40a9cacc16971e370ceca
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: 0019a79ee7547d458c4dacc1009ff76d4f5aa9598b6ea2875cdb8c66e06265ab
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Enable Microsoft Entra Connect cloud sync password writeback - Microsoft Entra ID
 
@@ -94,8 +94,8 @@ Passwords are written back in the following situations for end-users and adminis
 
 | Account | Supported operations |
 | --- | --- |
-| End users | Any end-user self-service voluntary change password operation.Any end-user self-service force change password operation, for example, password expiration.Any end-user self-service password reset that originates from password reset. |
-| Administrators | Any administrator self-service voluntary change password operation.Any administrator self-service force change password operation, for example, password expiration.Any administrator self-service password reset that originates from password reset. Any administrator-initiated end-user password reset from the Microsoft Entra admin center.Any administrator-initiated end-user password reset from the Microsoft Graph API. |
+| End users | Any end-user self-service voluntary change password operation. Any end-user self-service force change password operation, for example, password expiration. Any end-user self-service password reset that originates from password reset. |
+| Administrators | Any administrator self-service voluntary change password operation. Any administrator self-service force change password operation, for example, password expiration. Any administrator self-service password reset that originates from password reset. Any administrator-initiated end-user password reset from the Microsoft Entra admin center. Any administrator-initiated end-user password reset from the Microsoft Graph API. |
 
 ## Unsupported operations
 
@@ -104,7 +104,7 @@ Passwords aren't written back in the following situations.
 | Account | Unsupported operations |
 | --- | --- |
 | End users | Any end user resetting their own password by using PowerShell cmdlets or the Microsoft Graph API. |
-| Administrators | Any administrator-initiated end-user password reset by using PowerShell cmdlets.Any administrator-initiated end-user password reset from the Microsoft 365 admin center.Any administrator can't use password reset tool to reset their own password, or any other Administrator in Microsoft Entra ID for password writeback. |
+| Administrators | Any administrator-initiated end-user password reset by using PowerShell cmdlets. Any administrator-initiated end-user password reset from the Microsoft 365 admin center. Any administrator can't use password reset tool to reset their own password, or any other Administrator in Microsoft Entra ID for password writeback. |
 
 ## Validation scenarios
 

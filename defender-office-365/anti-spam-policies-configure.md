@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/defender-office-365/anti-spam-policies-configure
-read_on: 2026-12-12
-checked_on: 2026-12-12
+read_on: 2026-12-14
+checked_on: 2026-12-14
 etag: "zkXebPrH3ZKpY2vHtqafqdd21Xg="
 last_modified: Sat, 05 Dec 2026 09:22:55 GMT
 learn_updated_at: 2026-12-05T08:32:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/defender-office-365/anti-spam-policies-configure
-sha256: d1302f412008a0180ebd36300f3e1bb705dcbcfa6eacb946ebcf7ffde2e669a8
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: 07d8686e9ad79b7fb606ae80e80b19a696035795a073a5d1fc0c888657e55458
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Configure spam filter policies - Microsoft Defender for Office 365
 
@@ -98,7 +98,7 @@ As a companion to this article, see our [Security Analyzer setup guide](https://
         - Users: `romain@contoso.com`
         - Groups: Executives
 
-        The policy is applied to `romain@contoso.com`*only* if he's also a member of the Executives group. Otherwise, the policy isn't applied to him.
+        The policy is applied to `romain@contoso.com` *only* if he's also a member of the Executives group. Otherwise, the policy isn't applied to him.
     - **Exclude these users, groups, and domains**: To add exceptions for the internal recipients that the policy applies to (recipient exceptions), select this option and configure the exceptions.
 
         You can use an exception only once, but the exception can contain multiple values:
@@ -361,7 +361,7 @@ Note
 
 - You can create a new spam filter rule and assign an existing, unassociated spam filter policy to it. A spam filter rule can't be associated with more than one spam filter policy.
 - You can configure the following settings on new spam filter policies in PowerShell that aren't available in the Microsoft Defender portal until after you create the policy:
-    - Create the new policy as disabled (*Enabled*`$false` on the **New-HostedContentFilterRule** cmdlet).
+    - Create the new policy as disabled (*Enabled* `$false` on the **New-HostedContentFilterRule** cmdlet).
     - Set the priority of the policy during creation (*Priority* *&lt;Number&gt;*) on the **New-HostedContentFilterRule** cmdlet).
 - A new spam filter policy that you create in PowerShell isn't visible in the Microsoft Defender portal until you assign the policy to a spam filter rule.
 

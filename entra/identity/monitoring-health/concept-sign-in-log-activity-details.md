@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/entra/identity/monitoring-health/concept-sign-in-log-activity-details
-read_on: 2026-12-12
-checked_on: 2026-12-12
+read_on: 2026-12-14
+checked_on: 2026-12-14
 etag: "KgniOBtezMY4Uj4dDxNz9IesjAI="
 last_modified: Sat, 05 Dec 2026 08:45:51 GMT
 learn_updated_at: 2026-03-17T05:03:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/monitoring-health/concept-sign-in-log-activity-details
-sha256: 1ed8f9382c4255cf0ba9ed3735e1b6517b9acd9650ad7becfd9f022bb7307f03
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: 835c4c5bf628b49b0c519744df6c356c22b0b14933871135dfc5ecfccfa53832
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Learn about the sign-in log activity details - Microsoft Entra ID
 
@@ -110,7 +110,7 @@ If Conditional Access policies are in use in your tenant, you can see if those p
 
 - **Success:** The Conditional Access policy was applied successfully to the sign-in attempt.
 - **Failure:** The Conditional Access policy was applied to the sign-in attempt, but the sign-in attempt failed.
-- **Not Applied:**The sign-in didn't match the criteria for the policy to be applied.
+- **Not Applied:** The sign-in didn't match the criteria for the policy to be applied.
     - There are specific scenarios that due to their nature, are required to be exempt from Conditional Access evaluation to prevent a circular dependency (chicken-and-egg scenario) that wouldn't be possible to complete. These scenarios are considered "bootstrap scenarios" and might include sign-ins associated with device registration, device compliance, or Network Policy Server connectors.
     - Windows Hello for Business sign-ins show as "Not Applied" because Conditional Access policies protect sign-in attempts to cloud resources, not the Windows sign-in process.
 - **Disabled:** The policy was disabled at the time of the sign-in attempt.
@@ -176,7 +176,7 @@ The following scenarios are important to consider when you're reviewing sign-in 
 - **Authentication details:**
 
     - **OATH verification code** is logged as the authentication method for both OATH hardware and software tokens (such as the Microsoft Authenticator app).
-    - The **Authentication details**tab can initially show incomplete or inaccurate data until log information is fully aggregated. Known examples include:
+    - The **Authentication details** tab can initially show incomplete or inaccurate data until log information is fully aggregated. Known examples include:
         - A **satisfied by claim in the token** message is incorrectly displayed when sign-in events are initially logged.
         - The **Primary authentication** row isn't initially logged.
     - If you're unsure of a detail in the logs, gather the **Request ID** and **Correlation ID** to use for further analyzing or troubleshooting.

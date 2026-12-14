@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/entra/identity/hybrid/cloud-sync/how-to-prerequisites-provision-entra-to-active-directory
-read_on: 2026-12-12
-checked_on: 2026-12-12
+read_on: 2026-12-14
+checked_on: 2026-12-14
 etag: "zdjGWQhY7wMgXhBKTNTkxc/ixqU="
 last_modified: Tue, 08 Dec 2026 09:47:53 GMT
 learn_updated_at: 2026-12-08T08:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/hybrid/cloud-sync/how-to-prerequisites-provision-entra-to-active-directory
-sha256: 8ecad70904c2f713accd3bda6191610a42e922c8dbead5def5990fe8f0a4d383
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: 593efc6fd7796c99665811eefadeee11829177031dba8b4ccfe01f3e4f7cf76f
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Microsoft Entra prerequisites for AD (Preview) - Microsoft Entra ID
 
@@ -50,7 +50,7 @@ The provisioning agent and the sync client also have their own requirements:
 - Install the provisioning agent on a domain-joined server. We recommend Windows Server 2025 or Windows Server 2022. You can use older Windows Server versions that are in extended support, but support for this configuration might require a [paid support program](/en-us/lifecycle/policies/fixed#extended-support).
 - The provisioning agent must be able to communicate with one or more domain controllers on ports TCP/389 (LDAP) and TCP/3268 (Global Catalog).
     - Global Catalog lookup is required to filter out invalid membership references.
-- Microsoft Entra Connect Sync with build version [2.2.8.0](../connect/reference-connect-version-history#2280)or later.
+- Microsoft Entra Connect Sync with build version [2.2.8.0](../connect/reference-connect-version-history#2280) or later.
     - Required to support on-premises user membership synchronized using Microsoft Entra Connect Sync.
     - Required to synchronize `AD DS:user:objectGUID` to `AAD DS:user:onPremisesObjectIdentifier`.
 

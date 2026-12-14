@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/entra/fundamentals/custom-security-attributes-overview
-read_on: 2026-12-12
-checked_on: 2026-12-12
+read_on: 2026-12-14
+checked_on: 2026-12-14
 etag: "YDmT+yX1mJbbACx0ZFRXgGseRUI="
 last_modified: Sat, 05 Dec 2026 09:02:20 GMT
 learn_updated_at: 2026-06-15T17:40:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/fundamentals/custom-security-attributes-overview
-sha256: da26264fcb88bafe82e585630a840784178bb2ad972c50f4d0dfbaed04adfdc7
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: e3c594e00e29d7fa972385fa9af5fe7826b040eccab60bddbd4cfae2a600e91c
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # What are custom security attributes in Microsoft Entra ID? - Microsoft Entra
 
@@ -153,8 +153,8 @@ Here are some of the limits and constraints for custom security attributes.
 | Predefined values |  | Unicode characters and case sensitive |
 | Predefined values per attribute definition | 100 |  |
 | Attribute value length | 64 | Unicode characters |
-| Attribute values assigned per object | 50 | Values can be distributed across single and multivalued attributes.Example: 5 attributes with 10 values each or 50 attributes with 1 value each |
-| Special characters **not** allowed for:Attribute set nameAttribute name | `<space> ` ~ ! @ # $ % ^ & * ( ) _ - + = { [ } ] \| \ : ; " ' < , > . ? /` | Attribute set name and attribute name cannot start with a number |
+| Attribute values assigned per object | 50 | Values can be distributed across single and multivalued attributes. Example: 5 attributes with 10 values each or 50 attributes with 1 value each |
+| Special characters **not** allowed for: Attribute set name Attribute name | `<space> ` ~ ! @ # $ % ^ & * ( ) _ - + = { [ } ] \| \ : ; " ' < , > . ? /` | Attribute set name and attribute name cannot start with a number |
 | Special characters allowed for attribute values | All special characters |  |
 | Special characters allowed for attribute values when used with blob index tags | `<space> + - . : = _ /` | If you plan to use [attribute values with blob index tags](/en-us/azure/role-based-access-control/conditions-custom-security-attributes), these are the only special characters allowed for blob index tags. For more information, see [Setting blob index tags](/en-us/azure/storage/blobs/storage-manage-find-blobs#setting-blob-index-tags). |
 
@@ -164,12 +164,12 @@ Microsoft Entra ID provides built-in roles to work with custom security attribut
 
 | Role | Permissions |
 | --- | --- |
-| [Attribute Definition Reader](../identity/role-based-access-control/permissions-reference#attribute-definition-reader) | Read attribute setsRead custom security attribute definitions |
-| [Attribute Definition Administrator](../identity/role-based-access-control/permissions-reference#attribute-definition-administrator) | Manage all aspects of attribute setsManage all aspects of custom security attribute definitions |
-| [Attribute Assignment Reader](../identity/role-based-access-control/permissions-reference#attribute-assignment-reader) | Read attribute setsRead custom security attribute definitionsRead custom security attribute keys and values for users and service principals |
-| [Attribute Assignment Administrator](../identity/role-based-access-control/permissions-reference#attribute-assignment-administrator) | Read attribute setsRead custom security attribute definitionsRead and update custom security attribute keys and values for users and service principals |
+| [Attribute Definition Reader](../identity/role-based-access-control/permissions-reference#attribute-definition-reader) | Read attribute sets Read custom security attribute definitions |
+| [Attribute Definition Administrator](../identity/role-based-access-control/permissions-reference#attribute-definition-administrator) | Manage all aspects of attribute sets Manage all aspects of custom security attribute definitions |
+| [Attribute Assignment Reader](../identity/role-based-access-control/permissions-reference#attribute-assignment-reader) | Read attribute sets Read custom security attribute definitions Read custom security attribute keys and values for users and service principals |
+| [Attribute Assignment Administrator](../identity/role-based-access-control/permissions-reference#attribute-assignment-administrator) | Read attribute sets Read custom security attribute definitions Read and update custom security attribute keys and values for users and service principals |
 | [Attribute Log Reader](../identity/role-based-access-control/permissions-reference#attribute-log-reader) | Read audit logs for custom security attributes |
-| [Attribute Log Administrator](../identity/role-based-access-control/permissions-reference#attribute-log-administrator) | Read audit logs for custom security attributesConfigure diagnostic settings for custom security attributes |
+| [Attribute Log Administrator](../identity/role-based-access-control/permissions-reference#attribute-log-administrator) | Read audit logs for custom security attributes Configure diagnostic settings for custom security attributes |
 
 Important
 

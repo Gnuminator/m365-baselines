@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/intune/app-management/deployment/add-lob-ios
-read_on: 2026-12-12
-checked_on: 2026-12-12
+read_on: 2026-12-14
+checked_on: 2026-12-14
 etag: "NeT75ItdWhnkIMsNkQXN1VfnDfw="
 last_modified: Fri, 04 Dec 2026 04:10:20 GMT
 learn_updated_at: 2026-11-12T23:35:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/app-management/deployment/add-lob-ios
-sha256: 4a1d73987f5a025057fa8443b299d6b3057de089c0fe8374cc25176551eb21c8
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: 4d3fe6da312eada6031d48ac4f9783a2dd0d72a4cbc7e5b428612324c7a71f2e
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Add an iOS/iPadOS Line-of-Business App to Microsoft Intune - Microsoft Intune
 
@@ -37,7 +37,7 @@ You can deploy LOB apps to Shared iPad devices. For Shared iPad devices, line-of
 
 ### Set app information
 
-1. In the **App information**page, add the details for your app. Depending on the app that you chose, some of the values in this pane might be automatically filled in.
+1. In the **App information** page, add the details for your app. Depending on the app that you chose, some of the values in this pane might be automatically filled in.
     - **Name**: Enter the name of the app as it appears in the company portal. Make sure all app names that you use are unique. If the same app name exists twice, only one of the apps appears in the company portal.
     - **Description**: Enter the description of the app. The description appears in the company portal.
     - **Publisher**: Enter the name of the publisher of the app.

@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/entra/workload-id/workload-identity-federation-config-app-trust-managed-identity
-read_on: 2026-12-12
-checked_on: 2026-12-12
+read_on: 2026-12-14
+checked_on: 2026-12-14
 etag: "FJVahneRSLajN5Q7DK/xC2HvZ4I="
 last_modified: Sat, 05 Dec 2026 08:45:50 GMT
 learn_updated_at: 2026-09-29T17:33:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/workload-id/workload-identity-federation-config-app-trust-managed-identity
-sha256: 8338e0cc4ab942837692faf6aea30615abf78505d160ddbd1e526320a5c262f6
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: 5e72f1ad4625d6aac2de460ae4c9bf46ce6d1a36801fe04d95e50ca0190ced12
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Configure an application to trust a managed identity - Microsoft Entra Workload ID
 
@@ -23,7 +23,7 @@ This article describes how to configure a Microsoft Entra application to trust a
     - [Cloud Application Administrator](../identity/role-based-access-control/permissions-reference#cloud-application-administrator)
 - An understanding of the concepts in [managed identities for Azure resources](/en-us/entra/identity/managed-identities-azure-resources/overview).
 - [A user-assigned managed identity](/en-us/entra/identity/managed-identities-azure-resources/how-manage-user-assigned-managed-identities?pivots=identity-mi-methods-azp#create-a-user-assigned-managed-identity) assigned to the Azure compute resource (for example, a virtual machine or Azure App Service) that hosts your workload.
-- An [app registration](../identity-platform/quickstart-register-app)in Microsoft Entra ID. This app registration must belong to the same tenant as the managed identity
+- An [app registration](../identity-platform/quickstart-register-app) in Microsoft Entra ID. This app registration must belong to the same tenant as the managed identity
     - If you need to access resources in another tenant, your app registration must be a multitenant application and provisioned into the other tenant. Learn about [how to add a multitenant app in other tenants](/en-us/entra/identity/enterprise-apps/grant-admin-consent).
 - The app registration must have access granted to Microsoft Entra protected resources (for example, Azure, Microsoft Graph, Microsoft 365, etc.). This access can be granted through [API permissions](../identity-platform/quickstart-configure-app-access-web-apis#add-permissions-to-access-microsoft-graph) or [delegated permissions](../identity-platform/quickstart-configure-app-access-web-apis#delegated-permission-to-microsoft-graph).
 
@@ -74,7 +74,7 @@ In this section, you'll configure a federated identity credential on an existing
     | Issuer | The OAuth 2.0 / OIDC issuer URL of the Microsoft Entra ID authority that issues the managed identity token. This value is automatically populated with the current Entra tenant issuer. | `https://login.microsoftonline.com/{tenantID}/v2.0` |
     | Select managed identity | Click on this link to select the managed identity that will act as the federated identity credential. You can only use User-Assigned Managed Identities as a credential. | *msi-webapp1* |
     | Description (Optional) | A user-provided description of the federated identity credential. | *Trust the workloads UAMI as a credential to my App* |
-    | Audience | The audience value that must appear in the external token. | Must be set to one of the following values: • **Entra ID Global Service**: *api://AzureADTokenExchange*• **Entra ID for US Government**: *api://AzureADTokenExchangeUSGov*• **Entra ID China operated by 21Vianet**: *api://AzureADTokenExchangeChina* |
+    | Audience | The audience value that must appear in the external token. | Must be set to one of the following values: • **Entra ID Global Service**: *api://AzureADTokenExchange* • **Entra ID for US Government**: *api://AzureADTokenExchangeUSGov* • **Entra ID China operated by 21Vianet**: *api://AzureADTokenExchangeChina* |
 
     ![Screenshot of the credential window in the Microsoft Entra admin center.](media/workload-identity-federation-config-app-trust-managed-identity/add-credential.png)
 
@@ -87,7 +87,7 @@ az ad app federated-credential create --id 00001111-aaaa-2222-bbbb-3333cccc4444 
 
 The `id` parameter specifies the application ID (object ID). The `parameters` parameter specifies federated identity credential configuration, in JSON format.
 
-This is an example for the contents of *credential.json*. Replace the `subject` GUID with the Object (principal) ID of the managed identity, and `{tenantID}` with your application's tenant ID. The audience value must be set to one of the following values: • **Entra ID Global Service**: *api://AzureADTokenExchange*• **Entra ID for US Government**: *api://AzureADTokenExchangeUSGov*• **Entra ID China operated by 21Vianet**: *api://AzureADTokenExchangeChina*
+This is an example for the contents of *credential.json*. Replace the `subject` GUID with the Object (principal) ID of the managed identity, and `{tenantID}` with your application's tenant ID. The audience value must be set to one of the following values: • **Entra ID Global Service**: *api://AzureADTokenExchange* • **Entra ID for US Government**: *api://AzureADTokenExchangeUSGov* • **Entra ID China operated by 21Vianet**: *api://AzureADTokenExchangeChina*
 
 ```json
 {
@@ -104,7 +104,7 @@ This is an example for the contents of *credential.json*. Replace the `subject` 
 # [PowerShell](#tab/powershell)
 Open a PowerShell terminal in your preferred IDE and run the following command to create a federated identity credential on your app. Replace the `Subject` GUID with the Object (principal) ID of the managed identity, and `{tenantID}` with your application's tenant ID.
 
-The audience value must be set to one of the following values: • **Entra ID Global Service**: *api://AzureADTokenExchange*• **Entra ID for US Government**: *api://AzureADTokenExchangeUSGov*• **Entra ID China operated by 21Vianet**: *api://AzureADTokenExchangeChina*
+The audience value must be set to one of the following values: • **Entra ID Global Service**: *api://AzureADTokenExchange* • **Entra ID for US Government**: *api://AzureADTokenExchangeUSGov* • **Entra ID China operated by 21Vianet**: *api://AzureADTokenExchangeChina*
 
 ```Powershell
 New-AzADAppFederatedCredential -ApplicationObjectId $appObjectId -Audience api://AzureADTokenExchange -Issuer 'https://login.microsoftonline.com/{tenantID}/v2.0' -Name 'MyMsiFic' -Subject 'aaaaaaaa-0000-1111-2222-bbbbbbbbbbbb'
@@ -113,7 +113,7 @@ New-AzADAppFederatedCredential -ApplicationObjectId $appObjectId -Audience api:/
 # [APIs](#tab/api)
 Open a terminal in your preferred IDE and run the following command to create a federated identity credential on your app. Set the `subject` value to the Object (principal) ID of the managed identity, and `{tenantID}` with your application's tenant ID.
 
-The audience value must be set to one of the following values: • **Entra ID Global Service**: *api://AzureADTokenExchange*• **Entra ID for US Government**: *api://AzureADTokenExchangeUSGov*• **Entra ID China operated by 21Vianet**: *api://AzureADTokenExchangeChina*
+The audience value must be set to one of the following values: • **Entra ID Global Service**: *api://AzureADTokenExchange* • **Entra ID for US Government**: *api://AzureADTokenExchangeUSGov* • **Entra ID China operated by 21Vianet**: *api://AzureADTokenExchangeChina*
 
 ```bash
 az rest --method POST --uri 'https://graph.microsoft.com/applications/{app_registration_id}/federatedIdentityCredentials' --body '{"name":"MyMsiFicTest","issuer":"https://login.microsoftonline.com/{tenantID}/v2.0","subject":"{Managed_Identity_Principal_ID}","description":"Trust the workloads UAMI to impersonate the App","audiences":["api://AzureADTokenExchange"]}'

@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/entra/identity/devices/howto-vm-sign-in-azure-ad-linux
-read_on: 2026-12-12
-checked_on: 2026-12-12
+read_on: 2026-12-14
+checked_on: 2026-12-14
 etag: "0whBxuYZADfXU/zeKeePCgngwu8="
 last_modified: Tue, 08 Dec 2026 08:38:15 GMT
 learn_updated_at: 2026-12-08T08:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/devices/howto-vm-sign-in-azure-ad-linux
-sha256: 74522619b6678d1baf78e6cb65426d1035de9828d7fde95099acf30048fd2652
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: 2ec4c22d9f2aa2863ec3e0ec2e5f8dca11dd9a64f9bc7d5768d5bcae966cbbd9
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Sign in to a Linux virtual machine in Azure by using Microsoft Entra ID and OpenSSH - Microsoft Entra ID
 
@@ -129,7 +129,7 @@ For example, to create an Ubuntu Server 18.04 long-term support (LTS) VM in Azur
 
 1. Sign in to the [Azure portal](https://portal.azure.com) by using an account that has access to create VMs, and then select **+ Create a resource**.
 2. Select **Create** under **Ubuntu Server 18.04 LTS** in the **Popular** view.
-3. On the **Management**tab:
+3. On the **Management** tab:
     1. Select the **Login with Microsoft Entra ID** checkbox.
     2. Ensure that the **System assigned managed identity** checkbox is selected.
 4. Go through the rest of the experience of creating a virtual machine. You'll have to create an administrator account with username and password or SSH public key.

@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/entra/external-id/direct-federation
-read_on: 2026-12-12
-checked_on: 2026-12-12
+read_on: 2026-12-14
+checked_on: 2026-12-14
 etag: "oV/i9bOFJmZSmDR288AgaD3Yrrk="
 last_modified: Sat, 05 Dec 2026 09:50:20 GMT
 learn_updated_at: 2026-11-05T23:39:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/external-id/direct-federation
-sha256: 16b55d69f2127530125d3cf9a06d90439240af598c99a2dc1f6f3b0ce180b5cc
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: 17cdd74084316be337f4c83feff3794e3e99b560254b03f213afebaeac89bdc7
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Add a SAML/WS-Fed identity provider - Microsoft Entra External ID
 
@@ -65,7 +65,7 @@ Ensure the value matches the cloud for which you're setting up external federati
 | Attribute | Value for a workforce tenant | Value for an external tenant |
 | --- | --- | --- |
 | AssertionConsumerService | `https://login.microsoftonline.com/login.srf` | `https://<tenantID>.ciamlogin.com/login.srf` Add `https://<tenantID>.ciamlogin.com/login.srf` as the callback/ACS URL on the external IdP if required by that provider. |
-| Audience | `https://login.microsoftonline.com/<tenant ID>/` (Recommended) Replace `<tenant ID>` with the tenant ID of the Microsoft Entra tenant you're setting up federation with. In the SAML request sent by Microsoft Entra ID for external federations, the Issuer URL is a tenanted endpoint (for example, `https://login.microsoftonline.com/<tenant ID>/`). For any new federations, we recommend that all our partners set the audience of the SAML or WS-Fed based IdP to a tenanted endpoint. Any existing federations configured with the global endpoint (for example, `urn:federation:MicrosoftOnline`) continue to work, but new federations stop working if your external IdP is expecting a global issuer URL in the SAML request sent by Microsoft Entra ID. | `https://login.microsoftonline.com/<tenant ID>/`Replace `<tenant ID>` with the tenant ID of the Microsoft Entra tenant you're setting up federation with. |
+| Audience | `https://login.microsoftonline.com/<tenant ID>/` (Recommended) Replace `<tenant ID>` with the tenant ID of the Microsoft Entra tenant you're setting up federation with. In the SAML request sent by Microsoft Entra ID for external federations, the Issuer URL is a tenanted endpoint (for example, `https://login.microsoftonline.com/<tenant ID>/`). For any new federations, we recommend that all our partners set the audience of the SAML or WS-Fed based IdP to a tenanted endpoint. Any existing federations configured with the global endpoint (for example, `urn:federation:MicrosoftOnline`) continue to work, but new federations stop working if your external IdP is expecting a global issuer URL in the SAML request sent by Microsoft Entra ID. | `https://login.microsoftonline.com/<tenant ID>/` Replace `<tenant ID>` with the tenant ID of the Microsoft Entra tenant you're setting up federation with. |
 | Issuer | The issuer URI of the partner's IdP, for example `http://www.example.com/exk10l6w90DHM0yi...` | The issuer URI of the partner's IdP, for example `http://www.example.com/exk10l6w90DHM0yi...` |
 
 **Table 2. Required claims for the SAML 2.0 token issued by the IdP.**
@@ -101,7 +101,7 @@ Ensure the value matches the cloud for which you're setting up external federati
 | Attribute | Value for a workforce tenant | Value for an external tenant |
 | --- | --- | --- |
 | PassiveRequestorEndpoint | `https://login.microsoftonline.com/login.srf` | `https://<tenantID>.ciamlogin.com/login.srf` |
-| Audience | `https://login.microsoftonline.com/<tenant ID>/` (Recommended) Replace `<tenant ID>` with the tenant ID of the Microsoft Entra tenant you're setting up federation with. In the SAML request sent by Microsoft Entra ID for external federations, the Issuer URL is a tenanted endpoint (for example, `https://login.microsoftonline.com/<tenant ID>/`). For any new federations, we recommend that all our partners set the audience of the SAML or WS-Fed based IdP to a tenanted endpoint. Any existing federations configured with the global endpoint (for example, `urn:federation:MicrosoftOnline`) continue to work, but new federations stop working if your external IdP is expecting a global issuer URL in the SAML request sent by Microsoft Entra ID. | `https://login.microsoftonline.com/<tenant ID>/`Replace `<tenant ID>` with the tenant ID of the Microsoft Entra tenant you're setting up federation with. |
+| Audience | `https://login.microsoftonline.com/<tenant ID>/` (Recommended) Replace `<tenant ID>` with the tenant ID of the Microsoft Entra tenant you're setting up federation with. In the SAML request sent by Microsoft Entra ID for external federations, the Issuer URL is a tenanted endpoint (for example, `https://login.microsoftonline.com/<tenant ID>/`). For any new federations, we recommend that all our partners set the audience of the SAML or WS-Fed based IdP to a tenanted endpoint. Any existing federations configured with the global endpoint (for example, `urn:federation:MicrosoftOnline`) continue to work, but new federations stop working if your external IdP is expecting a global issuer URL in the SAML request sent by Microsoft Entra ID. | `https://login.microsoftonline.com/<tenant ID>/` Replace `<tenant ID>` with the tenant ID of the Microsoft Entra tenant you're setting up federation with. |
 | Issuer | The issuer URI of the partner's IdP, for example `http://www.example.com/exk10l6w90DHM0yi...` | The issuer URI of the partner's IdP, for example `http://www.example.com/exk10l6w90DHM0yi...` |
 
 **Table 4. Required claims for the WS-Fed token issued by the IdP.**

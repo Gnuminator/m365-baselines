@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/entra/identity/authentication/howto-authentication-temporary-access-pass
-read_on: 2026-12-12
-checked_on: 2026-12-12
+read_on: 2026-12-14
+checked_on: 2026-12-14
 etag: "YK0twpH2nZCgVgHeGBajgsPGNR4="
 last_modified: Sat, 05 Dec 2026 08:40:26 GMT
 learn_updated_at: 2026-12-02T18:52:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/authentication/howto-authentication-temporary-access-pass
-sha256: 88f842daac0c70e78693766fac970aafb03fab855b9942fdd65ff59240512d05
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: da51df592d900c59183866cb8830271732f2bf0a79a9b1f203cab5e5bfef79cb
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Configure a Temporary Access Pass in Microsoft Entra ID to register passwordless authentication methods - Microsoft Entra ID
 
@@ -141,8 +141,8 @@ When using a Temporary Access Pass (TAP) to support device enrollment and passwo
 
 | Option | Process description | Steps |
 | --- | --- | --- |
-| Two single-use TAPs | If your organization enforces single-use TAPs, and the overall device enrollment process takes longer than 10 minutes, users need to enter a second single-use TAP for their passwordless credential registration. Note: When users enter a single-use TAP to register a passwordless authentication method, the registration must be completed within 10 minutes of sign-in. This behavior is consistent across all new authentication method registrations that require multifactor authentication (MFA), including registrations initiated through [Security info](https://mysignins.microsoft.com/security-info). The 10-minute requirement relates to MFA enforcement during credential registration, but not TAP specifically. | The first single-use TAP is used to complete device enrollment.If the device enrollment process reaches the Windows Hello for Business registration step after more than 10 minutes, a second single-use TAP must be provided to register the credential. |
-| One multiuse TAP | If your organization enables multiuse TAPs, a user can sign in with a single TAP multiple times during its validity period. For example, a user can sign in with a single TAP multiple times for one hour.A multiuse TAP can simplify the end-user experience by reducing the need to distribute multiple passcodes. Monitor TAP usage to ensure it's not used more times than expected during its validity period. | A user can enter the same TAP once to enroll their device, and again to register Windows Hello for Business.The 10-minute MFA requirement effectively restarts when the user begins to register the new authentication method. The timer restart prevents interruption for device setup. |
+| Two single-use TAPs | If your organization enforces single-use TAPs, and the overall device enrollment process takes longer than 10 minutes, users need to enter a second single-use TAP for their passwordless credential registration. Note: When users enter a single-use TAP to register a passwordless authentication method, the registration must be completed within 10 minutes of sign-in. This behavior is consistent across all new authentication method registrations that require multifactor authentication (MFA), including registrations initiated through [Security info](https://mysignins.microsoft.com/security-info). The 10-minute requirement relates to MFA enforcement during credential registration, but not TAP specifically. | The first single-use TAP is used to complete device enrollment. If the device enrollment process reaches the Windows Hello for Business registration step after more than 10 minutes, a second single-use TAP must be provided to register the credential. |
+| One multiuse TAP | If your organization enables multiuse TAPs, a user can sign in with a single TAP multiple times during its validity period. For example, a user can sign in with a single TAP multiple times for one hour. A multiuse TAP can simplify the end-user experience by reducing the need to distribute multiple passcodes. Monitor TAP usage to ensure it's not used more times than expected during its validity period. | A user can enter the same TAP once to enroll their device, and again to register Windows Hello for Business. The 10-minute MFA requirement effectively restarts when the user begins to register the new authentication method. The timer restart prevents interruption for device setup. |
 
 ### Windows device setup
 
@@ -220,7 +220,7 @@ For more information about NIST standards for onboarding and recovery, see [NIST
 Keep these limitations in mind:
 
 - When using a one-time TAP to register a passwordless method such as a FIDO2 security key or phone sign-in, the user must complete the registration within 10 minutes of sign-in with the one-time TAP. This limitation doesn't apply to a TAP that can be used more than once.
-- Users in scope for self service password reset (SSPR) registration policy *or*[Microsoft Entra ID Protection multifactor authentication registration policy](../../id-protection/howto-identity-protection-configure-mfa-policy) are required to register authentication methods after they've signed in with a TAP using a browser. Users in scope for these policies are redirected to the [Interrupt mode of the combined registration](concept-registration-mfa-sspr-combined#combined-registration-modes). This experience doesn't currently support FIDO2 and phone sign-in registration.
+- Users in scope for self service password reset (SSPR) registration policy *or* [Microsoft Entra ID Protection multifactor authentication registration policy](../../id-protection/howto-identity-protection-configure-mfa-policy) are required to register authentication methods after they've signed in with a TAP using a browser. Users in scope for these policies are redirected to the [Interrupt mode of the combined registration](concept-registration-mfa-sspr-combined#combined-registration-modes). This experience doesn't currently support FIDO2 and phone sign-in registration.
 - A TAP can't be used with the Network Policy Server (NPS) extension and Active Directory Federation Services (AD FS) adapter.
 - It can take a few minutes for changes to replicate. Because of this, after a TAP is added to an account, it can take a while for the prompt to appear. For the same reason, after a TAP expires, users may still see a prompt for TAP.
 
@@ -229,7 +229,7 @@ Keep these limitations in mind:
 - If a TAP isn't offered to a user during sign-in:
     - Make sure the user is in scope for TAP use in the Authentication methods policy.
     - Make sure the user has a valid TAP. If the TAP is one-time use, make sure it wasn’t used yet.
-- If **Temporary Access Pass sign in was blocked due to User Credential Policy**appears during sign-in with a TAP:
+- If **Temporary Access Pass sign in was blocked due to User Credential Policy** appears during sign-in with a TAP:
     - Check that the user is in scope for the TAP policy.
     - Make sure the user doesn't have a TAP for multiple use while the Authentication methods policy requires a one-time TAP.
     - Check if a one-time TAP was already used.

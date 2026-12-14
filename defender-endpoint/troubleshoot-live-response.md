@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/defender-endpoint/troubleshoot-live-response
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "sgW/cUtdLdAGJqxKL71iLU+wT5A="
-last_modified: Sat, 05 Dec 2026 09:07:52 GMT
-learn_updated_at: 2026-12-05T08:32:00.0000000Z
+etag: "MJf2KG/p5Pazd3hmRoYpNR2hZ9g="
+last_modified: Mon, 14 Dec 2026 11:57:36 GMT
+learn_updated_at: 2026-12-14T08:35:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/defender-endpoint/troubleshoot-live-response
 sha256: 81200ef11476129480f219c04b7a2750a87a85569f2166606c11a0e0715694a8
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Troubleshoot Microsoft Defender for Endpoint live response issues - Microsoft Defender for Endpoint
 

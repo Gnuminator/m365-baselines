@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/entra/identity/authentication/howto-mfa-mfasettings
-read_on: 2026-12-12
-checked_on: 2026-12-12
+read_on: 2026-12-14
+checked_on: 2026-12-14
 etag: "y6CP3vIFNdH2V29Ajh6C7tiYvJM="
 last_modified: Sat, 05 Dec 2026 08:44:02 GMT
 learn_updated_at: 2026-03-27T05:06:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/authentication/howto-mfa-mfasettings
-sha256: ad171ecb468e7be35e2018df25fabde3d5554b120a248b31e74326372f789b13
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: 27b12bf5a760800a5ea5cca0b7d0edd366c76803f6c1b38c95e6f1b0c9f6d8d1
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Configure Microsoft Entra multifactor authentication - Microsoft Entra ID
 
@@ -51,7 +51,7 @@ When a user reports an MFA prompt as suspicious, the event shows up in the sign-
 
 | Report | Admin center | Details |
 | --- | --- | --- |
-| Risk detections report | **ID Protection** &gt; **Dashboard** &gt; **Risk detection** | Detection type: **User Reported Suspicious Activity**Risk level: **High**Source **End user reported** |
+| Risk detections report | **ID Protection** &gt; **Dashboard** &gt; **Risk detection** | Detection type: **User Reported Suspicious Activity** Risk level: **High** Source **End user reported** |
 | Sign-in logs | **Entra ID** &gt; **Monitoring & health** &gt; **Sign-in logs** &gt; **Authentication details** | Result detail will show as **MFA denied** |
 | Audit logs | **Entra ID** &gt; **Monitoring & health** &gt; **Audit logs** | The suspicious activity appears under **Activity type** |
 
@@ -260,7 +260,7 @@ If your organization uses the NPS extension to provide MFA to on-premises applic
 | Microsoft Entra tenant type | Trusted IP feature options |
 | --- | --- |
 | Managed | **Specific range of IP addresses**: Administrators specify a range of IP addresses that can bypass multifactor authentications for users who sign in from the company intranet. A maximum of 50 trusted IP ranges can be configured. |
-| Federated | **All Federated Users**: All federated users who sign in from inside the organization can bypass multifactor authentications. Users bypass verifications by using a claim that's issued by Active Directory Federation Services (AD FS).**Specific range of IP addresses**: Administrators specify a range of IP addresses that can bypass multifactor authentication for users who sign in from the company intranet. |
+| Federated | **All Federated Users**: All federated users who sign in from inside the organization can bypass multifactor authentications. Users bypass verifications by using a claim that's issued by Active Directory Federation Services (AD FS). **Specific range of IP addresses**: Administrators specify a range of IP addresses that can bypass multifactor authentication for users who sign in from the company intranet. |
 
 Trusted IP bypass works only from inside the company intranet. If you select the **All Federated Users** option and a user signs in from outside the company intranet, the user has to authenticate by using multifactor authentication. The process is the same even if the user presents an AD FS claim.
 

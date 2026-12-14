@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/defender-endpoint/configure-block-at-first-sight-microsoft-defender-antivirus
-read_on: 2026-12-12
-checked_on: 2026-12-12
+read_on: 2026-12-14
+checked_on: 2026-12-14
 etag: "6FaleR5N0K2AYtVQHm6sYAkrR1A="
 last_modified: Sat, 05 Dec 2026 09:21:42 GMT
 learn_updated_at: 2026-12-05T08:32:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/defender-endpoint/configure-block-at-first-sight-microsoft-defender-antivirus
-sha256: 5d1bbc1038ec386b5eb496be6f2c967dc01345acf5d4dc96603967c55403f915
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: 1f296e62bdd1f8b100d32f874a18b4cd72d55540138686fc1fdcc76814d140de
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Configure block at first sight in Microsoft Defender Antivirus - Microsoft Defender for Endpoint
 
@@ -223,6 +223,6 @@ To configure block at first sight, follow these steps:
 
 1. In the **Windows security** app on the device, go to **Virus & threat protection**.
 2. In the **Virus & threat protection** pane, in the **Virus & threat protection settings** section, select **Manage settings**.
-3. In the **Virus & threat protection settings**pane, take one of the following actions:
+3. In the **Virus & threat protection settings** pane, take one of the following actions:
     - To turn on block at first sight, turn on **Cloud-delivered protection** and **Automatic sample submission**.
     - To turn off block at first sight, turn off either setting.

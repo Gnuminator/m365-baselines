@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/intune/device-configuration/collect-device-properties
-read_on: 2026-12-12
-checked_on: 2026-12-12
+read_on: 2026-12-14
+checked_on: 2026-12-14
 etag: "HOfwc9kvE1wBB7C4eRDEwVv13Zs="
 last_modified: Fri, 04 Dec 2026 05:00:51 GMT
 learn_updated_at: 2026-09-28T17:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/device-configuration/collect-device-properties
-sha256: c7559f14054a004955f713901b771dd0506338eba37860b629634fde20bdedd8
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: 0d4c046f917d250af719a2bbf774b56338057a8d449f547432ab450dcbf53e87
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Collect Device Properties With Intune Properties Catalog - Microsoft Intune
 
@@ -57,7 +57,7 @@ In this article, you'll learn how to create a properties catalog policy, view th
 > To configure the properties catalog policy, use an account with at least one of the following Intune roles:
 >
 > - [Policy and Profile Manager](../fundamentals/role-based-access-control/ref-built-in-roles#policy-and-profile-manager)
-> - A [custom role](../fundamentals/role-based-access-control/create-custom-role)that includes the permissions:
+> - A [custom role](../fundamentals/role-based-access-control/create-custom-role) that includes the permissions:
 >     - **Organization/Read** and **Managed Devices/Read** — Required for device visibility.
 >     - **Device configurations/Create, Read, Assign** — Required to create and assign the data collection policy.
 >
@@ -72,13 +72,13 @@ When you create the policy, select any of the following property categories to c
 
 | Category | Required properties |
 | --- | --- |
-| Application Properties | App NameApp VersionArchitecturesInstall ScopeInstall Scope Platform User IDInstall Scope User IDPublisher |
+| Application Properties | App Name App Version Architectures Install Scope Install Scope Platform User ID Install Scope User ID Publisher |
 | Battery | Instance Name |
-| Bios Info | Bios NameSoftware Element IDSoftware Element StateTarget Operating System |
+| Bios Info | Bios Name Software Element ID Software Element State Target Operating System |
 | CPU | Processor ID |
 | Disk Drive | Drive ID |
 | Encryptable Volume | Volume ID |
-| Local AI Agent | Agent NameInstall LocationInstall Scope Microsoft recommends collecting **Host process**, as OpenClaw can run in different process names, like `node.exe`, `wsl.exe`, etc. |
+| Local AI Agent | Agent Name Install Location Install Scope Microsoft recommends collecting **Host process**, as OpenClaw can run in different process names, like `node.exe`, `wsl.exe`, etc. |
 | Logical Drive | Drive Identifier |
 | Memory Info | — |
 | Network Adapter | Identifier |

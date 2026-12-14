@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/defender-endpoint/configure-endpoints-script
-read_on: 2026-12-12
-checked_on: 2026-12-12
+read_on: 2026-12-14
+checked_on: 2026-12-14
 etag: "FbAIrpNplmmmx3D+M32iOaZCtEg="
 last_modified: Fri, 04 Dec 2026 05:39:36 GMT
 learn_updated_at: 2026-11-17T23:36:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/defender-endpoint/configure-endpoints-script
-sha256: 6d84d8df4063e07f9e016a1f3501a9da272c6af98e76724439ecadbb654b71c3
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: cdce6f52f780cac15fbfd82b0018c8e930a47aeca4b5f9b993f5974f683ef61d
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Onboard Windows devices to Microsoft Defender for Endpoint with a local script - Microsoft Defender for Endpoint
 
@@ -35,7 +35,7 @@ Download the onboarding package from the Microsoft Defender portal, and then run
 1. On the **Onboarding** page in the Microsoft Defender portal at https://security.microsoft.com/securitysettings/endpoints/onboarding, configure the package:
 
     1. **Step 1: Select an operating system to start deployment**: Select the operating-system version group for the device. Don't select **Windows**, which starts the separate [Defender deployment tool workflow](defender-deployment-tool-windows).
-    2. If **Connectivity type**is available, select the connectivity method for your environment:
+    2. If **Connectivity type** is available, select the connectivity method for your environment:
         - **Standard**: Uses the full set of Defender for Endpoint service URLs.
         - **Streamlined**: Uses a smaller, consolidated set of service URLs. For more information, see [Onboard devices using streamlined connectivity](configure-device-connectivity).
     3. For **Deployment method**, select **Local script (for up to 10 devices)**.

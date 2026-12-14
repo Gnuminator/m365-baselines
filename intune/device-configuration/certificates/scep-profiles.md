@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/intune/device-configuration/certificates/scep-profiles
-read_on: 2026-12-12
-checked_on: 2026-12-12
+read_on: 2026-12-14
+checked_on: 2026-12-14
 etag: "V9U3/4kPiZkHNQGmvWZ2t56KFxY="
 last_modified: Fri, 04 Dec 2026 04:33:02 GMT
 learn_updated_at: 2026-11-16T23:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/device-configuration/certificates/scep-profiles
-sha256: 2bc7d2a8b8db912932c95e147df2dc2fd0fbedf69d756f4b8e2ec9a31452e090
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: b7b7dc69b3f21012bf9f403fb2fa6668a3605dc8ba293f3b7a61d037d21681b2
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Use SCEP Certificate Profiles with Microsoft Intune - Microsoft Intune
 
@@ -249,7 +249,7 @@ To avoid service disruption, complete the following steps in the Microsoft Intun
             - **{{WiFiMacAddress}}**
             - **{{IMEI}}**
             - **{{DeviceName}}**
-            - **{{FullyQualifiedDomainName}}***(Only applicable for Windows and domain-joined devices)*
+            - **{{FullyQualifiedDomainName}}** *(Only applicable for Windows and domain-joined devices)*
             - **{{MEID}}**
 
             You can specify these variables and static text in the textbox. For example, the common name for a device named *Device1* can be added as **CN={{DeviceName}}Device1**.
@@ -408,7 +408,7 @@ To avoid service disruption, complete the following steps in the Microsoft Intun
 
     In **Apps**, configure **Certificate access** to manage how certificate access is granted to applications. Choose from:
 
-    - **Require user approval for apps***(default)* – Users must approve use of a certificate by all applications.
+    - **Require user approval for apps** *(default)* – Users must approve use of a certificate by all applications.
     - **Grant silently for specific apps (require user approval for other apps)** – With this option, select **Add apps**, and then select one or more apps that silently use the certificate without user interaction.
 9. Select **Next**.
 10. In **Assignments**, select the user or groups to receive your profile. For more information on assigning profiles, see [Assign user and device profiles](../assign-device-profile).

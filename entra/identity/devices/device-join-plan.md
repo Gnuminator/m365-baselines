@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/entra/identity/devices/device-join-plan
-read_on: 2026-12-12
-checked_on: 2026-12-12
+read_on: 2026-12-14
+checked_on: 2026-12-14
 etag: "eBVtyP5xmmdo7rBxgifYF3fN+U8="
 last_modified: Tue, 08 Dec 2026 09:58:13 GMT
 learn_updated_at: 2026-12-08T08:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/devices/device-join-plan
-sha256: f557fd695d4ce26970f1a2c13ed15103f06c954f7ceb295bd8283e28d791c062
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: 50093e60e8cb061d5e742c532bec7163d3f07eca1d08ac59c06346b4e0f79b3a
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Plan your Microsoft Entra join deployment - Microsoft Entra ID
 
@@ -58,7 +58,7 @@ A federated environment should have an identity provider that supports both WS-T
 - **WS-Fed:** This protocol is required to join a device to Microsoft Entra ID.
 - **WS-Trust:** This protocol is required to sign in to a Microsoft Entra joined device.
 
-When you're using AD FS, you need to enable the following WS-Trust endpoints: `/adfs/services/trust/2005/usernamemixed``/adfs/services/trust/13/usernamemixed``/adfs/services/trust/2005/certificatemixed``/adfs/services/trust/13/certificatemixed`
+When you're using AD FS, you need to enable the following WS-Trust endpoints: `/adfs/services/trust/2005/usernamemixed` `/adfs/services/trust/13/usernamemixed` `/adfs/services/trust/2005/certificatemixed` `/adfs/services/trust/13/certificatemixed`
 
 If your identity provider doesn't support these protocols, Microsoft Entra join doesn't work natively.
 

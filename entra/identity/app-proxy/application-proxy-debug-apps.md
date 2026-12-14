@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/entra/identity/app-proxy/application-proxy-debug-apps
-read_on: 2026-12-12
-checked_on: 2026-12-12
+read_on: 2026-12-14
+checked_on: 2026-12-14
 etag: "nORSP/K2WHpR2li13WCytkvzvCA="
 last_modified: Sat, 05 Dec 2026 09:17:50 GMT
 learn_updated_at: 2026-03-27T05:06:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/app-proxy/application-proxy-debug-apps
-sha256: fb167ac04ba5bb095a7b5c7d208a1cdd89f88b30d465e4ad7904b4bc2c358817
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: 9b058a6a6843f1cbcf524e59bc811387b9b958808045635bd9b486fd3a6f3c7b
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Debug application proxy issues - Microsoft Entra ID
 
@@ -35,6 +35,6 @@ The table after the flowchart contains details about each step.
 | 3 | Confirm correct application proxy configuration | Open a browser and use the app. If an error appears immediately, check if the application proxy is set up correctly. For details about specific error messages, see [Troubleshoot application proxy problems and error messages](application-proxy-troubleshoot). |
 | 4 | Ensure custom domain setup is correct or troubleshoot errors | If the page doesn't display, check if your custom domain is set up correctly. Review the information in [Work with custom domains](how-to-configure-custom-domain).If the page doesn't load and an error message appears, troubleshoot the error using the information in [Troubleshoot application proxy problems and error messages](application-proxy-troubleshoot).If it takes longer than 20 seconds before an error message appears, there might be a connectivity issue. Follow the steps in [Troubleshoot private network connectors](../../global-secure-access/troubleshoot-connectors). |
 | 5 | Debug connectivity issues between the proxy and the connector | If issues persist, try connector debugging. Complete the steps described in [Troubleshoot private network connectors](../../global-secure-access/troubleshoot-connectors). |
-| 6 | Publish all resources and resolve publishing issues | Ensure the publishing path includes all the necessary images, scripts, and style sheets for your application. For details, see [Add an on-premises app to Microsoft Entra ID](application-proxy-add-on-premises-application).Use the browser's developer tools (F12 tools in Internet Explorer or Microsoft Edge) for troubleshooting publishing issues. See [Application page doesn't display correctly](application-proxy-troubleshoot).Review options to fix broken links in [Links on the page don't work](application-proxy-page-links-broken-problem). |
+| 6 | Publish all resources and resolve publishing issues | Ensure the publishing path includes all the necessary images, scripts, and style sheets for your application. For details, see [Add an on-premises app to Microsoft Entra ID](application-proxy-add-on-premises-application).Use the browser's developer tools (F12 tools in Internet Explorer or Microsoft Edge) for troubleshooting publishing issues. See [Application page doesn't display correctly](application-proxy-troubleshoot). Review options to fix broken links in [Links on the page don't work](application-proxy-page-links-broken-problem). |
 | 7 | Minimize network latency | If the page loads slowly, explore ways to reduce network latency in [Considerations for reducing latency](application-proxy-network-topology#considerations-for-reducing-latency). |
 | 8 | Access more troubleshooting resources | If issues persist, review more articles about [troubleshooting application proxy](application-proxy-troubleshoot). |

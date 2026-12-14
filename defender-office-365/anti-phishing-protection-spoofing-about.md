@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/defender-office-365/anti-phishing-protection-spoofing-about
-read_on: 2026-12-12
-checked_on: 2026-12-12
+read_on: 2026-12-14
+checked_on: 2026-12-14
 etag: "Ilu01OLqK2jtw5CHoMGp1PabonM="
 last_modified: Sat, 05 Dec 2026 09:22:55 GMT
 learn_updated_at: 2026-12-05T08:32:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/defender-office-365/anti-phishing-protection-spoofing-about
-sha256: ee21e1272ae490442de9a292828e220785a009d3ca001a8c65fc364eba86ecce
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: 6f74cbe70557ea696659239bad5bcac3d9822c50ce554ecd4472c432984ce64f
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Anti-spoofing protection - Microsoft Defender for Office 365
 
@@ -103,7 +103,7 @@ Microsoft differentiates between two types of spoofed senders in messages:
     `X-Forefront-Antispam-Report: ...CAT:SPOOF;...SFTY:9.11`
 
     - `reason=6xx` indicates intra-org spoofing.
-    - `SFTY`is the safety level of the message.
+    - `SFTY` is the safety level of the message.
         - `9` indicates phishing.
         - `.11` indicates intra-org spoofing.
 - **Cross-domain spoofing**: The sender and recipient domains are different, and have no relationship to each other (also known as external domains). For example:

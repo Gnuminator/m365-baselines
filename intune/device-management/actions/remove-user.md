@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/intune/device-management/actions/remove-user
-read_on: 2026-12-12
-checked_on: 2026-12-12
+read_on: 2026-12-14
+checked_on: 2026-12-14
 etag: "ermkFGLPM/J9qG4fpBsqlbtU84g="
 last_modified: Fri, 04 Dec 2026 21:45:21 GMT
 learn_updated_at: 2026-05-05T17:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/device-management/actions/remove-user
-sha256: df843cbc3a52f3037f26f340c1e80fc7a77b7e3a3cbca084541c36606a9fc96c
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: 70b1167337bf41215e6200299a2393503f90861ae8976253dc6f26101edc32c4
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Device Action: Remove User - Microsoft Intune
 
@@ -30,7 +30,7 @@ The *remove user* device action in Microsoft Intune deletes a selected user's ca
 > To run this action, use an account with at least one of the following roles:
 >
 > - [Help Desk Operator](/en-us/intune/fundamentals/role-based-access-control/ref-built-in-roles#help-desk-operator)
-> - [Custom role](/en-us/intune/fundamentals/role-based-access-control/create-custom-role)that includes:
+> - [Custom role](/en-us/intune/fundamentals/role-based-access-control/create-custom-role) that includes:
 >     - The permission **Remote tasks/Manage shared device users**
 >     - Permissions that provide visibility into and access to managed devices in Intune (for example, Organization/Read, Managed devices/Read)
 >

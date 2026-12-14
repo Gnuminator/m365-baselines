@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/intune/fundamentals/setup-migration
-read_on: 2026-12-12
-checked_on: 2026-12-12
+read_on: 2026-12-14
+checked_on: 2026-12-14
 etag: "0y93ceyuDusd61nqWbYlOcY7sv0="
 last_modified: Fri, 04 Dec 2026 21:45:56 GMT
 learn_updated_at: 2026-11-12T23:35:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/fundamentals/setup-migration
-sha256: 0bbf9e936aedf5bb92e624cf1aea89723c9c5c749bb1230846bed7744ba83029
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: d48caaf1133f35d56e3c87d1ee1befcd9a7f51222f3a122c3b0511a806a02793
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Migration guide to Microsoft Intune - Microsoft Intune
 
@@ -293,19 +293,19 @@ There are some policy types that can't be exported. There are some policy types 
 | --- | --- |
 | **Applications** |  |
 | Android line-of-business apps | ![](../media/icons/16/error.svg) Export ![](../media/icons/16/error.svg) Import To add your LOB app to a new tenant, you also need the original `.apk` application source files. |
-| Apple – Volume Purchase Program (VPP) | ![](../media/icons/16/error.svg) Export ![](../media/icons/16/error.svg) ImportThese apps are synced with the Apple VPP. In the new tenant, you add your VPP token, which shows your available apps. |
+| Apple – Volume Purchase Program (VPP) | ![](../media/icons/16/error.svg) Export ![](../media/icons/16/error.svg) Import These apps are synced with the Apple VPP. In the new tenant, you add your VPP token, which shows your available apps. |
 | iOS/iPadOS line-of-business apps | ![](../media/icons/16/error.svg) Export ![](../media/icons/16/error.svg) Import To add your LOB app to a new tenant, you also need the original `.ipa` application source files. |
-| Managed Google Play | ![](../media/icons/16/error.svg) Export ![](../media/icons/16/error.svg) ImportThese apps and weblinks are synced with Managed Google Play. In the new tenant, you add your Managed Google Play account, which shows your available apps. |
-| Microsoft Store for Business | ![](../media/icons/16/error.svg) Export ![](../media/icons/16/error.svg) ImportThese apps are synced with the Microsoft Store for Business. In the new tenant, you add your Microsoft Store for Business account, which shows your available apps. |
+| Managed Google Play | ![](../media/icons/16/error.svg) Export ![](../media/icons/16/error.svg) Import These apps and weblinks are synced with Managed Google Play. In the new tenant, you add your Managed Google Play account, which shows your available apps. |
+| Microsoft Store for Business | ![](../media/icons/16/error.svg) Export ![](../media/icons/16/error.svg) Import These apps are synced with the Microsoft Store for Business. In the new tenant, you add your Microsoft Store for Business account, which shows your available apps. |
 | Windows app (Win32) | ![](../media/icons/16/error.svg) Export ![](../media/icons/16/error.svg) Import To add your LOB app to a new tenant, you also need the original `.intunewin` application source files. |
 | **Compliance policies** |  |
-| Actions for Non-Compliance | ![](../media/icons/16/error.svg) Export ![](../media/icons/16/error.svg) ImportIt's possible there could be a link to an e-mail template. When you import a policy that has non-compliance actions, the default actions for non-compliance are added instead. |
-| Assignments | ![](../media/icons/16/check.svg) Export![](../media/icons/16/error.svg) ImportAssignments are targeted to a group ID. In a new tenant, the group ID is different. |
+| Actions for Non-Compliance | ![](../media/icons/16/error.svg) Export ![](../media/icons/16/error.svg) Import It's possible there could be a link to an e-mail template. When you import a policy that has non-compliance actions, the default actions for non-compliance are added instead. |
+| Assignments | ![](../media/icons/16/check.svg) Export![](../media/icons/16/error.svg) Import Assignments are targeted to a group ID. In a new tenant, the group ID is different. |
 | **Configuration profiles** |  |
 | Email | ![](../media/icons/16/check.svg) Export ![](../media/icons/16/check.svg) If an email profile doesn't use certificates, then the import should work. ![](../media/icons/16/error.svg) If an email profile uses a root certificate, then the profile can't be imported to a new tenant. The root certificate ID is different in a new tenant. |
 | SCEP certificate | ![](../media/icons/16/check.svg) Export![](../media/icons/16/error.svg) Import SCEP certificate profiles use a root certificate. The root certificate ID is different in a new tenant. |
 | VPN | ![](../media/icons/16/check.svg) Export![](../media/icons/16/check.svg) If a VPN profile doesn't use certificates, then the import should work.![](../media/icons/16/error.svg) If a VPN profile uses a root certificate, then the profile can't be imported to a new tenant. The root certificate ID is different in a new tenant. |
 | Wi-Fi | ![](../media/icons/16/check.svg) Export![](../media/icons/16/check.svg) If a Wi-Fi profile doesn't use certificates, then the import should work. ![](../media/icons/16/error.svg) If a Wi-Fi profile uses a root certificate, then the profile can't be imported to a new tenant. The root certificate ID is different in a new tenant. |
-| Assignments | ![](../media/icons/16/check.svg) Export![](../media/icons/16/error.svg) ImportAssignments are targeted to a group ID. In a new tenant, the group ID is different. |
+| Assignments | ![](../media/icons/16/check.svg) Export![](../media/icons/16/error.svg) Import Assignments are targeted to a group ID. In a new tenant, the group ID is different. |
 | **Endpoint Security** |  |
 | Endpoint detection and response | ![](../media/icons/16/error.svg) Export ![](../media/icons/16/error.svg) Import This policy is linked to Microsoft Defender for Endpoint. In the new tenant, you configure Microsoft Defender for Endpoint, which automatically includes the **Endpoint detection and response** policy. |

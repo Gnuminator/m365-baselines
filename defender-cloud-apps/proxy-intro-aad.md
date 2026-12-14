@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/defender-cloud-apps/proxy-intro-aad
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "eZLC5MzpBFUzT+DJL+IdEAjjvkM="
-last_modified: Fri, 04 Dec 2026 03:17:12 GMT
-learn_updated_at: 2026-05-08T12:35:00.0000000Z
+etag: "rIGhR3Au/Nwd43NHcDgewYM6CeE="
+last_modified: Mon, 14 Dec 2026 08:41:30 GMT
+learn_updated_at: 2026-12-14T08:35:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/defender-cloud-apps/proxy-intro-aad
 sha256: b3acea05aa66da82526af185ae59babe7d951a2bca0ecebdaf7ede8fcf4b683d
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Conditional Access app control - Microsoft Defender for Cloud Apps
 

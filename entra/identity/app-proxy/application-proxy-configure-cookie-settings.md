@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/entra/identity/app-proxy/application-proxy-configure-cookie-settings
-read_on: 2026-12-12
-checked_on: 2026-12-12
+read_on: 2026-12-14
+checked_on: 2026-12-14
 etag: "2RSJ/h6C+oH7YQRKUWfGt6hAxEk="
 last_modified: Mon, 07 Dec 2026 20:14:54 GMT
 learn_updated_at: 2026-12-07T18:41:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/app-proxy/application-proxy-configure-cookie-settings
-sha256: a2a86c1598800ad8f99951f0540e7b4a711ac3163863ee489eef8b444e78a263
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: 421f841975e6acd8f67f627da3919cb15a75b0566c4dea5d22c9f0a5145b6ae6
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Application proxy cookie settings - Microsoft Entra ID
 
@@ -22,9 +22,9 @@ Microsoft Entra ID uses access and session cookies to access on-premises applica
 
 | Cookie setting | Default | Description | Recommendations |
 | --- | --- | --- | --- |
-| Use HTTP-Only Cookie | **No** | **Yes** lets application proxy include the HTTPOnly flag in HTTP response headers. This flag provides extra security benefits, for example, it prevents client-side scripting (CSS) from copying or modifying the cookies.Before the HTTP-Only setting was available, application proxy encrypted and transmitted cookies over a secured Transport Layer Security (TLS) channel to protect against modification. | Use **Yes** because of the extra security benefits.Use **No** for clients or user agents that do require access to the session cookie. For example, use **No** for Remote Desktop Protocol (RDP) or Microsoft Terminal Services Client (MSTSC) that connects to a Remote Desktop Gateway server through application proxy. |
+| Use HTTP-Only Cookie | **No** | **Yes** lets application proxy include the HTTPOnly flag in HTTP response headers. This flag provides extra security benefits, for example, it prevents client-side scripting (CSS) from copying or modifying the cookies. Before the HTTP-Only setting was available, application proxy encrypted and transmitted cookies over a secured Transport Layer Security (TLS) channel to protect against modification. | Use **Yes** because of the extra security benefits. Use **No** for clients or user agents that do require access to the session cookie. For example, use **No** for Remote Desktop Protocol (RDP) or Microsoft Terminal Services Client (MSTSC) that connects to a Remote Desktop Gateway server through application proxy. |
 | Use Secure Cookie | **Yes** | **Yes** allows application proxy to include the Secure flag in HTTP response headers. Secure Cookies enhances security by transmitting cookies over a TLS secured channel such as HTTPS. TLS prevents cookie transmission in clear text. | Use **Yes** because of the extra security benefits. |
-| Use Persistent Cookie | **No** | **Yes** allows application proxy to set its access cookies to not expire when the web browser is closed. The persistence lasts until the access token expires, or until the user manually deletes the persistent cookies. | Use **No** because of the security risk associated with keeping users authenticated.Use **Yes** only for older applications that can't share cookies between processes. It's better to update your application to handle sharing cookies between processes instead of using persistent cookies. For example, you might need persistent cookies to allow a user to open Office documents in explorer view from a SharePoint site. Without persistent cookies, this operation might fail if the access cookies aren't shared between the browser, the explorer process, and the Office process. |
+| Use Persistent Cookie | **No** | **Yes** allows application proxy to set its access cookies to not expire when the web browser is closed. The persistence lasts until the access token expires, or until the user manually deletes the persistent cookies. | Use **No** because of the security risk associated with keeping users authenticated. Use **Yes** only for older applications that can't share cookies between processes. It's better to update your application to handle sharing cookies between processes instead of using persistent cookies. For example, you might need persistent cookies to allow a user to open Office documents in explorer view from a SharePoint site. Without persistent cookies, this operation might fail if the access cookies aren't shared between the browser, the explorer process, and the Office process. |
 
 ## SameSite Cookies
 

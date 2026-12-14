@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/entra/fundamentals/how-to-create-delete-users
-read_on: 2026-12-12
-checked_on: 2026-12-12
+read_on: 2026-12-14
+checked_on: 2026-12-14
 etag: "ebiO4rN7+oLtJaSKAy6vwROYz2w="
 last_modified: Sat, 05 Dec 2026 08:51:10 GMT
 learn_updated_at: 2026-06-15T17:40:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/fundamentals/how-to-create-delete-users
-sha256: 69cea09e96524cee2884606c70222ca5bb6b2ca16129d6d7b6d9212b34839b6c
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: ed50e6b2c6f5e3cfa55ccbd4632b3a37c3f34659930fac6b0d0c3703236279e1
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # How to create, invite, and delete users in Microsoft Entra ID - Microsoft Entra
 
@@ -179,7 +179,7 @@ When you invite an external guest user by sending an email invitation, you can c
 
 1. Browse to **Entra ID** &gt; **Users**.
 2. Select the invited guest user.
-3. In the **My Feed** section, locate the **B2B collaboration**tile.
+3. In the **My Feed** section, locate the **B2B collaboration** tile.
     - If the invitation state is **PendingAcceptance**, select the **Resend invitation** link to send another email.
     - You can also select the **Properties** for the user and view the **Invitation state**.
 

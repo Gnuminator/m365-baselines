@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/defender-endpoint/machine-groups
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "LwQIX+pJtoq2dSVIyO3bVsYTKVs="
-last_modified: Sat, 05 Dec 2026 09:22:09 GMT
-learn_updated_at: 2026-12-05T08:32:00.0000000Z
+etag: "2F3q8wP8WPuvEOhDVJ0z4683Rks="
+last_modified: Mon, 14 Dec 2026 09:21:25 GMT
+learn_updated_at: 2026-12-14T08:35:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/defender-endpoint/machine-groups
 sha256: 9751bb3270352330a3b30d4cc8d4ca1ffb185112e48883c197bce6b4774254ce
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Create and manage device groups in Microsoft Defender for Endpoint - Microsoft Defender for Endpoint
 

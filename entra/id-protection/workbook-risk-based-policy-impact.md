@@ -1,20 +1,20 @@
 ---
 source: https://learn.microsoft.com/entra/id-protection/workbook-risk-based-policy-impact
-read_on: 2026-12-12
-checked_on: 2026-12-12
+read_on: 2026-12-14
+checked_on: 2026-12-14
 etag: "qAfWlF2wqTdLpkOIcwG26cnoVfs="
 last_modified: Sat, 05 Dec 2026 09:51:39 GMT
 learn_updated_at: 2026-02-10T23:11:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/id-protection/workbook-risk-based-policy-impact
-sha256: 7ae7987a4f2f293c805b4c4a0595dfa4ad2080497dbc948efd9654dda6388b5c
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: f732ac20b488c029f6dcbcb8eb0fd5323861fda4811369433ed3139c47fe043c
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Impact analysis of risk-based access policies workbook - Microsoft Entra ID Protection
 
 We recommend everyone enable [risk-based Conditional Access policies](howto-identity-protection-configure-risk-policies), we understand this deployment requires time, change management, and sometimes careful scrutiny by leadership in order to understand any unwanted impact. We give administrators the power to confidently provide answers to those scenarios to adopt risk-based policies needed to protect their environment quickly.
 
-Instead of creating risk-based Conditional Access policies in report-only mode and waiting a few weeks/months to have results, you can use the **Impact analysis of risk-based access policies**[workbook](/en-us/entra/identity/monitoring-health/overview-workbooks), which lets you view the impact immediately based off sign-in logs.
+Instead of creating risk-based Conditional Access policies in report-only mode and waiting a few weeks/months to have results, you can use the **Impact analysis of risk-based access policies** [workbook](/en-us/entra/identity/monitoring-health/overview-workbooks), which lets you view the impact immediately based off sign-in logs.
 
 [![A screenshot of the impact analysis of risk-based access policies workbook.](media/workbook-risk-based-policy-impact/workbook-risk-based-impact.png)](media/workbook-risk-based-policy-impact/workbook-risk-based-impact.png#lightbox)
 

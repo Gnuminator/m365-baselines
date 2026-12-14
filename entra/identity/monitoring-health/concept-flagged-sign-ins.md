@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/entra/identity/monitoring-health/concept-flagged-sign-ins
-read_on: 2026-12-12
-checked_on: 2026-12-12
+read_on: 2026-12-14
+checked_on: 2026-12-14
 etag: "noHbUTOEsovn73h1Na279f0qHto="
 last_modified: Sat, 05 Dec 2026 09:54:31 GMT
 learn_updated_at: 2026-02-26T06:11:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/monitoring-health/concept-flagged-sign-ins
-sha256: eb2aa35814b8554269fd5c6b1ba0159f4214b73506a40ed237dac1af523e2891
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: dd18f74c174b2925c6dac135e259777ed32248069641e661fa4355d66f52297e
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Learn about flagged sign-ins in Microsoft Entra ID - Microsoft Entra ID
 
@@ -34,7 +34,7 @@ When users see a sign-in error, they can choose to enable flagging. For the next
 
 - Any user signing into Microsoft Entra ID can flag sign-ins for review, including member and guest users.
 - Reviewing flagged sign-in events requires permissions to read the sign-in logs. For more information, see [How to access activity logs](howto-access-activity-logs#prerequisites).
-- While the names are similar, **flagged sign-ins** and **risky sign-ins**are different capabilities:
+- While the names are similar, **flagged sign-ins** and **risky sign-ins** are different capabilities:
     - Flagged sign-ins are sign-in error events users are asking assistance on.
     - A risky sign-in is a functionality of Microsoft Entra ID Protection. For more information, see [What is Microsoft Entra ID Protection](../../id-protection/overview-identity-protection).
 

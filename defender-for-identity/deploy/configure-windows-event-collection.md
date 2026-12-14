@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/defender-for-identity/deploy/configure-windows-event-collection
-read_on: 2026-12-12
-checked_on: 2026-12-12
+read_on: 2026-12-14
+checked_on: 2026-12-14
 etag: "eQ+BaK6xq4f+eTnbWZF6jsnvXKs="
 last_modified: Sat, 05 Dec 2026 09:22:40 GMT
 learn_updated_at: 2026-11-17T18:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/defender-for-identity/deploy/configure-windows-event-collection
-sha256: 11e999a1f4fda348c4b08e7a0d14cb82516c39c418906728e1106e3a242dffae
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: e4f24a563fd8791c343bcbc1310c582bf6c0e006b6e82e6cae379901e0d62961
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Configure Windows event auditing - Microsoft Defender for Identity
 
@@ -159,7 +159,7 @@ Before configuring Windows event collection manually, you can run a PowerShell s
     Where:
 
     - `Path` is the directory where the report is saved.
-    - `Mode`indicates where the settings are collected from.
+    - `Mode` indicates where the settings are collected from.
         - In `Domain` mode, the settings are collected from the Group Policy objects (GPOs). When using `-Mode Domain`, include the `-Identity` parameter to avoid an interactive prompt.
         - In `LocalMachine` mode, the settings are collected from the local machine.
     - `OpenHtmlReport` opens the HTML report after the report is generated. For example, to generate a report and open it in your default browser, run the following command:

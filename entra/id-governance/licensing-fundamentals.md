@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/entra/id-governance/licensing-fundamentals
-read_on: 2026-12-12
-checked_on: 2026-12-12
+read_on: 2026-12-14
+checked_on: 2026-12-14
 etag: "dB/iif5kmwQfGLbuoAmGk1cH2zM="
 last_modified: Tue, 08 Dec 2026 08:36:41 GMT
 learn_updated_at: 2026-12-08T08:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/id-governance/licensing-fundamentals
-sha256: 48e50319eb009a49f3cb158eded725bb4177ec52f2a94b6b2683c21b394ee416
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: a514488028973e1df383b762ac45c468ec5678f638450fc968578872f215d699
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Microsoft Entra ID Governance licensing fundamentals - Microsoft Entra ID Governance
 
@@ -215,8 +215,8 @@ This feature is available with Microsoft Entra ID P1, P2, and Microsoft Entra ID
 
 | Customer License | Usage limits enforced at tenant level for API-driven provisioning |
 | --- | --- |
-| Microsoft Entra ID P1 or P2 | Daily usage quota (number of user records that can be uploaded over 24-hour period): **100K user records (2000 /bulkUpload API calls with each request containing max of 50 records)**.Max number of API-driven provisioning jobs for each flow: 2o Max 2 apps for API-driven provisioning to on-premises Active Directory.o Max 2 apps for API-driven provisioning to Microsoft Entra ID. |
-| Microsoft Entra ID Governance alongside Microsoft Entra ID P1 or P2 | Daily usage quota (number of user records that can be uploaded over 24-hour period): **300K user records (6000 /bulkUpload API calls with each request containing max of 50 records)**.Max number of API-driven provisioning jobs for each flow: 20o Max 20 apps for API-driven provisioning to on-premises Active Directory.o Max 20 apps for API-driven provisioning to Microsoft Entra ID. |
+| Microsoft Entra ID P1 or P2 | Daily usage quota (number of user records that can be uploaded over 24-hour period): **100K user records (2000 /bulkUpload API calls with each request containing max of 50 records)**.Max number of API-driven provisioning jobs for each flow: 2o Max 2 apps for API-driven provisioning to on-premises Active Directory. o Max 2 apps for API-driven provisioning to Microsoft Entra ID. |
+| Microsoft Entra ID Governance alongside Microsoft Entra ID P1 or P2 | Daily usage quota (number of user records that can be uploaded over 24-hour period): **300K user records (6000 /bulkUpload API calls with each request containing max of 50 records)**.Max number of API-driven provisioning jobs for each flow: 20o Max 20 apps for API-driven provisioning to on-premises Active Directory. o Max 20 apps for API-driven provisioning to Microsoft Entra ID. |
 
 ## Account Discovery
 

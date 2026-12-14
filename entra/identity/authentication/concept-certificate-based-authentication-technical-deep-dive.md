@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/entra/identity/authentication/concept-certificate-based-authentication-technical-deep-dive
-read_on: 2026-12-12
-checked_on: 2026-12-12
+read_on: 2026-12-14
+checked_on: 2026-12-14
 etag: "0gvW4XCS5gFnPQpxirkZX6xRCCI="
 last_modified: Sat, 05 Dec 2026 09:52:53 GMT
 learn_updated_at: 2026-06-15T17:40:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/authentication/concept-certificate-based-authentication-technical-deep-dive
-sha256: 23e430b2c68d9d516c1fb637f609981891dd8514e3e15cc1cb3429655a06ff8c
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: 9c0dc7c24f57f2998c4c6e97c84e52f135e60d85f4dd960020f7e71a25e6d19a
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Microsoft Entra CBA Technical Concepts - Microsoft Entra ID
 
@@ -225,15 +225,15 @@ Microsoft Entra support seven methods for using certificate bindings. In general
 
 Mapping types based on usernames and email addresses are considered low affinity. Microsoft Entra ID implements three mappings that are considered low-affinity based on reusable identifiers. The others are considered high-affinity bindings. For more information, see [`certificateUserIds`](concept-certificate-based-authentication-certificateuserids).
 
-| Certificate mapping field | Examples of values in`certificateUserIds` | User object attributes | Type |
+| Certificate mapping field | Examples of values in `certificateUserIds` | User object attributes | Type |
 | --- | --- | --- | --- |
-| `PrincipalName` | `X509:<PN>bob@woodgrove.com` | `userPrincipalName``onPremisesUserPrincipalName``certificateUserIds` | Low affinity |
-| `RFC822Name` | `X509:<RFC822>user@woodgrove.com` | `userPrincipalName``onPremisesUserPrincipalName``certificateUserIds` | Low affinity |
+| `PrincipalName` | `X509:<PN>bob@woodgrove.com` | `userPrincipalName` `onPremisesUserPrincipalName` `certificateUserIds` | Low affinity |
+| `RFC822Name` | `X509:<RFC822>user@woodgrove.com` | `userPrincipalName` `onPremisesUserPrincipalName` `certificateUserIds` | Low affinity |
 | `IssuerAndSubject` | `X509:<I>DC=com,DC=contoso,CN=CONTOSO-DC-CA<S>DC=com,DC=contoso,OU=UserAccounts,CN=mfatest` | `certificateUserIds` | Low affinity |
 | `Subject` | `X509:<S>DC=com,DC=contoso,OU=UserAccounts,CN=mfatest` | `certificateUserIds` | Low affinity |
 | `SKI` | `X509:<SKI>aB1cD2eF3gH4iJ5kL6-mN7oP8qR=` | `certificateUserIds` | High affinity |
 | `SHA1PublicKey` | `X509:<SHA1-PUKEY>aB1cD2eF3gH4iJ5kL6-mN7oP8qR` The `SHA1PublicKey` value (SHA1 hash of the entire certificate content, including the public key) is in the **Thumbprint** property of the certificate. | `certificateUserIds` | High affinity |
-| `IssuerAndSerialNumber` | `X509:<I>DC=com,DC=contoso,CN=CONTOSO-DC-CA<SR>cD2eF3gH4iJ5kL6mN7-oP8qR9sT` To get the correct value for the serial number, run this command and store the value shown in `certificateUserIds`:**Syntax**:`certutil –dump –v [~certificate path~] >> [~dumpFile path~]`**Example**: `certutil -dump -v firstusercert.cer >> firstCertDump.txt` | `certificateUserIds` | High affinity |
+| `IssuerAndSerialNumber` | `X509:<I>DC=com,DC=contoso,CN=CONTOSO-DC-CA<SR>cD2eF3gH4iJ5kL6mN7-oP8qR9sT` To get the correct value for the serial number, run this command and store the value shown in `certificateUserIds`: **Syntax**: `certutil –dump –v [~certificate path~] >> [~dumpFile path~]` **Example**: `certutil -dump -v firstusercert.cer >> firstCertDump.txt` | `certificateUserIds` | High affinity |
 
 Important
 
@@ -284,7 +284,7 @@ For cloud-only accounts, you can map up to five certificates to use by populatin
 
 If the organization uses high-affinity bindings like `IssuerAndSerialNumber`, values in `certificateUserIds` might look like the following example:
 
-`X509:<I>DC=com,DC=contoso,CN=CONTOSO-DC-CA<SR>cD2eF3gH4iJ5kL6mN7-oP8qR9sT``X509:<I>DC=com,DC=contoso,CN=CONTOSO-DC-CA<SR>eF3gH4iJ5kL6mN7oP8-qR9sT0uV`
+`X509:<I>DC=com,DC=contoso,CN=CONTOSO-DC-CA<SR>cD2eF3gH4iJ5kL6mN7-oP8qR9sT` `X509:<I>DC=com,DC=contoso,CN=CONTOSO-DC-CA<SR>eF3gH4iJ5kL6mN7oP8-qR9sT0uV`
 
 In this example, the first value represents *X509Certificate1*. The second value represents *X509Certificate2*. The user can present either certificate at sign-in. If the CBA username binding is set to point to the `certificateUserIds` field to look for the specific binding type (in this example, `IssuerAndSerialNumber`), the user successfully signs in.
 
@@ -292,7 +292,7 @@ In this example, the first value represents *X509Certificate1*. The second value
 
 For synchronized accounts, you can map multiple certificates. In on-premises Active Directory, populate the `altSecurityIdentities` field with the values that identify each certificate. If your organization uses high-affinity bindings (that is, strong authentication) like `IssuerAndSerialNumber`, the values might look like these examples:
 
-`X509:<I>DC=com,DC=contoso,CN=CONTOSO-DC-CA<SR>cD2eF3gH4iJ5kL6mN7-oP8qR9sT``X509:<I>DC=com,DC=contoso,CN=CONTOSO-DC-CA<SR>eF3gH4iJ5kL6mN7oP8-qR9sT0uV`
+`X509:<I>DC=com,DC=contoso,CN=CONTOSO-DC-CA<SR>cD2eF3gH4iJ5kL6mN7-oP8qR9sT` `X509:<I>DC=com,DC=contoso,CN=CONTOSO-DC-CA<SR>eF3gH4iJ5kL6mN7oP8-qR9sT0uV`
 
 In this example, the first value represents *X509Certificate1*. The second value represents *X509Certificate2*. The values must then be synced to the `certificateUserIds` field in Microsoft Entra ID.
 
@@ -321,7 +321,7 @@ Username bindings:
 - `IssuerAndSerialNumber` &gt; `certificateUserIds`
 - `SKI` &gt; `certificateUserIds`
 
-User account `certificateUserIds` values:`X509:<I>DC=com,DC=contoso,CN=CONTOSO-DC-CA<SR>aB1cD2eF3gH4iJ5kL6-mN7oP8qR``X509:<SKI>cD2eF3gH4iJ5kL6mN7-oP8qR9sT`
+User account `certificateUserIds` values: `X509:<I>DC=com,DC=contoso,CN=CONTOSO-DC-CA<SR>aB1cD2eF3gH4iJ5kL6-mN7oP8qR` `X509:<SKI>cD2eF3gH4iJ5kL6mN7-oP8qR9sT`
 
 Now, when either user presents the same certificate at sign-in, the user successfully signs in because their account matches a unique value on that certificate. One account is authenticated by using `IssuerAndSerialNumber` and the other by using `SKI` binding.
 
@@ -339,11 +339,11 @@ Populate the `altSecurityIdentities` field in Active Directory with the values t
 
 Check that the accounts look similar to these examples:
 
-Forest 1: Account1 (bob@woodgrove.com):`X509:<SKI>aB1cD2eF3gH4iJ5kL6mN7oP8qR``X509:<SHA1-PUKEY>cD2eF3gH4iJ5kL6mN7oP8qR9sT``X509:<PN>bob@woodgrove.com`
+Forest 1: Account1 (bob@woodgrove.com): `X509:<SKI>aB1cD2eF3gH4iJ5kL6mN7oP8qR` `X509:<SHA1-PUKEY>cD2eF3gH4iJ5kL6mN7oP8qR9sT` `X509:<PN>bob@woodgrove.com`
 
-Forest 1: Account2 (bob-admin@woodgrove.com): `X509:<SKI>aB1cD2eF3gH4iJ5kL6mN7oP8qR``X509:<SHA1-PUKEY>cD2eF3gH4iJ5kL6mN7oP8qR9sT``X509:<PN>bob@woodgrove.com`
+Forest 1: Account2 (bob-admin@woodgrove.com): `X509:<SKI>aB1cD2eF3gH4iJ5kL6mN7oP8qR` `X509:<SHA1-PUKEY>cD2eF3gH4iJ5kL6mN7oP8qR9sT` `X509:<PN>bob@woodgrove.com`
 
-Forest 2: ADAccount1 (bob-tdy@woodgrove.com):`X509:<SKI>aB1cD2eF3gH4iJ5kL6mN7oP8qR``X509:<SHA1-PUKEY>cD2eF3gH4iJ5kL6mN7oP8qR9sT``X509:<PN>bob@woodgrove.com`
+Forest 2: ADAccount1 (bob-tdy@woodgrove.com): `X509:<SKI>aB1cD2eF3gH4iJ5kL6mN7oP8qR` `X509:<SHA1-PUKEY>cD2eF3gH4iJ5kL6mN7oP8qR9sT` `X509:<PN>bob@woodgrove.com`
 
 You must then sync these values to the `certificateUserIds` field in Microsoft Entra ID.
 
@@ -551,8 +551,8 @@ For the next test scenario, configure the authentication policy where the `polic
     | **User certificate subject name** | Refers to the subject name field in the certificate. |
     | **User certificate binding** | Certificate: `PrincipalName`; user attribute: `userPrincipalName`; Rank: 1This field shows which SAN `PrincipalName` certificate field was mapped to the `userPrincipalName` user attribute and was priority 1. |
     | **User certificate authentication level** | `multiFactorAuthentication` |
-    | **User certificate authentication level type** | `PolicyId`This field shows that the policy OID was used to determine the authentication strength. |
-    | **User certificate authentication level identifier** | `1.2.3.4`This shows the value of the identifier policy OID from the certificate. |
+    | **User certificate authentication level type** | `PolicyId` This field shows that the policy OID was used to determine the authentication strength. |
+    | **User certificate authentication level identifier** | `1.2.3.4` This shows the value of the identifier policy OID from the certificate. |
 
 ## CBA error page
 

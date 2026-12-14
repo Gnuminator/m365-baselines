@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/entra/identity/conditional-access/agent-id
-read_on: 2026-12-12
-checked_on: 2026-12-12
+read_on: 2026-12-14
+checked_on: 2026-12-14
 etag: "q5uAdw2ndFOoOFt292PCfVaH1FY="
 last_modified: Thu, 10 Dec 2026 18:43:29 GMT
 learn_updated_at: 2026-12-10T18:37:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/conditional-access/agent-id
-sha256: 41b14338373bfd19ee5d1beddc154e5320bb8b7a05a36f7f3a4a29fd590551e7
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: a4969dbd9eafbb9fc6492679327f76a1a3cdfadd0482ff23be11ba4ec062b3ad
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Conditional Access for Agents in Microsoft Entra - Microsoft Entra ID
 
@@ -95,10 +95,10 @@ Agents might access resources without a signed-in user. In this case the agent a
 
 This flow applies in the following common scenarios:
 
-- **Autonomous agents that operate independently**run in the background, respond to events, or run on a schedule.
+- **Autonomous agents that operate independently** run in the background, respond to events, or run on a schedule.
     - For example, an agent that generates a daily report and sends the result to a group of employees.
     - In this scenario, there's no user present, and the agent operates on its own.
-- **Interactive agents that use their own identity**don't always access resources on a user's behalf; sometimes they use their own identity.
+- **Interactive agents that use their own identity** don't always access resources on a user's behalf; sometimes they use their own identity.
     - For example, if an agent calls a backend SMS service that users don't have access to, the OBO flow doesn't apply, and the agent authenticates directly as itself.
 - **Agents published on the web for public use** don't authenticate the user or don't support delegating the user's context to corporate resources.
 

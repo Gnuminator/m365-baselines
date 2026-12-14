@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/entra/identity/hybrid/connect/concept-azure-ad-connect-sync-default-configuration
-read_on: 2026-12-12
-checked_on: 2026-12-12
+read_on: 2026-12-14
+checked_on: 2026-12-14
 etag: "OL6dbW0ix7iCaExU4sLyHXozWuk="
 last_modified: Sat, 05 Dec 2026 09:54:03 GMT
 learn_updated_at: 2026-02-26T18:16:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/hybrid/connect/concept-azure-ad-connect-sync-default-configuration
-sha256: 5b41cccaeab184f06d0c508287e1cfc5cdc2774b77ad409f6ac008b364345166
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: 04e8411d3ada88d583bee04aad54e66d9982538fdeab53a56c56c5971d62bb7b
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Microsoft Entra Connect Sync: Understanding the default configuration - Microsoft Entra ID
 
@@ -40,7 +40,7 @@ The following user objects are **not** synchronized to Microsoft Entra ID:
     - `Left([mailNickname], 14) = "SystemMailbox{"`
     - `(Left([mailNickname], 4) = "CAS_" && (InStr([mailNickname], "}") > 0))`
     - `(Left([sAMAccountName], 4) = "CAS_" && (InStr([sAMAccountName], "}")> 0))`
-- Don't synchronize objects that would not work in Exchange Online. `CBool(IIF(IsPresent([msExchRecipientTypeDetails]),BitAnd([msExchRecipientTypeDetails],&H21C07000) > 0,NULL))`This bitmask (&H21C07000) would filter out the following objects:
+- Don't synchronize objects that would not work in Exchange Online. `CBool(IIF(IsPresent([msExchRecipientTypeDetails]),BitAnd([msExchRecipientTypeDetails],&H21C07000) > 0,NULL))` This bitmask (&H21C07000) would filter out the following objects:
     - Mail-enabled Public Folder (In Preview as of version 1.1.524.0)
     - System Attendant Mailbox
     - Mailbox Database Mailbox (System Mailbox)

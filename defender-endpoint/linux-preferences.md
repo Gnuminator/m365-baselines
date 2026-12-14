@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/defender-endpoint/linux-preferences
-read_on: 2026-12-12
-checked_on: 2026-12-12
-etag: "SPg0M4Etbt2hKE/pgpjQJc24g+k="
-last_modified: Wed, 09 Dec 2026 13:47:22 GMT
-learn_updated_at: 2026-12-09T13:38:00.0000000Z
+read_on: 2026-12-14
+checked_on: 2026-12-14
+etag: "dbZEpZgBloo7lGkpQEntdwspaY8="
+last_modified: Mon, 14 Dec 2026 08:43:58 GMT
+learn_updated_at: 2026-12-14T08:35:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/defender-endpoint/linux-preferences
-sha256: 171b3c2cf0d82a8c39c3ae2806c4254b999da0ed70f76e5b44efe1d443365744
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: a16568ff0e59c8233894c58ebf2390f3d3347dcfb32c4a1ae6d8e8a94247c1d5
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Configure security settings in Microsoft Defender for Endpoint on Linux - Microsoft Defender for Endpoint
 
@@ -257,7 +257,7 @@ The *antivirusEngine* section of the configuration profile manages the preferenc
 | --- | --- | --- |
 | **Key** | `enforcementLevel` | Enforcement level |
 | **Data type** | String | Drop down |
-| **Possible values** | `real_time``audit``on_demand``passive` | Not configuredReal-timeAuditOn-demandPassive |
+| **Possible values** | `real_time` `audit` `on_demand` `passive` | Not configured Real-time Audit On-demand Passive |
 
 For descriptions of the dictionary contents and policy properties, see Enforcement level for Microsoft Defender Antivirus, Scan exclusions, Threat type settings, and Exclusion merge policy.
 
@@ -303,7 +303,7 @@ Specifies whether behavior monitoring and blocking capability is enabled or disa
 | --- | --- | --- |
 | **Key** | behaviorMonitoring | Enable behavior monitoring |
 | **Data type** | String | Drop down |
-| **Possible values** | `disabled` (default) `enabled` | Not configuredDisabled (Default)Enabled |
+| **Possible values** | `disabled` (default) `enabled` | Not configured Disabled (Default) Enabled |
 
 Note
 
@@ -321,7 +321,7 @@ Specifies whether to start a process scan after new security intelligence update
 | --- | --- | --- |
 | **Key** | `scanAfterDefinitionUpdate` | Enable Scanning after definition update |
 | **Data type** | Boolean | Drop down |
-| **Possible values** | `true` (default) `false` | `Not configured``Disabled``Enabled` (Default) |
+| **Possible values** | `true` (default) `false` | `Not configured` `Disabled` `Enabled` (Default) |
 
 Note
 
@@ -335,7 +335,7 @@ Specifies whether to scan archives during **on-demand antivirus scans**.
 | --- | --- | --- |
 | **Key** | `scanArchives` | Enable scanning of archives |
 | **Data type** | Boolean | Drop down |
-| **Possible values** | `true` (default) `false` | Not configuredDisabledEnabled (Default) |
+| **Possible values** | `true` (default) `false` | Not configured Disabled Enabled (Default) |
 
 Note
 
@@ -350,7 +350,7 @@ Specifies the degree of parallelism for on-demand scans. This setting correspond
 | --- | --- | --- |
 | **Key** | `maximumOnDemandScanThreads` | maximum on demand scan threads |
 | **Data type** | Integer | Toggle Switch & Integer |
-| **Possible values** | `2` (default). Allowed values are integers between `1` and `64`. | `Not Configured` (Default toggle off defaults to `2`)`Configured` (toggle on) and integer between `1` and `64`. |
+| **Possible values** | `2` (default). Allowed values are integers between `1` and `64`. | `Not Configured` (Default toggle off defaults to `2`) `Configured` (toggle on) and integer between `1` and `64`. |
 
 Note
 
@@ -371,7 +371,7 @@ Specifies whether to use user-defined exclusions on the device. Valid values are
 | --- | --- | --- |
 | **Key** | `exclusionsMergePolicy` | Exclusions merge |
 | **Data type** | String | Drop down |
-| **Possible values** | `merge` (default)`admin_only` | `Not configured``merge` (Default)`admin_only` |
+| **Possible values** | `merge` (default) `admin_only` | `Not configured` `merge` (Default) `admin_only` |
 
 Note
 
@@ -396,7 +396,7 @@ Specifies the type of content excluded from scans.
 | --- | --- | --- |
 | **Key** | `$type` | Type |
 | **Data type** | String | Drop Down |
-| **Possible values** | `excludedPath``excludedFileExtension``excludedFileName` | PathFile extensionProcess name |
+| **Possible values** | `excludedPath` `excludedFileExtension` `excludedFileName` | Path File extension Process name |
 
 #### Path to excluded content
 
@@ -417,7 +417,7 @@ Specifies whether the *path* property refers to a file or a directory.
 | --- | --- | --- |
 | **Key** | `isDirectory` | Is directory |
 | **Data type** | Boolean | Drop down |
-| **Possible values** | `false` (default) `true` | `Enabled``Disabled` |
+| **Possible values** | `false` (default) `true` | `Enabled` `Disabled` |
 | **Comments** | Applicable only if `$type` is `excludedPath` | Accessed in *Edit instance* popup |
 
 #### File extension excluded from the scan
@@ -447,7 +447,7 @@ Specifies a process for which all file activity is excluded from scanning. You c
 Specifies the behavior of RTP on mount points marked as `noexec`. Valid values are:
 
 - **Unmuted** (`unmute`): All mount points are scanned as part of RTP. This value is the default.
-- **Muted** (`mute`): Mount points marked as `noexec`aren't scanned as part of RTP.
+- **Muted** (`mute`): Mount points marked as `noexec` aren't scanned as part of RTP.
     - Database servers can keep database file.
     - File servers can keep data file mount points.
     - Backup can keep data file mount points.
@@ -456,7 +456,7 @@ Specifies the behavior of RTP on mount points marked as `noexec`. Valid values a
 | --- | --- | --- |
 | **Key** | `nonExecMountPolicy` | `non execute mount mute` |
 | **Data type** | String | Drop down |
-| **Possible values** | `unmute` (default) `mute` | `Not configured``unmute` (Default) `mute` |
+| **Possible values** | `unmute` (default) `mute` | `Not configured` `unmute` (Default) `mute` |
 
 Note
 
@@ -529,7 +529,7 @@ Enables or disables file hash computation for files scanned by Defender for Endp
 | --- | --- | --- |
 | **Key** | `enableFileHashComputation` | Enable file hash computation |
 | **Data type** | Boolean | Drop down |
-| **Possible values** | `false` (default) `true` | `Not configured``Disabled` (default)`Enabled` |
+| **Possible values** | `false` (default) `true` | `Not configured` `Disabled` (default) `Enabled` |
 
 Note
 
@@ -577,7 +577,7 @@ Specifies the type of threat.
 | --- | --- | --- |
 | **Key** | key | Threat type |
 | **Data type** | String | Drop down |
-| **Possible values** | `potentially_unwanted_application``archive_bomb` | potentially\_unwanted\_application archive\_bomb |
+| **Possible values** | `potentially_unwanted_application` `archive_bomb` | potentially\_unwanted\_application archive\_bomb |
 
 #### Action to take
 
@@ -591,7 +591,7 @@ Specifies the action when the previously specified threats types are detected. V
 | --- | --- | --- |
 | **Key** | value | Action to take |
 | **Data type** | String | Drop down |
-| **Possible values** | `audit` (default) `block``off` | `audit``block`off |
+| **Possible values** | `audit` (default) `block` `off` | `audit` `block` off |
 
 ### Threat type settings merge policy
 
@@ -604,7 +604,7 @@ Specifies whether to use user-defined threat type settings on the device. Valid 
 | --- | --- | --- |
 | **Key** | `threatTypeSettingsMergePolicy` | Threat type settings merge |
 | **Data type** | String | Drop down |
-| **Possible values** | `merge` (default) `admin_only` | `Not configured``merge` (Default)`admin_only` |
+| **Possible values** | `merge` (default) `admin_only` | `Not configured` `merge` (Default) `admin_only` |
 
 Note
 
@@ -632,7 +632,7 @@ Specify the maximum number of entries to keep in the scan history. Entries inclu
 | --- | --- | --- |
 | **Key** | `scanHistoryMaximumItems` | Scan history size |
 | **Data type** | String | Toggle and Integer |
-| **Possible values** | `10000` (default). Allowed values are from `5000` items to `15000` items. | Not configured (toggle off - 10000 default)`Configured` (toggle on) and allowed value from 5000 to 15000 items. |
+| **Possible values** | `10000` (default). Allowed values are from `5000` items to `15000` items. | Not configured (toggle off - 10000 default) `Configured` (toggle on) and allowed value from 5000 to 15000 items. |
 
 Note
 
@@ -700,7 +700,7 @@ Specifies the type of content excluded from scans.
 | --- | --- |
 | **Key** | `$type` |
 | **Data type** | String |
-| **Possible values** | `excludedPath``excludedFileExtension``excludedFileName` |
+| **Possible values** | `excludedPath` `excludedFileExtension` `excludedFileName` |
 
 #### Scope of exclusion (optional)
 
@@ -719,7 +719,7 @@ Previously configured antivirus exclusions under `antivirusEngine` in managed JS
 | --- | --- |
 | **Key** | scopes |
 | **Data type** | Set of strings |
-| **Possible values** | `epp``global` |
+| **Possible values** | `epp` `global` |
 
 Note
 
@@ -734,7 +734,7 @@ Exclude content from scans by full file path.
 | **Key** | path |
 | **Data type** | String |
 | **Possible values** | valid paths |
-| **Comments** | Applicable only if *$type* is *excludedPath*.*Wildcards aren't supported if the exclusion has a global scope.* |
+| **Comments** | Applicable only if *$type* is *excludedPath*. *Wildcards aren't supported if the exclusion has a global scope.* |
 
 #### Path type (file / directory)
 
@@ -749,7 +749,7 @@ The File path must already exist if you add a file exclusion with `global` scope
 | **Key** | `isDirectory` |
 | **Data type** | Boolean |
 | **Possible values** | `false` (default) `true` |
-| **Comments** | Applicable only if *$type* is *excludedPath*.*Wildcards aren't supported if the exclusion has a global scope.* |
+| **Comments** | Applicable only if *$type* is *excludedPath*. *Wildcards aren't supported if the exclusion has a global scope.* |
 
 #### File extension excluded from the scan
 
@@ -800,7 +800,7 @@ The level of protection provided by Memory Scan depends on the Behavior Monitori
 | --- | --- | --- |
 | **Key** | `MemoryScan` | Memory scan (inside Advanced Settings) |
 | **Data type** | Boolean | Dropdown |
-| **Possible values** | `Disabled` (default) `Enabled` | Not ConfiguredDisabled(default)Enabled |
+| **Possible values** | `Disabled` (default) `Enabled` | Not Configured Disabled(default) Enabled |
 
 Note
 
@@ -1054,7 +1054,7 @@ Specify whether cloud-delivered protection is enabled on the device. To improve 
 | --- | --- | --- |
 | **Key** | `enabled` | Enable cloud delivered protection |
 | **Data type** | Boolean | Drop down |
-| **Possible values** | `true` (default) `false` | Not configuredDisabledEnabled (Default) |
+| **Possible values** | `true` (default) `false` | Not configured Disabled Enabled (Default) |
 
 ### Diagnostic collection level
 
@@ -1066,7 +1066,7 @@ Diagnostic data is used to keep Defender for Endpoint secure and up to date, det
 | --- | --- | --- |
 | **Key** | `diagnosticLevel` | Diagnostic data collection level |
 | **Data type** | String | Drop down |
-| **Possible values** | `optional``required` (default) | `Not configured``optional` (Default)`required` |
+| **Possible values** | `optional` `required` (default) | `Not configured` `optional` (Default) `required` |
 
 ### Configure cloud block level
 
@@ -1084,7 +1084,7 @@ If this setting is on, Defender for Endpoint is more aggressive when identifying
 | --- | --- | --- |
 | **Key** | `cloudBlockLevel` | Configure cloud block level |
 | **Data type** | String | Drop down |
-| **Possible values** | `normal` (default) `moderate``high``high_plus``zero_tolerance` | `Not configured``Normal` (default) `Moderate``High``High_Plus``Zero_Tolerance` |
+| **Possible values** | `normal` (default) `moderate` `high` `high_plus` `zero_tolerance` | `Not configured` `Normal` (default) `Moderate` `High` `High_Plus` `Zero_Tolerance` |
 
 Note
 
@@ -1102,7 +1102,7 @@ Specifies whether suspicious samples (likely to contain threats) are sent to Mic
 | --- | --- | --- |
 | **Key** | `automaticSampleSubmissionConsent` | Enable automatic sample submissions |
 | **Data type** | String | Drop down |
-| **Possible values** | `none``safe` (default) `all` | `Not configured``None``Safe` (Default)`All` |
+| **Possible values** | `none` `safe` (default) `all` | `Not configured` `None` `Safe` (Default) `All` |
 
 ### Enable or disable automatic security intelligence updates
 
@@ -1112,7 +1112,7 @@ Specifies whether security intelligence updates are installed automatically.
 | --- | --- | --- |
 | **Key** | `automaticDefinitionUpdateEnabled` | Automatic security intelligence updates |
 | **Data type** | Boolean | Drop down |
-| **Possible values** | `true` (default) `false` | `Not configured``Disabled``Enabled` (Default) |
+| **Possible values** | `true` (default) `false` | `Not configured` `Disabled` `Enabled` (Default) |
 
 Depending on the enforcement level, the automatic security intelligence updates are installed differently. In RTP mode, updates are installed periodically. In Passive or On-Demand mode, updates are installed before every scan.
 
@@ -1389,7 +1389,7 @@ Use this setting to control how network protection is enforced on the device.
 | --- | --- | --- |
 | **Key** | `enforcementLevel` | Enforcement Level |
 | **Data type** | String | Drop down |
-| **Possible values** | `disabled` (default) `audit``block` | `Not configured``disabled` (default)`audit``block` |
+| **Possible values** | `disabled` (default) `audit` `block` | `Not configured` `disabled` (default) `audit` `block` |
 
 #### Configure ICMP inspection
 

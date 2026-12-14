@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/azure/sentinel/entity-behaviors-layer-rai-faqs
-read_on: 2026-12-12
-checked_on: 2026-12-12
+read_on: 2026-12-14
+checked_on: 2026-12-14
 etag: "OPNd30eidtTozMxq5y9a+66+l7w="
 last_modified: Sat, 05 Dec 2026 09:20:10 GMT
 learn_updated_at: 2026-12-05T08:32:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/azure/sentinel/entity-behaviors-layer-rai-faqs
-sha256: 7228f934cd7599d8283d429bc9c44c92e43f9f0daf44d7923ad3423ba791de4e
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: 48932a08ce48739a25341961d123d0132d9e3aa6b820927bd82839686f572a42
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Responsible AI FAQ for the Microsoft Sentinel UEBA behaviors layer
 
@@ -51,7 +51,7 @@ The AI-generated rules are then validated in various ways to ensure that:
 
 - **Limited data source coverage:** Currently supports CommonSecurityLogs and AWSCloudTrail.
 - **Dependence on log quality:** Incomplete or noisy logs can reduce accuracy.
-- **Preview feature:** Behavior schema and AI models might evolve.**Mitigation:** Ensure high-quality log ingestion, validate AI-generated queries, and use human review for critical detections.
+- **Preview feature:** Behavior schema and AI models might evolve. **Mitigation:** Ensure high-quality log ingestion, validate AI-generated queries, and use human review for critical detections.
 
 ## What operational factors and settings allow for effective and responsible use of the feature?
 

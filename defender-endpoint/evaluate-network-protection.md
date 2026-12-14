@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/defender-endpoint/evaluate-network-protection
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "uJ8Dtv3qhInh79J9QNeGCqS2Hm0="
-last_modified: Sat, 05 Dec 2026 09:21:57 GMT
-learn_updated_at: 2026-12-05T08:32:00.0000000Z
+etag: "IYhJw9B86STroDas7/Ni/rbMma0="
+last_modified: Mon, 14 Dec 2026 10:22:33 GMT
+learn_updated_at: 2026-12-14T08:35:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/defender-endpoint/evaluate-network-protection
 sha256: 0b322686f55e09eba97ed1aa12b42af4bcabcd9107705f5f9ac69908aea19e66
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Evaluate network protection - Microsoft Defender for Endpoint
 

@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/intune/whats-new/in-development
-read_on: 2026-12-12
-checked_on: 2026-12-12
+read_on: 2026-12-14
+checked_on: 2026-12-14
 etag: "/12ljuF2vTjF03NJWr6x5GLSECA="
 last_modified: Fri, 04 Dec 2026 03:09:56 GMT
 learn_updated_at: 2026-12-01T18:35:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/whats-new/in-development
-sha256: 5b373344a7412b0c731508315982b95160489b16edd7adf667d81cdb4b01ae8c
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: 2c8752c98cbc98f3bfb56f0ca48d98d5659ee38c7b9c27793382e1ef43e7e9ad
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # In development - Microsoft Intune
 
@@ -272,7 +272,7 @@ Plan to make the following changes before **January 19, 2026**:
 - For tenants with policies targeted to iOS apps:
 
     - Notify your users that they need to upgrade to the latest version of the Microsoft apps. You can find the latest version of the apps in the [App store](https://www.apple.com/app-store/). For example, you can find the latest version of Microsoft Teams [here](https://apps.apple.com/app/microsoft-teams/id1113153706) and Microsoft Outlook [here](https://apps.apple.com/app/microsoft-outlook/id951937596).
-    - Additionally, you can enable the following [conditional launch](../app-management/protection/ref-settings-ios#conditional-launch)settings:
+    - Additionally, you can enable the following [conditional launch](../app-management/protection/ref-settings-ios#conditional-launch) settings:
         - The **Min SDK version** setting to block users if the app is using Intune SDK for iOS older than 20.8.0.
         - The **Min app version** setting to warn users on older Microsoft apps. Note, this setting must be in a policy targeted to only the targeted app.
 - For tenants with policies targeted to Android apps:

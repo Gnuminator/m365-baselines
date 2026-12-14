@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/azure/azure-resource-manager/management/azure-subscription-service-limits
-read_on: 2026-12-12
-checked_on: 2026-12-12
+read_on: 2026-12-14
+checked_on: 2026-12-14
 etag: "D/GwLTA40F8L/DyvApBCiyrPtPY="
 last_modified: Fri, 11 Dec 2026 23:18:17 GMT
 learn_updated_at: 2026-09-29T05:17:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/azure/azure-resource-manager/management/azure-subscription-service-limits
-sha256: b2436849950ff707d1fda63cc5d9e694d65146e78aaac54df94b2f372b660efc
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: d57caff27566399529d8c301e9a175ba545f1885e8c4593b6fed3af4c342c0af
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Azure subscription and service limits, quotas, and constraints - Azure Resource Manager
 
@@ -169,7 +169,7 @@ Note
 - Limits are per service instance unless stated otherwise.
 - When counting the number of API-related resources (such as API operations and tags), API Management also includes API versions and revisions.
 
-| Entity/Resource | Consumption | Developer | Basic/Basic v2 | Standard/Standard v2 | Premium/Premium v2 |
+| Entity/Resource | Consumption | Developer | Basic/ Basic v2 | Standard/ Standard v2 | Premium/ Premium v2 |
 | --- | --- | --- | --- | --- | --- |
 | API operations | 3,000 | 3,000 | 10,000 | 50,000 | 75,000 |
 | API tags | 1,500 | 1,500 | 1,500 | 2,500 | 15,000 |
@@ -685,12 +685,12 @@ Azure API for FHIR is a managed, standards-based, compliant API for clinical hea
 | Resource | Limit |
 | --- | --- |
 | Maximum number of clusters per subscription globally | 5,000 |
-| Maximum nodes per cluster with Virtual Machine Scale Sets and [Standard Load Balancer SKU](/en-us/azure/load-balancer/load-balancer-overview) | 5,000 across all [node pools](/en-us/azure/aks/create-node-pools)Note: If you're unable to scale up to 5,000 nodes per cluster, see [Best Practices for Large Clusters](/en-us/azure/aks/best-practices-performance-scale-large). |
+| Maximum nodes per cluster with Virtual Machine Scale Sets and [Standard Load Balancer SKU](/en-us/azure/load-balancer/load-balancer-overview) | 5,000 across all [node pools](/en-us/azure/aks/create-node-pools) Note: If you're unable to scale up to 5,000 nodes per cluster, see [Best Practices for Large Clusters](/en-us/azure/aks/best-practices-performance-scale-large). |
 | Maximum nodes per node pool (Virtual Machine Scale Sets node pools) | 1000 |
 | Maximum node pools per cluster | 100 |
 | Maximum pods per node: with [Kubenet](/en-us/azure/aks/concepts-network-legacy-cni#kubenet) networking plug-in | Maximum: 250  Azure CLI default: 110  Azure Resource Manager template default: 110  Azure portal deployment default: 30 |
 | Maximum pods per node: with [Azure Container Networking Interface (Azure CNI)](/en-us/azure/aks/concepts-network-cni-overview)^1^ | Maximum: 250  Maximum recommended for Windows Server containers: 110  Default: 30 |
-| Open Service Mesh (OSM) AKS addon | Kubernetes Cluster Version: AKS Supported VersionsOSM controllers per cluster: 1Pods per OSM controller: 1600Kubernetes service accounts managed by OSM: 160 |
+| Open Service Mesh (OSM) AKS addon | Kubernetes Cluster Version: AKS Supported Versions OSM controllers per cluster: 1Pods per OSM controller: 1600 Kubernetes service accounts managed by OSM: 160 |
 | Maximum load-balanced kubernetes services per cluster with [Standard Load Balancer SKU](/en-us/azure/load-balancer/load-balancer-overview) | 300 |
 | Maximum nodes per cluster with Virtual Machine Availability Sets and Basic Load Balancer SKU | 100 |
 
@@ -701,7 +701,7 @@ Azure API for FHIR is a managed, standards-based, compliant API for clinical hea
 | Standard tier | Automatically scales Kubernetes API server based on load. Larger control plane component limits and API server/etcd instances. |
 | Free tier | Limited resources with [inflight requests limit](https://kubernetes.io/docs/reference/command-line-tools-reference/kube-apiserver/). Recommended node limit of 10 nodes per cluster. Best for experimenting, learning, and simple testing. **Not advised for production/critical workloads**. |
 
-| Subscription Type | Default number of AKS clusters per subscription per region for new subscriptions^1^ | Maximum number of AKS clusters per subscription per region via self service using[Azure portal Quotas page](/en-us/azure/quotas/quickstart-increase-quota-portal)^2^ |
+| Subscription Type | Default number of AKS clusters per subscription per region for new subscriptions^1^ | Maximum number of AKS clusters per subscription per region via self service using [Azure portal Quotas page](/en-us/azure/quotas/quickstart-increase-quota-portal)^2^ |
 | --- | --- | --- |
 | Enterprise Agreement subscriptions | 100 | 1,000 |
 | CSP, Pay-as-you-go, Sponsored, MSDN, MPN, Azure Pass, Azure In Open, and Azure Pass subscriptions | 10 | 100 |
@@ -809,10 +809,10 @@ Azure Data Factory is a multitenant service that has the following default limit
 | Total number of entities, such as pipelines, data sets, triggers, linked services, Private Endpoints, and integration runtimes, within a data factory | 5,000 | 5,000 |
 | Total CPU cores for Azure-SSIS Integration Runtimes under one subscription | 64 | [Find out how to request a quota increase from support](https://azure.microsoft.com/blog/azure-limits-quotas-increase-requests/). |
 | Concurrent pipeline runs per data factory shared among all pipelines in the factory | 10,000 | 10,000 |
-| Concurrent External activity runs per subscription per [Azure Integration Runtime region](../../data-factory/concepts-integration-runtime#azure-ir-location)External activities are managed on integration runtime but execute on linked services, including Databricks, stored procedure, Web, and others. This limit doesn't apply to Self-hosted IR. | 3,000 | 3,000 |
-| Concurrent Pipeline activity runs per subscription per [Azure Integration Runtime region](../../data-factory/concepts-integration-runtime#azure-ir-location)Pipeline activities execute on integration runtime, including Lookup, GetMetadata, and Delete. This limit doesn't apply to Self-hosted IR. | 1,000 | 1,000 |
-| Concurrent authoring operations per subscription per [Azure Integration Runtime region](../../data-factory/concepts-integration-runtime#azure-ir-location)Including test connection, browse folder list and table list, preview data. This limit doesn't apply to Self-hosted IR. | 200 | 200 |
-| Concurrent Data Integration Units^1^ consumption per subscription per [Azure Integration Runtime region](../../data-factory/concepts-integration-runtime#integration-runtime-location) | Region group 1^2^: 6,000Region group 2^2^: 3,000Region group 3^2^: 1,500 | Region group 1^2^: 6,000Region group 2^2^: 3,000Region group 3^2^: 1,500 |
+| Concurrent External activity runs per subscription per [Azure Integration Runtime region](../../data-factory/concepts-integration-runtime#azure-ir-location) External activities are managed on integration runtime but execute on linked services, including Databricks, stored procedure, Web, and others. This limit doesn't apply to Self-hosted IR. | 3,000 | 3,000 |
+| Concurrent Pipeline activity runs per subscription per [Azure Integration Runtime region](../../data-factory/concepts-integration-runtime#azure-ir-location) Pipeline activities execute on integration runtime, including Lookup, GetMetadata, and Delete. This limit doesn't apply to Self-hosted IR. | 1,000 | 1,000 |
+| Concurrent authoring operations per subscription per [Azure Integration Runtime region](../../data-factory/concepts-integration-runtime#azure-ir-location) Including test connection, browse folder list and table list, preview data. This limit doesn't apply to Self-hosted IR. | 200 | 200 |
+| Concurrent Data Integration Units^1^ consumption per subscription per [Azure Integration Runtime region](../../data-factory/concepts-integration-runtime#integration-runtime-location) | Region group 1^2^: 6,000 Region group 2^2^: 3,000 Region group 3^2^: 1,500 | Region group 1^2^: 6,000 Region group 2^2^: 3,000 Region group 3^2^: 1,500 |
 | Concurrent Data Integration Units^1^ consumption per subscription per [Azure Integration Runtime region](../../data-factory/concepts-integration-runtime#integration-runtime-location) in managed virtual network | 2,400 | 2,400 |
 | Maximum activities per pipeline, which includes inner activities for containers | 120 | 120 |
 | Maximum number of linked integration runtimes that can be created against a single self-hosted integration runtime | 100 | 100 |
@@ -928,13 +928,13 @@ The following limits apply to [Azure role-based access control (Azure RBAC)](../
 | [Azure role assignments](../../role-based-access-control/overview) |  |  |
 |  | Number of Azure role assignments per Azure subscription | 5,000 |
 |  | Number of Azure role assignments per management group | 500 |
-|  | Size of description for Azure role assignments | Recommended maximum: 512 charsMaximum: 2,048 chars |
+|  | Size of description for Azure role assignments | Recommended maximum: 512 chars Maximum: 2,048 chars |
 |  | Size of [condition](../../role-based-access-control/conditions-overview) for Azure role assignments | 8 KB |
 | [Azure custom roles](../../role-based-access-control/custom-roles) |  |  |
 |  | Number of Azure custom roles per tenant | 5,000 |
-|  | Number of Azure custom roles per tenant(for Microsoft Azure operated by 21Vianet) | 2,000 |
-|  | Size of role name for Azure custom roles | Recommended maximum: 256 charsMaximum: 512 chars |
-|  | Size of description for Azure custom roles | Recommended maximum: 512 charsMaximum: 2,048 chars |
+|  | Number of Azure custom roles per tenant (for Microsoft Azure operated by 21Vianet) | 2,000 |
+|  | Size of role name for Azure custom roles | Recommended maximum: 256 chars Maximum: 512 chars |
+|  | Size of description for Azure custom roles | Recommended maximum: 512 chars Maximum: 2,048 chars |
 |  | Size of an Azure custom role definition | 1 MB |
 |  | Number of assignable scopes for Azure custom roles | 2,000 |
 |  | Number of management group assignable scopes for Azure custom roles | 1 |
@@ -1614,13 +1614,13 @@ The following limits apply to Event Grid custom topic, system topic, and partner
 
 | Limit description | Limit |
 | --- | --- |
-| Custom topics per Azure subscription | 100When the limit is reached, you can consider a different region or consider using domains, which can support 100,000 topics. |
+| Custom topics per Azure subscription | 100 When the limit is reached, you can consider a different region or consider using domains, which can support 100,000 topics. |
 | Event subscriptions per topic | 500. For Event Subscriptions on Azure Subscriptions the limit is 100. This limit can't be increased. |
-| Publish rate for a custom or a partner topic (ingress) | 5,000 events or 5 MB per second (whichever comes first)An event is counted for limits and pricing purposes as a 64-KB data chunk. So, if the event is 128 KB, it counts as two events. |
-| Event size | 1 MBThis limit can't be increased. |
-| Maximum event retention on topics | 1 dayThis limit can't be increased. |
-| Number of incoming events per batch | 5,000This limit can't be increased. |
-| Private endpoint connections per topic | 64This limit can't be increased. |
+| Publish rate for a custom or a partner topic (ingress) | 5,000 events or 5 MB per second (whichever comes first) An event is counted for limits and pricing purposes as a 64-KB data chunk. So, if the event is 128 KB, it counts as two events. |
+| Event size | 1 MB This limit can't be increased. |
+| Maximum event retention on topics | 1 day This limit can't be increased. |
+| Number of incoming events per batch | 5,000 This limit can't be increased. |
+| Private endpoint connections per topic | 64 This limit can't be increased. |
 | IP firewall rules per topic | 128 |
 
 ## Domain resource limits
@@ -1631,10 +1631,10 @@ The following limits apply to the Event Grid domain resource.
 | --- | --- |
 | Domains per Azure subscription | 100 |
 | Topics per domain | 100,000 |
-| Event subscriptions per topic within a domain | 500This limit can't be increased. |
-| Domain scope event subscriptions | 50This limit can't be increased. |
-| Publish rate for a domain (ingress) | 5,000 events or 5 MB per second (whichever comes first)An event is counted for limits and pricing purposes as a 64-KB data chunk. So, if the event is 128 KB, it counts as two events. |
-| Maximum event retention on domain topics | 1 dayThis limit can't be increased. |
+| Event subscriptions per topic within a domain | 500 This limit can't be increased. |
+| Domain scope event subscriptions | 50 This limit can't be increased. |
+| Publish rate for a domain (ingress) | 5,000 events or 5 MB per second (whichever comes first) An event is counted for limits and pricing purposes as a 64-KB data chunk. So, if the event is 128 KB, it counts as two events. |
+| Maximum event retention on domain topics | 1 day This limit can't be increased. |
 | Private endpoint connections per domain | 64 |
 | IP firewall rules per topic | 128 |
 
@@ -1676,7 +1676,7 @@ Note
 | Limit | Basic | Standard | Premium | Dedicated |
 | --- | --- | --- | --- | --- |
 | Maximum size of Event Hubs publication | 256 KB | 1 MB | 1 MB | 20 MB |
-| Number of consumer groups per event hub | 1 | 20 | 100 | 1,000No limit per CU |
+| Number of consumer groups per event hub | 1 | 20 | 100 | 1,000 No limit per CU |
 | Number of Kafka consumer groups per namespace | N/A | 1,000 | 1,000 | 1,000 |
 | Number of brokered connections per namespace | 100 | 5,000 | 10,000 per PUFor example, if the namespace is assigned 4 PUs, the limit is 40,000. | 100,000 per CU |
 | Maximum retention period of event data | 1 day | 7 days | 90 days | 90 days |
@@ -1688,9 +1688,9 @@ Note
 | Capture | N/A | Pay per hour | Included | Included |
 | Size of compacted event hub | N/A | 1 GB per partition | 250 GB per partition | 250 GB per partition |
 | Size of the schema registry (namespace) in megabytes | N/A | 25 | 100 | 1,024 |
-| Number of schema groups in a schema registry or namespace | N/A | 1: excluding the default group | 100 1 MB per schema | 1,0001 MB per schema |
+| Number of schema groups in a schema registry or namespace | N/A | 1: excluding the default group | 100 1 MB per schema | 1,000 1 MB per schema |
 | Number of schema versions across all schema groups | N/A | 25 | 1,000 | 10,000 |
-| Throughput per unit | Ingress: 1 MB/sec or 1,000 events per secondEgress: 2 MB/sec or 4,096 events per second | Ingress: 1 MB/sec or 1,000 events per secondEgress: 2 MB/sec or 4,096 events per second | No limits per PU \* | No limits per CU \* |
+| Throughput per unit | Ingress: 1 MB/sec or 1,000 events per second Egress: 2 MB/sec or 4,096 events per second | Ingress: 1 MB/sec or 1,000 events per second Egress: 2 MB/sec or 4,096 events per second | No limits per PU \* | No limits per CU \* |
 
 \* Depends on factors such as resource allocation, number of partitions, and storage.
 
@@ -1815,7 +1815,7 @@ This section describes service limits for resource type `vaults`.
 
 #### Key transactions (maximum transactions allowed in 10 seconds, per vault per region^1^)
 
-| Key type | HSM keyCREATE key / RELEASE key | HSM keyAll other transactions | Software keyCREATE key / RELEASE key | Software keyAll other transactions |
+| Key type | HSM key CREATE key / RELEASE key | HSM key All other transactions | Software key CREATE key / RELEASE key | Software key All other transactions |
 | --- | --- | --- | --- | --- |
 | RSA 2,048-bit | 10 | 2,000 | 20 | 4,000 |
 | `oct-HSM` (AES; Premium only) | 10 | 2,000 | Not supported | Not supported |
@@ -1848,9 +1848,9 @@ In a given 10-second interval, an Azure Key Vault client can do *only one* of th
 
 | Transactions type | Maximum transactions allowed in 10 seconds, per vault per region^1^ |
 | --- | --- |
-| SecretCREATE secret | 300 (collectively across all three operations) |
-| CertificateIMPORT certificate | 300 (collectively across all three operations) |
-| KeyIMPORT key | 300 (collectively across all three operations) |
+| Secret CREATE secret | 300 (collectively across all three operations) |
+| Certificate IMPORT certificate | 300 (collectively across all three operations) |
+| Key IMPORT key | 300 (collectively across all three operations) |
 | All other transactions | 4,000 |
 
 Note
@@ -2000,7 +2000,7 @@ For limits specific to Media Services v2 (legacy), see [Media Services v2 (legac
 | Active devices | 500 | Unlimited | Unlimited |
 | Scale | N/A | Up to 6 units | Unlimited units |
 | Push notifications | Azure Notification Hubs Free tier included, up to 1 million pushes | Notification Hubs Basic tier included, up to 10 million pushes | Notification Hubs Standard tier included, up to 10 million pushes |
-| Real-time messaging/WebSockets | Limited | 350 per mobile service | Unlimited |
+| Real-time messaging/ WebSockets | Limited | 350 per mobile service | Unlimited |
 | Offline synchronizations | Limited | Included | Included |
 | Scheduled jobs | Limited | Included | Included |
 | Azure SQL Database (required) Standard rates apply for additional capacity | 20 MB included | 20 MB included | 20 MB included |
@@ -2137,11 +2137,11 @@ The following table applies to v1, v2, Standard, and WAF SKUs unless otherwise s
 | Resource | Limit | Note |
 | --- | --- | --- |
 | Azure Application Gateway | 1,000 per region per subscription |  |
-| Frontend IP configurations | 4 | IPv4 - 1 public and 1 private.IPv6 - 1 public and 1 private. |
+| Frontend IP configurations | 4 | IPv4 - 1 public and 1 private. IPv6 - 1 public and 1 private. |
 | Frontend ports | 100^1^ |  |
 | Backend address pools | 100 |  |
 | Backend targets per pool | 1,200 |  |
-| HTTP listeners | 200^1^ | Limited to 100 active listeners that are routing traffic. Active listeners = total number of listeners - listeners not active.If a default configuration inside a routing rule is set to route traffic (for example, it has a listener, a backend pool, and HTTP settings) then that also counts as a listener. For more information, see [Frequently asked questions about Application Gateway](../../application-gateway/application-gateway-faq#what-is-an-active-listener-versus-an-inactive-listener). |
+| HTTP listeners | 200^1^ | Limited to 100 active listeners that are routing traffic. Active listeners = total number of listeners - listeners not active. If a default configuration inside a routing rule is set to route traffic (for example, it has a listener, a backend pool, and HTTP settings) then that also counts as a listener. For more information, see [Frequently asked questions about Application Gateway](../../application-gateway/application-gateway-faq#what-is-an-active-listener-versus-an-inactive-listener). |
 | HTTP load-balancing rules | 400^1^ |  |
 | Backend HTTP settings | 100^1^ |  |
 | Instances per gateway | V1 SKU - 32V2 SKU - 125 |  |
@@ -2169,15 +2169,15 @@ The following table applies to v1, v2, Standard, and WAF SKUs unless otherwise s
 | Maximum header size for HTTP/2 | 16 KB |  |
 | Maximum requests per HTTP/2 connection | 1000 | The total number of requests that can share the same frontend HTTP/2 connection |
 | Maximum file upload size (Standard SKU) | V1 - 2 GBV2 - 4 GB | This maximum size limit is shared with the request body |
-| Maximum file upload size (WAF SKU)^3^ | V1 Medium - 100 MBV1 Large - 500 MBV2 - 750 MBV2 (with CRS 3.2 or DRS) - 4 GB^4^ | 1 MB - Minimum Value100 MB - Default valueV2 with CRS 3.2 or DRS - can be turned On/Off |
+| Maximum file upload size (WAF SKU)^3^ | V1 Medium - 100 MBV1 Large - 500 MBV2 - 750 MBV2 (with CRS 3.2 or DRS) - 4 GB^4^ | 1 MB - Minimum Value 100 MB - Default value V2 with CRS 3.2 or DRS - can be turned On/Off |
 | Maximum request size limit Standard SKU (without files) | V1 - 2 GBV2 - 4 GB |  |
-| Maximum custom request size limit WAF SKU (without files) | V1 or V2 (with CRS 3.1 and older) - 128 KBV2 (with CRS 3.2 or DRS) - 2 MB^4^ with feature enabled2GB - with feature disabled | 8 KB - Minimum Value128 KB - Default valueV2 with CRS 3.2 or DRS - can be turned On/Off |
-| Maximum request inspection limit WAF SKU | V1 or V2 (with CRS 3.1 and older) - 128 KBV2 (with CRS 3.2 or DRS) - 2 MB^4^ | 8 KB - Minimum Value128 KB - Default valueV2 with CRS 3.2 or DRS - can be turned On/Off |
+| Maximum custom request size limit WAF SKU (without files) | V1 or V2 (with CRS 3.1 and older) - 128 KBV2 (with CRS 3.2 or DRS) - 2 MB^4^ with feature enabled 2GB - with feature disabled | 8 KB - Minimum Value 128 KB - Default value V2 with CRS 3.2 or DRS - can be turned On/Off |
+| Maximum request inspection limit WAF SKU | V1 or V2 (with CRS 3.1 and older) - 128 KBV2 (with CRS 3.2 or DRS) - 2 MB^4^ | 8 KB - Minimum Value 128 KB - Default value V2 with CRS 3.2 or DRS - can be turned On/Off |
 | Maximum Private Link Configurations | 2 | 1 for public IP, 1 for private IP |
 | Maximum Private Link IP Configurations | 8 |  |
 | Maximum WAF custom rules per WAF policy | 100 |  |
 | Maximum WAF match conditions per custom rule | 10 | This limit is not enforced by the WAF. Adding more than 10 match conditions can lead to performance degradation |
-| WAF IP address ranges per match condition | 540600 - with CRS 3.2 or DRS |  |
+| WAF IP address ranges per match condition | 540 600 - with CRS 3.2 or DRS |  |
 | Maximum WAF exclusions per Application Gateway | 40200 - with CRS 3.2 or DRS |  |
 | WAF string match values per match condition | 10 |  |
 
@@ -2340,17 +2340,17 @@ An instance is an optimized Azure VM that is created when you configure Azure Ba
 | --- | --- |
 | Azure Firewalls per virtual network | 1 |
 | Max Data throughput | 100 Gbps for Premium, 30 Gbps for Standard, 250 Mbps for Basic (preview) SKU For more information, see [Azure Firewall performance](../../firewall/firewall-performance#performance-data). |
-| Rule limits | 20,000 unique source-destination combinations in network rules **Unique source-destination combinations in network rules** = (number of IP protocols) × (number of source IP addresses) × (number of destination IP addresses) × (number of destination ports ÷ 14, rounded up to the nearest whole number)You can track the Firewall Policy network rule count in the [policy analytics](../../firewall/policy-analytics) under the **Insights** tab. As a proxy, you can also monitor your Firewall Latency Probe metrics to ensure it stays within 20 ms even during peak hours. |
+| Rule limits | 20,000 unique source-destination combinations in network rules **Unique source-destination combinations in network rules** = (number of IP protocols) × (number of source IP addresses) × (number of destination IP addresses) × (number of destination ports ÷ 14, rounded up to the nearest whole number) You can track the Firewall Policy network rule count in the [policy analytics](../../firewall/policy-analytics) under the **Insights** tab. As a proxy, you can also monitor your Firewall Latency Probe metrics to ensure it stays within 20 ms even during peak hours. |
 | Total size of rules within a single Rule Collection Group | 1 MB for Firewall policies created before July 20222 MB for Firewall policies created after July 2022 |
-| Number of Rule Collection Groups in a firewall policy | 50 for Firewall policies created before July 202290 for Firewall policies created after July 2022 |
+| Number of Rule Collection Groups in a firewall policy | 50 for Firewall policies created before July 2022 90 for Firewall policies created after July 2022 |
 | Number of firewalls referenced by a single firewall policy | 50 |
-| Maximum DNAT rules (Maximum external destinations) | 250 maximum [number of firewall public IP addresses + unique destinations (destination address, port, and protocol)] The DNAT limitation is due to the underlying platform.For example, you can configure 500 UDP rules to the same destination IP address and port (one unique destination), while 500 rules to the same IP address but to 500 different ports exceeds the limit (500 unique destinations).If you need more than 250, you'll need to add another firewall in a separate virtual network |
+| Maximum DNAT rules (Maximum external destinations) | 250 maximum [number of firewall public IP addresses + unique destinations (destination address, port, and protocol)] The DNAT limitation is due to the underlying platform. For example, you can configure 500 UDP rules to the same destination IP address and port (one unique destination), while 500 rules to the same IP address but to 500 different ports exceeds the limit (500 unique destinations). If you need more than 250, you'll need to add another firewall in a separate virtual network |
 | Minimum AzureFirewallSubnet size | /26 |
 | Port range in network and application rules | 1 - 65535 |
 | Public IP addresses | 250 maximum. All public IP addresses can be used in DNAT rules and they all contribute to available SNAT ports. |
-| IP addresses in IP Groups | It is recommended to have a maximum of 50 unique IP Groups per classic firewall. Maximum of 600 unique IP Groups per firewall policy.Maximum 5000 individual IP addresses or IP prefixes per each IP Group. |
+| IP addresses in IP Groups | It is recommended to have a maximum of 50 unique IP Groups per classic firewall. Maximum of 600 unique IP Groups per firewall policy. Maximum 5000 individual IP addresses or IP prefixes per each IP Group. |
 | Firewalls referencing a single IP Group | 50 (soft limit). Exceeding this limit might affect performance and cause IP Group updates to fail. |
-| Route table | By default, AzureFirewallSubnet has a 0.0.0.0/0 route with the NextHopType value set to **Internet**.Azure Firewall must have direct Internet connectivity. If your AzureFirewallSubnet learns a default route to your on-premises network via BGP, you must override that with a 0.0.0.0/0 UDR with the **NextHopType** value set as **Internet** to maintain direct Internet connectivity. By default, Azure Firewall doesn't support forced tunneling to an on-premises network.However, if your configuration requires forced tunneling to an on-premises network, Microsoft will support it on a case by case basis. Contact Support so that we can review your case. If accepted, we'll allow your subscription and ensure the required firewall Internet connectivity is maintained. |
+| Route table | By default, AzureFirewallSubnet has a 0.0.0.0/0 route with the NextHopType value set to **Internet**. Azure Firewall must have direct Internet connectivity. If your AzureFirewallSubnet learns a default route to your on-premises network via BGP, you must override that with a 0.0.0.0/0 UDR with the **NextHopType** value set as **Internet** to maintain direct Internet connectivity. By default, Azure Firewall doesn't support forced tunneling to an on-premises network. However, if your configuration requires forced tunneling to an on-premises network, Microsoft will support it on a case by case basis. Contact Support so that we can review your case. If accepted, we'll allow your subscription and ensure the required firewall Internet connectivity is maintained. |
 | FQDNs in network rules | For good performance, do not exceed more than 1000 FQDNs across all network rules per firewall. |
 | TLS inspection timeout | 120 seconds |
 
@@ -2695,7 +2695,7 @@ Unless stated otherwise, the following limits apply to Azure VPN Gateway resourc
 
 The following SKUs can be used to deploy new VPN gateways. They have zone-redundant options and are recommended for all new deployments.
 
-| **VPNGatewayGeneration** | **SKU** | **S2S/VNet-to-VNetTunnels** | **P2S SSTP Connections** | **P2S IKEv2/OpenVPN Connections** | **AggregateThroughput Benchmark** | **BGP** | **Zone-redundant** | **Supported Number of VMs in the Virtual Network** |
+| **VPN Gateway Generation** | **SKU** | **S2S/VNet-to-VNet Tunnels** | **P2S SSTP Connections** | **P2S IKEv2/OpenVPN Connections** | **Aggregate Throughput Benchmark** | **BGP** | **Zone-redundant** | **Supported Number of VMs in the Virtual Network** |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | **Generation1** | **Basic** | Max. 10 | Max. 128 | IKEv2 supported; OpenVPN not supported | 100 Mbps | Not Supported | No | 200 |
 | **Generation1** | **VpnGw1AZ** | Max. 30 | Max. 128 | Max. 250 | 650 Mbps | Supported | Yes | 1000 |
@@ -2709,7 +2709,7 @@ The following SKUs can be used to deploy new VPN gateways. They have zone-redund
 
 VpnGw1~5 are slated for migration and should not be used to create new VPN gateways. For more information, see [VPN Gateway SKU consolidation and migration](../../vpn-gateway/gateway-sku-consolidation).
 
-| **VPNGatewayGeneration** | **SKU** | **S2S/VNet-to-VNetTunnels** | **P2S SSTP Connections** | **P2S IKEv2/OpenVPN Connections** | **AggregateThroughput Benchmark** | **BGP** | **Zone-redundant** | **Supported Number of VMs in the Virtual Network** |
+| **VPNGateway Generation** | **SKU** | **S2S/VNet-to-VNet Tunnels** | **P2S SSTP Connections** | **P2S IKEv2/OpenVPN Connections** | **Aggregate Throughput Benchmark** | **BGP** | **Zone-redundant** | **Supported Number of VMs in the Virtual Network** |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | **Generation1** | **VpnGw1** | Max. 30 | Max. 128 | Max. 250 | 650 Mbps | Supported | No | 450 |
 | **Generation1** | **VpnGw2** | Max. 30 | Max. 128 | Max. 500 | 1 Gbps | Supported | No | 1300 |
@@ -2739,23 +2739,23 @@ The table in this section lists the results of performance tests for VpnGw SKUs.
 - Average performance was obtained when using AES256 for IPsec Encryption and SHA256 for Integrity.
 - The lowest performance was obtained when we used DES3 for IPsec Encryption and SHA256 for Integrity.
 
-| **Generation** | **SKU** | **Algorithmsused** | **Throughputobserved per tunnel** | **Packets per second per tunnelobserved** |
+| **Generation** | **SKU** | **Algorithms used** | **Throughput observed per tunnel** | **Packets per second per tunnel observed** |
 | --- | --- | --- | --- | --- |
-| **Generation1** | **VpnGw1** | GCMAES256AES256 & SHA256DES3 & SHA256 | 650 Mbps500 Mbps130 Mbps | 62,00047,00012,000 |
-| **Generation1** | **VpnGw2** | GCMAES256AES256 & SHA256DES3 & SHA256 | 1.2 Gbps650 Mbps140 Mbps | 100,00061,00013,000 |
-| **Generation1** | **VpnGw3** | GCMAES256AES256 & SHA256DES3 & SHA256 | 1.25 Gbps700 Mbps140 Mbps | 120,00066,00013,000 |
-| **Generation1** | **VpnGw1AZ** | GCMAES256AES256 & SHA256DES3 & SHA256 | 650 Mbps500 Mbps130 Mbps | 62,00047,00012,000 |
-| **Generation1** | **VpnGw2AZ** | GCMAES256AES256 & SHA256DES3 & SHA256 | 1.2 Gbps650 Mbps140 Mbps | 110,00061,00013,000 |
-| **Generation1** | **VpnGw3AZ** | GCMAES256AES256 & SHA256DES3 & SHA256 | 1.25 Gbps700 Mbps140 Mbps | 120,00066,00013,000 |
+| **Generation1** | **VpnGw1** | GCMAES256 AES256 & SHA256 DES3 & SHA256 | 650 Mbps 500 Mbps 130 Mbps | 62,000 47,000 12,000 |
+| **Generation1** | **VpnGw2** | GCMAES256 AES256 & SHA256 DES3 & SHA256 | 1.2 Gbps 650 Mbps 140 Mbps | 100,000 61,000 13,000 |
+| **Generation1** | **VpnGw3** | GCMAES256 AES256 & SHA256 DES3 & SHA256 | 1.25 Gbps 700 Mbps 140 Mbps | 120,000 66,000 13,000 |
+| **Generation1** | **VpnGw1AZ** | GCMAES256 AES256 & SHA256 DES3 & SHA256 | 650 Mbps 500 Mbps 130 Mbps | 62,000 47,000 12,000 |
+| **Generation1** | **VpnGw2AZ** | GCMAES256 AES256 & SHA256 DES3 & SHA256 | 1.2 Gbps 650 Mbps 140 Mbps | 110,000 61,000 13,000 |
+| **Generation1** | **VpnGw3AZ** | GCMAES256 AES256 & SHA256 DES3 & SHA256 | 1.25 Gbps 700 Mbps 140 Mbps | 120,000 66,000 13,000 |
 |  |  |  |  |  |
-| **Generation2** | **VpnGw2** | GCMAES256AES256 & SHA256DES3 & SHA256 | 1.25 Gbps550 Mbps130 Mbps | 120,00052,00012,000 |
-| **Generation2** | **VpnGw3** | GCMAES256AES256 & SHA256DES3 & SHA256 | 1.5 Gbps700 Mbps140 Mbps | 140,00066,00013,000 |
-| **Generation2** | **VpnGw4** | GCMAES256AES256 & SHA256DES3 & SHA256 | 2.3 Gbps700 Mbps140 Mbps | 220,00066,00013,000 |
-| **Generation2** | **VpnGw5** | GCMAES256AES256 & SHA256DES3 & SHA256 | 2.3 Gbps700 Mbps140 Mbps | 220,00066,00013,000 |
-| **Generation2** | **VpnGw2AZ** | GCMAES256AES256 & SHA256DES3 & SHA256 | 1.25 Gbps550 Mbps130 Mbps | 120,00052,00012,000 |
-| **Generation2** | **VpnGw3AZ** | GCMAES256AES256 & SHA256DES3 & SHA256 | 1.5 Gbps700 Mbps140 Mbps | 140,00066,00013,000 |
-| **Generation2** | **VpnGw4AZ** | GCMAES256AES256 & SHA256DES3 & SHA256 | 2.3 Gbps700 Mbps140 Mbps | 220,00066,00013,000 |
-| **Generation2** | **VpnGw5AZ** | GCMAES256AES256 & SHA256DES3 & SHA256 | 2.3 Gbps700 Mbps140 Mbps | 220,00066,00013,000 |
+| **Generation2** | **VpnGw2** | GCMAES256 AES256 & SHA256 DES3 & SHA256 | 1.25 Gbps 550 Mbps 130 Mbps | 120,000 52,000 12,000 |
+| **Generation2** | **VpnGw3** | GCMAES256 AES256 & SHA256 DES3 & SHA256 | 1.5 Gbps 700 Mbps 140 Mbps | 140,000 66,000 13,000 |
+| **Generation2** | **VpnGw4** | GCMAES256 AES256 & SHA256 DES3 & SHA256 | 2.3 Gbps 700 Mbps 140 Mbps | 220,000 66,000 13,000 |
+| **Generation2** | **VpnGw5** | GCMAES256 AES256 & SHA256 DES3 & SHA256 | 2.3 Gbps 700 Mbps 140 Mbps | 220,000 66,000 13,000 |
+| **Generation2** | **VpnGw2AZ** | GCMAES256 AES256 & SHA256 DES3 & SHA256 | 1.25 Gbps 550 Mbps 130 Mbps | 120,000 52,000 12,000 |
+| **Generation2** | **VpnGw3AZ** | GCMAES256 AES256 & SHA256 DES3 & SHA256 | 1.5 Gbps 700 Mbps 140 Mbps | 140,000 66,000 13,000 |
+| **Generation2** | **VpnGw4AZ** | GCMAES256 AES256 & SHA256 DES3 & SHA256 | 2.3 Gbps 700 Mbps 140 Mbps | 220,000 66,000 13,000 |
+| **Generation2** | **VpnGw5AZ** | GCMAES256 AES256 & SHA256 DES3 & SHA256 | 2.3 Gbps 700 Mbps 140 Mbps | 220,000 66,000 13,000 |
 
 ### Azure Virtual WAN limits
 
@@ -2829,7 +2829,7 @@ The following limits are common across all tiers.
 | Message property size for a queue, topic, or subscription entity | Maximum message property size for each property is 32 KB.<br><br>Cumulative size of all properties can't exceed 64 KB. This limit applies to the entire header of the brokered message, which has both user properties and system properties, such as sequence number, label, and message ID.<br><br>Maximum number of header properties in property bag: **byte/int.MaxValue**. | The exception `SerializationException` is generated. |
 | Number of SQL filters per topic | 2,000 | Subsequent requests for creation of additional filters on the topic are rejected, and the calling code receives an exception. |
 | Number of correlation filters per topic | 100,000 | Subsequent requests for creation of additional filters on the topic are rejected, and the calling code receives an exception. |
-| Size of SQL filters or actions | Maximum length of filter condition string: 1,024 (1 K).Maximum length of rule action string: 1,024 (1 K).Maximum number of expressions per rule action: 32. | Subsequent requests for creation of additional filters are rejected, and the calling code receives an exception. |
+| Size of SQL filters or actions | Maximum length of filter condition string: 1,024 (1 K). Maximum length of rule action string: 1,024 (1 K). Maximum number of expressions per rule action: 32. | Subsequent requests for creation of additional filters are rejected, and the calling code receives an exception. |
 | Number of shared access authorization rules per namespace, queue, or topic | Maximum number of rules per entity type: 12.  Rules that are configured on a Service Bus namespace apply to all types: queues, topics. | Subsequent requests for creation of additional rules are rejected, and the calling code receives an exception. |
 | Number of messages per transaction | 100  For both **Send()** and **SendAsync()** operations. | Additional incoming messages are rejected, and the calling code receives an exception with the message: Can't send more than 100 messages in a single transaction. |
 | Maximum number of messages deleted in DeleteMessagesAsync call | 500 | The DeleteMessagesAsync API supports deleting up to 500 messages per call. Requests exceeding this limit (e.g., 4000) will throw an ArgumentOutOfRangeException. |
@@ -2847,7 +2847,7 @@ The following table shows limits that are different for Basic, Standard, and Pre
 | Number of topics or queues per namespace | 10,000 | 10,000 | 1,000 per messaging unit (MU), up to 16,000 per namespace. | Subsequent requests for creation of a new topic or queue on the namespace are rejected. As a result, if configured through the Azure portal, an error message is generated. If called from the management API, the calling code receives an exception. |
 | Number of [partitioned topics or queues](/en-us/azure/service-bus-messaging/service-bus-partitioning) per namespace | 100 | 100 | N/A | Each partitioned queue or topic counts toward the quota of 1,000 entities per namespace. <br>Subsequent requests for creation of a new partitioned topic or queue in the namespace are rejected. As a result, if configured through the Azure portal, an error message is generated. If called from the management API, the exception **QuotaExceededException** is received by the calling code.<br><br>If you want to have more partitioned entities in a basic or a standard tier namespace, create additional namespaces.<br><br>The Premium tier uses [namespace-level partitioning](../../service-bus-messaging/enable-partitions-premium) instead, which is configured during namespace creation. |
 | Number of [Premium namespace partitions](../../service-bus-messaging/enable-partitions-premium) | N/A | N/A | 1, 2, or 4 | Set during namespace creation and can't be changed afterward. The number of messaging units must be a multiple of the number of partitions. MUs are distributed equally across partitions. For more information, see [Enable partitioning for a Premium namespace](../../service-bus-messaging/enable-partitions-premium). |
-| Message size or batch size for a queue, topic, or subscription entity | 256 KB | 256 KB | AMQP protocol: Up to 100 MB for single message.HTTP protocol: Up to 1 MB for single message.All protocols: Up to 1 MB for message batch. | The message size includes the size of properties (system and user) and the size of payload. The size of system properties varies depending on your scenario. Incoming messages that exceed these quotas are rejected, and the calling code receives an exception.<br>For Premium, the default maximum message size per entity is 1 MB. You can increase it up to 100 MB per queue or topic when using AMQP. For more information, see [Large messages support](../../service-bus-messaging/service-bus-premium-messaging#large-messages-support). |
+| Message size or batch size for a queue, topic, or subscription entity | 256 KB | 256 KB | AMQP protocol: Up to 100 MB for single message. HTTP protocol: Up to 1 MB for single message. All protocols: Up to 1 MB for message batch. | The message size includes the size of properties (system and user) and the size of payload. The size of system properties varies depending on your scenario. Incoming messages that exceed these quotas are rejected, and the calling code receives an exception.<br>For Premium, the default maximum message size per entity is 1 MB. You can increase it up to 100 MB per queue or topic when using AMQP. For more information, see [Large messages support](../../service-bus-messaging/service-bus-premium-messaging#large-messages-support). |
 | Number of subscriptions per topic | 2,000 | 2,000 | 2,000 | Subsequent requests for creating additional subscriptions for the topic are rejected. As a result, if configured through the portal, an error message is shown. If called from the management API, the calling code receives an exception. |
 | Operations per second | 1,000 | 1,000 | N/A | Premium doesn't have fixed limitations on the operations per second. The throughput varies depending on the [number of MUs](../../service-bus-messaging/service-bus-premium-messaging#how-many-messaging-units-are-needed) and the characteristics of the workload. For more information on how the workload impacts the throughput, and how to optimize this, see [Best Practices for performance improvements using Service Bus Messaging](../../service-bus-messaging/service-bus-performance-improvements). |
 
@@ -2917,10 +2917,10 @@ For additional limits for Spark pools, see [Concurrency and API rate limits for 
 | Total number of entities, such as pipelines, data sets, triggers, linked services, Private Endpoints, and integration runtimes, within a workspace | 5,000 | 5,000 |
 | Total CPU cores for Azure-SSIS Integration Runtimes under one workspace | 256 | [Find out how to request a quota increase from support](https://azure.microsoft.com/blog/azure-limits-quotas-increase-requests/). |
 | Concurrent pipeline runs per workspace that's shared among all pipelines in the workspace | 10,000 | 10,000 |
-| Concurrent External activity runs per workspace per [Azure Integration Runtime region](../../data-factory/concepts-integration-runtime#azure-ir-location)External activities are managed on integration runtime but execute on linked services, including Databricks, stored procedure, HDInsight, Web, and others. This limit doesn't apply to Self-hosted IR. | 3,000 | 3,000 |
-| Concurrent Pipeline activity runs per workspace per [Azure Integration Runtime region](../../data-factory/concepts-integration-runtime#azure-ir-location)Pipeline activities execute on integration runtime, including Lookup, GetMetadata, and Delete. This limit doesn't apply to Self-hosted IR. | 1,000 | 1,000 |
-| Concurrent authoring operations per workspace per [Azure Integration Runtime region](../../data-factory/concepts-integration-runtime#azure-ir-location)Including test connection, browse folder list and table list, preview data. This limit doesn't apply to Self-hosted IR. | 200 | 200 |
-| Concurrent Data Integration Units^1^ consumption per workspace per [Azure Integration Runtime region](../../data-factory/concepts-integration-runtime#integration-runtime-location) | Region group 1^2^: 6,000Region group 2^2^: 3,000Region group 3^2^: 1,500Managed virtual network^2^: 2,0 | Region group 1^2^: 6,000Region group 2^2^: 3,000Region group 3^2^: 1,500 |
+| Concurrent External activity runs per workspace per [Azure Integration Runtime region](../../data-factory/concepts-integration-runtime#azure-ir-location) External activities are managed on integration runtime but execute on linked services, including Databricks, stored procedure, HDInsight, Web, and others. This limit doesn't apply to Self-hosted IR. | 3,000 | 3,000 |
+| Concurrent Pipeline activity runs per workspace per [Azure Integration Runtime region](../../data-factory/concepts-integration-runtime#azure-ir-location) Pipeline activities execute on integration runtime, including Lookup, GetMetadata, and Delete. This limit doesn't apply to Self-hosted IR. | 1,000 | 1,000 |
+| Concurrent authoring operations per workspace per [Azure Integration Runtime region](../../data-factory/concepts-integration-runtime#azure-ir-location) Including test connection, browse folder list and table list, preview data. This limit doesn't apply to Self-hosted IR. | 200 | 200 |
+| Concurrent Data Integration Units^1^ consumption per workspace per [Azure Integration Runtime region](../../data-factory/concepts-integration-runtime#integration-runtime-location) | Region group 1^2^: 6,000 Region group 2^2^: 3,000 Region group 3^2^: 1,500 Managed virtual network^2^: 2,0 | Region group 1^2^: 6,000 Region group 2^2^: 3,000 Region group 3^2^: 1,500 |
 | Concurrent Data Integration Units^1^ consumption per subscription per [Azure Integration Runtime region](../../data-factory/concepts-integration-runtime#integration-runtime-location) in managed virtual network | 2,0 | 2,0 |
 | Maximum activities per pipeline, which includes inner activities for containers | 120 | 120 |
 | Maximum number of linked integration runtimes that can be created against a single self-hosted integration runtime | 100 | 100 |

@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/defender-office-365/anti-phishing-policies-about
-read_on: 2026-12-12
-checked_on: 2026-12-12
+read_on: 2026-12-14
+checked_on: 2026-12-14
 etag: "fZIAtNbQT6QfaTRMHqni5YPTVp4="
 last_modified: Sat, 05 Dec 2026 08:51:48 GMT
 learn_updated_at: 2026-12-05T08:32:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/defender-office-365/anti-phishing-policies-about
-sha256: d6e1f50604efa7170815987ba55ce7e2e4ae06ed27d611f2a4c85b870ca5afc4
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: 58845cdb9d48112897da256502849835634f5fd8c6bd077b0f5c5723cbc66900
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Anti-phishing policies in Microsoft 365 - Microsoft Defender for Office 365
 
@@ -88,7 +88,7 @@ The following policy settings are available in anti-phishing policies for all cl
         - Users: `romain@contoso.com`
         - Groups: Executives
 
-        The policy is applied to `romain@contoso.com`*only* if he's also a member of the Executives group. Otherwise, the policy isn't applied to him.
+        The policy is applied to `romain@contoso.com` *only* if he's also a member of the Executives group. Otherwise, the policy isn't applied to him.
 
     Tip
 
@@ -115,7 +115,7 @@ The following spoof settings are available in anti-phishing policies for all clo
 
     - Anti-spoofing protection is enabled in the Standard and Strict preset security policies. It's enabled by default in the default anti-phishing policy and in new custom anti-phishing policies that you create.
     - You don't need to disable anti-spoofing protection if your MX record doesn't point to Microsoft 365; you enable Enhanced Filtering for Connectors instead. For instructions, see [Enhanced Filtering for Connectors in Exchange Online](/en-us/Exchange/mail-flow-best-practices/use-connectors-to-configure-mail-flow/enhanced-filtering-for-connectors).
-    - Disabling anti-spoofing protection only disables *implicit* spoofing protection from [composite authentication](email-authentication-about#composite-authentication) checks. For information about how anti-spoofing protection and the source domains's domain's DMARC policy (`p=quarantine` or `p=reject` in the DMARC TXT record) affect *explicit*[DMARC](email-authentication-dmarc-configure) checks, see the Spoof protection and sender DMARC policies section.
+    - Disabling anti-spoofing protection only disables *implicit* spoofing protection from [composite authentication](email-authentication-about#composite-authentication) checks. For information about how anti-spoofing protection and the source domains's domain's DMARC policy (`p=quarantine` or `p=reject` in the DMARC TXT record) affect *explicit* [DMARC](email-authentication-dmarc-configure) checks, see the Spoof protection and sender DMARC policies section.
 - **Unauthenticated sender indicators**: Available in the **Safety tips & indicators** section only when spoof intelligence is turned on. For details, see Unauthenticated sender indicators.
 - **Actions**: For messages from blocked spoofed senders (automatically blocked by spoof intelligence ([composite authentication](email-authentication-about#composite-authentication) failure plus malicious intent) or manually blocked in the Tenant Allow/Block list), you can also specify the action to take on the messages:
 
@@ -181,7 +181,7 @@ Unauthenticated sender indicators are part of the Spoof settings that are availa
 To prevent the question mark or "via" tag from being added to messages from specific senders, you have the following options:
 
 - Allow the spoofed sender in the [spoof intelligence insight](anti-spoofing-spoof-intelligence) or manually in the [Tenant Allow/Block List](tenant-allow-block-list-about). Allowing the spoofed sender prevents the "via" tag from appearing in messages from the sender, even if the **Show "via" tag** setting is turned on in the policy.
-- [Configure email authentication](email-authentication-about)for the sender domain.
+- [Configure email authentication](email-authentication-about) for the sender domain.
     - For the question mark in the sender's photo, SPF or DKIM are the most important.
     - For the "via" tag, confirm the domain in the DKIM signature or the **MAIL FROM** address matches (or is a subdomain of) the domain in the From address.
 

@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/entra/identity/monitoring-health/scenario-health-sign-ins-saml-auth
-read_on: 2026-12-12
-checked_on: 2026-12-12
+read_on: 2026-12-14
+checked_on: 2026-12-14
 etag: "COl7lKPD+1UmNTqqBfvQtreLF+4="
 last_modified: Mon, 07 Dec 2026 09:56:14 GMT
 learn_updated_at: 2026-12-07T08:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/monitoring-health/scenario-health-sign-ins-saml-auth
-sha256: cdae4fc849fd194357361e16fa073e268db4e11bf395ab093fa414908ac549c0
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: 21a52556c298d8ab12f5638e335a3ac08733234f386ea2e5866e24fdec49f812
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Sign-ins to applications using SAML authentication - Microsoft Entra ID
 
@@ -58,9 +58,9 @@ A decrease in SAML sign-ins could indicate users are blocked because the applica
 
 To investigate:
 
-1. From the **Affected entities** section of the selected scenario, select **View**for applications.
+1. From the **Affected entities** section of the selected scenario, select **View** for applications.
     - A list of affected applications appears in a panel. Select the application to navigate directly to the application registration details.
-2. Check the **Certificates and secrets**section of the application to ensure that the signing certificate is present and valid.
+2. Check the **Certificates and secrets** section of the application to ensure that the signing certificate is present and valid.
     - If the signing certificate is missing or expired, you need to update it with a valid certificate.
 3. Browse to the **Enterprise applications** &gt; **Single sign-on** and select **Edit** in the **SAML Certificates** tile to update the certificate.
 4. After updating the certificate and validating the configuration works, remove any old certificates that are no longer needed.
@@ -71,7 +71,7 @@ A dip in SAML sign-ins could also indicate the SAML reply URL is missing or inco
 
 To investigate:
 
-1. From the **Affected entities** section of the selected scenario, select **View**for applications.
+1. From the **Affected entities** section of the selected scenario, select **View** for applications.
     - A list of affected applications appears in a panel. Select the application to navigate directly to the application registration details.
 2. From **Enterprise applications** &gt; **Single sign-on** and review the **Basic SAML Configuration** tile and make sure the **Reply URL**is configured correctly.
     - If the reply URL is missing or incorrect, you need to update it with the correct URL.
@@ -87,6 +87,6 @@ If the dip in sign-ins affects a small number of users:
 
 If the dip in sign-ins affects a large group of users:
 
-1. From the **Affected entities** section of the selected scenario, select the **View**link for any affected applications.
+1. From the **Affected entities** section of the selected scenario, select the **View** link for any affected applications.
     - Confirm that the appropriate sign-sign on configurations and app permissions are in place.
 2. Review any Conditional Access policies that might block access to the application.

@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/defender-office-365/mdo-data-retention
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "30/346KcDDVujgtEWYoxomH/9Qw="
-last_modified: Fri, 04 Dec 2026 08:24:31 GMT
-learn_updated_at: 2026-03-23T07:33:00.0000000Z
+etag: "ewGujPj1DXBP0X4ynhFZ+Cfbhd0="
+last_modified: Mon, 14 Dec 2026 09:02:32 GMT
+learn_updated_at: 2026-12-14T08:35:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/defender-office-365/mdo-data-retention
 sha256: ba117f8b461a232500f9abb54d0d7e4231fcb441597895abbeed56c0ba6e4358
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Microsoft Defender for Office 365 data retention - Microsoft Defender for Office 365
 

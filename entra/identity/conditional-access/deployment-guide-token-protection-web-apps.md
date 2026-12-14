@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/entra/identity/conditional-access/deployment-guide-token-protection-web-apps
-read_on: 2026-12-12
-checked_on: 2026-12-12
+read_on: 2026-12-14
+checked_on: 2026-12-14
 etag: "t7ihT6uL/0MbLEEim33NPqytUFE="
 last_modified: Sat, 05 Dec 2026 09:53:13 GMT
 learn_updated_at: 2026-08-07T07:39:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/conditional-access/deployment-guide-token-protection-web-apps
-sha256: 6d0b44bcdfc50ba020c51813e98571f80f4e277f345243b2ef0e2e9b0e3eb0a6
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: 33b33df29c0fb515bfc98b8a2ee21d2c59bedb347777f079ddaa92666b00bb28
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Token Protection deployment guide - Web apps (Preview) - Microsoft Entra ID
 
@@ -169,7 +169,7 @@ To understand why a request shows as *unbound* or to identify which users you ca
 | Status code | Description | Action required |
 | --- | --- | --- |
 | 1002 | Unbound – request is unbound due to the lack of Microsoft Entra ID device state. | User must register or join the device. |
-| 1003 | Unbound – device not registered with secure credentials (legacy registration). | **Windows:** This error could be due to an [unsupported device registration](deployment-guide-token-protection-windows) type, or the device wasn't registered using fresh sign-in credentials.**macOS:** User performs a one-time device registration upgrade (self-remediable). |
+| 1003 | Unbound – device not registered with secure credentials (legacy registration). | **Windows:** This error could be due to an [unsupported device registration](deployment-guide-token-protection-windows) type, or the device wasn't registered using fresh sign-in credentials. **macOS:** User performs a one-time device registration upgrade (self-remediable). |
 | 1004 (macOS only) | Unbound – device registration isn't hardware-backed. | User performs a one-time device registration upgrade (self-remediable). |
 | 1005 | Unbound – unspecified reason. | Varies; investigate with the correlation ID. |
 | 1006 | Unbound – OS version isn't supported. | User upgrades the OS to Windows 11 build 26100.8246 / 26200.8246 or later, or to a supported macOS version. |

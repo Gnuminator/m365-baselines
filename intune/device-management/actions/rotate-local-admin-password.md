@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/intune/device-management/actions/rotate-local-admin-password
-read_on: 2026-12-12
-checked_on: 2026-12-12
+read_on: 2026-12-14
+checked_on: 2026-12-14
 etag: "lmYpuxAI9iZmAiLYr9cSFLUclW0="
 last_modified: Fri, 04 Dec 2026 08:29:26 GMT
 learn_updated_at: 2026-09-28T17:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/device-management/actions/rotate-local-admin-password
-sha256: ad1e375b511d2b4396e69dc543a54cfc49e370d1815918bc8606159fd70b3b5d
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: b721600daa070e183bbd88ccbd63b980bc291a183a3244e1bd1e26228ee3d6c9
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Device Action: Rotate local admin password - Microsoft Intune
 
@@ -57,7 +57,7 @@ The *rotate local admin password* action in Microsoft Intune lets IT admins manu
 >
 > To run this action, use an account with at least one of the following roles:
 >
-> - [Custom role](/en-us/intune/fundamentals/role-based-access-control/create-custom-role)that includes:
+> - [Custom role](/en-us/intune/fundamentals/role-based-access-control/create-custom-role) that includes:
 >     - The permission **Remote tasks/Rotate Local Admin Password**
 >     - Permissions that provide visibility into and access to managed devices in Intune (for example, Organization/Read, Managed devices/Read)
 >

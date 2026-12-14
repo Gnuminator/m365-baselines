@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/azure/sentinel/entity-behaviors-layer
-read_on: 2026-12-12
-checked_on: 2026-12-12
+read_on: 2026-12-14
+checked_on: 2026-12-14
 etag: "YJww9Nnwz2z+Y0QIACgtUwUV08I="
 last_modified: Sat, 05 Dec 2026 09:20:09 GMT
 learn_updated_at: 2026-12-05T08:32:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/azure/sentinel/entity-behaviors-layer
-sha256: 86efa044cae2a3dcb60d413f23134f884da1de3ce519e3cc496ebabedd59ea35
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: c46bfaf26749f12bf4c6449d2328fb1008481304619c0a74a90535617774be8c
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Translate raw security logs to behavioral insights using UEBA behaviors in Microsoft Sentinel
 
@@ -257,8 +257,8 @@ The following table lists which behavior tables to use in each environment:
 
 | **Environment** | **Tables to use** | **Use cases** |
 | --- | --- | --- |
-| **Defender portal - Advanced Hunting** | [BehaviorInfo](/en-us/defender-xdr/advanced-hunting-behaviorinfo-table)[BehaviorEntities](/en-us/defender-xdr/advanced-hunting-behaviorentities-table) | Detection rules, incident investigation, threat hunting in Defender portal |
-| **Sentinel workspace** | [SentinelBehaviorInfo](/en-us/azure/azure-monitor/reference/tables/sentinelbehaviorinfo)[SentinelBehaviorEntities](/en-us/azure/azure-monitor/reference/tables/sentinelbehaviorentities) | Azure Monitor workbooks, ingestion monitoring, KQL queries in Sentinel workspace |
+| **Defender portal - Advanced Hunting** | [BehaviorInfo](/en-us/defender-xdr/advanced-hunting-behaviorinfo-table) [BehaviorEntities](/en-us/defender-xdr/advanced-hunting-behaviorentities-table) | Detection rules, incident investigation, threat hunting in Defender portal |
+| **Sentinel workspace** | [SentinelBehaviorInfo](/en-us/azure/azure-monitor/reference/tables/sentinelbehaviorinfo) [SentinelBehaviorEntities](/en-us/azure/azure-monitor/reference/tables/sentinelbehaviorentities) | Azure Monitor workbooks, ingestion monitoring, KQL queries in Sentinel workspace |
 
 For more practical examples of using behaviors, see Use cases and examples.
 

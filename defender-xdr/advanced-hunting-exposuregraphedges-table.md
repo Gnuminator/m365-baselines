@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/defender-xdr/advanced-hunting-exposuregraphedges-table
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "o7uvX34IEyKXnIMmfUUwH7EZnNE="
-last_modified: Sat, 05 Dec 2026 09:23:29 GMT
-learn_updated_at: 2026-12-05T08:32:00.0000000Z
+etag: "Gt1XJ04nDKKWjDw7yYSHzQI6Yys="
+last_modified: Mon, 14 Dec 2026 10:34:42 GMT
+learn_updated_at: 2026-12-14T08:35:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/defender-xdr/advanced-hunting-exposuregraphedges-table
 sha256: 9b8290afd0d584959695c98f50844cd518dc34ea846de4fdc2fea4ac09c4acd7
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # ExposureGraphEdges table in the advanced hunting schema - Microsoft Defender XDR
 

@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/entra/identity/authentication/concept-password-ban-bad-combined-policy
-read_on: 2026-12-12
-checked_on: 2026-12-12
+read_on: 2026-12-14
+checked_on: 2026-12-14
 etag: "tys16rz3YGJrdUwHP/DWlVmQpko="
 last_modified: Sat, 05 Dec 2026 09:11:49 GMT
 learn_updated_at: 2026-06-12T07:40:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/authentication/concept-password-ban-bad-combined-policy
-sha256: 9ea2e0a10b1211e3b78d2b7c796305252782853d13a96d58b8af83ee68cbe7a0
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: f64c8ad73e82810ed769505060013a5b2cc4328589ee6f7d89d92bdf6b4a0623
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Combined password policy and check for weak passwords in Microsoft Entra ID - Microsoft Entra ID
 
@@ -24,10 +24,10 @@ The following Microsoft Entra password policy requirements apply for all passwor
 
 | Property | Requirements |
 | --- | --- |
-| Characters allowed | Uppercase characters (A - Z)Lowercase characters (a - z)Numbers (0 - 9)Symbols:- @ # $ % ^ & \* - \_ ! + = [ ] { } | \ : ' , . ? / ` ~ " ( ) ; &lt; &gt;- blank space |
+| Characters allowed | Uppercase characters (A - Z) Lowercase characters (a - z) Numbers (0 - 9) Symbols: - @ # $ % ^ & \* - \_ ! + = [ ] { } | \ : ' , . ? / ` ~ " ( ) ; &lt; &gt;- blank space |
 | Characters not allowed | Unicode characters. Note: For Microsoft Entra External ID tenants, Unicode characters are allowed if the user is created by using Microsoft Graph API or Self-Service Sign-Up. |
-| Password length | Passwords require- A minimum of 8 characters- A maximum of 256 characters |
-| Password complexity | Passwords require three out of four of the following categories:- Uppercase characters- Lowercase characters- Numbers - Symbols Note: Password complexity check isn't required for Education tenants. |
+| Password length | Passwords require - A minimum of 8 characters - A maximum of 256 characters |
+| Password complexity | Passwords require three out of four of the following categories: - Uppercase characters - Lowercase characters - Numbers - Symbols Note: Password complexity check isn't required for Education tenants. |
 | Password not recently used | When a user changes their password, the new password shouldn't be the same as the current password. |
 | Password isn't banned by [Microsoft Entra Password Protection](concept-password-ban-bad) | The password can't be on the global list of banned passwords for Microsoft Entra Password Protection, or on the customizable list of banned passwords specific to your organization. |
 
@@ -45,5 +45,5 @@ The following expiration requirements apply to other providers that use Microsof
 
 | Property | Requirements |
 | --- | --- |
-| Password expiry duration (Maximum password age) | Default value: **90** days.The value is configurable by using the [Update-MgDomain](/en-us/powershell/module/microsoft.graph.identity.directorymanagement/update-mgdomain) cmdlet from the Microsoft Graph PowerShell module. |
-| Password expiry (Let passwords never expire) | Default value: **false** (indicates that password's have an expiration date).The value can be configured for individual user accounts by using the [Update-MgUser](/en-us/powershell/module/microsoft.graph.users/update-mguser) cmdlet. |
+| Password expiry duration (Maximum password age) | Default value: **90** days. The value is configurable by using the [Update-MgDomain](/en-us/powershell/module/microsoft.graph.identity.directorymanagement/update-mgdomain) cmdlet from the Microsoft Graph PowerShell module. |
+| Password expiry (Let passwords never expire) | Default value: **false** (indicates that password's have an expiration date). The value can be configured for individual user accounts by using the [Update-MgUser](/en-us/powershell/module/microsoft.graph.users/update-mguser) cmdlet. |

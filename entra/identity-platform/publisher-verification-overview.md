@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/entra/identity-platform/publisher-verification-overview
-read_on: 2026-12-12
-checked_on: 2026-12-12
+read_on: 2026-12-14
+checked_on: 2026-12-14
 etag: "y0kWTjBeHhApq2f4H9sAPUGScs0="
 last_modified: Sat, 05 Dec 2026 08:37:38 GMT
 learn_updated_at: 2026-12-05T08:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity-platform/publisher-verification-overview
-sha256: dae4e6c8cfd5eaa900bee667e957d95fadadfaea8d101e8a044771e84135703b
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: aebbe59357922ebc96d5740725b78de4a713d5135723c53668bca17648257933
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Publisher verification overview - Microsoft identity platform
 
@@ -68,5 +68,5 @@ Review frequently asked questions about the publisher verification program. For 
 
 - **What does publisher verification *not* tell me about the app or its publisher?** The blue *verified* badge doesn't imply or indicate quality criteria you might look for in an app. For example, you might want to know whether the app or its publisher have specific certifications, comply with industry standards, or adhere to best practices. Publisher verification doesn't give you this information. Other Microsoft programs, like [Microsoft 365 App Certification](/en-us/microsoft-365-app-certification/overview), do provide this information. Verified publisher status is only one of the several criteria to consider while evaluating the security and [OAuth consent requests](../identity/enterprise-apps/manage-consent-requests) of an application.
 - **How much does publisher verification cost for the app developer? Does it require a license?** Microsoft doesn't charge developers for publisher verification. No license is required to become a verified publisher.
-- **How does publisher verification relate to Microsoft 365 Publisher Attestation and Microsoft 365 App Certification?**[Microsoft 365 Publisher Attestation](/en-us/microsoft-365-app-certification/docs/attestation) and [Microsoft 365 App Certification](/en-us/microsoft-365-app-certification/docs/certification) are complementary programs that help developers publish trustworthy apps that customers can confidently adopt. Publisher verification is the first step in this process. All developers who create apps that meet the criteria for completing Microsoft 365 Publisher Attestation or Microsoft 365 App Certification should complete publisher verification. The combined programs can give developers who integrate their apps with Microsoft 365 even more benefits.
+- **How does publisher verification relate to Microsoft 365 Publisher Attestation and Microsoft 365 App Certification?** [Microsoft 365 Publisher Attestation](/en-us/microsoft-365-app-certification/docs/attestation) and [Microsoft 365 App Certification](/en-us/microsoft-365-app-certification/docs/certification) are complementary programs that help developers publish trustworthy apps that customers can confidently adopt. Publisher verification is the first step in this process. All developers who create apps that meet the criteria for completing Microsoft 365 Publisher Attestation or Microsoft 365 App Certification should complete publisher verification. The combined programs can give developers who integrate their apps with Microsoft 365 even more benefits.
 - **Is publisher verification the same as the Microsoft Entra application gallery?** No. Publisher verification complements the [Microsoft Entra application gallery](../identity/enterprise-apps/v2-howto-app-gallery-listing), but it's a separate program. Developers who fit the publisher verification criteria should complete publisher verification independently of participating in the Microsoft Entra application gallery or other programs.

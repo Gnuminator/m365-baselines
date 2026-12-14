@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/entra/identity/app-proxy/application-proxy-ping-access-publishing-guide
-read_on: 2026-12-12
-checked_on: 2026-12-12
+read_on: 2026-12-14
+checked_on: 2026-12-14
 etag: "u9IebpcxPEMhncFlThuE9XlQQnU="
 last_modified: Sat, 05 Dec 2026 09:52:43 GMT
 learn_updated_at: 2026-04-30T22:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/app-proxy/application-proxy-ping-access-publishing-guide
-sha256: 98bc4f6ed37a79a2b8ee53b4f5c5d96225ad4fad9d2686ff580449d001fbc8af
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: 837afb345318ab18dd104ce091c0d805713348e31be7841213ec3de1cc6229f3
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Header-based authentication with PingAccess for Microsoft Entra application proxy - Microsoft Entra ID
 
@@ -109,7 +109,7 @@ Then make sure your redirect URL is set to your external URL:
 
 In addition to the external URL, an authorize endpoint of Microsoft Entra ID on the external URL should be added to the Redirect URIs list.
 
-`https://*.msappproxy.net/pa/oidc/cb``https://*.msappproxy.net/`
+`https://*.msappproxy.net/pa/oidc/cb` `https://*.msappproxy.net/`
 
 Finally, set up the on-premises application so that users have `read` access and other applications have `read/write` access:
 

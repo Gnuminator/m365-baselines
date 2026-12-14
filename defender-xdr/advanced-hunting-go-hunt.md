@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/defender-xdr/advanced-hunting-go-hunt
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "qou1whZ5VfJktT2zMfFljHKvwfQ="
-last_modified: Sat, 05 Dec 2026 09:23:31 GMT
-learn_updated_at: 2026-12-05T08:32:00.0000000Z
+etag: "U29Mo0bvW0IHyEIF23C+GT1imjc="
+last_modified: Mon, 14 Dec 2026 13:40:28 GMT
+learn_updated_at: 2026-12-14T08:35:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/defender-xdr/advanced-hunting-go-hunt
 sha256: 8e3ce0f0ea0edd7f0e5be3cc266c94174110e395c182e2f47d7c7310bb2d42d4
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Get relevant info about an entity with go hunt - Microsoft Defender XDR
 

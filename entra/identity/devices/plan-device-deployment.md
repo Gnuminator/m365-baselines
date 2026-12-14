@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/entra/identity/devices/plan-device-deployment
-read_on: 2026-12-12
-checked_on: 2026-12-12
+read_on: 2026-12-14
+checked_on: 2026-12-14
 etag: "Kx+jprEXsa26tcimNi9j6koOmN0="
 last_modified: Tue, 08 Dec 2026 09:21:56 GMT
 learn_updated_at: 2026-12-08T08:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/devices/plan-device-deployment
-sha256: d925044e6985a07a16208a4f6373c8f44a6a8edc39fa3111c932281f3e720e73
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: 9196ae84ad610888b382811b12990e137599a1e906798e3b8bd965a381766629
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Plan your Microsoft Entra device deployment - Microsoft Entra ID
 
@@ -234,9 +234,9 @@ Review supported and unsupported platforms for integrated devices:
 
 | Device management tools | Microsoft Entra registered | Microsoft Entra joined | Microsoft Entra hybrid joined |
 | --- | --- | --- | --- |
-| [Mobile Device Management (MDM)](/en-us/windows/client-management/azure-active-directory-integration-with-mdm)Example: Microsoft Intune | ![Checkmark for these values.](media/plan-device-deployment/check.png) | ![Checkmark for these values.](media/plan-device-deployment/check.png) | ![Checkmark for these values.](media/plan-device-deployment/check.png) |
-| [Co-management with Microsoft Intune and Microsoft Configuration Manager](/en-us/mem/configmgr/comanage/overview)(Windows 10 or newer) |  | ![Checkmark for these values.](media/plan-device-deployment/check.png) | ![Checkmark for these values.](media/plan-device-deployment/check.png) |
-| [Group policy](/en-us/previous-versions/windows/it-pro/windows-server-2012-R2-and-2012/hh831791%28v=ws.11%29)(Windows only) |  |  | ![Checkmark for these values.](media/plan-device-deployment/check.png) |
+| [Mobile Device Management (MDM)](/en-us/windows/client-management/azure-active-directory-integration-with-mdm) Example: Microsoft Intune | ![Checkmark for these values.](media/plan-device-deployment/check.png) | ![Checkmark for these values.](media/plan-device-deployment/check.png) | ![Checkmark for these values.](media/plan-device-deployment/check.png) |
+| [Co-management with Microsoft Intune and Microsoft Configuration Manager](/en-us/mem/configmgr/comanage/overview) (Windows 10 or newer) |  | ![Checkmark for these values.](media/plan-device-deployment/check.png) | ![Checkmark for these values.](media/plan-device-deployment/check.png) |
+| [Group policy](/en-us/previous-versions/windows/it-pro/windows-server-2012-R2-and-2012/hh831791%28v=ws.11%29) (Windows only) |  |  | ![Checkmark for these values.](media/plan-device-deployment/check.png) |
 
 We recommend that you consider [Microsoft Intune Mobile Application management (MAM)](/en-us/mem/intune/apps/app-management) with or without device management for registered iOS or Android devices.
 

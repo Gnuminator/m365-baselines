@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/intune/device-updates/windows
-read_on: 2026-12-12
-checked_on: 2026-12-12
+read_on: 2026-12-14
+checked_on: 2026-12-14
 etag: "rT3Qz/U0p2irq2DRBROW2s2hUBg="
 last_modified: Fri, 04 Dec 2026 04:30:36 GMT
 learn_updated_at: 2026-04-09T22:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/device-updates/windows/
-sha256: cdd850c3bd4b425c3f2fd9176c30e37d7939bc0dc4f4341473cb590e82e313fb
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: ee22c4485f22966b44dcb27e2c80d7ca95cc05582e05dae3ccc84f19fc1b4e33
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Windows Update Management Overview - Microsoft Intune
 
@@ -93,7 +93,7 @@ The following table compares how update management differs when you use manual A
 | **Feature** | **When using Autopatch Policies** | **When using Autopatch Groups** |
 | --- | --- | --- |
 | **Update coordination** | Manually distribute devices into Entra Groups to assign update policies. | Automate distribution of devices into multiple Entra Groups based on your preferences. Pin specific groups to the start or end of a deployment. |
-| **Update ring policy** | You configure update ring policies in Intune to control deferrals, deadlines, and restart behavior. | You configure multiple update rings simultaneously to get a full picture of deferrals, deadlines, and restart behavior across the entire release.Autopatch Groups have optional presets that provide recommended settings for common use cases. |
+| **Update ring policy** | You configure update ring policies in Intune to control deferrals, deadlines, and restart behavior. | You configure multiple update rings simultaneously to get a full picture of deferrals, deadlines, and restart behavior across the entire release. Autopatch Groups have optional presets that provide recommended settings for common use cases. |
 | **Feature update policy** | You use feature update policies to lock or schedule OS versions. | You set the minimum feature update version for all devices in an Autopatch Group. You schedule gradual feature update rollouts when you want to upgrade. |
 | **Quality update policy** | You configure quality update policies, expedited updates, and hotpatch settings manually. | You configure quality update policies, expedited updates, and hotpatch settings manually. |
 | **Driver update policy** | You use driver update policies to review and approve drivers either manually or automatically for all assigned devices. | Review and approve drivers either manually or automatically, starting a gradual rollout to all devices in the Autopatch Group. |

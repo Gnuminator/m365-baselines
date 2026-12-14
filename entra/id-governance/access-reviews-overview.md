@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/entra/id-governance/access-reviews-overview
-read_on: 2026-12-12
-checked_on: 2026-12-12
+read_on: 2026-12-14
+checked_on: 2026-12-14
 etag: "d/ZjHnpGF6MlOZMFR6uVVPv4JqU="
 last_modified: Tue, 08 Dec 2026 08:44:31 GMT
 learn_updated_at: 2026-12-08T08:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/id-governance/access-reviews-overview
-sha256: 56544fe7786af8ad6d81d475cd96984c2f81cd692955b6281a62e9ad8fdda254
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: 73d70c549fd4eb1c09ab857747973d735b37226574b65f549ffa3e0dffb0030e
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # What are access reviews? - Microsoft Entra - Microsoft Entra ID Governance
 
@@ -46,11 +46,11 @@ Depending on what you want to review, you create your access review in access re
 
 | Access rights of users | Reviewers can be | Review created in | Reviewer experience |
 | --- | --- | --- | --- |
-| Security group membersOffice group members | Specified reviewersGroup ownersSelf-review | access reviewsMicrosoft Entra groups | Access panel |
-| Assigned to a connected app | Specified reviewersSelf-review | access reviewsMicrosoft Entra enterprise apps | Access panel |
-| Microsoft Entra role | Specified reviewersSelf-review | [PIM](privileged-identity-management/pim-create-roles-and-resource-roles-review?toc=/azure/active-directory/governance/toc.json) | Microsoft Entra admin center |
-| Azure resource role | Specified reviewersSelf-review | [PIM](privileged-identity-management/pim-create-roles-and-resource-roles-review?toc=/azure/active-directory/governance/toc.json) | Microsoft Entra admin center |
-| Access package assignments | Specified reviewersGroup membersSelf-review | entitlement management | Access panel |
+| Security group members Office group members | Specified reviewers Group owners Self-review | access reviews Microsoft Entra groups | Access panel |
+| Assigned to a connected app | Specified reviewers Self-review | access reviews Microsoft Entra enterprise apps | Access panel |
+| Microsoft Entra role | Specified reviewers Self-review | [PIM](privileged-identity-management/pim-create-roles-and-resource-roles-review?toc=/azure/active-directory/governance/toc.json) | Microsoft Entra admin center |
+| Azure resource role | Specified reviewers Self-review | [PIM](privileged-identity-management/pim-create-roles-and-resource-roles-review?toc=/azure/active-directory/governance/toc.json) | Microsoft Entra admin center |
+| Access package assignments | Specified reviewers Group members Self-review | entitlement management | Access panel |
 | Access rights from custom data resources (preview) | Managers | access reviews | Access panel |
 
 ## License requirements

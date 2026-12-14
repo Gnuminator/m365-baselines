@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/defender-xdr/advanced-hunting-security-copilot
-read_on: 2026-12-12
-checked_on: 2026-12-12
-etag: "rqGmrZeP4WCk5eRJSdMkJC9gvr8="
-last_modified: Sat, 05 Dec 2026 08:39:33 GMT
-learn_updated_at: 2026-12-05T08:32:00.0000000Z
+read_on: 2026-12-14
+checked_on: 2026-12-14
+etag: "boo0MkzgcK7osQXQkgLSINyygv0="
+last_modified: Mon, 14 Dec 2026 09:14:25 GMT
+learn_updated_at: 2026-12-14T08:35:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/defender-xdr/advanced-hunting-security-copilot
-sha256: 9b549724bdc9c56e1c6d09f542db52170a8e4e6a7cda8c08255e9ac8eca1cd37
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: d76d684edfab06e7d563f6815f075a633c8a0d69be5a7a14b4e87ed02bc30d71
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Microsoft Security Copilot in advanced hunting - Microsoft Defender XDR
 
@@ -22,8 +22,8 @@ The following table describes each capability, where to use it, and the expected
 
 | Mode | Description | Output | Experience |
 | --- | --- | --- | --- |
-| **Rich insights**[Threat Hunting Assistant](advanced-hunting-security-copilot-threat-hunting-assistant) | AI-powered conversational threat hunting experience that's best used for complete investigations, multistep hunting, exploratory analysis, and getting direct answers | Conversational answers, Kusto query language (KQL) queries, results, insights, and recommendations | Investigation-focused |
-| **Query only**[Query assistant](advanced-hunting-security-copilot-query-assistant) | Natural language to KQL query generation that's best used for generating queries | KQL query with explanation | Query-focused |
+| **Rich insights** [Threat Hunting Assistant](advanced-hunting-security-copilot-threat-hunting-assistant) | AI-powered conversational threat hunting experience that's best used for complete investigations, multistep hunting, exploratory analysis, and getting direct answers | Conversational answers, Kusto query language (KQL) queries, results, insights, and recommendations | Investigation-focused |
+| **Query only** [Query assistant](advanced-hunting-security-copilot-query-assistant) | Natural language to KQL query generation that's best used for generating queries | KQL query with explanation | Query-focused |
 
 The Threat Hunting Assistant and Query assistant empower you to hunt threats faster, more accurately, and with greater confidence without needing to write KQL queries.
 

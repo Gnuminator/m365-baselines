@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/defender-endpoint/attack-surface-reduction-rules-overview
-read_on: 2026-12-12
-checked_on: 2026-12-12
-etag: "9a648Ye3n31VnzKyx12hrg5QTXU="
-last_modified: Sat, 05 Dec 2026 08:46:14 GMT
-learn_updated_at: 2026-12-05T08:32:00.0000000Z
+read_on: 2026-12-14
+checked_on: 2026-12-14
+etag: "Cj58vHbh83xGyYUId5kBqGdCLOo="
+last_modified: Mon, 14 Dec 2026 08:38:09 GMT
+learn_updated_at: 2026-12-14T08:35:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/defender-endpoint/attack-surface-reduction-rules-overview
-sha256: c9a364a59d9517f65325a9335538a1e535902a5220ef3b8bb70339d2b7974978
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: 0d7a68cdf8c2ff4dabdafe675c8f3b3320f37742dc5d8dff31ced42f747b5545
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # ASR rules overview - Microsoft Defender for Endpoint
 
@@ -154,7 +154,7 @@ An ASR rule can be in one of the following modes as described in the following t
 | --- | --- | --- |
 | **Off** or **Disabled** | 0 | The ASR rule is explicitly disabled.  This value can cause conflicts when the same device is assigned the same ASR rule in different modes by different policies. |
 | **Block** or **Activated** | 1 | The ASR rule is enabled in **Block** mode. |
-| **Audit** or **Audit mode** | 2 | The ASR rule is enabled as if in **Block** mode, but without taking action.  Detections for ASR rules in **Audit** mode are available in the following locations: <br>- Event IDs 1122, 1125, 1132, and 1134 in [Windows Event Viewer](attack-surface-reduction-windows-events#browse-attack-surface-reduction-events-in-windows-event-viewer).<br>- [Advanced hunting in Microsoft Defender](/en-us/defender-xdr/advanced-hunting-overview): `DeviceEvents| where ActionType startswith "Asr"| where ActionType endswith "Audited"`<br>- The [Attack surface reduction (ASR) rules report](attack-surface-reduction-rules-report). |
+| **Audit** or **Audit mode** | 2 | The ASR rule is enabled as if in **Block** mode, but without taking action.  Detections for ASR rules in **Audit** mode are available in the following locations: <br>- Event IDs 1122, 1125, 1132, and 1134 in [Windows Event Viewer](attack-surface-reduction-windows-events#browse-attack-surface-reduction-events-in-windows-event-viewer).<br>- [Advanced hunting in Microsoft Defender](/en-us/defender-xdr/advanced-hunting-overview): `DeviceEvents | where ActionType startswith "Asr" | where ActionType endswith "Audited"`<br>- The [Attack surface reduction (ASR) rules report](attack-surface-reduction-rules-report). |
 | **Not configured** | 5 | The ASR rule isn't explicitly enabled.  This value is functionally equivalent to **Disabled** or **Off**, but without the potential for rule conflicts. |
 | **Warn** or **Warning** | 6 | The ASR rule is enabled as if in **Block** mode, but users can select **Unblock** in the warning notification pop-up to bypass the block for 24 hours. After 24 hours, the user needs to bypass the block again. **Warn** mode is supported in Windows 10 version 1809 (November 2018) or later. ASR rules in **Warn** mode on unsupported versions of Windows are effectively in **Block** mode (bypass isn't available). **Warn** mode isn't available in Microsoft Configuration Manager. **Warn** mode has the following Microsoft Defender Antivirus version requirements: <br>- **Platform release**: 4.18.2008.9 (August 2020) or later.<br>- **Engine release**: 1.1.17400.5 (August 2020) or later.<br><br> The following ASR rules don't support **Warn** mode: <br>- [Block credential stealing from the Windows local security authority subsystem](attack-surface-reduction-rules-reference#block-credential-stealing-from-the-windows-local-security-authority-subsystem)<br>- [Block Office applications from injecting code into other processes](attack-surface-reduction-rules-reference#block-office-applications-from-injecting-code-into-other-processes) |
 
@@ -211,7 +211,7 @@ You can use the following methods to exclude files and folders from ASR rules:
 
 The enforcement of different types of exclusions for ASR rules is summarized in the following table:
 
-| Rule name | Honors MDAV file andfolder exclusions | Honors global ASRexclusions | Honors per‑ASR ruleexclusions | Honors IoCs forfiles | Honors IoCs forcertificates |
+| Rule name | Honors MDAV file and folder exclusions | Honors global ASR exclusions | Honors per‑ASR rule exclusions | Honors IoCs for files | Honors IoCs for certificates |
 | --- | --- | --- | --- | --- | --- |
 | **Standard protection rules** |  |  |  |  |  |
 | Block abuse of exploited vulnerable signed drivers (Device) | Y | Y | Y | Y | Y |

@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/entra/identity/authentication/howto-authentication-passwordless-security-key-on-premises
-read_on: 2026-12-12
-checked_on: 2026-12-12
+read_on: 2026-12-14
+checked_on: 2026-12-14
 etag: "m1usXXS1uR66QmKiTl4JcaJ24LY="
 last_modified: Sat, 05 Dec 2026 08:50:08 GMT
 learn_updated_at: 2026-03-27T05:06:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/authentication/howto-authentication-passwordless-security-key-on-premises
-sha256: e16d4fb8f47c3512e09ee658e818a4728d1cdd76b8446148130c292b050bee4a
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: 9998870f5c73dfd46d01ee42629202b4277c4c4692ba99992bfb81457c98e4e5
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Passwordless security key sign-in to on-premises resources - Microsoft Entra ID
 
@@ -105,7 +105,7 @@ Run the following steps in each domain and forest in your organization that cont
 
 By default the `Set-AzureADKerberosServer` cmdlet will use the Commercial cloud endpoints. If you are configuring Kerberos in another cloud environment, you need to set the cmdlet to use the specified cloud.
 
-To get a **list** of the available clouds and the numeric value needed to change, run the following:`Get-AzureADKerberosServerEndpoint`
+To get a **list** of the available clouds and the numeric value needed to change, run the following: `Get-AzureADKerberosServerEndpoint`
 
 Example Output:
 

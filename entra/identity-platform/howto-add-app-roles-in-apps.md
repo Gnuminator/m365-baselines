@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/entra/identity-platform/howto-add-app-roles-in-apps
-read_on: 2026-12-12
-checked_on: 2026-12-12
+read_on: 2026-12-14
+checked_on: 2026-12-14
 etag: "CWYUB9+nqiG2bNmMlNeP2irPDR4="
 last_modified: Sat, 05 Dec 2026 08:43:25 GMT
 learn_updated_at: 2026-12-05T08:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity-platform/howto-add-app-roles-in-apps
-sha256: cba33b725e87f1484e821c769391e2d8fa689132b8e391e0fc50dc065633820c
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: 03894485b361a17a6c42f1bab2d7f0ea6088ce8007c2636316164b410fbc7e15
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Add app roles and get them from a token - Microsoft identity platform
 
@@ -45,7 +45,7 @@ To create an app role by using the Microsoft Entra admin center's user interface
     | Field | Description | Example |
     | --- | --- | --- |
     | **Display name** | Display name for the app role that appears in the admin consent and app assignment experiences. This value may contain spaces. | `Survey Writer` |
-    | **Allowed member types** | Specifies whether this app role can be assigned to users, applications, or both.When available to `applications`, app roles appear as application permissions in an app registration's **Manage** section &gt; **API permissions &gt; Add a permission &gt; My APIs &gt; Choose an API &gt; Application permissions**. | `Users/Groups` |
+    | **Allowed member types** | Specifies whether this app role can be assigned to users, applications, or both. When available to `applications`, app roles appear as application permissions in an app registration's **Manage** section &gt; **API permissions &gt; Add a permission &gt; My APIs &gt; Choose an API &gt; Application permissions**. | `Users/Groups` |
     | **Value** | Specifies the value of the roles claim that the application should expect in the token. The value should exactly match the string referenced in the application's code. The value can't contain spaces. | `Survey.Create` |
     | **Description** | A more detailed description of the app role displayed during admin app assignment and consent experiences. | `Writers can create surveys.` |
     | **Do you want to enable this app role?** | Specifies whether the app role is enabled. To delete an app role, deselect this checkbox and apply the change before attempting the delete operation. This setting controls the app role's usage and availability while being able to temporarily or permanently disabling it without removing it entirely. | *Checked* |

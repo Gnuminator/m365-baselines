@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/intune/device-security/microsoft-tunnel/mam-android
-read_on: 2026-12-12
-checked_on: 2026-12-12
+read_on: 2026-12-14
+checked_on: 2026-12-14
 etag: "h6HP010+sxMWNWVO0dVhcGm4Nmk="
 last_modified: Fri, 04 Dec 2026 21:45:33 GMT
 learn_updated_at: 2026-08-06T22:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/device-security/microsoft-tunnel/mam-android
-sha256: 956613b00e012ddc0cf850a904cf76e079feeb93c1b86ccfaf3bae33e399e8b0
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: f0b69f52214fe137945edb3299e13d0ae1293530f6329bb43af8663d6c2586cb
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Use Microsoft Tunnel VPN with Android devices that don't enroll with Microsoft Intune - Microsoft Intune
 
@@ -152,8 +152,8 @@ Create an App configuration policy for Microsoft Edge. This policy configures Mi
 
     | Name | Description |
     | --- | --- |
-    | `com.microsoft.intune.mam.managedbrowser.StrictTunnelMode`**Value**: `True` | When set to `True`, it provides **Strict Tunnel Mode** support to Edge. When users sign in to Edge with an organization account, if the VPN isn't connected, then **Strict Tunnel Mode** blocks internet traffic.  When the VPN reconnects, internet browsing is available again. |
-    | `com.microsoft.intune.mam.managedbrowser.TunnelAvailable.IntuneMAMOnly`**Value**: `True` | When set to `True`, it provides **Identity switch** support to Edge.  When users sign in with **Work account or School account**, Edge automatically connects to the VPN. When users enable in-private browsing, Edge switches to a **Personal account** and disconnects the VPN. |
+    | `com.microsoft.intune.mam.managedbrowser.StrictTunnelMode` **Value**: `True` | When set to `True`, it provides **Strict Tunnel Mode** support to Edge. When users sign in to Edge with an organization account, if the VPN isn't connected, then **Strict Tunnel Mode** blocks internet traffic.  When the VPN reconnects, internet browsing is available again. |
+    | `com.microsoft.intune.mam.managedbrowser.TunnelAvailable.IntuneMAMOnly` **Value**: `True` | When set to `True`, it provides **Identity switch** support to Edge.  When users sign in with **Work account or School account**, Edge automatically connects to the VPN. When users enable in-private browsing, Edge switches to a **Personal account** and disconnects the VPN. |
 
     Note
 

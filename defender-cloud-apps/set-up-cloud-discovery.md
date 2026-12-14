@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/defender-cloud-apps/set-up-cloud-discovery
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "gHMtz8qSubfSBCBDB+PU26AVXW4="
-last_modified: Fri, 04 Dec 2026 03:49:55 GMT
-learn_updated_at: 2025-09-17T04:15:00.0000000Z
+etag: "k7rYRKAcqxYkwbkHM+JDgbtUCMI="
+last_modified: Mon, 14 Dec 2026 08:42:39 GMT
+learn_updated_at: 2026-12-14T08:35:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/defender-cloud-apps/set-up-cloud-discovery
 sha256: ce36ca0dcd4c6b43f079074637ed20add3c6e436e5f73f76a1d598b45488682d
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Cloud app discovery overview - Microsoft Defender for Cloud Apps
 

@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/intune/device-security/microsoft-tunnel/overview
-read_on: 2026-12-12
-checked_on: 2026-12-12
+read_on: 2026-12-14
+checked_on: 2026-12-14
 etag: "gJz1WbvUW32v9jlP8Vd2J5vdUcw="
 last_modified: Fri, 04 Dec 2026 07:02:17 GMT
 learn_updated_at: 2026-07-01T22:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/device-security/microsoft-tunnel/overview
-sha256: c24e87723b04167b1ea487273711ceafdf72c1c6bf8161ec31be133559110ada
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: 4b45b1fd78555310b30e9642ea7c966a0283df93d9fc0f628ced2a5b135d5137
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Learn about the Microsoft Tunnel VPN solution for Microsoft Intune - Microsoft Intune
 
@@ -96,7 +96,7 @@ The Microsoft Tunnel Gateway runs in containers that run on Linux servers.
 
 - **A** – Microsoft Intune.
 - **B**- Microsoft Entra ID.
-- **C** – Linux server with Podman or Docker CE (See the [Linux server](prerequisites#linux-server)requirements for details about which versions require Podman or Docker)
+- **C** – Linux server with Podman or Docker CE (See the [Linux server](prerequisites#linux-server) requirements for details about which versions require Podman or Docker)
     - **C.1** - Microsoft Tunnel Gateway.
     - **C.2** – Management Agent.
     - **C.3** – Authentication plugin – Authorization plugin, which authenticates with Microsoft Entra.

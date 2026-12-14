@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/defender-endpoint/rbac
-read_on: 2026-12-12
-checked_on: 2026-12-12
+read_on: 2026-12-14
+checked_on: 2026-12-14
 etag: "FuKa2Qd2HVcdCGZ8Jp35ZrRvttE="
 last_modified: Sat, 05 Dec 2026 09:22:25 GMT
 learn_updated_at: 2026-12-05T08:32:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/defender-endpoint/rbac
-sha256: 178f605eee4c4606af6dd5f2bf64f7cd12b2537bfbb84389dbdf09c3eb604d80
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: 4f9138e5bacdedfb554b9fc84122b85d2cd62b6e53994e102d061be90d0a1689
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Use role-based access control to grant fine-grained access to Microsoft Defender portal - Microsoft Defender for Endpoint
 
@@ -27,8 +27,8 @@ Large geo-distributed security operations teams typically adopt a tier-based mod
 | Tier | Description |
 | --- | --- |
 | Tier 1 | **Local security operations team / IT team** This team usually triages and investigates alerts contained within their geolocation and escalates to Tier 2 in cases where an active remediation is required. |
-| Tier 2 | **Regional security operations team**This team can see all the devices for their region and perform remediation actions. |
-| Tier 3 | **Global security operations team**This team consists of security experts and is authorized to see and perform all actions from the Microsoft Defender portal. |
+| Tier 2 | **Regional security operations team** This team can see all the devices for their region and perform remediation actions. |
+| Tier 3 | **Global security operations team** This team consists of security experts and is authorized to see and perform all actions from the Microsoft Defender portal. |
 
 Note
 

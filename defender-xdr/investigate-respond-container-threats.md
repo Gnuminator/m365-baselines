@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/defender-xdr/investigate-respond-container-threats
-read_on: 2026-12-12
-checked_on: 2026-12-12
+read_on: 2026-12-14
+checked_on: 2026-12-14
 etag: "xPb+Xj+AU91Q0yKJ0u1A8cf4fNk="
 last_modified: Sat, 05 Dec 2026 09:23:53 GMT
 learn_updated_at: 2026-12-05T08:32:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/defender-xdr/investigate-respond-container-threats
-sha256: fb54ffe4174391ae83021d5dc143c58ffe74f6ec4eadfd784d7a95ed41f42fbf
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: e33ee43c3aaac5376fd402e389287a5dd813aa22a8c70f1b520d6bc9582d7543
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Investigate and respond to container threats in the Microsoft Defender portal - Microsoft Defender XDR
 
@@ -30,7 +30,7 @@ Users on AKS, EKS, and GKE platforms need the following licenses to use cloud re
 
 | Required license | Actions |
 | --- | --- |
-| [Microsoft Defender for Containers](/en-us/azure/defender-for-cloud/defender-for-containers-introduction) | View container-related alerts View container-related data for investigation in advanced hunting Isolate pod Terminate podRestrict pod access |
+| [Microsoft Defender for Containers](/en-us/azure/defender-for-cloud/defender-for-containers-introduction) | View container-related alerts View container-related data for investigation in advanced hunting Isolate pod Terminate pod Restrict pod access |
 | [Microsoft Defender for Cloud Security Posture Management](/en-us/azure/defender-for-cloud/concept-cloud-security-posture-management) | View attack paths in the incident graph |
 | [Microsoft Security Copilot](/en-us/copilot/security/microsoft-security-copilot) | View and apply guided responses to investigate and remediate container threats |
 

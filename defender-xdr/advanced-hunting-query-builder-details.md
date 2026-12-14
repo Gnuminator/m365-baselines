@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/defender-xdr/advanced-hunting-query-builder-details
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "tVby5opbx9G+3XlIIZmJJ2v3c6Q="
-last_modified: Sat, 05 Dec 2026 09:23:34 GMT
-learn_updated_at: 2026-12-05T08:32:00.0000000Z
+etag: "1NMB65a6UFoQjgznsRhM1m8svkw="
+last_modified: Mon, 14 Dec 2026 13:40:30 GMT
+learn_updated_at: 2026-12-14T08:35:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/defender-xdr/advanced-hunting-query-builder-details
 sha256: 928e795585a8b16e080309a20052c29eb7860474421d5790959a666340c0e864
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Supported data types and filters in guided mode for hunting in Microsoft Defender XDR - Microsoft Defender XDR
 

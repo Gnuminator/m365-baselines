@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/defender-cloud-apps/governance-discovery
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "G81sQ7I+MNvE2B45EjnsjNJrRH4="
-last_modified: Fri, 04 Dec 2026 08:22:34 GMT
-learn_updated_at: 2026-09-11T07:34:00.0000000Z
+etag: "buNs8LlNZQOMS2hifkmIUl3od/s="
+last_modified: Mon, 14 Dec 2026 09:16:30 GMT
+learn_updated_at: 2026-12-14T08:35:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/defender-cloud-apps/governance-discovery
 sha256: b8f20b911fae7627f3e0a0877525de12167e6a496a8c866847af127df192df4d
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Govern discovered apps - Microsoft Defender for Cloud Apps
 

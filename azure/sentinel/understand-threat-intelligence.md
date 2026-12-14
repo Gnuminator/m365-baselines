@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/azure/sentinel/understand-threat-intelligence
-read_on: 2026-12-12
-checked_on: 2026-12-12
+read_on: 2026-12-14
+checked_on: 2026-12-14
 etag: "Ut9bIZdDj/Kn94PEPmJmwoEisWU="
 last_modified: Sat, 05 Dec 2026 08:59:04 GMT
 learn_updated_at: 2026-12-05T08:32:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/azure/sentinel/understand-threat-intelligence
-sha256: 62ea19877a3db2a1e6df47212314446cfc5b072a0861109edada5edfccdf9557
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: 17ec95ca345808bfaf5b17303a6e6ddf1a1a26e8e7ff3b90950733ab4dc6de3b
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Threat intelligence - Microsoft Sentinel
 
@@ -149,7 +149,7 @@ The following STIX objects are available in Microsoft Sentinel: ![Screenshot of 
 | --- | --- |
 | **Threat actor** | From script kiddies to nation states, threat actor objects describe motivations, sophistication, and resourcing levels. |
 | **Attack pattern** | Also known as techniques, tactics, and procedures, attack patterns describe a specific component of an attack and the MITRE ATT&CK stage it's used on. |
-| **Indicator** | `Domain name`, `URL`, `IPv4 address`, `IPv6 address`, and `File hashes``X509 certificates` are used to authenticate the identity of devices and servers for secure communication over the internet.`JA3` fingerprints are unique identifiers generated from the TLS/SSL handshake process. They help in identifying specific applications and tools used in network traffic, making it easier to detect malicious activities`JA3S` fingerprints extend the capabilities of JA3 by also including server-specific characteristics in the fingerprinting process. This extension provides a more comprehensive view of the network traffic and helps in identifying both client and server-side threats.`User agents` provide information about the client software making requests to a server, such as the browser or operating system. They're useful in identifying and profiling devices and applications accessing a network. |
+| **Indicator** | `Domain name`, `URL`, `IPv4 address`, `IPv6 address`, and `File hashes` `X509 certificates` are used to authenticate the identity of devices and servers for secure communication over the internet. `JA3` fingerprints are unique identifiers generated from the TLS/SSL handshake process. They help in identifying specific applications and tools used in network traffic, making it easier to detect malicious activities `JA3S` fingerprints extend the capabilities of JA3 by also including server-specific characteristics in the fingerprinting process. This extension provides a more comprehensive view of the network traffic and helps in identifying both client and server-side threats. `User agents` provide information about the client software making requests to a server, such as the browser or operating system. They're useful in identifying and profiling devices and applications accessing a network. |
 | **Identity** | Describe victims, organizations, and other groups or individuals along with the business sectors most closely associated with them. |
 | **Relationship** | The threads that connect threat intelligence, helping to make connections across disparate signals and data points are described with relationships. |
 
@@ -179,9 +179,9 @@ You can enhance threat detection and response by establishing connections betwee
 
 | Relationship use case | Description |
 | --- | --- |
-| Connect a threat actor to an attack pattern | The threat actor `APT29`*Uses* the attack pattern `Phishing via Email` to gain initial access. |
+| Connect a threat actor to an attack pattern | The threat actor `APT29` *Uses* the attack pattern `Phishing via Email` to gain initial access. |
 | Link an indicator to a threat actor | A domain indicator `allyourbase.contoso.com` is *Attributed to* the threat actor `APT29`. |
-| Associate an identity (victim) with an attack pattern | The attack pattern `Phishing via Email`*Targets* the `FourthCoffee` organization. |
+| Associate an identity (victim) with an attack pattern | The attack pattern `Phishing via Email` *Targets* the `FourthCoffee` organization. |
 
 The following image shows how the relationship builder connects all of these use cases.
 

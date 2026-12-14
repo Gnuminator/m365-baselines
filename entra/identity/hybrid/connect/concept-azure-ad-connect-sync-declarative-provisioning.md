@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/entra/identity/hybrid/connect/concept-azure-ad-connect-sync-declarative-provisioning
-read_on: 2026-12-12
-checked_on: 2026-12-12
+read_on: 2026-12-14
+checked_on: 2026-12-14
 etag: "bgatwJDYdn/ytxEKB1voZGQoSGs="
 last_modified: Tue, 08 Dec 2026 18:15:23 GMT
 learn_updated_at: 2026-12-08T08:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/hybrid/connect/concept-azure-ad-connect-sync-declarative-provisioning
-sha256: 905379bf2f154e2e7369a84037b6641632b34dd6c2e1acf50c3e834139d7de66
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: 1d22c8747dbd1514b127407534fde18169bb31defd1be68986b7df43530ba439
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Microsoft Entra Connect: Understanding Declarative Provisioning - Microsoft Entra ID
 
@@ -110,7 +110,7 @@ An attribute flow can also use **IgnoreThisFlow**. It's similar to NULL in the s
 
 Here is an example:
 
-In *Out to AD - User Exchange hybrid* the following flow can be found:`IIF([cloudSOAExchMailbox] = True,[cloudMSExchSafeSendersHash],IgnoreThisFlow)` This expression should be read as: if the user mailbox is located in Microsoft Entra ID, then flow the attribute from Microsoft Entra ID to Active Directory. If not, don't flow anything back to Active Directory. In this case, it would keep the existing value in AD.
+In *Out to AD - User Exchange hybrid* the following flow can be found: `IIF([cloudSOAExchMailbox] = True,[cloudMSExchSafeSendersHash],IgnoreThisFlow)` This expression should be read as: if the user mailbox is located in Microsoft Entra ID, then flow the attribute from Microsoft Entra ID to Active Directory. If not, don't flow anything back to Active Directory. In this case, it would keep the existing value in AD.
 
 ### ImportedValue
 

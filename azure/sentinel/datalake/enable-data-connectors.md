@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/azure/sentinel/datalake/enable-data-connectors
-read_on: 2026-12-12
-checked_on: 2026-12-12
+read_on: 2026-12-14
+checked_on: 2026-12-14
 etag: "BH91YU0beU9kfe1KW6gKHV0PIFo="
 last_modified: Sat, 05 Dec 2026 09:20:01 GMT
 learn_updated_at: 2026-12-05T08:32:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/azure/sentinel/datalake/enable-data-connectors
-sha256: a52675b18fe08674fba64f3826cb5cc912090b8b35093e14bb420169f0e1f12b
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: 3051f07035c2c00085959858ba422c4ff6685cb636dde9a8bb048d569beaa88f
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Asset data in Microsoft Sentinel data lake - Microsoft Security
 
@@ -41,8 +41,8 @@ The following table describes the various asset data sources and their data conn
 
 | Data Source | Tables | Permission | Data Connector Solution |
 | --- | --- | --- | --- |
-| **Azure Resource Graph (ARG)** | [ARGResources](asset-data-tables#argresources)[ARGResourceContainers](asset-data-tables#argresourcecontainers)[ARGAuthorizationResources](asset-data-tables#argauthorizationresources) | Subscription Owner | Azure Resource Graph |
-| **Microsoft Entra ID** | [EntraApplications](asset-data-tables#entraapplications)[EntraGroupMemberships](asset-data-tables#entragroupmemberships)[EntraGroups](asset-data-tables#entragroups)[EntraMembers](asset-data-tables#entramembers)[EntraOrganizations](asset-data-tables#entraorganizations)[EntraServicePrincipals](asset-data-tables#entraserviceprincipals)[EntraUsers](asset-data-tables#entrausers) | None | Microsoft Entra ID Asset |
+| **Azure Resource Graph (ARG)** | [ARGResources](asset-data-tables#argresources) [ARGResourceContainers](asset-data-tables#argresourcecontainers) [ARGAuthorizationResources](asset-data-tables#argauthorizationresources) | Subscription Owner | Azure Resource Graph |
+| **Microsoft Entra ID** | [EntraApplications](asset-data-tables#entraapplications) [EntraGroupMemberships](asset-data-tables#entragroupmemberships) [EntraGroups](asset-data-tables#entragroups) [EntraMembers](asset-data-tables#entramembers) [EntraOrganizations](asset-data-tables#entraorganizations) [EntraServicePrincipals](asset-data-tables#entraserviceprincipals) [EntraUsers](asset-data-tables#entrausers) | None | Microsoft Entra ID Asset |
 
 Note
 

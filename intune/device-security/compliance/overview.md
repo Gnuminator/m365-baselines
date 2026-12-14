@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/intune/device-security/compliance/overview
-read_on: 2026-12-12
-checked_on: 2026-12-12
+read_on: 2026-12-14
+checked_on: 2026-12-14
 etag: "91Bf4f51QkSesoFvqalBpWF+vpY="
 last_modified: Fri, 04 Dec 2026 02:55:22 GMT
 learn_updated_at: 2026-07-27T17:33:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/device-security/compliance/overview
-sha256: bfdcdb195cb59fe9f0b2ec02bc82d3c31b18647e61adc3a79b95f0767d7b730a
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: 1bbb93ac7499fb82d38ecd0f3046d1c6a2c1a66dcfb7f5445ba6cae13ee80622
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Device compliance policies in Microsoft Intune - Microsoft Intune
 
@@ -127,12 +127,12 @@ The following table describes how noncompliant settings are managed when you use
 
 | **Policy setting** | **Platform** |
 | --- | --- |
-| **Allowed Distros** | **Linux***(only)* - Quarantined |
+| **Allowed Distros** | **Linux** *(only)* - Quarantined |
 | **Device encryption** | - **Android 4.0 and later**: Quarantined - **Samsung Knox Standard 4.0 and later**: Quarantined - **Android Enterprise**: Quarantined - **iOS 8.0 and later**: Remediated (by setting PIN) - **macOS 10.11 and later**: Quarantined - **Linux**: Quarantined - **Windows**: Quarantined |
-| **Email profile** | - **Android 4.0 and later**: Not applicable- **Samsung Knox Standard 4.0 and later**: Not applicable- **Android Enterprise**: Not applicable- **iOS 8.0 and later**: Quarantined - **macOS 10.11 and later**: Quarantined - **Linux**: Not applicable - **Windows**: Not applicable |
-| **Jailbroken or rooted device** | - **Android 4.0 and later**: Quarantined (not a setting) - **Samsung Knox Standard 4.0 and later**: Quarantined (not a setting)- **Android Enterprise**: Quarantined (not a setting) - **iOS 8.0 and later**: Quarantined (not a setting) - **macOS 10.11 and later**: Not applicable - **Linux**: Not applicable - **Windows**: Not applicable |
-| **Maximum OS version** | - **Android 4.0 and later**: Quarantined - **Samsung Knox Standard 4.0 and later**: Quarantined - **Android Enterprise**: Quarantined - **iOS 8.0 and later**: Quarantined - **macOS 10.11 and later**: Quarantined - **Linux**: See *Allowed Distros*- **Windows**: Quarantined |
-| **Minimum OS version** | - **Android 4.0 and later**: Quarantined - **Samsung Knox Standard 4.0 and later**: Quarantined - **Android Enterprise**: Quarantined - **iOS 8.0 and later**: Quarantined - **macOS 10.11 and later**: Quarantined - **Linux**: See *Allowed Distros*- **Windows**: Quarantined |
+| **Email profile** | - **Android 4.0 and later**: Not applicable - **Samsung Knox Standard 4.0 and later**: Not applicable - **Android Enterprise**: Not applicable - **iOS 8.0 and later**: Quarantined - **macOS 10.11 and later**: Quarantined - **Linux**: Not applicable - **Windows**: Not applicable |
+| **Jailbroken or rooted device** | - **Android 4.0 and later**: Quarantined (not a setting) - **Samsung Knox Standard 4.0 and later**: Quarantined (not a setting) - **Android Enterprise**: Quarantined (not a setting) - **iOS 8.0 and later**: Quarantined (not a setting) - **macOS 10.11 and later**: Not applicable - **Linux**: Not applicable - **Windows**: Not applicable |
+| **Maximum OS version** | - **Android 4.0 and later**: Quarantined - **Samsung Knox Standard 4.0 and later**: Quarantined - **Android Enterprise**: Quarantined - **iOS 8.0 and later**: Quarantined - **macOS 10.11 and later**: Quarantined - **Linux**: See *Allowed Distros* - **Windows**: Quarantined |
+| **Minimum OS version** | - **Android 4.0 and later**: Quarantined - **Samsung Knox Standard 4.0 and later**: Quarantined - **Android Enterprise**: Quarantined - **iOS 8.0 and later**: Quarantined - **macOS 10.11 and later**: Quarantined - **Linux**: See *Allowed Distros* - **Windows**: Quarantined |
 | **PIN or password configuration** | - **Android 4.0 and later**: Quarantined - **Samsung Knox Standard 4.0 and later**: Quarantined - **Android Enterprise**: Quarantined - **iOS 8.0 and later**: Remediated - **macOS 10.11 and later**: Remediated - **Linux**: Quarantined - **Windows**: Remediated |
 | **Windows health attestation** | - **Android 4.0 and later**: Not applicable - **Samsung Knox Standard 4.0 and later**: Not applicable - **Android Enterprise**: Not applicable - **iOS 8.0 and later**: Not applicable - **macOS 10.11 and later**: Not applicable - **Linux**: Not applicable - **Windows**: Quarantined |
 

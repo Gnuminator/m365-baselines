@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/defender-cloud-apps/investigate-risky-oauth
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "Hzl87karwbcEylY0P10sofIeDV8="
-last_modified: Fri, 04 Dec 2026 08:22:34 GMT
-learn_updated_at: 2026-11-18T13:39:00.0000000Z
+etag: "FmyFe3jl5DRbkiJ//6VR806pJ9o="
+last_modified: Mon, 14 Dec 2026 11:07:45 GMT
+learn_updated_at: 2026-12-14T08:35:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/defender-cloud-apps/investigate-risky-oauth
 sha256: e99dc4586574124874b58c34f706ed5af8e475e9f47a5c0473b8cc02957db6f6
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Investigate and remediate risky OAuth apps - Microsoft Defender for Cloud Apps
 

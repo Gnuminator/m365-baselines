@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/entra/id-governance/lifecycle-workflow-history
-read_on: 2026-12-12
-checked_on: 2026-12-12
+read_on: 2026-12-14
+checked_on: 2026-12-14
 etag: "z4JQ8aFimeqTk/9/Y9mEry1uyJA="
 last_modified: Sat, 05 Dec 2026 09:51:15 GMT
 learn_updated_at: 2026-04-09T05:04:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/id-governance/lifecycle-workflow-history
-sha256: a9218249931fa9869a67bcfd8c09646febd65187fe1edc2b329b88c34bbe772c
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: 1e567b5fd772d1b34050969f9b2e8f712dbe6b46ed9e8632397be3c412094178
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Lifecycle Workflow History - Microsoft Entra ID Governance
 
@@ -58,7 +58,7 @@ When you view the status of user processing history, the status values correspon
 | Completed | This state is reported if all of the workflow's tasks process successfully for a user. |
 | In Progress | This state is reported when a workflow begins running tasks for a user. The status remains in this state until all the workflow's tasks are processed for the user, or it fails. |
 | Queued | This state is reported when a user is identified by the Lifecycle Workflow engine that meets the execution conditions of a workflow. From here a user either enters a state of *In progress* if the workflow begins running for them, or canceled if the admin manually cancels the workflow. |
-| Canceled | This state is reported for the following reasons: **1.** If the workflow was deleted, all scheduled users it's set to run for are canceled.**2.** If the workflow was disabled, all scheduled users it's set to run for are canceled.**3**. If the workflow's schedule was disabled, all scheduled users it's set to run for are canceled.**4.** If the workflow had a new version created and all tasks were disabled, all scheduled users it's set to run for are canceled.**5.** If users don't meet the current execution conditions of the workflow's new version, the scheduled runs are canceled.**6.** If the user was queued to have the workflow run for them, but has a profile change and no longer meet the current execution conditions of the workflow immediately before it runs, the processing is canceled. |
+| Canceled | This state is reported for the following reasons: **1.** If the workflow was deleted, all scheduled users it's set to run for are canceled. **2.** If the workflow was disabled, all scheduled users it's set to run for are canceled. **3**. If the workflow's schedule was disabled, all scheduled users it's set to run for are canceled. **4.** If the workflow had a new version created and all tasks were disabled, all scheduled users it's set to run for are canceled. **5.** If users don't meet the current execution conditions of the workflow's new version, the scheduled runs are canceled. **6.** If the user was queued to have the workflow run for them, but has a profile change and no longer meet the current execution conditions of the workflow immediately before it runs, the processing is canceled. |
 | Completed with errors | This state is reported if the workflow completed, but one or more tasks that are set have **continueOnError** set as *true* have failed. |
 | Failed | This state is reported if a task with **continueOnError** set as *false* fails. |
 

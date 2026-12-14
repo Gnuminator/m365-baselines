@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/entra/identity/authentication/howto-sspr-windows
-read_on: 2026-12-12
-checked_on: 2026-12-12
+read_on: 2026-12-14
+checked_on: 2026-12-14
 etag: "fiXAfuv3uysrPcVeXoUB0wucPEc="
 last_modified: Sat, 05 Dec 2026 09:31:30 GMT
 learn_updated_at: 2026-09-16T22:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/authentication/howto-sspr-windows
-sha256: 874a8d03e49e1e54d4512cd5c845e71690e919fc2535ef1b451e8eb13febf3cf
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: 0867f6e5aab2d2faf1c134bddfde5d82e727f08bd4e897964dd4da8a210e7bea
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Self-Service Password Reset for Windows Devices - Microsoft Entra ID
 
@@ -141,7 +141,7 @@ To configure a Windows 7, 8, or 8.1 device for SSPR on the Windows sign-in scree
 ### Windows 7, 8, and 8.1 prerequisites
 
 - Sign in to the [Microsoft Entra admin center](https://entra.microsoft.com) as at least an [Authentication Policy Administrator](../role-based-access-control/permissions-reference#authentication-policy-administrator) and [enable Microsoft Entra SSPR](tutorial-enable-sspr).
-- Users must register for SSPR on the [Windows sign-in screen](https://aka.ms/ssprsetup)before they use this feature.
+- Users must register for SSPR on the [Windows sign-in screen](https://aka.ms/ssprsetup) before they use this feature.
     - All users must provide authentication contact information before they can reset their password, which isn't unique to using SSPR from the Windows sign-in screen.
 - Network proxy requirements:
     - Port 443 to `passwordreset.microsoftonline.com`.

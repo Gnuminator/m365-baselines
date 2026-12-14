@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/defender-office-365/air-view-investigation-results
-read_on: 2026-12-12
-checked_on: 2026-12-12
+read_on: 2026-12-14
+checked_on: 2026-12-14
 etag: "GHqrOvmMHrlglWVJ46+YD20ZVyE="
 last_modified: Tue, 08 Dec 2026 18:53:19 GMT
 learn_updated_at: 2026-12-08T18:41:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/defender-office-365/air-view-investigation-results
-sha256: 40fb1482e9d9d603aa6a9f99ffff48f75edef4c512ce58fbdd2edfeda0a7c98a
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: ca19457ce7c70a0cae0adb05dda82dba748f2b44447a696c274e77ab5bb6838a
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Details and results of AIR in Defender for Office 365 Plan 2 - Microsoft Defender for Office 365
 
@@ -66,7 +66,7 @@ The following information shown on the **Investigations** page. You can sort the
 
 To filter the entries, select ![](media/defender-portal-icon-filter.png)**Filter**. The following filters are available in the **Filter** flyout that opens:
 
-- **Investigation type**section: Select one or more of the following values:
+- **Investigation type** section: Select one or more of the following values:
     - **Manual investigation**
     - **User-reported messages**
     - **Zapped File**
@@ -159,9 +159,9 @@ On the investigation details page, the **Investigation graph** tab is the defaul
 
 On the **Investigation graph** tab, the **Investigation summary** pane contains the following details:
 
-- **Investigation status time line**section:
+- **Investigation status time line** section:
     - **Started**
-    - **Ended**: This value is present only for the following **Status**values:
+    - **Ended**: This value is present only for the following **Status** values:
         - **No threats found**
         - **Partially remediated**
         - **Remediated**
@@ -172,7 +172,7 @@ On the **Investigation graph** tab, the **Investigation summary** pane contains 
         - **Failed**
     - **Duration**
     - **Total pending time**: This value is present only for investigations that had pending actions awaiting approval that were eventually approved or expired.
-- **Investigation details**section:
+- **Investigation details** section:
     - **Status**: The status of the investigation. If the value is **No threats found**, no other values are present in the section.
     - **Alert severity**: The value **Low**, \*\*Medium, or **High**.
     - **Category**: The alert category.
@@ -522,25 +522,25 @@ Use ![](media/defender-portal-icon-download.png)**Export** to save the visible i
 
 Clicking anywhere in a row other than the check box next to the first column opens a details flyout that contains the following information:
 
-- **Email cluster details**section
+- **Email cluster details** section
     - **Verdict**
     - **Remediation status**
     - **Email count**
     - **Name**
     - **Volume anomaly**
     - **Query time**
-- **Threats**section:
+- **Threats** section:
     - **Threats**: Summarizes the threats found in the email cluster. For example, `MaliciousUrl, HighConfPhish, Volume anomaly`.
     - Counts for the following threat types found in the email cluster:
         - **Malware**
         - **Phish**
         - **High Confidence Phish**
         - **Spam**
-- **Latest delivery location**section: Counts for the following delivery locations for messages in the email cluster:
+- **Latest delivery location** section: Counts for the following delivery locations for messages in the email cluster:
     - **Mailbox**
     - **Not in mailbox**
     - **On-prem/External**
-- **Original delivery locations**section: Counts for the following original delivery locations for messages in the email cluster:
+- **Original delivery locations** section: Counts for the following original delivery locations for messages in the email cluster:
     - **Delivered**
     - **Junked**
     - **Replaced**
@@ -597,7 +597,7 @@ The following actions for the email cluster are also available in the flyout:
 
 Clicking anywhere in a row other than the check box next to the first column or the **Entity** value opens an action history details flyout that contains the following information:
 
-- **Summary**section:
+- **Summary** section:
     - **Status**
     - **Create**
     - **Execution start**

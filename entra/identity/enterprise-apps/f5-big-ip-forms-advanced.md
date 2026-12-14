@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/entra/identity/enterprise-apps/f5-big-ip-forms-advanced
-read_on: 2026-12-12
-checked_on: 2026-12-12
+read_on: 2026-12-14
+checked_on: 2026-12-14
 etag: "GphjKRdhqpy0HXrgYorajFIiPF0="
 last_modified: Sat, 05 Dec 2026 09:53:43 GMT
 learn_updated_at: 2026-06-15T17:40:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/enterprise-apps/f5-big-ip-forms-advanced
-sha256: 7eeb0ecbcc377e2211c1a3999aed0cf6277b58aa1c08d3d155fce79bd6bf4ad0
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: 5af9728cddb133104315a9f8626e39f2212e48a07dfece28ecb17480584e89f5
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Configure F5 BIG-IP Access Policy Manager for form-based SSO - Microsoft Entra ID
 
@@ -36,12 +36,12 @@ With a BIG-IP in front of the application, you can overlay the service with Micr
 
 The SHA solution has the following components:
 
-- **Application**- BIG-IP published service protected by SHA.
+- **Application** - BIG-IP published service protected by SHA.
     - The application validates user credentials
     - Use any directory, open source, and so on
 - **Microsoft Entra ID**- Security Assertion Markup Language (SAML) identity provider (IdP) that verifies user credentials, Conditional Access, and SSO to the BIG-IP.
     - With SSO, Microsoft Entra ID provides attributes to the BIG-IP, including user identifiers
-- **BIG-IP**- reverse-proxy and SAML service provider (SP) to the application.
+- **BIG-IP** - reverse-proxy and SAML service provider (SP) to the application.
     - BIG-IP delegating authentication to the SAML IdP then performs header-based SSO to the back-end application.
     - SSO uses the cached user credentials against other forms-based authentication applications
 

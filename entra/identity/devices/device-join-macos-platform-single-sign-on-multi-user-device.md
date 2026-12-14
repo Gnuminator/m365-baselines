@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/entra/identity/devices/device-join-macos-platform-single-sign-on-multi-user-device
-read_on: 2026-12-12
-checked_on: 2026-12-12
+read_on: 2026-12-14
+checked_on: 2026-12-14
 etag: "QEJ+ZT3Cm0vCsvozw3XWsFgbv90="
 last_modified: Tue, 08 Dec 2026 09:57:52 GMT
 learn_updated_at: 2026-12-08T08:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/devices/device-join-macos-platform-single-sign-on-multi-user-device
-sha256: 937632efe5401d0ec2a8fd55e29e93c287a4cdf6e95a2a2ebe152f71dda375fd
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: e639af0dcb0689754707a2510970cdcbd644bce544b109cdfec86684234bc707
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Join a Mac device with Microsoft Entra ID and configure it for shared device scenarios - Microsoft Entra ID
 
@@ -90,7 +90,7 @@ Organizations can enroll shared devices into Intune using different methods depe
 
 | Enrollment method | Device Ownership | Requirements |
 | --- | --- | --- |
-| [Automated Device Enrollment with no user affinity](/en-us/mem/intune/enrollment/device-enrollment-program-enroll-ios) | Company or school owned | ✔️Registration in Apple Business Manager✔️ Automated Device Enrollment configured in Intune |
+| [Automated Device Enrollment with no user affinity](/en-us/mem/intune/enrollment/device-enrollment-program-enroll-ios) | Company or school owned | ✔️Registration in Apple Business Manager ✔️ Automated Device Enrollment configured in Intune |
 | [Company Portal](/en-us/mem/intune/user-help/enroll-your-device-in-intune-macos-cp) | Personal | None |
 
 ### Platform SSO registration

@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/entra/id-governance/how-to-lifecycle-workflow-sync-attributes
-read_on: 2026-12-12
-checked_on: 2026-12-12
+read_on: 2026-12-14
+checked_on: 2026-12-14
 etag: "d+ZsYKpcONb07nYUD+L0x2p41/8="
 last_modified: Sat, 05 Dec 2026 09:51:12 GMT
 learn_updated_at: 2026-11-19T23:37:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/id-governance/how-to-lifecycle-workflow-sync-attributes
-sha256: edd654d3fc72831827b8dda20132c225a661e08383de5db17d519363a8eca2fd
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: 41dc9babb102ef2cae36043255c3d89b8045c38808f8a99cec9eff689711c9d8
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # How to synchronize attributes for Lifecycle workflows - Microsoft Entra ID Governance
 
@@ -121,7 +121,7 @@ The following example walks you through setting up a custom synchronization rule
     - Precedence: 20 ![Screenshot of creating an inbound synchronization rule basics.](media/how-to-lifecycle-workflow-sync-attributes/create-inbound-rule.png)
 6. On the **Scoping filter** screen, select **Next.**
 7. On the **Join rules** screen, select **Next**.
-8. On the **Transformations** screen, Under **Add transformations,**enter the following information.
+8. On the **Transformations** screen, Under **Add transformations,** enter the following information.
     - FlowType: Direct
     - Target Attribute: employeeHireDate
     - Source: msDS-cloudExtensionAttribute1 ![Screenshot of creating inbound synchronization rule transformations.](media/how-to-lifecycle-workflow-sync-attributes/create-inbound-rule-transformations.png)
@@ -136,7 +136,7 @@ The following example walks you through setting up a custom synchronization rule
     - Precedence: 21
 13. On the **Scoping filter** screen, select **Next.**
 14. On the **Join rules** screen, select **Next**.
-15. On the **Transformations** screen, Under **Add transformations,**enter the following information.
+15. On the **Transformations** screen, Under **Add transformations,** enter the following information.
     - FlowType: Direct
     - Target Attribute: employeeHireDate
     - Source: employeeHireDate ![Screenshot of create outbound synchronization rule transformations.](media/how-to-lifecycle-workflow-sync-attributes/create-outbound-rule-transformations.png)

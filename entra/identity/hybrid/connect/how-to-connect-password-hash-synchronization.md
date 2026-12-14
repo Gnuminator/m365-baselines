@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/entra/identity/hybrid/connect/how-to-connect-password-hash-synchronization
-read_on: 2026-12-12
-checked_on: 2026-12-12
+read_on: 2026-12-14
+checked_on: 2026-12-14
 etag: "6UF2R7/OC3zKiumsIYGLltJ+VI0="
 last_modified: Sat, 05 Dec 2026 09:15:48 GMT
 learn_updated_at: 2026-11-19T23:37:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/hybrid/connect/how-to-connect-password-hash-synchronization
-sha256: 858f79ce56d39ae93bf05e2742242eb13fdcba7633a65ef7e6412a67971e3a9f
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: 04d007f3539568ee4b7729e06b0c9d8fab6329ef5f7772a9c237e0a8fdef4580
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Implement password hash synchronization with Microsoft Entra Connect Sync - Microsoft Entra ID
 
@@ -255,7 +255,7 @@ If your legacy applications don't use NTLM authentication or LDAP simple binds, 
     - Generates a random AES 256-bit symmetric key.
     - Generates a random initialization vector needed for the first round of encryption.
     - Extracts Kerberos password hashes from the *supplementalCredentials* attributes.
-    - Checks the Microsoft Entra Domain Services security configuration *SyncNtlmPasswords*setting.
+    - Checks the Microsoft Entra Domain Services security configuration *SyncNtlmPasswords* setting.
         - If this setting is disabled, generates a random, high-entropy NTLM hash (different from the user's password). This hash is then combined with the exacted Kerberos password hashes from the *supplementalCredentials* attribute into one data structure.
         - If enabled, combines the value of the *unicodePwd* attribute with the extracted Kerberos password hashes from the *supplementalCredentials* attribute into one data structure.
     - Encrypts the single data structure using the AES symmetric key.

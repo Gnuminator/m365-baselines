@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/entra/id-governance/entitlement-management-reports
-read_on: 2026-12-12
-checked_on: 2026-12-12
+read_on: 2026-12-14
+checked_on: 2026-12-14
 etag: "lNbKKhvZUji2BDAVDlGhAMgAVDs="
 last_modified: Tue, 08 Dec 2026 11:00:19 GMT
 learn_updated_at: 2026-12-08T08:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/id-governance/entitlement-management-reports
-sha256: ff0d5f890966c8c82844c90efee6caee9a3ba0f8456176521988a3039ec63a46
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: 4dae38637b948151d854a844a0f026dbaa2e3f437001a4bded6f003517623192
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # View reports & logs in entitlement management - Microsoft Entra ID Governance
 
@@ -82,7 +82,7 @@ Microsoft Entra ID writes extra audit records while the request is in progress, 
 | `EntitlementManagement` | `Approve access package assignment request` | Request approved |
 | `EntitlementManagement` | `Ready to fulfill access package assignment request` | Request approved, or doesn't require approval |
 
-When a user is assigned access, Microsoft Entra ID writes an audit record for the `EntitlementManagement` category with **Activity**`Fulfill access package assignment`. The user who received the access is identified by **ActorUserPrincipalName** field.
+When a user is assigned access, Microsoft Entra ID writes an audit record for the `EntitlementManagement` category with **Activity** `Fulfill access package assignment`. The user who received the access is identified by **ActorUserPrincipalName** field.
 
 If access wasn't assigned, then Microsoft Entra ID writes an audit record for the `EntitlementManagement` category with **Activity** either `Deny access package assignment request`, if the request was denied by an approver, or `Access package assignment request timed out (no approver action taken)`, if the request timed out before an approver could approve.
 

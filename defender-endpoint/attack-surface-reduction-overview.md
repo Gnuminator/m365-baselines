@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/defender-endpoint/attack-surface-reduction-overview
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "cA6vgNkpjuGu1sFjDsqn9MaO5K8="
-last_modified: Sat, 05 Dec 2026 08:45:22 GMT
-learn_updated_at: 2026-12-05T08:32:00.0000000Z
+etag: "voQc49JtDpSC9aCAOYIIrvNQJvo="
+last_modified: Mon, 14 Dec 2026 10:35:31 GMT
+learn_updated_at: 2026-12-14T08:35:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/defender-endpoint/attack-surface-reduction-overview
 sha256: 742ea9331d7205444c460e1b5d0b408969b8a83ae11d1a6709eede04950c7163
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Attack surface reduction in Microsoft Defender for Endpoint - Microsoft Defender for Endpoint
 

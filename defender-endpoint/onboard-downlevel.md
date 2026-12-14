@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/defender-endpoint/onboard-downlevel
-read_on: 2026-12-12
-checked_on: 2026-12-12
+read_on: 2026-12-14
+checked_on: 2026-12-14
 etag: "Jo3ffzjxoNVUYj7pUmBpViYCvCg="
 last_modified: Fri, 04 Dec 2026 08:23:52 GMT
 learn_updated_at: 2026-11-17T23:36:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/defender-endpoint/onboard-downlevel
-sha256: 6d6bf88babb0ffdbbdf46f94eb307dd7a241632de9378c4ca9973d8a9e59c7dd
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: 1d26abe08a97fe098e29133297da74e19f59eb539f388ab1e904d645900fa9b8
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Onboard previous versions of Windows on Microsoft Defender for Endpoint - Microsoft Defender for Endpoint
 
@@ -38,9 +38,9 @@ A Microsoft Defender for endpoint security solution is available for Windows 7 S
 | Advanced Hunting | Hunt across events with Kusto Query Language |
 | Antivirus in Passive Mode | Allows for coexistence with non-Microsoft anti-malware solutions. |
 | Custom file indicators | Allow, block, quarantine files based on hash or certificate information |
-| Device and file response capabilities | Isolate device, block and get files, collect investigation packages, run antivirus scanNote: other response capabilities aren't supported |
-| Next-generation protection | Defender Antivirus with real-time behavior monitoring, cloud-delivered, and definition-based malware blocking and remediation. Scheduled and manually triggered scans.Note: Network Protection, Attack Surface Reduction Rules, Controlled Folder Access, and related functionality including IP and URL indicators aren't supported. |
-| Operating system and software vulnerability assessments | Defender Vulnerability Management provides insights into vulnerabilities for Windows and installed software.Note: The following functionality isn't available for Windows 7 SP1 and Windows Server 2008 R2:- Security configuration assessment- "Pending reboot" experience- Premium capabilities: security baseline assessment, browser extensions, certificate and application blocking |
+| Device and file response capabilities | Isolate device, block and get files, collect investigation packages, run antivirus scan Note: other response capabilities aren't supported |
+| Next-generation protection | Defender Antivirus with real-time behavior monitoring, cloud-delivered, and definition-based malware blocking and remediation. Scheduled and manually triggered scans. Note: Network Protection, Attack Surface Reduction Rules, Controlled Folder Access, and related functionality including IP and URL indicators aren't supported. |
+| Operating system and software vulnerability assessments | Defender Vulnerability Management provides insights into vulnerabilities for Windows and installed software. Note: The following functionality isn't available for Windows 7 SP1 and Windows Server 2008 R2:- Security configuration assessment - "Pending reboot" experience - Premium capabilities: security baseline assessment, browser extensions, certificate and application blocking |
 | Security Settings Management | Policy enforcement for Defender Antivirus capabilities. Note that only settings for available features will take effect. |
 | Sense detection sensor | Rich detection events for use in device timeline, hunting, and to generate alerts based on indicators of compromise and attack. |
 | Attack Disruption: contain device/IP | Automated attack disruption to shut down attacks leveraging lateral movement. |

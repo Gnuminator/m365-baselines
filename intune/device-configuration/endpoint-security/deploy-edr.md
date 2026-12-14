@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/intune/device-configuration/endpoint-security/deploy-edr
-read_on: 2026-12-12
-checked_on: 2026-12-12
+read_on: 2026-12-14
+checked_on: 2026-12-14
 etag: "ettqAFS2Bcnre2XT4NFsPL9gcJ0="
 last_modified: Fri, 04 Dec 2026 08:28:58 GMT
 learn_updated_at: 2026-07-01T22:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/device-configuration/endpoint-security/deploy-edr
-sha256: 65c7bbbd9bda3dfe61cc4cc824d8819f59b7e71cec16c5ffef375d9a842f6068
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: ceb6c6d2bfa3ec680837f966448500a0f9db2fbb9e57bec642a3fa7c49286a98
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Deploy endpoint detection and response policy with Intune - Microsoft Intune
 
@@ -93,7 +93,7 @@ For detailed permission guidance, see [Role-based access control for endpoint se
 
 - **Profile**: *Endpoint detection and response*
     - **Sample sharing**: Choose how devices send file samples to Defender for Endpoint.
-    - **Onboarding options**: *Auto from connector* (available when the service connection is configured) or manually add an *Onboard* or *Offboard*package.
+    - **Onboarding options**: *Auto from connector* (available when the service connection is configured) or manually add an *Onboard* or *Offboard* package.
         - Auto from connector (recommended when the service-to-service connection is configured).
         - Manual onboarding using an *Onboard* or *Offboard* package from the Defender portal.
     - **Management**: Intune-enrolled devices, or unenrolled devices through [Defender for Endpoint security settings management](../../device-security/microsoft-defender/security-settings-management).

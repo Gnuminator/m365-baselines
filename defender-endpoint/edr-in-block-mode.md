@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/defender-endpoint/edr-in-block-mode
-read_on: 2026-12-12
-checked_on: 2026-12-12
+read_on: 2026-12-14
+checked_on: 2026-12-14
 etag: "eUqTbK7FxTqZQe/ZdZwYWKb1Kd0="
 last_modified: Fri, 04 Dec 2026 03:43:40 GMT
 learn_updated_at: 2026-11-17T23:36:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/defender-endpoint/edr-in-block-mode
-sha256: d52fa64ab2661ff70a43653e44e0041661eaf2e76dbf845556662158c412ffdd
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: 3c6483ace264db913ec4041da633c0b496a2bdecab5a27f9fb1fa4e0e78dbba0
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Endpoint detection and response in block mode - Microsoft Defender for Endpoint
 
@@ -98,8 +98,8 @@ The following table lists requirements for EDR in block mode:
 | Requirement | Details |
 | --- | --- |
 | Permissions | You must have either the Global Administrator or Security Administrator role assigned in [Microsoft Entra ID](/en-us/azure/active-directory/fundamentals/active-directory-users-assign-role-azure-portal). For more information, see [Basic permissions](basic-permissions). |
-| Operating system | Devices must be running one of the following versions of Windows: - Windows 11- Windows 10 (all releases)- Windows Server 2019 or later- Windows Server, version 1803 or later- Windows Server 2016 and Windows Server 2012 R2 (with the [new unified client solution](onboard-server#functionality-in-the-modern-unified-solution-for-windows-server-2016-and-windows-server-2012-r2)) |
-| Microsoft Defender for Endpoint Plan 2 | Devices must be onboarded to Defender for Endpoint. See the following articles: - [Minimum requirements for Microsoft Defender for Endpoint](minimum-requirements)- [Onboard devices and configure Microsoft Defender for Endpoint capabilities](onboard-configure)- [Onboard Windows servers to the Defender for Endpoint service](onboard-server)- [New Windows Server 2012 R2 and 2016 functionality in the modern unified solution](onboard-server#functionality-in-the-modern-unified-solution-for-windows-server-2016-and-windows-server-2012-r2)(See [Is EDR in block mode supported on Windows Server 2016 and Windows Server 2012 R2?](edr-block-mode-faqs)) |
+| Operating system | Devices must be running one of the following versions of Windows: - Windows 11- Windows 10 (all releases) - Windows Server 2019 or later - Windows Server, version 1803 or later - Windows Server 2016 and Windows Server 2012 R2 (with the [new unified client solution](onboard-server#functionality-in-the-modern-unified-solution-for-windows-server-2016-and-windows-server-2012-r2)) |
+| Microsoft Defender for Endpoint Plan 2 | Devices must be onboarded to Defender for Endpoint. See the following articles: - [Minimum requirements for Microsoft Defender for Endpoint](minimum-requirements) - [Onboard devices and configure Microsoft Defender for Endpoint capabilities](onboard-configure) - [Onboard Windows servers to the Defender for Endpoint service](onboard-server) - [New Windows Server 2012 R2 and 2016 functionality in the modern unified solution](onboard-server#functionality-in-the-modern-unified-solution-for-windows-server-2016-and-windows-server-2012-r2) (See [Is EDR in block mode supported on Windows Server 2016 and Windows Server 2012 R2?](edr-block-mode-faqs)) |
 | Microsoft Defender Antivirus | Devices must have Microsoft Defender Antivirus installed and running in either active mode or passive mode. [Confirm Microsoft Defender Antivirus is in active or passive mode](edr-block-mode-faqs). |
 | Cloud-delivered protection | Microsoft Defender Antivirus must be configured such that [cloud-delivered protection is enabled](cloud-protection-configure). |
 | Microsoft Defender Antivirus platform | Devices must be up to date. To confirm, using PowerShell, run the [Get-MpComputerStatus](/en-us/powershell/module/defender/get-mpcomputerstatus) cmdlet as an administrator. In the **AMProductVersion** line, you should see **4.18.2001.10** or above.  To learn more, see [Manage Microsoft Defender Antivirus updates and apply baselines](microsoft-defender-antivirus-updates). |

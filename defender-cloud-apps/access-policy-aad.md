@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/defender-cloud-apps/access-policy-aad
-read_on: 2026-12-12
-checked_on: 2026-12-12
-etag: "F4lb8RFKHVmVZ6GlFjkmQJQpz6I="
-last_modified: Fri, 04 Dec 2026 05:54:10 GMT
-learn_updated_at: 2026-08-08T07:35:00.0000000Z
+read_on: 2026-12-14
+checked_on: 2026-12-14
+etag: "kj/ejKGIISDCiAzP17NTQcfHhlA="
+last_modified: Mon, 14 Dec 2026 09:44:51 GMT
+learn_updated_at: 2026-12-14T08:35:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/defender-cloud-apps/access-policy-aad
-sha256: a1c1770b201db47001ec8ce0248e5270c8bdee195f274985cac4826a0eef749c
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: 2d811d28cf254ccdd31b96ec020d2d40ed9f4496551b93a4bda2c63c3432663f
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Create access policies - Microsoft Defender for Cloud Apps
 
@@ -94,7 +94,7 @@ This procedure describes how to create a new access policy in Defender for Cloud
 
     | Name | Description |
     | --- | --- |
-    | **App** | Filters for a specific app to include in the policy. Select apps by first selecting whether they use **Automated Azure AD onboarding**, for Microsoft Entra ID apps, or **Manual onboarding**, for non-Microsoft IdP apps. Then, select the app you want to include in your filter from the list. If your non-Microsoft IdP app is missing from the list, make sure that you've onboarded it fully. For more information, see: - [Onboard non-Microsoft IdP catalog apps for Conditional Access app control](proxy-deployment-featured-idp)- [Onboard non-Microsoft IdP custom apps for Conditional Access app control](proxy-deployment-any-app-idp)If you choose not to use the **App** filter, the policy applies to all applications that are marked as **Enabled** on the **Settings &gt; Cloud Apps &gt; Connected apps &gt; Conditional Access App Control apps** page.**Note**: You might see some overlap between apps that are onboarded and apps that need manual onboarding. In case of a conflict in your filter between the apps, manually onboarded apps take precedence. |
+    | **App** | Filters for a specific app to include in the policy. Select apps by first selecting whether they use **Automated Azure AD onboarding**, for Microsoft Entra ID apps, or **Manual onboarding**, for non-Microsoft IdP apps. Then, select the app you want to include in your filter from the list. If your non-Microsoft IdP app is missing from the list, make sure that you've onboarded it fully. For more information, see: - [Onboard non-Microsoft IdP catalog apps for Conditional Access app control](proxy-deployment-featured-idp) - [Onboard non-Microsoft IdP custom apps for Conditional Access app control](proxy-deployment-any-app-idp) If you choose not to use the **App** filter, the policy applies to all applications that are marked as **Enabled** on the **Settings &gt; Cloud Apps &gt; Connected apps &gt; Conditional Access App Control apps** page. **Note**: You might see some overlap between apps that are onboarded and apps that need manual onboarding. In case of a conflict in your filter between the apps, manually onboarded apps take precedence. |
     | **Client app** | Filter for browser or mobile/desktop apps. |
     | **Device** | Filter for device tags, such as for a specific device management method, or device types, such as PC, mobile, or tablet. |
     | **IP address** | Filter per IP address or use previously assigned IP address tags. |

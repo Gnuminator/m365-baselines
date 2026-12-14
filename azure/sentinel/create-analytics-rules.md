@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/azure/sentinel/create-analytics-rules
-read_on: 2026-12-12
-checked_on: 2026-12-12
+read_on: 2026-12-14
+checked_on: 2026-12-14
 etag: "b27XTJQhqQuKne8nB07QsqaL+8Y="
 last_modified: Sat, 05 Dec 2026 09:19:57 GMT
 learn_updated_at: 2026-12-05T08:32:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/azure/sentinel/create-analytics-rules
-sha256: d73518213042e7e5eebf91c9913087a47f5a2fb65d1d1c570028a8ab8b5a021f
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: 19d171a8433c9ee8f34e1b975316e8b3f149c6a5346824650eb52484a85ea72c
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Create scheduled analytics rules in Microsoft Sentinel
 
@@ -81,10 +81,10 @@ In the Azure portal, stages appear as tabs. In the Defender portal, they appear 
     | Field | Description |
     | --- | --- |
     | **Name** | A unique name for your rule. This field supports plain text only. Any URLs included in the name should follow the [percent-encoding format](https://en.m.wikipedia.org/wiki/Percent-encoding) for them to display properly. |
-    | **Description** | A free-text description for your rule.If Microsoft Sentinel is onboarded to the Defender portal, this field supports plain text only. Any URLs included in the description should follow the percent-encoding format for them to display properly. |
-    | **Severity** | Match the impact the activity triggering the rule might have on the target environment, if the rule is a true positive.**Informational**: No impact on your system, but the information might be indicative of future steps planned by a threat actor.**Low**: The immediate impact is minimal. A threat actor would likely need to conduct multiple steps before achieving an impact on an environment.**Medium**: The threat actor could have some impact on the environment with this activity, but it would be limited in scope or require additional activity.**High**: The activity identified provides the threat actor with wide ranging access to conduct actions on the environment or is triggered by impact on the environment. |
-    | **MITRE ATT&CK** | Choose those threat activities that apply to your rule. Select from among the **MITRE ATT&CK** tactics and techniques presented in the drop-down list. You can make multiple selections.For more information on maximizing your coverage of the MITRE ATT&CK threat landscape, see [Understand security coverage by the MITRE ATT&CK® framework](mitre-coverage). |
-    | **Status** | **Enabled**: The rule runs immediately upon creation, or at a specific date and time that you set in the **Query scheduling** section (currently in PREVIEW).**Disabled**: The rule is created but doesn't run. Enable it later from your **Active rules** tab when you need it. |
+    | **Description** | A free-text description for your rule. If Microsoft Sentinel is onboarded to the Defender portal, this field supports plain text only. Any URLs included in the description should follow the percent-encoding format for them to display properly. |
+    | **Severity** | Match the impact the activity triggering the rule might have on the target environment, if the rule is a true positive. **Informational**: No impact on your system, but the information might be indicative of future steps planned by a threat actor. **Low**: The immediate impact is minimal. A threat actor would likely need to conduct multiple steps before achieving an impact on an environment. **Medium**: The threat actor could have some impact on the environment with this activity, but it would be limited in scope or require additional activity. **High**: The activity identified provides the threat actor with wide ranging access to conduct actions on the environment or is triggered by impact on the environment. |
+    | **MITRE ATT&CK** | Choose those threat activities that apply to your rule. Select from among the **MITRE ATT&CK** tactics and techniques presented in the drop-down list. You can make multiple selections. For more information on maximizing your coverage of the MITRE ATT&CK threat landscape, see [Understand security coverage by the MITRE ATT&CK® framework](mitre-coverage). |
+    | **Status** | **Enabled**: The rule runs immediately upon creation, or at a specific date and time that you set in the **Query scheduling** section (currently in PREVIEW). **Disabled**: The rule is created but doesn't run. Enable it later from your **Active rules** tab when you need it. |
 2. Select **Next: Set rule logic**.
 
 # [Defender portal](#tab/defender-portal)
@@ -111,9 +111,9 @@ Set the rule logic, including adding the Kusto query that you created.
 
     | Setting | Description / Options |
     | --- | --- |
-    | **Run query every** | Controls the **query interval**: how often the query runs.Allowed range: **5 minutes** to **14 days**. |
-    | **Lookup data from the last** | Determines the **lookback period**: the time period covered by the query.Allowed range: **5 minutes** to **14 days**.Must be longer than or equal to the query interval. |
-    | **Start running** | **Automatically**: The rule runs for the first time immediately upon being created, and after that at the query interval.**At specific time** (Preview): Set a date and time for the rule to first run, after which it runs at the query interval.Allowed range: **10 minutes** to **30 days** after the rule creation (or enablement) time. |
+    | **Run query every** | Controls the **query interval**: how often the query runs. Allowed range: **5 minutes** to **14 days**. |
+    | **Lookup data from the last** | Determines the **lookback period**: the time period covered by the query. Allowed range: **5 minutes** to **14 days**.Must be longer than or equal to the query interval. |
+    | **Start running** | **Automatically**: The rule runs for the first time immediately upon being created, and after that at the query interval. **At specific time** (Preview): Set a date and time for the rule to first run, after which it runs at the query interval. Allowed range: **10 minutes** to **30 days** after the rule creation (or enablement) time. |
 3. **Set the threshold for creating alerts.**
 
     Use the **Alert threshold** section to define the sensitivity level of the rule. For example, set a minimum threshold of 100:
@@ -130,7 +130,7 @@ Set the rule logic, including adding the Kusto query that you created.
 
     | Setting | Behavior |
     | --- | --- |
-    | **Group all events into a single alert**(default) | The rule generates a single alert every time it runs, as long as the query returns more results than the specified **alert threshold** above. This single alert summarizes all the events returned in the query results. |
+    | **Group all events into a single alert** (default) | The rule generates a single alert every time it runs, as long as the query returns more results than the specified **alert threshold** above. This single alert summarizes all the events returned in the query results. |
     | **Trigger an alert for each event** | The rule generates a unique alert for each event returned by the query. This option is useful if you want events to be displayed individually, or if you want to group them by certain parameters—by user, hostname, or something else. You can define these parameters in the query. |
 5. **Temporarily suppress rule after an alert is generated.**
 
@@ -225,7 +225,7 @@ Use the **Automated responses** tab to review existing automation rules or add n
 
     To learn more about what you can use automation rules for, see [Automate threat response in Microsoft Sentinel with automation rules](automate-incident-handling-with-automation-rules).
 
-    - Under **Alert automation (classic)**at the bottom of the screen, you see any playbooks you configured to run automatically when an alert is generated by using the old method.
+    - Under **Alert automation (classic)** at the bottom of the screen, you see any playbooks you configured to run automatically when an alert is generated by using the old method.
         - **As of June 2023**, you can't add playbooks to this list. Playbooks already listed here continue to run until this method is **deprecated, effective March 2026**.
         - If you still have any playbooks listed here, create an automation rule based on the **alert created trigger** and invoke the playbook from the automation rule. After you complete that step, select the ellipsis at the end of the line of the playbook listed here, and select **Remove**. See [Migrate your Microsoft Sentinel alert-trigger playbooks to automation rules](migrate-playbooks-to-automation-rules) for full instructions.
 

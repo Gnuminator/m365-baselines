@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/intune/device-security/compliance/ref-ios-ipados-settings
-read_on: 2026-12-12
-checked_on: 2026-12-12
+read_on: 2026-12-14
+checked_on: 2026-12-14
 etag: "H2/X22GRfeU+Tonevw44ppyinzY="
 last_modified: Fri, 04 Dec 2026 08:29:33 GMT
 learn_updated_at: 2026-07-01T22:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/device-security/compliance/ref-ios-ipados-settings
-sha256: bcf534813261f6d03d086b1ae47798e936c18362823990893b21521724c40fa7
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: 33355e742f67308846503d4171c15d0572d441866832b538b8bd77f0338c784b
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # iOS/iPadOS device compliance settings in Microsoft Intune - Microsoft Intune
 
@@ -41,11 +41,11 @@ For details about email profiles, see [configure access to organization email us
 
 ## Device health
 
-- **Jailbroken devices***Supported for iOS 17.0 and later*
+- **Jailbroken devices** *Supported for iOS 17.0 and later*
 
     - **Not configured** (*default*) - This setting isn't evaluated for compliance or noncompliance.
     - **Block** - Mark rooted (jailbroken) devices as not compliant.
-- **Require the device to be at or under the Device Threat Level***Supported for iOS 17.0 and later*
+- **Require the device to be at or under the Device Threat Level** *Supported for iOS 17.0 and later*
 
     Select the maximum allowed device threat level evaluated by your mobile threat defense service. Use this setting to take the risk assessment as a condition for compliance. Choose the allowed threat level:
 
@@ -59,16 +59,16 @@ For details about email profiles, see [configure access to organization email us
 
 ### Operating system version
 
-- **Minimum OS version***Supported for iOS 17.0 and later*
+- **Minimum OS version** *Supported for iOS 17.0 and later*
 
     A device that doesn't meet the minimum OS version requirement is considered to be noncompliant. The user can view a link with information on how to upgrade and can choose to upgrade their device. After that, they can access organization resources.
-- **Maximum OS version***Supported for iOS 17.0 and later*
+- **Maximum OS version** *Supported for iOS 17.0 and later*
 
     When a device uses an OS version later than the version in the rule, access to organization resources is blocked. The end user is asked to contact their IT administrator. The device can't access organization resources until a rule changes to allow the OS version.
-- **Minimum OS build version***Supported for iOS 17.0 and later*
+- **Minimum OS build version** *Supported for iOS 17.0 and later*
 
     When Apple publishes security updates, the build number is typically updated, not the OS version. Use this feature to specify a minimum allowed build number on the device. For Apple Rapid Security Response updates, enter the supplemental build version, such as `20E772520a`.
-- **Maximum OS build version***Supported for iOS 17.0 and later*
+- **Maximum OS build version** *Supported for iOS 17.0 and later*
 
     When Apple publishes security updates, the build number is typically updated, not the OS version. Use this feature to enter a maximum allowed build number on the device. For Apple Rapid Security Response updates, enter the supplemental build version, such as `20E772520a`.
 
@@ -96,14 +96,14 @@ After a compliance or configuration policy is applied to an iOS/iPadOS device, u
 
     - **Not configured** (*default*) - This setting isn't evaluated for compliance or noncompliance.
     - **Require** - Users must enter a password before they can access their device. iOS/iPadOS devices that use a password are encrypted.
-- **Simple passwords***Supported for iOS 17.0 and later*
+- **Simple passwords** *Supported for iOS 17.0 and later*
 
     - **Not configured** (*default*) - Users can create simple passwords like **1234** or **1111**.
     - **Block** - Users can't create simple passwords, such as **1234** or **1111**.
-- **Minimum password length***Supported for iOS 17.0 and later*
+- **Minimum password length** *Supported for iOS 17.0 and later*
 
     Enter the minimum number of digits or characters that the password must have.
-- **Required password type***Supported for iOS 17.0 and later*
+- **Required password type** *Supported for iOS 17.0 and later*
 
     Choose the password type required on the device. When set to **Not configured**, which is the default choice, Intune doesn't change or update this setting. Your options:
 
@@ -113,14 +113,14 @@ After a compliance or configuration policy is applied to an iOS/iPadOS device, u
 - **Number of non-alphanumeric characters in password** Enter the minimum number of special characters, such as `&`, `#`, `%`, `!`, and so on, that must be in the password.
 
     Setting a higher number requires the user to create a password that is more complex.
-- **Maximum minutes after screen lock before password is required***Supported for iOS 17.0 and later*
+- **Maximum minutes after screen lock before password is required** *Supported for iOS 17.0 and later*
 
     Select how much time is allowed to pass after the screen locks before users have to enter a password to access their device. Options include the default of **Not configured**, **Immediately**, and from **1 minute** to **4 hours**.
 - **Maximum minutes of inactivity until screen locks** Select the amount of idle time allowed before the device locks its screen. Options include the default of **Not configured**, **Immediately**, and from **1 minute** to **15 minutes**.
-- **Password expiration (days)***Supported for iOS 17.0 and later*
+- **Password expiration (days)** *Supported for iOS 17.0 and later*
 
     Enter how long, in days, a password is valid before the user must create a new one.
-- **Number of previous passwords to prevent reuse***Supported for iOS 17.0 and later*
+- **Number of previous passwords to prevent reuse** *Supported for iOS 17.0 and later*
 
     Enter the number of previously used passwords that can't be used. For example, if you enter 5, users can't reuse their 5 most recent passwords.
 

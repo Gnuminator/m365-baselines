@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/entra/identity/devices/how-to-hybrid-join
-read_on: 2026-12-12
-checked_on: 2026-12-12
+read_on: 2026-12-14
+checked_on: 2026-12-14
 etag: "3LB+CmWvZxkx43T457MURMr2jj8="
 last_modified: Tue, 08 Dec 2026 08:41:36 GMT
 learn_updated_at: 2026-12-08T08:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/devices/how-to-hybrid-join
-sha256: 68fc2ee45684d7498fb003e8136aa87dab72b702d9ab9161168905c0120d2e28
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: a79752f7e06128e8d06c7c6b17bc9d5663c1c5136992e993de326bfe11232270
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Configure Microsoft Entra hybrid join - Microsoft Entra ID
 
@@ -16,7 +16,7 @@ Bringing your devices to Microsoft Entra ID maximizes user productivity through 
 
 ## Prerequisites
 
-- [Microsoft Entra Connect](https://www.microsoft.com/download/details.aspx?id=47594)version 1.1.819.0 or later.
+- [Microsoft Entra Connect](https://www.microsoft.com/download/details.aspx?id=47594) version 1.1.819.0 or later.
     - Don't exclude the default device attributes from your Microsoft Entra Connect Sync configuration. To learn more about default device attributes synced to Microsoft Entra ID, see [Attributes synchronized by Microsoft Entra Connect](../hybrid/connect/reference-connect-sync-attributes-synchronized#windows-10).
     - If the computer objects of the devices you want to be Microsoft Entra hybrid joined belong to specific organizational units (OUs), configure the correct OUs to sync in Microsoft Entra Connect. To learn more about how to sync computer objects by using Microsoft Entra Connect, see [Organizational unit–based filtering](../hybrid/connect/how-to-connect-sync-configure-filtering#organizational-unitbased-filtering).
 - [Hybrid Identity Administrator](../role-based-access-control/permissions-reference#hybrid-identity-administrator) credentials for your Microsoft Entra tenant.
@@ -76,7 +76,7 @@ Configure Microsoft Entra hybrid join by using Microsoft Entra Connect for a man
 
 A federated environment should have an identity provider that supports the following requirements. If you have a federated environment using Active Directory Federation Services (AD FS), then the below requirements are already supported.
 
-- **WS-Trust protocol:**This protocol is required to authenticate the Microsoft Entra hybrid joined devices with Microsoft Entra ID. When you're using AD FS, you need to enable the following WS-Trust endpoints:
+- **WS-Trust protocol:** This protocol is required to authenticate the Microsoft Entra hybrid joined devices with Microsoft Entra ID. When you're using AD FS, you need to enable the following WS-Trust endpoints:
     - `/adfs/services/trust/2005/windowstransport`
     - `/adfs/services/trust/13/windowstransport`
     - `/adfs/services/trust/2005/usernamemixed`
@@ -121,7 +121,7 @@ Some organizations might not be able to use Microsoft Entra Connect to configure
 
 For organizations in [Azure Government](https://azure.microsoft.com/global-infrastructure/government/), Microsoft Entra hybrid join requires devices to have access to the following Microsoft resources from inside your organization's network:
 
-- `https://enterpriseregistration.windows.net`**and**`https://enterpriseregistration.microsoftonline.us`
+- `https://enterpriseregistration.windows.net` **and** `https://enterpriseregistration.microsoftonline.us`
 - `https://login.microsoftonline.us`
 - `https://device.login.microsoftonline.us`
 - `https://autologon.microsoft.us` (If you use or plan to use seamless SSO)

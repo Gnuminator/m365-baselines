@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/entra/global-secure-access/reference-current-known-limitations
-read_on: 2026-12-12
-checked_on: 2026-12-12
+read_on: 2026-12-14
+checked_on: 2026-12-14
 etag: "2G/P59K82rQzHcfT73O24b4y+dc="
 last_modified: Sat, 05 Dec 2026 09:07:30 GMT
 learn_updated_at: 2026-12-05T08:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/global-secure-access/reference-current-known-limitations
-sha256: 0cefb741417852b0023c00286db17783f49afda86a663da4c1c7a1df515d4505
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: 713592234c6a6bf604042411caeaf3d1bd6c4359110ada7338f571c6dcd6558e
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Known Limitations for Global Secure Access - Global Secure Access
 
@@ -31,8 +31,8 @@ The Global Secure Access client doesn't currently support secure DNS in its diff
 
 DNS uses port 53 UDP for name resolution. Some browsers have their own DNS client that also supports port 53 TCP. The Global Secure Access client doesn't currently support DNS port 53 TCP. As a mitigation, disable the browser's DNS client by setting the following registry values:
 
-- Microsoft Edge`[HKEY_LOCAL_MACHINE\SOFTWARE\Policies\Microsoft\Edge]    "BuiltInDnsClientEnabled"=dword:00000000`
-- Chrome`[HKEY_CURRENT_USER\Software\Policies\Google\Chrome]    "BuiltInDnsClientEnabled"=dword:00000000` Also, add browsing `chrome://flags` and disable `Async DNS resolver`.
+- Microsoft Edge `[HKEY_LOCAL_MACHINE\SOFTWARE\Policies\Microsoft\Edge]    "BuiltInDnsClientEnabled"=dword:00000000`
+- Chrome `[HKEY_CURRENT_USER\Software\Policies\Google\Chrome]    "BuiltInDnsClientEnabled"=dword:00000000` Also, add browsing `chrome://flags` and disable `Async DNS resolver`.
 
 #### Name Resolution Policy Table rules in Group Policy not supported
 
@@ -209,7 +209,7 @@ For Office 365 and Microsoft Entra to detect the device's true source IP, consid
 
 #### Virtualization support with UTM
 
-- If the network is in **bridged**mode and Global Secure Access client is installed on the host machine:
+- If the network is in **bridged** mode and Global Secure Access client is installed on the host machine:
     - If the Global Secure Access client is installed on the virtual machine, network traffic of the virtual machine is subject to its local policy. The host machine's policy doesn't affect the forwarding profile on the virtual machine.
     - If the Global Secure Access client *isn't* installed on the virtual machine, network traffic of the virtual machine is bypassed.
 - The Global Secure Access client doesn't support network **shared** mode because it might block the network traffic of the virtual machine.

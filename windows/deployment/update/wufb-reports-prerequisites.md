@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/windows/deployment/update/wufb-reports-prerequisites
-read_on: 2026-12-12
-checked_on: 2026-12-12
+read_on: 2026-12-14
+checked_on: 2026-12-14
 etag: "9Huem2D9CimzVTUalGSvPIsXun0="
 last_modified: Fri, 04 Dec 2026 15:34:23 GMT
 learn_updated_at: 2025-10-02T15:02:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/windows/deployment/update/wufb-reports-prerequisites
-sha256: 1cf44384ae8384f708f3e1569aae374423419de4bbd1c5c637a0a99ee34354dd
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: 5395aff9ad1f4940f34519d06b180d09cc5e256b417c1a00f1c0950ffcad97fa
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Prerequisites for Windows Update for Business reports - Windows Update for Business reports
 
@@ -37,7 +37,7 @@ To [enroll](wufb-reports-enable#bkmk_enroll) into Windows Update for Business re
 
 - [Intune Administrator](/en-us/azure/active-directory/roles/permissions-reference#intune-administrator) Microsoft Entra role
 - [Windows Update deployment administrator](/en-us/azure/active-directory/roles/permissions-reference#windows-update-deployment-administrator) Microsoft Entra role
-- [Policy and profile manager](/en-us/mem/intune/fundamentals/role-based-access-control#built-in-roles)Microsoft Intune role
+- [Policy and profile manager](/en-us/mem/intune/fundamentals/role-based-access-control#built-in-roles) Microsoft Intune role
     - Microsoft Intune RBAC roles don't allow access to the Microsoft 365 admin center
 
 **Azure roles that allow access to the Log Analytics workspace**
@@ -115,14 +115,14 @@ Devices must be able to contact the following endpoints in order to authenticate
 
 | **Endpoint** | **Function** |
 | --- | --- |
-| `*v10c.events.data.microsoft.com``eu-v10c.events.data.microsoft.com` for tenants with billing address in the [EU Data Boundary](/en-us/privacy/eudb/eu-data-boundary-learn) | Connected User Experience and Diagnostic component endpoint for Windows 10, version 1803 and later. DeviceCensus.exe must run on a regular cadence and contact this endpoint in order to receive most information for Windows Update for Business reports. |
-| `umwatsonc.events.data.microsoft.com``eu-watsonc.events.data.microsoft.com` for tenants with billing address in the [EU Data Boundary](/en-us/privacy/eudb/eu-data-boundary-learn) | Windows Error Reporting (WER), used to provide more advanced error reporting if certain Feature Update deployment failures occur. |
+| `*v10c.events.data.microsoft.com` `eu-v10c.events.data.microsoft.com` for tenants with billing address in the [EU Data Boundary](/en-us/privacy/eudb/eu-data-boundary-learn) | Connected User Experience and Diagnostic component endpoint for Windows 10, version 1803 and later. DeviceCensus.exe must run on a regular cadence and contact this endpoint in order to receive most information for Windows Update for Business reports. |
+| `umwatsonc.events.data.microsoft.com` `eu-watsonc.events.data.microsoft.com` for tenants with billing address in the [EU Data Boundary](/en-us/privacy/eudb/eu-data-boundary-learn) | Windows Error Reporting (WER), used to provide more advanced error reporting if certain Feature Update deployment failures occur. |
 | `v10.vortex-win.data.microsoft.com` | Connected User Experience and Diagnostic component endpoint for Windows 10, version 1709 or earlier. |
 | `settings-win.data.microsoft.com` | Used by Windows components and applications to dynamically update their configuration. Required for Windows Update functionality. |
 | `adl.windows.com` | Required for Windows Update functionality. |
 | `oca.telemetry.microsoft.com` | Online Crash Analysis, used to provide device-specific recommendations and detailed errors if there are certain crashes. |
 | `login.live.com` | This endpoint facilitates your Microsoft account access and is required to create the primary identifier we use for devices. Without this service, devices aren't visible in the solution. The Microsoft Account Sign-in Assistant service must also be running (wlidsvc). |
-| `ceuswatcab01.blob.core.windows.net``ceuswatcab02.blob.core.windows.net``eaus2watcab01.blob.core.windows.net``eaus2watcab02.blob.core.windows.net``weus2watcab01.blob.core.windows.net``weus2watcab02.blob.core.windows.net` | Azure blob data storage. |
+| `ceuswatcab01.blob.core.windows.net` `ceuswatcab02.blob.core.windows.net` `eaus2watcab01.blob.core.windows.net` `eaus2watcab02.blob.core.windows.net` `weus2watcab01.blob.core.windows.net` `weus2watcab02.blob.core.windows.net` | Azure blob data storage. |
 
 Note
 

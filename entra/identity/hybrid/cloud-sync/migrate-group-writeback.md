@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/entra/identity/hybrid/cloud-sync/migrate-group-writeback
-read_on: 2026-12-12
-checked_on: 2026-12-12
+read_on: 2026-12-14
+checked_on: 2026-12-14
 etag: "AeMLSmjCwBIRRrbF57nmsywFkF0="
 last_modified: Tue, 08 Dec 2026 12:19:38 GMT
 learn_updated_at: 2026-12-08T08:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/hybrid/cloud-sync/migrate-group-writeback
-sha256: 2d130f65a18cd3ee4b0feac227d17ac0a09b787ac2dd3246ee91ade1b85fee80
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: 1935275780af2b2938611077d8a629c220d83dbee918984952874e0fb5b77353
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Migrate Microsoft Entra Connect Sync Group Writeback v2 to Microsoft Entra Cloud Sync - Microsoft Entra ID
 
@@ -59,13 +59,13 @@ Mail-enabled groups and distribution lists written back to Active Directory cont
 
 By default, Microsoft Entra Connect Sync uses the following format when naming groups are written back:
 
-- **Default format:**`CN=Group_<guid>,OU=<container>,DC=<domain component>`
-- **Example:**`CN=Group_3a5c3221-c465-48c0-95b8-e9305786a271,OU=WritebackContainer,DC=Contoso,DC=com`
+- **Default format:** `CN=Group_<guid>,OU=<container>,DC=<domain component>`
+- **Example:** `CN=Group_3a5c3221-c465-48c0-95b8-e9305786a271,OU=WritebackContainer,DC=Contoso,DC=com`
 
 To make it easier to find groups being written back from Microsoft Entra ID to Active Directory, Microsoft Entra Connect Sync added an option to write back the group name by using the cloud display name. To use this option, select **Writeback Group Distinguished Name with Cloud Display Name** during initial setup of Group Writeback v2. If this feature is enabled, Microsoft Entra Connect uses the following new format instead of the default format:
 
-- **New format:**`CN=<display name>_<last 12 digits of object ID>,OU=<container>,DC=<domain component>`
-- **Example:**`CN=Sales_e9305786a271,OU=WritebackContainer,DC=contoso,DC=com`
+- **New format:** `CN=<display name>_<last 12 digits of object ID>,OU=<container>,DC=<domain component>`
+- **Example:** `CN=Sales_e9305786a271,OU=WritebackContainer,DC=contoso,DC=com`
 
 By default, Microsoft Entra Cloud Sync uses the new format, even if the Writeback Group Distinguished Name with Cloud Display Name feature isn't enabled in Microsoft Entra Connect Sync. If you use the default Microsoft Entra Connect Sync naming and then migrate the group so that it's managed by Microsoft Entra Cloud Sync, the group is renamed to the new format. Use the following section to allow Microsoft Entra Cloud Sync to use the default format from Microsoft Entra Connect.
 

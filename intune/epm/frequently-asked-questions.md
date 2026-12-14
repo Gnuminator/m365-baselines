@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/intune/epm/frequently-asked-questions
-read_on: 2026-12-12
-checked_on: 2026-12-12
+read_on: 2026-12-14
+checked_on: 2026-12-14
 etag: "1EPSa6FMeT0PW6v369MZrBU0va8="
 last_modified: Fri, 04 Dec 2026 08:29:52 GMT
 learn_updated_at: 2026-07-01T22:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/epm/frequently-asked-questions
-sha256: 5a81484267fdaf222202f85ce8c763922a721fb85b47b67c9bb669da16b32d50
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: 17c2a88adfa3937c9a4f4eea8ae3f3112b00a28e7a063137f4ec708ef01eec49
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Frequently asked questions for Endpoint Privilege Management - Microsoft Intune
 
@@ -33,7 +33,7 @@ Endpoint Privilege Management doesn't manage elevation requests by users that ha
 
 ### What files can be elevated to administrator?
 
-Endpoint Privilege Management supports executable files with `.exe``.msi` extensions and `.ps1` PowerShell scripts.
+Endpoint Privilege Management supports executable files with `.exe` `.msi` extensions and `.ps1` PowerShell scripts.
 
 ### Why doesn't 'Run with elevated access" show on start menu items?
 

@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/defender-endpoint/device-discovery
-read_on: 2026-12-12
-checked_on: 2026-12-12
-etag: "B4ANmuFaZm+H65VcZryJimBZ1Jo="
-last_modified: Sat, 05 Dec 2026 08:37:25 GMT
-learn_updated_at: 2026-12-05T08:32:00.0000000Z
+read_on: 2026-12-14
+checked_on: 2026-12-14
+etag: "sext71gYuQt+Dvncam0IT4rNjAo="
+last_modified: Mon, 14 Dec 2026 08:57:19 GMT
+learn_updated_at: 2026-12-14T08:35:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/defender-endpoint/device-discovery
-sha256: c988ffea2c4a39a9444666c374d08dba78bd1046bffe5351b4997ac2c13fb10a
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: 4c6f8b117be4632e499aceccf06eddf3576a492ad36f1df387c75458350498c6
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Microsoft Defender for Endpoint device discovery overview - Microsoft Defender for Endpoint
 
@@ -55,8 +55,8 @@ You select the device discovery mode in the **System** &gt; **Settings** &gt; **
 
 | Mode | Description | How it works | Considerations and actions | Use cases and recommendations |
 | --- | --- | --- | --- | --- |
-| Standard scan (default) | Active scan that enriches device data and discovers more devices using network protocols and active scanning. | - Uses common discovery protocols and multicast queries to find devices.- Actively scans observed devices for more information.- Scans devices when characteristics change, typically no more than once every three weeks. | - Active scanning can generate up to 50KB of traffic between the onboarded device and the scanned device per attempt.- Standard discovery uses various PowerShell scripts to actively scan devices in the network. These PowerShell scripts are signed by Microsoft, and are executed from the following location: `C:\ProgramData\Microsoft\Windows Defender Advanced Threat Protection\Downloads\*.ps`. For example, `C:\ProgramData\Microsoft\Windows Defender Advanced Threat Protection\Downloads\UnicastScannerV1.1.0.ps1`.- To customize which devices perform standard discovery, see [Control which devices perform standard discovery](configure-device-discovery#control-which-devices-perform-standard-discovery).- To exclude targets from standard discovery, see [Exclude devices](configure-device-discovery#exclude-devices-from-standard-discovery). | - Highly recommended for building a reliable and coherent device inventory.- In almost all cases, organizations should have no security concerns around enabling standard discovery. For more information, see Security considerations for standard discovery. |
-| Basic scan | Passive scan that collects network events and device information without sending probes. | - Passively collects events and extracts device information from all network traffic seen by onboarded devices.- Uses the **SenseNDR.exe** binary for passive network data collection.- No network traffic is initiated by the scan. | Because device discovery uses passive methods to discover devices in the network, any device that communicates with your onboarded devices in the corporate network can be discovered and listed in the inventory. You can exclude devices from standard (active) scans only. | - Recommended for sensitive/legacy networks.- Provides limited visibility of unmanaged endpoints. |
+| Standard scan (default) | Active scan that enriches device data and discovers more devices using network protocols and active scanning. | - Uses common discovery protocols and multicast queries to find devices. - Actively scans observed devices for more information. - Scans devices when characteristics change, typically no more than once every three weeks. | - Active scanning can generate up to 50KB of traffic between the onboarded device and the scanned device per attempt. - Standard discovery uses various PowerShell scripts to actively scan devices in the network. These PowerShell scripts are signed by Microsoft, and are executed from the following location: `C:\ProgramData\Microsoft\Windows Defender Advanced Threat Protection\Downloads\*.ps`. For example, `C:\ProgramData\Microsoft\Windows Defender Advanced Threat Protection\Downloads\UnicastScannerV1.1.0.ps1`.- To customize which devices perform standard discovery, see [Control which devices perform standard discovery](configure-device-discovery#control-which-devices-perform-standard-discovery).- To exclude targets from standard discovery, see [Exclude devices](configure-device-discovery#exclude-devices-from-standard-discovery). | - Highly recommended for building a reliable and coherent device inventory. - In almost all cases, organizations should have no security concerns around enabling standard discovery. For more information, see Security considerations for standard discovery. |
+| Basic scan | Passive scan that collects network events and device information without sending probes. | - Passively collects events and extracts device information from all network traffic seen by onboarded devices. - Uses the **SenseNDR.exe** binary for passive network data collection. - No network traffic is initiated by the scan. | Because device discovery uses passive methods to discover devices in the network, any device that communicates with your onboarded devices in the corporate network can be discovered and listed in the inventory. You can exclude devices from standard (active) scans only. | - Recommended for sensitive/legacy networks. - Provides limited visibility of unmanaged endpoints. |
 
 ### Security considerations for standard discovery
 
@@ -165,7 +165,7 @@ To manage device discovery options, see [Manage device discovery](configure-devi
 | Device inventory integration | Yes | Unified view of onboarded and discovered devices. Filter, assess, and take action in inventory. | **Assets** &gt; **Devices** | [Review devices that aren't onboarded](assess-devices#monitor-non-onboarded-devices-in-the-device-inventory) |
 | Network list management | Yes | Monitors corporate networks, ignores non-corporate by default. Can monitor/ignore specific networks. | **System** &gt; **Settings** &gt; **Device discovery** &gt; **Monitored networks** | [Network list management](configure-device-discovery#view-and-manage-monitored-networks) |
 | Exclusions | No | Exclude IPs or device groups from scans. | **System** &gt; **Settings** &gt; **Device discovery** &gt; **Exclusions** | [Exclude devices](configure-device-discovery#exclude-devices-from-standard-discovery) |
-| Authenticated network scans | No | - Discover and classify network infrastructure devices that cannot be onboarded.- Schedule scans and define scan targets beyond the default subnet. | **System** &gt; **Settings** &gt; **Device discovery** &gt; **Device discovery** &gt; **Authenticated scans** | [Set up authenticated network scans](network-devices) |
+| Authenticated network scans | No | - Discover and classify network infrastructure devices that cannot be onboarded. - Schedule scans and define scan targets beyond the default subnet. | **System** &gt; **Settings** &gt; **Device discovery** &gt; **Device discovery** &gt; **Authenticated scans** | [Set up authenticated network scans](network-devices) |
 | OT/IoT device discovery | No | Integrate with Defender for IoT to discover OT and enterprise IoT devices. | **System** &gt; **Settings** &gt; **Device discovery** &gt; **Enterprise IoT** | [Onboard Defender for IoT in the Defender portal](/en-us/defender-for-iot/get-started) |
 | Vulnerability assessment | Yes | Assess vulnerabilities on discovered devices and get remediation guidance. For example, search for **SSH** to find recommendations on SSH vulnerabilities related to unmanaged devices. | **Exposure management &gt; Recommendations** | [Vulnerability management overview](/en-us/defender-vulnerability-management/defender-vulnerability-management) |
 | Advanced hunting on discovered devices | Yes | Use advanced hunting queries to investigate discovered devices, their activities, and related threats. | **Advanced hunting** | [Use advanced hunting on discovered devices](assess-devices#use-advanced-hunting-on-discovered-devices) |

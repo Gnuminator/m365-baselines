@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/defender-endpoint/enable-network-protection
-read_on: 2026-12-12
-checked_on: 2026-12-12
-etag: "p63cUUIGPAjDDQnL/kWilInuPxM="
-last_modified: Sat, 05 Dec 2026 09:21:56 GMT
-learn_updated_at: 2026-12-05T08:32:00.0000000Z
+read_on: 2026-12-14
+checked_on: 2026-12-14
+etag: "zs8uftZpcQ3uzYG3G0r4MUGVbak="
+last_modified: Mon, 14 Dec 2026 09:16:20 GMT
+learn_updated_at: 2026-12-14T08:35:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/defender-endpoint/enable-network-protection
-sha256: 0c8f57efc54c36b3ec9b81becf76bfc3db4c9132d672f369df542f42934b88de
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: 96a72b161370dcaac2f87ff1460023a8d8ccccaae4686c2ef450be32724362db
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Turn on network protection - Microsoft Defender for Endpoint
 
@@ -71,7 +71,7 @@ When you create the policy, use these specific settings:
 
 When you create or modify the policy, use these specific settings on the **Configuration settings** tab:
 
-- **Enable network protection** in the **Defender**section: Select one of the following values:
+- **Enable network protection** in the **Defender** section: Select one of the following values:
     - **Enabled (block mode)**: Blocks connections to malicious or suspicious domains.
     - **Enabled (audit mode)**: Records network protection events without blocking connections.
     - **Disabled**: Turns off network protection.
@@ -139,7 +139,7 @@ The Policy configuration service provider (CSP) enables organizations to configu
 
 Configure network protection by using the [EnableNetworkProtection](/en-us/windows/client-management/mdm/policy-csp-defender#defender-enablenetworkprotection) CSP with the following settings:
 
-**OMA-URI path**: `./Device/Vendor/MSFT/Policy/Config/Defender/EnableNetworkProtection`**Data type**: Integer**Value**:
+**OMA-URI path**: `./Device/Vendor/MSFT/Policy/Config/Defender/EnableNetworkProtection` **Data type**: Integer **Value**:
 
 - `0`: Network protection is disabled.
 - `1`: Network protection is enabled in block mode.

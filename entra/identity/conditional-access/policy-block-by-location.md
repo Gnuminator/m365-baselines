@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/entra/identity/conditional-access/policy-block-by-location
-read_on: 2026-12-12
-checked_on: 2026-12-12
+read_on: 2026-12-14
+checked_on: 2026-12-14
 etag: "jbD3/p0OTxYOUsvRWU+s8Qgi/zI="
 last_modified: Sat, 05 Dec 2026 09:53:17 GMT
 learn_updated_at: 2026-04-07T22:13:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/conditional-access/policy-block-by-location
-sha256: 375abce96673e679c417c56c04d8df42583356010a9f3d52a0444bbaef87cff3
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: dfc72afc0ee50df479c80d7f3bcdde547acb36af009f74bb9c287fe3b20462f1
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Conditional Access - Block access by location - Microsoft Entra ID
 
@@ -25,7 +25,7 @@ Conditional Access policies are enforced after first-factor authentication is co
 3. Choose the type of location to create.
     - **Countries location** or **IP ranges location**.
     - Give your location a name.
-4. Provide the **IP ranges** or select the **Countries/Regions**for the location you're specifying.
+4. Provide the **IP ranges** or select the **Countries/Regions** for the location you're specifying.
     - If you select IP ranges, you can optionally **Mark as trusted location**.
     - If you choose Countries/Regions, you can optionally choose to include unknown areas.
 5. Select **Create**
@@ -57,7 +57,7 @@ After confirming your settings using [policy impact or report-only mode](concept
 
 Conditional Access policies are powerful tools. We recommend excluding the following accounts from your policies:
 
-- **Emergency access** or **break-glass**accounts to prevent lockout due to policy misconfiguration. In the unlikely scenario where all administrators are locked out, your emergency access administrative account can be used to sign in and recover access.
+- **Emergency access** or **break-glass** accounts to prevent lockout due to policy misconfiguration. In the unlikely scenario where all administrators are locked out, your emergency access administrative account can be used to sign in and recover access.
     - More information can be found in the article, [Manage emergency access accounts in Microsoft Entra ID](../role-based-access-control/security-emergency-access).
 - **Service accounts** and **Service principals**, such as the Microsoft Entra Connect Sync Account. Service accounts are noninteractive accounts that aren't tied to any specific user. They're typically used by backend services to allow programmatic access to applications, but they're also used to sign in to systems for administrative purposes. Calls made by service principals aren't blocked by Conditional Access policies scoped to users. Use Conditional Access for workload identities to define policies that target service principals.
     - If your organization uses these accounts in scripts or code, replace them with [managed identities](../managed-identities-azure-resources/overview).

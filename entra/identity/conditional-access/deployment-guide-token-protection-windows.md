@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/entra/identity/conditional-access/deployment-guide-token-protection-windows
-read_on: 2026-12-12
-checked_on: 2026-12-12
+read_on: 2026-12-14
+checked_on: 2026-12-14
 etag: "EpJ5iZDRaDNHZA/GUTlSwIn0xyQ="
 last_modified: Sat, 05 Dec 2026 08:52:59 GMT
 learn_updated_at: 2026-11-02T23:36:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/conditional-access/deployment-guide-token-protection-windows
-sha256: ed32fd9848e4de0f56b2608226077a794aad52119674d5bfcdb33ad93ead3fea
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: f11df2e6fb9fe51a186292249e504e1da7d4ccd301d31204491fe8a3da99cde8
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Token Protection Deployment Guide - Windows - Microsoft Entra ID
 
@@ -175,7 +175,7 @@ Use Microsoft Entra sign-in log to verify the outcome of a token protection enfo
 5. Under **Session Controls** check to see if the policy requirements were satisfied or not.
 6. To find more details about the binding state of the request, select the pane **Basic Info** and see the field **Token Protection - Sign In Session**. Possible values are:
     1. Bound: the request was using bound protocols. Some sign-ins might include multiple requests, and all requests must be bound to satisfy the token protection policy. Even if an individual request appears to be bound, it doesn't ensure compliance with the policy if other requests are unbound. To see all requests for a sign-in, you can filter all requests for a specific user or look by correlation ID.
-    2. Unbound: the request wasn't using bound protocols. Possible `statusCodes`when request is unbound are:
+    2. Unbound: the request wasn't using bound protocols. Possible `statusCodes` when request is unbound are:
         1. 1002: The request is unbound due to the lack of Microsoft Entra ID device state.
         2. 1003: The request is unbound because the Microsoft Entra ID device state doesn't satisfy Conditional Access policy requirements for token protection. This error could be due to an unsupported device registration type, or the device wasn't registered using fresh sign-in credentials.
         3. 1005: The request is unbound for other unspecified reasons.

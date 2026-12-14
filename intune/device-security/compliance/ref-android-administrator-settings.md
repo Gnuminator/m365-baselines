@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/intune/device-security/compliance/ref-android-administrator-settings
-read_on: 2026-12-12
-checked_on: 2026-12-12
+read_on: 2026-12-14
+checked_on: 2026-12-14
 etag: "vbXZtgPwxxAhn2XUsXEuxL6CsNk="
 last_modified: Fri, 04 Dec 2026 21:45:28 GMT
 learn_updated_at: 2026-07-01T22:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/device-security/compliance/ref-android-administrator-settings
-sha256: 221af2ccbfb196a5d4bd148369b358282be283de473873038f14e572a94cb6f7
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: 82d4f0bf3d5176bac7207ea18d16549e43d56993a2d12b9e2fdd2b3a9beb384a
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # View the Android device administrator compliance settings for Microsoft Intune compliance policies - Microsoft Intune
 
@@ -44,7 +44,7 @@ Settings in this article are organized by the sections that appear in the admin 
 
 ## Device health
 
-- **Devices managed with device administrator***Device administrator* capabilities are superseded by Android Enterprise.
+- **Devices managed with device administrator** *Device administrator* capabilities are superseded by Android Enterprise.
 
     - **Not configured** (*default*)
     - **Block** - Blocking device administrator guides users to move to Android Enterprise Personally Owned and Corporate Owned Work Profile management to regain access.
@@ -107,14 +107,14 @@ To configure Google Play Protect settings by using app protection policies, see 
 
 ### Encryption
 
-- **Require encryption of data storage on device***Supported on Android 11 and earlier, or Samsung KNOX Android 14 and earlier*.
+- **Require encryption of data storage on device** *Supported on Android 11 and earlier, or Samsung KNOX Android 14 and earlier*.
 
     - **Not configured** (*default*) - This setting isn't evaluated for compliance or noncompliance.
     - **Require** - Encrypt data storage on your devices. Devices are encrypted when you choose the **Require a password to unlock mobile devices** setting.
 
 ### Device security
 
-- **Block apps from unknown sources***Supported on Android 4.0 to Android 7.x. Not supported by Android 8.0 and later.*
+- **Block apps from unknown sources** *Supported on Android 4.0 to Android 7.x. Not supported by Android 8.0 and later.*
 
     - **Not configured** (*default*) - This setting isn't evaluated for compliance or noncompliance.
     - **Block** - Block devices with **Security &gt; Unknown Sources** enabled sources (*supported on Android 4.0 through Android 7.x. Not supported on Android 8.0 and later.*).
@@ -132,11 +132,11 @@ To configure Google Play Protect settings by using app protection policies, see 
         - Has the default runtime environment installed
         - Is properly signed
         - Isn't in debug-mode
-- **Block USB debugging on device***(Supported on Android 4.2 or later)*
+- **Block USB debugging on device** *(Supported on Android 4.2 or later)*
 
     - **Not configured** (*default*) - This setting isn't evaluated for compliance or noncompliance.
     - **Block** - Prevent devices from using the USB debugging feature.
-- **Minimum security patch level***(Supported on Android 8.0 or later)*
+- **Minimum security patch level** *(Supported on Android 8.0 or later)*
 
     Select the oldest security patch level a device can have. Devices that aren't at least at this patch level are noncompliant. Enter the date in the `YYYY-MM-DD` format.
 
@@ -161,15 +161,15 @@ To configure Google Play Protect settings by using app protection policies, see 
 
 *The following settings are supported on Android 10 or later, but not on Knox.*
 
-- **Password complexity***This setting is supported on Android 10 or later, but not on Samsung Knox. On devices that run Android 9 and earlier or Samsung Knox, settings for the password length and type override this setting for complexity*.
+- **Password complexity** *This setting is supported on Android 10 or later, but not on Samsung Knox. On devices that run Android 9 and earlier or Samsung Knox, settings for the password length and type override this setting for complexity*.
 
     Specify the required password complexity.
 
-    - **None***(default)* - No password required.
+    - **None** *(default)* - No password required.
     - **Low**- The password satisfies one of the following conditions:
         - Pattern
         - Numeric PIN has a repeating (4444) or ordered (1234, 4321, 2468) sequence.
-    - **Medium**- The password satisfies one of the following conditions:
+    - **Medium** - The password satisfies one of the following conditions:
         - Numeric PIN doesn't have a repeating (4444) or ordered (1234, 4321, 2468) sequence, and has minimum length of 4.
         - Alphabetic, with a minimum length of 4.
         - Alphanumeric, with a minimum length of 4.

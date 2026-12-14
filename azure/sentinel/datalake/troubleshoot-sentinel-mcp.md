@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/azure/sentinel/datalake/troubleshoot-sentinel-mcp
-read_on: 2026-12-12
-checked_on: 2026-12-12
+read_on: 2026-12-14
+checked_on: 2026-12-14
 etag: "5hNrDJPUhY7JmWdnySoLSdFmI0M="
 last_modified: Sat, 05 Dec 2026 09:20:07 GMT
 learn_updated_at: 2026-12-05T08:32:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/azure/sentinel/datalake/troubleshoot-sentinel-mcp
-sha256: 91e9980a62a14a0f7d8398a52b12feade1db26de76153775b4d4857cb58d69c5
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: 2cd07fd4967c11f9d09674283755b10dde3714377f507eae966382cdb852f64a
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Best Practices and Troubleshooting for Microsoft Sentinel MCP Tool Collection - Microsoft Security
 
@@ -35,7 +35,7 @@ The following table lists common issues you might encounter while interacting wi
 | I'm consistently getting an `HTTP 404 Resource not found` error when adding the MCP server in Visual Studio Code | There are multiple possible root causes for this issue:<br>- Your tenant isn't registered<br>- Your tenant isn't attached to a Microsoft Sentinel data lake workspace<br>- Your user account doesn't have access to a Microsoft Sentinel data lake workspace | Check if you're onboarded to the data lake or the products the tool needs access (for example, Microsoft Sentinel or Microsoft Defender). For more information, see [Get started with Microsoft Sentinel MCP server](sentinel-mcp-get-started). |
 | My prompts don't yield any results | There are multiple possible root causes for this issue:<br>- The Microsoft Sentinel table doesn't exist<br>- Your query is too specific to match any table<br>- The workspace ID you used is invalid<br>- You don't have permission to access the tables | - Navigate to Lake explorer and search for the noncustom table. If noncustom tables exist, open a support ticket so we can investigate further.<br>- Try broadening your search for relevant tables.<br>- Use the `list_workspaces` tool to find all workspaces you have access to. Use a valid workspace ID to run your tools against.<br>- Contact your Microsoft Sentinel admin to give you permissions. |
 | I'm getting a `HTTP 403 Unauthorized to access account` error. | The MCP client doesn't support MCP auth | If you're using Visual Studio Code, try upgrading to the latest version. |
-| I'm signing in as a guest, but Visual Studio Code is generating a token for my home tenant. How do I force my MCP server to authenticate against my actual tenant? | This is a known issue in Visual Studio Code.If this issue happens when trying to use triage tools, it's because they don't support multi-tenancy. | - Add a new header called `x-mcp-client-tenant-id` to your MCP server definition. For example:<br><br>    ```<br>    "Sentinel-mcp-server": {   "type": "http",   "url": "<URL>”,   "headers": {      "x-mcp-client-tenant-id" : "<tenant_id>"   }}<br>    ```<br>- Use an account that belongs to that home tenant. |
+| I'm signing in as a guest, but Visual Studio Code is generating a token for my home tenant. How do I force my MCP server to authenticate against my actual tenant? | This is a known issue in Visual Studio Code. If this issue happens when trying to use triage tools, it's because they don't support multi-tenancy. | - Add a new header called `x-mcp-client-tenant-id` to your MCP server definition. For example:<br><br>    ```<br>    "Sentinel-mcp-server": {   "type": "http",   "url": "<URL>”,   "headers": {      "x-mcp-client-tenant-id" : "<tenant_id>"   }}<br>    ```<br>- Use an account that belongs to that home tenant. |
 | I don't see my default workspace in the `list_workspaces` tool. How do I query data from my default workspace? | System tables don't have a valid workspace ID | Append your prompt to specifically mention your default workspace. For example, add the following line in your prompt: `Use 'default' as the workspaceId.` |
 
 ### Debugging GitHub Copilot agent for troubleshooting support

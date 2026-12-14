@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/entra/external-id/invitation-email-elements
-read_on: 2026-12-12
-checked_on: 2026-12-12
+read_on: 2026-12-14
+checked_on: 2026-12-14
 etag: "R14opIHEs0JtZelv8tIc8qBEL+4="
 last_modified: Sat, 05 Dec 2026 09:50:22 GMT
 learn_updated_at: 2026-06-12T17:51:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/external-id/invitation-email-elements
-sha256: 1d56cbf660c7820d32e1e4e5dce973478dd540bc854dab2aa4ffad508223f26f
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: 3e9b57b7c32c24270b9a6b4c5f758a40402dcb95da56f5d8875671636dc2b9be
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # About B2B Invitations - Microsoft Entra External ID
 
@@ -28,7 +28,7 @@ The subject line of the email follows this pattern: `username` invited you to co
 
 ### From address
 
-The From address follows this pattern: Microsoft Invitations on behalf of `primary domain``<invites@<primary domain>.onmicrosoft.com>`. For example, if Megan Bowen invites you from Contoso, the From address is: "Microsoft Invitations on behalf of Contoso invites@Contoso.onmicrosoft.com."
+The From address follows this pattern: Microsoft Invitations on behalf of `primary domain` `<invites@<primary domain>.onmicrosoft.com>`. For example, if Megan Bowen invites you from Contoso, the From address is: "Microsoft Invitations on behalf of Contoso invites@Contoso.onmicrosoft.com."
 
 Before December 2025, invitations originate from Microsoft Invitations invites@microsoft.
 

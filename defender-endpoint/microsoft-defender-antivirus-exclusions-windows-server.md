@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/defender-endpoint/microsoft-defender-antivirus-exclusions-windows-server
-read_on: 2026-12-12
-checked_on: 2026-12-12
+read_on: 2026-12-14
+checked_on: 2026-12-14
 etag: "rGUzD143yl3y4i7MMRLH0+BrpSs="
 last_modified: Fri, 04 Dec 2026 02:58:32 GMT
 learn_updated_at: 2026-11-17T23:36:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/defender-endpoint/microsoft-defender-antivirus-exclusions-windows-server
-sha256: 41a4e8d2252e3c5656e25dffd850b8132ecc47aa2194fabf75cbb0acc60f4cbf
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: d510bf614319c5faf290bad4d36b5ae5205c9be829a70319d18a0482e3824d19
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Microsoft Defender Antivirus exclusions on Windows Server - Microsoft Defender for Endpoint
 
@@ -118,16 +118,16 @@ Note
 
 The following exclusions are automatically configured when you install the Active Directory Domain Services (AD DS) role:
 
-- **NTDS database files**: The registry key `HKEY_LOCAL_MACHINE\System\CurrentControlSet\Services\NTDS\Parameters\DSA Database File`specifies the location.
+- **NTDS database files**: The registry key `HKEY_LOCAL_MACHINE\System\CurrentControlSet\Services\NTDS\Parameters\DSA Database File` specifies the location.
     - `%windir%\Ntds\ntds.dit`
     - `%windir%\Ntds\ntds.pat`
-- **AD DS transaction log files**: The registry key `HKEY_LOCAL_MACHINE\System\CurrentControlSet\Services\NTDS\Parameters\Database Log Files Path`specifies the location.
+- **AD DS transaction log files**: The registry key `HKEY_LOCAL_MACHINE\System\CurrentControlSet\Services\NTDS\Parameters\Database Log Files Path` specifies the location.
     - `%windir%\Ntds\EDB*.log`
     - `%windir%\Ntds\Res*.log`
     - `%windir%\Ntds\Edb*.jrs`
     - `%windir%\Ntds\Ntds*.pat`
     - `%windir%\Ntds\TEMP.edb`
-- **NTDS working folder**: The registry key `HKEY_LOCAL_MACHINE\System\CurrentControlSet\Services\NTDS\Parameters\DSA Working Directory`specifies the location.
+- **NTDS working folder**: The registry key `HKEY_LOCAL_MACHINE\System\CurrentControlSet\Services\NTDS\Parameters\DSA Working Directory` specifies the location.
     - `%windir%\Ntds\Temp.edb`
     - `%windir%\Ntds\Edb.chk`
 - **Process exclusions for AD DS and AD DS-related support files**:
@@ -204,7 +204,7 @@ The following exclusions are automatically configured when you install the Print
 - **File exclusions**:
     - `*.shd`
     - `*.spl`
-- **Folder exclusions**: The registry key `HKEY_LOCAL_MACHINE\SYSTEM\CurrentControlSet\Control\Print\Printers\DefaultSpoolDirectory`specifies the location.
+- **Folder exclusions**: The registry key `HKEY_LOCAL_MACHINE\SYSTEM\CurrentControlSet\Control\Print\Printers\DefaultSpoolDirectory` specifies the location.
     - `%systemroot%\system32\spool\printers\*`
 - **Process exclusions**:
     - `spoolsv.exe`

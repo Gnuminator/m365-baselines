@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/entra/identity/hybrid/connect/how-to-connect-pta-quick-start
-read_on: 2026-12-12
-checked_on: 2026-12-12
+read_on: 2026-12-14
+checked_on: 2026-12-14
 etag: "oc7lgxQpT6Nmqdfk0cCYG+aFZYc="
 last_modified: Sat, 05 Dec 2026 09:54:11 GMT
 learn_updated_at: 2026-05-08T22:24:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/hybrid/connect/how-to-connect-pta-quick-start
-sha256: d5645546755d4bd82721175bd3d06e78153e134f8794a3b6efbc33f10144e56e
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: 86c2ba91edecaddeb57a33ffa46b3ba45a42d8a24afbd21245a3ab9b08ff2452
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Microsoft Entra pass-through authentication - Quickstart - Microsoft Entra ID
 
@@ -139,7 +139,7 @@ To begin, follow these instructions to download the Authentication Agent softwar
 
 Note
 
-You can also directly [download the Authentication Agent software](https://aka.ms/getauthagent). Review and accept the Authentication Agent's [Terms of Service](https://aka.ms/authagenteula)*before* installing it.
+You can also directly [download the Authentication Agent software](https://aka.ms/getauthagent). Review and accept the Authentication Agent's [Terms of Service](https://aka.ms/authagenteula) *before* installing it.
 
 There are two ways to deploy a standalone Authentication Agent:
 

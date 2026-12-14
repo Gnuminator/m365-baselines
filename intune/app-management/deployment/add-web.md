@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/intune/app-management/deployment/add-web
-read_on: 2026-12-12
-checked_on: 2026-12-12
+read_on: 2026-12-14
+checked_on: 2026-12-14
 etag: "k5DlD1sFbG9QXVrWgAlCUP3JieE="
 last_modified: Fri, 04 Dec 2026 02:43:45 GMT
 learn_updated_at: 2026-11-17T23:35:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/app-management/deployment/add-web
-sha256: da8bcf1336154469962b60ae64a8b83a6b8e2a486069f8094ede6581765e506c
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: 8128cd0fa62adf8af475149ce6377cf10b8e7b797c016ac66f3f10231d182638
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Add Web Apps to Microsoft Intune - Microsoft Intune
 
@@ -34,7 +34,7 @@ To add an app to Intune as a shortcut to an app on the web, do the following:
 2. Select **Apps** &gt; **All Apps** &gt; **Create**.
 3. For Android, in the **Select app type** pane, select **Android** for **Platform**, **Web link** for **Category**, and **Web link** for **App type**. For other platforms, in the **Select app type** pane, under the **Other** types, select **Web link**. Other options include **iOS/iPadOS web clip**, **macOS web clip**, and **Windows web link**.
 4. Click **Select**. The **Add app** steps are displayed.
-5. On the **App information**page, add the following information:
+5. On the **App information** page, add the following information:
     - **Name**: Enter the name of the app as it is to be displayed in the company portal.
 
         Note

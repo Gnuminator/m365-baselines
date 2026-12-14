@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/entra/identity/managed-identities-azure-resources/managed-identity-best-practice-recommendations
-read_on: 2026-12-12
-checked_on: 2026-12-12
+read_on: 2026-12-14
+checked_on: 2026-12-14
 etag: "h9Xkn8s94yfq5Uu5vhO0OhAstrU="
 last_modified: Sat, 05 Dec 2026 08:40:44 GMT
 learn_updated_at: 2026-02-19T18:10:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/managed-identities-azure-resources/managed-identity-best-practice-recommendations
-sha256: 1e10cd9dd76e3cd902fea040dfba2a64c51e5868d3bac687bbdb2a10ddb7a01f
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: 62d9db607587777eb7a84e4382b74c4615955c2f9ce43cf6aa522de147a05501
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Best practice recommendations for managed system identities - Managed identities for Azure resources
 
@@ -30,10 +30,10 @@ If you require that each resource has its own identity, or have resources that r
 
 | Scenario | Recommendation | Notes |
 | --- | --- | --- |
-| Rapid creation of resources (for example, ephemeral computing) with managed identities | User-assigned identity | If you attempt to create multiple managed identities in a short space of time – for example, deploying multiple virtual machines each with their own system-assigned identity - you may exceed the rate limit for Microsoft Entra object creations, and the request fails with an HTTP 429 error. If resources are being created or deleted rapidly, you may also exceed the limit on the number of resources in Microsoft Entra ID if using system-assigned identities. While a deleted system-assigned identity is no longer accessible by any resource, it counts towards your limit until fully purged after 30 days.Deploying the resources associated with a single user-assigned identity require the creation of only one Service Principal in Microsoft Entra ID, avoiding the rate limit. Using a single identity that is created in advance reduces the risk of replication delays that could occur if multiple resources are created each with their own identity.Read more about the [Azure subscription service limits](/en-us/azure/azure-resource-manager/management/azure-subscription-service-limits#managed-identity-limits). |
+| Rapid creation of resources (for example, ephemeral computing) with managed identities | User-assigned identity | If you attempt to create multiple managed identities in a short space of time – for example, deploying multiple virtual machines each with their own system-assigned identity - you may exceed the rate limit for Microsoft Entra object creations, and the request fails with an HTTP 429 error. If resources are being created or deleted rapidly, you may also exceed the limit on the number of resources in Microsoft Entra ID if using system-assigned identities. While a deleted system-assigned identity is no longer accessible by any resource, it counts towards your limit until fully purged after 30 days. Deploying the resources associated with a single user-assigned identity require the creation of only one Service Principal in Microsoft Entra ID, avoiding the rate limit. Using a single identity that is created in advance reduces the risk of replication delays that could occur if multiple resources are created each with their own identity. Read more about the [Azure subscription service limits](/en-us/azure/azure-resource-manager/management/azure-subscription-service-limits#managed-identity-limits). |
 | Replicated resources/applications | User-assigned identity | Resources that carry out the same task – for example, duplicated web servers or identical functionality running in an app service and in an application on a virtual machine – typically require the same permissions. By using the same user-assigned identity, fewer role assignments are required which reduces the management overhead. The resources don't have to be of the same type. |
 | Compliance | User-assigned identity | If your organization requires that all identity creation must go through an approval process, using a single user-assigned identity across multiple resources requires fewer approvals than system-assigned Identities, which are created as new resources are created. |
-| Access required before a resource is deployed | User-assigned identity | Some resources may require access to certain Azure resources as part of their deployment.In this case, a system-assigned identity may not be created in time so a preexisting user-assigned identity should be used. |
+| Access required before a resource is deployed | User-assigned identity | Some resources may require access to certain Azure resources as part of their deployment. In this case, a system-assigned identity may not be created in time so a preexisting user-assigned identity should be used. |
 | Audit Logging | System-assigned identity | If you need to log which specific resource carried out an action, rather than which identity, use a system-assigned identity. |
 | Permissions Lifecycle Management | System-assigned identity | If you require that the permissions for a resource be removed along with the resource, use a system-assigned identity. |
 

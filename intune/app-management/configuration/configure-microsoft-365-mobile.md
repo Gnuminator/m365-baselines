@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/intune/app-management/configuration/configure-microsoft-365-mobile
-read_on: 2026-12-12
-checked_on: 2026-12-12
+read_on: 2026-12-14
+checked_on: 2026-12-14
 etag: "gupZ5jhRFecxBkU1+O2ygRSHhs0="
 last_modified: Fri, 04 Dec 2026 08:44:06 GMT
 learn_updated_at: 2026-09-10T22:35:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/app-management/configuration/configure-microsoft-365-mobile
-sha256: 4cf3235cc2b93fec6e48c040607c357bf24a8569ad31d33d7c3a341189619b41
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: a8d3100dd82a0f5c78b4ff988cac4045017826d50e2e5a218a83f5e27dcc141e
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Manage Microsoft 365 (Office) for iOS and Android With Intune - Microsoft Intune
 
@@ -114,7 +114,7 @@ By default, Microsoft 365 (Office) for iOS and Android enables users to create S
 
 | Key | Value |
 | --- | --- |
-| com.microsoft.office.NotesCreationEnabled | **true** (default) enables Sticky Notes creation for the work or school account**false** disables Sticky Notes creation for the work or school account |
+| com.microsoft.office.NotesCreationEnabled | **true** (default) enables Sticky Notes creation for the work or school account **false** disables Sticky Notes creation for the work or school account |
 
 ### Set add-ins preference
 
@@ -122,13 +122,13 @@ For iOS/iPadOS devices running Office, you (as the admin) can set whether Micros
 
 | Key | Value |
 | --- | --- |
-| com.microsoft.office.OfficeWebAddinDisableAllCatalogs | **true** (default) disables the entire add-in platform**false** enables the add-in platform |
+| com.microsoft.office.OfficeWebAddinDisableAllCatalogs | **true** (default) disables the entire add-in platform **false** enables the add-in platform |
 
 If you need to enable or disable the Microsoft 365 (Office) Store portion of the platform for iOS devices, you can use the following key.
 
 | Key | Value |
 | --- | --- |
-| com.microsoft.office.OfficeWebAddinDisableOMEXCatalog | **true** (default) disables only the Microsoft 365 (Office) Store portion of the platform**false** enables the Microsoft 365 (Office) Store portion of the platform**NOTE:** Sideloaded will continue to work. |
+| com.microsoft.office.OfficeWebAddinDisableOMEXCatalog | **true** (default) disables only the Microsoft 365 (Office) Store portion of the platform **false** enables the Microsoft 365 (Office) Store portion of the platform **NOTE:** Sideloaded will continue to work. |
 
 For more information about adding configuration keys, see [Add app configuration policies for managed iOS/iPadOS devices](configure-managed-ios).
 
@@ -145,7 +145,7 @@ To manage these, you can use the following key:
 
 | Key | Value |
 | --- | --- |
-| com.microsoft.office.officemobile.TeamsApps.IsAllowed | **true** (default) enables Teams apps on Microsoft 365 (Office) for iOS and Android**false** disables Teams apps on Microsoft 365 (Office) for iOS and Android |
+| com.microsoft.office.officemobile.TeamsApps.IsAllowed | **true** (default) enables Teams apps on Microsoft 365 (Office) for iOS and Android **false** disables Teams apps on Microsoft 365 (Office) for iOS and Android |
 
 This key can be used both by managed devices and managed apps.
 
@@ -159,7 +159,7 @@ This setting is only applicable to the Microsoft 365 (Office) app on Android. To
 
 | Key | Value |
 | --- | --- |
-| com.microsoft.intune.mam.IntuneMAMOnly.AllowOfflineCachingWhenSaveAsBlocked | **false** (default) disables offline caching when **Save As to local storage** is blocked**true** enables offline caching when **Save As to local storage** is blocked |
+| com.microsoft.intune.mam.IntuneMAMOnly.AllowOfflineCachingWhenSaveAsBlocked | **false** (default) disables offline caching when **Save As to local storage** is blocked **true** enables offline caching when **Save As to local storage** is blocked |
 
 ### Enable or disable Microsoft 365 Feed for iOS and Android
 
@@ -169,7 +169,7 @@ To manage the Microsoft 365 Feed, you can use the following key:
 
 | Key | Value |
 | --- | --- |
-| com.microsoft.office.officemobile.Feed.IsAllowed | **true** (default) Feed is enabled for the tenant**false** disables Feed for the tenant |
+| com.microsoft.office.officemobile.Feed.IsAllowed | **true** (default) Feed is enabled for the tenant **false** disables Feed for the tenant |
 
 This key can be used by managed devices and managed apps.
 

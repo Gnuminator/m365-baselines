@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/azure/sentinel/soc-optimization/soc-optimization-access
-read_on: 2026-12-12
-checked_on: 2026-12-12
-etag: "XjSy3/CRnPF0vZutsHaNqjdJBgM="
-last_modified: Sat, 05 Dec 2026 09:20:38 GMT
+read_on: 2026-12-14
+checked_on: 2026-12-14
+etag: "5lr+bdSTNOWO5hJVSYvgauGb10Y="
+last_modified: Mon, 14 Dec 2026 09:16:17 GMT
 learn_updated_at: 2026-12-05T08:32:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/azure/sentinel/soc-optimization/soc-optimization-access
-sha256: 03634d042380efadae0cd7e7b603514e3cb9cbb9dc37b1ff23dc016f8319dde5
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: c08ae189c2eb06772b69aacbe6beca616170e00cc12228bc24d0b98b78d6dafd
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Optimize security operations
 
@@ -103,7 +103,7 @@ SOC optimization recommendations are calculated every 24 hours. Each optimizatio
 
 Filter the optimizations based on optimization type, or search for a specific optimization title using the search box on the side. Optimization types include:
 
-- **Coverage**: Includes recommendations to help you close coverage gaps against specific threats and tighten your ingestion rates against data that doesn't provide security value. Coverage recommendations include:
+- **Coverage** : Includes recommendations to help you close coverage gaps against specific threats and tighten your ingestion rates against data that doesn't provide security value. Coverage recommendations include:
     - **Threat-based recommendations** for adding security controls to help close coverage gaps for various types of attacks.
     - **AI MITRE ATT&CK recommendations** for adding tagging recommendations to help close coverage gaps for various types of attacks, based on the MITRE ATT&CK framework.
     - **Risk-based recommendations** for adding security controls to help close coverage gaps for various types of business risks.

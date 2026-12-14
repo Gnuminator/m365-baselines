@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/entra/id-governance/privileged-identity-management/pim-how-to-configure-security-alerts
-read_on: 2026-12-12
-checked_on: 2026-12-12
+read_on: 2026-12-14
+checked_on: 2026-12-14
 etag: "kkkMwRWBXauuzoEUfe4OjzgwNkE="
 last_modified: Sat, 05 Dec 2026 09:51:21 GMT
 learn_updated_at: 2026-04-24T05:08:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/id-governance/privileged-identity-management/pim-how-to-configure-security-alerts
-sha256: 417a3e1c16098adb32d1ef99223f0c9a2793b5cc74d52b8c2e5bb37be3e0725f
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: 3c2a39ee2a6d89344f9e3e283126b78e1278c9bd8e77a268d6c5adb4af553b42
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Security alerts for Microsoft Entra roles in PIM - Microsoft Entra ID Governance
 
@@ -120,7 +120,7 @@ Severity: **Low**
 | --- | --- |
 | **Why do I get this alert?** | Multiple activations to the same privileged role by the same user is a sign of an attack. |
 | **How to fix?** | Review the users in the list and ensure that the [activation duration](pim-how-to-change-default-settings) for their privileged role is set long enough for them to perform their tasks. |
-| **Prevention** | Ensure that the [activation duration](pim-how-to-change-default-settings) for privileged roles is set long enough for users to perform their tasks.[Require multifactor authentication](pim-how-to-change-default-settings) for privileged roles that have accounts shared by multiple administrators. |
+| **Prevention** | Ensure that the [activation duration](pim-how-to-change-default-settings) for privileged roles is set long enough for users to perform their tasks. [Require multifactor authentication](pim-how-to-change-default-settings) for privileged roles that have accounts shared by multiple administrators. |
 | **In-portal mitigation action** | N/A |
 | **Trigger** | Triggered if a user activates the same privileged role multiple times within a specified period. You can configure both the time period and the number of activations. |
 | **Activation renewal timeframe** | This setting specifies in days, hours, minutes, and seconds the time period you want to use to track suspicious renewals. |

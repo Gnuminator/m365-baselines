@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/intune/device-configuration/endpoint-security/monitor-encryption
-read_on: 2026-12-12
-checked_on: 2026-12-12
+read_on: 2026-12-14
+checked_on: 2026-12-14
 etag: "AevUAibeSxnBUGaDWiA2aPmOdtw="
 last_modified: Fri, 04 Dec 2026 05:47:32 GMT
 learn_updated_at: 2026-11-11T08:32:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/device-configuration/endpoint-security/monitor-encryption
-sha256: f7235fdf7a3b268a2f83c680be6383b2b63f93654a291539133558585bd6ee54
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: 19317fb25876a77588b67b114990ead96f108e5c8b9e1fb8cb70f64fa9c9925a
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # View report details for encryption status of devices managed with Microsoft Intune - Microsoft Intune
 
@@ -41,7 +41,7 @@ The Encryption report pane displays a list of the devices you manage with high-l
 - **Device name** – The name of the device.
 - **OS** – The device platform, such as Windows or macOS.
 - **OS version** – The version of Windows or macOS on the device.
-- **TPM version***(applies to Windows only)* – The version of the Trusted Platform Module (TPM) chip detected on the Windows device.
+- **TPM version** *(applies to Windows only)* – The version of the Trusted Platform Module (TPM) chip detected on the Windows device.
 
     For more information on how we query the TPM version, see [DeviceStatus CSP - TPM Specification](/en-us/windows/client-management/mdm/devicestatus-csp#devicestatus-tpm-specificationversion).
 - **Encryption readiness** – An evaluation of the devices readiness to support an applicable encryption technology, like BitLocker or FileVault encryption. Devices are identified as:

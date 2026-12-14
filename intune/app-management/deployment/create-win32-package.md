@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/intune/app-management/deployment/create-win32-package
-read_on: 2026-12-12
-checked_on: 2026-12-12
+read_on: 2026-12-14
+checked_on: 2026-12-14
 etag: "GOKC/mnRsC1jA6CU6stgfY1DeuA="
 last_modified: Fri, 04 Dec 2026 03:08:47 GMT
 learn_updated_at: 2026-11-12T23:35:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/app-management/deployment/create-win32-package
-sha256: fe5657d0af7937cbc407ffd5ceb7d5cea170352edc60b5b1779a6e4c5e09dfcf
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: 228937294896a47074d2ec03ebbdd3b59a20488c61bb10406270cfd29b080cdf
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Prepare a Win32 App to Be Uploaded to Microsoft Intune - Microsoft Intune
 
@@ -73,6 +73,6 @@ If you run `IntuneWinAppUtil.exe` from the command window without parameters, th
 
 When you're generating an *.intunewin* file, put any files you need to reference into a subfolder of the setup folder. Then, use a relative path to reference the specific file you need. For example:
 
-**Setup source folder:***c:\testapp\v1.0***License file:***c:\testapp\v1.0\licenses\license.txt*
+**Setup source folder:** *c:\testapp\v1.0* **License file:** *c:\testapp\v1.0\licenses\license.txt*
 
 Refer to the *license.txt* file by using the relative path *licenses\license.txt*.

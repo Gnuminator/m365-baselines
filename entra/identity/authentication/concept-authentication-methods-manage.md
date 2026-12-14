@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/entra/identity/authentication/concept-authentication-methods-manage
-read_on: 2026-12-12
-checked_on: 2026-12-12
+read_on: 2026-12-14
+checked_on: 2026-12-14
 etag: "ENGNqdMj489LYKybIwVaO/UKaqg="
 last_modified: Sat, 05 Dec 2026 08:52:31 GMT
 learn_updated_at: 2026-11-17T08:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/authentication/concept-authentication-methods-manage
-sha256: 96300351581bec74178cd634c6974c59503d9c8cb7cc370869c70a64143cf814
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: 4c4d9727ec21703bb93c83d1bfa25e5b80e6abe2b74f9140524ff63fbc6ecbbc
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Authentication methods policy - Microsoft Entra ID
 
@@ -170,9 +170,9 @@ The following table describes each option.
 
 | Option | Description |
 | --- | --- |
-| Pre-migration | The Authentication methods policy is used only for authentication.Legacy policy settings are respected. |
-| Migration in Progress | The Authentication methods policy is used for authentication and SSPR.Legacy policy settings are respected. |
-| Migration Complete | Only the Authentication methods policy is used for authentication and SSPR.Legacy policy settings are ignored. |
+| Pre-migration | The Authentication methods policy is used only for authentication. Legacy policy settings are respected. |
+| Migration in Progress | The Authentication methods policy is used for authentication and SSPR. Legacy policy settings are respected. |
+| Migration Complete | Only the Authentication methods policy is used for authentication and SSPR. Legacy policy settings are ignored. |
 
 Tenants are set to either Pre-migration or Migration in Progress by default, depending on their tenant's current state. If you start in Pre-migration, you can move to any of the states at any time. If you started in Migration in Progress, you can move between Migration in Progress and Migration Complete at any time, but won't be allowed to move to Pre-migration. If you move to Migration Complete, and then choose to roll back to an earlier state, we'll ask why so we can evaluate performance of the product.
 

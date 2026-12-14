@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/defender-xdr/advanced-hunting-limits
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "TvqkB9JohHt5MHO/Dplv71yoKJY="
-last_modified: Sat, 05 Dec 2026 08:47:50 GMT
-learn_updated_at: 2026-12-05T08:32:00.0000000Z
+etag: "2c//1Xvgsmeta5khvd+YR5cNzwA="
+last_modified: Mon, 14 Dec 2026 08:49:21 GMT
+learn_updated_at: 2026-12-14T08:35:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/defender-xdr/advanced-hunting-limits
 sha256: bce8eff96f713670988431aea739ae4066b71dc9523e54daa24ee141c8ed4f51
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Use the advanced hunting query resource report - Microsoft Defender XDR
 

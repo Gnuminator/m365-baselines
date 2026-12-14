@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/intune/app-management/deployment/add-store-android
-read_on: 2026-12-12
-checked_on: 2026-12-12
+read_on: 2026-12-14
+checked_on: 2026-12-14
 etag: "Mmve2tAomsHQeycr5qktV9wT/rw="
 last_modified: Fri, 04 Dec 2026 08:23:24 GMT
 learn_updated_at: 2026-11-17T23:35:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/app-management/deployment/add-store-android
-sha256: 45e280b659a57902dab44ec72c057b2ced7cac7ec1d808db84b3643c54571288
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: ef82f0dc4e2c63029d81d914d0ce05701aaf2ad1e357a4cefed7d8511b0cf0de
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Add Android Store Apps to Microsoft Intune - Microsoft Intune
 
@@ -23,7 +23,7 @@ You can add an Android store app to Intune from the portal by doing the followin
 3. In the **Select app type** pane, select **Android** for **Platform**, **Store app** for **Category**, and **Android Store app** for **App type**.
 4. Click **Select**. The **Add app** steps are displayed.
 5. To configure the **App information** for the Android app, navigate to the [Google Play store](https://play.google.com/store) and search for the app you want to deploy. Display the app page and make a note of the app details.
-6. In the **App information**page, add the app details:
+6. In the **App information** page, add the app details:
     - **Name**: Enter the name of the app as it is to be displayed in the company portal. Make sure that any app name that you use is unique. If an app name is duplicated, only one name is displayed to users in the company portal.
     - **Description**: Enter a description for the app. This description is displayed to users in the company portal.
     - **Publisher**: Enter the name of the publisher of the app.

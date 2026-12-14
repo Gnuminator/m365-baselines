@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/azure/sentinel/automation/generate-playbook
-read_on: 2026-12-12
-checked_on: 2026-12-12
+read_on: 2026-12-14
+checked_on: 2026-12-14
 etag: "UGj9ZhBsCwE/p19qMpNq1rB1IkQ="
 last_modified: Sat, 05 Dec 2026 09:19:50 GMT
 learn_updated_at: 2026-12-05T08:32:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/azure/sentinel/automation/generate-playbook
-sha256: a40406d0f70a82b3fea89c74787f137ed319dc558d8e7ad86084ed6cd3d56ea3
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: 083334a97852337d23e550c0130ac4f2b2d8d758bedad07d69340b48a1627003
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Generate playbooks using AI in Microsoft Sentinel
 
@@ -120,7 +120,7 @@ After you register the app, create the integration profile in the Microsoft Defe
     | **Authentication method** | **OAuth2** |
     | **Client ID** | Paste the Application (client) ID you copied earlier |
     | **Client secret** | Paste the client secret Value you copied earlier |
-    | **Token endpoint** | `https://login.microsoftonline.com/{TENANT_ID}/oauth2/v2.0/token`(Replace {TENANT\_ID} with your Directory (tenant) ID) |
+    | **Token endpoint** | `https://login.microsoftonline.com/{TENANT_ID}/oauth2/v2.0/token` (Replace {TENANT\_ID} with your Directory (tenant) ID) |
     | **Scopes** | `https://graph.microsoft.com/.default` |
 
     [![Screenshot of the Integration Profile creation page in Microsoft Sentinel.](media/generate-playbook/integration-profile.png)](media/generate-playbook/integration-profile.png#lightbox)

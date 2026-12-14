@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/intune/whats-new
-read_on: 2026-12-12
-checked_on: 2026-12-12
-etag: "FphPmNGdUBml9bQxZOdsOk7E0ew="
-last_modified: Tue, 08 Dec 2026 23:39:46 GMT
-learn_updated_at: 2026-12-08T23:35:00.0000000Z
+read_on: 2026-12-14
+checked_on: 2026-12-14
+etag: "Wjrke2sS/sRhtj8vWpDkLuHyYhQ="
+last_modified: Mon, 14 Dec 2026 18:39:27 GMT
+learn_updated_at: 2026-12-14T18:35:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/whats-new/
-sha256: fd1a15433ecf250e7f9b97d97a9979d3a235bae99a01bdaec3dab03aa21b5156
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: e1df5e78bce23cb505de17f3c5a6a138756aaae6f6132afb477fb736e0af87b4
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # What's new in Microsoft Intune - Microsoft Intune
 
@@ -34,6 +34,18 @@ For new information about Windows Autopilot solutions, see:
 - [Windows Autopilot: What's new](/en-us/autopilot/whats-new)
 
 You can use RSS to be notified when this page is updated. For more information, see [How to use the docs](../fundamentals/use-docs#notifications).
+
+## Week of December 7, 2026
+
+### Advanced capabilities (formerly "Microsoft Intune Suite")
+
+#### New Remote Help for Windows attended version available
+
+Remote Help for Windows version 5.2.1284.0 for attended support is now available. This release includes stability and user experience improvements.
+
+Applies to:
+
+- Windows
 
 ## Week of November 30, 2026
 
@@ -1557,7 +1569,7 @@ After the initial 2604 release, we made the following improvements:
 
 #### Microsoft Windows 11 STIG SCAP Benchmark audit baseline
 
-Intune now includes a STIG audit baseline that assesses Windows devices against the recommended configurations defined in the Security Technical Implementation Guides (STIGs) published by the Defense Information Systems Agency (DISA). The initial baseline audits against the **Microsoft Windows 11 STIG SCAP Benchmark***Version 2, Release 7 (benchmark date: January 5, 2026)*.
+Intune now includes a STIG audit baseline that assesses Windows devices against the recommended configurations defined in the Security Technical Implementation Guides (STIGs) published by the Defense Information Systems Agency (DISA). The initial baseline audits against the **Microsoft Windows 11 STIG SCAP Benchmark** *Version 2, Release 7 (benchmark date: January 5, 2026)*.
 
 Unlike other Intune security baselines that configure and enforce settings, the STIG audit baseline is audit-only. It evaluates the current state of a device's configuration and generates detailed audit reports without changing any configured settings, helping organizations demonstrate compliance with DoD security recommendations. Audit results have a documented mapping to NIST XCCDF result categories for formal DISA compliance reporting, and Graph API support enables programmatic data retrieval and cross-tenant assessment aggregation.
 
@@ -2142,7 +2154,7 @@ Plan to make the following changes before **January 19, 2026**:
 - For tenants with policies targeted to iOS apps:
 
     - Notify your users that they need to upgrade to the latest version of the Microsoft apps. You can find the latest version of the apps in the [App store](https://www.apple.com/app-store/). For example, you can find the latest version of Microsoft Teams [here](https://apps.apple.com/app/microsoft-teams/id1113153706) and Microsoft Outlook [here](https://apps.apple.com/app/microsoft-outlook/id951937596).
-    - Additionally, you can enable the following [conditional launch](../app-management/protection/ref-settings-ios#conditional-launch)settings:
+    - Additionally, you can enable the following [conditional launch](../app-management/protection/ref-settings-ios#conditional-launch) settings:
         - The **Min SDK version** setting to block users if the app is using Intune SDK for iOS older than 20.8.0.
         - The **Min app version** setting to warn users on older Microsoft apps. Note, this setting must be in a policy targeted to only the targeted app.
 - For tenants with policies targeted to Android apps:

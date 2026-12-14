@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/azure/sentinel/stix-objects-api
-read_on: 2026-12-12
-checked_on: 2026-12-12
+read_on: 2026-12-14
+checked_on: 2026-12-14
 etag: "I5vBLXyxTReBecUOqinjh8NYuH0="
 last_modified: Sat, 05 Dec 2026 08:47:48 GMT
 learn_updated_at: 2026-12-05T08:32:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/azure/sentinel/stix-objects-api
-sha256: e559ecd47817da98d7ee268d129f2d55d1d397520feb63d2bf643880feeae7e6
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: 809f7e9944f0e081a39788b26a7b2cede5db8f7c19f858950c8723eb792e3e26
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Import threat intelligence with the upload API - Microsoft Sentinel
 
@@ -88,7 +88,7 @@ API versioning: `api-version=2024-02-01-preview` Endpoint: `https://api.ti.senti
 
 #### Request header
 
-`Authorization`: Contains the OAuth2 bearer token`Content-Type`: `application/json`
+`Authorization`: Contains the OAuth2 bearer token `Content-Type`: `application/json`
 
 #### Request body
 
@@ -169,15 +169,15 @@ All the objects you import with the upload API share these common properties.
 | `spec_version` (optional) | string | STIX object version. This value is required in the STIX specification, but since this API only supports STIX 2.0 and 2.1, when this field isn't set, the API defaults to `2.0` |
 | `type` (required) | string | The value of this property *must* be a supported STIX object. |
 | `created` (required) | timestamp | See section [3.2](https://docs.oasis-open.org/cti/stix/v2.1/cs01/stix-v2.1-cs01.html#_xzbicbtscatx) for specifications of this common property. |
-| `created_by_ref` (optional) | string | The created\_by\_ref property specifies the ID property of the entity that created this object.If this attribute is omitted, the source of this information is undefined. For object creators who wish to remain anonymous, keep this value undefined. |
+| `created_by_ref` (optional) | string | The created\_by\_ref property specifies the ID property of the entity that created this object. If this attribute is omitted, the source of this information is undefined. For object creators who wish to remain anonymous, keep this value undefined. |
 | `modified` (required) | timestamp | See section [3.2](https://docs.oasis-open.org/cti/stix/v2.1/cs01/stix-v2.1-cs01.html#_xzbicbtscatx) for specifications of this common property. |
-| `revoked` (optional) | boolean | Revoked objects are no longer considered valid by the object creator. Revoking an object is permanent; future versions of the object with this `id`*must not* be created.The default value of this property is false. |
+| `revoked` (optional) | boolean | Revoked objects are no longer considered valid by the object creator. Revoking an object is permanent; future versions of the object with this `id` *must not* be created. The default value of this property is false. |
 | `labels` (optional) | list of strings | The `labels` property specifies a set of terms used to describe this object. The terms are user-defined or trust-group defined. These labels display as **Tags** in Microsoft Sentinel. |
-| `confidence` (optional) | integer | The `confidence` property identifies the confidence that the creator has in the correctness of their data. The confidence value *must* be a number in the range of 0-100.[Appendix A](https://docs.oasis-open.org/cti/stix/v2.1/cs01/stix-v2.1-cs01.html#_1v6elyto0uqg) contains a table of normative mappings to other confidence scales that *must* be used when presenting the confidence value in one of those scales.If the confidence property isn't present, then the confidence of the content is unspecified. |
-| `lang` (optional) | string | The `lang` property identifies the language of the text content in this object. When present, it *must* be a language code conformant to [RFC5646](https://docs.oasis-open.org/cti/stix/v2.1/cs01/stix-v2.1-cs01.html#kix.yoz409d7eis1). If the property isn't present, then the language of the content is `en` (English).This property *should* be present if the object type contains translatable text properties (for example, name, description).The language of individual fields in this object *might* override the `lang` property in granular markings (see section [7.2.3](https://docs.oasis-open.org/cti/stix/v2.1/cs01/stix-v2.1-cs01.html#_robezi5egfdr)). |
-| `object_marking_refs` (optional, including TLP) | list of strings | The `object_marking_refs` property specifies a list of ID properties of marking-definition objects that apply to this object. For example, use the Traffic Light Protocol (TLP) marking definition ID to designate the sensitivity of the indicator source. For details of what marking-definition IDs to use for TLP content, see section [7.2.1.4](https://docs.oasis-open.org/cti/stix/v2.1/os/stix-v2.1-os.html#_yd3ar14ekwrs)In some cases, though uncommon, marking definitions themselves might be marked with sharing or handling guidance. In this case, this property *must not* contain any references to the same Marking Definition object (that is, it can't contain any circular references).See section [7.2.2](https://docs.oasis-open.org/cti/stix/v2.1/cs01/stix-v2.1-cs01.html#_bnienmcktc0n) for further definition of data markings. |
+| `confidence` (optional) | integer | The `confidence` property identifies the confidence that the creator has in the correctness of their data. The confidence value *must* be a number in the range of 0-100. [Appendix A](https://docs.oasis-open.org/cti/stix/v2.1/cs01/stix-v2.1-cs01.html#_1v6elyto0uqg) contains a table of normative mappings to other confidence scales that *must* be used when presenting the confidence value in one of those scales. If the confidence property isn't present, then the confidence of the content is unspecified. |
+| `lang` (optional) | string | The `lang` property identifies the language of the text content in this object. When present, it *must* be a language code conformant to [RFC5646](https://docs.oasis-open.org/cti/stix/v2.1/cs01/stix-v2.1-cs01.html#kix.yoz409d7eis1). If the property isn't present, then the language of the content is `en` (English). This property *should* be present if the object type contains translatable text properties (for example, name, description). The language of individual fields in this object *might* override the `lang` property in granular markings (see section [7.2.3](https://docs.oasis-open.org/cti/stix/v2.1/cs01/stix-v2.1-cs01.html#_robezi5egfdr)). |
+| `object_marking_refs` (optional, including TLP) | list of strings | The `object_marking_refs` property specifies a list of ID properties of marking-definition objects that apply to this object. For example, use the Traffic Light Protocol (TLP) marking definition ID to designate the sensitivity of the indicator source. For details of what marking-definition IDs to use for TLP content, see section [7.2.1.4](https://docs.oasis-open.org/cti/stix/v2.1/os/stix-v2.1-os.html#_yd3ar14ekwrs) In some cases, though uncommon, marking definitions themselves might be marked with sharing or handling guidance. In this case, this property *must not* contain any references to the same Marking Definition object (that is, it can't contain any circular references). See section [7.2.2](https://docs.oasis-open.org/cti/stix/v2.1/cs01/stix-v2.1-cs01.html#_bnienmcktc0n) for further definition of data markings. |
 | `external_references` (optional) | list of object | The `external_references` property specifies a list of external references which refers to non-STIX information. This property is used to provide one or more URLs, descriptions, or IDs to records in other systems. |
-| `granular_markings` (optional) | list of [granular-marking](https://docs.oasis-open.org/cti/stix/v2.1/cs01/stix-v2.1-cs01.html#_robezi5egfdr) | The `granular_markings` property helps define parts of the indicator differently. For example, the indicator language is English, `en` but the description is German, `de`.In some cases, though uncommon, marking definitions themselves might be marked with sharing or handling guidance. In this case, this property *must not* contain any references to the same Marking Definition object (that is, it can't contain any circular references).See section [7.2.3](https://docs.oasis-open.org/cti/stix/v2.1/cs01/stix-v2.1-cs01.html#_robezi5egfdr) for further definition of data markings. |
+| `granular_markings` (optional) | list of [granular-marking](https://docs.oasis-open.org/cti/stix/v2.1/cs01/stix-v2.1-cs01.html#_robezi5egfdr) | The `granular_markings` property helps define parts of the indicator differently. For example, the indicator language is English, `en` but the description is German, `de`.In some cases, though uncommon, marking definitions themselves might be marked with sharing or handling guidance. In this case, this property *must not* contain any references to the same Marking Definition object (that is, it can't contain any circular references). See section [7.2.3](https://docs.oasis-open.org/cti/stix/v2.1/cs01/stix-v2.1-cs01.html#_robezi5egfdr) for further definition of data markings. |
 
 For more information, see [STIX common properties](https://docs.oasis-open.org/cti/stix/v2.1/os/stix-v2.1-os.html#_xzbicbtscatx).
 
@@ -185,15 +185,15 @@ For more information, see [STIX common properties](https://docs.oasis-open.org/c
 
 | Property Name | Type | Description |
 | --- | --- | --- |
-| `name` (optional) | string | A name used to identify the indicator.Producers *should* provide this property to help products and analysts understand what this indicator actually does. |
-| `description` (optional) | string | A description that provides more details and context about the indicator, potentially including its purpose and its key characteristics.Producers *should* provide this property to help products and analysts understand what this indicator actually does. |
-| `indicator_types` (optional) | list of strings | A set of categorizations for this indicator.The values for this property *should* come from the [indicator-type-ov](https://docs.oasis-open.org/cti/stix/v2.1/cs01/stix-v2.1-cs01.html#_cvhfwe3t9vuo) |
+| `name` (optional) | string | A name used to identify the indicator. Producers *should* provide this property to help products and analysts understand what this indicator actually does. |
+| `description` (optional) | string | A description that provides more details and context about the indicator, potentially including its purpose and its key characteristics. Producers *should* provide this property to help products and analysts understand what this indicator actually does. |
+| `indicator_types` (optional) | list of strings | A set of categorizations for this indicator. The values for this property *should* come from the [indicator-type-ov](https://docs.oasis-open.org/cti/stix/v2.1/cs01/stix-v2.1-cs01.html#_cvhfwe3t9vuo) |
 | `pattern` (required) | string | The detection pattern for this indicator *might* be expressed as a [STIX Patterning](https://docs.oasis-open.org/cti/stix/v2.1/cs01/stix-v2.1-cs01.html#_e8slinrhxcc9) or another appropriate language such as SNORT, YARA, etc. |
-| `pattern_type` (required) | string | The pattern language used in this indicator.The value for this property *should* come from [pattern types](https://docs.oasis-open.org/cti/stix/v2.1/cs01/stix-v2.1-cs01.html#_9lfdvxnyofxw).The value of this property *must* match the type of pattern data included in the pattern property. |
-| `pattern_version` (optional) | string | The version of the pattern language used for the data in the pattern property, which *must* match the type of pattern data included in the pattern property.For patterns that don't have a formal specification, the build or code version that the pattern is known to work with *should* be used.For the STIX pattern language, the specification version of the object determines the default value.For other languages, the default value *should* be the latest version of the patterning language at the time of this object's creation. |
+| `pattern_type` (required) | string | The pattern language used in this indicator. The value for this property *should* come from [pattern types](https://docs.oasis-open.org/cti/stix/v2.1/cs01/stix-v2.1-cs01.html#_9lfdvxnyofxw).The value of this property *must* match the type of pattern data included in the pattern property. |
+| `pattern_version` (optional) | string | The version of the pattern language used for the data in the pattern property, which *must* match the type of pattern data included in the pattern property. For patterns that don't have a formal specification, the build or code version that the pattern is known to work with *should* be used. For the STIX pattern language, the specification version of the object determines the default value. For other languages, the default value *should* be the latest version of the patterning language at the time of this object's creation. |
 | `valid_from` (required) | timestamp | The time from which this indicator is considered a valid indicator of the behaviors it's related to or represents. |
-| `valid_until` (optional) | timestamp | The time at which this indicator should no longer be considered a valid indicator of the behaviors it's related to or represents.If the valid\_until property is omitted, then there's no constraint on the latest time for which the indicator is valid.This timestamp *must* be greater than the valid\_from timestamp. |
-| `kill_chain_phases` (optional) | list of string | The kill chain phases to which this indicator corresponds.The value for this property *should* come from the [Kill Chain Phase](https://docs.oasis-open.org/cti/stix/v2.1/cs01/stix-v2.1-cs01.html#_i4tjv75ce50h). |
+| `valid_until` (optional) | timestamp | The time at which this indicator should no longer be considered a valid indicator of the behaviors it's related to or represents. If the valid\_until property is omitted, then there's no constraint on the latest time for which the indicator is valid. This timestamp *must* be greater than the valid\_from timestamp. |
+| `kill_chain_phases` (optional) | list of string | The kill chain phases to which this indicator corresponds. The value for this property *should* come from the [Kill Chain Phase](https://docs.oasis-open.org/cti/stix/v2.1/cs01/stix-v2.1-cs01.html#_i4tjv75ce50h). |
 
 For more information, see [STIX indicator](https://docs.oasis-open.org/cti/stix/v2.1/os/stix-v2.1-os.html#_muftrcpnf89v).
 

@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/defender-xdr/security-copilot-agents-defender
-read_on: 2026-12-12
-checked_on: 2026-12-12
+read_on: 2026-12-14
+checked_on: 2026-12-14
 etag: "snpF94zmKPIcmv8wuoKWMKbPY/4="
 last_modified: Sat, 05 Dec 2026 09:24:04 GMT
 learn_updated_at: 2026-12-05T08:32:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/defender-xdr/security-copilot-agents-defender
-sha256: b6ece0b38f5fddbbf3da1d8be8e136429a73bb7c81322d869041de2d27491e96
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: 2c990c02063dee48be225dbc792be91aebe510567452b05c7bdefba98e01137f
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Deploy AI agents in Microsoft Defender - Microsoft Defender XDR
 
@@ -72,11 +72,11 @@ The [Security Alert Triage Agent](security-alert-triage-agent) is an autonomous 
 | Attribute | Description |
 | --- | --- |
 | Identity | Create a new agent identity or connect to an existing user account |
-| License | Depends on alert types:<br>- **Email and collaboration alerts:**[Microsoft Defender for Office P2](/en-us/office365/servicedescriptions/office-365-advanced-threat-protection-service-description)<br>- **Cloud alerts:**[Microsoft Defender for Cloud](/en-us/azure/defender-for-cloud/defender-for-cloud-introduction) and [Microsoft Defender for Containers](/en-us/azure/defender-for-cloud/defender-for-containers-deployment-overview)<br>- **Identity alerts:**[Entra ID P2 license](/en-us/entra/fundamentals/licensing), [Microsoft Defender for Identity](/en-us/defender-for-identity/what-is), and [Microsoft Defender for Cloud Apps](/en-us/defender-cloud-apps/what-is-defender-for-cloud-apps) |
+| License | Depends on alert types:<br>- **Email and collaboration alerts:** [Microsoft Defender for Office P2](/en-us/office365/servicedescriptions/office-365-advanced-threat-protection-service-description)<br>- **Cloud alerts:** [Microsoft Defender for Cloud](/en-us/azure/defender-for-cloud/defender-for-cloud-introduction) and [Microsoft Defender for Containers](/en-us/azure/defender-for-cloud/defender-for-containers-deployment-overview)<br>- **Identity alerts:** [Entra ID P2 license](/en-us/entra/fundamentals/licensing), [Microsoft Defender for Identity](/en-us/defender-for-identity/what-is), and [Microsoft Defender for Cloud Apps](/en-us/defender-cloud-apps/what-is-defender-for-cloud-apps) |
 | Permissions | The agent requires these permissions to operate, depending on the alert types you want to triage:<br>- **All alert types:** Security Copilot (read), Security data basics (read), Alerts (manage)<br>- **Email and collaboration alerts:** Email & collaboration metadata (read), Email & collaboration content (read)<br>- **Cloud and identity alerts:** No additional permissions required beyond the base permissions |
 | Plugins | The agent automatically activates these Security Copilot plugins:<br>- [Microsoft Defender XDR](security-copilot-in-microsoft-365-defender)<br>- [Microsoft Threat Intelligence](/en-us/defender/threat-intelligence/security-copilot-and-defender-threat-intelligence)<br>- [Security Alert Triage Agent](security-alert-triage-agent) |
 | Products | - [Security Copilot](/en-us/copilot/security/get-started-security-copilot)<br>- Microsoft Defender for Office 365 Plan 2 (for email and collaboration alerts)<br>- Microsoft Defender for Cloud (for cloud alerts)<br>- Microsoft Defender for Identity and Microsoft Defender for Cloud Apps (for identity alerts) |
-| Role-based access | [Security Administrator](/en-us/entra/identity/role-based-access-control/permissions-reference#security-administrator) Microsoft Entra role is required to set up and manage the agentUsers with the same permissions as the Security Alert Triage Agent can view the agent's activity and results, and provide feedback on the agent's classification verdict. |
+| Role-based access | [Security Administrator](/en-us/entra/identity/role-based-access-control/permissions-reference#security-administrator) Microsoft Entra role is required to set up and manage the agent Users with the same permissions as the Security Alert Triage Agent can view the agent's activity and results, and provide feedback on the agent's classification verdict. |
 | Trigger | Runs automatically when a new alert is detected for the configured alert types, including user-reported emails (for email and collaboration alerts), cloud security alerts (for cloud alerts), and identity alerts. |
 
 ### Threat Intelligence Briefing Agent
@@ -90,7 +90,7 @@ The [Threat Intelligence Briefing Agent](threat-intel-briefing-agent-defender) p
 | Permissions | **Required permissions:**<br>- Microsoft Defender for Endpoint<br>- Security Reader<br><br>**Optional permissions:**<br>- Exposure Management (read) |
 | Products | [Security Copilot](/en-us/copilot/security/get-started-security-copilot) |
 | Plugins | The following plugins are required to run this agent:<br>- Microsoft Threat Intelligence<br>- Microsoft Threat Intelligence agents<br><br>The following plugin is optional but can add more context to the output:<br>- Microsoft Defender External Attack Surface Management |
-| Role-based access | The **Security Administrator** role is required to set up and manage the agent.Users with the same permissions as the Threat Intelligence Briefing Agent can view the agent's activity and results. |
+| Role-based access | The **Security Administrator** role is required to set up and manage the agent. Users with the same permissions as the Threat Intelligence Briefing Agent can view the agent's activity and results. |
 | Trigger | Runs at the set time interval that you configured during setup, or manually when you want to run it |
 
 #### Configure Defender for Endpoint permissions for the agent identity

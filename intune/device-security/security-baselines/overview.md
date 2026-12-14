@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/intune/device-security/security-baselines/overview
-read_on: 2026-12-12
-checked_on: 2026-12-12
+read_on: 2026-12-14
+checked_on: 2026-12-14
 etag: "+5lFqNkmzCae0d40R5ZmZ1uCo68="
 last_modified: Fri, 04 Dec 2026 07:27:10 GMT
 learn_updated_at: 2026-11-17T18:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/device-security/security-baselines/overview
-sha256: 17351a9e490575a58f1b57205c1b03ec6360a5fe5bf4c8e8c1512caba2f8aeb8
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: 729e64f9f45eb651ee231310f1c38d464871ee87e36ec0081759f88180b2b67f
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Learn about Intune security baselines for Windows devices - Microsoft Intune
 
@@ -89,8 +89,8 @@ The following security baseline instances are available for use with Intune. Use
     The Microsoft Defender for Endpoint security baseline is optimized for physical devices and is currently not recommended for use on virtual machines (VMs) or VDI endpoints. Certain baseline settings can impact remote interactive sessions on virtualized environments. For more information, see [Increase compliance to the Microsoft Defender for Endpoint security baseline](/en-us/windows/security/threat-protection/microsoft-defender-atp/configure-machines-security-baseline) in the Windows documentation.
 - **Microsoft 365 Apps for Enterprise**:
 
-    - [Version 2512 (Office baseline)](ref-v2-office-settings?pivots=v2512)*Released in June 2026*
-    - [Version 2306 (Office baseline)](ref-v2-office-settings?pivots=v2306)*Released in November 2023*
+    - [Version 2512 (Office baseline)](ref-v2-office-settings?pivots=v2512) *Released in June 2026*
+    - [Version 2306 (Office baseline)](ref-v2-office-settings?pivots=v2306) *Released in November 2023*
     - [May 2023 (Office baseline)](ref-v2-office-settings?pivots=office-may-2023)
 - **Microsoft Edge Baseline**:
 
@@ -117,7 +117,7 @@ The following security baseline instances are available for use with Intune. Use
 
     - [Version 24H1](ref-windows-365-settings?pivots=win365-24h1)
     - [November 2021](ref-windows-365-settings?pivots=win365-nov21)
-- **STIG Audit Baseline***(GCC High only)*:
+- **STIG Audit Baseline** *(GCC High only)*:
 
     - [Microsoft Windows 11 STIG SCAP Benchmark - Version 2, Release 7](stig-audit-baseline) - January 2026
 

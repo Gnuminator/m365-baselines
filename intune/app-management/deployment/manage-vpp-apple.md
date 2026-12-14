@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/intune/app-management/deployment/manage-vpp-apple
-read_on: 2026-12-12
-checked_on: 2026-12-12
+read_on: 2026-12-14
+checked_on: 2026-12-14
 etag: "kNi9oAGePOrADwOZjhW9tiYLbC4="
 last_modified: Fri, 04 Dec 2026 03:19:50 GMT
 learn_updated_at: 2026-12-01T18:35:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/app-management/deployment/manage-vpp-apple
-sha256: 29be42c681eab6bf842ca2a0da527845e482b660e658ca37f4613eb2cf71ab45
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: f7cd201f548f729a18d9a8b485104df30aec4b8b39b746ab59e07aae0cd275b1
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Manage Apple Volume-Purchased Apps - Microsoft Intune
 
@@ -121,12 +121,12 @@ Migrate existing purchased VPP content and tokens to Apps and Books in Apple Bus
 1. Sign in to the [Microsoft Intune admin center](https://go.microsoft.com/fwlink/?linkid=2109431).
 2. Select **Tenant administration** &gt; **Connectors and tokens** &gt; **Apple VPP tokens**.
 3. On the list of VPP tokens pane, select **Create**. The **Create VPP token** process is displayed. There are four pages used when creating a VPP token. The first is **Basics**.
-4. On the **Basics**page, specify the following information:
+4. On the **Basics** page, specify the following information:
     - **Token Name** - An administrative field for setting the token name.
     - **Apple Account** - Enter the Managed Apple Account of the account associated with the uploaded token.
     - **VPP token file** - If you haven't already, sign up for Apple Business Manager or Apple School Manager. After you sign up, download the Apple Business Manager location token (Apple VPP token) for your account and select it here.
 5. Select **Next** to display the **Settings** page.
-6. On the **Settings**page, specify the following information:
+6. On the **Settings** page, specify the following information:
     - **Take control of token from another MDM** - Setting this option to **yes** allows the token to be reassigned to Intune from another MDM solution.
     - **Country/Region** - Select the VPP country/region store. Intune synchronizes VPP apps for all locales from the specified VPP country/region store.
     - **Management type** - Select MDM (default) or DDM to choose how the app is managed on the device. Declarative Device Management (DDM) uses Apple's policy-based management model for app deployment and configuration on devices running iOS/iPadOS 18 and later. DDM provides efficient app delivery, real-time app status reporting, and expanded app attribute options for per-app associated domains. For devices running earlier versions of iOS/iPadOS, select MDM.

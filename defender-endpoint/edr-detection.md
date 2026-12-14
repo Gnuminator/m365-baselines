@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/defender-endpoint/edr-detection
-read_on: 2026-12-12
-checked_on: 2026-12-12
-etag: "fzqGgHS+xL+qgEk81ZydsUjjLgs="
-last_modified: Sat, 05 Dec 2026 09:21:54 GMT
-learn_updated_at: 2026-12-05T08:32:00.0000000Z
+read_on: 2026-12-14
+checked_on: 2026-12-14
+etag: "I0uLaQlD8AUxwjX8cxIz0Fd9GeU="
+last_modified: Mon, 14 Dec 2026 09:46:15 GMT
+learn_updated_at: 2026-12-14T08:35:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/defender-endpoint/edr-detection
-sha256: 919926d51f1a72c6b03661b6b9637b1d18b03b3371dff8c45350ea47f3417090
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: 55f6e29d99107781bf28ef0bd991c46d994aa56c73b2b3318bfc19e9e82f410a
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # EDR detection test for verifying device's onboarding and reporting service - Microsoft Defender for Endpoint
 
@@ -87,7 +87,7 @@ Perform the following steps to run the EDR detection test on macOS.
     If you double-click **MDATP MacOS DIY**, you'll get the following message:
 
 >
-> **"MDATP MacOS DIY" cannot be opened because the developer cannot be verified.** macOS cannot verify that this app is free from malware.**[Move to Trash]** **[Done]**
+> **"MDATP MacOS DIY" cannot be opened because the developer cannot be verified.** macOS cannot verify that this app is free from malware. **[Move to Trash]** **[Done]**
 5. In the developer-verification warning dialog, click **Done**.
 6. Right-click **MDATP MacOS DIY**, and then click **Open**.
 

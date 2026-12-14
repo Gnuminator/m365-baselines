@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/azure/sentinel/data-connectors-reference
-read_on: 2026-12-12
-checked_on: 2026-12-12
+read_on: 2026-12-14
+checked_on: 2026-12-14
 etag: "stVj02d+wLyhDXfj+E+Nb4bfXPI="
 last_modified: Tue, 08 Dec 2026 18:54:53 GMT
 learn_updated_at: 2026-12-05T08:32:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/azure/sentinel/data-connectors-reference
-sha256: 505cf23695c0af37497d1fe4c30886e31861d4dd022b827c9648fbd73280b291
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: 4714ec3092448801a88165e8b4a7411646a33dee21ba816b42bb81440aec2940
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Find your Microsoft Sentinel data connector
 
@@ -65,7 +65,7 @@ For a list of tables ingested into Microsoft Sentinel and the connectors that in
 
 **(Deprecated) Exchange Security Insights On-Premises Collector**
 
-**Supported by:**[Community](https://github.com/Azure/Azure-Sentinel/issues)
+**Supported by:** [Community](https://github.com/Azure/Azure-Sentinel/issues)
 
 Connector used to push Exchange On-Premises Security configuration for Microsoft Sentinel Analysis - Deprecated, use Azure Monitor Version
 
@@ -148,7 +148,7 @@ Click on save button. No parameter is needed for this parser. Click save again.
 
 **(Deprecated) Exchange Security Insights Online Collector**
 
-**Supported by:**[Community](https://github.com/Azure/Azure-Sentinel/issues)
+**Supported by:** [Community](https://github.com/Azure/Azure-Sentinel/issues)
 
 Connector used to push Exchange Online Security configuration for Microsoft Sentinel Analysis - Deprecated, use Azure Monitor Version
 
@@ -158,7 +158,7 @@ Connector used to push Exchange Online Security configuration for Microsoft Sent
 | --- | --- | --- |
 | `ESIExchangeOnlineConfig_CL` | Yes | Yes |
 
-**Data collection rule support:**[Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
+**Data collection rule support:** [Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
 
 **Prerequisites:**
 
@@ -312,7 +312,7 @@ To be able to collect Exchange Online information and to be able to retrieve Use
 
 **1Password**
 
-**Supported by:**[1Password](https://support.1password.com/)
+**Supported by:** [1Password](https://support.1password.com/)
 
 The [1Password](https://www.1password.com) solution for Microsoft Sentinel enables you to ingest sign-in attempts, item usage, and audit events from your 1Password Business account using the [1Password Events Reporting API](https://developer.1password.com/docs/events-api). This allows you to monitor and investigate events in 1Password in Microsoft Sentinel along with the other applications and services your organization uses.
 
@@ -328,7 +328,7 @@ This solution depends on the following technologies, and some of which may be in
 | --- | --- | --- |
 | `OnePasswordEventLogs_CL` | Yes | Yes |
 
-**Data collection rule support:**[Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
+**Data collection rule support:** [Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
 
 **Prerequisites:**
 
@@ -371,7 +371,7 @@ This method provides an automated deployment of the 1Password connector using an
 
 **1Password (Serverless)**
 
-**Supported by:**[1Password](https://support.1password.com/)
+**Supported by:** [1Password](https://support.1password.com/)
 
 The 1Password CCF connector allows the user to ingest 1Password Audit, Signin & ItemUsage events into Microsoft Sentinel.
 
@@ -381,7 +381,7 @@ The 1Password CCF connector allows the user to ingest 1Password Audit, Signin & 
 | --- | --- | --- |
 | `OnePasswordEventLogs_CL` | Yes | Yes |
 
-**Data collection rule support:**[Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
+**Data collection rule support:** [Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
 
 **Prerequisites:**
 
@@ -407,7 +407,7 @@ Enter the 1Password base URL & API Token below:
 
 **42Crunch API Protection (Push Connector via Codeless Connector Framework)**
 
-**Supported by:**[Microsoft Corporation](https://support.microsoft.com/)
+**Supported by:** [Microsoft Corporation](https://support.microsoft.com/)
 
 Connects the 42Crunch API protection to Microsoft Sentinel via the Azure Monitor DCE/DCR REST API interface. The integration uses Docker containers (API Firewall and Log Forwarder) to forward API traffic logs to Microsoft Sentinel for threat detection and analysis.
 
@@ -580,7 +580,7 @@ This removes the push connector instance. Historical data in your Log Analytics 
 
 **Abnormal Security (Push)**
 
-**Supported by:**[Abnormal Security](https://abnormalsecurity.com/contact)
+**Supported by:** [Abnormal Security](https://abnormalsecurity.com/contact)
 
 The [Abnormal Security](https://abnormalsecurity.com) connector pushes real-time security events (threats, cases, audit logs, abuse mailbox reports, posture changes, ATO cases, remediations, and vendor cases) from Abnormal's cloud email security platform into Microsoft Sentinel using the Codeless Connector Framework (CCF) Push pattern. Events are routed to per-event-type tables matching the legacy connector naming convention, enabling seamless migration.
 
@@ -598,7 +598,7 @@ The [Abnormal Security](https://abnormalsecurity.com) connector pushes real-time
 | `ABNORMAL_SECURITY_VENDOR_CASE_CL` | Yes | Yes |
 | `ABNORMAL_SECURITY_LOGS_CL` | Yes | Yes |
 
-**Data collection rule support:**[Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
+**Data collection rule support:** [Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
 
 **Prerequisites:**
 
@@ -651,7 +651,7 @@ If no data appears after 15 minutes, verify credentials in the Abnormal Security
 
 **AbnormalSecurity (using Azure Functions)**
 
-**Supported by:**[Abnormal Security](https://abnormalsecurity.com/contact)
+**Supported by:** [Abnormal Security](https://abnormalsecurity.com/contact)
 
 The Abnormal Security data connector provides the capability to ingest threat and case logs into Microsoft Sentinel using the [Abnormal Security Rest API.](https://app.swaggerhub.com/apis/abnormal-security/abx/)
 
@@ -662,7 +662,7 @@ The Abnormal Security data connector provides the capability to ingest threat an
 | `ABNORMAL_THREAT_MESSAGES_CL` | Yes | Yes |
 | `ABNORMAL_CASES_CL` | Yes | Yes |
 
-**Data collection rule support:**[Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
+**Data collection rule support:** [Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
 
 **Prerequisites:**
 
@@ -743,7 +743,7 @@ Use the following step-by-step instructions to deploy the Abnormal Security data
 
 **Agent 365**
 
-**Supported by:**[Microsoft Corporation](https://support.microsoft.com/)
+**Supported by:** [Microsoft Corporation](https://support.microsoft.com/)
 
 Agent 365 data connector gives richer insights into AI agent activity by bringing AI agent telemetry from Agent 365, AI Foundry, and Copilot in the Microsoft Sentinel data lake to investigate agent behavior, tool usage, and execution with hunting, graph, and MCP workflows. Data from this connector is used to investigate AI agent behavior, tool usage, and execution in Microsoft Sentinel. If you have enabled these workflows, deactivating this connector will prevent those investigations from being performed.
 
@@ -758,9 +758,9 @@ Agent 365 data connector gives richer insights into AI agent activity by bringin
 
 **Airlock Digital (Poll - SaaS)**
 
-**Supported by:**[Airlock Digital](https://support.airlockdigital.com/support/tickets/new)
+**Supported by:** [Airlock Digital](https://support.airlockdigital.com/support/tickets/new)
 
-The [Airlock Digital](https://www.airlockdigital.com/)**SaaS** connector periodically pulls execution history and server activity logs from the Airlock Digital SaaS API, authenticating with a user API key together with your directory and tenant identifiers. It is the polling connector for Airlock Digital's hosted SaaS offering, and it does not collect policy change logs. For self-hosted servers or Airlock Digital SaaS running v7.0 or higher, the **Airlock Digital (Push)** connector delivers events in near real time and also collects policy changes. For self-hosted servers older than v7.0, use the **Airlock Digital (Poll)** connector.
+The [Airlock Digital](https://www.airlockdigital.com/) **SaaS** connector periodically pulls execution history and server activity logs from the Airlock Digital SaaS API, authenticating with a user API key together with your directory and tenant identifiers. It is the polling connector for Airlock Digital's hosted SaaS offering, and it does not collect policy change logs. For self-hosted servers or Airlock Digital SaaS running v7.0 or higher, the **Airlock Digital (Push)** connector delivers events in near real time and also collects policy changes. For self-hosted servers older than v7.0, use the **Airlock Digital (Poll)** connector.
 
 >
 > **NOTE:** Use one connector per Airlock Digital server. If the same server is collected by more than one Airlock Digital connector, duplicate data is populated in the tables.
@@ -798,9 +798,9 @@ This connector supports multiple simultaneous connections. Add one connection pe
 
 **Airlock Digital (Poll)**
 
-**Supported by:**[Airlock Digital](https://support.airlockdigital.com/support/tickets/new)
+**Supported by:** [Airlock Digital](https://support.airlockdigital.com/support/tickets/new)
 
-The [Airlock Digital](https://www.airlockdigital.com/)**Poll** connector periodically pulls execution history and server activity logs from the REST API of a self-hosted Airlock Digital server, authenticating with a user API key. It is intended for servers older than v7.0 that do not support push-based logging, and it does not collect policy change logs. For self-hosted servers or Airlock Digital SaaS running v7.0 or higher, the **Airlock Digital (Push)** connector delivers events in near real time; for Airlock Digital SaaS, the **Airlock Digital (Poll - SaaS)** connector is also available.
+The [Airlock Digital](https://www.airlockdigital.com/) **Poll** connector periodically pulls execution history and server activity logs from the REST API of a self-hosted Airlock Digital server, authenticating with a user API key. It is intended for servers older than v7.0 that do not support push-based logging, and it does not collect policy change logs. For self-hosted servers or Airlock Digital SaaS running v7.0 or higher, the **Airlock Digital (Push)** connector delivers events in near real time; for Airlock Digital SaaS, the **Airlock Digital (Poll - SaaS)** connector is also available.
 
 >
 > **NOTE:** Use one connector per Airlock Digital server. If the same server is collected by more than one Airlock Digital connector, duplicate data is populated in the tables.
@@ -838,9 +838,9 @@ This connector supports multiple simultaneous connections. Add one connection pe
 
 **Airlock Digital (Push)**
 
-**Supported by:**[Airlock Digital](https://support.airlockdigital.com/support/tickets/new)
+**Supported by:** [Airlock Digital](https://support.airlockdigital.com/support/tickets/new)
 
-The [Airlock Digital](https://www.airlockdigital.com/)**Push** connector streams execution history, server activity, and policy change logs into Microsoft Sentinel in near real time. It supports both self-hosted servers and Airlock Digital SaaS running v7.0 or higher. Events are pushed by Airlock's external logging feature as they occur, so there is no polling delay, and authentication uses a Microsoft Entra application. This is the recommended connector for Airlock Digital v7.0 and higher. For self-hosted servers older than v7.0, use the **Airlock Digital (Poll)** connector.
+The [Airlock Digital](https://www.airlockdigital.com/) **Push** connector streams execution history, server activity, and policy change logs into Microsoft Sentinel in near real time. It supports both self-hosted servers and Airlock Digital SaaS running v7.0 or higher. Events are pushed by Airlock's external logging feature as they occur, so there is no polling delay, and authentication uses a Microsoft Entra application. This is the recommended connector for Airlock Digital v7.0 and higher. For self-hosted servers older than v7.0, use the **Airlock Digital (Poll)** connector.
 
 >
 > **NOTE:** Use one connector per Airlock Digital server. If the same server is collected by more than one Airlock Digital connector, duplicate data is populated in the tables.
@@ -882,7 +882,7 @@ On your Airlock Digital server, go to **Settings &gt; Logging &gt; External Logg
 
 **Airlock Digital connector (via Codeless Connector Framework)**
 
-**Supported by:**[Microsoft Corporation](https://support.microsoft.com/)
+**Supported by:** [Microsoft Corporation](https://support.microsoft.com/)
 
 The Airlock Digital connector collects application control and execution logs from your Airlock Digital server, providing visibility into file executions, server activities, and security event summaries in Microsoft Sentinel.
 
@@ -928,7 +928,7 @@ This connector supports multiple simultaneous connections. Add one connection pe
 
 **AIShield**
 
-**Supported by:**[AIShield](https://www.boschaishield.com/contact-us/)
+**Supported by:** [AIShield](https://www.boschaishield.com/contact-us/)
 
 [AIShield](https://www.boschaishield.com/) connector allows users to connect with AIShield custom defense mechanism logs with Microsoft Sentinel, allowing the creation of dynamic Dashboards, Workbooks, Notebooks and tailored Alerts to improve investigation and thwart attacks on AI systems. It gives users more insight into their organization's AI assets security posturing and improves their AI systems security operation capabilities.AIShield.GuArdIan analyzes the LLM generated content to identify and mitigate harmful content, safeguarding against legal, policy, role based, and usage based violations
 
@@ -957,7 +957,7 @@ This connector supports multiple simultaneous connections. Add one connection pe
 
 **Akamai Guardicore**
 
-**Supported by:**[Akamai Guardicore Support](https://www.akamai.com/us/en/support/)
+**Supported by:** [Akamai Guardicore Support](https://www.akamai.com/us/en/support/)
 
 The Akamai Guardicore connector uses the Codeless Connector Framework (CCF) to import Agents, Assets, Applications, and Policy Rules from a Guardicore Centra instance into Microsoft Sentinel via Data Collection Rule (DCR) ingestion. The connector polls every 10 minutes via Microsoft Sentinel's CCF runtime; no Azure Function App is deployed.
 
@@ -992,7 +992,7 @@ Provide your Guardicore Centra service-account details and click **Connect** to 
 
 **Akamai Security Events (via Codeless Connector Framework)**
 
-**Supported by:**[Microsoft Corporation](https://support.microsoft.com/)
+**Supported by:** [Microsoft Corporation](https://support.microsoft.com/)
 
 The [Akamai SIEM Connector](https://techdocs.akamai.com/siem-integration/docs) ingests web application firewall (WAF) security events from the [Akamai SIEM Integration API](https://techdocs.akamai.com/siem-integration/reference/get-config) into Microsoft Sentinel. The connector collects detailed security event data including attack information, geographic context, and HTTP request/response metadata. Authentication uses Akamai EdgeGrid - provide your three EdgeGrid credentials (client\_token, access\_token, client\_secret) plus the API hostname from your .edgerc file. The platform runtime computes a fresh HMAC-SHA-256 signed Authorization header on every poll request per the EdgeGrid specification.
 
@@ -1050,7 +1050,7 @@ The connector platform computes a fresh HMAC-SHA-256 signed Authorization header
 
 **Alibaba Cloud ActionTrail (via Codeless Connector Framework)**
 
-**Supported by:**[Microsoft Corporation](https://support.microsoft.com/)
+**Supported by:** [Microsoft Corporation](https://support.microsoft.com/)
 
 The [Alibaba Cloud ActionTrail](https://www.alibabacloud.com/product/actiontrail) data connector provides the capability to retrieve actiontrail events stored into [Alibaba Cloud Simple Log Service](https://www.alibabacloud.com/product/log-service) and store them into Microsoft Sentinel through the [SLS REST API](https://www.alibabacloud.com/help/sls/developer-reference/api-sls-2020-12-30-getlogs). The connector enables event retrieval to assess potential security risks, monitor collaboration, and diagnose and troubleshoot configuration issues.
 
@@ -1060,7 +1060,7 @@ The [Alibaba Cloud ActionTrail](https://www.alibabacloud.com/product/actiontrail
 | --- | --- | --- |
 | `AliCloudActionTrailLogs_CL` | Yes | Yes |
 
-**Data collection rule support:**[Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
+**Data collection rule support:** [Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
 
 **Prerequisites:**
 
@@ -1085,7 +1085,7 @@ To enable the Alibaba Cloud ActionTrail connector for Microsoft Sentinel, click 
 
 **Alibaba Cloud Networking Data Connector (via Codeless Connector Framework)**
 
-**Supported by:**[Microsoft Corporation](https://support.microsoft.com/)
+**Supported by:** [Microsoft Corporation](https://support.microsoft.com/)
 
 The Alibaba Cloud Networking data connector provides the capability to ingest [Alibaba Cloud](https://www.alibabacloud.com/) networking data into Microsoft Sentinel through the Simple Log Service (SLS) REST API. Refer to [API documentation](https://www.alibabacloud.com/help/en/sls/developer-reference/api-sls-2020-12-30-endpoint) for more information. The connector provides the ability to get VPC Flow Logs, WAF Logs, and API Gateway Logs from Alibaba Cloud.
 
@@ -1116,7 +1116,7 @@ Note the access key pair details for the next step.
 
 **AliCloud (using Azure Functions)**
 
-**Supported by:**[Microsoft Corporation](https://support.microsoft.com/)
+**Supported by:** [Microsoft Corporation](https://support.microsoft.com/)
 
 The [AliCloud](https://www.alibabacloud.com/product/log-service) data connector provides the capability to retrieve logs from cloud applications using the Cloud API and store events into Microsoft Sentinel through the [REST API](https://aliyun-log-python-sdk.readthedocs.io/api.html). The connector enables event retrieval to assess potential security risks, monitor collaboration, and diagnose and troubleshoot configuration issues.
 
@@ -1209,7 +1209,7 @@ Use the following step-by-step instructions to deploy the AliCloud data connecto
 
 **Amazon Web Services**
 
-**Supported by:**[Microsoft Corporation](https://support.microsoft.com/)
+**Supported by:** [Microsoft Corporation](https://support.microsoft.com/)
 
 Instructions to connect to AWS and stream your CloudTrail logs into Microsoft Sentinel are shown during the installation process. For more information, see the [Microsoft Sentinel documentation](https://go.microsoft.com/fwlink/p/?linkid=2218883&amp;wt.mc_id=sentinel_dataconnectordocs_content_cnl_csasci).
 
@@ -1219,11 +1219,11 @@ Instructions to connect to AWS and stream your CloudTrail logs into Microsoft Se
 | --- | --- | --- |
 | [`AWSCloudTrail`](/en-us/azure/azure-monitor/reference/tables/AWSCloudTrail) | Yes | Yes |
 
-**Data collection rule support:**[Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
+**Data collection rule support:** [Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
 
 **Amazon Web Services CloudFront (via Codeless Connector Framework) (Preview)**
 
-**Supported by:**[Microsoft Corporation](https://support.microsoft.com/)
+**Supported by:** [Microsoft Corporation](https://support.microsoft.com/)
 
 This data connector enables the integration of AWS CloudFront logs with Microsoft Sentinel to support advanced threat detection, investigation, and security monitoring. By utilizing Amazon S3 for log storage and Amazon SQS for message queuing, the connector reliably ingests CloudFront access logs into Microsoft Sentinel
 
@@ -1233,7 +1233,7 @@ This data connector enables the integration of AWS CloudFront logs with Microsof
 | --- | --- | --- |
 | `AWSCloudFront_AccessLog_CL` | Yes | Yes |
 
-**Data collection rule support:**[Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
+**Data collection rule support:** [Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
 
 **Setup Instructions:**
 
@@ -1264,7 +1264,7 @@ List of Resources Required:
 
 **Amazon Web Services Elastic Load Balancing (via Codeless Connector Framework)**
 
-**Supported by:**[Microsoft Corporation](https://support.microsoft.com/)
+**Supported by:** [Microsoft Corporation](https://support.microsoft.com/)
 
 The AWS Elastic Load Balancing (ELB) connector for Microsoft Sentinel allows you to ingest access logs and flow logs from AWS Application Load Balancers (ALB), Network Load Balancers (NLB), and Gateway Load Balancers (GLB) into Microsoft Sentinel. These logs provide detailed information about requests processed by your load balancers and VPC traffic flows, enabling security monitoring, threat detection, and traffic analysis.
 
@@ -1335,7 +1335,7 @@ These logs will be ingested into the corresponding tables in your Log Analytics 
 
 **Amazon Web Services NetworkFirewall (via Codeless Connector Framework)**
 
-**Supported by:**[Microsoft Corporation](https://support.microsoft.com/)
+**Supported by:** [Microsoft Corporation](https://support.microsoft.com/)
 
 This data connector allows you to ingest AWS Network Firewall logs into Microsoft Sentinel for advanced threat detection and security monitoring. By leveraging Amazon S3 and Amazon SQS, the connector forwards network traffic logs, intrusion detection alerts, and firewall events to Microsoft Sentinel, enabling real-time analysis and correlation with other security data
 
@@ -1345,7 +1345,7 @@ This data connector allows you to ingest AWS Network Firewall logs into Microsof
 | --- | --- | --- |
 | [`AWSNetworkFirewallFlow`](/en-us/azure/azure-monitor/reference/tables/AWSNetworkFirewallFlow) | Yes | Yes |
 
-**Data collection rule support:**[Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
+**Data collection rule support:** [Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
 
 **Setup Instructions:**
 
@@ -1377,7 +1377,7 @@ List of Resources Required:
 
 **Amazon Web Services S3**
 
-**Supported by:**[Microsoft Corporation](https://support.microsoft.com/)
+**Supported by:** [Microsoft Corporation](https://support.microsoft.com/)
 
 This connector allows you to ingest AWS service logs, collected in AWS S3 buckets, to Microsoft Sentinel. The currently supported data types are:
 
@@ -1397,7 +1397,7 @@ For more information, see the [Microsoft Sentinel documentation](https://go.micr
 | [`AWSCloudTrail`](/en-us/azure/azure-monitor/reference/tables/AWSCloudTrail) | Yes | Yes |
 | [`AWSCloudWatch`](/en-us/azure/azure-monitor/reference/tables/AWSCloudWatch) | Yes | Yes |
 
-**Data collection rule support:**[Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
+**Data collection rule support:** [Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
 
 **Prerequisites:**
 
@@ -1422,7 +1422,7 @@ Follow the instruction in the following link to set up the environment: [Connect
 
 **Amazon Web Services S3 DNS Route53 (via Codeless Connector Framework)**
 
-**Supported by:**[Microsoft Corporation](https://support.microsoft.com/)
+**Supported by:** [Microsoft Corporation](https://support.microsoft.com/)
 
 This connector enables ingestion of AWS Route 53 DNS logs into Microsoft Sentinel for enhanced visibility and threat detection. It supports DNS Resolver query logs ingested directly from AWS S3 buckets, while Public DNS query logs and Route 53 audit logs can be ingested using Microsoft Sentinel's AWS CloudWatch and CloudTrail connectors. Comprehensive instructions are provided to guide you through the setup of each log type. Leverage this connector to monitor DNS activity, detect potential threats, and improve your security posture in cloud environments.
 
@@ -1432,7 +1432,7 @@ This connector enables ingestion of AWS Route 53 DNS logs into Microsoft Sentine
 | --- | --- | --- |
 | [`AWSRoute53Resolver`](/en-us/azure/azure-monitor/reference/tables/AWSRoute53Resolver) | Yes | Yes |
 
-**Data collection rule support:**[Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
+**Data collection rule support:** [Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
 
 **Setup Instructions:**
 
@@ -1511,7 +1511,7 @@ To ingest audit and management logs from `AWS CloudTrail` to Microsoft Sentinel,
 
 **Amazon Web Services S3 WAF**
 
-**Supported by:**[Microsoft Corporation](https://support.microsoft.com/)
+**Supported by:** [Microsoft Corporation](https://support.microsoft.com/)
 
 This connector allows you to ingest AWS WAF logs, collected in AWS S3 buckets, to Microsoft Sentinel. AWS WAF logs are detailed records of traffic that web access control lists (ACLs) analyze, which are essential for maintaining the security and performance of web applications. These logs contain information such as the time AWS WAF received the request, the specifics of the request, and the action taken by the rule that the request matched.
 
@@ -1521,7 +1521,7 @@ This connector allows you to ingest AWS WAF logs, collected in AWS S3 buckets, t
 | --- | --- | --- |
 | [`AWSWAF`](/en-us/azure/azure-monitor/reference/tables/AWSWAF) | Yes | Yes |
 
-**Data collection rule support:**[Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
+**Data collection rule support:** [Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
 
 **Setup Instructions:**
 
@@ -1542,7 +1542,7 @@ This connector allows you to ingest AWS WAF logs, collected in AWS S3 buckets, t
 
 **Anvilogic**
 
-**Supported by:**[Anvilogic](https://anvilogic.atlassian.net/servicedesk/customer/portal/8)
+**Supported by:** [Anvilogic](https://anvilogic.atlassian.net/servicedesk/customer/portal/8)
 
 The Anvilogic data connector allows you to pull events of interest generated in the Anvilogic ADX cluster into your Microsoft Sentinel
 
@@ -1552,7 +1552,7 @@ The Anvilogic data connector allows you to pull events of interest generated in 
 | --- | --- | --- |
 | `Anvilogic_Alerts_CL` | Yes | Yes |
 
-**Data collection rule support:**[Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
+**Data collection rule support:** [Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
 
 **Prerequisites:**
 
@@ -1570,7 +1570,7 @@ Complete the form to ingest Anvilogic Alerts into your Microsoft Sentinel
 
 **API Protection**
 
-**Supported by:**[Microsoft Corporation](https://support.microsoft.com/)
+**Supported by:** [Microsoft Corporation](https://support.microsoft.com/)
 
 Connects the 42Crunch API protection to Azure Log Analytics via the REST API interface
 
@@ -1625,7 +1625,7 @@ After approximately 20 minutes access the Log Analytics workspace on your Micros
 
 **Application Vulnerability Report for SAP BTP**
 
-**Supported by:**[Microsoft Corporation](https://azure.microsoft.com/support/)
+**Supported by:** [Microsoft Corporation](https://azure.microsoft.com/support/)
 
 The SAP Application Vulnerability Report Service connector ingests vulnerability findings in custom apps deployed on SAP BTP into Microsoft Sentinel. The findings can be correlated with SAP BTP audit activity to identify risky applications and investigate related security events.
 
@@ -1635,7 +1635,7 @@ The SAP Application Vulnerability Report Service connector ingests vulnerability
 | --- | --- | --- |
 | `SAPBTPAVL_CL` | Yes | Yes |
 
-**Data collection rule support:**[Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
+**Data collection rule support:** [Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
 
 **Prerequisites:**
 
@@ -1662,7 +1662,7 @@ Each row represents a connected subaccount
 
 **ARGOS Cloud Security**
 
-**Supported by:**[ARGOS Cloud Security](https://argos-security.io/contact-us)
+**Supported by:** [ARGOS Cloud Security](https://argos-security.io/contact-us)
 
 The ARGOS Cloud Security integration for Microsoft Sentinel allows you to have all your important cloud security events in one place. This enables you to easily create dashboards, alerts, and correlate events across multiple systems. Overall this will improve your organization's security posture and security incident response.
 
@@ -1699,7 +1699,7 @@ New detections will automatically be forwarded.
 
 **Armis Alerts Activities (using Azure Functions)**
 
-**Supported by:**[Armis Corporation](https://support.armis.com/)
+**Supported by:** [Armis Corporation](https://support.armis.com/)
 
 The [Armis](https://www.armis.com/) Alerts Activities connector gives the capability to ingest Armis Alerts and Activities into Microsoft Sentinel through the Armis REST API. Refer to the API documentation: `https://<YourArmisInstance>.armis.com/api/v1/docs` for more information. The connector provides the ability to get alert and activity information from the Armis platform and to identify and prioritize threats in your environment. Armis uses your existing infrastructure to discover and identify devices without having to deploy any agents.
 
@@ -1710,7 +1710,7 @@ The [Armis](https://www.armis.com/) Alerts Activities connector gives the capabi
 | `Armis_Alerts_CL` | Yes | Yes |
 | `Armis_Activities_CL` | Yes | Yes |
 
-**Data collection rule support:**[Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
+**Data collection rule support:** [Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
 
 **Prerequisites:**
 
@@ -1748,7 +1748,7 @@ This integration requires an App registration in the Azure portal. Follow the st
 5. Select **Register** to complete the initial app registration.
 6. When registration finishes, the Azure portal displays the app registration's Overview pane. You see the **Application (client) ID and Tenant ID**. The client ID and Tenant ID is required as configuration parameters for the execution of Armis Alerts Activities Data Connector.
 
-**Reference link:**[/azure/active-directory/develop/quickstart-register-app](/en-us/azure/active-directory/develop/quickstart-register-app)
+**Reference link:** [/azure/active-directory/develop/quickstart-register-app](/en-us/azure/active-directory/develop/quickstart-register-app)
 
 STEP 3 - Add a client secret for application in Microsoft Entra ID
 
@@ -1761,7 +1761,7 @@ Sometimes called an application password, a client secret is a string value requ
 5. Select **Add**.
 6. *Record the secret's value for use in your client application code. This secret value is never displayed again after you leave this page.* The secret value is required as configuration parameter for the execution of Armis Alerts Activities Data Connector.
 
-**Reference link:**[/azure/active-directory/develop/quickstart-register-app#add-a-client-secret](/en-us/azure/active-directory/develop/quickstart-register-app#add-a-client-secret)
+**Reference link:** [/azure/active-directory/develop/quickstart-register-app#add-a-client-secret](/en-us/azure/active-directory/develop/quickstart-register-app#add-a-client-secret)
 
 STEP 4 - Get Object ID of your application in Microsoft Entra ID
 
@@ -1785,7 +1785,7 @@ Follow the steps in this section to assign the role:
 6. Click on **add members and type your app name** that you have created and select it.
 7. Now click on **Review + assign and then again click on Review + assign**.
 
-**Reference link:**[/azure/role-based-access-control/role-assignments-portal](/en-us/azure/role-based-access-control/role-assignments-portal)
+**Reference link:** [/azure/role-based-access-control/role-assignments-portal](/en-us/azure/role-based-access-control/role-assignments-portal)
 
 STEP 6 - Create a Keyvault
 
@@ -1819,7 +1819,7 @@ Use this method for automated deployment of the Armis connector.
 
 1. Click the **Deploy to Azure** button below.
 
-    [aka.ms](https://aka.ms/sentinel-ArmisAlertsActivitiesAPI-azuredeploy)[aka.ms](https://aka.ms/sentinel-ArmisAlertsActivitiesAPI-azuredeploy-gov)
+    [aka.ms](https://aka.ms/sentinel-ArmisAlertsActivitiesAPI-azuredeploy) [aka.ms](https://aka.ms/sentinel-ArmisAlertsActivitiesAPI-azuredeploy-gov)
 2. Select the preferred **Subscription, Resource Group and Location**.
 3. Enter the below information : Function Name Workspace Name Armis Secret Key Armis URL (https://&lt;armis-instance&gt;.armis.com/api/v1/) Armis Alert Table Name Armis Activity Table Name Severity (Default: Low) Armis Schedule KeyVault Name Azure Client Id Azure Client Secret Azure Entra ObjectID Tenant Id
 4. Mark the checkbox labeled **I agree to the terms and conditions stated above**.
@@ -1864,7 +1864,7 @@ Use the following step-by-step instructions to deploy the Armis Alerts Activitie
 
 **Armis Audit Logs (via Codeless Connector Framework)**
 
-**Supported by:**[Armis Corporation](https://support.armis.com/)
+**Supported by:** [Armis Corporation](https://support.armis.com/)
 
 The [Armis](https://www.armis.com/) Audit Logs data connector enables you to ingest audit logs from your Armis instance into Microsoft Sentinel through the Armis REST API using the Codeless Connector Framework (CCF). The connector polls for new audit logs every 15 minutes.
 
@@ -1913,7 +1913,7 @@ Confirm that Armis audit logs are flowing into Microsoft Sentinel.
 
 **Armis Devices (using Azure Functions)**
 
-**Supported by:**[Armis Corporation](https://support.armis.com/)
+**Supported by:** [Armis Corporation](https://support.armis.com/)
 
 The [Armis](https://www.armis.com/) Device connector gives the capability to ingest Armis Devices into Microsoft Sentinel through the Armis REST API. Refer to the API documentation: `https://<YourArmisInstance>.armis.com/api/v1/docs` for more information. The connector provides the ability to get device information from the Armis platform. Armis uses your existing infrastructure to discover and identify devices without having to deploy any agents. Armis can also integrate with your existing IT & security management tools to identify and classify each and every device, managed or unmanaged in your environment.
 
@@ -1923,7 +1923,7 @@ The [Armis](https://www.armis.com/) Device connector gives the capability to ing
 | --- | --- | --- |
 | `Armis_Devices_CL` | Yes | Yes |
 
-**Data collection rule support:**[Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
+**Data collection rule support:** [Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
 
 **Prerequisites:**
 
@@ -1961,7 +1961,7 @@ This integration requires an App registration in the Azure portal. Follow the st
 5. Select **Register** to complete the initial app registration.
 6. When registration finishes, the Azure portal displays the app registration's Overview pane. You see the **Application (client) ID and Tenant ID**. The client ID and Tenant ID is required as configuration parameters for the execution of Armis Device Data Connector.
 
-**Reference link:**[/azure/active-directory/develop/quickstart-register-app](/en-us/azure/active-directory/develop/quickstart-register-app)
+**Reference link:** [/azure/active-directory/develop/quickstart-register-app](/en-us/azure/active-directory/develop/quickstart-register-app)
 
 STEP 3 - Add a client secret for application in Microsoft Entra ID
 
@@ -1974,7 +1974,7 @@ Sometimes called an application password, a client secret is a string value requ
 5. Select **Add**.
 6. *Record the secret's value for use in your client application code. This secret value is never displayed again after you leave this page.* The secret value is required as configuration parameter for the execution of Armis Device Data Connector.
 
-**Reference link:**[/azure/active-directory/develop/quickstart-register-app#add-a-client-secret](/en-us/azure/active-directory/develop/quickstart-register-app#add-a-client-secret)
+**Reference link:** [/azure/active-directory/develop/quickstart-register-app#add-a-client-secret](/en-us/azure/active-directory/develop/quickstart-register-app#add-a-client-secret)
 
 STEP 4 - Get Object ID of your application in Microsoft Entra ID
 
@@ -1998,7 +1998,7 @@ Follow the steps in this section to assign the role:
 6. Click on **add members and type your app name** that you have created and select it.
 7. Now click on **Review + assign and then again click on Review + assign**.
 
-**Reference link:**[/azure/role-based-access-control/role-assignments-portal](/en-us/azure/role-based-access-control/role-assignments-portal)
+**Reference link:** [/azure/role-based-access-control/role-assignments-portal](/en-us/azure/role-based-access-control/role-assignments-portal)
 
 STEP 6 - Create a Keyvault
 
@@ -2032,7 +2032,7 @@ Use this method for automated deployment of the Armis connector.
 
 1. Click the **Deploy to Azure** button below.
 
-    [aka.ms](https://aka.ms/sentinel-ArmisDevice-azuredeploy)[aka.ms](https://aka.ms/sentinel-ArmisDevice-azuredeploy-gov)
+    [aka.ms](https://aka.ms/sentinel-ArmisDevice-azuredeploy) [aka.ms](https://aka.ms/sentinel-ArmisDevice-azuredeploy-gov)
 2. Select the preferred **Subscription, Resource Group and Location**.
 3. Enter the below information : Function Name Location Workspace Name Armis Secret Key Armis URL (https://&lt;armis-instance&gt;.armis.com/api/v1/) Armis Device Table Name Armis Schedule KeyVault Name Azure Client Id Azure Client Secret Azure Entra ObjectID Tenant Id
 4. Mark the checkbox labeled **I agree to the terms and conditions stated above**.
@@ -2077,7 +2077,7 @@ Use the following step-by-step instructions to deploy the Armis Device data conn
 
 **Atlassian Confluence Audit (via Codeless Connector Framework)**
 
-**Supported by:**[Microsoft Corporation](https://support.microsoft.com/)
+**Supported by:** [Microsoft Corporation](https://support.microsoft.com/)
 
 The [Atlassian Confluence](https://www.atlassian.com/software/confluence) Audit data connector provides the capability to ingest [Confluence Audit Records](https://support.atlassian.com/confluence-cloud/docs/view-the-audit-log/) events into Microsoft Sentinel through the REST API. Refer to [API documentation](https://support.atlassian.com/confluence-cloud/docs/view-the-audit-log/) for more information. The connector enables event retrieval to assess potential security risks, monitor collaboration, and diagnose and troubleshoot configuration issues.
 
@@ -2103,7 +2103,7 @@ Add one connection per Atlassian Confluence site. Follow the [Atlassian API toke
 
 **Atlassian Jira Audit (via Codeless Connector Framework)**
 
-**Supported by:**[Microsoft Corporation](https://support.microsoft.com/)
+**Supported by:** [Microsoft Corporation](https://support.microsoft.com/)
 
 The [Atlassian Jira](https://www.atlassian.com/software/jira) Audit data connector provides the capability to ingest [Jira Audit Records](https://support.atlassian.com/jira-cloud-administration/docs/audit-activities-in-jira-applications/) events into Microsoft Sentinel through the REST API. Refer to [API documentation](https://developer.atlassian.com/cloud/jira/platform/rest/v3/api-group-audit-records/) for more information. The connector enables event retrieval to assess potential security risks, monitor collaboration, and diagnose and troubleshoot configuration issues.
 
@@ -2113,7 +2113,7 @@ The [Atlassian Jira](https://www.atlassian.com/software/jira) Audit data connect
 | --- | --- | --- |
 | `Jira_Audit_v2_CL` | Yes | Yes |
 
-**Data collection rule support:**[Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
+**Data collection rule support:** [Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
 
 **Prerequisites:**
 
@@ -2127,7 +2127,7 @@ To enable the Atlassian Jira connector for Microsoft Sentinel, click to add an o
 
 **Atlassian Organization Audit Events (via Codeless Connector Framework)**
 
-**Supported by:**[Microsoft](https://support.microsoft.com/)
+**Supported by:** [Microsoft](https://support.microsoft.com/)
 
 The Atlassian Organization Audit Events data connector provides the capability to ingest organization audit events from Atlassian Cloud into Microsoft Sentinel through the Polling API. This connector enables comprehensive security monitoring and compliance auditing across all Atlassian Cloud products including Jira (Software/Service Desk/Core), Confluence, Bitbucket, Trello, Opsgenie, Statuspage, and Loom. The connector ingests audit events covering user management, authentication activities, group changes, product access modifications, administrative actions, and policy changes. With 180 days of data retention in Atlassian Cloud, this connector provides visibility into user access granted/revoked, authentication failures and successes, MFA configuration changes, API token management, group membership changes, product license assignments, organization policy updates, and domain verification activities. The connector uses API Key authentication with read-only OAuth scope (read:events:admin) and is optimized for continuous polling with cursor-based pagination. This connector is built on Microsoft Sentinel Codeless Connector Framework and supports DCR-based ingestion time transformations for optimized query performance. Refer to Atlassian Organization Events API documentation for more information.
 
@@ -2187,7 +2187,7 @@ Option 2: During API Key Creation
 - The Organization ID is displayed when you create an API key
 - Copy it along with your API key
 
-**Example:**`00000000-0000-0000-0000-000000000000`
+**Example:** `00000000-0000-0000-0000-000000000000`
 
 **3. Connect to Microsoft Sentinel**
 
@@ -2197,7 +2197,7 @@ Add one connection per Atlassian organization (tenant). Each connection is ident
 
 **Auth0 Logs (via Codeless Connector Framework)**
 
-**Supported by:**[Microsoft Corporation](https://support.microsoft.com/)
+**Supported by:** [Microsoft Corporation](https://support.microsoft.com/)
 
 The [Auth0](https://auth0.com/docs/api/management/v2/logs/get-logs) data connector ingests tenant log events from the Auth0 Management API into Microsoft Sentinel. Built on the Codeless Connector Framework, it supports connecting multiple Auth0 hosts and tags each record with its Auth0 domain.
 
@@ -2207,7 +2207,7 @@ The [Auth0](https://auth0.com/docs/api/management/v2/logs/get-logs) data connect
 | --- | --- | --- |
 | `Auth0Logs_CL` | Yes | Yes |
 
-**Data collection rule support:**[Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
+**Data collection rule support:** [Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
 
 **Prerequisites:**
 
@@ -2229,7 +2229,7 @@ To collect logs from multiple Auth0 hosts, add a separate connection for each ho
 
 **Automated Logic WebCTRL**
 
-**Supported by:**[Microsoft Corporation](https://support.microsoft.com/)
+**Supported by:** [Microsoft Corporation](https://support.microsoft.com/)
 
 You can stream the audit logs from the WebCTRL SQL server hosted on Windows machines connected to your Microsoft Sentinel. This connection enables you to view dashboards, create custom alerts and improve investigation. This gives insights into your Industrial Control Systems that are monitored or controlled by the WebCTRL BAS application.
 
@@ -2239,7 +2239,7 @@ You can stream the audit logs from the WebCTRL SQL server hosted on Windows mach
 | --- | --- | --- |
 | [`Event`](/en-us/azure/azure-monitor/reference/tables/Event) | Yes | No |
 
-**Data collection rule support:**[Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
+**Data collection rule support:** [Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
 
 **Setup Instructions:**
 
@@ -2281,7 +2281,7 @@ If the logs are not received, validate below steps for any run time issues:
 
 **AWS EKS Data Connector (via Codeless Connector Framework)**
 
-**Supported by:**[Microsoft Corporation](https://support.microsoft.com/)
+**Supported by:** [Microsoft Corporation](https://support.microsoft.com/)
 
 The AWS EKS data connector provides the capability to ingest audit logs from [Amazon Elastic Kubernetes Service](https://aws.amazon.com/eks/) into Microsoft Sentinel. This connector focuses on EKS audit logs (JSON format) which contain detailed information about API server requests, authentication decisions, and cluster activities. The connector uses AWS SQS to receive notifications when new audit log files are exported to S3, ensuring real-time security monitoring and compliance tracking for your Kubernetes clusters.
 
@@ -2291,7 +2291,7 @@ The AWS EKS data connector provides the capability to ingest audit logs from [Am
 | --- | --- | --- |
 | `AWSEKSLogs_CL` | Yes | Yes |
 
-**Data collection rule support:**[Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
+**Data collection rule support:** [Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
 
 **Setup Instructions:**
 
@@ -2326,7 +2326,7 @@ Enable the AWS EKS connector.
 
 **AWS S3 Server Access Logs (via Codeless Connector Framework)**
 
-**Supported by:**[Microsoft Corporation](https://support.microsoft.com/)
+**Supported by:** [Microsoft Corporation](https://support.microsoft.com/)
 
 This connector allows you to ingest AWS S3 Server Access Logs into Microsoft Sentinel. These logs contain detailed records for requests made to S3 buckets, including the type of request, resource accessed, requester information, and response details. These logs are useful for analyzing access patterns, debugging issues, and ensuring security compliance.
 
@@ -2336,7 +2336,7 @@ This connector allows you to ingest AWS S3 Server Access Logs into Microsoft Sen
 | --- | --- | --- |
 | [`AWSS3ServerAccess`](/en-us/azure/azure-monitor/reference/tables/AWSS3ServerAccess) | Yes | Yes |
 
-**Data collection rule support:**[Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
+**Data collection rule support:** [Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
 
 **Prerequisites:**
 
@@ -2363,7 +2363,7 @@ Deploy CloudFormation Templates in AWS:
 
 **AWS Security Hub Findings (via Codeless Connector Framework)**
 
-**Supported by:**[Microsoft Corporation](https://support.microsoft.com/)
+**Supported by:** [Microsoft Corporation](https://support.microsoft.com/)
 
 This connector enables the ingestion of AWS Security Hub Findings, which are collected in AWS S3 buckets, into Microsoft Sentinel. It helps streamline the process of monitoring and managing security alerts by integrating AWS Security Hub Findings with Microsoft Sentinel's advanced threat detection and response capabilities.
 
@@ -2373,7 +2373,7 @@ This connector enables the ingestion of AWS Security Hub Findings, which are col
 | --- | --- | --- |
 | [`AWSSecurityHubFindings`](/en-us/azure/azure-monitor/reference/tables/AWSSecurityHubFindings) | Yes | Yes |
 
-**Data collection rule support:**[Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
+**Data collection rule support:** [Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
 
 **Prerequisites:**
 
@@ -2400,9 +2400,9 @@ Deploy CloudFormation Templates in AWS:
 
 **Azure Activity**
 
-**Supported by:**[Microsoft Corporation](https://support.microsoft.com/)
+**Supported by:** [Microsoft Corporation](https://support.microsoft.com/)
 
-Azure Activity Log is a subscription log that provides insight into subscription-level events that occur in Azure, including events from Azure Resource Manager operational data, service health events, write operations taken on the resources in your subscription, and the status of activities performed in Azure. For more information, see the [Microsoft Sentinel documentation](https://go.microsoft.com/fwlink/p/?linkid=2219695&amp;wt.mc_id=sentinel_dataconnectordocs_content_cnl_csasci).
+Azure Activity Log is a subscription log that provides insight into subscription-level events that occur in Azure, including events from Azure Resource Manager operational data, service health events, write operations taken on the resources in your subscription, and the status of activities performed in Azure. For more information, see the [Microsoft Sentinel documentation](https://go.microsoft.com/fwlink/p/?linkid=2219695&amp;wt.mc_id=sentinel_dataconnectordocs_content_cnl_csasci) .
 
 **Log Analytics table(s):**
 
@@ -2414,7 +2414,7 @@ Azure Activity Log is a subscription log that provides insight into subscription
 
 **Azure Batch Account**
 
-**Supported by:**[Microsoft Corporation](https://support.microsoft.com/)
+**Supported by:** [Microsoft Corporation](https://support.microsoft.com/)
 
 Azure Batch Account is a uniquely identified entity within the Batch service. Most Batch solutions use Azure Storage for storing resource files and output files, so each Batch account is usually associated with a corresponding storage account. This connector lets you stream your Azure Batch account diagnostics logs into Microsoft Sentinel, allowing you to continuously monitor activity. For more information, see the [Microsoft Sentinel documentation](https://go.microsoft.com/fwlink/p/?linkid=2224103&amp;wt.mc_id=sentinel_dataconnectordocs_content_cnl_csasci).
 
@@ -2446,7 +2446,7 @@ This connector uses Azure Policy to apply a single Azure Batch Account log-strea
 
 **Azure CloudNGFW By Palo Alto Networks**
 
-**Supported by:**[Palo Alto Networks](https://support.paloaltonetworks.com/)
+**Supported by:** [Palo Alto Networks](https://support.paloaltonetworks.com/)
 
 Cloud Next-Generation Firewall by Palo Alto Networks - an Azure Native ISV Service - is Palo Alto Networks Next-Generation Firewall (NGFW) delivered as a cloud-native service on Azure. You can discover Cloud NGFW in the Azure Marketplace and consume it in your Azure Virtual Networks (VNet). With Cloud NGFW, you can access the core NGFW capabilities such as App-ID, URL filtering based technologies. It provides threat prevention and detection through cloud-delivered security services and threat prevention signatures. The connector allows you to easily connect your Cloud NGFW logs with Microsoft Sentinel, to view dashboards, create custom alerts, and improve investigation. This gives you more insight into your organization's network and improves your security operation capabilities. For more information, see the [Cloud NGFW for Azure documentation](https://docs.paloaltonetworks.com/cloud-ngfw/azure).
 
@@ -2456,7 +2456,7 @@ Cloud Next-Generation Firewall by Palo Alto Networks - an Azure Native ISV Servi
 | --- | --- | --- |
 | `fluentbit_CL` | Yes | Yes |
 
-**Data collection rule support:**[Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
+**Data collection rule support:** [Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
 
 **Setup Instructions:**
 
@@ -2474,7 +2474,7 @@ Inside your Cloud NGFW resource:
 
 **Azure Cognitive Search**
 
-**Supported by:**[Microsoft Corporation](https://support.microsoft.com/)
+**Supported by:** [Microsoft Corporation](https://support.microsoft.com/)
 
 Azure Cognitive Search is a cloud search service that gives developers infrastructure, APIs, and tools for building a rich search experience over private, heterogeneous content in web, mobile, and enterprise applications. This connector lets you stream your Azure Cognitive Search diagnostics logs into Microsoft Sentinel, allowing you to continuously monitor activity.
 
@@ -2506,7 +2506,7 @@ This connector uses Azure Policy to apply a single Azure Cognitive Search log-st
 
 **Azure DDoS Protection**
 
-**Supported by:**[Microsoft Corporation](https://support.microsoft.com/)
+**Supported by:** [Microsoft Corporation](https://support.microsoft.com/)
 
 Connect to Azure DDoS Protection Standard logs via Public IP Address Diagnostic Logs. In addition to the core DDoS protection in the platform, Azure DDoS Protection Standard provides advanced DDoS mitigation capabilities against network attacks. It's automatically tuned to protect your specific Azure resources. Protection is simple to enable during the creation of new virtual networks. It can also be done after creation and requires no application or resource changes. For more information, see the [Microsoft Sentinel documentation](https://go.microsoft.com/fwlink/p/?linkid=2219760&amp;wt.mc_id=sentinel_dataconnectordocs_content_cnl_csasci).
 
@@ -2520,7 +2520,7 @@ Connect to Azure DDoS Protection Standard logs via Public IP Address Diagnostic 
 
 **Azure DevOps Audit Logs (via Codeless Connector Framework)**
 
-**Supported by:**[Microsoft Corporation](https://support.microsoft.com/)
+**Supported by:** [Microsoft Corporation](https://support.microsoft.com/)
 
 The Azure DevOps Audit Logs data connector allows you to ingest audit events from Azure DevOps into Microsoft Sentinel. This data connector is built using the Microsoft Sentinel Codeless Connector Framework, ensuring seamless integration. It leverages the Azure DevOps Audit Logs API to fetch detailed audit events and supports DCR-based [ingestion time transformations](/en-us/azure/azure-monitor/logs/custom-logs-overview). These transformations enable parsing of the received audit data into a custom table during ingestion, improving query performance by eliminating the need for additional parsing. By using this connector, you can gain enhanced visibility into your Azure DevOps environment and streamline your security operations. This version supports connecting **multiple Azure DevOps organizations**: each organization is added as its own connection from the grid below, and all audit events flow into the same ADOAuditLogs\_CL table.
 
@@ -2530,7 +2530,7 @@ The Azure DevOps Audit Logs data connector allows you to ingest audit events fro
 | --- | --- | --- |
 | `ADOAuditLogs_CL` | Yes | Yes |
 
-**Data collection rule support:**[Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
+**Data collection rule support:** [Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
 
 **Prerequisites:**
 
@@ -2546,7 +2546,7 @@ Use **Add organization** to connect each Azure DevOps organization. Connected or
 
 **Azure Event Hub**
 
-**Supported by:**[Microsoft Corporation](https://support.microsoft.com/)
+**Supported by:** [Microsoft Corporation](https://support.microsoft.com/)
 
 Azure Event Hubs is a big data streaming platform and event ingestion service. It can receive and process millions of events per second. This connector lets you stream your Azure Event Hub diagnostics logs into Microsoft Sentinel, allowing you to continuously monitor activity.
 
@@ -2578,7 +2578,7 @@ This connector uses Azure Policy to apply a single Azure Event Hub log-streaming
 
 **Azure Firewall**
 
-**Supported by:**[Microsoft Corporation](https://support.microsoft.com/)
+**Supported by:** [Microsoft Corporation](https://support.microsoft.com/)
 
 Connect to Azure Firewall. Azure Firewall is a managed, cloud-based network security service that protects your Azure Virtual Network resources. It's a fully stateful firewall as a service with built-in high availability and unrestricted cloud scalability. For more information, see the [Microsoft Sentinel documentation](https://go.microsoft.com/fwlink/p/?linkid=2220124&amp;wt.mc_id=sentinel_dataconnectordocs_content_cnl_csasci).
 
@@ -2597,11 +2597,11 @@ Connect to Azure Firewall. Azure Firewall is a managed, cloud-based network secu
 | [`AZFWNetworkRule`](/en-us/azure/azure-monitor/reference/tables/AZFWNetworkRule) | Yes | Yes |
 | [`AZFWThreatIntel`](/en-us/azure/azure-monitor/reference/tables/AZFWThreatIntel) | Yes | Yes |
 
-**Data collection rule support:**[Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
+**Data collection rule support:** [Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
 
 **Azure Key Vault**
 
-**Supported by:**[Microsoft Corporation](https://support.microsoft.com/)
+**Supported by:** [Microsoft Corporation](https://support.microsoft.com/)
 
 Azure Key Vault is a cloud service for securely storing and accessing secrets. A secret is anything that you want to tightly control access to, such as API keys, passwords, certificates, or cryptographic keys. This connector lets you stream your Azure Key Vault diagnostics logs into Microsoft Sentinel, allowing you to continuously monitor activity in all your instances. For more information, see the [Microsoft Sentinel documentation](https://go.microsoft.com/fwlink/p/?linkid=2220125&amp;wt.mc_id=sentinel_dataconnectordocs_content_cnl_csasci).
 
@@ -2615,7 +2615,7 @@ Azure Key Vault is a cloud service for securely storing and accessing secrets. A
 
 **Azure Kubernetes Service (AKS)**
 
-**Supported by:**[Microsoft Corporation](https://support.microsoft.com/)
+**Supported by:** [Microsoft Corporation](https://support.microsoft.com/)
 
 Azure Kubernetes Service (AKS) is an open-source, fully-managed container orchestration service that allows you to deploy, scale, and manage Docker containers and container-based applications in a cluster environment. This connector lets you stream your Azure Kubernetes Service (AKS) diagnostics logs into Microsoft Sentinel, allowing you to continuously monitor activity in all your instances. For more information, see the [Microsoft Sentinel documentation](https://go.microsoft.com/fwlink/p/?linkid=2219762&amp;wt.mc_id=sentinel_dataconnectordocs_content_cnl_csasci).
 
@@ -2629,7 +2629,7 @@ Azure Kubernetes Service (AKS) is an open-source, fully-managed container orches
 
 **Azure Logic Apps**
 
-**Supported by:**[Microsoft Corporation](https://support.microsoft.com/)
+**Supported by:** [Microsoft Corporation](https://support.microsoft.com/)
 
 Azure Logic Apps is a cloud-based platform for creating and running automated workflows that integrate your apps, data, services, and systems. This connector lets you stream your Azure Logic Apps diagnostics logs into Microsoft Sentinel, allowing you to continuously monitor activity.
 
@@ -2661,7 +2661,7 @@ This connector uses Azure Policy to apply a single Azure Logic Apps log-streamin
 
 **Azure Resource Graph**
 
-**Supported by:**[Microsoft Corporation](https://support.microsoft.com/)
+**Supported by:** [Microsoft Corporation](https://support.microsoft.com/)
 
 Azure Resource Graph connector gives richer insights into Azure events by supplementing details about Azure subscriptions and Azure resources.
 
@@ -2682,7 +2682,7 @@ Connect Azure Resource Graph to Microsoft Sentinel
 
 **Azure Service Bus**
 
-**Supported by:**[Microsoft Corporation](https://support.microsoft.com/)
+**Supported by:** [Microsoft Corporation](https://support.microsoft.com/)
 
 Azure Service Bus is a fully managed enterprise message broker with message queues and publish-subscribe topics (in a namespace). This connector lets you stream your Azure Service Bus diagnostics logs into Microsoft Sentinel, allowing you to continuously monitor activity.
 
@@ -2714,7 +2714,7 @@ This connector uses Azure Policy to apply a single Azure Service Bus log-streami
 
 **Azure SQL Databases**
 
-**Supported by:**[Microsoft Corporation](https://support.microsoft.com/en-us/topic/contact-microsoft-azure-support-2315e669-8b1f-493b-5fb1-d88a8736ffe4)
+**Supported by:** [Microsoft Corporation](https://support.microsoft.com/en-us/topic/contact-microsoft-azure-support-2315e669-8b1f-493b-5fb1-d88a8736ffe4)
 
 Azure SQL is a fully managed, Platform-as-a-Service (PaaS) database engine that handles most database management functions, such as upgrading, patching, backups, and monitoring, without necessitating user involvement. This connector lets you stream your Azure SQL databases audit and diagnostic logs into Microsoft Sentinel, allowing you to continuously monitor activity in all your instances.
 
@@ -2728,7 +2728,7 @@ Azure SQL is a fully managed, Platform-as-a-Service (PaaS) database engine that 
 
 **Azure Storage Account**
 
-**Supported by:**[Microsoft Corporation](https://support.microsoft.com/)
+**Supported by:** [Microsoft Corporation](https://support.microsoft.com/)
 
 Azure Storage account is a cloud solution for modern data storage scenarios. It contains all your data objects: blobs, files, queues, tables, and disks. This connector lets you stream Azure Storage accounts diagnostics logs into your Microsoft Sentinel workspace, allowing you to continuously monitor activity in all your instances, and detect malicious activity in your organization. For more information, see the [Microsoft Sentinel documentation](https://go.microsoft.com/fwlink/p/?linkid=2220068&amp;wt.mc_id=sentinel_dataconnectordocs_content_cnl_csasci).
 
@@ -2742,7 +2742,7 @@ Azure Storage account is a cloud solution for modern data storage scenarios. It 
 | [`StorageTableLogs`](/en-us/azure/azure-monitor/reference/tables/StorageTableLogs) | Yes | Yes |
 | [`StorageFileLogs`](/en-us/azure/azure-monitor/reference/tables/StorageFileLogs) | Yes | Yes |
 
-**Data collection rule support:**[Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
+**Data collection rule support:** [Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
 
 **Prerequisites:**
 
@@ -2796,7 +2796,7 @@ This connector uses a set of Azure Policies to apply a log-streaming configurati
 
 **Azure Stream Analytics**
 
-**Supported by:**[Microsoft Corporation](https://support.microsoft.com/)
+**Supported by:** [Microsoft Corporation](https://support.microsoft.com/)
 
 Azure Stream Analytics is a real-time analytics and complex event-processing engine that is designed to analyze and process high volumes of fast streaming data from multiple sources simultaneously. This connector lets you stream your Azure Stream Analytics hub diagnostics logs into Microsoft Sentinel, allowing you to continuously monitor activity.
 
@@ -2828,7 +2828,7 @@ This connector uses Azure Policy to apply a single Azure Stream Analytics log-st
 
 **Azure Web Application Firewall (WAF)**
 
-**Supported by:**[Microsoft Corporation](https://support.microsoft.com/)
+**Supported by:** [Microsoft Corporation](https://support.microsoft.com/)
 
 Connect to the Azure Web Application Firewall (WAF) for Application Gateway, Front Door, or CDN. This WAF protects your applications from common web vulnerabilities such as SQL injection and cross-site scripting, and lets you customize rules to reduce false positives. Instructions to stream your Microsoft Web application firewall logs into Microsoft Sentinel are shown during the installation process. For more information, see the [Microsoft Sentinel documentation](https://go.microsoft.com/fwlink/p/?linkid=2223546&amp;wt.mc_id=sentinel_dataconnectordocs_content_cnl_csasci).
 
@@ -2842,7 +2842,7 @@ Connect to the Azure Web Application Firewall (WAF) for Application Gateway, Fro
 
 **BeyondTrust PM Cloud**
 
-**Supported by:**[BeyondTrust](https://www.beyondtrust.com/docs/index.htm)
+**Supported by:** [BeyondTrust](https://www.beyondtrust.com/docs/index.htm)
 
 The BeyondTrust Privilege Management Cloud data connector provides the capability to ingest activity audit logs and client event logs from BeyondTrust PM Cloud into Microsoft Sentinel.
 
@@ -2855,7 +2855,7 @@ This connector uses Azure Functions to pull data from the BeyondTrust PM Cloud A
 | `BeyondTrustPM_ActivityAudits_CL` | Yes | Yes |
 | `BeyondTrustPM_ClientEvents_CL` | Yes | Yes |
 
-**Data collection rule support:**[Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
+**Data collection rule support:** [Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
 
 **Prerequisites:**
 
@@ -2903,7 +2903,7 @@ Use this method for automated deployment of the BeyondTrust PM Cloud data connec
 
 **BigID DSPM connector**
 
-**Supported by:**[BigID](https://support.bigid.com/)
+**Supported by:** [BigID](https://support.bigid.com/)
 
 The [BigID DSPM](https://bigid.com/data-security-posture-management/) data connector provides the capability to ingest BigID DSPM cases with affected objects and datasource information into Microsoft Sentinel.
 
@@ -2931,7 +2931,7 @@ Provide your BigID domain name like 'customer.bigid.cloud' and your BigID token.
 
 **Bitglass (using Azure Functions)**
 
-**Supported by:**[Microsoft Corporation](https://support.microsoft.com/)
+**Supported by:** [Microsoft Corporation](https://support.microsoft.com/)
 
 The [Bitglass](https://www.bitglass.com/) data connector provides the capability to retrieve security event logs of the Bitglass services and more events into Microsoft Sentinel through the REST API. The connector enables event retrieval to assess potential security risks, monitor collaboration, and diagnose and troubleshoot configuration issues.
 
@@ -3024,7 +3024,7 @@ Use the following step-by-step instructions to deploy the Bitglass data connecto
 
 **Bitwarden Event Logs**
 
-**Supported by:**[Bitwarden Inc](https://bitwarden.com/contact/)
+**Supported by:** [Bitwarden Inc](https://bitwarden.com/contact/)
 
 This connector provides insight into activity of your Bitwarden organization such as user's activity (logged in, changed password, 2fa, etc.), cipher activity (created, updated, deleted, shared, etc.), collection activity, organization activity, and more.
 
@@ -3051,7 +3051,7 @@ Your API key can be found in the Bitwarden organization admin console. Please se
 
 **blacklens.io**
 
-**Supported by:**[blacklens.io Support](https://www.blacklens.io/contact)
+**Supported by:** [blacklens.io Support](https://www.blacklens.io/contact)
 
 The https://blacklens.io data connector allows you to ingest Attack Surface Management alerts from blacklens.io into Microsoft Sentinel using a webhook-based Logic App and the Azure Monitor Logs Ingestion API.
 
@@ -3061,7 +3061,7 @@ The https://blacklens.io data connector allows you to ingest Attack Surface Mana
 | --- | --- | --- |
 | `blacklens_CL` | Yes | Yes |
 
-**Data collection rule support:**[Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
+**Data collection rule support:** [Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
 
 **Prerequisites:**
 
@@ -3100,7 +3100,7 @@ After a few minutes, a test incident should appear in Microsoft Sentinel.
 
 **BloodHound Enterprise Data Connector (using Azure Functions)**
 
-**Supported by:**[SpecterOps](https://bloodhound.specterops.io/home)
+**Supported by:** [SpecterOps](https://bloodhound.specterops.io/home)
 
 **[BloodHound Enterprise](https://bloodhoundenterprise.io/)** from **[SpecterOps](https://specterops.io/)** is an **Identity Attack Path Management** platform: it maps how attackers can move through identity relationships to reach critical assets so teams can **prioritize and remediate** those paths not only detect them. It brings clarity to identity sprawl in **Active Directory**, **Azure**, and beyond, including **Privilege Zone** style protection around what matters most in your environment.
 
@@ -3160,7 +3160,7 @@ Create a Microsoft Entra ID (Azure AD) application used for ingestion to Log Ana
 
 **Box Events (via Codeless Connector Framework)**
 
-**Supported by:**[Microsoft Corporation](https://support.microsoft.com/)
+**Supported by:** [Microsoft Corporation](https://support.microsoft.com/)
 
 The Box data connector provides the capability to ingest [Box enterprise's events](https://developer.box.com/guides/events/#admin-events) into Microsoft Sentinel using the Box REST API. Refer to [Box documentation](https://developer.box.com/guides/events/enterprise-events/for-enterprise/) for more information.
 
@@ -3170,7 +3170,7 @@ The Box data connector provides the capability to ingest [Box enterprise's event
 | --- | --- | --- |
 | `BoxEventsV2_CL` | Yes | Yes |
 
-**Data collection rule support:**[Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
+**Data collection rule support:** [Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
 
 **Prerequisites:**
 
@@ -3205,7 +3205,7 @@ Provide the required values below:
 
 **BV-ClaudeCompliance (via Codeless Connector Framework)**
 
-**Supported by:**[BlueVoyant](https://bluevoyant.com/)
+**Supported by:** [BlueVoyant](https://bluevoyant.com/)
 
 ## BV-ClaudeCompliance (via Codeless Connector Framework)
 
@@ -3234,7 +3234,7 @@ BV_ClaudeCompliance_ComplianceActivities_CL
 | --- | --- | --- |
 | `BV_ClaudeCompliance_ComplianceActivities_CL` | Yes | Yes |
 
-**Data collection rule support:**[Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
+**Data collection rule support:** [Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
 
 **Setup Instructions:**
 
@@ -3251,7 +3251,7 @@ Paste the key below and select **Connect**.
 
 **Cato Networks Events (Push)**
 
-**Supported by:**[Cato Networks](https://www.catonetworks.com/)
+**Supported by:** [Cato Networks](https://www.catonetworks.com/)
 
 The [Cato Networks](https://www.catonetworks.com/) connector pushes security and networking telemetry from the Cato Management Application into Microsoft Sentinel in near real time, using the Codeless Connector Framework (CCF) Push pattern. Data lands in a custom Log Analytics table, ready for hunting, analytics, and visualization. See the [Cato Event Schema](https://knowledge.catonetworks.com/docs/cato-event-schema) for the fields carried on each record.
 
@@ -3261,7 +3261,7 @@ The [Cato Networks](https://www.catonetworks.com/) connector pushes security and
 | --- | --- | --- |
 | `CatoNetworksEvents_CL` | Yes | Yes |
 
-**Data collection rule support:**[Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
+**Data collection rule support:** [Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
 
 **Prerequisites:**
 
@@ -3310,7 +3310,7 @@ Allow up to 30 minutes for new fields to start arriving. Events are still accept
 
 **Cayosoft Guardian Threat Alerts**
 
-**Supported by:**[Cayosoft Support](https://www.cayosoft.com/support/)
+**Supported by:** [Cayosoft Support](https://www.cayosoft.com/support/)
 
 The Cayosoft Guardian data connector automatically ingests threat alerts from Cayosoft Guardian into Microsoft Sentinel. Cayosoft Guardian writes threat alerts to the Windows Event Log as Event ID 2. The Azure Monitor Agent (AMA) collects these events by using Data Collection Rules (DCRs) and sends the parsed data to the custom Log Analytics table named `CayosoftThreatAlerts_CL`. After the data is ingested, Microsoft Sentinel can use it for monitoring, analytics, incident creation, investigation, and automated response across your hybrid identity environment.
 
@@ -3389,7 +3389,7 @@ After configuring the connector, verify that Microsoft Sentinel is receiving Cay
 
 **Check Point CloudGuard CNAPP Connector for Microsoft Sentinel**
 
-**Supported by:**[Check Point](https://www.checkpoint.com/support-services/contact-support/)
+**Supported by:** [Check Point](https://www.checkpoint.com/support-services/contact-support/)
 
 The [CloudGuard](https://sc1.checkpoint.com/documents/CloudGuard_Dome9/Documentation/Overview/CloudGuard-CSPM-Introduction.htm?cshid=help_center_documentation) data connector enables the ingestion of security events from the CloudGuard API into Microsoft Sentinel™, using Microsoft Sentinel’s Codeless Connector Framework. The connector supports DCR-based [ingestion time transformations](/en-us/azure/azure-monitor/logs/custom-logs-overview) which parses incoming security event data into custom columns. This pre-parsing process eliminates the need for query-time parsing, resulting in improved performance for data queries.
 
@@ -3399,7 +3399,7 @@ The [CloudGuard](https://sc1.checkpoint.com/documents/CloudGuard_Dome9/Documenta
 | --- | --- | --- |
 | `CloudGuard_SecurityEvents_CL` | Yes | Yes |
 
-**Data collection rule support:**[Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
+**Data collection rule support:** [Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
 
 **Prerequisites:**
 
@@ -3419,7 +3419,7 @@ To enable the CloudGuard connector for Microsoft Sentinel, enter the required in
 
 **Check Point Cyberint Alerts Connector (via Codeless Connector Framework)**
 
-**Supported by:**[Check Point](https://www.checkpoint.com/support-services/contact-support/)
+**Supported by:** [Check Point](https://www.checkpoint.com/support-services/contact-support/)
 
 Cyberint, a Check Point company, provides a Microsoft Sentinel integration to streamline critical Alerts and bring enriched threat intelligence from the Infinity External Risk Management solution into Microsoft Sentinel. This simplifies the process of tracking the status of tickets with automatic sync updates across systems. Using this new integration for Microsoft Sentinel, existing Cyberint and Microsoft Sentinel customers can easily pull logs based on Cyberint's findings into Microsoft Sentinel platform.
 
@@ -3429,7 +3429,7 @@ Cyberint, a Check Point company, provides a Microsoft Sentinel integration to st
 | --- | --- | --- |
 | `argsentdc_CL` | Yes | Yes |
 
-**Data collection rule support:**[Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
+**Data collection rule support:** [Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
 
 **Prerequisites:**
 
@@ -3454,7 +3454,7 @@ To enable the connector provide the required information below and click on Conn
 
 **Check Point Cyberint IOC Connector**
 
-**Supported by:**[Check Point](https://www.checkpoint.com/support-services/contact-support/)
+**Supported by:** [Check Point](https://www.checkpoint.com/support-services/contact-support/)
 
 Cyberint, a Check Point company, provides a Microsoft Sentinel integration to ingest Indicators of Compromise (IOCs) from the Infinity External Risk Management solution into Microsoft Sentinel. This connector automatically pulls the daily IOC feed — including malicious IPs, domains, URLs, and file hashes — enriched with threat context such as severity, confidence, and detected activity.
 
@@ -3464,7 +3464,7 @@ Cyberint, a Check Point company, provides a Microsoft Sentinel integration to in
 | --- | --- | --- |
 | `iocsent_CL` | Yes | Yes |
 
-**Data collection rule support:**[Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
+**Data collection rule support:** [Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
 
 **Prerequisites:**
 
@@ -3485,7 +3485,7 @@ To enable the connector provide the required information below and click on Conn
 
 **Check Point EM ThreatCloud Intelligence Feed Connector**
 
-**Supported by:**[Check Point](https://www.checkpoint.com/support-services/contact-support/)
+**Supported by:** [Check Point](https://www.checkpoint.com/support-services/contact-support/)
 
 Check Point provides a Microsoft Sentinel integration to ingest high-fidelity Indicators of Compromise (IoCs) from the Infinity External Risk Management solution into Microsoft Sentinel. This connector incrementally pulls the premium IOC feed — including malicious IPs, domains, URLs, and file hashes — enriched with confidence, severity, malicious classification, kill chain stage, blocking and uniqueness flags, malware types, and CVE/campaign associations.
 
@@ -3495,7 +3495,7 @@ Check Point provides a Microsoft Sentinel integration to ingest high-fidelity In
 | --- | --- | --- |
 | `emiocintel_CL` | Yes | Yes |
 
-**Data collection rule support:**[Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
+**Data collection rule support:** [Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
 
 **Prerequisites:**
 
@@ -3516,7 +3516,7 @@ To enable the connector provide the required information below and click on Conn
 
 **Check Point Email Security (via Codeless Connector Framework)**
 
-**Supported by:**[Microsoft Corporation](https://support.microsoft.com/)
+**Supported by:** [Microsoft Corporation](https://support.microsoft.com/)
 
 The [Check Point Email Security (Harmony Email Collaboration)](https://www.checkpoint.com/harmony/email-security/) data connector provides the capability to ingest security events and audit logs from Check Point's Email Security platform into Microsoft Sentinel through the REST API. The connector provides visibility into advanced email threats including zero-day threats, phishing, account takeover, data leakage, and shadow IT discovery. It ingests security events, anti-phishing exceptions, spam exceptions, and audit logs into Microsoft Sentinel, helping organizations maintain security and compliance visibility.
 
@@ -3529,7 +3529,7 @@ The [Check Point Email Security (Harmony Email Collaboration)](https://www.check
 | `CheckPointEmailSecuritySpamExceptions` | No | No |
 | `CheckPointEmailSecurityAuditLogs_CL` | Yes | Yes |
 
-**Data collection rule support:**[Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
+**Data collection rule support:** [Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
 
 **Prerequisites:**
 
@@ -3559,7 +3559,7 @@ To obtain these credentials, log in to your Check Point Infinity Portal and navi
 
 **Cisco ASA/FTD via AMA**
 
-**Supported by:**[Microsoft Corporation](https://support.microsoft.com/)
+**Supported by:** [Microsoft Corporation](https://support.microsoft.com/)
 
 The Cisco ASA firewall connector allows you to easily connect your Cisco ASA logs with Microsoft Sentinel, to view dashboards, create custom alerts, and improve investigation. This gives you more insight into your organization's network and improves your security operation capabilities.
 
@@ -3569,7 +3569,7 @@ The Cisco ASA firewall connector allows you to easily connect your Cisco ASA log
 | --- | --- | --- |
 | [`CommonSecurityLog`](/en-us/azure/azure-monitor/reference/tables/CommonSecurityLog) | Yes | Yes |
 
-**Data collection rule support:**[Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
+**Data collection rule support:** [Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
 
 **Prerequisites:**
 
@@ -3589,9 +3589,9 @@ Cisco ASA/FTD event logs are collected only from **Linux** agents.
 
 **Cisco Cloud Security (using Azure Functions)**
 
-**Supported by:**[Microsoft Corporation](https://support.microsoft.com/)
+**Supported by:** [Microsoft Corporation](https://support.microsoft.com/)
 
-The Cisco Cloud Security solution for Microsoft Sentinel enables you to ingest [Cisco Secure Access](https://docs.sse.cisco.com/sse-user-guide/docs/welcome-cisco-secure-access) and [Cisco Umbrella](https://docs.umbrella.com/umbrella-user-guide/docs/getting-started)[logs](https://docs.sse.cisco.com/sse-user-guide/docs/manage-your-logs) stored in Amazon S3 into Microsoft Sentinel using the Amazon S3 REST API. Refer to [Cisco Cloud Security log management documentation](https://docs.umbrella.com/deployment-umbrella/docs/log-management) for more information.
+The Cisco Cloud Security solution for Microsoft Sentinel enables you to ingest [Cisco Secure Access](https://docs.sse.cisco.com/sse-user-guide/docs/welcome-cisco-secure-access) and [Cisco Umbrella](https://docs.umbrella.com/umbrella-user-guide/docs/getting-started) [logs](https://docs.sse.cisco.com/sse-user-guide/docs/manage-your-logs) stored in Amazon S3 into Microsoft Sentinel using the Amazon S3 REST API. Refer to [Cisco Cloud Security log management documentation](https://docs.umbrella.com/deployment-umbrella/docs/log-management) for more information.
 
 **Log Analytics table(s):**
 
@@ -3610,7 +3610,7 @@ The Cisco Cloud Security solution for Microsoft Sentinel enables you to ingest [
 | `Cisco_Umbrella_ztaflow_CL` | No | No |
 | `Cisco_Umbrella_fileevent_CL` | No | No |
 
-**Data collection rule support:**[Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
+**Data collection rule support:** [Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
 
 **Prerequisites:**
 
@@ -3648,7 +3648,7 @@ Use this method for automated deployment of the Cisco Cloud Security data connec
 
 1. Click the **Deploy to Azure** button below.
 
-    [aka.ms](https://aka.ms/sentinelciscoumbrellaazuredeploy)[aka.ms](https://aka.ms/sentinelciscoumbrellaazuredeploy-gov)
+    [aka.ms](https://aka.ms/sentinelciscoumbrellaazuredeploy) [aka.ms](https://aka.ms/sentinelciscoumbrellaazuredeploy-gov)
 2. Select the preferred **Subscription, Resource Group and Location**.
 3. Enter the **Workspace ID, Workspace Key, S3Bucket, AWSAccessKeyId, AWSSecretAccessKey Note:** For the S3Bucket use the value that Cisco referrs to as the *S3 Bucket Data Path* and add a / (forward slash) to the end of the value
 4. Mark the checkbox labeled **I agree to the terms and conditions stated above**.
@@ -3678,7 +3678,7 @@ Use the following step-by-step instructions to deploy the Cisco Cloud Security d
 
 **Cisco Cloud Security (using elastic premium plan) (using Azure Functions)**
 
-**Supported by:**[Microsoft Corporation](https://support.microsoft.com/)
+**Supported by:** [Microsoft Corporation](https://support.microsoft.com/)
 
 The Cisco Umbrella data connector provides the capability to ingest [Cisco Umbrella](https://docs.umbrella.com/) events stored in Amazon S3 into Microsoft Sentinel using the Amazon S3 REST API. Refer to [Cisco Umbrella log management documentation](https://docs.umbrella.com/deployment-umbrella/docs/log-management) for more information.
 
@@ -3701,7 +3701,7 @@ The Cisco Umbrella data connector provides the capability to ingest [Cisco Umbre
 | `Cisco_Umbrella_ztaflow_CL` | No | No |
 | `Cisco_Umbrella_fileevent_CL` | No | No |
 
-**Data collection rule support:**[Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
+**Data collection rule support:** [Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
 
 **Prerequisites:**
 
@@ -3752,7 +3752,7 @@ Use this method for automated deployment of the Cisco Umbrella data connector us
 
 1. Click the **Deploy to Azure** button below.
 
-    [aka.ms](https://aka.ms/sentinelciscoumbrellaelasticpremiumazuredeploy)[aka.ms](https://aka.ms/sentinelciscoumbrellaelasticpremiumazuredeploy-gov)
+    [aka.ms](https://aka.ms/sentinelciscoumbrellaelasticpremiumazuredeploy) [aka.ms](https://aka.ms/sentinelciscoumbrellaelasticpremiumazuredeploy-gov)
 2. Select the preferred **Subscription, Resource Group and Location**.
 3. Enter the **Workspace ID, Workspace Key, S3Bucket, AWSAccessKeyId, AWSSecretAccessKey**
 4. **For Private Access Deployment: Also enter existingVnetName, existingVnetResourceGroupName, and existingSubnetName (ensure subnet is delegated to Microsoft.Web/serverFarms) Note:** For the S3Bucket use the value that Cisco referrs to as the *S3 Bucket Data Path* and add a / (forward slash) to the end of the value
@@ -3783,7 +3783,7 @@ Use the following step-by-step instructions to deploy the Cisco Umbrella data co
 
 **Cisco Duo Activity Logs**
 
-**Supported by:**[Cisco Systems](https://duo.com/support)
+**Supported by:** [Cisco Systems](https://duo.com/support)
 
 The Cisco Duo Activity Logs connector ingests admin and user activity log data from the Cisco Duo Admin API into Microsoft Sentinel.
 
@@ -3799,7 +3799,7 @@ For more information, visit [Cisco Duo Admin API Docs](https://duo.com/docs/admi
 | --- | --- | --- |
 | `DuoActivity_CL` | Yes | Yes |
 
-**Data collection rule support:**[Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
+**Data collection rule support:** [Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
 
 **Prerequisites:**
 
@@ -3824,7 +3824,7 @@ To enable the Cisco Duo Activity Logs connector, provide your Duo Admin API cred
 
 **Cisco Duo Authentication**
 
-**Supported by:**[Cisco Systems](https://duo.com/support)
+**Supported by:** [Cisco Systems](https://duo.com/support)
 
 The Cisco Duo connector ingests authentication log data from the Cisco Duo Admin API into Microsoft Sentinel.
 
@@ -3838,7 +3838,7 @@ For more information, visit [Cisco Duo Admin API Docs](https://duo.com/docs/admi
 | --- | --- | --- |
 | `DuoAuthentication_CL` | Yes | Yes |
 
-**Data collection rule support:**[Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
+**Data collection rule support:** [Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
 
 **Prerequisites:**
 
@@ -3865,7 +3865,7 @@ Enter your Cisco Duo Admin API credentials below to begin ingesting authenticati
 
 **Cisco Duo Telephony Logs**
 
-**Supported by:**[Cisco Systems](https://duo.com/support)
+**Supported by:** [Cisco Systems](https://duo.com/support)
 
 The Cisco Duo Telephony Logs connector ingests SMS and phone-call authentication event data from the Cisco Duo Admin API into Microsoft Sentinel.
 
@@ -3881,7 +3881,7 @@ For more information, visit [Cisco Duo Admin API Docs](https://duo.com/docs/admi
 | --- | --- | --- |
 | `DuoTelephony_CL` | Yes | Yes |
 
-**Data collection rule support:**[Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
+**Data collection rule support:** [Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
 
 **Prerequisites:**
 
@@ -3906,7 +3906,7 @@ To enable the Cisco Duo Telephony Logs connector, provide your Duo Admin API cre
 
 **Cisco Email Threat Defense (ETD)**
 
-**Supported by:**[N/A](https://globalcontacts.cloudapps.cisco.com/contacts/contactDetails/en_US/c1o1-c2o2-c3o8)
+**Supported by:** [N/A](https://globalcontacts.cloudapps.cisco.com/contacts/contactDetails/en_US/c1o1-c2o2-c3o8)
 
 The [Cisco Email Threat Defense (ETD)](https://docs.cmd.cisco.com/en/Content/secure-email-threat-defense-user-guide/homeUG.htm) data connector provides the capability to ingest [message events](https://docs.cmd.cisco.com/en/Content/secure-email-threat-defense-user-guide/Messages/messages.htm) from Cisco ETD into Microsoft Sentinel using the [Log Export API](https://developer.cisco.com/docs/message-search-api/log-export-api/).
 
@@ -3916,7 +3916,7 @@ The [Cisco Email Threat Defense (ETD)](https://docs.cmd.cisco.com/en/Content/sec
 | --- | --- | --- |
 | `CiscoETDv2_CL` | Yes | Yes |
 
-**Data collection rule support:**[Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
+**Data collection rule support:** [Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
 
 **Prerequisites:**
 
@@ -3936,7 +3936,7 @@ Provide your Cisco ETD API endpoint, Client ID, Client Secret, and API Key. Thes
 
 **Cisco ETD**
 
-**Supported by:**[N/A](https://globalcontacts.cloudapps.cisco.com/contacts/contactDetails/en_US/c1o1-c2o2-c3o8)
+**Supported by:** [N/A](https://globalcontacts.cloudapps.cisco.com/contacts/contactDetails/en_US/c1o1-c2o2-c3o8)
 
 The connector fetches data from ETD API for threat analysis
 
@@ -3979,7 +3979,7 @@ Use this method for automated deployment of the Cisco ETD data connector using a
 
 **Cisco Meraki Events (using REST API) (via Codeless Connector Framework)**
 
-**Supported by:**[Microsoft Corporation](https://support.microsoft.com/)
+**Supported by:** [Microsoft Corporation](https://support.microsoft.com/)
 
 The [Cisco Meraki](https://aka.ms/ciscomeraki) connector allows you to easily connect your Cisco Meraki organization events (Security events, Configuration Changes, API Requests, and File Scanned detections) to Microsoft Sentinel. The data connector uses the [Cisco Meraki REST API](https://developer.cisco.com/meraki/api-v1/#!get-organization-appliance-security-events) to fetch logs and supports DCR-based [ingestion time transformations](/en-us/azure/azure-monitor/logs/custom-logs-overview) that parses the received data and ingests into ASIM and custom tables in your Log Analytics workspace. This data connector benefits from capabilities such as DCR based ingestion-time filtering, data normalization.
 
@@ -4004,7 +4004,7 @@ In addition to the ASIM-normalized events, this connector also ingests Cisco Mer
 | [`ASimNetworkSessionLogs`](/en-us/azure/azure-monitor/reference/tables/ASimNetworkSessionLogs) | Yes | Yes |
 | `CiscoMerakiFileScannedEvents_CL` | Yes | Yes |
 
-**Data collection rule support:**[Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
+**Data collection rule support:** [Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
 
 **Setup Instructions:**
 
@@ -4024,7 +4024,7 @@ Follow the instructions below to obtain your Cisco Meraki API credentials.
 10. Copy the Organization ID for use below
 11. API Access Requirements
 
-- The API key must have **Read**access to:
+- The API key must have **Read** access to:
     - Organization settings
     - Network settings
     - Wireless settings
@@ -4039,7 +4039,7 @@ This connector supports multi-tenant ingestion. Add one connection per Cisco Mer
 
 **Cisco Secure Endpoint (via Codeless Connector Framework)**
 
-**Supported by:**[Microsoft Corporation](https://support.microsoft.com/)
+**Supported by:** [Microsoft Corporation](https://support.microsoft.com/)
 
 The Cisco Secure Endpoint (formerly AMP for Endpoints) data connector provides the capability to ingest Cisco Secure Endpoint [audit logs](https://developer.cisco.com/docs/secure-endpoint/auditlog/) and [events](https://developer.cisco.com/docs/secure-endpoint/v1-api-reference-event/) into Microsoft Sentinel.
 
@@ -4050,7 +4050,7 @@ The Cisco Secure Endpoint (formerly AMP for Endpoints) data connector provides t
 | `CiscoSecureEndpointAuditLogsV2_CL` | Yes | Yes |
 | `CiscoSecureEndpointEventsV2_CL` | Yes | Yes |
 
-**Data collection rule support:**[Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
+**Data collection rule support:** [Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
 
 **Prerequisites:**
 
@@ -4066,7 +4066,7 @@ To ingest data from Cisco Secure Endpoint to Microsoft Sentinel, you have to cli
 
 **Cisco Software Defined WAN**
 
-**Supported by:**[Cisco Systems](https://globalcontacts.cloudapps.cisco.com/contacts/contactDetails/en_US/c1o1-c2o2-c3o8)
+**Supported by:** [Cisco Systems](https://globalcontacts.cloudapps.cisco.com/contacts/contactDetails/en_US/c1o1-c2o2-c3o8)
 
 The Cisco Software Defined WAN(SD-WAN) data connector provides the capability to ingest [Cisco SD-WAN](https://www.cisco.com/c/en_in/solutions/enterprise-networks/sd-wan/index.html) Syslog and Netflow data into Microsoft Sentinel.
 
@@ -4077,7 +4077,7 @@ The Cisco Software Defined WAN(SD-WAN) data connector provides the capability to
 | [`Syslog`](/en-us/azure/azure-monitor/reference/tables/Syslog) | Yes | Yes |
 | `CiscoSDWANNetflow_CL` | Yes | Yes |
 
-**Data collection rule support:**[Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
+**Data collection rule support:** [Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
 
 **Setup Instructions:**
 
@@ -4098,7 +4098,7 @@ Azure Monitor Agent will be used to collect the syslog data into Microsoft senti
 7. Now that you have generated the script, the next step is to run it on the server that you want to onboard to Azure Arc.
 8. If you have Azure VM follow the steps mentioned in the [link](/en-us/azure/azure-arc/servers/plan-evaluate-on-azure-virtual-machine) before running the script.
 9. Run the script by the following command: `./<ScriptName>.sh`
-10. After you install the agent and configure it to connect to Azure Arc-enabled servers, go to the Azure portal to verify that the server has successfully connected. View your machine in the Azure portal. **Reference link:**[/azure/azure-arc/servers/learn/quick-enable-hybrid-vm](/en-us/azure/azure-arc/servers/learn/quick-enable-hybrid-vm)
+10. After you install the agent and configure it to connect to Azure Arc-enabled servers, go to the Azure portal to verify that the server has successfully connected. View your machine in the Azure portal. **Reference link:** [/azure/azure-arc/servers/learn/quick-enable-hybrid-vm](/en-us/azure/azure-arc/servers/learn/quick-enable-hybrid-vm)
 
 **1.2 Steps to Create Data Collection Rule (DCR)**
 
@@ -4113,7 +4113,7 @@ Azure Monitor Agent will be used to collect the syslog data into Microsoft senti
 9. Select Next: Destination.
 10. Select Add destination and add Destination type, Subscription and Account or namespace.
 11. Select Add data source. Select Next: Review + create.
-12. Select Create. Wait for 20 minutes. In Microsoft Sentinel or Azure Monitor, verify that the Azure Monitor agent is running on your VM. **Reference link:**[/azure/sentinel/forward-syslog-monitor-agent](/en-us/azure/sentinel/forward-syslog-monitor-agent)
+12. Select Create. Wait for 20 minutes. In Microsoft Sentinel or Azure Monitor, verify that the Azure Monitor agent is running on your VM. **Reference link:** [/azure/sentinel/forward-syslog-monitor-agent](/en-us/azure/sentinel/forward-syslog-monitor-agent)
 
 **2. Steps to ingest Netflow data to Microsoft sentinel**
 
@@ -4172,7 +4172,7 @@ To Ingest Netflow data into Microsoft sentinel, Filebeat and Logstash needs to b
 
 **Cisco Umbrella (via Codeless Connector Framework)**
 
-**Supported by:**[Microsoft Corporation](https://support.microsoft.com/)
+**Supported by:** [Microsoft Corporation](https://support.microsoft.com/)
 
 The Cisco Cloud Security solution for Microsoft Sentinel enables you to ingest [Cisco Secure Access](https://securitydocs.cisco.com/secure-access-sub-landing-page) and [Cisco Umbrella](https://securitydocs.cisco.com/umbrella-sub-landing-page) logs stored in Cisco-managed Amazon S3 Bucket into Microsoft Sentinel using the Amazon S3 REST API. Refer to [Cisco Cloud Security log management documentation](https://securitydocs.cisco.com/docs/csa/olh/118897.dita) for more information.
 
@@ -4182,7 +4182,7 @@ The Cisco Cloud Security solution for Microsoft Sentinel enables you to ingest [
 | --- | --- | --- |
 | `CiscoUmbrellaAdminAudit_CL` | Yes | Yes |
 
-**Data collection rule support:**[Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
+**Data collection rule support:** [Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
 
 **Prerequisites:**
 
@@ -4221,7 +4221,7 @@ To enable stream-based collection, click **Add new collector, choose a Data type
 
 **Citrix Analytics (via Codeless Connector Framework)**
 
-**Supported by:**[Citrix Systems, Inc.](https://www.citrix.com/support)
+**Supported by:** [Citrix Systems, Inc.](https://www.citrix.com/support)
 
 Citrix Analytics integration with Microsoft Sentinel helps you to export data analyzed for the events(SPA, Security) from Citrix Analytics into Microsoft Sentinel environment. You can create custom dashboards, analyze data from other sources along with that from Citrix Analytics and create custom workflows using Logic Apps to monitor and mitigate the events.
 
@@ -4236,7 +4236,7 @@ Citrix Analytics integration with Microsoft Sentinel helps you to export data an
 | `CitrixAnalytics_userProfile_V1_CL` | Yes | Yes |
 | `CitrixAnalytics_CVAD_Events_V1_CL` | Yes | Yes |
 
-**Data collection rule support:**[Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
+**Data collection rule support:** [Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
 
 **Prerequisites:**
 
@@ -4264,7 +4264,7 @@ Use the following parameters to configure your integration in the Citrix Analyti
 
 **Citrix DaaS Audit & Sessions (via Codeless Connector Framework)**
 
-**Supported by:**[Microsoft Corporation](https://support.microsoft.com/)
+**Supported by:** [Microsoft Corporation](https://support.microsoft.com/)
 
 Ingest configuration audit logs and session activity from Citrix DaaS (Citrix Virtual Apps and Desktops service). Provides audit trails for security investigations, compliance monitoring, and operational troubleshooting.
 
@@ -4275,7 +4275,7 @@ Ingest configuration audit logs and session activity from Citrix DaaS (Citrix Vi
 | `CitrixDaaSConfigOps_CL` | Yes | Yes |
 | `CitrixDaaSSessions_CL` | Yes | Yes |
 
-**Data collection rule support:**[Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
+**Data collection rule support:** [Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
 
 **Prerequisites:**
 
@@ -4299,7 +4299,7 @@ To collect logs from multiple Citrix tenants, add a separate connection for each
 
 **Claroty xDome**
 
-**Supported by:**[xDome Customer Support](https://claroty.com/support-policy)
+**Supported by:** [xDome Customer Support](https://claroty.com/support-policy)
 
 [Claroty](https://claroty.com/) xDome delivers comprehensive security and alert management capabilities for healthcare and industrial network environments. It is designed to map multiple source types, identify the collected data, and integrate it into Microsoft Sentinel data models. This results in the ability to monitor all potential threats in your healthcare and industrial environments in one location, leading to more effective security monitoring and a stronger security posture.
 
@@ -4309,7 +4309,7 @@ To collect logs from multiple Citrix tenants, add a separate connection for each
 | --- | --- | --- |
 | [`CommonSecurityLog`](/en-us/azure/azure-monitor/reference/tables/CommonSecurityLog) | Yes | Yes |
 
-**Data collection rule support:**[Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
+**Data collection rule support:** [Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
 
 **Setup Instructions:**
 
@@ -4359,7 +4359,7 @@ Make sure to configure the machine's security according to your organization's s
 
 **Cloudflare (Preview) (using Azure Functions)**
 
-**Supported by:**[Cloudflare](https://support.cloudflare.com/)
+**Supported by:** [Cloudflare](https://support.cloudflare.com/)
 
 The Cloudflare data connector provides the capability to ingest [Cloudflare logs](https://developers.cloudflare.com/logs/) into Microsoft Sentinel using the Cloudflare Logpush and Azure Blob Storage. Refer to [Cloudflare documentation](https://developers.cloudflare.com/logs/logpush) for more information.
 
@@ -4369,7 +4369,7 @@ The Cloudflare data connector provides the capability to ingest [Cloudflare logs
 | --- | --- | --- |
 | `Cloudflare_CL` | Yes | Yes |
 
-**Data collection rule support:**[Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
+**Data collection rule support:** [Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
 
 **Prerequisites:**
 
@@ -4449,7 +4449,7 @@ Use the following step-by-step instructions to deploy the Cloudflare data connec
 
 **Cloudflare (Using Blob Container) (via Codeless Connector Framework)**
 
-**Supported by:**[Cloudflare](https://dash.cloudflare.com/)
+**Supported by:** [Cloudflare](https://dash.cloudflare.com/)
 
 The Cloudflare data connector provides the capability to ingest Cloudflare logs into Microsoft Sentinel using the Cloudflare Logpush and Azure Blob Storage. Refer to [Cloudflare documentation](https://developers.cloudflare.com/logs/about/) for more information.
 
@@ -4461,7 +4461,7 @@ NOTE: The Cloudflare (Using Blob Container) (via Codeless Connector Framework) d
 | --- | --- | --- |
 | `CloudflareV2_CL` | Yes | Yes |
 
-**Data collection rule support:**[Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
+**Data collection rule support:** [Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
 
 **Prerequisites:**
 
@@ -4484,7 +4484,7 @@ To enable Cloudflare logs for Microsoft Sentinel, provide the required informati
 
 **Cognni**
 
-**Supported by:**[Cognni](https://cognni.ai/)
+**Supported by:** [Cognni](https://cognni.ai/)
 
 The Cognni connector offers a quick and simple integration with Microsoft Sentinel. You can use Cognni to autonomously map your previously unclassified important information and detect related incidents. This allows you to recognize risks to your important information, understand the severity of the incidents, and investigate the details you need to remediate, fast enough to make a difference.
 
@@ -4494,7 +4494,7 @@ The Cognni connector offers a quick and simple integration with Microsoft Sentin
 | --- | --- | --- |
 | `CognniIncidents_CL` | Yes | Yes |
 
-**Data collection rule support:**[Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
+**Data collection rule support:** [Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
 
 **Setup Instructions:**
 
@@ -4512,7 +4512,7 @@ Not a Cognni user? [Join us](https://azuremarketplace.microsoft.com/marketplace/
 
 **Cohesity (using Azure Functions)**
 
-**Supported by:**[Cohesity](https://www.cohesity.com/support/)
+**Supported by:** [Cohesity](https://www.cohesity.com/support/)
 
 The Cohesity function apps provide the ability to ingest Cohesity Datahawk ransomware alerts into Microsoft Sentinel.
 
@@ -4522,7 +4522,7 @@ The Cohesity function apps provide the ability to ingest Cohesity Datahawk ranso
 | --- | --- | --- |
 | `Cohesity_CL` | Yes | Yes |
 
-**Data collection rule support:**[Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
+**Data collection rule support:** [Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
 
 **Prerequisites:**
 
@@ -4556,7 +4556,7 @@ Use this method for automated deployment of the Cohesity data connector using an
 
 **Commvault Security IQ (via Codeless Connector Framework)**
 
-**Supported by:**[Commvault](https://www.commvault.com/support)
+**Supported by:** [Commvault](https://www.commvault.com/support)
 
 The Commvault Security IQ data connector ingests threat indicator anomaly events from Commvault environments into Microsoft Sentinel, enabling detection and response for threats targeting backup infrastructure such as ransomware and suspicious file operations. Events are stored in the `CommvaultAlertsCCF_CL` table.
 
@@ -4566,7 +4566,7 @@ The Commvault Security IQ data connector ingests threat indicator anomaly events
 | --- | --- | --- |
 | `CommvaultAlertsCCF_CL` | Yes | Yes |
 
-**Data collection rule support:**[Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
+**Data collection rule support:** [Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
 
 **Prerequisites:**
 
@@ -4586,7 +4586,7 @@ This connector polls Commvault every 30 minutes and ingests threat indicator ano
 
 **CommvaultSecurityIQ**
 
-**Supported by:**[Commvault](https://www.commvault.com/support)
+**Supported by:** [Commvault](https://www.commvault.com/support)
 
 This Azure Function enables Commvault users to ingest alerts/events into their Microsoft Sentinel instance. With Analytic Rules,Microsoft Sentinel can automatically create Microsoft Sentinel incidents from incoming events and logs.
 
@@ -4596,7 +4596,7 @@ This Azure Function enables Commvault users to ingest alerts/events into their M
 | --- | --- | --- |
 | `CommvaultAlerts_CL` | Yes | Yes |
 
-**Data collection rule support:**[Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
+**Data collection rule support:** [Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
 
 **Prerequisites:**
 
@@ -4636,7 +4636,7 @@ Use this method for automated deployment of the Commvault Security IQ data conne
 
 **ContraForce Events**
 
-**Supported by:**[ContraForce](https://help.contraforce.com/helpcenter/support/contact-us)
+**Supported by:** [ContraForce](https://help.contraforce.com/helpcenter/support/contact-us)
 
 The ContraForce Events connector ingests security service delivery events from your [ContraForce](https://www.contraforce.com) workspace into Microsoft Sentinel: incident detections from every connected security platform, administrative access changes (role and member changes), machine credential activity, and destructive workspace actions. Use it to monitor the security operations ContraForce performs on this workspace from inside your own Sentinel.
 
@@ -4672,7 +4672,7 @@ Enter your ContraForce portal URL (change it only if you use a regional portal, 
 
 **Contrast ADR Push Connector**
 
-**Supported by:**[Contrast Security](https://support.contrastsecurity.com/)
+**Supported by:** [Contrast Security](https://support.contrastsecurity.com/)
 
 The [Contrast Security](https://www.contrastsecurity.com/) connector provides the capability to ingest attack events and incidents from Contrast Application Detection and Response (ADR) into Microsoft Sentinel. This connector receives data via webhook push mechanism using OAuth authentication.
 
@@ -4683,7 +4683,7 @@ The [Contrast Security](https://www.contrastsecurity.com/) connector provides th
 | `ContrastADRAttackEvents_CL` | Yes | Yes |
 | `ContrastADRIncidents_CL` | Yes | Yes |
 
-**Data collection rule support:**[Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
+**Data collection rule support:** [Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
 
 **Prerequisites:**
 
@@ -4796,7 +4796,7 @@ If data appears and IsConnected returns true, your connector is configured corre
 
 **Corelight Connector Exporter**
 
-**Supported by:**[Corelight](https://support.corelight.com/)
+**Supported by:** [Corelight](https://support.corelight.com/)
 
 The [Corelight](https://corelight.com/) data connector enables incident responders and threat hunters who use Microsoft Sentinel to work faster and more effectively. The data connector enables ingestion of events from [Zeek](https://zeek.org/) and [Suricata](https://suricata.io/) via Corelight Sensors into Microsoft Sentinel using the Azure Monitor Logs Ingestion API. Events are sent by the Corelight Sensor to a Data Collection Endpoint (DCE) and routed into dedicated `Corelight_v3_*_CL` tables by per-log-type Data Collection Rules (DCRs).
 
@@ -4968,7 +4968,7 @@ Custom-<table_name>
 For most log types the table name follows the pattern `Corelight_v3_<log_type>_CL`. For example, the `conn` log type uses the stream `Custom-Corelight_v3_conn_CL` and lands in the table `Corelight_v3_conn_CL`. This is why the exporter **Stream Name** template is set to `Custom-Corelight_v3_$LOG_CL` in the next step.
 
 >
-> **IMPORTANT: A small number of log types with long names have a shortened table name, because Log Analytics limits table name length. For those log types the stream name is not**`Custom-Corelight_v3_<log_type>_CL`, and the `$LOG` template does not resolve to the correct stream. See the list in step 5.
+> **IMPORTANT: A small number of log types with long names have a shortened table name, because Log Analytics limits table name length. For those log types the stream name is not** `Custom-Corelight_v3_<log_type>_CL`, and the `$LOG` template does not resolve to the correct stream. See the list in step 5.
 
 To read the stream name directly from a rule, use the portal under **Monitor &gt; Settings &gt; Data Collection Rules &gt; select the rule &gt; JSON View**, or run:
 
@@ -5110,7 +5110,7 @@ If the values above are correct and the sensor still reports export errors, cont
 
 **Cortex XDR - Incidents**
 
-**Supported by:**[DEFEND Ltd.](https://defend.co.nz/contact/)
+**Supported by:** [DEFEND Ltd.](https://defend.co.nz/contact/)
 
 Custom Data connector from DEFEND to utilise the Cortex API to ingest incidents from Cortex XDR platform into Microsoft Sentinel.
 
@@ -5120,7 +5120,7 @@ Custom Data connector from DEFEND to utilise the Cortex API to ingest incidents 
 | --- | --- | --- |
 | `CortexXDR_Incidents_CL` | Yes | Yes |
 
-**Data collection rule support:**[Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
+**Data collection rule support:** [Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
 
 **Prerequisites:**
 
@@ -5134,7 +5134,7 @@ Connect Cortex XDR to Microsoft Sentinel via Cortex API to process Cortex Incide
 
 **Cribl**
 
-**Supported by:**[Cribl](https://cribl.io/support/)
+**Supported by:** [Cribl](https://cribl.io/support/)
 
 The [Cribl](https://cribl.io/accelerate-cloud-migration/) connector allows you to easily connect your Cribl (Cribl Enterprise Edition - Standalone) logs with Microsoft Sentinel. This gives you more security insight into your organization's data pipelines.
 
@@ -5156,7 +5156,7 @@ https://docs.cribl.io/stream/usecase-azure-workspace/
 
 **CrowdStrike API Data Connector (via Codeless Connector Framework)**
 
-**Supported by:**[Microsoft Corporation](https://support.microsoft.com/)
+**Supported by:** [Microsoft Corporation](https://support.microsoft.com/)
 
 The [CrowdStrike Data Connector](https://www.crowdstrike.com/) allows ingesting logs from the CrowdStrike API into Microsoft Sentinel. This connector provides the capability to ingest CrowdStrike [Alerts](https://falcon.crowdstrike.com/documentation/84/detection-and-prevention-policies-apis#get-alerts), [Detections](https://falcon.crowdstrike.com/documentation/84/detection-and-prevention-policies-apis#get-detections), [Hosts](https://falcon.crowdstrike.com/documentation/84/host-and-host-group-management-apis#get-hosts), [Cases](https://falcon.crowdstrike.com/documentation/84/cases-apis#get-cases), and [Vulnerabilities](https://falcon.crowdstrike.com/documentation/84/spotlight-apis#get-vulnerabilities) into Microsoft Sentinel. This connector is built on the Microsoft Sentinel Codeless Connector Framework and uses the CrowdStrike API to fetch logs. It supports DCR-based ingestion time transformations so that queries can run more efficiently. Refer to [CrowdStrike API documentation](https://falcon.crowdstrike.com/documentation/page/a2a7fc0e/crowdstrike-oauth2-based-apis) for more information.
 
@@ -5166,7 +5166,7 @@ The [CrowdStrike Data Connector](https://www.crowdstrike.com/) allows ingesting 
 | --- | --- | --- |
 | `CrowdStrikeAlertsV2_CL` | Yes | Yes |
 
-**Data collection rule support:**[Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
+**Data collection rule support:** [Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
 
 **Prerequisites:**
 
@@ -5204,7 +5204,7 @@ by AggregateId
 
 **CrowdStrike Falcon Adversary Intelligence (using Azure Functions)**
 
-**Supported by:**[Microsoft Corporation](https://support.microsoft.com/)
+**Supported by:** [Microsoft Corporation](https://support.microsoft.com/)
 
 The [CrowdStrike](https://www.crowdstrike.com/) Falcon Indicators of Compromise connector retrieves the Indicators of Compromise from the Falcon Intel API and uploads them [Microsoft Sentinel Threat Intel](/en-us/azure/sentinel/understand-threat-intelligence).
 
@@ -5214,7 +5214,7 @@ The [CrowdStrike](https://www.crowdstrike.com/) Falcon Indicators of Compromise 
 | --- | --- | --- |
 | [`ThreatIntelIndicators`](/en-us/azure/azure-monitor/reference/tables/ThreatIntelIndicators) | Yes | No |
 
-**Data collection rule support:**[Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
+**Data collection rule support:** [Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
 
 **Prerequisites:**
 
@@ -5283,7 +5283,7 @@ Use the following step-by-step instructions to deploy the CrowdStrike Falcon Adv
 
 **CrowdStrike Falcon Data Replicator (CrowdStrike Managed AWS-S3) (using Azure Functions)**
 
-**Supported by:**[Microsoft Corporation](https://support.microsoft.com/)
+**Supported by:** [Microsoft Corporation](https://support.microsoft.com/)
 
 This connector enables the ingestion of FDR data into Microsoft Sentinel using Azure Functions to support the assessment of potential security risks, analysis of collaboration activities, identification of configuration issues, and other operational insights.
 
@@ -5317,7 +5317,7 @@ NOTE:
 
 **Prerequisites**
 
-1. Configure FDR in CrowdStrike - You must contact the [CrowdStrike support team](https://supportportal.crowdstrike.com/)to enable CrowdStrike FDR.
+1. Configure FDR in CrowdStrike - You must contact the [CrowdStrike support team](https://supportportal.crowdstrike.com/) to enable CrowdStrike FDR.
     - Once CrowdStrike FDR is enabled, from the CrowdStrike console, navigate to Support --&gt; API Clients and Keys.
     - You need to Create new credentials to copy the AWS Access Key ID, AWS Secret Access Key, SQS Queue URL and AWS Region.
 2. Register AAD application - For DCR to authentiate to ingest data into log analytics, you must use AAD application.
@@ -5334,7 +5334,7 @@ Use this method for automated deployment of the Crowdstrike Falcon Data Replicat
 
 1. Click the **Deploy to Azure** button below.
 
-    [aka.ms](https://aka.ms/sentinel-CrowdstrikeReplicatorV2-azuredeploy)[aka.ms](https://aka.ms/sentinel-CrowdstrikeReplicatorV2-azuredeploy-gov)
+    [aka.ms](https://aka.ms/sentinel-CrowdstrikeReplicatorV2-azuredeploy) [aka.ms](https://aka.ms/sentinel-CrowdstrikeReplicatorV2-azuredeploy-gov)
 2. Provide the required details such as Microsoft Sentinel Workspace, CrowdStrike AWS credentials, Azure AD Application details and ingestion configurations
 
 >
@@ -5363,7 +5363,7 @@ Use the following step-by-step instructions to deploy the Crowdstrike Falcon Dat
 
 **CrowdStrike Falcon Data Replicator (User Managed AWS-S3) (via Codeless Connector Framework)**
 
-**Supported by:**[Microsoft Corporation](https://support.microsoft.com/)
+**Supported by:** [Microsoft Corporation](https://support.microsoft.com/)
 
 The Crowdstrike Falcon Data Replicator (S3) connector provides the capability to ingest FDR event datainto Microsoft Sentinel from the AWS S3 bucket where the FDR logs have been streamed. The connector provides ability to get events from Falcon Agents which helps to examine potential security risks, analyze your team's use of collaboration, diagnose configuration problems and more.
 
@@ -5381,7 +5381,7 @@ NOTE:
 | --- | --- | --- |
 | `CrowdStrike_Additional_Events_CL` | Yes | Yes |
 
-**Data collection rule support:**[Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
+**Data collection rule support:** [Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
 
 **Setup Instructions:**
 
@@ -5416,7 +5416,7 @@ Make sure that your bucket will be created in the same AWS region as your Falcon
 
 **CTERA Syslog**
 
-**Supported by:**[CTERA](https://support.ctera.com/)
+**Supported by:** [CTERA](https://support.ctera.com/)
 
 The CTERA Data Connector for Microsoft Sentinel offers monitoring and threat detection capabilities for your CTERA solution. It includes a workbook visualizing the sum of all operations per type, deletions, and denied access operations. It also provides analytic rules which detects ransomware incidents and alert you when a user is blocked due to suspicious ransomware activity. Additionally, it helps you identify critical patterns such as mass access denied events, mass deletions, and mass permission changes, enabling proactive threat management and response.
 
@@ -5426,7 +5426,7 @@ The CTERA Data Connector for Microsoft Sentinel offers monitoring and threat det
 | --- | --- | --- |
 | [`Syslog`](/en-us/azure/azure-monitor/reference/tables/Syslog) | Yes | Yes |
 
-**Data collection rule support:**[Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
+**Data collection rule support:** [Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
 
 **Setup Instructions:**
 
@@ -5440,7 +5440,7 @@ Install the Azure Monitor Agent (AMA) on your syslog server to enable data colle
 
 **CTM360 CyberBlindSpot (Serverless)**
 
-**Supported by:**[Cyber Threat Management 360](https://www.ctm360.com/contact-us/)
+**Supported by:** [Cyber Threat Management 360](https://www.ctm360.com/contact-us/)
 
 The CTM360 Cyber Blind Spot (CBS) connector provides integration with CTM360's CBS platform to ingest security data across 6 module types: incidents, malware logs, breached credentials, compromised cards, domain infringement, and subdomain infringement. This connector uses the Codeless Connector Framework (CCF) for serverless data collection.
 
@@ -5459,7 +5459,7 @@ The CTM360 Cyber Blind Spot (CBS) connector provides integration with CTM360's C
 | --- | --- | --- |
 | `CBSLog_AzureV2_CL` | Yes | Yes |
 
-**Data collection rule support:**[Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
+**Data collection rule support:** [Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
 
 **Prerequisites:**
 
@@ -5496,7 +5496,7 @@ After connecting, data should start flowing within 5-10 minutes. Use the sample 
 
 **CTM360 HackerView (Serverless)**
 
-**Supported by:**[Cyber Threat Management 360](https://www.ctm360.com/contact-us/)
+**Supported by:** [Cyber Threat Management 360](https://www.ctm360.com/contact-us/)
 
 The CTM360 HackerView connector enables you to ingest security issues and vulnerabilities from your HackerView External Attack Surface Management platform into Microsoft Sentinel. This serverless connector uses the REST API to automatically pull issue data for analysis and correlation with other security events.
 
@@ -5506,7 +5506,7 @@ The CTM360 HackerView connector enables you to ingest security issues and vulner
 | --- | --- | --- |
 | `HackerViewLog_AzureV2_CL` | Yes | Yes |
 
-**Data collection rule support:**[Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
+**Data collection rule support:** [Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
 
 **Prerequisites:**
 
@@ -5543,7 +5543,7 @@ After connecting, data should start flowing within 5-10 minutes. Run the followi
 
 **Custom logs via AMA**
 
-**Supported by:**[Microsoft Corporation](https://support.microsoft.com/)
+**Supported by:** [Microsoft Corporation](https://support.microsoft.com/)
 
 Many applications log information to text or JSON files instead of standard logging services, such as Windows Event logs, Syslog or CEF. The Custom Logs data connector allows you to collect events from files on both Windows and Linux computers and stream them to custom logs tables you created. While streaming the data you can parse and transform the contents using the DCR. After collecting the data, you can apply analytic rules, hunting, searching, threat intelligence, enrichments and more.
 
@@ -5570,7 +5570,7 @@ Many applications log information to text or JSON files instead of standard logg
 | `ZPA_CL` | Yes | Yes |
 | `SecurityBridgeLogs_CL` | Yes | Yes |
 
-**Data collection rule support:**[Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
+**Data collection rule support:** [Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
 
 **Prerequisites:**
 
@@ -5586,7 +5586,7 @@ Custom logs are collected from both Windows and Linux agents.
 
 **Cybereinforce (via Codeless Connector Framework)**
 
-**Supported by:**[Cybereinforce Support](https://cybereinforce.com/support.html)
+**Supported by:** [Cybereinforce Support](https://cybereinforce.com/support.html)
 
 The [Cybereinforce](https://cybereinforce.com) connector brings events from every Cybereinforce product into Microsoft Sentinel: Browser protection (URL blocks, threat-intelligence matches, devices, rules), Email Security (inbox decisions, quarantine), Host Enforcement, Brand Protection and platform audit events. The Product column tells them apart. Microsoft Sentinel collects new events every 5 minutes with your Cybereinforce MicrosoftToken, the only value you enter.
 
@@ -5596,7 +5596,7 @@ The [Cybereinforce](https://cybereinforce.com) connector brings events from ever
 | --- | --- | --- |
 | `CybereinforceCTE_CL` | Yes | Yes |
 
-**Data collection rule support:**[Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
+**Data collection rule support:** [Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
 
 **Prerequisites:**
 
@@ -5611,7 +5611,7 @@ The [Cybereinforce](https://cybereinforce.com) connector brings events from ever
 
 **Cybersixgill Actionable Alerts (using Azure Functions)**
 
-**Supported by:**[Cybersixgill](https://www.cybersixgill.com/contact-us/)
+**Supported by:** [Cybersixgill](https://www.cybersixgill.com/contact-us/)
 
 Actionable alerts provide customized alerts based on configured assets
 
@@ -5689,7 +5689,7 @@ Use the following step-by-step instructions to deploy the Cybersixgill Actionabl
 
 **Cyble Vision Alerts**
 
-**Supported by:**[Cyble Support](https://cyble.com/)
+**Supported by:** [Cyble Support](https://cyble.com/)
 
 The **Cyble Vision Alerts** CCF Data Connector enables Ingestion of Threat Alerts from Cyble Vision into Microsoft Sentinel using the Codeless Connector Framework Connector. It collects alert data via API, normalizes it, and stores it in a custom table for advanced detection, correlation, and response.
 
@@ -5723,7 +5723,7 @@ Return to Microsoft Sentinel and open the **Cyble Vision Alerts data connector c
 
 **Cyble Vision IOC**
 
-**Supported by:**[Cyble Support](https://cyble.com/)
+**Supported by:** [Cyble Support](https://cyble.com/)
 
 The **Cyble Vision IOC** CCF Data Connector ingests Indicators of Compromise (IPs, domains, URLs, email addresses and file hashes) from the Cyble Vision Threat Intelligence API into the native [ThreatIntelIndicators](/en-us/azure/azure-monitor/reference/tables/threatintelindicators) table using the Codeless Connector Framework. Indicators are written with `SourceSystem == "CybleVisionIOC"`, so they participate in Microsoft Sentinel threat-intelligence matching (TI Map analytics rules), hunting and enrichment like any other threat-intelligence source.
 
@@ -5733,7 +5733,7 @@ The **Cyble Vision IOC** CCF Data Connector ingests Indicators of Compromise (IP
 | --- | --- | --- |
 | [`ThreatIntelIndicators`](/en-us/azure/azure-monitor/reference/tables/ThreatIntelIndicators) | Yes | No |
 
-**Data collection rule support:**[Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
+**Data collection rule support:** [Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
 
 **Prerequisites:**
 
@@ -5765,7 +5765,7 @@ Indicators are written to the native **ThreatIntelIndicators** table. Query them
 
 **Cyborg Security HUNTER Hunt Packages**
 
-**Supported by:**[Cyborg Security](https://hunter.cyborgsecurity.io/customer-support)
+**Supported by:** [Cyborg Security](https://hunter.cyborgsecurity.io/customer-support)
 
 Cyborg Security is a leading provider of advanced threat hunting solutions, with a mission to empower organizations with cutting-edge technology and collaborative tools to proactively detect and respond to cyber threats. Cyborg Security's flagship offering, the HUNTER Platform, combines powerful analytics, curated threat hunting content, and comprehensive hunt management capabilities to create a dynamic ecosystem for effective threat hunting operations.
 
@@ -5777,7 +5777,7 @@ Follow the steps to gain access to Cyborg Security's Community and setup the 'Op
 | --- | --- | --- |
 | [`SecurityEvent`](/en-us/azure/azure-monitor/reference/tables/SecurityEvent) | Yes | Yes |
 
-**Data collection rule support:**[Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
+**Data collection rule support:** [Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
 
 **Setup Instructions:**
 
@@ -5807,7 +5807,7 @@ Identify a Cyborg Security HUNTER hunt package to deploy and use the **Open In T
 
 **Cyera DSPM Microsoft Sentinel Data Connector**
 
-**Supported by:**[Cyera Inc](https://support.cyera.io/)
+**Supported by:** [Cyera Inc](https://support.cyera.io/)
 
 The [Cyera DSPM](https://api.cyera.io/) data connector allows you to connect to your Cyera's DSPM tenant and ingesting Classifications, Assets, Issues, and Identity Resources/Definitions into Microsoft Sentinel. The data connector is built on Microsoft Sentinel's Codeless Connector Framework and uses the Cyera's API to fetch Cyera's [DSPM Telemetry](https://www.cyera.com/) once received can be correlated with security events creating custom columns so that queries don't need to parse it again, thus resulting in better performance.
 
@@ -5821,7 +5821,7 @@ The [Cyera DSPM](https://api.cyera.io/) data connector allows you to connect to 
 | `CyeraIssues_CL` | Yes | Yes |
 | `CyeraIdentities_CL` | Yes | Yes |
 
-**Data collection rule support:**[Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
+**Data collection rule support:** [Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
 
 **Setup Instructions:**
 
@@ -5835,7 +5835,7 @@ Connect to your Cyera DSPM tenenant via Personal Access Tokens
 
 **CYFIRMA Attack Surface**
 
-**Supported by:**[CYFIRMA](https://www.cyfirma.com/contact-us/)
+**Supported by:** [CYFIRMA](https://www.cyfirma.com/contact-us/)
 
 N/A
 
@@ -5850,7 +5850,7 @@ N/A
 | `CyfirmaASCloudWeaknessAlerts_CL` | Yes | Yes |
 | `CyfirmaASDomainIPVulnerabilityAlerts_CL` | Yes | Yes |
 
-**Data collection rule support:**[Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
+**Data collection rule support:** [Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
 
 **Setup Instructions:**
 
@@ -5865,7 +5865,7 @@ Connect to CYFIRMA Attack Surface to ingest alerts into Microsoft Sentinel. This
 
 **CYFIRMA Brand Intelligence**
 
-**Supported by:**[CYFIRMA](https://www.cyfirma.com/contact-us/)
+**Supported by:** [CYFIRMA](https://www.cyfirma.com/contact-us/)
 
 N/A
 
@@ -5879,7 +5879,7 @@ N/A
 | `CyfirmaBISocialHandlersAlerts_CL` | Yes | Yes |
 | `CyfirmaBIMaliciousMobileAppsAlerts_CL` | Yes | Yes |
 
-**Data collection rule support:**[Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
+**Data collection rule support:** [Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
 
 **Setup Instructions:**
 
@@ -5894,7 +5894,7 @@ Connect to CYFIRMA Brand Intelligence to ingest alerts data into Microsoft Senti
 
 **CYFIRMA Compromised Accounts**
 
-**Supported by:**[CYFIRMA](https://www.cyfirma.com/contact-us/)
+**Supported by:** [CYFIRMA](https://www.cyfirma.com/contact-us/)
 
 The CYFIRMA Compromised Accounts data connector enables seamless log ingestion from the DeCYFIR/DeTCT API into Microsoft Sentinel. Built on the Microsoft Sentinel Codeless Connector Framework, it leverages the DeCYFIR/DeTCT API to retrieve logs. Additionally, it supports DCR-based [ingestion time transformations](/en-us/azure/azure-monitor/logs/custom-logs-overview), which parse security data into a custom table during ingestion. This eliminates the need for query-time parsing, enhancing performance and efficiency.
 
@@ -5904,7 +5904,7 @@ The CYFIRMA Compromised Accounts data connector enables seamless log ingestion f
 | --- | --- | --- |
 | `CyfirmaCompromisedAccounts_CL` | Yes | Yes |
 
-**Data collection rule support:**[Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
+**Data collection rule support:** [Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
 
 **Setup Instructions:**
 
@@ -5919,7 +5919,7 @@ The CYFIRMA Compromised Accounts Data Connector enables seamless log ingestion f
 
 **CYFIRMA Cyber Intelligence**
 
-**Supported by:**[CYFIRMA](https://www.cyfirma.com/contact-us/)
+**Supported by:** [CYFIRMA](https://www.cyfirma.com/contact-us/)
 
 The CYFIRMA Cyber Intelligence data connector enables seamless log ingestion from the DeCYFIR API into Microsoft Sentinel. Built on the Microsoft Sentinel Codeless Connector Framework, it leverages the DeCYFIR Alerts API to retrieve logs. Additionally, it supports DCR-based [ingestion time transformations](/en-us/azure/azure-monitor/logs/custom-logs-overview), which parse security data into a custom table during ingestion. This eliminates the need for query-time parsing, enhancing performance and efficiency.
 
@@ -5932,7 +5932,7 @@ The CYFIRMA Cyber Intelligence data connector enables seamless log ingestion fro
 | `CyfirmaCampaigns_CL` | Yes | Yes |
 | `CyfirmaMalware_CL` | Yes | Yes |
 
-**Data collection rule support:**[Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
+**Data collection rule support:** [Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
 
 **Setup Instructions:**
 
@@ -5950,7 +5950,7 @@ This connector provides the Indicators, Threat actors, Malware and Campaigns log
 
 **CYFIRMA Digital Risk**
 
-**Supported by:**[CYFIRMA](https://www.cyfirma.com/contact-us/)
+**Supported by:** [CYFIRMA](https://www.cyfirma.com/contact-us/)
 
 The CYFIRMA Digital Risk Alerts data connector enables seamless log ingestion from the DeCYFIR/DeTCT API into Microsoft Sentinel. Built on the Microsoft Sentinel Codeless Connector Framework, it leverages the DeCYFIR Alerts API to retrieve logs. Additionally, it supports DCR-based [ingestion time transformations](/en-us/azure/azure-monitor/logs/custom-logs-overview), which parse security data into a custom table during ingestion. This eliminates the need for query-time parsing, enhancing performance and efficiency.
 
@@ -5966,7 +5966,7 @@ The CYFIRMA Digital Risk Alerts data connector enables seamless log ingestion fr
 | `CyfirmaSPEPIIAndCIIAlerts_CL` | Yes | Yes |
 | `CyfirmaSPESocialThreatAlerts_CL` | Yes | Yes |
 
-**Data collection rule support:**[Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
+**Data collection rule support:** [Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
 
 **Setup Instructions:**
 
@@ -5981,7 +5981,7 @@ Connect to CYFIRMA Digital Risk Alerts to ingest logs into Microsoft Sentinel. T
 
 **CYFIRMA Vulnerabilities Intelligence**
 
-**Supported by:**[CYFIRMA](https://www.cyfirma.com/contact-us/)
+**Supported by:** [CYFIRMA](https://www.cyfirma.com/contact-us/)
 
 The CYFIRMA Vulnerabilities Intelligence data connector enables seamless log ingestion from the DeCYFIR API into Microsoft Sentinel. Built on the Microsoft Sentinel Codeless Connector Framework, it leverages the CYFIRMA API's to retrieve logs. Additionally, it supports DCR-based [ingestion time transformations](/en-us/azure/azure-monitor/logs/custom-logs-overview), which parse security data into a custom table during ingestion. This eliminates the need for query-time parsing, enhancing performance and efficiency.
 
@@ -5991,7 +5991,7 @@ The CYFIRMA Vulnerabilities Intelligence data connector enables seamless log ing
 | --- | --- | --- |
 | `CyfirmaVulnerabilities_CL` | Yes | Yes |
 
-**Data collection rule support:**[Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
+**Data collection rule support:** [Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
 
 **Setup Instructions:**
 
@@ -6009,7 +6009,7 @@ This connector provides the Vulnerabilities logs from CYFIRMA Vulnerabilities In
 
 **Cyjax Threat Intelligence IOC Connector (using Azure Functions)**
 
-**Supported by:**[Cyjax](https://cyjax.com/)
+**Supported by:** [Cyjax](https://cyjax.com/)
 
 The [Cyjax](https://www.cyjax.com/) Threat Intelligence IOC data connector provides the capability to ingest Indicators of Compromise (IOCs) from the Cyjax API v2 into Microsoft Sentinel as STIX 2.1 Threat Intelligence indicators. The connector fetches IOCs including IPs, domains, URLs, file hashes, emails, and hostnames, enriches them with GeoIP, ASN, and sighting data, and uploads them to the Microsoft Sentinel Threat Intelligence platform via the Upload Indicator API.
 
@@ -6026,7 +6026,7 @@ The connector supports:
 | --- | --- | --- |
 | [`ThreatIntelIndicators`](/en-us/azure/azure-monitor/reference/tables/ThreatIntelIndicators) | Yes | No |
 
-**Data collection rule support:**[Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
+**Data collection rule support:** [Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
 
 **Prerequisites:**
 
@@ -6062,7 +6062,7 @@ This integration requires an App registration in the Azure portal. Follow the st
 5. Select **Register** to complete the initial app registration.
 6. When registration finishes, the Azure portal displays the app registration's Overview pane. You see the **Application (client) ID and Tenant ID**. The client ID and Tenant ID are required as configuration parameters for the execution of the Cyjax IOC Data Connector.
 
-**Reference link:**[/azure/active-directory/develop/quickstart-register-app](/en-us/azure/active-directory/develop/quickstart-register-app)
+**Reference link:** [/azure/active-directory/develop/quickstart-register-app](/en-us/azure/active-directory/develop/quickstart-register-app)
 
 STEP 2 - Add a client secret for application in Microsoft Entra ID
 
@@ -6075,7 +6075,7 @@ Sometimes called an application password, a client secret is a string value requ
 5. Select **Add**.
 6. *Record the secret's value for use in your client application code. This secret value is never displayed again after you leave this page.* The secret value is required as configuration parameter for the execution of the Cyjax IOC Data Connector.
 
-**Reference link:**[/azure/active-directory/develop/quickstart-register-app#add-a-client-secret](/en-us/azure/active-directory/develop/quickstart-register-app#add-a-client-secret)
+**Reference link:** [/azure/active-directory/develop/quickstart-register-app#add-a-client-secret](/en-us/azure/active-directory/develop/quickstart-register-app#add-a-client-secret)
 
 STEP 3 - Assign Microsoft Sentinel Contributor Role
 
@@ -6105,7 +6105,7 @@ Use this method for automated deployment of the Cyjax IOC Data Connector.
 
 1. Click the **Deploy to Azure** button below.
 
-    [aka.ms](https://aka.ms/sentinel-CyjaxIOC-azuredeploy)[aka.ms](https://aka.ms/sentinel-CyjaxIOC-azuredeploy-gov)
+    [aka.ms](https://aka.ms/sentinel-CyjaxIOC-azuredeploy) [aka.ms](https://aka.ms/sentinel-CyjaxIOC-azuredeploy-gov)
 2. Select the preferred **Subscription, Resource Group and Region**.
 3. Enter the below information:
 
@@ -6192,7 +6192,7 @@ Use the following step-by-step instructions to deploy the Cyjax IOC data connect
 
 **Cynerio Security Events**
 
-**Supported by:**[Cynerio](https://www.cynerio.com/contact-us)
+**Supported by:** [Cynerio](https://www.cynerio.com/contact-us)
 
 The [Cynerio](https://www.cynerio.com/) connector allows you to easily connect your Cynerio Security Events with Microsoft Sentinel, to view IDS Events. This gives you more insight into your organization network security posture and improves your security operation capabilities.
 
@@ -6220,7 +6220,7 @@ Cynerio can integrate with and export events directly to Microsoft Sentinel via 
 
 **Cyren Threat Intelligence**
 
-**Supported by:**[Data443 Risk Mitigation, Inc.](https://www.data443.com/support)
+**Supported by:** [Data443 Risk Mitigation, Inc.](https://www.data443.com/support)
 
 Ingest IP reputation and malware URL indicators from Cyren using the Common Connector Framework (CCF).
 
@@ -6280,7 +6280,7 @@ Enter your D3 Smart SOAR connection details below. Incidents will be polled ever
 
 **Darktrace ActiveAI Security Platform Connector**
 
-**Supported by:**[Darktrace](https://darktrace.com/contact)
+**Supported by:** [Darktrace](https://darktrace.com/contact)
 
 The Darktrace ActiveAI Security Platform Connector connector provides the capability to read raw event data from Darktrace in Microsoft Sentinel.
 
@@ -6295,7 +6295,7 @@ The Darktrace ActiveAI Security Platform Connector connector provides the capabi
 | `DarktraceResponseActions_CL` | Yes | Yes |
 | `DarktraceSystemStatusAlerts_CL` | Yes | Yes |
 
-**Data collection rule support:**[Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
+**Data collection rule support:** [Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
 
 **Prerequisites:**
 
@@ -6328,7 +6328,7 @@ Use the following parameters to configure the your machine to send the logs to t
 
 **DataBahn**
 
-**Supported by:**[Databahn](https://databahn.atlassian.net/servicedesk/customer/portals)
+**Supported by:** [Databahn](https://databahn.atlassian.net/servicedesk/customer/portals)
 
 The [DataBahn](https://databahn.ai/) connector provides the capability to push real-time platform telemetry from your DataBahn environment directly into Microsoft Sentinel using the Codeless Connector Framework (CCF) Push pattern. This connector ingests audit logs, operational alerts, and device inventory into custom Log Analytics tables for analysis, alerting, and visualization.
 
@@ -6370,7 +6370,7 @@ Use the following parameters to configure your DataBahn Highway destination to p
 
 **Datadog Logs (via Codeless Connector Framework)**
 
-**Supported by:**[Microsoft Corporation](https://support.microsoft.com/)
+**Supported by:** [Microsoft Corporation](https://support.microsoft.com/)
 
 The Datadog Logs data connector ingests [Datadog](https://www.datadoghq.com/) audit events, indexed logs, and security signals into Microsoft Sentinel through the [Datadog API](https://docs.datadoghq.com/api/latest/). The supported data types provide administrative activity, application and infrastructure telemetry, and Datadog Security Monitoring detections for investigation.
 
@@ -6382,7 +6382,7 @@ The Datadog Logs data connector ingests [Datadog](https://www.datadoghq.com/) au
 | `DatadogLogs_CL` | Yes | Yes |
 | `DatadogSecurityLogs_CL` | No | No |
 
-**Data collection rule support:**[Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
+**Data collection rule support:** [Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
 
 **Prerequisites:**
 
@@ -6400,7 +6400,7 @@ Enter your Datadog API host (the region your account uses), without a scheme or 
 
 **Datalake2Sentinel**
 
-**Supported by:**[Orange Cyberdefense](https://www.orangecyberdefense.com/global/contact)
+**Supported by:** [Orange Cyberdefense](https://www.orangecyberdefense.com/global/contact)
 
 This solution installs the Datalake2Sentinel connector which is built using the Codeless Connector Framework and allows you to automatically ingest threat intelligence indicators from **Datalake Orange Cyberdefense's CTI platform** into Microsoft Sentinel via the Upload Indicators REST API. After installing the solution, configure and enable this data connector by following guidance in Manage solution view.
 
@@ -6410,7 +6410,7 @@ This solution installs the Datalake2Sentinel connector which is built using the 
 | --- | --- | --- |
 | [`ThreatIntelligenceIndicator`](/en-us/azure/azure-monitor/reference/tables/ThreatIntelligenceIndicator) | Yes | No |
 
-**Data collection rule support:**[Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
+**Data collection rule support:** [Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
 
 **Setup Instructions:**
 
@@ -6422,7 +6422,7 @@ https://github.com/cert-orangecyberdefense/datalake2sentinel
 
 **Dataminr Pulse Alerts Data Connector (using Azure Functions)**
 
-**Supported by:**[Dataminr Support](https://www.dataminr.com/dataminr-support)
+**Supported by:** [Dataminr Support](https://www.dataminr.com/dataminr-support)
 
 Dataminr Pulse Alerts Data Connector brings our AI-powered real-time intelligence into Microsoft Sentinel for faster threat detection and response.
 
@@ -6476,7 +6476,7 @@ This integration requires an App registration in the Azure portal. Follow the st
 5. Select **Register** to complete the initial app registration.
 6. When registration finishes, the Azure portal displays the app registration's Overview pane. You see the **Application (client) ID and Tenant ID**. The client ID and Tenant ID is required as configuration parameters for the execution of DataminrPulse Data Connector.
 
-**Reference link:**[/azure/active-directory/develop/quickstart-register-app](/en-us/azure/active-directory/develop/quickstart-register-app)
+**Reference link:** [/azure/active-directory/develop/quickstart-register-app](/en-us/azure/active-directory/develop/quickstart-register-app)
 
 STEP 4 - Add a client secret for application in Microsoft Entra ID
 
@@ -6489,7 +6489,7 @@ Sometimes called an application password, a client secret is a string value requ
 5. Select **Add**.
 6. *Record the secret's value for use in your client application code. This secret value is never displayed again after you leave this page.* The secret value is required as configuration parameter for the execution of DataminrPulse Data Connector.
 
-**Reference link:**[/azure/active-directory/develop/quickstart-register-app#add-a-client-secret](/en-us/azure/active-directory/develop/quickstart-register-app#add-a-client-secret)
+**Reference link:** [/azure/active-directory/develop/quickstart-register-app#add-a-client-secret](/en-us/azure/active-directory/develop/quickstart-register-app#add-a-client-secret)
 
 STEP 5 - Assign role of Contributor to application in Microsoft Entra ID
 
@@ -6503,7 +6503,7 @@ Follow the steps in this section to assign the role:
 6. Click on **add members and type your app name** that you have created and select it.
 7. Now click on **Review + assign and then again click on Review + assign**.
 
-**Reference link:**[/azure/role-based-access-control/role-assignments-portal](/en-us/azure/role-based-access-control/role-assignments-portal)
+**Reference link:** [/azure/role-based-access-control/role-assignments-portal](/en-us/azure/role-based-access-control/role-assignments-portal)
 
 STEP 6 - Choose ONE from the following two deployment options to deploy the connector and the associated Azure Function
 
@@ -6519,7 +6519,7 @@ Use this method for automated deployment of the DataminrPulse connector.
 
 1. Click the **Deploy to Azure** button below.
 
-    [aka.ms](https://aka.ms/sentinel-DataminrPulseAlerts-azuredeploy)[aka.ms](https://aka.ms/sentinel-DataminrPulseAlerts-azuredeploy-gov)
+    [aka.ms](https://aka.ms/sentinel-DataminrPulseAlerts-azuredeploy) [aka.ms](https://aka.ms/sentinel-DataminrPulseAlerts-azuredeploy-gov)
 2. Select the preferred **Subscription, Resource Group and Location**.
 3. Enter the below information : Function Name Workspace ID Workspace Key AlertsTableName BaseURL ClientId ClientSecret AzureClientId AzureClientSecret AzureTenantId AzureResourceGroupName AzureWorkspaceName AzureSubscriptionId Schedule LogLevel
 4. Mark the checkbox labeled **I agree to the terms and conditions stated above**.
@@ -6588,7 +6588,7 @@ STEP 7 - Post Deployment steps
 
 **Datawiza DAP**
 
-**Supported by:**[Datawiza Technology Inc.](https://www.datawiza.com/contact-us/)
+**Supported by:** [Datawiza Technology Inc.](https://www.datawiza.com/contact-us/)
 
 Connects the Datawiza DAP logs to Azure Log Analytics via the REST API interface
 
@@ -6616,7 +6616,7 @@ After approximately 20 minutes access the Log Analytics workspace on your Micros
 
 **Delinea Platform Audit Events**
 
-**Supported by:**[Delinea](https://delinea.com/support)
+**Supported by:** [Delinea](https://delinea.com/support)
 
 Ingests privileged-access audit events from the **Delinea Platform** (`/audit/api/audit-events`) into Microsoft Sentinel. Covers secret access, session recording, user activity, and configuration changes.
 
@@ -6626,7 +6626,7 @@ Ingests privileged-access audit events from the **Delinea Platform** (`/audit/ap
 | --- | --- | --- |
 | `DelineaAuditEvents_CL` | Yes | Yes |
 
-**Data collection rule support:**[Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
+**Data collection rule support:** [Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
 
 **Prerequisites:**
 
@@ -6642,7 +6642,7 @@ Create a service user in your Delinea tenant under **Access → Roles / Groups /
 
 **Derdack SIGNL4**
 
-**Supported by:**[Derdack](https://signl4.zendesk.com/hc/en-us)
+**Supported by:** [Derdack](https://signl4.zendesk.com/hc/en-us)
 
 When critical systems fail or security incidents happen, SIGNL4 bridges the ‘last mile’ to your staff, engineers, IT admins and workers in the field. It adds real-time mobile alerting to your services, systems, and processes in no time. SIGNL4 notifies through persistent mobile push, SMS text and voice calls with acknowledgement, tracking and escalation. Integrated duty and shift scheduling ensure the right people are alerted at the right time.
 
@@ -6654,7 +6654,7 @@ When critical systems fail or security incidents happen, SIGNL4 bridges the ‘l
 | --- | --- | --- |
 | `SecurityIncident` | Yes | Yes |
 
-**Data collection rule support:**[Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
+**Data collection rule support:** [Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
 
 **Setup Instructions:**
 
@@ -6665,7 +6665,7 @@ When critical systems fail or security incidents happen, SIGNL4 bridges the ‘l
 
 **Digital Shadows Searchlight**
 
-**Supported by:**[Digital Shadows](https://reliaquest.com/contact-us/)
+**Supported by:** [Digital Shadows](https://reliaquest.com/contact-us/)
 
 The Digital Shadows data connector provides ingestion of the incidents and alerts from Digital Shadows Searchlight into the Microsoft Sentinel using the REST API. The connector will provide the incidents and alerts information such that it helps to examine, diagnose and analyse the potential security risks and threats.
 
@@ -6675,7 +6675,7 @@ The Digital Shadows data connector provides ingestion of the incidents and alert
 | --- | --- | --- |
 | `DigitalShadows_V2_CL` | Yes | Yes |
 
-**Data collection rule support:**[Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
+**Data collection rule support:** [Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
 
 **Prerequisites:**
 
@@ -6749,7 +6749,7 @@ Use the following step-by-step instructions to deploy the 'Digital Shadows Searc
 
 **DNS**
 
-**Supported by:**[Microsoft Corporation](https://support.microsoft.com/)
+**Supported by:** [Microsoft Corporation](https://support.microsoft.com/)
 
 The DNS log connector allows you to easily connect your DNS analytic and audit logs with Microsoft Sentinel, and other related data, to improve investigation.
 
@@ -6770,11 +6770,11 @@ For more information, see the [Microsoft Sentinel documentation](https://go.micr
 | [`DnsEvents`](/en-us/azure/azure-monitor/reference/tables/DnsEvents) | Yes | Yes |
 | [`DnsInventory`](/en-us/azure/azure-monitor/reference/tables/DnsInventory) | Yes | Yes |
 
-**Data collection rule support:**[Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
+**Data collection rule support:** [Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
 
 **DomainTools Threat Intelligence Domain Feed**
 
-**Supported by:**[DomainTools](https://www.domaintools.com/support/)
+**Supported by:** [DomainTools](https://www.domaintools.com/support/)
 
 The DomainTools CCF Domain Data Connector retrieves threat-intelligence domain data from multiple DomainTools APIs—including Newly Observed Domains (NOD), Newly Active Domains (NAD), Newly Observed Hostnames (NOH), and Domain Discovery—and ingests it into Microsoft Sentinel for analysis and detection
 
@@ -6804,7 +6804,7 @@ Enter your DomainTools API key, select the feeds, and provide a session ID and p
 
 **Doppel Data Connector**
 
-**Supported by:**[Doppel](https://www.doppel.com/request-a-demo)
+**Supported by:** [Doppel](https://www.doppel.com/request-a-demo)
 
 The data connector is built on Microsoft Sentinel for Doppel events and alerts and supports DCR-based [ingestion time transformations](/en-us/azure/azure-monitor/logs/ingestion-time-transformations) that parses the received security event data into a custom columns so that queries don't need to parse it again, thus resulting in better performance.
 
@@ -6927,7 +6927,7 @@ Configure the Webhook in Doppel and Endpoint with permissions in Microsoft Senti
 
 **Dragon Copilot**
 
-**Supported by:**[Microsoft](https://support.microsoft.com/)
+**Supported by:** [Microsoft](https://support.microsoft.com/)
 
 Microsoft Dragon Copilot is an AI-powered clinical assistant that captures and processes clinician interactions to generate structured clinical documentation and activity records. It leverages conversational, ambient, and generative AI to streamline clinical workflows, improve documentation efficiency, and surface actionable insights for healthcare professionals—including clinicians, nurses, and radiologists. Dragon Copilot activity logs represent administrative and user-level events (e.g., interactions, generated outputs, and system actions), making this connector the central ingestion point for admin, audit, and operational logs for the Dragon Copilot workload. Within the Microsoft Sentinel integration context, Dragon Copilot emits audit and activity signals representing user interactions and system-generated outputs. These signals enable security monitoring, compliance auditing, and operational visibility across healthcare workflows.
 
@@ -6937,7 +6937,7 @@ Microsoft Dragon Copilot is an AI-powered clinical assistant that captures and p
 | --- | --- | --- |
 | `DragonCopilot` | Yes | Yes |
 
-**Data collection rule support:**[Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
+**Data collection rule support:** [Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
 
 **Prerequisites:**
 
@@ -6953,7 +6953,7 @@ This connector uses the Office Management API to get your Dragon Copilot audit l
 
 **Dragos Notifications via Cloud Sitestore**
 
-**Supported by:**[Dragos Inc](https://support.dragos.com/)
+**Supported by:** [Dragos Inc](https://support.dragos.com/)
 
 The [Dragos Platform](https://www.dragos.com/) is the leading Industrial Cyber Security platform it offers a comprehensive Operational Technology (OT) cyber threat detection built by unrivaled industrial cybersecurity expertise. This solution enables Dragos Platform notification data to be viewed in Microsoft Sentinel so that security analysts are able to triage potential cyber security events occurring in their industrial environments.
 
@@ -6963,7 +6963,7 @@ The [Dragos Platform](https://www.dragos.com/) is the leading Industrial Cyber S
 | --- | --- | --- |
 | `DragosAlerts_CL` | Yes | Yes |
 
-**Data collection rule support:**[Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
+**Data collection rule support:** [Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
 
 **Prerequisites:**
 
@@ -6982,7 +6982,7 @@ Please provide the following information to allow Microsoft Sentinel to connect 
 
 **Druva Events Connector**
 
-**Supported by:**[Druva Inc](https://support.druva.com/s/)
+**Supported by:** [Druva Inc](https://support.druva.com/s/)
 
 Provides capability to ingest the Druva events from Druva APIs
 
@@ -6992,7 +6992,7 @@ Provides capability to ingest the Druva events from Druva APIs
 | --- | --- | --- |
 | `DruvaSecurityEvents_CL` | Yes | Yes |
 
-**Data collection rule support:**[Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
+**Data collection rule support:** [Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
 
 **Prerequisites:**
 
@@ -7017,7 +7017,7 @@ Provide required values:
 
 **Dynamics 365 Finance and Operations**
 
-**Supported by:**[Microsoft Corporation](https://azure.microsoft.com/support/)
+**Supported by:** [Microsoft Corporation](https://azure.microsoft.com/support/)
 
 Dynamics 365 for Finance and Operations is a comprehensive Enterprise Resource Planning (ERP) solution that combines financial and operational capabilities to help businesses manage their day-to-day operations. It offers a range of features that enable businesses to streamline workflows, automate tasks, and gain insights into operational performance.
 
@@ -7029,7 +7029,7 @@ The Dynamics 365 Finance and Operations data connector ingests Dynamics 365 Fina
 | --- | --- | --- |
 | `FinanceOperationsActivity_CL` | Yes | Yes |
 
-**Data collection rule support:**[Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
+**Data collection rule support:** [Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
 
 **Prerequisites:**
 
@@ -7080,7 +7080,7 @@ Each row represents an Finance and Operations connection
 
 **Dynamics365**
 
-**Supported by:**[Microsoft Corporation](https://support.microsoft.com/)
+**Supported by:** [Microsoft Corporation](https://support.microsoft.com/)
 
 The Dynamics 365 Common Data Service (CDS) activities connector provides insight into admin, user, and support activities, as well as Microsoft Social Engagement logging events. By connecting Dynamics 365 CRM logs into Microsoft Sentinel, you can view this data in workbooks, use it to create custom alerts, and improve your investigation process.
 
@@ -7090,11 +7090,11 @@ The Dynamics 365 Common Data Service (CDS) activities connector provides insight
 | --- | --- | --- |
 | `Dynamics365Activity` | Yes | No |
 
-**Data collection rule support:**[Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
+**Data collection rule support:** [Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
 
 **Dynatrace Attacks V2**
 
-**Supported by:**[Dynatrace](http://support.dynatrace.com/)
+**Supported by:** [Dynatrace](http://support.dynatrace.com/)
 
 This connector uses the Dynatrace Attacks REST API to ingest detected attacks into Microsoft Sentinel Log Analytics
 
@@ -7123,7 +7123,7 @@ Configure and Enable Dynatrace [Application Security](https://www.dynatrace.com/
 
 **Dynatrace Attacks V3**
 
-**Supported by:**[Dynatrace](http://support.dynatrace.com/)
+**Supported by:** [Dynatrace](http://support.dynatrace.com/)
 
 This connector uses the [Dynatrace DQL Storage Query API](https://docs.dynatrace.com/docs/platform/grail/dynatrace-query-language) to ingest detected application security attacks into Microsoft Sentinel Log Analytics.
 
@@ -7155,7 +7155,7 @@ Configure and Enable Dynatrace [Application Security](https://www.dynatrace.com/
 
 **Dynatrace Audit Logs V2**
 
-**Supported by:**[Dynatrace](http://support.dynatrace.com/)
+**Supported by:** [Dynatrace](http://support.dynatrace.com/)
 
 This connector uses the [Dynatrace Audit Logs REST API](https://docs.dynatrace.com/docs/dynatrace-api/environment-api/audit-logs) to ingest tenant audit logs into Microsoft Sentinel Log Analytics
 
@@ -7184,7 +7184,7 @@ Enable Dynatrace Audit [Logging](https://docs.dynatrace.com/docs/shortlink/audit
 
 **Dynatrace Audit Logs V3**
 
-**Supported by:**[Dynatrace](http://support.dynatrace.com/)
+**Supported by:** [Dynatrace](http://support.dynatrace.com/)
 
 This connector uses the [Dynatrace DQL Storage Query API](https://docs.dynatrace.com/docs/platform/grail/dynatrace-query-language) to ingest tenant audit log events into Microsoft Sentinel Log Analytics.
 
@@ -7216,7 +7216,7 @@ Enable Dynatrace Audit [Logging](https://docs.dynatrace.com/docs/shortlink/audit
 
 **Dynatrace Problems V2**
 
-**Supported by:**[Dynatrace](http://support.dynatrace.com/)
+**Supported by:** [Dynatrace](http://support.dynatrace.com/)
 
 This connector uses the [Dynatrace Problem REST API](https://docs.dynatrace.com/docs/dynatrace-api/environment-api/problems-v2) to ingest problem events into Microsoft Sentinel Log Analytics
 
@@ -7226,7 +7226,7 @@ This connector uses the [Dynatrace Problem REST API](https://docs.dynatrace.com/
 | --- | --- | --- |
 | `DynatraceProblemsV2_CL` | Yes | Yes |
 
-**Data collection rule support:**[Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
+**Data collection rule support:** [Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
 
 **Prerequisites:**
 
@@ -7245,7 +7245,7 @@ Follow [these instructions](https://docs.dynatrace.com/docs/shortlink/token#crea
 
 **Dynatrace Problems V3**
 
-**Supported by:**[Dynatrace](http://support.dynatrace.com/)
+**Supported by:** [Dynatrace](http://support.dynatrace.com/)
 
 This connector uses the [Dynatrace DQL Storage Query API](https://docs.dynatrace.com/docs/platform/grail/dynatrace-query-language) to ingest Davis AI problem events into Microsoft Sentinel Log Analytics.
 
@@ -7275,7 +7275,7 @@ This connector uses the [Dynatrace DQL Storage Query API](https://docs.dynatrace
 
 **Dynatrace Runtime Vulnerabilities V2**
 
-**Supported by:**[Dynatrace](http://support.dynatrace.com/)
+**Supported by:** [Dynatrace](http://support.dynatrace.com/)
 
 This connector uses the [Dynatrace Security Problem REST API](https://docs.dynatrace.com/docs/dynatrace-api/environment-api/application-security/vulnerabilities/get-vulnerabilities) to ingest detected runtime vulnerabilities into Microsoft Sentinel Log Analytics.
 
@@ -7304,7 +7304,7 @@ Configure and Enable Dynatrace [Application Security](https://www.dynatrace.com/
 
 **Dynatrace Runtime Vulnerabilities V3**
 
-**Supported by:**[Dynatrace](http://support.dynatrace.com/)
+**Supported by:** [Dynatrace](http://support.dynatrace.com/)
 
 This connector uses the [Dynatrace DQL Storage Query API](https://docs.dynatrace.com/docs/platform/grail/dynatrace-query-language) to ingest detected runtime vulnerabilities into Microsoft Sentinel Log Analytics.
 
@@ -7337,7 +7337,7 @@ Configure and Enable Dynatrace [Application Security](https://www.dynatrace.com/
 
 **Egress Defend**
 
-**Supported by:**[egress1589289169584](https://support.knowbe4.com/hc/en-us)
+**Supported by:** [egress1589289169584](https://support.knowbe4.com/hc/en-us)
 
 The Egress Defend audit connector provides the capability to ingest Egress Defend Data into Microsoft Sentinel.
 
@@ -7347,7 +7347,7 @@ The Egress Defend audit connector provides the capability to ingest Egress Defen
 | --- | --- | --- |
 | `EgressDefend_CL` | Yes | Yes |
 
-**Data collection rule support:**[Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
+**Data collection rule support:** [Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
 
 **Prerequisites:**
 
@@ -7361,7 +7361,7 @@ Enter your Egress Defend API URl, Egress Domain and API token.
 
 **Egress Defend v2**
 
-**Supported by:**[egress1589289169584](https://support.knowbe4.com/hc/en-us)
+**Supported by:** [egress1589289169584](https://support.knowbe4.com/hc/en-us)
 
 The Egress Defend audit connector ingests Egress Defend audit data into Microsoft Sentinel via the Logs Ingestion API (DCR-based). It pulls from the Egress Defend `V1/events` API and lands events in the `EgressDefend_v4_CL` table.
 
@@ -7390,7 +7390,7 @@ Enter your Egress Defend API URL, Egress domain and API key, then click Connect.
 
 **Elastic Agent**
 
-**Supported by:**[Microsoft Corporation](https://support.microsoft.com/)
+**Supported by:** [Microsoft Corporation](https://support.microsoft.com/)
 
 The [Elastic Agent](https://www.elastic.co/security) data connector provides the capability to ingest Elastic Agent logs, metrics, and security data into Microsoft Sentinel.
 
@@ -7472,7 +7472,7 @@ It may take about 30 minutes until the connection streams data to your workspace
 
 **Elastic Agent (via Codeless Connector Framework)**
 
-**Supported by:**[Microsoft Corporation](https://support.microsoft.com/)
+**Supported by:** [Microsoft Corporation](https://support.microsoft.com/)
 
 The Elastic Agent data connector enables you to ingest system metrics, logs, and telemetry data collected by Elastic Agent from Elasticsearch into Microsoft Sentinel. This connector uses the Elasticsearch Search API with API key authentication to query multiple data streams (CPU, memory, process, filesystem, network, load, uptime, agent metrics, and logs). It supports DCR-based ingestion time transformations for efficient query execution. For more information, see the API documentation: https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-search
 
@@ -7539,7 +7539,7 @@ You can add multiple connections to collect data from different Elasticsearch de
 
 **Ermes Browser Security Events**
 
-**Supported by:**[Ermes Cyber Security S.p.A.](https://www.ermes.company/)
+**Supported by:** [Ermes Cyber Security S.p.A.](https://www.ermes.company/)
 
 Ermes Browser Security Events
 
@@ -7549,7 +7549,7 @@ Ermes Browser Security Events
 | --- | --- | --- |
 | `ErmesBrowserSecurityEvents_CL` | Yes | Yes |
 
-**Data collection rule support:**[Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
+**Data collection rule support:** [Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
 
 **Prerequisites:**
 
@@ -7565,7 +7565,7 @@ Connect using OAuth2 credentials
 
 **ESET Connect Data Connector (via Codeless Connector Framework)**
 
-**Supported by:**[Microsoft Corporation](https://support.microsoft.com/)
+**Supported by:** [Microsoft Corporation](https://support.microsoft.com/)
 
 The ESET Connect data connector enables comprehensive security monitoring by ingesting threat detections and incident data from multiple ESET products through the ESET Connect REST API. All detections from ESET PROTECT, ESET Inspect, and ESET Cloud Office Security are unified into the Detections table, with ESET PROTECT and Inspect providing basic endpoint detections via the /v1/detections API, while ESET Cloud Office Security delivers enhanced email security detections through the /v2/detections API. Additionally, incident management data from ESET Inspect is collected into the Incidents table via the /v2/incidents endpoint, providing enhanced incident correlation and management capabilities. The connector uses ESET Connect API credentials with username and password authentication, requiring an API user account with appropriate permissions for your selected products. Before using this connector, ensure you have an ESET Connect API user account, access to your selected ESET products (EP/EI/ECOS), appropriate API permissions for data access, and note that ESET Cloud Office Security is not supported in the Japan region.
 
@@ -7595,7 +7595,7 @@ Manage multiple ESET Connect connector instances. Each instance can monitor diff
 
 **ESET Protect Platform**
 
-**Supported by:**[Microsoft Corporation](https://support.microsoft.com/)
+**Supported by:** [Microsoft Corporation](https://support.microsoft.com/)
 
 The ESET Protect Platform data connector enables users to inject detections data from [ESET Protect Platform](https://www.eset.com/int/business/protect-platform/) using the provided [Integration REST API](https://github.com/Azure/Azure-Sentinel/blob/master/Solutions/ESET%20Protect%20Platform/Data%20Connectors). Integration REST API runs as scheduled Azure Function App.
 
@@ -7606,7 +7606,7 @@ The ESET Protect Platform data connector enables users to inject detections data
 | `IntegrationTable_CL` | Yes | Yes |
 | `IntegrationTableIncidents_CL` | Yes | Yes |
 
-**Data collection rule support:**[Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
+**Data collection rule support:** [Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
 
 **Prerequisites:**
 
@@ -7642,7 +7642,7 @@ Create a Microsoft Entra ID registered application by following the steps in the
 
 **Exchange Security Insights On-Premises Collector (Azure Monitor)**
 
-**Supported by:**[Community](https://github.com/Azure/Azure-Sentinel/issues)
+**Supported by:** [Community](https://github.com/Azure/Azure-Sentinel/issues)
 
 Connector used to send Exchange Server security configuration data to Microsoft Sentinel through the Azure Monitor Log Ingestion API.
 
@@ -7652,7 +7652,7 @@ Connector used to send Exchange Server security configuration data to Microsoft 
 | --- | --- | --- |
 | `ESIAPIExchangeOnPremisesConfig_CL` | Yes | Yes |
 
-**Data collection rule support:**[Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
+**Data collection rule support:** [Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
 
 **Prerequisites:**
 
@@ -7727,7 +7727,7 @@ If the task is missing, re-run Setup.ps1.
 
 **Exchange Security Insights Online Collector (Azure Monitor)**
 
-**Supported by:**[Community](https://github.com/Azure/Azure-Sentinel/issues)
+**Supported by:** [Community](https://github.com/Azure/Azure-Sentinel/issues)
 
 Connector used to push Exchange Online Security configuration for Microsoft Sentinel Analysis using Azure Monitor Ingestion API.
 
@@ -7822,7 +7822,7 @@ Run `ExchangeOnlinePermSetup.ps1 -MIIDParam <managed-identity-object-id> -Tenant
 
 **ExtraHop Detections Data Connector**
 
-**Supported by:**[ExtraHop Support](https://www.extrahop.com/customer-support)
+**Supported by:** [ExtraHop Support](https://www.extrahop.com/customer-support)
 
 The [ExtraHop](https://extrahop.com/) Detections Data Connector enables you to import detection data from ExtraHop RevealX to Microsoft Sentinel through webhook payloads. Data is ingested using the Azure Monitor Log Ingestion API via a Data Collection Rule (DCR).
 
@@ -7832,7 +7832,7 @@ The [ExtraHop](https://extrahop.com/) Detections Data Connector enables you to i
 | --- | --- | --- |
 | `ExtraHop_Detections_CL` | Yes | Yes |
 
-**Data collection rule support:**[Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
+**Data collection rule support:** [Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
 
 **Prerequisites:**
 
@@ -7868,7 +7868,7 @@ This integration requires an App registration in the Azure portal. Follow the st
 5. Select **Register** to complete the initial app registration.
 6. When registration finishes, the Azure portal displays the app registration's Overview pane. You see the **Application (client) ID and Tenant ID**. The client ID and Tenant ID is required as configuration parameters for the execution of ExtraHop Data Connector.
 
-**Reference link:**[/azure/active-directory/develop/quickstart-register-app](/en-us/azure/active-directory/develop/quickstart-register-app)
+**Reference link:** [/azure/active-directory/develop/quickstart-register-app](/en-us/azure/active-directory/develop/quickstart-register-app)
 
 STEP 2 - Add a client secret for application in Microsoft Entra ID
 
@@ -7881,7 +7881,7 @@ Sometimes called an application password, a client secret is a string value requ
 5. Select **Add**.
 6. *Record the secret's value for use in your client application code. This secret value is never displayed again after you leave this page.* The secret value is required as configuration parameter for the execution of ExtraHop Data Connector.
 
-**Reference link:**[/azure/active-directory/develop/quickstart-register-app#add-a-client-secret](/en-us/azure/active-directory/develop/quickstart-register-app#add-a-client-secret)
+**Reference link:** [/azure/active-directory/develop/quickstart-register-app#add-a-client-secret](/en-us/azure/active-directory/develop/quickstart-register-app#add-a-client-secret)
 
 STEP 3 - Get Object ID of your application in Microsoft Entra ID
 
@@ -7989,7 +7989,7 @@ The F5 firewall connector allows you to easily connect your F5 logs with Microso
 | `F5Telemetry_system_CL` | Yes | Yes |
 | `F5Telemetry_ASM_CL` | No | No |
 
-**Data collection rule support:**[Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
+**Data collection rule support:** [Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
 
 **Setup Instructions:**
 
@@ -8002,7 +8002,7 @@ To connect your F5 BIGIP, you have to post a JSON declaration to the system’s 
 
 **Feedly IoC**
 
-**Supported by:**[Feedly Inc](https://docs.feedly.com/article/714-integrate-with-microsoft-sentinel)
+**Supported by:** [Feedly Inc](https://docs.feedly.com/article/714-integrate-with-microsoft-sentinel)
 
 The [Feedly](https://feedly.com/) IoC data connector ingests Indicators of Compromise from the Feedly API into the native [ThreatIntelIndicators](/en-us/azure/azure-monitor/reference/tables/threatintelindicators) table in Microsoft Sentinel. Indicators are tagged with `SourceSystem == "Feedly"` so they participate in Microsoft Sentinel threat-intelligence matching, analytics, and hunting the same way as other TIP integrations (for example Recorded Future via the Upload Indicators API).
 
@@ -8012,7 +8012,7 @@ The [Feedly](https://feedly.com/) IoC data connector ingests Indicators of Compr
 | --- | --- | --- |
 | [`ThreatIntelIndicators`](/en-us/azure/azure-monitor/reference/tables/ThreatIntelIndicators) | Yes | No |
 
-**Data collection rule support:**[Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
+**Data collection rule support:** [Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
 
 **Prerequisites:**
 
@@ -8032,7 +8032,7 @@ The [Feedly](https://feedly.com/) IoC data connector ingests Indicators of Compr
 
 **Filewall for Microsoft 365**
 
-**Supported by:**[Filewall](https://www.odi-x.com/contact-filewall-support)
+**Supported by:** [Filewall](https://www.odi-x.com/contact-filewall-support)
 
 Ingest events from Filewall into Microsoft Sentinel (Exchange, SharePoint, OneDrive and Teams).
 
@@ -8042,7 +8042,7 @@ Ingest events from Filewall into Microsoft Sentinel (Exchange, SharePoint, OneDr
 | --- | --- | --- |
 | `FilewallExchange_CL` | Yes | Yes |
 
-**Data collection rule support:**[Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
+**Data collection rule support:** [Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
 
 **Prerequisites:**
 
@@ -8056,7 +8056,7 @@ Click **Add connection, paste your Filewall API key, and click Connect**. This w
 
 **FireCompass Risks**
 
-**Supported by:**[FireCompass](https://firecompass.com/support/)
+**Supported by:** [FireCompass](https://firecompass.com/support/)
 
 The FireCompass data connector allows ingesting risk and vulnerability data from the FireCompass API into Microsoft Sentinel. The data connector is built on the Microsoft Sentinel Codeless Connector Framework.
 
@@ -8079,7 +8079,7 @@ Configuration steps for the FireCompass API Generate your API Token from the Fir
 
 **Flare Push Connector**
 
-**Supported by:**[Flare](https://flare.io/contact/)
+**Supported by:** [Flare](https://flare.io/contact/)
 
 The [Flare](https://flare.io) connector provides the capability to ingest threat intelligence and exposure data from Flare into Microsoft Sentinel. Flare identifies your company's digital assets made publicly available due to human error or malicious attacks, including leaked credentials, exposed cloud buckets, darkweb mentions, and more.
 
@@ -8089,7 +8089,7 @@ The [Flare](https://flare.io) connector provides the capability to ingest threat
 | --- | --- | --- |
 | `FireworkV2_CL` | Yes | Yes |
 
-**Data collection rule support:**[Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
+**Data collection rule support:** [Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
 
 **Prerequisites:**
 
@@ -8126,7 +8126,7 @@ For more details, refer to the [Flare documentation](https://docs.flare.io).
 
 **Forcepoint DLP**
 
-**Supported by:**[Community](https://github.com/Azure/Azure-Sentinel/issues)
+**Supported by:** [Community](https://github.com/Azure/Azure-Sentinel/issues)
 
 The Forcepoint DLP (Data Loss Prevention) connector allows you to automatically export DLP incident data from Forcepoint DLP into Microsoft Sentinel in real-time. This enriches visibility into user activities and data loss incidents, enables further correlation with data from Azure workloads and other feeds, and improves monitoring capability with Workbooks inside Microsoft Sentinel.
 
@@ -8147,7 +8147,7 @@ Follow step by step instructions in the [Forcepoint DLP documentation for Micros
 
 **Forescout**
 
-**Supported by:**[Microsoft Corporation](https://support.microsoft.com/)
+**Supported by:** [Microsoft Corporation](https://support.microsoft.com/)
 
 The [Forescout](https://www.forescout.com/) data connector provides the capability to ingest [Forescout events](https://docs.forescout.com/bundle/syslog-3-6-1-h/page/syslog-3-6-1-h.How-to-Work-with-the-Syslog-Plugin.html) into Microsoft Sentinel. Refer to [Forescout documentation](https://docs.forescout.com/bundle/syslog-msg-3-6-tn/page/syslog-msg-3-6-tn.About-Syslog-Messages-in-Forescout.html) for more information.
 
@@ -8221,7 +8221,7 @@ Follow the configuration steps below to get Forescout logs into Microsoft Sentin
 
 **Fortinet FortiNDR Cloud**
 
-**Supported by:**[Fortinet](https://support.fortinet.com/)
+**Supported by:** [Fortinet](https://support.fortinet.com/)
 
 The Fortinet FortiNDR Cloud data connector provides the capability to ingest [Fortinet FortiNDR Cloud](https://docs.fortinet.com/product/fortindr-cloud) data into Microsoft Sentinel using the FortiNDR Cloud API
 
@@ -8268,7 +8268,7 @@ Use this method for automated deployment of the Fortinet FortiNDR Cloud connecto
 
 **Fortra Agari Data Connector (via Codeless Connector Framework)**
 
-**Supported by:**[Microsoft Corporation](https://support.microsoft.com/)
+**Supported by:** [Microsoft Corporation](https://support.microsoft.com/)
 
 The [Fortra Agari Data Connector](https://www.agari.com/) allows ingesting logs from Fortra Agari Brand Protection (BP) and Phishing Defense (APD) APIs into Microsoft Sentinel. It supports DCR-based ingestion time transformations for efficient query execution. Refer to [Agari API documentation](https://developers.agari.com/agari-platform/reference/overview) for more information.
 
@@ -8293,7 +8293,7 @@ Add and manage independent Agari tenant connections.
 
 **Gambit Security Policy Issues (Push)**
 
-**Supported by:**[Gambit Security](https://gambit.security/)
+**Supported by:** [Gambit Security](https://gambit.security/)
 
 The [Gambit Security](https://gambit.security/) connector provides the capability to push Gambit Security policy issues, enriched with resource, affected-system, and policy context, into Microsoft Sentinel.
 
@@ -8331,7 +8331,7 @@ Use the following parameters to configure Gambit Security to send policy issues 
 
 **Garrison ULTRA Remote Logs (using Azure Functions)**
 
-**Supported by:**[Garrison](https://support.ultra.garrison.com/)
+**Supported by:** [Garrison](https://support.ultra.garrison.com/)
 
 The [Garrison ULTRA](https://www.garrison.com/en/garrison-ultra-cloud-platform) Remote Logs connector allows you to ingest Garrison ULTRA Remote Logs into Microsoft Sentinel.
 
@@ -8363,7 +8363,7 @@ These steps outline the automated deployment of the Garrison ULTRA Remote Logs d
 
 **GCP Cloud Run (via Codeless Connector Framework)**
 
-**Supported by:**[Microsoft Corporation](https://support.microsoft.com/)
+**Supported by:** [Microsoft Corporation](https://support.microsoft.com/)
 
 The GCP Cloud Run data connector provides the capability to ingest Cloud Run request logs into Microsoft Sentinel using Pub/Sub. Refer the [Cloud Run Overview](https://cloud.google.com/run/docs/logging) for more details.
 
@@ -8373,7 +8373,7 @@ The GCP Cloud Run data connector provides the capability to ingest Cloud Run req
 | --- | --- | --- |
 | [`GCPCloudRun`](/en-us/azure/azure-monitor/reference/tables/GCPCloudRun) | Yes | Yes |
 
-**Data collection rule support:**[Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
+**Data collection rule support:** [Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
 
 **Setup Instructions:**
 
@@ -8389,7 +8389,7 @@ Reference Link: [Link to documentation](https://cloud.google.com/run/docs/setup)
 
 **GCP Cloud SQL (via Codeless Connector Framework)**
 
-**Supported by:**[Microsoft Corporation](https://support.microsoft.com/)
+**Supported by:** [Microsoft Corporation](https://support.microsoft.com/)
 
 The GCP Cloud SQL data connector provides the capability to ingest Audit logs into Microsoft Sentinel using the GCP Cloud SQL API. Refer to [GCP cloud SQL Audit Logs](https://cloud.google.com/sql/docs/mysql/audit-logging) documentation for more information.
 
@@ -8399,7 +8399,7 @@ The GCP Cloud SQL data connector provides the capability to ingest Audit logs in
 | --- | --- | --- |
 | [`GCPCloudSQL`](/en-us/azure/azure-monitor/reference/tables/GCPCloudSQL) | Yes | Yes |
 
-**Data collection rule support:**[Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
+**Data collection rule support:** [Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
 
 **Setup Instructions:**
 
@@ -8412,7 +8412,7 @@ The GCP Cloud SQL data connector provides the capability to ingest Audit logs in
 
 **GCP Pub/Sub Audit Logs**
 
-**Supported by:**[Microsoft Corporation](https://support.microsoft.com/)
+**Supported by:** [Microsoft Corporation](https://support.microsoft.com/)
 
 The Google Cloud Platform (GCP) audit logs, ingested from Microsoft Sentinel's connector, enables you to capture three types of audit logs: admin activity logs, data access logs, and access transparency logs. Google cloud audit logs record a trail that practitioners can use to monitor access and detect potential threats across Google Cloud Platform (GCP) resources.
 
@@ -8422,7 +8422,7 @@ The Google Cloud Platform (GCP) audit logs, ingested from Microsoft Sentinel's c
 | --- | --- | --- |
 | [`GCPAuditLogs`](/en-us/azure/azure-monitor/reference/tables/GCPAuditLogs) | Yes | Yes |
 
-**Data collection rule support:**[Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
+**Data collection rule support:** [Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
 
 **Setup Instructions:**
 
@@ -8432,7 +8432,7 @@ The Google Cloud Platform (GCP) audit logs, ingested from Microsoft Sentinel's c
 
 **GCP Pub/Sub Load Balancer Logs (via Codeless Connector Framework).**
 
-**Supported by:**[Microsoft Corporation](https://support.microsoft.com/)
+**Supported by:** [Microsoft Corporation](https://support.microsoft.com/)
 
 Google Cloud Platform (GCP) Load Balancer logs provide detailed insights into network traffic, capturing both inbound and outbound activities. These logs are used for monitoring access patterns and identifying potential security threats across GCP resources. Additionally, these logs also include GCP Web Application Firewall (WAF) logs, enhancing the ability to detect and mitigate risks effectively.
 
@@ -8442,7 +8442,7 @@ Google Cloud Platform (GCP) Load Balancer logs provide detailed insights into ne
 | --- | --- | --- |
 | `GCPLoadBalancerLogs_CL` | Yes | Yes |
 
-**Data collection rule support:**[Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
+**Data collection rule support:** [Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
 
 **Setup Instructions:**
 
@@ -8456,7 +8456,7 @@ For more information: [Link to documentation](https://cloud.google.com/load-bala
 
 **GCP Pub/Sub VPC Flow Logs (via Codeless Connector Framework)**
 
-**Supported by:**[Microsoft Corporation](https://support.microsoft.com/)
+**Supported by:** [Microsoft Corporation](https://support.microsoft.com/)
 
 The Google Cloud Platform (GCP) VPC Flow Logs enable you to capture network traffic activity at the VPC level, allowing you to monitor access patterns, analyze network performance, and detect potential threats across GCP resources.
 
@@ -8466,7 +8466,7 @@ The Google Cloud Platform (GCP) VPC Flow Logs enable you to capture network traf
 | --- | --- | --- |
 | [`GCPVPCFlow`](/en-us/azure/azure-monitor/reference/tables/GCPVPCFlow) | Yes | Yes |
 
-**Data collection rule support:**[Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
+**Data collection rule support:** [Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
 
 **Setup Instructions:**
 
@@ -8480,7 +8480,7 @@ For more information: [Google Cloud Documentation](https://cloud.google.com/vpc/
 
 **Gigamon AMX Connector**
 
-**Supported by:**[Gigamon](https://www.gigamon.com/support)
+**Supported by:** [Gigamon](https://www.gigamon.com/support)
 
 The Gigamon connector provides the capability to read raw event data from Gigamon in Microsoft Sentinel.
 
@@ -8519,7 +8519,7 @@ Use the following parameters to configure the your machine to send the logs to t
 
 **GitHub (using Webhooks)**
 
-**Supported by:**[Microsoft Corporation](https://azure.microsoft.com/support/options/)
+**Supported by:** [Microsoft Corporation](https://azure.microsoft.com/support/options/)
 
 The [GitHub](https://www.github.com) webhook data connector provides the capability to ingest GitHub subscribed events into Microsoft Sentinel using [GitHub webhook events](https://docs.github.com/en/developers/webhooks-and-events/webhooks/webhook-events-and-payloads). The connector provides ability to get events into Microsoft Sentinel which helps to examine potential security risks, analyze your team's use of collaboration, diagnose configuration problems and more.
 
@@ -8533,7 +8533,7 @@ The [GitHub](https://www.github.com) webhook data connector provides the capabil
 | --- | --- | --- |
 | `githubscanaudit_CL` | Yes | Yes |
 
-**Data collection rule support:**[Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
+**Data collection rule support:** [Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
 
 **Prerequisites:**
 
@@ -8608,7 +8608,7 @@ For more details, Click [here](https://aka.ms/sentinel-gitHubwebhooksteps)
 
 **GitHub (using Webhooks) V2**
 
-**Supported by:**[Microsoft Corporation](https://azure.microsoft.com/support/options/)
+**Supported by:** [Microsoft Corporation](https://azure.microsoft.com/support/options/)
 
 The [GitHub](https://www.github.com) webhook data connector (V2) provides the capability to ingest GitHub subscribed events into Microsoft Sentinel using [GitHub webhook events](https://docs.github.com/en/developers/webhooks-and-events/webhooks/webhook-events-and-payloads). This connector uses the Azure Monitor **Logs Ingestion API (CLv2)** with **Managed Identity** authentication and is the designated successor to the original GitHub (using Webhooks) connector, which uses the CLv1 HTTP Data Collector API (ODS endpoint) that Microsoft is replacing with CLv2.
 
@@ -8626,7 +8626,7 @@ Events are written to the `GitHubAdvancedSecurityAlerts_CL` table. The `githubsc
 | --- | --- | --- |
 | `GitHubAdvancedSecurityAlerts_CL` | Yes | Yes |
 
-**Data collection rule support:**[Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
+**Data collection rule support:** [Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
 
 **Prerequisites:**
 
@@ -8725,7 +8725,7 @@ If you are currently using the original **GitHub (using Webhooks) connector (`gi
 
 **GitHub Enterprise Audit Log (via Azure Storage)**
 
-**Supported by:**[Microsoft Corporation](https://azure.microsoft.com/support/options/)
+**Supported by:** [Microsoft Corporation](https://azure.microsoft.com/support/options/)
 
 The GitHub audit log connector ingests GitHub Enterprise audit logs into Microsoft Sentinel from Azure Blob Storage with near real-time latency. GitHub streams audit logs to Blob Storage in near real time, and the connector polls the Azure Storage Queue for new blob-created notifications every 5 minutes (default polling interval). By connecting GitHub audit logs to Microsoft Sentinel, you can view this data in workbooks, create custom alerts, and improve your investigation process.
 
@@ -8737,12 +8737,12 @@ The GitHub audit log connector ingests GitHub Enterprise audit logs into Microso
 | --- | --- | --- |
 | `GitHubAuditLogsV3_CL` | Yes | Yes |
 
-**Data collection rule support:**[Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
+**Data collection rule support:** [Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
 
 **Prerequisites:**
 
 - **Microsoft Entra ID - Admin Consent (one-time per tenant)**: The connector uses Microsoft's **ScubaSentinelToStorageProd** enterprise application to access your storage account. If this app has not been previously consented to in your tenant, a user with one of the following roles must click **'Grant tenant-wide admin consent'** on the connector page before proceeding:
-- **Cloud Application Administrator***(minimum required role)*
+- **Cloud Application Administrator** *(minimum required role)*
 - **Application Administrator**
 - **Global Administrator**
 
@@ -8798,7 +8798,7 @@ To prevent unbounded storage growth, configure a [lifecycle management policy](/
 To create a lifecycle rule scoped to your container:
 
 1. Navigate to your **Storage Account -&gt; Data management -&gt; Lifecycle management**.
-2. Click **Add a rule**and configure:
+2. Click **Add a rule** and configure:
     - **Rule name:** for example, `github-audit-cleanup`
     - **Rule scope: Select Limit blobs with filters and set the Prefix match** to your container name (for example, `my-container/`). This ensures the rule applies only to blobs in that container.
     - **Blob type:** Block blobs.
@@ -8832,7 +8832,7 @@ If you encounter issues with data ingestion:
 
 **GitHub Enterprise Audit Log (via Codeless Connector Framework)**
 
-**Supported by:**[Microsoft Corporation](https://azure.microsoft.com/support/options/)
+**Supported by:** [Microsoft Corporation](https://azure.microsoft.com/support/options/)
 
 The GitHub audit log connector provides the capability to ingest GitHub logs into Microsoft Sentinel. By connecting GitHub audit logs into Microsoft Sentinel, you can view this data in workbooks, use it to create custom alerts, and improve your investigation process.
 
@@ -8848,7 +8848,7 @@ The GitHub audit log connector provides the capability to ingest GitHub logs int
 | --- | --- | --- |
 | `GitHubAuditLogsV2_CL` | Yes | Yes |
 
-**Data collection rule support:**[Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
+**Data collection rule support:** [Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
 
 **Prerequisites:**
 
@@ -8865,7 +8865,7 @@ Enable GitHub audit logs. Follow [this guide](https://docs.github.com/en/authent
 
 **Google ApigeeX (via Codeless Connector Framework)**
 
-**Supported by:**[Microsoft Corporation](https://support.microsoft.com/)
+**Supported by:** [Microsoft Corporation](https://support.microsoft.com/)
 
 The Google ApigeeX data connector provides the capability to ingest Audit logs into Microsoft Sentinel using the Google Apigee API. Refer to [Google Apigee API](https://cloud.google.com/apigee/docs/reference/apis/apigee/rest/?apix=true) documentation for more information.
 
@@ -8875,7 +8875,7 @@ The Google ApigeeX data connector provides the capability to ingest Audit logs i
 | --- | --- | --- |
 | [`GCPApigee`](/en-us/azure/azure-monitor/reference/tables/GCPApigee) | Yes | Yes |
 
-**Data collection rule support:**[Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
+**Data collection rule support:** [Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
 
 **Setup Instructions:**
 
@@ -8888,7 +8888,7 @@ The Google ApigeeX data connector provides the capability to ingest Audit logs i
 
 **Google Cloud Platform CDN (via Codeless Connector Framework)**
 
-**Supported by:**[Microsoft Corporation](https://support.microsoft.com/)
+**Supported by:** [Microsoft Corporation](https://support.microsoft.com/)
 
 The Google Cloud Platform CDN data connector provides the capability to ingest Cloud CDN Audit logs and Cloud CDN Traffic logs into Microsoft Sentinel using the Compute Engine API. Refer the [Product overview](https://cloud.google.com/cdn/docs/overview) document for more details.
 
@@ -8898,7 +8898,7 @@ The Google Cloud Platform CDN data connector provides the capability to ingest C
 | --- | --- | --- |
 | [`GCPCDN`](/en-us/azure/azure-monitor/reference/tables/GCPCDN) | Yes | Yes |
 
-**Data collection rule support:**[Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
+**Data collection rule support:** [Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
 
 **Setup Instructions:**
 
@@ -8914,7 +8914,7 @@ Reference Link: [Link to documentation](https://cloud.google.com/cdn/docs/using-
 
 **Google Cloud Platform Cloud IDS (via Codeless Connector Framework)**
 
-**Supported by:**[Microsoft Corporation](https://support.microsoft.com/)
+**Supported by:** [Microsoft Corporation](https://support.microsoft.com/)
 
 The Google Cloud Platform IDS data connector provides the capability to ingest Cloud IDS Traffic logs, Threat logs and Audit logs into Microsoft Sentinel using the Google Cloud IDS API. Refer to [Cloud IDS API](https://cloud.google.com/intrusion-detection-system/docs/audit-logging#google.cloud.ids.v1.IDS) documentation for more information.
 
@@ -8924,7 +8924,7 @@ The Google Cloud Platform IDS data connector provides the capability to ingest C
 | --- | --- | --- |
 | [`GCPIDS`](/en-us/azure/azure-monitor/reference/tables/GCPIDS) | Yes | Yes |
 
-**Data collection rule support:**[Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
+**Data collection rule support:** [Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
 
 **Setup Instructions:**
 
@@ -8940,7 +8940,7 @@ For more information on how to create and configure an IDS endpoint: [Link to do
 
 **Google Cloud Platform Cloud Monitoring (via Codeless Connector Framework)**
 
-**Supported by:**[Microsoft Corporation](https://support.microsoft.com/)
+**Supported by:** [Microsoft Corporation](https://support.microsoft.com/)
 
 The Google Cloud Platform Cloud Monitoring data connector ingests Monitoring logs from Google Cloud into Microsoft Sentinel using the Google Cloud Monitoring API. Refer to [Cloud Monitoring API](https://cloud.google.com/monitoring/api/v3) documentation for more details.
 
@@ -8950,7 +8950,7 @@ The Google Cloud Platform Cloud Monitoring data connector ingests Monitoring log
 | --- | --- | --- |
 | [`GCPMonitoring`](/en-us/azure/azure-monitor/reference/tables/GCPMonitoring) | Yes | Yes |
 
-**Data collection rule support:**[Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
+**Data collection rule support:** [Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
 
 **Setup Instructions:**
 
@@ -8970,7 +8970,7 @@ For more details, refer to [Google Cloud Metrics](https://cloud.google.com/monit
 
 **Google Cloud Platform Compute Engine (via Codeless Connector Framework)**
 
-**Supported by:**[Microsoft Corporation](https://support.microsoft.com/)
+**Supported by:** [Microsoft Corporation](https://support.microsoft.com/)
 
 The Google Cloud Platform Compute Engine data connector provides the capability to ingest Compute Engine Audit logs into Microsoft Sentinel using the Google Cloud Compute Engine API. Refer to [Cloud Compute Engine API](https://cloud.google.com/compute/docs/reference/rest/v1) documentation for more information.
 
@@ -8980,7 +8980,7 @@ The Google Cloud Platform Compute Engine data connector provides the capability 
 | --- | --- | --- |
 | [`GCPComputeEngine`](/en-us/azure/azure-monitor/reference/tables/GCPComputeEngine) | Yes | Yes |
 
-**Data collection rule support:**[Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
+**Data collection rule support:** [Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
 
 **Setup Instructions:**
 
@@ -8993,7 +8993,7 @@ The Google Cloud Platform Compute Engine data connector provides the capability 
 
 **Google Cloud Platform DNS (via Codeless Connector Framework)**
 
-**Supported by:**[Microsoft Corporation](https://support.microsoft.com/)
+**Supported by:** [Microsoft Corporation](https://support.microsoft.com/)
 
 The Google Cloud Platform DNS data connector provides the capability to ingest Cloud DNS Query logs and Cloud DNS Audit logs into Microsoft Sentinel using the Google Cloud DNS API. Refer to [Cloud DNS API](https://cloud.google.com/dns/docs/reference/rest/v1) documentation for more information.
 
@@ -9003,7 +9003,7 @@ The Google Cloud Platform DNS data connector provides the capability to ingest C
 | --- | --- | --- |
 | [`GCPDNS`](/en-us/azure/azure-monitor/reference/tables/GCPDNS) | Yes | Yes |
 
-**Data collection rule support:**[Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
+**Data collection rule support:** [Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
 
 **Setup Instructions:**
 
@@ -9022,7 +9022,7 @@ For more information: [Link to documentation](https://cloud.google.com/dns/docs/
 
 **Google Cloud Platform IAM (via Codeless Connector Framework)**
 
-**Supported by:**[Microsoft Corporation](https://support.microsoft.com/)
+**Supported by:** [Microsoft Corporation](https://support.microsoft.com/)
 
 The Google Cloud Platform IAM data connector provides the capability to ingest the Audit logs relating to Identity and Access Management (IAM) activities within Google Cloud into Microsoft Sentinel using the Google IAM API. Refer to [GCP IAM API](https://cloud.google.com/iam/docs/reference/rest) documentation for more information.
 
@@ -9032,7 +9032,7 @@ The Google Cloud Platform IAM data connector provides the capability to ingest t
 | --- | --- | --- |
 | [`GCPIAM`](/en-us/azure/azure-monitor/reference/tables/GCPIAM) | Yes | Yes |
 
-**Data collection rule support:**[Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
+**Data collection rule support:** [Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
 
 **Setup Instructions:**
 
@@ -9051,7 +9051,7 @@ For more information: [Link to documentation](https://cloud.google.com/assured-w
 
 **Google Cloud Platform NAT (via Codeless Connector Framework)**
 
-**Supported by:**[Microsoft Corporation](https://support.microsoft.com/)
+**Supported by:** [Microsoft Corporation](https://support.microsoft.com/)
 
 The Google Cloud Platform NAT data connector provides the capability to ingest Cloud NAT Audit logs and Cloud NAT Traffic logs into Microsoft Sentinel using the Compute Engine API. Refer the [Product overview](https://cloud.google.com/nat/docs/overview) document for more details.
 
@@ -9062,7 +9062,7 @@ The Google Cloud Platform NAT data connector provides the capability to ingest C
 | [`GCPNATAudit`](/en-us/azure/azure-monitor/reference/tables/GCPNATAudit) | Yes | Yes |
 | [`GCPNAT`](/en-us/azure/azure-monitor/reference/tables/GCPNAT) | Yes | Yes |
 
-**Data collection rule support:**[Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
+**Data collection rule support:** [Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
 
 **Setup Instructions:**
 
@@ -9078,7 +9078,7 @@ Reference Link: [Link to documentation](https://cloud.google.com/nat/docs/monito
 
 **Google Cloud Platform Resource Manager (via Codeless Connector Framework)**
 
-**Supported by:**[Microsoft Corporation](https://support.microsoft.com/)
+**Supported by:** [Microsoft Corporation](https://support.microsoft.com/)
 
 The Google Cloud Platform Resource Manager data connector provides the capability to ingest Resource Manager [Admin Activity and Data Access Audit logs](https://cloud.google.com/resource-manager/docs/audit-logging) into Microsoft Sentinel using the Cloud Resource Manager API. Refer the [Product overview](https://cloud.google.com/resource-manager/docs/cloud-platform-resource-hierarchy) document for more details.
 
@@ -9088,7 +9088,7 @@ The Google Cloud Platform Resource Manager data connector provides the capabilit
 | --- | --- | --- |
 | [`GCPResourceManager`](/en-us/azure/azure-monitor/reference/tables/GCPResourceManager) | Yes | Yes |
 
-**Data collection rule support:**[Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
+**Data collection rule support:** [Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
 
 **Setup Instructions:**
 
@@ -9101,7 +9101,7 @@ The Google Cloud Platform Resource Manager data connector provides the capabilit
 
 **Google Kubernetes Engine (via Codeless Connector Framework)**
 
-**Supported by:**[Microsoft Corporation](https://support.microsoft.com/)
+**Supported by:** [Microsoft Corporation](https://support.microsoft.com/)
 
 The Google Kubernetes Engine (GKE) Logs enable you to capture cluster activity, workload behavior, and security events, allowing you to monitor Kubernetes workloads, analyze performance, and detect potential threats across GKE clusters.
 
@@ -9113,7 +9113,7 @@ The Google Kubernetes Engine (GKE) Logs enable you to capture cluster activity, 
 | --- | --- | --- |
 | [`GKEAudit`](/en-us/azure/azure-monitor/reference/tables/GKEAudit) | Yes | Yes |
 
-**Data collection rule support:**[Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
+**Data collection rule support:** [Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
 
 **Setup Instructions:**
 
@@ -9123,7 +9123,7 @@ The Google Kubernetes Engine (GKE) Logs enable you to capture cluster activity, 
 
 How logs are routed The connector checks the full Cloud Logging `logName` (for example, `projects/PROJECT_ID/logs/cloudaudit.googleapis.com%2Factivity`) against each table's filter. `%2F` is an encoded slash.
 
-| Sentinel table | Filter on`logName` |
+| Sentinel table | Filter on `logName` |
 | --- | --- |
 | `GKEAudit` | Has `cloudaudit.googleapis.com%2Factivity`, `cloudaudit.googleapis.com%2Fdata_access`, or `container.googleapis.com%2Fcluster-autoscaler-visibility` |
 | `GKEAPIServer` | Has `container.googleapis.com%2Fapiserver` |
@@ -9138,7 +9138,7 @@ Logs that match none of these filters are not ingested into these tables. When q
 
 **Google Security Command Center**
 
-**Supported by:**[Microsoft Corporation](https://support.microsoft.com/)
+**Supported by:** [Microsoft Corporation](https://support.microsoft.com/)
 
 The Google Cloud Platform (GCP) Security Command Center is a comprehensive security and risk management platform for Google Cloud, ingested from Sentinel's connector. It offers features such as asset inventory and discovery, vulnerability and threat detection, and risk mitigation and remediation to help you gain insight into your organization's security and data attack surface. This integration enables you to perform tasks related to findings and assets more effectively.
 
@@ -9148,7 +9148,7 @@ The Google Cloud Platform (GCP) Security Command Center is a comprehensive secur
 | --- | --- | --- |
 | [`GoogleCloudSCC`](/en-us/azure/azure-monitor/reference/tables/GoogleCloudSCC) | Yes | Yes |
 
-**Data collection rule support:**[Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
+**Data collection rule support:** [Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
 
 **Setup Instructions:**
 
@@ -9160,7 +9160,7 @@ The Google Cloud Platform (GCP) Security Command Center is a comprehensive secur
 
 **Google Threat Intelligence Relevance System Alerts**
 
-**Supported by:**[Google](https://www.virustotal.com/gui/contact-us/technical-support)
+**Supported by:** [Google](https://www.virustotal.com/gui/contact-us/technical-support)
 
 The [Google Threat Intelligence (virustotal)](https://www.virustotal.com) data connector ingests GTI Relevance System Alerts into Microsoft Sentinel. The connector polls the GTI Relevance System Alerts API on a configurable schedule and stores Relevance System Alerts data in the RelevanceSystemAlerts\_CL custom table, enabling security analysts to investigate threats, correlate incidents, and respond to intelligence-driven alerts within the Microsoft Sentinel workspace.
 
@@ -9170,7 +9170,7 @@ The [Google Threat Intelligence (virustotal)](https://www.virustotal.com) data c
 | --- | --- | --- |
 | `RelevanceSystemAlerts_CL` | Yes | Yes |
 
-**Data collection rule support:**[Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
+**Data collection rule support:** [Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
 
 **Prerequisites:**
 
@@ -9200,7 +9200,7 @@ This integration requires an App registration in the Azure portal. Follow the st
 5. Select **Register** to complete the initial app registration.
 6. When registration finishes, the Azure portal displays the app registration's Overview pane. Copy the **Application (client) ID and Directory (Tenant) ID** — these are required as configuration parameters.
 
-**Reference link:**[/azure/active-directory/develop/quickstart-register-app](/en-us/azure/active-directory/develop/quickstart-register-app)
+**Reference link:** [/azure/active-directory/develop/quickstart-register-app](/en-us/azure/active-directory/develop/quickstart-register-app)
 
 STEP 3 - Add a client secret for the application in Microsoft Entra ID
 
@@ -9213,7 +9213,7 @@ Sometimes called an application password, a client secret is a string value requ
 5. Select **Add**.
 6. *Record the secret's value for use as the AzureClientSecret parameter. This secret value is never displayed again after you leave this page.*
 
-**Reference link:**[/azure/active-directory/develop/quickstart-register-app#add-a-client-secret](/en-us/azure/active-directory/develop/quickstart-register-app#add-a-client-secret)
+**Reference link:** [/azure/active-directory/develop/quickstart-register-app#add-a-client-secret](/en-us/azure/active-directory/develop/quickstart-register-app#add-a-client-secret)
 
 STEP 4 - Get the Object ID of your application in Microsoft Entra ID
 
@@ -9233,7 +9233,7 @@ Use this method for automated deployment of the GTI Relevance System Alerts conn
 
 1. Click the **Deploy to Azure** button below.
 
-    [aka.ms](https://aka.ms/sentinel-GTIRelevanceSystemAlerts-azuredeploy)[aka.ms](https://aka.ms/sentinel-GTIRelevanceSystemAlerts-azuredeploy-gov)
+    [aka.ms](https://aka.ms/sentinel-GTIRelevanceSystemAlerts-azuredeploy) [aka.ms](https://aka.ms/sentinel-GTIRelevanceSystemAlerts-azuredeploy-gov)
 2. Select the preferred **Subscription, Resource Group, and Location**.
 3. Enter the below information:
 
@@ -9336,9 +9336,9 @@ Rate limit errors (429)
 
 **Google Threat Intelligence Vulnerabilities (CCF)**
 
-**Supported by:**[Google](https://www.virustotal.com/gui/contact-us/technical-support)
+**Supported by:** [Google](https://www.virustotal.com/gui/contact-us/technical-support)
 
-The **Google Threat Intelligence (GTI) Vulnerabilities** data connector ingests Vulnerability collection objects from the [Google Threat Intelligence (VirusTotal) Collections API](https://gtidocs.virustotal.com/reference/list-vulnerabilities) into Microsoft Sentinel using the **Codeless Connector Framework (CCF)** — no Azure Function or agent to deploy.The connector authenticates with your GTI API key (sent in the `x-apikey` header), always scopes the query to `collection_type:vulnerability`, sorts by **last modification date ascending** (firstly-modified objects first), and polls on a rolling time window so each cycle only retrieves vulnerabilities modified since the previous poll. An optional free-form filter can be supplied to refine the search (for example `risk_rating:Critical`, `cvss_3x_base_score:4+`).Ingested data lands in the **GTI\_Vulnerabilities\_CL** table and supports DCR-based [ingestion-time transformations](/en-us/azure/azure-monitor/logs/ingestion-time-transformations) so enriched fields (risk rating, CVSS scores, exploitation state) are available for fast querying.
+The **Google Threat Intelligence (GTI) Vulnerabilities** data connector ingests Vulnerability collection objects from the [Google Threat Intelligence (VirusTotal) Collections API](https://gtidocs.virustotal.com/reference/list-vulnerabilities) into Microsoft Sentinel using the **Codeless Connector Framework (CCF)** — no Azure Function or agent to deploy. The connector authenticates with your GTI API key (sent in the `x-apikey` header), always scopes the query to `collection_type:vulnerability`, sorts by **last modification date ascending** (firstly-modified objects first), and polls on a rolling time window so each cycle only retrieves vulnerabilities modified since the previous poll. An optional free-form filter can be supplied to refine the search (for example `risk_rating:Critical`, `cvss_3x_base_score:4+`). Ingested data lands in the **GTI\_Vulnerabilities\_CL** table and supports DCR-based [ingestion-time transformations](/en-us/azure/azure-monitor/logs/ingestion-time-transformations) so enriched fields (risk rating, CVSS scores, exploitation state) are available for fast querying.
 
 **Log Analytics table(s):**
 
@@ -9346,7 +9346,7 @@ The **Google Threat Intelligence (GTI) Vulnerabilities** data connector ingests 
 | --- | --- | --- |
 | `GTI_Vulnerabilities_CL` | Yes | Yes |
 
-**Data collection rule support:**[Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
+**Data collection rule support:** [Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
 
 **Prerequisites:**
 
@@ -9429,7 +9429,7 @@ Data can take up to ~30 minutes to appear after the first successful poll. Once 
 
 **Google Workspace Activities (via Codeless Connector Framework)**
 
-**Supported by:**[Microsoft Corporation](https://support.microsoft.com/)
+**Supported by:** [Microsoft Corporation](https://support.microsoft.com/)
 
 The [Google Workspace](https://workspace.google.com/) Activities data connector provides the capability to ingest Activity Events, including Gmail audit events, from the [Google Workspace API](https://developers.google.com/admin-sdk/reports/reference/rest/v1/activities/list) into Microsoft Sentinel.
 
@@ -9439,7 +9439,7 @@ The [Google Workspace](https://workspace.google.com/) Activities data connector 
 | --- | --- | --- |
 | [`GoogleWorkspaceReports`](/en-us/azure/azure-monitor/reference/tables/GoogleWorkspaceReports) | Yes | Yes |
 
-**Data collection rule support:**[Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
+**Data collection rule support:** [Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
 
 **Prerequisites:**
 
@@ -9466,7 +9466,7 @@ Configuration steps for the Google Reports API
 
 **GravityZone Data Connector**
 
-**Supported by:**[Bitdefender SRL](https://www.bitdefender.com/business/support/)
+**Supported by:** [Bitdefender SRL](https://www.bitdefender.com/business/support/)
 
 This connector enables integration between **Bitdefender GravityZone** and **Microsoft Sentinel** through the **Event Push Service API**. Once configured, it streams all GravityZone event types directly into your Microsoft Sentinel workspace, where they are stored as logs in the `GzSecurityEvents_CL` table.
 
@@ -9478,7 +9478,7 @@ Key event categories such as **EDR, XDR, ransomware mitigation, network sandboxi
 | --- | --- | --- |
 | `GzSecurityEvents_CL` | Yes | Yes |
 
-**Data collection rule support:**[Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
+**Data collection rule support:** [Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
 
 **Prerequisites:**
 
@@ -9492,14 +9492,14 @@ Key event categories such as **EDR, XDR, ransomware mitigation, network sandboxi
 
 [aka.ms](https://aka.ms/sentinel-gravityzone-azuredeploy)
 
-1. Collect the **Logs Ingestion** URL from `gz-sentinel-dce`[Data Collection Endpoint](https://portal.azure.com/#view/HubsExtension/BrowseResource.ReactView/resourceType/microsoft.insights%2Fdatacollectionendpoints)
-2. Collect the **Immutable ID** from `gz-sentinel-dcr`[Data Collection Rule](https://portal.azure.com/#browse/microsoft.insights%2Fdatacollectionrules)
+1. Collect the **Logs Ingestion** URL from `gz-sentinel-dce` [Data Collection Endpoint](https://portal.azure.com/#view/HubsExtension/BrowseResource.ReactView/resourceType/microsoft.insights%2Fdatacollectionendpoints)
+2. Collect the **Immutable ID** from `gz-sentinel-dcr` [Data Collection Rule](https://portal.azure.com/#browse/microsoft.insights%2Fdatacollectionrules)
 3. Go to your GravityZone Cloud account and navigate to **My Account. Create an API key with Event Push Service** permissions.
 4. Configure your **Event Push Service settings using this article. [Customers](https://www.bitdefender.com/business/support/en/77209-1455218-integrate-gravityzone-with-azure-sentinel.html#UUID-5e8bbfa1-7892%5B%E2%80%A6%5D-2427-abd6f930e8c2) | [Partners](https://www.bitdefender.com/business/support/en/77211-1455218-integrate-gravityzone-with-azure-sentinel.html#UUID-5e8bbfa1-7892%5B%E2%80%A6%5D-2427-abd6f930e8c2). Please note that after the successful deployment of the Data Connector & successful setup of GravityZone's Event Push Service, the system will receive Activity Log data in near-real-time. A short delay may occur between data transmission and its appearance in the Microsoft Sentinel Logs section.**
 
 **GreyNoise Threat Intelligence**
 
-**Supported by:**[GreyNoise](https://docs.greynoise.io/)
+**Supported by:** [GreyNoise](https://docs.greynoise.io/)
 
 This Data Connector installs an Azure Function app to download GreyNoise indicators once per day and inserts them into the ThreatIntelIndicators table in Microsoft Sentinel.
 
@@ -9509,7 +9509,7 @@ This Data Connector installs an Azure Function app to download GreyNoise indicat
 | --- | --- | --- |
 | [`ThreatIntelIndicators`](/en-us/azure/azure-monitor/reference/tables/ThreatIntelIndicators) | Yes | No |
 
-**Data collection rule support:**[Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
+**Data collection rule support:** [Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
 
 **Prerequisites:**
 
@@ -9560,7 +9560,7 @@ For more information on the GreyNoise API and the GreyNoise Query Language (GNQL
 
 **Halcyon Connector (v2)**
 
-**Supported by:**[Halcyon](https://supportal.halcyon.ai/)
+**Supported by:** [Halcyon](https://supportal.halcyon.ai/)
 
 The [Halcyon](https://www.halcyon.ai) connector provides the capability to send data from Halcyon to Microsoft Sentinel. This v2 connector ingests Halcyon Events into `HalcyonEventsV2_CL` and Alert Updates into `HalcyonAlertUpdatesV2_CL`.
 
@@ -9571,7 +9571,7 @@ The [Halcyon](https://www.halcyon.ai) connector provides the capability to send 
 | `HalcyonEventsV2_CL` | Yes | Yes |
 | `HalcyonAlertUpdatesV2_CL` | Yes | Yes |
 
-**Data collection rule support:**[Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
+**Data collection rule support:** [Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
 
 **Prerequisites:**
 
@@ -9598,7 +9598,7 @@ Use the following parameters to configure your integration in the Halcyon Platfo
 
 **Holm Security Data Connector**
 
-**Supported by:**[Holm Security](https://support.holmsecurity.com/)
+**Supported by:** [Holm Security](https://support.holmsecurity.com/)
 
 The Holm Security data connector provides the capability to ingest [Holm Security](https://www.holmsecurity.com/) asset data into Microsoft Sentinel through the REST API. The connector provides the ability to get web and network assets data from Holm Security.
 
@@ -9631,7 +9631,7 @@ Enable the Holm Security connector.
 
 **Idira Audit**
 
-**Supported by:**[Idira Support](https://www.cyberark.com/services-support/technical-support/)
+**Supported by:** [Idira Support](https://www.cyberark.com/services-support/technical-support/)
 
 The [Idira Audit](https://docs.cyberark.com/Audit/Latest/en/Content/Resources/_TopNav/cc_Home.htm) data connector enables Microsoft Sentinel to ingest security event logs and other events from the Idira Audit service via REST API. This integration helps you detect potential security risks, monitor user activity, analyze collaboration patterns, troubleshoot configuration issues, and gain deeper insights into your environment.
 
@@ -9641,7 +9641,7 @@ The [Idira Audit](https://docs.cyberark.com/Audit/Latest/en/Content/Resources/_T
 | --- | --- | --- |
 | `CyberArk_AuditEvents_CL` | Yes | Yes |
 
-**Data collection rule support:**[Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
+**Data collection rule support:** [Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
 
 **Prerequisites:**
 
@@ -9703,7 +9703,7 @@ Step1: Create new SIEM integration
 
 **Idira EPM**
 
-**Supported by:**[Idira Support](https://www.cyberark.com/services-support/technical-support/)
+**Supported by:** [Idira Support](https://www.cyberark.com/services-support/technical-support/)
 
 The [Idira Endpoint Privilege Manager](https://www.cyberark.com/products/endpoint-privilege-manager/) data connector enables Microsoft Sentinel to ingest security event logs and other events from Idira EPM via REST API.
 
@@ -9713,7 +9713,7 @@ The [Idira Endpoint Privilege Manager](https://www.cyberark.com/products/endpoin
 | --- | --- | --- |
 | `CyberArkEPM_Events_CL` | Yes | Yes |
 
-**Data collection rule support:**[Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
+**Data collection rule support:** [Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
 
 **Prerequisites:**
 
@@ -9731,7 +9731,7 @@ Follow the configuration steps [here](https://docs.cyberark.com/epm/latest/en/co
 
 **Idira EPM (using Azure Functions)**
 
-**Supported by:**[Idira Support](https://www.cyberark.com/services-support/technical-support/)
+**Supported by:** [Idira Support](https://www.cyberark.com/services-support/technical-support/)
 
 The [Idira Endpoint Privilege Manager](https://www.cyberark.com/products/endpoint-privilege-manager/) data connector provides the capability to retrieve security event logs of the Idira EPM services and more events into Microsoft Sentinel through the REST API. The connector enables event retrieval to assess potential security risks, monitor collaboration, and diagnose and troubleshoot configuration issues.
 
@@ -9741,7 +9741,7 @@ The [Idira Endpoint Privilege Manager](https://www.cyberark.com/products/endpoin
 | --- | --- | --- |
 | `CyberArkEPM_Events_CL` | Yes | Yes |
 
-**Data collection rule support:**[Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
+**Data collection rule support:** [Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
 
 **Prerequisites:**
 
@@ -9815,7 +9815,7 @@ Use the following step-by-step instructions to deploy the Idira EPM data connect
 
 **IIS Logs of Microsoft Exchange Servers**
 
-**Supported by:**[Community](https://github.com/Azure/Azure-Sentinel/issues)
+**Supported by:** [Community](https://github.com/Azure/Azure-Sentinel/issues)
 
 [Option 5] - Using Azure Monitor Agent - You can stream all IIS Logs from the Windows machines connected to your Microsoft Sentinel workspace using the Windows agent. This connection enables you to create custom alerts, and improve investigation.
 
@@ -9825,7 +9825,7 @@ Use the following step-by-step instructions to deploy the Idira EPM data connect
 | --- | --- | --- |
 | [`W3CIISLog`](/en-us/azure/azure-monitor/reference/tables/W3CIISLog) | Yes | No |
 
-**Data collection rule support:**[Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
+**Data collection rule support:** [Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
 
 **Prerequisites:**
 
@@ -9904,7 +9904,7 @@ Add all your Exchange Servers to the DCR
 
 **Illumio Insights**
 
-**Supported by:**[Illumio](https://www.illumio.com/support/support)
+**Supported by:** [Illumio](https://www.illumio.com/support/support)
 
 Illumio Insights Connector sends workload and security graph data from Illumio Insights into the Azure Microsoft Sentinel Data Lake, providing deep context for threat detection, lateral movement analysis, and real-time investigation.
 
@@ -9914,7 +9914,7 @@ Illumio Insights Connector sends workload and security graph data from Illumio I
 | --- | --- | --- |
 | `IllumioInsights_CL` | Yes | Yes |
 
-**Data collection rule support:**[Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
+**Data collection rule support:** [Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
 
 **Setup Instructions:**
 
@@ -9944,7 +9944,7 @@ Please fill in the required fields below with the credentials obtained from the 
 
 **Illumio Insights Graph**
 
-**Supported by:**[Illumio](https://www.illumio.com/support/support)
+**Supported by:** [Illumio](https://www.illumio.com/support/support)
 
 The Illumio Insights Graph connector Publishes AI-powered threat discovery and anomaly reports generated by the Illumio Insights Agent. Leveraging the MITRE ATT&CK framework, these reports surface high-fidelity insights into emerging threats and risky behaviors, directly into the Data Lake.
 
@@ -9996,7 +9996,7 @@ Enable the Illumio Insights Graph connector.
 
 **Illumio Insights Summary**
 
-**Supported by:**[Illumio](https://www.illumio.com/support/support)
+**Supported by:** [Illumio](https://www.illumio.com/support/support)
 
 The Illumio Insights Summary connector Publishes AI-powered threat discovery and anomaly reports generated by the Illumio Insights Agent. Leveraging the MITRE ATT&CK framework, these reports surface high-fidelity insights into emerging threats and risky behaviors, directly into the Data Lake.
 
@@ -10048,7 +10048,7 @@ Enable the Illumio Insights Summary connector.
 
 **Illumio SaaS (using Azure Functions)**
 
-**Supported by:**[Illumio](https://www.illumio.com/)
+**Supported by:** [Illumio](https://www.illumio.com/)
 
 [Illumio](https://www.illumio.com/) connector provides the capability to ingest events into Microsoft Sentinel. The connector provides ability to ingest auditable and flow events from AWS S3 bucket.
 
@@ -10059,7 +10059,7 @@ Enable the Illumio Insights Summary connector.
 | `Illumio_Auditable_Events_CL` | Yes | Yes |
 | `Illumio_Flow_Events_CL` | Yes | Yes |
 
-**Data collection rule support:**[Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
+**Data collection rule support:** [Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
 
 **Prerequisites:**
 
@@ -10117,7 +10117,7 @@ Deployment via Visual Studio Code.
 
 **Imperva Cloud WAF (using Azure Functions)**
 
-**Supported by:**[Microsoft Corporation](https://support.microsoft.com/)
+**Supported by:** [Microsoft Corporation](https://support.microsoft.com/)
 
 The [Imperva Cloud WAF](https://www.imperva.com/resources/resource-library/datasheets/imperva-cloud-waf/) data connector provides the capability to integrate and ingest Web Application Firewall events into Microsoft Sentinel through the REST API. Refer to Log integration [documentation](https://docs.imperva.com/bundle/cloud-application-security/page/settings/log-integration.htm#Download) for more information. The connector enables event retrieval to assess potential security risks, monitor collaboration, and diagnose and troubleshoot configuration issues.
 
@@ -10127,7 +10127,7 @@ The [Imperva Cloud WAF](https://www.imperva.com/resources/resource-library/datas
 | --- | --- | --- |
 | `ImpervaWAFCloud_CL` | Yes | Yes |
 
-**Data collection rule support:**[Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
+**Data collection rule support:** [Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
 
 **Prerequisites:**
 
@@ -10207,7 +10207,7 @@ Use the following step-by-step instructions to deploy the Imperva Cloud WAF data
 
 **Imperva Cloud WAF (via Codeless Connector Framework)**
 
-**Supported by:**[Microsoft Corporation](https://support.microsoft.com/)
+**Supported by:** [Microsoft Corporation](https://support.microsoft.com/)
 
 The Imperva WAF Cloud data connector provides the capability to ingest logs into Microsoft Sentinel using the Imperva Log Integration via AWS S3 with SQS notifications. The connector parses CEF-formatted WAF events including access logs and security alerts for threat detection and investigation.Refer to [Imperva WAF Cloud Log Integration](https://docs.imperva.com/bundle/cloud-application-security/page/settings/log-integration.htm) for more information.
 
@@ -10243,7 +10243,7 @@ For detailed steps to retrieve the AWS Role ARN, SQS Queue URL, and configure Im
 
 **Infoblox Cloud Data Connector via AMA**
 
-**Supported by:**[Infoblox](https://support.infoblox.com/)
+**Supported by:** [Infoblox](https://support.infoblox.com/)
 
 The Infoblox Cloud Data Connector allows you to easily connect your Infoblox data with Microsoft Sentinel. By connecting your logs to Microsoft Sentinel, you can take advantage of search & correlation, alerting, and threat intelligence enrichment for each log.
 
@@ -10253,7 +10253,7 @@ The Infoblox Cloud Data Connector allows you to easily connect your Infoblox dat
 | --- | --- | --- |
 | [`CommonSecurityLog`](/en-us/azure/azure-monitor/reference/tables/CommonSecurityLog) | Yes | Yes |
 
-**Data collection rule support:**[Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
+**Data collection rule support:** [Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
 
 **Setup Instructions:**
 
@@ -10340,7 +10340,7 @@ Make sure to configure the machine's security according to your organization's s
 
 **Infoblox Data Connector via REST API**
 
-**Supported by:**[Infoblox](https://support.infoblox.com/)
+**Supported by:** [Infoblox](https://support.infoblox.com/)
 
 The Infoblox Data Connector allows you to easily connect your Infoblox TIDE data and Dossier data with Microsoft Sentinel. By connecting your data to Microsoft Sentinel, you can take advantage of search & correlation, alerting, and threat intelligence enrichment for each log.
 
@@ -10391,7 +10391,7 @@ This integration requires an App registration in the Azure portal. Follow the st
 5. Select **Register** to complete the initial app registration.
 6. When registration finishes, the Azure portal displays the app registration's Overview pane. You see the **Application (client) ID and Tenant ID. The client ID and Tenant ID are required as the AzureClientId and AzureTenantId** configuration parameters, used by the connector's Function Apps to authenticate to the Log Ingestion API (for Dossier data) and to the Microsoft Sentinel Threat Intelligence Indicators API (for TIDE data).
 
-**Reference link:**[/azure/active-directory/develop/quickstart-register-app](/en-us/azure/active-directory/develop/quickstart-register-app)
+**Reference link:** [/azure/active-directory/develop/quickstart-register-app](/en-us/azure/active-directory/develop/quickstart-register-app)
 
 STEP 2 - Add a client secret for application in Microsoft Entra ID
 
@@ -10404,7 +10404,7 @@ Sometimes called an application password, a client secret is a string value requ
 5. Select **Add**.
 6. *Record the secret's value for use in your client application code. This secret value is never displayed again after you leave this page.* The secret value is required as the **AzureClientSecret** configuration parameter.
 
-**Reference link:**[/azure/active-directory/develop/quickstart-register-app#add-a-client-secret](/en-us/azure/active-directory/develop/quickstart-register-app#add-a-client-secret)
+**Reference link:** [/azure/active-directory/develop/quickstart-register-app#add-a-client-secret](/en-us/azure/active-directory/develop/quickstart-register-app#add-a-client-secret)
 
 STEP 3 - Assign role of Contributor to application in Microsoft Entra ID
 
@@ -10418,7 +10418,7 @@ This role is required so the connector's Function Apps can create Threat Intelli
 6. Click on **add members and type your app name** that you have created and select it.
 7. Now click on **Review + assign and then again click on Review + assign**.
 
-**Reference link:**[/azure/role-based-access-control/role-assignments-portal](/en-us/azure/role-based-access-control/role-assignments-portal)
+**Reference link:** [/azure/role-based-access-control/role-assignments-portal](/en-us/azure/role-based-access-control/role-assignments-portal)
 
 STEP 4 - Find the Object ID of the app registration
 
@@ -10453,7 +10453,7 @@ Use this method for automated deployment of the Infoblox Data connector.
 
 **Infoblox IQ for Threat Defense Insight Data Connector via AMA**
 
-**Supported by:**[Infoblox](https://support.infoblox.com/)
+**Supported by:** [Infoblox](https://support.infoblox.com/)
 
 The Infoblox IQ for Threat Defense Insight Data Connector allows you to easily connect your Infoblox IQ for Threat Defense Insight data with Microsoft Sentinel. By connecting your logs to Microsoft Sentinel, you can take advantage of search & correlation, alerting, and threat intelligence enrichment for each log.
 
@@ -10465,7 +10465,7 @@ This data connector ingests Infoblox IQ for Threat Defense Insight CDC logs into
 | --- | --- | --- |
 | [`CommonSecurityLog`](/en-us/azure/azure-monitor/reference/tables/CommonSecurityLog) | Yes | Yes |
 
-**Data collection rule support:**[Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
+**Data collection rule support:** [Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
 
 **Prerequisites:**
 
@@ -10562,7 +10562,7 @@ Make sure to configure the machine's security according to your organization's s
 
 **Infoblox IQ for Threat Defense Insight Data Connector via REST API**
 
-**Supported by:**[Infoblox](https://support.infoblox.com/)
+**Supported by:** [Infoblox](https://support.infoblox.com/)
 
 The Infoblox IQ for Threat Defense Insight Data Connector allows you to easily connect your Infoblox IQ for Threat Defense Insight data with Microsoft Sentinel. By connecting your logs to Microsoft Sentinel, you can take advantage of search & correlation, alerting, and threat intelligence enrichment for each log.
 
@@ -10596,7 +10596,7 @@ Create and configure the **Infoblox-IQ-for-TD-Get-Insights-API** playbook which 
 
 **InfoSecGlobal Data Connector**
 
-**Supported by:**[InfoSecGlobal](https://www.infosecglobal.com/request-a-demo)
+**Supported by:** [InfoSecGlobal](https://www.infosecglobal.com/request-a-demo)
 
 Use this data connector to integrate with InfoSec Crypto Analytics and get data sent directly to Microsoft Sentinel.
 
@@ -10621,7 +10621,7 @@ Use this data connector to integrate with InfoSec Crypto Analytics and get data 
 
 **IONIX Security Logs (via Codeless Connector Framework)**
 
-**Supported by:**[IONIX](https://ionix.io/)
+**Supported by:** [IONIX](https://ionix.io/)
 
 The IONIX connector allows you to ingest action items from your IONIX Attack Surface Management platform into Microsoft Sentinel using the Codeless Connector Framework (CCF). Action items represent security findings and vulnerabilities that require remediation.
 
@@ -10633,7 +10633,7 @@ The IONIX connector allows you to ingest action items from your IONIX Attack Sur
 | --- | --- | --- |
 | `CyberpionActionItems_CL` | Yes | Yes |
 
-**Data collection rule support:**[Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
+**Data collection rule support:** [Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
 
 **Prerequisites:**
 
@@ -10651,7 +10651,7 @@ This connector uses the IONIX API to automatically poll for action items and ing
 
 **IPinfo Abuse Data Connector**
 
-**Supported by:**[IPinfo](https://ipinfo.io/support)
+**Supported by:** [IPinfo](https://ipinfo.io/support)
 
 This IPinfo data connector installs an Azure Function app to download standard\_abuse datasets and insert it into custom log table in Microsoft Sentinel
 
@@ -10717,7 +10717,7 @@ Use the following step-by-step instructions to deploy the IPinfo data connector 
 
 **IPinfo ASN Data Connector**
 
-**Supported by:**[IPinfo](https://ipinfo.io/support)
+**Supported by:** [IPinfo](https://ipinfo.io/support)
 
 This IPinfo data connector installs an Azure Function app to download standard\_ASN datasets and insert it into custom log table in Microsoft Sentinel
 
@@ -10783,7 +10783,7 @@ Use the following step-by-step instructions to deploy the IPinfo data connector 
 
 **IPinfo Carrier Data Connector**
 
-**Supported by:**[IPinfo](https://ipinfo.io/support)
+**Supported by:** [IPinfo](https://ipinfo.io/support)
 
 This IPinfo data connector installs an Azure Function app to download standard\_carrier datasets and insert it into custom log table in Microsoft Sentinel
 
@@ -10849,7 +10849,7 @@ Use the following step-by-step instructions to deploy the IPinfo data connector 
 
 **IPinfo Company Data Connector**
 
-**Supported by:**[IPinfo](https://ipinfo.io/support)
+**Supported by:** [IPinfo](https://ipinfo.io/support)
 
 This IPinfo data connector installs an Azure Function app to download standard\_company datasets and insert it into custom log table in Microsoft Sentinel
 
@@ -10915,7 +10915,7 @@ Use the following step-by-step instructions to deploy the IPinfo data connector 
 
 **IPinfo Core Data Connector**
 
-**Supported by:**[IPinfo](https://ipinfo.io/support)
+**Supported by:** [IPinfo](https://ipinfo.io/support)
 
 This IPinfo data connector installs an Azure Function app to download Core datasets and insert it into custom log table in Microsoft Sentinel
 
@@ -10981,7 +10981,7 @@ Use the following step-by-step instructions to deploy the IPinfo data connector 
 
 **IPinfo Country ASN Data Connector**
 
-**Supported by:**[IPinfo](https://ipinfo.io/support)
+**Supported by:** [IPinfo](https://ipinfo.io/support)
 
 This IPinfo data connector installs an Azure Function app to download country\_asn datasets and insert it into custom log table in Microsoft Sentinel
 
@@ -11047,7 +11047,7 @@ Use the following step-by-step instructions to deploy the IPinfo data connector 
 
 **IPinfo Domain Data Connector**
 
-**Supported by:**[IPinfo](https://ipinfo.io/support)
+**Supported by:** [IPinfo](https://ipinfo.io/support)
 
 This IPinfo data connector installs an Azure Function app to download standard\_domain datasets and insert it into custom log table in Microsoft Sentinel
 
@@ -11113,7 +11113,7 @@ Use the following step-by-step instructions to deploy the IPinfo data connector 
 
 **IPinfo Iplocation Data Connector**
 
-**Supported by:**[IPinfo](https://ipinfo.io/support)
+**Supported by:** [IPinfo](https://ipinfo.io/support)
 
 This IPinfo data connector installs an Azure Function app to download standard\_location datasets and insert it into custom log table in Microsoft Sentinel
 
@@ -11179,7 +11179,7 @@ Use the following step-by-step instructions to deploy the IPinfo data connector 
 
 **IPinfo Iplocation Extended Data Connector**
 
-**Supported by:**[IPinfo](https://ipinfo.io/support)
+**Supported by:** [IPinfo](https://ipinfo.io/support)
 
 This IPinfo data connector installs an Azure Function app to download standard\_location\_extended datasets and insert it into custom log table in Microsoft Sentinel
 
@@ -11245,7 +11245,7 @@ Use the following step-by-step instructions to deploy the IPinfo data connector 
 
 **IPinfo Plus Data Connector**
 
-**Supported by:**[IPinfo](https://ipinfo.io/support)
+**Supported by:** [IPinfo](https://ipinfo.io/support)
 
 This IPinfo data connector installs an Azure Function app to download Plus datasets and insert it into custom log table in Microsoft Sentinel
 
@@ -11311,7 +11311,7 @@ Use the following step-by-step instructions to deploy the IPinfo data connector 
 
 **IPinfo Privacy Data Connector**
 
-**Supported by:**[IPinfo](https://ipinfo.io/support)
+**Supported by:** [IPinfo](https://ipinfo.io/support)
 
 This IPinfo data connector installs an Azure Function app to download standard\_privacy datasets and insert it into custom log table in Microsoft Sentinel
 
@@ -11377,7 +11377,7 @@ Use the following step-by-step instructions to deploy the IPinfo data connector 
 
 **IPinfo Privacy Extended Data Connector**
 
-**Supported by:**[IPinfo](https://ipinfo.io/support)
+**Supported by:** [IPinfo](https://ipinfo.io/support)
 
 This IPinfo data connector installs an Azure Function app to download standard\_privacy datasets and insert it into custom log table in Microsoft Sentinel
 
@@ -11443,7 +11443,7 @@ Use the following step-by-step instructions to deploy the IPinfo data connector 
 
 **IPinfo ResProxy Data Connector**
 
-**Supported by:**[IPinfo](https://ipinfo.io/support)
+**Supported by:** [IPinfo](https://ipinfo.io/support)
 
 This IPinfo data connector installs an Azure Function app to download ResProxy datasets and insert it into custom log table in Microsoft Sentinel
 
@@ -11509,7 +11509,7 @@ Use the following step-by-step instructions to deploy the IPinfo data connector 
 
 **IPinfo RIRWHOIS Data Connector**
 
-**Supported by:**[IPinfo](https://ipinfo.io/support)
+**Supported by:** [IPinfo](https://ipinfo.io/support)
 
 This IPinfo data connector installs an Azure Function app to download RIRWHOIS datasets and insert it into custom log table in Microsoft Sentinel
 
@@ -11575,7 +11575,7 @@ Use the following step-by-step instructions to deploy the IPinfo data connector 
 
 **IPinfo RWHOIS Data Connector**
 
-**Supported by:**[IPinfo](https://ipinfo.io/support)
+**Supported by:** [IPinfo](https://ipinfo.io/support)
 
 This IPinfo data connector installs an Azure Function app to download RWHOIS datasets and insert it into custom log table in Microsoft Sentinel
 
@@ -11641,7 +11641,7 @@ Use the following step-by-step instructions to deploy the IPinfo data connector 
 
 **IPinfo WHOIS ASN Data Connector**
 
-**Supported by:**[IPinfo](https://ipinfo.io/support)
+**Supported by:** [IPinfo](https://ipinfo.io/support)
 
 This IPinfo data connector installs an Azure Function app to download WHOIS\_ASN datasets and insert it into custom log table in Microsoft Sentinel
 
@@ -11707,7 +11707,7 @@ Use the following step-by-step instructions to deploy the IPinfo data connector 
 
 **IPinfo WHOIS MNT Data Connector**
 
-**Supported by:**[IPinfo](https://ipinfo.io/support)
+**Supported by:** [IPinfo](https://ipinfo.io/support)
 
 This IPinfo data connector installs an Azure Function app to download WHOIS\_MNT datasets and insert it into custom log table in Microsoft Sentinel
 
@@ -11773,7 +11773,7 @@ Use the following step-by-step instructions to deploy the IPinfo data connector 
 
 **IPinfo WHOIS NET Data Connector**
 
-**Supported by:**[IPinfo](https://ipinfo.io/support)
+**Supported by:** [IPinfo](https://ipinfo.io/support)
 
 This IPinfo data connector installs an Azure Function app to download WHOIS\_NET datasets and insert it into custom log table in Microsoft Sentinel
 
@@ -11839,7 +11839,7 @@ Use the following step-by-step instructions to deploy the IPinfo data connector 
 
 **IPinfo WHOIS ORG Data Connector**
 
-**Supported by:**[IPinfo](https://ipinfo.io/support)
+**Supported by:** [IPinfo](https://ipinfo.io/support)
 
 This IPinfo data connector installs an Azure Function app to download WHOIS\_ORG datasets and insert it into custom log table in Microsoft Sentinel
 
@@ -11905,7 +11905,7 @@ Use the following step-by-step instructions to deploy the IPinfo data connector 
 
 **IPinfo WHOIS POC Data Connector**
 
-**Supported by:**[IPinfo](https://ipinfo.io/support)
+**Supported by:** [IPinfo](https://ipinfo.io/support)
 
 This IPinfo data connector installs an Azure Function app to download WHOIS\_POC datasets and insert it into custom log table in Microsoft Sentinel
 
@@ -11971,7 +11971,7 @@ Use the following step-by-step instructions to deploy the IPinfo data connector 
 
 **Island Enterprise Browser V2**
 
-**Supported by:**[Island](https://www.island.io/contact-us)
+**Supported by:** [Island](https://www.island.io/contact-us)
 
 The Island Enterprise Browser V2 Data Connector allows you to ingest user events, admin events, and system events, all within a single connector.
 
@@ -11981,7 +11981,7 @@ The Island Enterprise Browser V2 Data Connector allows you to ingest user events
 | --- | --- | --- |
 | `Island_UserEvents_V2_CL` | Yes | Yes |
 
-**Data collection rule support:**[Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
+**Data collection rule support:** [Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
 
 **Prerequisites:**
 
@@ -11999,7 +11999,7 @@ API URL and API Key are available via Island Management Console. For further ins
 
 **Jamf Protect Push Connector**
 
-**Supported by:**[Jamf Software, LLC](https://www.jamf.com/support/technical-support-desk/)
+**Supported by:** [Jamf Software, LLC](https://www.jamf.com/support/technical-support-desk/)
 
 The [Jamf Protect](https://www.jamf.com/products/jamf-protect/) connector provides the capability to read raw event data from Jamf Protect in Microsoft Sentinel.
 
@@ -12011,7 +12011,7 @@ The [Jamf Protect](https://www.jamf.com/products/jamf-protect/) connector provid
 | `jamfprotectunifiedlogs_CL` | Yes | Yes |
 | `jamfprotectalerts_CL` | Yes | Yes |
 
-**Data collection rule support:**[Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
+**Data collection rule support:** [Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
 
 **Prerequisites:**
 
@@ -12041,7 +12041,7 @@ Use the following parameters to configure the your machine to send the logs to t
 
 **JoeSandboxThreatIntelligence (using Azure Functions)**
 
-**Supported by:**[Stefan Bühlmann](https://www.joesecurity.org/support)
+**Supported by:** [Stefan Bühlmann](https://www.joesecurity.org/support)
 
 JoeSandboxThreatIntelligence connector automatically generates and feeds threat intelligence for all submissions to JoeSandbox, improving threat detection and incident response in Sentinel. This seamless integration empowers teams to proactively address emerging threats.
 
@@ -12051,7 +12051,7 @@ JoeSandboxThreatIntelligence connector automatically generates and feeds threat 
 | --- | --- | --- |
 | [`ThreatIntelIndicators`](/en-us/azure/azure-monitor/reference/tables/ThreatIntelIndicators) | Yes | No |
 
-**Data collection rule support:**[Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
+**Data collection rule support:** [Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
 
 **Prerequisites:**
 
@@ -12095,7 +12095,7 @@ Use this method for automated deployment of the data connector using an ARM Temp
 
 **Keeper Security Push Connector**
 
-**Supported by:**[Keeper Security](https://www.keepersecurity.com/support.html)
+**Supported by:** [Keeper Security](https://www.keepersecurity.com/support.html)
 
 The [Keeper Security](https://keepersecurity.com) connector provides the capability to read raw event data from Keeper Security in Microsoft Sentinel.
 
@@ -12105,7 +12105,7 @@ The [Keeper Security](https://keepersecurity.com) connector provides the capabil
 | --- | --- | --- |
 | `KeeperSecurityEventNewLogs_CL` | Yes | Yes |
 
-**Data collection rule support:**[Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
+**Data collection rule support:** [Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
 
 **Prerequisites:**
 
@@ -12156,7 +12156,7 @@ Example: `https://<Collection_URL>/dataCollectionRules/<DCR_ID>/streams/Custom-K
 
 **LastPass Enterprise - Reporting (Polling CCF)**
 
-**Supported by:**[The Collective Consulting](https://thecollective.eu/)
+**Supported by:** [The Collective Consulting](https://thecollective.eu/)
 
 The [LastPass Enterprise](https://www.lastpass.com/products/enterprise-password-management-and-sso) connector provides the capability to LastPass reporting (audit) logs into Microsoft Sentinel. The connector provides visibility into logins and activity within LastPass (such as reading and removing passwords).
 
@@ -12166,7 +12166,7 @@ The [LastPass Enterprise](https://www.lastpass.com/products/enterprise-password-
 | --- | --- | --- |
 | `LastPassNativePoller_CL` | Yes | Yes |
 
-**Data collection rule support:**[Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
+**Data collection rule support:** [Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
 
 **Prerequisites:**
 
@@ -12180,7 +12180,7 @@ Provide the LastPass Provisioning API Key.
 
 **Lookout Mobile Threat Detection Connector (via Codeless Connector Framework) (Preview)**
 
-**Supported by:**[Lookout](https://www.lookout.com/support)
+**Supported by:** [Lookout](https://www.lookout.com/support)
 
 The [Lookout Mobile Threat Detection](https://lookout.com) data connector provides the capability to ingest events related to mobile security risks into Microsoft Sentinel through the Mobile Risk API. Refer to [API documentation](https://esupport.lookout.com/s/article/Mobile-Risk-API-V2-Guide) for more information. This connector helps you examine potential security risks detected in mobile devices.
 
@@ -12190,7 +12190,7 @@ The [Lookout Mobile Threat Detection](https://lookout.com) data connector provid
 | --- | --- | --- |
 | `LookoutMtdV2_CL` | Yes | Yes |
 
-**Data collection rule support:**[Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
+**Data collection rule support:** [Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
 
 **Setup Instructions:**
 
@@ -12205,7 +12205,7 @@ Before connecting to Lookout, ensure the following prerequisites are completed.
 
 **Luminar IOCs and Leaked Credentials (using Azure Functions)**
 
-**Supported by:**[Cognyte Luminar](https://www.cognyte.com/contact/)
+**Supported by:** [Cognyte Luminar](https://www.cognyte.com/contact/)
 
 Luminar IOCs and Leaked Credentials connector allows integration of intelligence-based IOC data and customer-related leaked records identified by Luminar.
 
@@ -12215,7 +12215,7 @@ Luminar IOCs and Leaked Credentials connector allows integration of intelligence
 | --- | --- | --- |
 | [`ThreatIntelligenceIndicator`](/en-us/azure/azure-monitor/reference/tables/ThreatIntelligenceIndicator) | Yes | No |
 
-**Data collection rule support:**[Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
+**Data collection rule support:** [Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
 
 **Prerequisites:**
 
@@ -12281,7 +12281,7 @@ Use the following step-by-step instructions to deploy the Cognyte Luminar data c
 
 **MailGuard 365 Connector (Push)**
 
-**Supported by:**[MailGuard 365](https://www.mailguard365.com/support)
+**Supported by:** [MailGuard 365](https://www.mailguard365.com/support)
 
 The MailGuard 365 connector provides the capability to push mail-security event data from MailGuard 365 directly into Microsoft Sentinel using the Codeless Connector Framework (CCF) Push pattern. This connector ingests message metadata, sender/recipient details, spam/virus scoring, and attachment information into a custom Log Analytics table for analysis, alerting, and visualization.
 
@@ -12319,7 +12319,7 @@ Copy the following values into MailGuard 365 admin console → Settings → Inte
 
 **MailRisk by Secure Practice**
 
-**Supported by:**[Secure Practice](https://securepractice.co/support)
+**Supported by:** [Secure Practice](https://securepractice.co/support)
 
 The MailRisk by Secure Practice connector allows you to ingest email threat intelligence data from the MailRisk API into Microsoft Sentinel. This connector provides visibility into reported emails, risk assessments, and security events related to email threats.
 
@@ -12329,7 +12329,7 @@ The MailRisk by Secure Practice connector allows you to ingest email threat inte
 | --- | --- | --- |
 | `MailRiskEventEmails_CL` | Yes | Yes |
 
-**Data collection rule support:**[Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
+**Data collection rule support:** [Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
 
 **Prerequisites:**
 
@@ -12351,7 +12351,7 @@ Enter your Secure Practice API credentials below. The credentials will be secure
 
 **Menlo Security**
 
-**Supported by:**[Menlo Security](https://www.menlosecurity.com/customers/support)
+**Supported by:** [Menlo Security](https://www.menlosecurity.com/customers/support)
 
 The [Menlo Security](https://www.menlosecurity.com) connector uses the Menlo Security Logs API to ingest Audit, Bandwidth, and Web proxy logs into Microsoft Sentinel. It runs as three timer-triggered Azure Functions, each polling the API every 3 minutes and writing events to custom Log Analytics tables (`MenloAudit_CL`, `MenloBandwidth_CL`, `MenloWeb_CL`).
 
@@ -12417,7 +12417,7 @@ If no data appears after 15 minutes, check the Function App's **Monitor** tab fo
 
 **meshStack Event Logs**
 
-**Supported by:**[meshcloud GmbH](https://www.meshcloud.io/en/imprint/)
+**Supported by:** [meshcloud GmbH](https://www.meshcloud.io/en/imprint/)
 
 The meshStack Event Logs connector provides the capability to ingest meshStack platform events into Microsoft Sentinel. By connecting meshStack event logs into Microsoft Sentinel, you can view this data in workbooks, use it to create custom alerts, and improve your investigation process for cloud platform governance, audit, and compliance monitoring.
 
@@ -12447,7 +12447,7 @@ Enter your meshStack instance API URL and OAuth2 credentials from the API Key. T
 
 **Microsoft 365 (formerly, Office 365)**
 
-**Supported by:**[Microsoft Corporation](https://support.microsoft.com/)
+**Supported by:** [Microsoft Corporation](https://support.microsoft.com/)
 
 The Microsoft 365 (formerly, Office 365) activity log connector provides insight into ongoing user activities. You will get details of operations such as file downloads, access requests sent, changes to group events, set-mailbox and details of the user who performed the actions. By connecting Microsoft 365 logs into Microsoft Sentinel you can use this data to view dashboards, create custom alerts, and improve your investigation process. For more information, see the [Microsoft Sentinel documentation](https://go.microsoft.com/fwlink/p/?linkid=2219943&amp;wt.mc_id=sentinel_dataconnectordocs_content_cnl_csasci).
 
@@ -12457,11 +12457,11 @@ The Microsoft 365 (formerly, Office 365) activity log connector provides insight
 | --- | --- | --- |
 | [`OfficeActivity`](/en-us/azure/azure-monitor/reference/tables/OfficeActivity) | Yes | Yes |
 
-**Data collection rule support:**[Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
+**Data collection rule support:** [Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
 
 **Microsoft 365 Insider Risk Management**
 
-**Supported by:**[Microsoft Corporation](https://support.microsoft.com/)
+**Supported by:** [Microsoft Corporation](https://support.microsoft.com/)
 
 Microsoft 365 Insider Risk Management is a compliance solution in Microsoft 365 that helps minimize internal risks by enabling you to detect, investigate, and act on malicious and inadvertent activities in your organization. Risk analysts in your organization can quickly take appropriate actions to make sure users are compliant with your organization's compliance standards.
 
@@ -12480,11 +12480,11 @@ These alerts can be imported into Microsoft Sentinel with this connector, allowi
 | --- | --- | --- |
 | [`SecurityAlert`](/en-us/azure/azure-monitor/reference/tables/SecurityAlert) | Yes | Yes |
 
-**Data collection rule support:**[Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
+**Data collection rule support:** [Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
 
 **Microsoft Active-Directory Domain Controllers Security Event Logs**
 
-**Supported by:**[Community](https://github.com/Azure/Azure-Sentinel/issues)
+**Supported by:** [Community](https://github.com/Azure/Azure-Sentinel/issues)
 
 [Option 3 & 4] - Using Azure Monitor Agent -You can stream a part or all Domain Controllers Security Event logs from the Windows machines connected to your Microsoft Sentinel workspace using the Windows agent. This connection enables you to create custom alerts, and improve investigation.
 
@@ -12494,7 +12494,7 @@ These alerts can be imported into Microsoft Sentinel with this connector, allowi
 | --- | --- | --- |
 | [`SecurityEvent`](/en-us/azure/azure-monitor/reference/tables/SecurityEvent) | Yes | Yes |
 
-**Data collection rule support:**[Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
+**Data collection rule support:** [Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
 
 **Prerequisites:**
 
@@ -12543,7 +12543,7 @@ Enable data collection rule for Security Logs Security Events logs are collected
 
 **Microsoft Agent Identities**
 
-**Supported by:**[Microsoft Corporation](https://support.microsoft.com/)
+**Supported by:** [Microsoft Corporation](https://support.microsoft.com/)
 
 The Microsoft Agent Identities connector provides a central view of agent and agent blueprint identities. It ingests and tracks agent identities and asset data which helps you understand ownership, analyze relationships, and correlate identity assets with activity and risk signals. This leads to enriched investigations, improved governance, risk assessment and security posture via graphs.
 
@@ -12558,7 +12558,7 @@ The Microsoft Agent Identities connector provides a central view of agent and ag
 
 **Microsoft Copilot**
 
-**Supported by:**[Microsoft](https://support.microsoft.com/)
+**Supported by:** [Microsoft](https://support.microsoft.com/)
 
 The Microsoft Copilot logs connector in Microsoft Sentinel enables seamless ingestion of Copilot-generated activity logs from M365 Copilot and Security Copilot into Microsoft Sentinel for advanced threat detection, investigation and response. It collects telemetry from Microsoft Copilot services such as usage data and system responses and ingests into Microsoft Sentinel, allowing security teams to monitor for misuse, detect anomalies, and maintain compliance with organizational policies.
 
@@ -12584,7 +12584,7 @@ This connector uses the Office Management API to get your Microsoft Copilot audi
 
 **Microsoft Dataverse**
 
-**Supported by:**[Microsoft Corporation](https://azure.microsoft.com/support/)
+**Supported by:** [Microsoft Corporation](https://azure.microsoft.com/support/)
 
 Microsoft Dataverse is a scalable and secure data platform that enables organizations to store and manage data used by business applications. The Microsoft Dataverse data connector provides the capability to ingest Dataverse and Dynamics 365 CRM activity logs from the Microsoft Purview Audit log into Microsoft Sentinel.
 
@@ -12594,7 +12594,7 @@ Microsoft Dataverse is a scalable and secure data platform that enables organiza
 | --- | --- | --- |
 | [`DataverseActivity`](/en-us/azure/azure-monitor/reference/tables/DataverseActivity) | Yes | Yes |
 
-**Data collection rule support:**[Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
+**Data collection rule support:** [Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
 
 **Prerequisites:**
 
@@ -12613,7 +12613,7 @@ This connector uses the Office Management API to get your Dataverse audit logs. 
 
 **Microsoft Defender for Cloud Apps**
 
-**Supported by:**[Microsoft Corporation](https://support.microsoft.com/)
+**Supported by:** [Microsoft Corporation](https://support.microsoft.com/)
 
 By connecting with [Microsoft Defender for Cloud Apps](https://aka.ms/asi-mcas-connector-description) you will gain visibility into your cloud apps, get sophisticated analytics to identify and combat cyberthreats, and control how your data travels.
 
@@ -12636,7 +12636,7 @@ By connecting with [Microsoft Defender for Cloud Apps](https://aka.ms/asi-mcas-c
 
 **Microsoft Defender for Endpoint**
 
-**Supported by:**[Microsoft Corporation](https://support.microsoft.com/)
+**Supported by:** [Microsoft Corporation](https://support.microsoft.com/)
 
 Microsoft Defender for Endpoint is a security platform designed to prevent, detect, investigate, and respond to advanced threats. The platform creates alerts when suspicious security events are seen in an organization. Fetch alerts generated in Microsoft Defender for Endpoint to Microsoft Sentinel so that you can effectively analyze security events. You can create rules, build dashboards and author playbooks for immediate response. For more information, see the [Microsoft Sentinel documentation &gt;](https://go.microsoft.com/fwlink/p/?linkid=2220128&amp;wt.mc_id=sentinel_dataconnectordocs_content_cnl_csasci).
 
@@ -12646,11 +12646,11 @@ Microsoft Defender for Endpoint is a security platform designed to prevent, dete
 | --- | --- | --- |
 | [`SecurityAlert`](/en-us/azure/azure-monitor/reference/tables/SecurityAlert) | Yes | Yes |
 
-**Data collection rule support:**[Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
+**Data collection rule support:** [Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
 
 **Microsoft Defender for Identity**
 
-**Supported by:**[Microsoft Corporation](https://support.microsoft.com/)
+**Supported by:** [Microsoft Corporation](https://support.microsoft.com/)
 
 Connect Microsoft Defender for Identity to gain visibility into the events and user analytics. Microsoft Defender for Identity identifies, detects, and helps you investigate advanced threats, compromised identities, and malicious insider actions directed at your organization. Microsoft Defender for Identity enables SecOp analysts and security professionals struggling to detect advanced attacks in hybrid environments to:
 
@@ -12671,11 +12671,11 @@ For more information, see the [Microsoft Sentinel documentation &gt;](https://go
 | --- | --- | --- |
 | [`SecurityAlert`](/en-us/azure/azure-monitor/reference/tables/SecurityAlert) | Yes | Yes |
 
-**Data collection rule support:**[Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
+**Data collection rule support:** [Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
 
 **Microsoft Defender for IoT**
 
-**Supported by:**[Microsoft Corporation](https://support.microsoft.com/)
+**Supported by:** [Microsoft Corporation](https://support.microsoft.com/)
 
 Gain insights into your IoT security by connecting Microsoft Defender for IoT alerts to Microsoft Sentinel. You can get out-of-the-box alert metrics and data, including alert trends, top alerts, and alert breakdown by severity. You can also get information about the recommendations provided for your IoT hubs including top recommendations and recommendations by severity. For more information, see the [Microsoft Sentinel documentation](https://go.microsoft.com/fwlink/p/?linkid=2224002&amp;wt.mc_id=sentinel_dataconnectordocs_content_cnl_csasci).
 
@@ -12685,11 +12685,11 @@ Gain insights into your IoT security by connecting Microsoft Defender for IoT al
 | --- | --- | --- |
 | [`SecurityAlert`](/en-us/azure/azure-monitor/reference/tables/SecurityAlert) | Yes | Yes |
 
-**Data collection rule support:**[Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
+**Data collection rule support:** [Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
 
 **Microsoft Defender for Office 365 (Preview)**
 
-**Supported by:**[Microsoft Corporation](https://support.microsoft.com/)
+**Supported by:** [Microsoft Corporation](https://support.microsoft.com/)
 
 Microsoft Defender for Office 365 safeguards your organization against malicious threats posed by email messages, links (URLs) and collaboration tools. By ingesting Microsoft Defender for Office 365 alerts into Microsoft Sentinel, you can incorporate information about email- and URL-based threats into your broader risk analysis and build response scenarios accordingly.
 
@@ -12712,11 +12712,11 @@ For more information, see the [Microsoft Sentinel documentation](https://go.micr
 | --- | --- | --- |
 | [`SecurityAlert`](/en-us/azure/azure-monitor/reference/tables/SecurityAlert) | Yes | Yes |
 
-**Data collection rule support:**[Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
+**Data collection rule support:** [Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
 
 **Microsoft Defender Threat Intelligence**
 
-**Supported by:**[Microsoft Corporation](https://support.microsoft.com/)
+**Supported by:** [Microsoft Corporation](https://support.microsoft.com/)
 
 Microsoft Sentinel provides you the capability to import threat intelligence generated by Microsoft to enable monitoring, alerting and hunting. Use this data connector to import Indicators of Compromise (IOCs) from Microsoft Defender Threat Intelligence (MDTI) into Microsoft Sentinel. Threat indicators can include IP addresses, domains, URLs, and file hashes, etc.
 
@@ -12726,11 +12726,11 @@ Microsoft Sentinel provides you the capability to import threat intelligence gen
 | --- | --- | --- |
 | [`ThreatIntelligenceIndicator`](/en-us/azure/azure-monitor/reference/tables/ThreatIntelligenceIndicator) | Yes | No |
 
-**Data collection rule support:**[Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
+**Data collection rule support:** [Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
 
 **Microsoft Defender XDR**
 
-**Supported by:**[Microsoft Corporation](https://support.microsoft.com/)
+**Supported by:** [Microsoft Corporation](https://support.microsoft.com/)
 
 Microsoft Defender XDR is a unified, natively integrated, pre- and post-breach enterprise defense suite that protects endpoint, identity, email, and applications and helps you detect, prevent, investigate, and automatically respond to sophisticated threats.
 
@@ -12756,11 +12756,11 @@ For more information, see the [Microsoft Sentinel documentation](https://go.micr
 | [`CloudAppEvents`](/en-us/azure/azure-monitor/reference/tables/CloudAppEvents) | Yes | Yes |
 | [`AlertEvidence`](/en-us/azure/azure-monitor/reference/tables/AlertEvidence) | Yes | Yes |
 
-**Data collection rule support:**[Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
+**Data collection rule support:** [Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
 
 **Microsoft Entra ID**
 
-**Supported by:**[Microsoft Corporation](https://support.microsoft.com/)
+**Supported by:** [Microsoft Corporation](https://support.microsoft.com/)
 
 Gain insights into Microsoft Entra ID by connecting Audit and Sign-in logs to Microsoft Sentinel to gather insights around Microsoft Entra ID scenarios. You can learn about app usage, conditional access policies, legacy auth relate details using our Sign-in logs. You can get information on your Self Service Password Reset (SSPR) usage, Microsoft Entra ID Management activities like user, group, role, app management using our Audit logs table. For more information, see the [Microsoft Sentinel documentation](https://go.microsoft.com/fwlink/?linkid=2219715&amp;wt.mc_id=sentinel_dataconnectordocs_content_cnl_csasci).
 
@@ -12781,11 +12781,11 @@ Gain insights into Microsoft Entra ID by connecting Audit and Sign-in logs to Mi
 | [`AADRiskyServicePrincipals`](/en-us/azure/azure-monitor/reference/tables/AADRiskyServicePrincipals) | Yes | Yes |
 | [`AADServicePrincipalRiskEvents`](/en-us/azure/azure-monitor/reference/tables/AADServicePrincipalRiskEvents) | Yes | Yes |
 
-**Data collection rule support:**[Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
+**Data collection rule support:** [Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
 
 **Microsoft Entra ID Assets**
 
-**Supported by:**[Microsoft Corporation](https://support.microsoft.com/)
+**Supported by:** [Microsoft Corporation](https://support.microsoft.com/)
 
 Entra ID assets data connector gives richer insights into activity data by supplementing details with asset information. Data from this connector is used to build data risk graphs in Purview. If you have enabled those graphs, deactivating this Connector will prevent the graphs from being built. [Learn about the data risk graph.](https://go.microsoft.com/fwlink/?linkid=2320023)
 
@@ -12800,9 +12800,9 @@ Entra ID assets data connector gives richer insights into activity data by suppl
 
 **Microsoft Entra ID Protection**
 
-**Supported by:**[Microsoft Corporation](https://support.microsoft.com/)
+**Supported by:** [Microsoft Corporation](https://support.microsoft.com/)
 
-Microsoft Entra ID Protection provides a consolidated view at risk users, risk events and vulnerabilities, with the ability to remediate risk immediately, and set policies to auto-remediate future events. The service is built on Microsoft’s experience protecting consumer identities and gains tremendous accuracy from the signal from over 13 billion logins a day. Integrate Microsoft Microsoft Entra ID Protection alerts with Microsoft Sentinel to view dashboards, create custom alerts, and improve investigation. For more information, see the [Microsoft Sentinel documentation](https://go.microsoft.com/fwlink/p/?linkid=2220065&amp;wt.mc_id=sentinel_dataconnectordocs_content_cnl_csasci).
+Microsoft Entra ID Protection provides a consolidated view at risk users, risk events and vulnerabilities, with the ability to remediate risk immediately, and set policies to auto-remediate future events. The service is built on Microsoft’s experience protecting consumer identities and gains tremendous accuracy from the signal from over 13 billion logins a day. Integrate Microsoft Microsoft Entra ID Protection alerts with Microsoft Sentinel to view dashboards, create custom alerts, and improve investigation. For more information, see the [Microsoft Sentinel documentation](https://go.microsoft.com/fwlink/p/?linkid=2220065&amp;wt.mc_id=sentinel_dataconnectordocs_content_cnl_csasci) .
 
 [Get Microsoft Entra ID Premium P1/P2](https://aka.ms/asi-ipcconnectorgetlink)
 
@@ -12812,11 +12812,11 @@ Microsoft Entra ID Protection provides a consolidated view at risk users, risk e
 | --- | --- | --- |
 | [`SecurityAlert`](/en-us/azure/azure-monitor/reference/tables/SecurityAlert) | Yes | Yes |
 
-**Data collection rule support:**[Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
+**Data collection rule support:** [Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
 
 **Microsoft Exchange Admin Audit Logs by Event Logs**
 
-**Supported by:**[Community](https://github.com/Azure/Azure-Sentinel/issues)
+**Supported by:** [Community](https://github.com/Azure/Azure-Sentinel/issues)
 
 [Option 1] - Using Azure Monitor Agent - You can stream all Exchange Audit events from the Windows machines connected to your Microsoft Sentinel workspace using the Windows agent. This connection enables you to view dashboards, create custom alerts, and improve investigation. This is used by Microsoft Exchange Security Workbooks to provide security insights of your On-Premises Exchange environment
 
@@ -12826,7 +12826,7 @@ Microsoft Entra ID Protection provides a consolidated view at risk users, risk e
 | --- | --- | --- |
 | [`Event`](/en-us/azure/azure-monitor/reference/tables/Event) | Yes | No |
 
-**Data collection rule support:**[Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
+**Data collection rule support:** [Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
 
 **Prerequisites:**
 
@@ -12908,7 +12908,7 @@ Click on save button. No parameter is needed for this parser. Click save again.
 
 **Microsoft Exchange HTTP Proxy Logs**
 
-**Supported by:**[Community](https://github.com/Azure/Azure-Sentinel/issues)
+**Supported by:** [Community](https://github.com/Azure/Azure-Sentinel/issues)
 
 [Option 7] - Using Azure Monitor Agent - You can stream HTTP Proxy logs and Security Event logs from the Windows machines connected to your Microsoft Sentinel workspace using the Windows agent. This connection enables you create custom alerts, and improve investigation. [Learn more](https://aka.ms/ESI_DataConnectorOptions)
 
@@ -12918,7 +12918,7 @@ Click on save button. No parameter is needed for this parser. Click save again.
 | --- | --- | --- |
 | `ExchangeHttpProxy_CL` | Yes | Yes |
 
-**Data collection rule support:**[Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
+**Data collection rule support:** [Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
 
 **Prerequisites:**
 
@@ -13020,7 +13020,7 @@ Add all your Exchange Servers to the DCR
 
 **Microsoft Exchange Logs and Events**
 
-**Supported by:**[Community](https://github.com/Azure/Azure-Sentinel/issues)
+**Supported by:** [Community](https://github.com/Azure/Azure-Sentinel/issues)
 
 [Option 2] - Using Azure Monitor Agent - You can stream all Exchange Security & Application Event logs from the Windows machines connected to your Microsoft Sentinel workspace using the Windows agent. This connection enables you to create custom alerts, and improve investigation.
 
@@ -13030,7 +13030,7 @@ Add all your Exchange Servers to the DCR
 | --- | --- | --- |
 | [`Event`](/en-us/azure/azure-monitor/reference/tables/Event) | Yes | No |
 
-**Data collection rule support:**[Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
+**Data collection rule support:** [Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
 
 **Prerequisites:**
 
@@ -13107,7 +13107,7 @@ Add all your Exchange Servers to the DCR
 
 **Microsoft Exchange Message Tracking Logs**
 
-**Supported by:**[Community](https://github.com/Azure/Azure-Sentinel/issues)
+**Supported by:** [Community](https://github.com/Azure/Azure-Sentinel/issues)
 
 [Option 6] - Using Azure Monitor Agent - You can stream all Exchange Message Tracking from the Windows machines connected to your Microsoft Sentinel workspace using the Windows agent. Those logs can be used to track the flow of messages in your Exchange environment. This data connector is based on the option 6 of the [Microsoft Exchange Security wiki](https://aka.ms/ESI_DataConnectorOptions).
 
@@ -13117,7 +13117,7 @@ Add all your Exchange Servers to the DCR
 | --- | --- | --- |
 | `MessageTrackingLog_CL` | Yes | Yes |
 
-**Data collection rule support:**[Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
+**Data collection rule support:** [Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
 
 **Prerequisites:**
 
@@ -13217,7 +13217,7 @@ Add all your Exchange Servers to the DCR
 
 **Microsoft Power Automate**
 
-**Supported by:**[Microsoft Corporation](https://azure.microsoft.com/support/)
+**Supported by:** [Microsoft Corporation](https://azure.microsoft.com/support/)
 
 Power Automate is a Microsoft service that helps users create automated workflows between apps and services to synchronize files, get notifications, collect data, and more. It simplifies task automation, increasing efficiency by reducing manual, repetitive tasks, and enhancing productivity. The Power Automate data connector provides the capability to ingest Power Automate activity logs from the Microsoft Purview Audit log into Microsoft Sentinel.
 
@@ -13227,7 +13227,7 @@ Power Automate is a Microsoft service that helps users create automated workflow
 | --- | --- | --- |
 | [`PowerAutomateActivity`](/en-us/azure/azure-monitor/reference/tables/PowerAutomateActivity) | Yes | Yes |
 
-**Data collection rule support:**[Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
+**Data collection rule support:** [Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
 
 **Prerequisites:**
 
@@ -13244,7 +13244,7 @@ This connector uses the Office Management API to get your Power Automate audit l
 
 **Microsoft Power Platform Admin Activity**
 
-**Supported by:**[Microsoft Corporation](https://azure.microsoft.com/support/)
+**Supported by:** [Microsoft Corporation](https://azure.microsoft.com/support/)
 
 Microsoft Power Platform is a low-code/no-code suite empowering both citizen and pro developers to streamline business processes by enabling the creation of custom apps, automation of workflows, and data analysis with minimal coding. The Power Platform Admin data connector provides the capability to ingest Power Platform administrator activity logs from the Microsoft Purview Audit log into Microsoft Sentinel.
 
@@ -13254,7 +13254,7 @@ Microsoft Power Platform is a low-code/no-code suite empowering both citizen and
 | --- | --- | --- |
 | [`PowerPlatformAdminActivity`](/en-us/azure/azure-monitor/reference/tables/PowerPlatformAdminActivity) | Yes | Yes |
 
-**Data collection rule support:**[Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
+**Data collection rule support:** [Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
 
 **Prerequisites:**
 
@@ -13271,7 +13271,7 @@ This connector uses the Office Management API to get your Power Platform adminis
 
 **Microsoft PowerBI**
 
-**Supported by:**[Microsoft Corporation](https://support.microsoft.com/)
+**Supported by:** [Microsoft Corporation](https://support.microsoft.com/)
 
 Microsoft PowerBI is a collection of software services, apps, and connectors that work together to turn your unrelated sources of data into coherent, visually immersive, and interactive insights. Your data may be an Excel spreadsheet, a collection of cloud-based and on-premises hybrid data warehouses, or a data store of some other type. This connector lets you stream PowerBI audit logs into Microsoft Sentinel, allowing you to track user activities in your PowerBI environment. You can filter the audit data by date range, user, dashboard, report, dataset, and activity type.
 
@@ -13281,11 +13281,11 @@ Microsoft PowerBI is a collection of software services, apps, and connectors tha
 | --- | --- | --- |
 | [`PowerBIActivity`](/en-us/azure/azure-monitor/reference/tables/PowerBIActivity) | Yes | Yes |
 
-**Data collection rule support:**[Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
+**Data collection rule support:** [Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
 
 **Microsoft Project**
 
-**Supported by:**[Microsoft](https://support.microsoft.com/)
+**Supported by:** [Microsoft](https://support.microsoft.com/)
 
 Microsoft Project (MSP) is a project management software solution. Depending on your plan, Microsoft Project lets you plan projects, assign tasks, manage resources, create reports and more. This connector allows you to stream your Azure Project audit logs into Microsoft Sentinel in order to track your project activities.
 
@@ -13295,11 +13295,11 @@ Microsoft Project (MSP) is a project management software solution. Depending on 
 | --- | --- | --- |
 | [`ProjectActivity`](/en-us/azure/azure-monitor/reference/tables/ProjectActivity) | Yes | Yes |
 
-**Data collection rule support:**[Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
+**Data collection rule support:** [Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
 
 **Microsoft Purview**
 
-**Supported by:**[Microsoft Corporation](https://support.microsoft.com/)
+**Supported by:** [Microsoft Corporation](https://support.microsoft.com/)
 
 Connect to Microsoft Purview to enable data sensitivity enrichment of Microsoft Sentinel. Data classification and sensitivity label logs from Microsoft Purview scans can be ingested and visualized through workbooks, analytical rules, and more. For more information, see the [Microsoft Sentinel documentation](https://go.microsoft.com/fwlink/p/?linkid=2224125&amp;wt.mc_id=sentinel_dataconnectordocs_content_cnl_csasci).
 
@@ -13309,7 +13309,7 @@ Connect to Microsoft Purview to enable data sensitivity enrichment of Microsoft 
 | --- | --- | --- |
 | [`PurviewDataSensitivityLogs`](/en-us/azure/azure-monitor/reference/tables/PurviewDataSensitivityLogs) | Yes | Yes |
 
-**Data collection rule support:**[Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
+**Data collection rule support:** [Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
 
 **Setup Instructions:**
 
@@ -13329,7 +13329,7 @@ Inside your Microsoft Purview resource: 3. Select **Diagnostic Settings.** 4. Se
 
 **Microsoft Purview Information Protection**
 
-**Supported by:**[Microsoft Corporation](https://support.microsoft.com/)
+**Supported by:** [Microsoft Corporation](https://support.microsoft.com/)
 
 Microsoft Purview Information Protection helps you discover, classify, protect, and govern sensitive information wherever it lives or travels. Using these capabilities enable you to know your data, identify items that are sensitive and gain visibility into how they are being used to better protect your data. Sensitivity labels are the foundational capability that provide protection actions, applying encryption, access restrictions and visual markings. Integrate Microsoft Purview Information Protection logs with Microsoft Sentinel to view dashboards, create custom alerts and improve investigation. For more information, see the [Microsoft Sentinel documentation](https://go.microsoft.com/fwlink/p/?linkid=2223811&amp;wt.mc_id=sentinel_dataconnectordocs_content_cnl_csasci).
 
@@ -13339,11 +13339,11 @@ Microsoft Purview Information Protection helps you discover, classify, protect, 
 | --- | --- | --- |
 | [`MicrosoftPurviewInformationProtection`](/en-us/azure/azure-monitor/reference/tables/MicrosoftPurviewInformationProtection) | Yes | Yes |
 
-**Data collection rule support:**[Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
+**Data collection rule support:** [Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
 
 **Mimecast Audit**
 
-**Supported by:**[Mimecast](https://mimecastsupport.zendesk.com/hc/en-us)
+**Supported by:** [Mimecast](https://mimecastsupport.zendesk.com/hc/en-us)
 
 The data connector for [Mimecast Audit](https://integrations.mimecast.com/tech-partners/microsoft-sentinel/) provides customers with the visibility into security events related to audit and authentication events within Microsoft Sentinel. The data connector provides pre-created dashboards to allow analysts to view insight into user activity, aid in incident correlation and reduce investigation response times coupled with custom alert capabilities. The Mimecast products included within the connector are: Audit
 
@@ -13353,7 +13353,7 @@ The data connector for [Mimecast Audit](https://integrations.mimecast.com/tech-p
 | --- | --- | --- |
 | `Audit_CL` | Yes | Yes |
 
-**Data collection rule support:**[Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
+**Data collection rule support:** [Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
 
 **Prerequisites:**
 
@@ -13390,7 +13390,7 @@ This integration requires an App registration in the Azure portal. Follow the st
 5. Select **Register** to complete the initial app registration.
 6. When registration finishes, the Azure portal displays the app registration's Overview pane. You see the **Application (client) ID and Tenant ID**. The client ID and Tenant ID is required as configuration parameters for the execution of TenableVM Data Connector.
 
-**Reference link:**[/azure/active-directory/develop/quickstart-register-app](/en-us/azure/active-directory/develop/quickstart-register-app)
+**Reference link:** [/azure/active-directory/develop/quickstart-register-app](/en-us/azure/active-directory/develop/quickstart-register-app)
 
 STEP 4 - Add a client secret for application in Microsoft Entra ID
 
@@ -13403,7 +13403,7 @@ Sometimes called an application password, a client secret is a string value requ
 5. Select **Add**.
 6. *Record the secret's value for use in your client application code. This secret value is never displayed again after you leave this page.* The secret value is required as configuration parameter for the execution of TenableVM Data Connector.
 
-**Reference link:**[/azure/active-directory/develop/quickstart-register-app#add-a-client-secret](/en-us/azure/active-directory/develop/quickstart-register-app#add-a-client-secret)
+**Reference link:** [/azure/active-directory/develop/quickstart-register-app#add-a-client-secret](/en-us/azure/active-directory/develop/quickstart-register-app#add-a-client-secret)
 
 STEP 5 - Get Object ID of your application in Microsoft Entra ID
 
@@ -13421,7 +13421,7 @@ Use this method for automated deployment of the Mimecast Audit Data connector.
 
 1. Click the **Deploy to Azure** button below.
 
-    [aka.ms](https://aka.ms/sentinel-MimecastAuditAzureDeploy-azuredeploy)[aka.ms](https://aka.ms/sentinel-MimecastAuditAzureDeploy-azuredeploy-gov)
+    [aka.ms](https://aka.ms/sentinel-MimecastAuditAzureDeploy-azuredeploy) [aka.ms](https://aka.ms/sentinel-MimecastAuditAzureDeploy-azuredeploy-gov)
 2. Select the preferred **Subscription, Resource Group and Region**.
 3. Enter the below information :
 
@@ -13457,7 +13457,7 @@ Use this method for automated deployment of the Mimecast Audit Data connector.
 
 **Mimecast Audit & Authentication (using Azure Functions)**
 
-**Supported by:**[Mimecast](https://mimecastsupport.zendesk.com/hc/en-us)
+**Supported by:** [Mimecast](https://mimecastsupport.zendesk.com/hc/en-us)
 
 The data connector for [Mimecast Audit & Authentication](https://integrations.mimecast.com/tech-partners/microsoft-sentinel/) provides customers with the visibility into security events related to audit and authentication events within Microsoft Sentinel. The data connector provides pre-created dashboards to allow analysts to view insight into user activity, aid in incident correlation and reduce investigation response times coupled with custom alert capabilities. The Mimecast products included within the connector are: Audit & Authentication
 
@@ -13549,7 +13549,7 @@ STEP 2 - Deploy Mimecast API Connector
 
 **Mimecast Awareness Training**
 
-**Supported by:**[Mimecast](https://mimecastsupport.zendesk.com/hc/en-us)
+**Supported by:** [Mimecast](https://mimecastsupport.zendesk.com/hc/en-us)
 
 The data connector for [Mimecast Awareness Training](https://integrations.mimecast.com/tech-partners/microsoft-sentinel/) provides customers with the visibility into security events related to the Targeted Threat Protection inspection technologies within Microsoft Sentinel. The data connector provides pre-created dashboards to allow analysts to view insight into email based threats, aid in incident correlation and reduce investigation response times coupled with custom alert capabilities. The Mimecast products included within the connector are:
 
@@ -13567,7 +13567,7 @@ The data connector for [Mimecast Awareness Training](https://integrations.mimeca
 | `Awareness_User_Data_CL` | Yes | Yes |
 | `Awareness_Watchlist_Details_CL` | Yes | Yes |
 
-**Data collection rule support:**[Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
+**Data collection rule support:** [Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
 
 **Prerequisites:**
 
@@ -13607,7 +13607,7 @@ This integration requires an App registration in the Azure portal. Follow the st
 5. Select **Register** to complete the initial app registration.
 6. When registration finishes, the Azure portal displays the app registration's Overview pane. You see the **Application (client) ID and Tenant ID**. The client ID and Tenant ID is required as configuration parameters for the execution of Mimecast Data Connector.
 
-**Reference link:**[/azure/active-directory/develop/quickstart-register-app](/en-us/azure/active-directory/develop/quickstart-register-app)
+**Reference link:** [/azure/active-directory/develop/quickstart-register-app](/en-us/azure/active-directory/develop/quickstart-register-app)
 
 STEP 2 - Add a client secret for application in Microsoft Entra ID
 
@@ -13620,7 +13620,7 @@ Sometimes called an application password, a client secret is a string value requ
 5. Select **Add**.
 6. *Record the secret's value for use in your client application code. This secret value is never displayed again after you leave this page.* The secret value is required as configuration parameter for the execution of Mimecast Data Connector.
 
-**Reference link:**[/azure/active-directory/develop/quickstart-register-app#add-a-client-secret](/en-us/azure/active-directory/develop/quickstart-register-app#add-a-client-secret)
+**Reference link:** [/azure/active-directory/develop/quickstart-register-app#add-a-client-secret](/en-us/azure/active-directory/develop/quickstart-register-app#add-a-client-secret)
 
 STEP 3 - Get Object ID of your application in Microsoft Entra ID
 
@@ -13643,7 +13643,7 @@ Use this method for automated deployment of the Mimecast Awareness Training Data
 
 1. Click the **Deploy to Azure** button below.
 
-    [aka.ms](https://aka.ms/sentinel-MimecastAT-azuredeploy)[aka.ms](https://aka.ms/sentinel-MimecastAT-azuredeploy-gov)
+    [aka.ms](https://aka.ms/sentinel-MimecastAT-azuredeploy) [aka.ms](https://aka.ms/sentinel-MimecastAT-azuredeploy-gov)
 2. Select the preferred **Subscription, Resource Group and Region**.
 3. Enter the below information :
 
@@ -13685,7 +13685,7 @@ Use this method for automated deployment of the Mimecast Awareness Training Data
 
 **Mimecast Cloud Integrated**
 
-**Supported by:**[Mimecast](https://mimecastsupport.zendesk.com/hc/en-us)
+**Supported by:** [Mimecast](https://mimecastsupport.zendesk.com/hc/en-us)
 
 The data connector for [Mimecast Cloud Integrated](https://integrations.mimecast.com/tech-partners/microsoft-sentinel/) provides customers with the visibility into security events related to the Cloud Integrated inspection technologies within Microsoft Sentinel. The data connector provides pre-created dashboards to allow analysts to view insight into email based threats, aid in incident correlation and reduce investigation response times coupled with custom alert capabilities.
 
@@ -13695,7 +13695,7 @@ The data connector for [Mimecast Cloud Integrated](https://integrations.mimecast
 | --- | --- | --- |
 | `Cloud_Integrated_CL` | Yes | Yes |
 
-**Data collection rule support:**[Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
+**Data collection rule support:** [Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
 
 **Prerequisites:**
 
@@ -13745,7 +13745,7 @@ This integration requires an App registration in the Azure portal. Follow the st
 5. Select **Register** to complete the initial app registration.
 6. When registration finishes, the Azure portal displays the app registration's Overview pane. You see the **Application (client) ID and Tenant ID**. The client ID and Tenant ID is required as configuration parameters for the execution of TenableVM Data Connector.
 
-**Reference link:**[/azure/active-directory/develop/quickstart-register-app](/en-us/azure/active-directory/develop/quickstart-register-app)
+**Reference link:** [/azure/active-directory/develop/quickstart-register-app](/en-us/azure/active-directory/develop/quickstart-register-app)
 
 STEP 4 - Add a client secret for application in Microsoft Entra ID
 
@@ -13758,7 +13758,7 @@ Sometimes called an application password, a client secret is a string value requ
 5. Select **Add**.
 6. *Record the secret's value for use in your client application code. This secret value is never displayed again after you leave this page.* The secret value is required as configuration parameter for the execution of TenableVM Data Connector.
 
-**Reference link:**[/azure/active-directory/develop/quickstart-register-app#add-a-client-secret](/en-us/azure/active-directory/develop/quickstart-register-app#add-a-client-secret)
+**Reference link:** [/azure/active-directory/develop/quickstart-register-app#add-a-client-secret](/en-us/azure/active-directory/develop/quickstart-register-app#add-a-client-secret)
 
 STEP 5 - Get Object ID of your application in Microsoft Entra ID
 
@@ -13776,7 +13776,7 @@ Use this method for automated deployment of the Mimecast Cloud Integrated Data c
 
 1. Click the **Deploy to Azure** button below.
 
-    [aka.ms](https://aka.ms/sentinel-MimecastCI-azuredeploy)[aka.ms](https://aka.ms/sentinel-MimecastCI-azuredeploy-gov)
+    [aka.ms](https://aka.ms/sentinel-MimecastCI-azuredeploy) [aka.ms](https://aka.ms/sentinel-MimecastCI-azuredeploy-gov)
 2. Select the preferred **Subscription, Resource Group and Region**.
 3. Enter the below information :
 
@@ -13812,7 +13812,7 @@ Use this method for automated deployment of the Mimecast Cloud Integrated Data c
 
 **Mimecast Intelligence for Microsoft - Microsoft Sentinel (using Azure Functions)**
 
-**Supported by:**[Mimecast](https://mimecastsupport.zendesk.com/hc/en-us)
+**Supported by:** [Mimecast](https://mimecastsupport.zendesk.com/hc/en-us)
 
 The data connector for Mimecast Intelligence for Microsoft provides regional threat intelligence curated from Mimecast’s email inspection technologies with pre-created dashboards to allow analysts to view insight into email based threats, aid in incident correlation and reduce investigation response times. Mimecast products and features required:
 
@@ -13825,7 +13825,7 @@ The data connector for Mimecast Intelligence for Microsoft provides regional thr
 | --- | --- | --- |
 | [`ThreatIntelligenceIndicator`](/en-us/azure/azure-monitor/reference/tables/ThreatIntelligenceIndicator) | Yes | No |
 
-**Data collection rule support:**[Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
+**Data collection rule support:** [Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
 
 **Prerequisites:**
 
@@ -13911,7 +13911,7 @@ Connect to a **Threat Intelligence Platforms** Data Connector. Follow instructio
 
 **Mimecast Secure Email Gateway**
 
-**Supported by:**[Mimecast](https://mimecastsupport.zendesk.com/hc/en-us)
+**Supported by:** [Mimecast](https://mimecastsupport.zendesk.com/hc/en-us)
 
 The data connector for [Mimecast Secure Email Gateway](https://integrations.mimecast.com/tech-partners/microsoft-sentinel/) allows easy log collection from the Secure Email Gateway to surface email insight and user activity within Microsoft Sentinel. The data connector provides pre-created dashboards to allow analysts to view insight into email based threats, aid in incident correlation and reduce investigation response times coupled with custom alert capabilities. Mimecast products and features required:
 
@@ -13925,7 +13925,7 @@ The data connector for [Mimecast Secure Email Gateway](https://integrations.mime
 | `Seg_Cg_CL` | Yes | Yes |
 | `Seg_Dlp_CL` | Yes | Yes |
 
-**Data collection rule support:**[Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
+**Data collection rule support:** [Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
 
 **Prerequisites:**
 
@@ -13962,7 +13962,7 @@ This integration requires an App registration in the Azure portal. Follow the st
 5. Select **Register** to complete the initial app registration.
 6. When registration finishes, the Azure portal displays the app registration's Overview pane. You see the **Application (client) ID and Tenant ID**. The client ID and Tenant ID is required as configuration parameters for the execution of TenableVM Data Connector.
 
-**Reference link:**[/azure/active-directory/develop/quickstart-register-app](/en-us/azure/active-directory/develop/quickstart-register-app)
+**Reference link:** [/azure/active-directory/develop/quickstart-register-app](/en-us/azure/active-directory/develop/quickstart-register-app)
 
 STEP 4 - Add a client secret for application in Microsoft Entra ID
 
@@ -13975,7 +13975,7 @@ Sometimes called an application password, a client secret is a string value requ
 5. Select **Add**.
 6. *Record the secret's value for use in your client application code. This secret value is never displayed again after you leave this page.* The secret value is required as configuration parameter for the execution of TenableVM Data Connector.
 
-**Reference link:**[/azure/active-directory/develop/quickstart-register-app#add-a-client-secret](/en-us/azure/active-directory/develop/quickstart-register-app#add-a-client-secret)
+**Reference link:** [/azure/active-directory/develop/quickstart-register-app#add-a-client-secret](/en-us/azure/active-directory/develop/quickstart-register-app#add-a-client-secret)
 
 STEP 5 - Get Object ID of your application in Microsoft Entra ID
 
@@ -13993,7 +13993,7 @@ Use this method for automated deployment of the Mimecast Secure Email Gateway Da
 
 1. Click the **Deploy to Azure** button below.
 
-    [aka.ms](https://aka.ms/sentinel-MimecastSEGAzureDeploy-azuredeploy)[aka.ms](https://aka.ms/sentinel-MimecastSEGAzureDeploy-azuredeploy-gov)
+    [aka.ms](https://aka.ms/sentinel-MimecastSEGAzureDeploy-azuredeploy) [aka.ms](https://aka.ms/sentinel-MimecastSEGAzureDeploy-azuredeploy-gov)
 2. SSelect the preferred **Subscription, Resource Group and Region**.
 3. Enter the below information :
 
@@ -14031,7 +14031,7 @@ Use this method for automated deployment of the Mimecast Secure Email Gateway Da
 
 **Mimecast Secure Email Gateway (using Azure Functions)**
 
-**Supported by:**[Mimecast](https://mimecastsupport.zendesk.com/hc/en-us)
+**Supported by:** [Mimecast](https://mimecastsupport.zendesk.com/hc/en-us)
 
 The data connector for [Mimecast Secure Email Gateway](https://integrations.mimecast.com/tech-partners/microsoft-sentinel/) allows easy log collection from the Secure Email Gateway to surface email insight and user activity within Microsoft Sentinel. The data connector provides pre-created dashboards to allow analysts to view insight into email based threats, aid in incident correlation and reduce investigation response times coupled with custom alert capabilities. Mimecast products and features required:
 
@@ -14127,7 +14127,7 @@ STEP 2 - Deploy Mimecast API Connector
 
 **Mimecast Targeted Threat Protection**
 
-**Supported by:**[Mimecast](https://mimecastsupport.zendesk.com/hc/en-us)
+**Supported by:** [Mimecast](https://mimecastsupport.zendesk.com/hc/en-us)
 
 The data connector for [Mimecast Targeted Threat Protection](https://integrations.mimecast.com/tech-partners/microsoft-sentinel/) provides customers with the visibility into security events related to the Targeted Threat Protection inspection technologies within Microsoft Sentinel. The data connector provides pre-created dashboards to allow analysts to view insight into email based threats, aid in incident correlation and reduce investigation response times coupled with custom alert capabilities. The Mimecast products included within the connector are:
 
@@ -14143,7 +14143,7 @@ The data connector for [Mimecast Targeted Threat Protection](https://integration
 | `Ttp_Attachment_CL` | Yes | Yes |
 | `Ttp_Impersonation_CL` | Yes | Yes |
 
-**Data collection rule support:**[Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
+**Data collection rule support:** [Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
 
 **Prerequisites:**
 
@@ -14182,7 +14182,7 @@ This integration requires an App registration in the Azure portal. Follow the st
 5. Select **Register** to complete the initial app registration.
 6. When registration finishes, the Azure portal displays the app registration's Overview pane. You see the **Application (client) ID and Tenant ID**. The client ID and Tenant ID is required as configuration parameters for the execution of Mimecast Data Connector.
 
-**Reference link:**[/azure/active-directory/develop/quickstart-register-app](/en-us/azure/active-directory/develop/quickstart-register-app)
+**Reference link:** [/azure/active-directory/develop/quickstart-register-app](/en-us/azure/active-directory/develop/quickstart-register-app)
 
 STEP 2 - Add a client secret for application in Microsoft Entra ID
 
@@ -14195,7 +14195,7 @@ Sometimes called an application password, a client secret is a string value requ
 5. Select **Add**.
 6. *Record the secret's value for use in your client application code. This secret value is never displayed again after you leave this page.* The secret value is required as configuration parameter for the execution of Mimecast Data Connector.
 
-**Reference link:**[/azure/active-directory/develop/quickstart-register-app#add-a-client-secret](/en-us/azure/active-directory/develop/quickstart-register-app#add-a-client-secret)
+**Reference link:** [/azure/active-directory/develop/quickstart-register-app#add-a-client-secret](/en-us/azure/active-directory/develop/quickstart-register-app#add-a-client-secret)
 
 STEP 3 - Get Object ID of your application in Microsoft Entra ID
 
@@ -14218,7 +14218,7 @@ Use this method for automated deployment of the Mimecast Targeted Threat Protect
 
 1. Click the **Deploy to Azure** button below.
 
-    [aka.ms](https://aka.ms/sentinel-MimecastTTPAzureDeploy-azuredeploy)[aka.ms](https://aka.ms/sentinel-MimecastTTPAzureDeploy-azuredeploy-gov)
+    [aka.ms](https://aka.ms/sentinel-MimecastTTPAzureDeploy-azuredeploy) [aka.ms](https://aka.ms/sentinel-MimecastTTPAzureDeploy-azuredeploy-gov)
 2. Select the preferred **Subscription, Resource Group and Region**.
 3. Enter the below information :
 
@@ -14258,7 +14258,7 @@ Use this method for automated deployment of the Mimecast Targeted Threat Protect
 
 **Mimecast Targeted Threat Protection (using Azure Functions)**
 
-**Supported by:**[Mimecast](https://mimecastsupport.zendesk.com/hc/en-us)
+**Supported by:** [Mimecast](https://mimecastsupport.zendesk.com/hc/en-us)
 
 The data connector for [Mimecast Targeted Threat Protection](https://integrations.mimecast.com/tech-partners/microsoft-sentinel/) provides customers with the visibility into security events related to the Targeted Threat Protection inspection technologies within Microsoft Sentinel. The data connector provides pre-created dashboards to allow analysts to view insight into email based threats, aid in incident correlation and reduce investigation response times coupled with custom alert capabilities. The Mimecast products included within the connector are:
 
@@ -14361,7 +14361,7 @@ STEP 2 - Deploy Mimecast API Connector
 
 **Miro AI Interaction Logs (Beta) (Enterprise Plan + Enterprise Guard)**
 
-**Supported by:**[Miro](https://help.miro.com/hc/en-us/articles/360020185799-Contacting-Miro-Support)
+**Supported by:** [Miro](https://help.miro.com/hc/en-us/articles/360020185799-Contacting-Miro-Support)
 
 The [Miro AI Interaction Logs](https://developers.miro.com/reference/enterprise-get-ai-interaction-logs) data connector enables you to ingest AI interaction logs from Miro into Microsoft Sentinel. AI interaction logs capture user interactions with AI features in Miro: the prompt received from the user, the response returned to them, and the model and tool calls made in between.
 
@@ -14390,7 +14390,7 @@ For detailed instructions, refer to the [documentation](https://help.miro.com/hc
 | --- | --- | --- |
 | `MiroAIInteractionLogs_CL` | Yes | Yes |
 
-**Data collection rule support:**[Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
+**Data collection rule support:** [Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
 
 **Prerequisites:**
 
@@ -14433,7 +14433,7 @@ Option 1: Enterprise integrations (recommended)
 3. Click **Enterprise integrations**.
 4. Enable the **SIEM** toggle.
 5. Copy the **Access Token** value that appears.
-6. Get your **Organization ID**from the browser URL:
+6. Get your **Organization ID** from the browser URL:
     - Look at the browser URL to find your Organization ID.
     - The URL format is: `https://miro.com/app/settings/company/{ORGANIZATION_ID}/`.
     - Copy your Organization ID from the URL (the numeric value).
@@ -14480,7 +14480,7 @@ Provide the required values below to complete the connection.
 
 **Miro Audit Logs (Enterprise Plan)**
 
-**Supported by:**[Miro](https://help.miro.com/hc/en-us/articles/360020185799-Contacting-Miro-Support)
+**Supported by:** [Miro](https://help.miro.com/hc/en-us/articles/360020185799-Contacting-Miro-Support)
 
 The [Miro Audit Logs](https://help.miro.com/hc/en-us/articles/360017571434-Audit-logs) data connector enables you to ingest organization-wide audit events from Miro into Microsoft Sentinel. Monitor user activities, security events, content access, team changes, and administrative actions to enhance your security operations and compliance capabilities.
 
@@ -14508,7 +14508,7 @@ For detailed instructions, refer to the [documentation](https://help.miro.com/hc
 | --- | --- | --- |
 | `MiroAuditLogs_CL` | Yes | Yes |
 
-**Data collection rule support:**[Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
+**Data collection rule support:** [Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
 
 **Prerequisites:**
 
@@ -14586,7 +14586,7 @@ Provide your Miro access token below to complete the connection.
 
 **Miro Content Logs (Enterprise Plan + Enterprise Guard)**
 
-**Supported by:**[Miro](https://help.miro.com/hc/en-us/articles/360020185799-Contacting-Miro-Support)
+**Supported by:** [Miro](https://help.miro.com/hc/en-us/articles/360020185799-Contacting-Miro-Support)
 
 The [Miro Content Logs](https://help.miro.com/hc/en-us/articles/17774729839378-Content-Logs-overview) data connector enables you to ingest content activity logs from Miro into Microsoft Sentinel. Part of Miro's Enterprise Guard eDiscovery capabilities, this connector provides content-level visibility for compliance, legal hold, and advanced threat detection.
 
@@ -14619,7 +14619,7 @@ For detailed instructions, refer to the [documentation](https://help.miro.com/hc
 | --- | --- | --- |
 | `MiroContentLogs_CL` | Yes | Yes |
 
-**Data collection rule support:**[Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
+**Data collection rule support:** [Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
 
 **Prerequisites:**
 
@@ -14662,7 +14662,7 @@ Option 1: Enterprise integrations (recommended)
 3. Click **Enterprise integrations**.
 4. Enable the **eDiscovery** toggle.
 5. Copy the **Access Token** value that appears.
-6. Get your **Organization ID**from the browser URL:
+6. Get your **Organization ID** from the browser URL:
     - Look at the browser URL to find your Organization ID.
     - The URL format is: `https://miro.com/app/settings/company/{ORGANIZATION_ID}/`.
     - Copy your Organization ID from the URL (the numeric value).
@@ -14711,7 +14711,7 @@ Provide the required values below to complete the connection.
 
 **MISP2Sentinel**
 
-**Supported by:**[Community](https://github.com/Azure/Azure-Sentinel/issues)
+**Supported by:** [Community](https://github.com/Azure/Azure-Sentinel/issues)
 
 This solution installs the MISP2Sentinel connector that allows you to automatically push threat indicators from MISP to Microsoft Sentinel via the Upload Indicators REST API. After installing the solution, configure and enable this data connector by following guidance in Manage solution view.
 
@@ -14721,7 +14721,7 @@ This solution installs the MISP2Sentinel connector that allows you to automatica
 | --- | --- | --- |
 | [`ThreatIntelligenceIndicator`](/en-us/azure/azure-monitor/reference/tables/ThreatIntelligenceIndicator) | Yes | No |
 
-**Data collection rule support:**[Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
+**Data collection rule support:** [Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
 
 **Setup Instructions:**
 
@@ -14733,7 +14733,7 @@ https://github.com/cudeso/misp2sentinel
 
 **MongoDB Atlas Logs**
 
-**Supported by:**[MongoDB](https://www.mongodb.com/company/contact)
+**Supported by:** [MongoDB](https://www.mongodb.com/company/contact)
 
 The [MongoDBAtlas](https://www.mongodb.com/products/platform/atlas-database) Logs connector gives the capability to upload MongoDB Atlas database logs into Microsoft Sentinel through the MongoDB Atlas Administration API. Refer to the [API documentation](https://www.mongodb.com/docs/api/doc/atlas-admin-api-v2/) for more information. The connector provides the ability to get a range of database log messages for the specified hosts and specified project.
 
@@ -14743,7 +14743,7 @@ The [MongoDBAtlas](https://www.mongodb.com/products/platform/atlas-database) Log
 | --- | --- | --- |
 | `MDBALogTable_CL` | Yes | Yes |
 
-**Data collection rule support:**[Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
+**Data collection rule support:** [Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
 
 **Prerequisites:**
 
@@ -14786,7 +14786,7 @@ Ensure the workspace is added to Microsoft Sentinel before deploying the connect
 
 **MuleSoft Cloudhub**
 
-**Supported by:**[Microsoft Corporation](https://support.microsoft.com/)
+**Supported by:** [Microsoft Corporation](https://support.microsoft.com/)
 
 The [MuleSoft Cloudhub](https://www.mulesoft.com/platform/saas/cloudhub-ipaas-cloud-based-integration) data connector provides the capability to retrieve logs from Cloudhub applications using the Cloudhub API and more events into Microsoft Sentinel through the REST API. The connector enables event retrieval to assess potential security risks, monitor collaboration, and diagnose and troubleshoot configuration issues.
 
@@ -14881,7 +14881,7 @@ Use the following step-by-step instructions to deploy the MuleSoft Cloudhub data
 
 **Mulesoft CloudHub Alerts Connector (via Codeless Connector Framework)**
 
-**Supported by:**[Microsoft Corporation](https://support.microsoft.com/)
+**Supported by:** [Microsoft Corporation](https://support.microsoft.com/)
 
 Collect MuleSoft CloudHub 1.0 or CloudHub 2.0 alert configuration snapshots into Microsoft Sentinel using Connected App OAuth2. Select the CloudHub deployment platform for each connection. CloudHub 1.0 uses the CloudHub API and requires CloudHub 1.0 entitlement; CloudHub 2.0 uses the organization/environment-scoped AMC Application Manager API. API version v2 does not identify the CloudHub deployment platform. Both platforms write to MulesoftCloudhubAlerts\_CL, with CloudHubVersion set to 1.0 or 2.0. The connector polls every 24 hours and may collect unchanged configurations again; it does not collect fired-alert history, application logs or on-premises Runtime Manager alerts. The MuleSoftCloudhub parser also retains access to historical data in the former 2.0 table. See the [CloudHub API](https://docs.mulesoft.com/cloudhub/cloudhub-api), [AMC API](https://dev-portal.mulesoft.com/apis/amc-application-manager.html) and [Connected App setup](https://docs.mulesoft.com/access-management/creating-connected-apps-dev).
 
@@ -14891,7 +14891,7 @@ Collect MuleSoft CloudHub 1.0 or CloudHub 2.0 alert configuration snapshots into
 | --- | --- | --- |
 | `MulesoftCloudhubAlerts_CL` | Yes | Yes |
 
-**Data collection rule support:**[Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
+**Data collection rule support:** [Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
 
 **Prerequisites:**
 
@@ -14920,7 +14920,7 @@ See [Connected App setup](https://docs.mulesoft.com/access-management/creating-c
 
 **MuleSoft CloudHub Logs (Push Connector via Codeless Connector Framework)**
 
-**Supported by:**[Microsoft Corporation](https://support.microsoft.com/)
+**Supported by:** [Microsoft Corporation](https://support.microsoft.com/)
 
 Receive MuleSoft CloudHub application logs through the Azure Monitor Logs Ingestion API. Configure each application with a compatible custom asynchronous Log4j appender, or forward through an external collector that supports this API and the connector's schema. This connector deploys the receiving resources; it does not include a sender, discover applications, or call the CloudHub application/log APIs. Use the setup steps below to configure and validate your sender.
 
@@ -14930,7 +14930,7 @@ Receive MuleSoft CloudHub application logs through the Azure Monitor Logs Ingest
 | --- | --- | --- |
 | `MuleSoftCloudhubLogs_CL` | Yes | Yes |
 
-**Data collection rule support:**[Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
+**Data collection rule support:** [Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
 
 **Prerequisites:**
 
@@ -14983,7 +14983,7 @@ If the record is missing, inspect sender delivery errors: check the Entra token 
 
 **NC Protect**
 
-**Supported by:**[archTIS](https://www.archtis.com/nc-protect-support/)
+**Supported by:** [archTIS](https://www.archtis.com/nc-protect-support/)
 
 [NC Protect Data Connector (archtis.com)](https://info.archtis.com/get-started-with-nc-protect-sentinel-data-connector) provides the capability to ingest user activity logs and events into Microsoft Sentinel. The connector provides visibility into NC Protect user activity logs and events in Microsoft Sentinel to improve monitoring and investigation capabilities
 
@@ -15013,7 +15013,7 @@ If the record is missing, inspect sender delivery errors: check the Entra token 
 
 **Netcraft Integration Gateway**
 
-**Supported by:**[Netcraft](https://www.netcraft.com/contact)
+**Supported by:** [Netcraft](https://www.netcraft.com/contact)
 
 [Netcraft](https://www.netcraft.com/) brings takedown activity, domain detection results, Social (Fraud Detection) findings, and deep and dark web intelligence into Microsoft Sentinel, so external threats against your brand appear alongside your internal telemetry.
 
@@ -15050,7 +15050,7 @@ Enter your Netcraft organisation API key, choose how often Sentinel should poll,
 | --- | --- | --- |
 | `NetcraftTakedown_CL` | Yes | Yes |
 
-**Data collection rule support:**[Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
+**Data collection rule support:** [Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
 
 **Prerequisites:**
 
@@ -15068,7 +15068,7 @@ Provide the gateway base URL (including `/v1` for production), organisation API 
 
 **Netskope AI SecOps**
 
-**Supported by:**[Netskope](https://support.netskope.com/access/)
+**Supported by:** [Netskope](https://support.netskope.com/access/)
 
 The Netskope AI SecOps connector pushes AI SecOps case and risk-scoring events (case lifecycle, investigation enrichment, and entity risk-score changes) directly into Microsoft Sentinel using the Codeless Connector Framework (CCF) Push pattern and the Azure Monitor Logs Ingestion API. Events are written to the `NetskopeAISecOps_CL` table; parse the `Data` column at query time with the `NetskopeAISecOpsEvents` function.
 
@@ -15112,7 +15112,7 @@ Copy the values below into the **Outbound webhook** for the *Microsoft Sentinel*
 
 **Netskope Alerts and Events**
 
-**Supported by:**[Netskope](https://support.netskope.com/access/)
+**Supported by:** [Netskope](https://support.netskope.com/access/)
 
 Netskope Security Alerts and Events
 
@@ -15122,7 +15122,7 @@ Netskope Security Alerts and Events
 | --- | --- | --- |
 | `NetskopeAlerts_CL` | Yes | Yes |
 
-**Data collection rule support:**[Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
+**Data collection rule support:** [Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
 
 **Prerequisites:**
 
@@ -15156,7 +15156,7 @@ Verify all fields above were filled in correctly. Press the Connect to connect N
 
 **Netskope Client Status**
 
-**Supported by:**[Netskope](https://support.netskope.com/access/)
+**Supported by:** [Netskope](https://support.netskope.com/access/)
 
 The Netskope Client Status connector ingests Netskope client device status records (installation, connectivity, health, and last-seen posture events) into Microsoft Sentinel via the Codeless Connector Framework (CCF) REST API poller. Data is delivered by the Netskope API as CSV and stored in the `NetskopeClientStatus_CL` table. Enumeration codes are retained in their original columns and translated during ingestion into adjacent human-readable `*_name` columns.
 
@@ -15200,7 +15200,7 @@ Verify all fields above were filled in correctly. Press the Connect to connect N
 
 **Netskope Data Connector**
 
-**Supported by:**[Netskope](https://support.netskope.com/access/)
+**Supported by:** [Netskope](https://support.netskope.com/access/)
 
 The [Netskope](https://docs.netskope.com/en/netskope-help/admin-console/rest-api/rest-api-v2-overview-312207/) data connector provides the following capabilities:
 
@@ -15267,7 +15267,7 @@ This integration requires an App registration in the Azure portal. Follow the st
 5. Select **Register** to complete the initial app registration.
 6. When registration finishes, the Azure portal displays the app registration's Overview pane. You see the **Application (client) ID and Tenant ID**. The client ID and Tenant ID is required as configuration parameters for the execution of the TriggersSync playbook.
 
-**Reference link:**[/azure/active-directory/develop/quickstart-register-app](/en-us/azure/active-directory/develop/quickstart-register-app)
+**Reference link:** [/azure/active-directory/develop/quickstart-register-app](/en-us/azure/active-directory/develop/quickstart-register-app)
 
 STEP 2 - Add a client secret for application in Microsoft Entra ID
 
@@ -15280,7 +15280,7 @@ Sometimes called an application password, a client secret is a string value requ
 5. Select **Add**.
 6. *Record the secret's value for use in your client application code. This secret value is never displayed again after you leave this page.* The secret value is required as configuration parameter for the execution of TriggersSync playbook.
 
-**Reference link:**[/azure/active-directory/develop/quickstart-register-app#add-a-client-secret](/en-us/azure/active-directory/develop/quickstart-register-app#add-a-client-secret)
+**Reference link:** [/azure/active-directory/develop/quickstart-register-app#add-a-client-secret](/en-us/azure/active-directory/develop/quickstart-register-app#add-a-client-secret)
 
 STEP 3 - Assign role of Contributor to application in Microsoft Entra ID
 
@@ -15294,7 +15294,7 @@ Follow the steps in this section to assign the role:
 6. Click on **add members and type your app name** that you have created and select it.
 7. Now click on **Review + assign and then again click on Review + assign**.
 
-**Reference link:**[/azure/role-based-access-control/role-assignments-portal](/en-us/azure/role-based-access-control/role-assignments-portal)
+**Reference link:** [/azure/role-based-access-control/role-assignments-portal](/en-us/azure/role-based-access-control/role-assignments-portal)
 
 STEP 4 - Steps to create/get Credentials for the Netskope account
 
@@ -15325,7 +15325,7 @@ Using the ARM template deploy the function apps for ingestion of Netskope events
 
 **Netskope Web Transactions (via Blob Storage)**
 
-**Supported by:**[Netskope](https://support.netskope.com/s/)
+**Supported by:** [Netskope](https://support.netskope.com/s/)
 
 The Netskope Web Transactions data connector enables ingestion of web transaction logs from Netskope into Microsoft Sentinel using Netskope Log Streaming (NLS) capability. Web transaction logs provide detailed visibility into all web traffic processed by Netskope, including user activity, application usage, URL categories, policy actions, and network metadata.
 
@@ -15337,7 +15337,7 @@ This connector uses Azure Blob Storage and Event Grid to ingest logs that Netsko
 | --- | --- | --- |
 | `NetskopeWebTransactions_CL` | Yes | Yes |
 
-**Data collection rule support:**[Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
+**Data collection rule support:** [Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
 
 **Prerequisites:**
 
@@ -15368,7 +15368,7 @@ Prerequisites:
 
 **Network Security Groups**
 
-**Supported by:**[Microsoft Corporation](https://support.microsoft.com/)
+**Supported by:** [Microsoft Corporation](https://support.microsoft.com/)
 
 Azure network security groups (NSG) allow you to filter network traffic to and from Azure resources in an Azure virtual network. A network security group includes rules that allow or deny traffic to a virtual network subnet, network interface, or both.
 
@@ -15389,7 +15389,7 @@ This connector lets you stream your NSG diagnostics logs into Microsoft Sentinel
 
 **NordPass**
 
-**Supported by:**[NordPass](https://support.nordpass.com/hc/en-us/articles/31972037289873)
+**Supported by:** [NordPass](https://support.nordpass.com/hc/en-us/articles/31972037289873)
 
 Integrating NordPass with Microsoft Sentinel SIEM via the API will allow you to automatically transfer Activity Log data from NordPass to Microsoft Sentinel and get real-time insights, such as item activity, all login attempts, and security notifications.
 
@@ -15399,7 +15399,7 @@ Integrating NordPass with Microsoft Sentinel SIEM via the API will allow you to 
 | --- | --- | --- |
 | `NordPassEventLogs_CL` | Yes | Yes |
 
-**Data collection rule support:**[Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
+**Data collection rule support:** [Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
 
 **Prerequisites:**
 
@@ -15419,7 +15419,7 @@ To proceed with the Microsoft Sentinel setup
 
 **NordStellar (Push)**
 
-**Supported by:**[NordStellar](https://docs.nordstellar.com/platform/integrations/siem-microsoft-sentinel)
+**Supported by:** [NordStellar](https://docs.nordstellar.com/platform/integrations/siem-microsoft-sentinel)
 
 The [NordStellar](https://nordlayer.com/intelligence/) connector pushes real-time threat intelligence and exposure events from the NordStellar platform into Microsoft Sentinel using the Codeless Connector Framework (CCF) Push pattern. All event types are routed to a single unified `NordStellar_CL` table with common columns (`EventTime`, `EventId`, `EventType`, `Module`, `RiskLevel`, `AssetType`, `AssetValue`, `Tags`) extracted by the DCR's KQL transform, while type-specific payload is preserved in a dynamic `Details` column.
 
@@ -15436,7 +15436,7 @@ The [NordStellar](https://nordlayer.com/intelligence/) connector pushes real-tim
 | --- | --- | --- |
 | `NordStellar_CL` | Yes | Yes |
 
-**Data collection rule support:**[Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
+**Data collection rule support:** [Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
 
 **Prerequisites:**
 
@@ -15509,7 +15509,7 @@ If no data appears after 15 minutes, verify the credentials in the NordStellar p
 
 **Obsidian Datasharing Connector**
 
-**Supported by:**[Obsidian Security](http://obsidiansecurity.com/contact)
+**Supported by:** [Obsidian Security](http://obsidiansecurity.com/contact)
 
 The Obsidian Datasharing connector provides the capability to read raw event data from Obsidian Datasharing in Microsoft Sentinel.
 
@@ -15549,7 +15549,7 @@ Use the following parameters to configure the your machine to send the logs to t
 
 **Okta Single Sign-On (via Codeless Connector Framework)**
 
-**Supported by:**[Microsoft Corporation](https://support.microsoft.com/)
+**Supported by:** [Microsoft Corporation](https://support.microsoft.com/)
 
 The [Okta Single Sign-On (SSO)](https://www.okta.com/products/single-sign-on/) data connector provides the capability to ingest audit and event logs from the Okta Sysem Log API into Microsoft Sentinel. The data connector is built on Microsoft Sentinel Codeless Connector Framework and uses the Okta System Log API to fetch the events. The connector supports DCR-based [ingestion time transformations](/en-us/azure/azure-monitor/logs/custom-logs-overview) that parses the received security event data into a custom columns so that queries don't need to parse it again, thus resulting in better performance.
 
@@ -15573,7 +15573,7 @@ To enable the Okta Single Sign-On for Microsoft Sentinel, provide the required i
 
 **Onapsis Defend: Integrate Unmatched SAP Threat Detection & Intel with Microsoft Sentinel**
 
-**Supported by:**[Onapsis](https://onapsis.my.site.com/)
+**Supported by:** [Onapsis](https://onapsis.my.site.com/)
 
 Empower security teams with deep visibility into unique exploit, zero-day, and threat actor activity; suspicious user or insider behavior; sensitive data downloads; security control violations; and more - all enriched by the SAP experts at Onapsis.
 
@@ -15583,7 +15583,7 @@ Empower security teams with deep visibility into unique exploit, zero-day, and t
 | --- | --- | --- |
 | `Onapsis_Defend_CL` | Yes | Yes |
 
-**Data collection rule support:**[Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
+**Data collection rule support:** [Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
 
 **Prerequisites:**
 
@@ -15610,7 +15610,7 @@ Share the data collection endpoint URL and authentication info with the Onapsis 
 
 **OneLogin IAM Platform (via Codeless Connector Framework)**
 
-**Supported by:**[Microsoft Corporation](https://support.microsoft.com/)
+**Supported by:** [Microsoft Corporation](https://support.microsoft.com/)
 
 The [OneLogin](https://www.onelogin.com/) data connector provides the capability to ingest common OneLogin IAM Platform events into Microsoft Sentinel through REST API by using OneLogin [Events API](https://developers.onelogin.com/api-docs/1/events/get-events) and OneLogin [Users API](https://developers.onelogin.com/api-docs/1/users/get-users). The connector enables event retrieval to assess potential security risks, monitor collaboration, and diagnose and troubleshoot configuration issues.
 
@@ -15621,7 +15621,7 @@ The [OneLogin](https://www.onelogin.com/) data connector provides the capability
 | `OneLoginEventsV2_CL` | Yes | Yes |
 | `OneLoginUsersV2_CL` | Yes | Yes |
 
-**Data collection rule support:**[Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
+**Data collection rule support:** [Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
 
 **Prerequisites:**
 
@@ -15637,7 +15637,7 @@ To ingest data from OneLogin IAM to Microsoft Sentinel, you have to click on Add
 
 **OneTrust**
 
-**Supported by:**[OneTrust, LLC](https://my.onetrust.com/s/contactsupport?language=en_US)
+**Supported by:** [OneTrust, LLC](https://my.onetrust.com/s/contactsupport?language=en_US)
 
 The OneTrust connector for Microsoft Sentinel provides the capability to have near real time visibility into where sensitive data has been located or remediated across across Google Cloud and other OneTrust supported data sources.
 
@@ -15647,7 +15647,7 @@ The OneTrust connector for Microsoft Sentinel provides the capability to have ne
 | --- | --- | --- |
 | `OneTrustMetadataV3_CL` | Yes | Yes |
 
-**Data collection rule support:**[Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
+**Data collection rule support:** [Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
 
 **Prerequisites:**
 
@@ -15675,7 +15675,7 @@ Use the following parameters to configure the your machine to send the logs to t
 
 **OpenAI (via Codeless Connector Framework)**
 
-**Supported by:**[Microsoft Corporation](https://support.microsoft.com/)
+**Supported by:** [Microsoft Corporation](https://support.microsoft.com/)
 
 The OpenAI data connector enables you to ingest audit logs, chat completion data, or both from your OpenAI organization into Microsoft Sentinel through the OpenAI API. Each data type uses a separate REST API poller and requires a different API key type: **audit logs** (user actions, API key management, organization changes, security events) require an **organization-level admin API key**, while **chat completions** (model usage, token consumption, performance metrics) require a **project-level API key**. You may configure one or both data types independently. Audit logs are collected into the custom OpenAIAuditLogs\_CL table (aliased by the OpenAIAuditLogs parser). Chat completions are normalized into the ASimAgentEventLogs standard ASIM table (aliased by the OpenAIChatCompletions parser) for security monitoring, compliance analysis, and usage monitoring. Refer to [OpenAI API documentation](https://platform.openai.com/docs/api-reference) for more information.
 
@@ -15719,7 +15719,7 @@ Enter your OpenAI API credentials to collect chat completions data from OpenAI A
 
 **Oracle Cloud Infrastructure (via Codeless Connector Framework)**
 
-**Supported by:**[Microsoft Corporation](https://support.microsoft.com/)
+**Supported by:** [Microsoft Corporation](https://support.microsoft.com/)
 
 The Oracle Cloud Infrastructure (OCI) data connector provides the capability to ingest OCI Logs from [OCI Stream](https://docs.oracle.com/iaas/Content/Streaming/Concepts/streamingoverview.htm) into Microsoft Sentinel using the [OCI Streaming REST API](https://docs.oracle.com/iaas/api/#/streaming/streaming/20180418).
 
@@ -15729,7 +15729,7 @@ The Oracle Cloud Infrastructure (OCI) data connector provides the capability to 
 | --- | --- | --- |
 | `OCI_LogsV2_CL` | Yes | Yes |
 
-**Data collection rule support:**[Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
+**Data collection rule support:** [Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
 
 **Prerequisites:**
 
@@ -15767,7 +15767,7 @@ The Oracle Cloud Infrastructure (OCI) data connector provides the capability to 
 
 **Orca Security Alerts**
 
-**Supported by:**[Orca Security](https://docs.orcasecurity.io/)
+**Supported by:** [Orca Security](https://docs.orcasecurity.io/)
 
 The Orca Security Alerts connector allows you to easily export Alerts logs to Microsoft Sentinel.
 
@@ -15777,7 +15777,7 @@ The Orca Security Alerts connector allows you to easily export Alerts logs to Mi
 | --- | --- | --- |
 | `OrcaAlerts_CL` | Yes | Yes |
 
-**Data collection rule support:**[Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
+**Data collection rule support:** [Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
 
 **Setup Instructions:**
 
@@ -15788,7 +15788,7 @@ Follow [guidance](https://orcasecurity.zendesk.com/hc/articles/360043941992-Azur
 
 **Orca Security Alerts (via Microsoft Entra ID)**
 
-**Supported by:**[Orca Security](https://docs.orcasecurity.io/)
+**Supported by:** [Orca Security](https://docs.orcasecurity.io/)
 
 The [Orca Security](https://orca.security/) Alerts connector lets you stream Orca cloud security alerts into Microsoft Sentinel. Orca pushes alerts to the Logs Ingestion API of a Data Collection Endpoint using a Microsoft Entra ID application, replacing the legacy Log Analytics Shared Key authentication.
 
@@ -15798,7 +15798,7 @@ The [Orca Security](https://orca.security/) Alerts connector lets you stream Orc
 | --- | --- | --- |
 | `OrcaAlerts_CL` | Yes | Yes |
 
-**Data collection rule support:**[Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
+**Data collection rule support:** [Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
 
 **Prerequisites:**
 
@@ -15885,7 +15885,7 @@ If data appears and IsConnected returns true, the connector is configured correc
 
 **Palo Alto Cortex XDR**
 
-**Supported by:**[Microsoft Corporation](https://support.microsoft.com/)
+**Supported by:** [Microsoft Corporation](https://support.microsoft.com/)
 
 The [Palo Alto Cortex XDR](https://cortex-panw.stoplight.io/docs/cortex-xdr/branches/main/09agw06t5dpvw-cortex-xdr-rest-api) data connector allows ingesting logs from the Palo Alto Cortex XDR API into Microsoft Sentinel. The data connector is built on Microsoft Sentinel Codeless Connector Framework. It uses the Palo Alto Cortex XDR API to fetch logs and it supports DCR-based [ingestion time transformations](/en-us/azure/azure-monitor/logs/custom-logs-overview) that parses the received security data into a custom table so that queries don't need to parse it again, thus resulting in better performance.
 
@@ -15899,7 +15899,7 @@ The [Palo Alto Cortex XDR](https://cortex-panw.stoplight.io/docs/cortex-xdr/bran
 | `PaloAltoCortexXDR_Audit_Agent_CL` | Yes | Yes |
 | `PaloAltoCortexXDR_Alerts_CL` | Yes | Yes |
 
-**Data collection rule support:**[Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
+**Data collection rule support:** [Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
 
 **Setup Instructions:**
 
@@ -15915,7 +15915,7 @@ Configuration steps for the Palo Alto Cortex XDR API Follow the instructions to 
 
 **Palo Alto Cortex Xpanse (via Codeless Connector Framework)**
 
-**Supported by:**[Microsoft Corporation](https://support.microsoft.com/)
+**Supported by:** [Microsoft Corporation](https://support.microsoft.com/)
 
 The Palo Alto Cortex Xpanse data connector ingests alerts data into Microsoft Sentinel.
 
@@ -15925,7 +15925,7 @@ The Palo Alto Cortex Xpanse data connector ingests alerts data into Microsoft Se
 | --- | --- | --- |
 | `CortexXpanseAlerts_CL` | Yes | Yes |
 
-**Data collection rule support:**[Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
+**Data collection rule support:** [Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
 
 **Setup Instructions:**
 
@@ -15937,7 +15937,7 @@ To ingest data from Palo Alto Cortex Xpanse to Microsoft Sentinel, click on **Ad
 
 **Palo Alto Prisma Cloud CSPM (via Codeless Connector Framework)**
 
-**Supported by:**[Microsoft Corporation](https://support.microsoft.com/)
+**Supported by:** [Microsoft Corporation](https://support.microsoft.com/)
 
 The Palo Alto Prisma Cloud CSPM data connector allows you to connect to your Palo Alto Prisma Cloud CSPM instance and ingesting Alerts (https://pan.dev/prisma-cloud/api/cspm/alerts/) & Audit Logs(https://pan.dev/prisma-cloud/api/cspm/audit-logs/) into Microsoft Sentinel.
 
@@ -15947,7 +15947,7 @@ The Palo Alto Prisma Cloud CSPM data connector allows you to connect to your Pal
 | --- | --- | --- |
 | `PaloAltoPrismaCloudAlertV2_CL` | Yes | Yes |
 
-**Data collection rule support:**[Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
+**Data collection rule support:** [Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
 
 **Setup Instructions:**
 
@@ -15963,7 +15963,7 @@ To get more information on how to obtain the Prisma Cloud Access Key, Secret Key
 
 **Palo Alto Prisma Cloud CWPP (using REST API)**
 
-**Supported by:**[Microsoft Corporation](https://support.microsoft.com/)
+**Supported by:** [Microsoft Corporation](https://support.microsoft.com/)
 
 The [Palo Alto Prisma Cloud CWPP](https://prisma.pan.dev/api/cloud/cwpp/audits/#operation/get-audits-incidents) data connector allows you to connect to your Palo Alto Prisma Cloud CWPP instance and ingesting alerts into Microsoft Sentinel. The data connector is built on Microsoft Sentinel's Codeless Connector Framework and uses the Prisma Cloud API to fetch security events and supports DCR-based [ingestion time transformations](/en-us/azure/azure-monitor/logs/custom-logs-overview) that parses the received security event data into a custom columns so that queries don't need to parse it again, thus resulting in better performance.
 
@@ -15973,7 +15973,7 @@ The [Palo Alto Prisma Cloud CWPP](https://prisma.pan.dev/api/cloud/cwpp/audits/#
 | --- | --- | --- |
 | `PrismaCloudCompute_CL` | Yes | Yes |
 
-**Data collection rule support:**[Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
+**Data collection rule support:** [Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
 
 **Prerequisites:**
 
@@ -15992,7 +15992,7 @@ To enable the Palo Alto Prisma Cloud CWPP Security Events for Microsoft Sentinel
 
 **Panorays**
 
-**Supported by:**[Panorays](https://support.panoraysapp.com/en/)
+**Supported by:** [Panorays](https://support.panoraysapp.com/en/)
 
 The Panorays data connector allows ingesting company findings from the Panorays API into Microsoft Sentinel.
 
@@ -16002,7 +16002,7 @@ The Panorays data connector allows ingesting company findings from the Panorays 
 | --- | --- | --- |
 | `PanoraysCompanyFindingPOC_CL` | Yes | Yes |
 
-**Data collection rule support:**[Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
+**Data collection rule support:** [Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
 
 **Setup Instructions:**
 
@@ -16014,7 +16014,7 @@ Configuration steps for the Panorays API
 
 **Pathlock Inc.: Threat Detection and Response for SAP**
 
-**Supported by:**[Pathlock Inc.](https://pathlock.com/support/)
+**Supported by:** [Pathlock Inc.](https://pathlock.com/support/)
 
 The [Pathlock Threat Detection and Response (TD&R)](https://pathlock.com/products/cybersecurity-application-controls/) integration with **Microsoft Sentinel Solution for SAP** delivers unified, real-time visibility into SAP security events, enabling organizations to detect and act on threats across all SAP landscapes. This out-of-the-box integration allows Security Operations Centers (SOCs) to correlate SAP-specific alerts with enterprise-wide telemetry, creating actionable intelligence that connects IT security with business processes.
 
@@ -16032,7 +16032,7 @@ For detailed guidance on how to deploy this connector, refer to the [Pathlock he
 | --- | --- | --- |
 | [`ABAPAuditLog`](/en-us/azure/azure-monitor/reference/tables/ABAPAuditLog) | Yes | Yes |
 
-**Data collection rule support:**[Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
+**Data collection rule support:** [Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
 
 **Prerequisites:**
 
@@ -16059,7 +16059,7 @@ Share the data collection endpoint URL and authentication info with the Pathlock
 
 **Perimeter 81 Activity Logs**
 
-**Supported by:**[Perimeter 81](https://www.perimeter81.com/contact)
+**Supported by:** [Perimeter 81](https://www.perimeter81.com/contact)
 
 The Perimeter 81 Activity Logs connector allows you to easily connect your Perimeter 81 activity logs with Microsoft Sentinel, to view dashboards, create custom alerts, and improve investigation.
 
@@ -16080,7 +16080,7 @@ Please note the values below and follow the instructions [here](https://support.
 
 **Phosphorus Devices**
 
-**Supported by:**[Phosphorus Inc.](https://phosphorus.io/)
+**Supported by:** [Phosphorus Inc.](https://phosphorus.io/)
 
 The Phosphorus Device Connector provides the capability to Phosphorus to ingest device data logs into Microsoft Sentinel through the Phosphorus REST API. The Connector provides visibility into the devices enrolled in Phosphorus. This Data Connector pulls devices information along with its corresponding alerts.
 
@@ -16123,7 +16123,7 @@ STEP 2 - Fill in the details below
 
 **Ping One (via Codeless Connector Framework)**
 
-**Supported by:**[Microsoft Corporation](https://support.microsoft.com/)
+**Supported by:** [Microsoft Corporation](https://support.microsoft.com/)
 
 This connector ingests **audit activity logs** from the PingOne Identity platform into Microsoft Sentinel using a Codeless Connector Framework.
 
@@ -16133,7 +16133,7 @@ This connector ingests **audit activity logs** from the PingOne Identity platfor
 | --- | --- | --- |
 | `PingOne_AuditActivitiesV2_CL` | Yes | Yes |
 
-**Data collection rule support:**[Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
+**Data collection rule support:** [Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
 
 **Setup Instructions:**
 
@@ -16148,7 +16148,7 @@ Before connecting to PingOne, ensure the following prerequisites are completed. 
 
 **Plugin 'Message Tracking' for Exchange Security Insights Online Collector (Azure Monitor)**
 
-**Supported by:**[Community](https://github.com/Azure/Azure-Sentinel/issues)
+**Supported by:** [Community](https://github.com/Azure/Azure-Sentinel/issues)
 
 Plugin Connector used in addition to Exchange Security Insights Online Collector (Azure Monitor) to collect MOnline Message Tracking using Azure Monitor Ingestion API.
 
@@ -16158,7 +16158,7 @@ Plugin Connector used in addition to Exchange Security Insights Online Collector
 | --- | --- | --- |
 | `ExchangeOnlineMessageTracking_CL` | Yes | Yes |
 
-**Data collection rule support:**[Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
+**Data collection rule support:** [Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
 
 **Prerequisites:**
 
@@ -16211,7 +16211,7 @@ Use this method for automated deployment of the 'ESI Exchange Online Security Co
 
 **Prancer Data Connector**
 
-**Supported by:**[Prancer PenSuiteAI Integration](https://www.prancer.io/support/)
+**Supported by:** [Prancer PenSuiteAI Integration](https://www.prancer.io/support/)
 
 The Prancer Data Connector has provides the capability to ingest Prancer (CSPM)[https://docs.prancer.io/web/CSPM/] and [PAC](https://docs.prancer.io/web/PAC/introduction/) data to process through Microsoft Sentinel. Refer to [Prancer Documentation](https://docs.prancer.io/web) for more information.
 
@@ -16242,7 +16242,7 @@ STEP 4: Data should start to get fed into Microsoft Sentinel for processing.
 
 **Premium Microsoft Defender Threat Intelligence**
 
-**Supported by:**[Microsoft Corporation](https://support.microsoft.com/)
+**Supported by:** [Microsoft Corporation](https://support.microsoft.com/)
 
 Microsoft Sentinel provides you the capability to import threat intelligence generated by Microsoft to enable monitoring, alerting and hunting. Use this data connector to import Indicators of Compromise (IOCs) from Premium Microsoft Defender Threat Intelligence (MDTI) into Microsoft Sentinel. Threat indicators can include IP addresses, domains, URLs, and file hashes, etc. Note: This is a paid connector. To use and ingest data from it, please purchase the "MDTI API Access" SKU from the Partner Center.
 
@@ -16252,11 +16252,11 @@ Microsoft Sentinel provides you the capability to import threat intelligence gen
 | --- | --- | --- |
 | [`ThreatIntelligenceIndicator`](/en-us/azure/azure-monitor/reference/tables/ThreatIntelligenceIndicator) | Yes | No |
 
-**Data collection rule support:**[Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
+**Data collection rule support:** [Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
 
 **PRODAFT USTA - Account Takeover Prevention (via Codeless Connector Framework)**
 
-**Supported by:**[PRODAFT](https://www.prodaft.com/)
+**Supported by:** [PRODAFT](https://www.prodaft.com/)
 
 The PRODAFT USTA Account Takeover Prevention data connector ingests compromised-credential tickets from the PRODAFT USTA platform into Microsoft Sentinel. Sensitive values are redacted at ingestion: plaintext passwords are never stored — only password strength signals (score and length) are retained for triage.
 
@@ -16266,7 +16266,7 @@ The PRODAFT USTA Account Takeover Prevention data connector ingests compromised-
 | --- | --- | --- |
 | `PRODAFTUstaCompromisedCredentials_CL` | Yes | Yes |
 
-**Data collection rule support:**[Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
+**Data collection rule support:** [Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
 
 **Prerequisites:**
 
@@ -16284,7 +16284,7 @@ Enter your USTA base URL and a long-lived API key, then select Connect. The conn
 
 **PRODAFT USTA - IoC Threat Intelligence**
 
-**Supported by:**[PRODAFT](https://www.prodaft.com/)
+**Supported by:** [PRODAFT](https://www.prodaft.com/)
 
 The PRODAFT USTA IoC Threat Intelligence connector ingests indicators of compromise (malicious URLs, malware hashes, and phishing sites) from the PRODAFT USTA platform into Microsoft Sentinel's Threat Intelligence as STIX indicators via the Upload STIX Objects API. Ingestion is performed by the import playbooks shipped with this solution (one per IoC feed); where a record carries resolved `ip_addresses`, those addresses are added to the same indicator's pattern as `ipv4-addr`/`ipv6-addr` observables; indicators appear in the Threat Intelligence blade and in the `ThreatIntelIndicators` table under a per-feed `SourceSystem` — `PRODAFT USTA - Malicious URLs`, `PRODAFT USTA - Malware Hashes` and `PRODAFT USTA - Phishing Sites` — so `SourceSystem startswith 'PRODAFT USTA'` selects every USTA indicator. After installing the solution, deploy and authorize the import playbooks by following the guidance in the Manage solution view.
 
@@ -16294,7 +16294,7 @@ The PRODAFT USTA IoC Threat Intelligence connector ingests indicators of comprom
 | --- | --- | --- |
 | [`ThreatIntelIndicators`](/en-us/azure/azure-monitor/reference/tables/ThreatIntelIndicators) | Yes | No |
 
-**Data collection rule support:**[Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
+**Data collection rule support:** [Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
 
 **Prerequisites:**
 
@@ -16317,7 +16317,7 @@ Each playbook uses a system-assigned managed identity. On the **Log Analytics wo
 
 **PRODAFT USTA - Payment Card Fraud Intelligence (via Codeless Connector Framework)**
 
-**Supported by:**[PRODAFT](https://www.prodaft.com/)
+**Supported by:** [PRODAFT](https://www.prodaft.com/)
 
 The PRODAFT USTA Payment Card Fraud Intelligence data connector ingests compromised payment-card tickets from the PRODAFT USTA platform into Microsoft Sentinel. Sensitive values are redacted at ingestion: the full card number (PAN) is never stored — only the BIN (first 6), the last 4 digits, the card brand, and the length are retained for triage.
 
@@ -16345,7 +16345,7 @@ Enter your USTA base URL and a long-lived API key, then select Connect. The conn
 
 **Proofpoint On Demand Email Security (via Codeless Connector Framework)**
 
-**Supported by:**[Microsoft Corporation](https://support.microsoft.com/)
+**Supported by:** [Microsoft Corporation](https://support.microsoft.com/)
 
 Proofpoint On Demand Email Security data connector provides the capability to get Proofpoint on Demand Email Protection data, allows users to check message traceability, monitoring into email activity, threats,and data exfiltration by attackers and malicious insiders. The connector provides ability to review events in your org on an accelerated basis, get event log files in hourly increments for recent activity.
 
@@ -16356,7 +16356,7 @@ Proofpoint On Demand Email Security data connector provides the capability to ge
 | `ProofpointPODMailLog_CL` | Yes | Yes |
 | `ProofpointPODMessage_CL` | Yes | Yes |
 
-**Data collection rule support:**[Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
+**Data collection rule support:** [Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
 
 **Prerequisites:**
 
@@ -16387,7 +16387,7 @@ Proofpoint Websocket API service requires Remote Syslog Forwarding license. Plea
 
 **Proofpoint On Demand Email Security (via Codeless Connector Framework)**
 
-**Supported by:**[Proofpoint, Inc.](https://proofpoint.my.site.com/community/s/)
+**Supported by:** [Proofpoint, Inc.](https://proofpoint.my.site.com/community/s/)
 
 Proofpoint On Demand Email Security data connector provides the capability to get Proofpoint on Demand Email Protection data, allows users to check message traceability, monitoring into email activity, threats,and data exfiltration by attackers and malicious insiders. The connector provides ability to review events in your org on an accelerated basis, get event log files in hourly increments for recent activity.
 
@@ -16398,7 +16398,7 @@ Proofpoint On Demand Email Security data connector provides the capability to ge
 | `ProofpointPODMailLog_CL` | Yes | Yes |
 | `ProofpointPODMessage_CL` | Yes | Yes |
 
-**Data collection rule support:**[Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
+**Data collection rule support:** [Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
 
 **Prerequisites:**
 
@@ -16429,7 +16429,7 @@ Proofpoint Websocket API service requires Remote Syslog Forwarding license. Plea
 
 **Proofpoint TAP (via Codeless Connector Framework)**
 
-**Supported by:**[Microsoft Corporation](https://support.microsoft.com/)
+**Supported by:** [Microsoft Corporation](https://support.microsoft.com/)
 
 The [Proofpoint Targeted Attack Protection (TAP)](https://www.proofpoint.com/us/products/advanced-threat-protection/targeted-attack-protection) connector provides the capability to ingest Proofpoint TAP logs and events into Microsoft Sentinel. The connector provides visibility into Message and Click events in Microsoft Sentinel to view dashboards, create custom alerts, and to improve monitoring and investigation capabilities.
 
@@ -16442,7 +16442,7 @@ The [Proofpoint Targeted Attack Protection (TAP)](https://www.proofpoint.com/us/
 | `ProofPointTAPClicksPermittedV2_CL` | Yes | Yes |
 | `ProofPointTAPClicksBlockedV2_CL` | Yes | Yes |
 
-**Data collection rule support:**[Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
+**Data collection rule support:** [Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
 
 **Prerequisites:**
 
@@ -16467,7 +16467,7 @@ Configuration steps for the Proofpoint TAP API
 
 **Proofpoint TAP (via Codeless Connector Framework)**
 
-**Supported by:**[Proofpoint, Inc.](https://proofpoint.my.site.com/community/s/)
+**Supported by:** [Proofpoint, Inc.](https://proofpoint.my.site.com/community/s/)
 
 The [Proofpoint Targeted Attack Protection (TAP)](https://www.proofpoint.com/us/products/advanced-threat-protection/targeted-attack-protection) connector provides the capability to ingest Proofpoint TAP logs and events into Microsoft Sentinel. The connector provides visibility into Message and Click events in Microsoft Sentinel to view dashboards, create custom alerts, and to improve monitoring and investigation capabilities.
 
@@ -16480,7 +16480,7 @@ The [Proofpoint Targeted Attack Protection (TAP)](https://www.proofpoint.com/us/
 | `ProofPointTAPClicksPermittedV2_CL` | Yes | Yes |
 | `ProofPointTAPClicksBlockedV2_CL` | Yes | Yes |
 
-**Data collection rule support:**[Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
+**Data collection rule support:** [Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
 
 **Prerequisites:**
 
@@ -16505,7 +16505,7 @@ Configuration steps for the Proofpoint TAP API
 
 **Pulumi Cloud Audit Logs**
 
-**Supported by:**[Pulumi](https://www.pulumi.com/support/)
+**Supported by:** [Pulumi](https://www.pulumi.com/support/)
 
 The Pulumi Cloud Audit Logs connector provides the capability to ingest [Pulumi Cloud audit log events](https://www.pulumi.com/docs/pulumi-cloud/audit-logs/) into Microsoft Sentinel. By connecting Pulumi Cloud audit logs to Microsoft Sentinel, you can monitor infrastructure-as-code operations, detect unauthorized access attempts, track organization membership changes, and investigate security incidents.
 
@@ -16537,7 +16537,7 @@ Provide your Pulumi Cloud organization name and access token to start ingesting 
 
 **QCrypton PQC Engine**
 
-**Supported by:**[QCrypton, Inc.](https://www.qcrypton.com/contact.html)
+**Supported by:** [QCrypton, Inc.](https://www.qcrypton.com/contact.html)
 
 The QCrypton PQC Engine data connector ingests runtime cryptographic telemetry from PQC Engine instances deployed on F5 BIG-IP into Microsoft Sentinel through the QCrypton API. PQC Engine is an OpenSSL 3.x provider that adds ML-KEM-768/1024 and ML-DSA-65/87 post-quantum algorithms. This connector streams handshake negotiations, KEM operations, policy enforcement events, and vulnerable algorithm detections into the PQCEngine\_CL table.
 
@@ -16568,7 +16568,7 @@ This connector polls the QCrypton PQC Engine API to retrieve runtime cryptograph
 
 **QCrypton PQC Proxy (via Codeless Connector Framework)**
 
-**Supported by:**[QCrypton, Inc.](https://www.qcrypton.com/contact.html)
+**Supported by:** [QCrypton, Inc.](https://www.qcrypton.com/contact.html)
 
 The [QCrypton PQC Proxy](https://www.qcrypton.com/) data connector ingests TLS handshake telemetry from PQC Proxy instances into Microsoft Sentinel through the QCrypton API. PQC Proxy is a hybrid post-quantum TLS 1.3 reverse proxy (X25519MLKEM768) that terminates TLS in front of any HTTP backend. This connector streams handshake negotiation results, PQC downgrade events, certificate health signals, and connection metrics into the **PQCProxy\_CL** table.
 
@@ -16600,7 +16600,7 @@ This connector polls the QCrypton API to retrieve TLS handshake telemetry from P
 
 **QCrypton PQC Scanner (via Codeless Connector Framework)**
 
-**Supported by:**[QCrypton, Inc.](https://www.qcrypton.com/contact.html)
+**Supported by:** [QCrypton, Inc.](https://www.qcrypton.com/contact.html)
 
 The [QCrypton PQC Scanner](https://www.qcrypton.com/) data connector provides the capability to ingest post-quantum cryptography readiness findings from your Azure environment into Microsoft Sentinel through the QCrypton API. Findings include Key Vault key posture (RSA/ECC vs. PQ-hybrid), TLS certificate signature algorithms on public endpoints, Storage Account and App Service TLS configuration, and CMK provenance.
 
@@ -16631,7 +16631,7 @@ This connector polls the QCrypton PQC Scanner API to retrieve post-quantum crypt
 
 **QCrypton PQC Scanner Agent**
 
-**Supported by:**[QCrypton, Inc.](https://www.qcrypton.com/contact.html)
+**Supported by:** [QCrypton, Inc.](https://www.qcrypton.com/contact.html)
 
 The [QCrypton PQC Scanner Agent](https://www.qcrypton.com/) data connector ingests post-quantum cryptography readiness findings from internal network scans into Microsoft Sentinel through the QCrypton API. The Scanner Agent probes TLS posture on VNet-internal Azure endpoints and network appliances including F5 BIG-IP, Check Point, Palo Alto, Cisco ASA, and Fortinet FortiGate. Findings include quantum-vulnerable certificates, weak TLS configurations, classical key exchanges, and PQC readiness status.
 
@@ -16663,7 +16663,7 @@ This connector polls the QCrypton PQC Scanner Agent API to retrieve post-quantum
 
 **QCrypton PQC VPN Overlay (via Codeless Connector Framework)**
 
-**Supported by:**[QCrypton, Inc.](https://www.qcrypton.com/contact.html)
+**Supported by:** [QCrypton, Inc.](https://www.qcrypton.com/contact.html)
 
 The QCrypton PQC VPN Overlay data connector ingests tunnel telemetry from hybrid post-quantum WireGuard instances into Microsoft Sentinel through the QCrypton API. PQC VPN Overlay extends WireGuard with ML-KEM-768 key encapsulation and ML-DSA-65 digital signatures, providing quantum-resistant tunnels with backward compatibility. This connector streams tunnel lifecycle events, policy enforcement decisions, classical fallback warnings, and HNDL risk indicators into the PQCVPNOverlay\_CL table.
 
@@ -16694,7 +16694,7 @@ This connector polls the QCrypton PQC VPN Overlay API to retrieve hybrid post-qu
 
 **QscoutAppEventsConnector (via Codeless Connector Framework)**
 
-**Supported by:**[Quokka](https://www.quokka.io/contact-us)
+**Supported by:** [Quokka](https://www.quokka.io/contact-us)
 
 Ingest Qscout application events into Microsoft Sentinel
 
@@ -16724,7 +16724,7 @@ Provide the required values below:
 
 **Qualys Knowledge Base (via Codeless Connector Framework)**
 
-**Supported by:**[Microsoft Corporation](https://support.microsoft.com/)
+**Supported by:** [Microsoft Corporation](https://support.microsoft.com/)
 
 Ingest Qualys Knowledge Base Vulnerability Data into Microsoft Sentinel using version 4.0 of the Qualys API.
 
@@ -16734,7 +16734,7 @@ Ingest Qualys Knowledge Base Vulnerability Data into Microsoft Sentinel using ve
 | --- | --- | --- |
 | [`QualysKnowledgeBase`](/en-us/azure/azure-monitor/reference/tables/QualysKnowledgeBase) | Yes | Yes |
 
-**Data collection rule support:**[Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
+**Data collection rule support:** [Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
 
 **Prerequisites:**
 
@@ -16763,7 +16763,7 @@ Configure optional filters to customize which vulnerabilities are ingested. Lear
 
 **Qualys VM KnowledgeBase (using Azure Functions)**
 
-**Supported by:**[Microsoft Corporation](https://support.microsoft.com/)
+**Supported by:** [Microsoft Corporation](https://support.microsoft.com/)
 
 The [Qualys Vulnerability Management (VM)](https://www.qualys.com/apps/vulnerability-management/) KnowledgeBase (KB) connector provides the capability to ingest the latest vulnerability data from the Qualys KB into Microsoft Sentinel.
 
@@ -16775,7 +16775,7 @@ This data can used to correlate and enrich vulnerability detections found by the
 | --- | --- | --- |
 | `QualysKB_CL` | Yes | Yes |
 
-**Data collection rule support:**[Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
+**Data collection rule support:** [Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
 
 **Prerequisites:**
 
@@ -16814,7 +16814,7 @@ Use this method for automated deployment of the Qualys KB connector using an ARM
 
 1. Click the **Deploy to Azure** button below.
 
-    [aka.ms](https://aka.ms/sentinel-qualyskb-azuredeploy)[aka.ms](https://aka.ms/sentinel-qualyskb-azuredeploy-gov)
+    [aka.ms](https://aka.ms/sentinel-qualyskb-azuredeploy) [aka.ms](https://aka.ms/sentinel-qualyskb-azuredeploy-gov)
 2. Select the preferred **Subscription, Resource Group and Location**.
 3. Enter the **Workspace ID, Workspace Key, API Username, API Password , update the URI, and any additional URI Filter Parameters** (This value should include a "&" symbol between each parameter and should not include any spaces)
 
@@ -16852,7 +16852,7 @@ This method provides the step-by-step instructions to deploy the Qualys KB conne
 
 **Qualys Vulnerability Management (via Codeless Connector Framework)**
 
-**Supported by:**[Microsoft Corporation](https://support.microsoft.com/)
+**Supported by:** [Microsoft Corporation](https://support.microsoft.com/)
 
 The [Qualys Vulnerability Management (VM)](https://www.qualys.com/apps/vulnerability-management/) data connector provides the capability to ingest vulnerability host detection data into Microsoft Sentinel through the Qualys API. The connector provides visibility into host detection data from vulerability scans.
 
@@ -16862,7 +16862,7 @@ The [Qualys Vulnerability Management (VM)](https://www.qualys.com/apps/vulnerabi
 | --- | --- | --- |
 | `QualysHostDetectionV3_CL` | Yes | Yes |
 
-**Data collection rule support:**[Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
+**Data collection rule support:** [Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
 
 **Prerequisites:**
 
@@ -16892,7 +16892,7 @@ To gather data from Qualys VM, you need to provide the following resources
 
 **Radiflow iSID via AMA**
 
-**Supported by:**[Radiflow](https://www.radiflow.com/)
+**Supported by:** [Radiflow](https://www.radiflow.com/)
 
 iSID enables non-disruptive monitoring of distributed ICS networks for changes in topology and behavior, using multiple security packages, each offering a unique capability pertaining to a specific type of network activity
 
@@ -16954,7 +16954,7 @@ Make sure to configure the machine's security according to your organization's s
 
 **Rapid7 Insight Platform Vulnerability Management Reports (using Azure Functions)**
 
-**Supported by:**[Microsoft Corporation](https://support.microsoft.com/)
+**Supported by:** [Microsoft Corporation](https://support.microsoft.com/)
 
 The [Rapid7 Insight VM](https://www.rapid7.com/products/insightvm/) Report data connector provides the capability to ingest Scan reports and vulnerability data into Microsoft Sentinel through the REST API from the Rapid7 Insight platform (Managed in the cloud). Refer to [API documentation](https://docs.rapid7.com/insight/api-overview/) for more information. The connector enables event retrieval to assess potential security risks, monitor collaboration, and diagnose and troubleshoot configuration issues.
 
@@ -16965,7 +16965,7 @@ The [Rapid7 Insight VM](https://www.rapid7.com/products/insightvm/) Report data 
 | `NexposeInsightVMCloud_assets_CL` | Yes | Yes |
 | `NexposeInsightVMCloud_vulnerabilities_CL` | Yes | Yes |
 
-**Data collection rule support:**[Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
+**Data collection rule support:** [Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
 
 **Prerequisites:**
 
@@ -17029,7 +17029,7 @@ Use the following step-by-step instructions to deploy the Rapid7 Insight Vulnera
 
 **Rapid7 Insight Platform Vulnerability Management Reports (via Codeless Connector Framework)**
 
-**Supported by:**[Microsoft Corporation](https://support.microsoft.com/)
+**Supported by:** [Microsoft Corporation](https://support.microsoft.com/)
 
 The [Rapid7 Insight VM](https://www.rapid7.com/products/insightvm/) Report data connector provides the capability to ingest Scan reports and vulnerability data into Microsoft Sentinel through the REST API from the Rapid7 Insight platform (Managed in the cloud). Refer to [API documentation](https://docs.rapid7.com/insight/api-overview/) for more information. The connector enables event retrieval to assess potential security risks, monitor collaboration, and diagnose and troubleshoot configuration issues.
 
@@ -17040,7 +17040,7 @@ The [Rapid7 Insight VM](https://www.rapid7.com/products/insightvm/) Report data 
 | [`Rapid7InsightVMCloudAssets`](/en-us/azure/azure-monitor/reference/tables/Rapid7InsightVMCloudAssets) | Yes | Yes |
 | [`Rapid7InsightVMCloudVulnerabilities`](/en-us/azure/azure-monitor/reference/tables/Rapid7InsightVMCloudVulnerabilities) | Yes | Yes |
 
-**Data collection rule support:**[Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
+**Data collection rule support:** [Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
 
 **Prerequisites:**
 
@@ -17067,7 +17067,7 @@ Add a connection for each Rapid7 instance or account. Each connection has an Ass
 
 **Recorded Future - Log Ingestion**
 
-**Supported by:**[Recorded Future Support Team](https://www.recordedfuture.com/contact/)
+**Supported by:** [Recorded Future Support Team](https://www.recordedfuture.com/contact/)
 
 Imports Recorded Future data into Microsoft Sentinel via the Log Ingestion API. Writes playbook alerts to `RecordedFuturePlaybookAlerts_V2_CL`, classic alerts to `RecordedFutureClassicAlerts_V2_CL`, threat map data to `RecordedFutureThreatMap_V2_CL` and `RecordedFutureThreatMapMalware_V2_CL`, and sandbox results to `RecordedFutureSandboxResults_V2_CL`.
 
@@ -17081,7 +17081,7 @@ Imports Recorded Future data into Microsoft Sentinel via the Log Ingestion API. 
 | `RecordedFutureThreatMapMalware_V2_CL` | Yes | Yes |
 | `RecordedFutureSandboxResults_V2_CL` | Yes | Yes |
 
-**Data collection rule support:**[Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
+**Data collection rule support:** [Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
 
 **Prerequisites:**
 
@@ -17108,7 +17108,7 @@ Deploy one or more playbooks depending on your use case. No manual configuration
 
 **Recorded Future Identity - Playbook Alert Importer**
 
-**Supported by:**[Recorded Future Support Team](https://www.recordedfuture.com/contact/)
+**Supported by:** [Recorded Future Support Team](https://www.recordedfuture.com/contact/)
 
 Imports Recorded Future Identity Playbook Alerts into Microsoft Sentinel. Enables incident creation via Analytic Rules on the `RFI_PlaybookAlertResults_V2_CL` table. For full installation details, see the [readme](https://github.com/Azure/Azure-Sentinel/blob/master/Solutions/Recorded%20Future%20Identity/Playbooks/readme.md).
 
@@ -17118,7 +17118,7 @@ Imports Recorded Future Identity Playbook Alerts into Microsoft Sentinel. Enable
 | --- | --- | --- |
 | `RFI_PlaybookAlertResults_V2_CL` | Yes | Yes |
 
-**Data collection rule support:**[Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
+**Data collection rule support:** [Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
 
 **Prerequisites:**
 
@@ -17153,7 +17153,7 @@ Creates Microsoft Sentinel incidents from the `RFI_PlaybookAlertResults_V2_CL` t
 
 **Red Sift Events (CCF Push)**
 
-**Supported by:**[Red Sift](https://community.redsift.com/)
+**Supported by:** [Red Sift](https://community.redsift.com/)
 
 The [Red Sift](https://redsift.com/) connector provides the capability to ingest Red Sift authentication, email forensics, OnDMARC source fail, API activity and OnDMARC saved view alert events into Microsoft Sentinel using the CCF push model with DCE + DCR.
 
@@ -17199,7 +17199,7 @@ Use the following parameters to configure Red Sift to send events to Microsoft S
 
 **RedRays SAP Security Findings**
 
-**Supported by:**[RedRays, Inc.](https://redrays.io/)
+**Supported by:** [RedRays, Inc.](https://redrays.io/)
 
 Bring RedRays SAP security findings into Microsoft Sentinel. Review vulnerability assessments, ABAP code findings, BTP security, segregation of duties, profile parameter checks and password security in one workbook, with analytics rules for findings that need attention. RedRays pushes data on a schedule you choose through the Azure Monitor Logs Ingestion API and stays in your existing on-premises or cloud environment. This connector does not collect SAP Security Audit Log events or populate ABAPAuditLog. You need a RedRays license with Microsoft Sentinel integration. Azure ingestion and retention charges apply.
 
@@ -17246,7 +17246,7 @@ Open Manage solution to create the workbook and selected analytics rules from te
 
 **RSA ID Plus Admin Logs Connector**
 
-**Supported by:**[RSA Support Team](https://community.rsa.com/)
+**Supported by:** [RSA Support Team](https://community.rsa.com/)
 
 The RSA ID Plus AdminLogs Connector provides the capability to ingest [Cloud Admin Console Audit Events](https://community.rsa.com/s/article/Cloud-Administration-Event-Log-API-5d22ba17) into Microsoft Sentinel using Cloud Admin APIs.
 
@@ -17290,7 +17290,7 @@ Verify all the fields above were filled in correctly. Press Connect to start the
 
 **Rubrik Security Cloud data connector (using Azure Functions)**
 
-**Supported by:**[Rubrik](https://support.rubrik.com/)
+**Supported by:** [Rubrik](https://support.rubrik.com/)
 
 The Rubrik Security Cloud data connector enables security operations teams to integrate insights from Rubrik's Data Observability services into Microsoft Sentinel. The insights include identification of anomalous filesystem behavior associated with ransomware and mass deletion, assess the blast radius of a ransomware attack, and sensitive data operators to prioritize and more rapidly investigate potential incidents.
 
@@ -17303,7 +17303,7 @@ The Rubrik Security Cloud data connector enables security operations teams to in
 | `Rubrik_ThreatHunt_Data_CL` | Yes | Yes |
 | `Rubrik_Events_Data_CL` | Yes | Yes |
 
-**Data collection rule support:**[Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
+**Data collection rule support:** [Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
 
 **Prerequisites:**
 
@@ -17399,7 +17399,7 @@ NOTE: while adding webhooks for Anomaly Detection Analysis, Threat Hunt and Othe
 
 **Rubrik Security Cloud Protection Status (using Codeless Connector Framework)**
 
-**Supported by:**[Rubrik](https://support.rubrik.com/)
+**Supported by:** [Rubrik](https://support.rubrik.com/)
 
 The Rubrik Security Cloud Protection Status data connector allows you to ingest protection and compliance status information from RSC into Microsoft Sentinel.
 
@@ -17409,7 +17409,7 @@ The Rubrik Security Cloud Protection Status data connector allows you to ingest 
 | --- | --- | --- |
 | `RubrikProtectionStatus_CL` | Yes | Yes |
 
-**Data collection rule support:**[Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
+**Data collection rule support:** [Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
 
 **Setup Instructions:**
 
@@ -17439,7 +17439,7 @@ Click Connect to start data ingestion.
 
 **Rubrik Security Cloud Security Events (Push)**
 
-**Supported by:**[Rubrik](https://support.rubrik.com/)
+**Supported by:** [Rubrik](https://support.rubrik.com/)
 
 The Rubrik Security Cloud Security Events (Push) connector ingests security events from Rubrik Security Cloud into Microsoft Sentinel in real time using the Codeless Connector Framework (CCF) Push pattern. Rubrik Security Cloud webhooks authenticate with OAuth 2.0 and post events directly to the Azure Monitor Logs Ingestion API, with no intermediate compute to deploy or operate. Events are routed to per-category tables for anomalies, ransomware analysis, threat hunts, and all other events.
 
@@ -17452,7 +17452,7 @@ The Rubrik Security Cloud Security Events (Push) connector ingests security even
 | `Rubrik_ThreatHunt_Data_CL` | Yes | Yes |
 | `Rubrik_Events_Data_CL` | Yes | Yes |
 
-**Data collection rule support:**[Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
+**Data collection rule support:** [Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
 
 **Prerequisites:**
 
@@ -17511,7 +17511,7 @@ Scope each webhook's event-type and severity filters to the matching category so
 
 **SaaS Security**
 
-**Supported by:**[Valence Security](https://www.valencesecurity.com/contact-us)
+**Supported by:** [Valence Security](https://www.valencesecurity.com/contact-us)
 
 Connects the Valence SaaS security platform Azure Log Analytics via the REST API interface
 
@@ -17542,7 +17542,7 @@ As a Valence Security Platform admin, go to the [configuration screen](https://a
 
 **SailPoint Identity Security Cloud (via Codeless Connector Framework)**
 
-**Supported by:**[SailPoint](https://support.sailpoint.com/csm)
+**Supported by:** [SailPoint](https://support.sailpoint.com/csm)
 
 The [SailPoint](https://www.sailpoint.com/) Identity Security Cloud data connector provides the capability to ingest search events into Microsoft Sentinel through the REST API. The connector provides customers the ability to extract audit information from their Identity Security Cloud tenant. It supports connecting multiple SailPoint Identity Security Cloud tenants simultaneously - each identified by its unique Tenant ID and domain - making it easy to monitor multiple environments (production, demo, partner) from a single Microsoft Sentinel workspace. Refer to [SailPoint Developer Documentation](https://developer.sailpoint.com/docs/api/authentication/) for API authentication details.
 
@@ -17552,7 +17552,7 @@ The [SailPoint](https://www.sailpoint.com/) Identity Security Cloud data connect
 | --- | --- | --- |
 | `SailPointISC_Events_CL` | Yes | Yes |
 
-**Data collection rule support:**[Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
+**Data collection rule support:** [Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
 
 **Prerequisites:**
 
@@ -17589,7 +17589,7 @@ Add and manage connections to your SailPoint Identity Security Cloud tenants. Yo
 
 **Salesforce Audit Logs (via Codeless Connector Framework)**
 
-**Supported by:**[Microsoft Corporation](https://support.microsoft.com/)
+**Supported by:** [Microsoft Corporation](https://support.microsoft.com/)
 
 The Salesforce Audit Logs data connector provides the capability to ingest administrative changes and configuration modifications from your Salesforce org into Microsoft Sentinel through the REST API. The connector provides the ability to ingest [Setup Audit Trail](https://developer.salesforce.com/docs/atlas.en-us.object_reference.meta/object_reference/sforce_api_objects_setupaudittrail.htm) and [Login History](https://developer.salesforce.com/docs/atlas.en-us.object_reference.meta/object_reference/sforce_api_objects_loginhistory.htm) events into Microsoft Sentinel which track changes made to your org's configuration, helping you maintain security and compliance visibility.
 
@@ -17599,7 +17599,7 @@ The Salesforce Audit Logs data connector provides the capability to ingest admin
 | --- | --- | --- |
 | `SalesforceAuditTrailV2_CL` | Yes | Yes |
 
-**Data collection rule support:**[Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
+**Data collection rule support:** [Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
 
 **Prerequisites:**
 
@@ -17621,7 +17621,7 @@ Add, view, and delete Salesforce connections
 
 **Salesforce Marketing Cloud (via Codeless Connector Framework)**
 
-**Supported by:**[Microsoft Corporation](https://support.microsoft.com/)
+**Supported by:** [Microsoft Corporation](https://support.microsoft.com/)
 
 Collects audit events and security events from the Salesforce Marketing Cloud [Audit Trail API](https://developer.salesforce.com/docs/marketing/marketing-cloud/references/mc_rest_audit?meta=Summary). Provides visibility into user activities, system changes, and login events.
 
@@ -17651,7 +17651,7 @@ Add, view, and delete Salesforce connections
 
 **SalesForce Real-Time Event Monitoring Connector (via Codeless Connector Framework)**
 
-**Supported by:**[Microsoft Corporation](https://support.microsoft.com/)
+**Supported by:** [Microsoft Corporation](https://support.microsoft.com/)
 
 The Salesforce Real-Time Event Monitoring (RTEM) Connector provides the capability to ingest information about your Salesforce real time events using Object for Event Storage into Microsoft Sentinel through the REST API. The connector provides ability to review events in your org on an accelerated basis, get [real-time event data](https://developer.salesforce.com/docs/atlas.en-us.platform_events.meta/platform_events/platform_events_objects_monitoring.htm) for recent activity.
 
@@ -17661,7 +17661,7 @@ The Salesforce Real-Time Event Monitoring (RTEM) Connector provides the capabili
 | --- | --- | --- |
 | `SalesForceRealTimeEventMonitoring_CL` | Yes | Yes |
 
-**Data collection rule support:**[Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
+**Data collection rule support:** [Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
 
 **Prerequisites:**
 
@@ -17683,7 +17683,7 @@ Add, view, and delete Salesforce connections
 
 **Salesforce Service Cloud (via Codeless Connector Framework)**
 
-**Supported by:**[Microsoft Corporation](https://support.microsoft.com/)
+**Supported by:** [Microsoft Corporation](https://support.microsoft.com/)
 
 The Salesforce Service Cloud data connector provides the capability to ingest information about your Salesforce operational events into Microsoft Sentinel through the REST API. The connector provides ability to review events in your org on an accelerated basis, get [event log files](https://developer.salesforce.com/docs/atlas.en-us.api_rest.meta/api_rest/event_log_file_hourly_overview.htm) in hourly increments for recent activity.
 
@@ -17693,7 +17693,7 @@ The Salesforce Service Cloud data connector provides the capability to ingest in
 | --- | --- | --- |
 | `SalesforceServiceCloudV3_CL` | Yes | Yes |
 
-**Data collection rule support:**[Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
+**Data collection rule support:** [Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
 
 **Prerequisites:**
 
@@ -17715,7 +17715,7 @@ Add, view, and delete Salesforce connections
 
 **Samsung Knox Asset Intelligence**
 
-**Supported by:**[Samsung Electronics Co., Ltd.](https://www2.samsungknox.com/en/support)
+**Supported by:** [Samsung Electronics Co., Ltd.](https://www2.samsungknox.com/en/support)
 
 Samsung Knox Asset Intelligence Data Connector lets you centralize your mobile security events and logs in order to view customized insights using the Workbook template, and identify incidents based on Analytics Rules templates.
 
@@ -17725,7 +17725,7 @@ Samsung Knox Asset Intelligence Data Connector lets you centralize your mobile s
 | --- | --- | --- |
 | `Samsung_Knox_Audit_CL` | Yes | Yes |
 
-**Data collection rule support:**[Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
+**Data collection rule support:** [Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
 
 **Prerequisites:**
 
@@ -17783,7 +17783,7 @@ b. For Microsoft Sentinel DCE and DCR, refer to the information saved from STEP 
 
 **SAP BTP**
 
-**Supported by:**[Microsoft Corporation](https://azure.microsoft.com/support/)
+**Supported by:** [Microsoft Corporation](https://azure.microsoft.com/support/)
 
 SAP Business Technology Platform (SAP BTP) brings together data management, analytics, artificial intelligence, application development, automation, and integration in one, unified environment.
 
@@ -17793,7 +17793,7 @@ SAP Business Technology Platform (SAP BTP) brings together data management, anal
 | --- | --- | --- |
 | `SAPBTPAuditLog_CL` | Yes | Yes |
 
-**Data collection rule support:**[Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
+**Data collection rule support:** [Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
 
 **Prerequisites:**
 
@@ -17820,7 +17820,7 @@ Each row represents a connected subaccount
 
 **SAP Enterprise Threat Detection, cloud edition**
 
-**Supported by:**[SAP](https://support.sap.com/en/index.html)
+**Supported by:** [SAP](https://support.sap.com/en/index.html)
 
 The SAP Enterprise Threat Detection, cloud edition (ETD) data connector enables ingestion of security alerts from ETD into Microsoft Sentinel, supporting cross-correlation, alerting, and threat hunting.
 
@@ -17831,7 +17831,7 @@ The SAP Enterprise Threat Detection, cloud edition (ETD) data connector enables 
 | `SAPETDAlerts_CL` | Yes | Yes |
 | `SAPETDInvestigations_CL` | Yes | Yes |
 
-**Data collection rule support:**[Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
+**Data collection rule support:** [Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
 
 **Prerequisites:**
 
@@ -17861,7 +17861,7 @@ Each row represents a connected ETD account
 
 **SAP LogServ (RISE), S/4HANA Cloud private edition**
 
-**Supported by:**[SAP](https://support.sap.com/en/index.html)
+**Supported by:** [SAP](https://support.sap.com/en/index.html)
 
 SAP LogServ is an SAP Enterprise Cloud Services (ECS) service that collects, stores, and forwards logs from all SAP systems, applications, and ECS services used by a registered customer. This connector streams those logs to Microsoft Sentinel in near real time, complementing SAP application-layer detections with infrastructure logs such as HANA database, SAP Web Dispatcher, OS, DNS, and Azure network flows.
 
@@ -17873,7 +17873,7 @@ Standard log formats are automatically routed by the data collection rule to the
 | --- | --- | --- |
 | `SAPLogServ_CL` | Yes | Yes |
 
-**Data collection rule support:**[Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
+**Data collection rule support:** [Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
 
 **Prerequisites:**
 
@@ -17909,7 +17909,7 @@ Learn more from [this blog series](https://community.sap.com/t5/enterprise-resou
 
 **SAP S/4HANA Cloud Public Edition**
 
-**Supported by:**[SAP](https://support.sap.com/)
+**Supported by:** [SAP](https://support.sap.com/)
 
 The SAP S/4HANA Cloud Public Edition (GROW with SAP) data connector enables ingestion of SAP's security audit log into the Microsoft Sentinel Solution for SAP, supporting cross-correlation, alerting, and threat hunting. Looking for alternative authentication mechanisms? See [here](https://github.com/Azure-Samples/Sentinel-For-SAP-Community/tree/main/integration-artifacts).
 
@@ -17919,7 +17919,7 @@ The SAP S/4HANA Cloud Public Edition (GROW with SAP) data connector enables inge
 | --- | --- | --- |
 | [`ABAPAuditLog`](/en-us/azure/azure-monitor/reference/tables/ABAPAuditLog) | Yes | Yes |
 
-**Data collection rule support:**[Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
+**Data collection rule support:** [Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
 
 **Prerequisites:**
 
@@ -17952,7 +17952,7 @@ Each row represents a connected S/4HANA Cloud Public Edition system
 
 **SecurityBridge Solution for SAP**
 
-**Supported by:**[SecurityBridge](https://abap-experts.atlassian.net/servicedesk/customer/portal/1)
+**Supported by:** [SecurityBridge](https://abap-experts.atlassian.net/servicedesk/customer/portal/1)
 
 SecurityBridge enhances SAP security by integrating seamlessly with Microsoft Sentinel, enabling real-time monitoring and threat detection across SAP environments. This integration allows Security Operations Centers (SOCs) to consolidate SAP security events with other organizational data, providing a unified view of the threat landscape . Leveraging AI-powered analytics and Microsoft’s Security Copilot, SecurityBridge identifies sophisticated attack patterns and vulnerabilities within SAP applications, including ABAP code scanning and configuration assessments . The solution supports scalable deployments across complex SAP landscapes, whether on-premises, in the cloud, or hybrid environments . By bridging the gap between IT and SAP security teams, SecurityBridge empowers organizations to proactively detect, investigate, and respond to threats, enhancing overall security posture.
 
@@ -17962,7 +17962,7 @@ SecurityBridge enhances SAP security by integrating seamlessly with Microsoft Se
 | --- | --- | --- |
 | [`ABAPAuditLog`](/en-us/azure/azure-monitor/reference/tables/ABAPAuditLog) | Yes | Yes |
 
-**Data collection rule support:**[Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
+**Data collection rule support:** [Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
 
 **Prerequisites:**
 
@@ -17993,7 +17993,7 @@ Learn more from our KB Page https://abap-experts.atlassian.net/wiki/spaces/SB/pa
 
 **SecurityScorecard Factors (via Codeless Connector Framework)**
 
-**Supported by:**[SecurityScorecard](https://securityscorecard.com/company/contact-us)
+**Supported by:** [SecurityScorecard](https://securityscorecard.com/company/contact-us)
 
 The SecurityScorecard Factors (via Codeless Connector Framework) connector ingests company factor-score history into Microsoft Sentinel. Add one connection per SecurityScorecard portfolio you want to monitor — each connection is managed independently in the grid below. Raw rows land in `SecurityScorecardFactorHistory_CL`; query via the `SecurityScorecardFactor` parser to get day-over-day deltas with factor metadata, matching the legacy Function App schema.
 
@@ -18023,7 +18023,7 @@ Add one connection per SecurityScorecard portfolio. Each connection ingests the 
 
 **SecurityScorecard Issues (via Codeless Connector Framework)**
 
-**Supported by:**[SecurityScorecard](https://securityscorecard.com/company/contact-us)
+**Supported by:** [SecurityScorecard](https://securityscorecard.com/company/contact-us)
 
 The SecurityScorecard Issues (via Codeless Connector Framework) connector ingests issue history events from the companies in a SecurityScorecard portfolio into Microsoft Sentinel. Add one connection per portfolio you want to monitor — each connection is managed independently in the grid below. Replaces the Function App connector.
 
@@ -18033,7 +18033,7 @@ The SecurityScorecard Issues (via Codeless Connector Framework) connector ingest
 | --- | --- | --- |
 | `SecurityScorecardIssuesHistory_CL` | Yes | Yes |
 
-**Data collection rule support:**[Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
+**Data collection rule support:** [Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
 
 **Prerequisites:**
 
@@ -18053,7 +18053,7 @@ Add one connection per SecurityScorecard portfolio. Each connection ingests the 
 
 **SecurityScorecard Ratings (via Codeless Connector Framework)**
 
-**Supported by:**[SecurityScorecard](https://securityscorecard.com/company/contact-us)
+**Supported by:** [SecurityScorecard](https://securityscorecard.com/company/contact-us)
 
 The SecurityScorecard Ratings (via Codeless Connector Framework) connector ingests overall company score history into Microsoft Sentinel. Add one connection per SecurityScorecard portfolio you want to monitor — each connection is managed independently in the grid below. Raw daily score rows land in `SecurityScorecardRatingsHistory_CL`; query via the `SecurityScorecardRatings` parser for day-over-day deltas matching the legacy Function App schema.
 
@@ -18083,7 +18083,7 @@ Add one connection per SecurityScorecard portfolio. Each connection ingests the 
 
 **Semperis Lightning (via Codeless Connector Framework)**
 
-**Supported by:**[Semperis](https://www.semperis.com/support/)
+**Supported by:** [Semperis](https://www.semperis.com/support/)
 
 The [Semperis Lightning](https://www.semperis.com/platform/) connector uses the Codeless Connector Framework to ingest Semperis Lightning identity security data into Microsoft Sentinel. One configured instance represents one Semperis zone/API-key pair and deploys one RestApiPoller per supported stream into dedicated `*V2_CL` tables, so it can run alongside the Azure Functions connector.
 
@@ -18116,7 +18116,7 @@ This candidate uses the CCF multi-instance grid/context-pane pattern. Each insta
 
 **Semperis Lightning Logs**
 
-**Supported by:**[Semperis](https://www.semperis.com/support/)
+**Supported by:** [Semperis](https://www.semperis.com/support/)
 
 The [Semperis Lightning](https://www.semperis.com/platform/) connector uses Azure Functions to ingest Semperis Lightning identity security data into Microsoft Sentinel. The connector deploys an Azure Function and collects data into custom Log Analytics tables for investigation and threat hunting.
 
@@ -18167,7 +18167,7 @@ Ensure the workspace is added to Microsoft Sentinel before deploying the connect
 
 **SentinelOne (via Codeless Connector Framework)**
 
-**Supported by:**[Microsoft Corporation](https://support.microsoft.com/)
+**Supported by:** [Microsoft Corporation](https://support.microsoft.com/)
 
 The [SentinelOne](https://usea1-nessat.sentinelone.net/api-doc/overview) data connector allows ingesting logs from the SentinelOne API into Microsoft Sentinel. The data connector is built on Microsoft Sentinel Codeless Connector Framework. It uses the SentinelOne API to fetch logs and it supports DCR-based [ingestion time transformations](/en-us/azure/azure-monitor/logs/custom-logs-overview) that parses the received security data into a custom table so that queries don't need to parse it again, thus resulting in better performance.
 
@@ -18181,7 +18181,7 @@ The [SentinelOne](https://usea1-nessat.sentinelone.net/api-doc/overview) data co
 | `SentinelOneThreats_CL` | Yes | Yes |
 | `SentinelOneAlerts_CL` | Yes | Yes |
 
-**Data collection rule support:**[Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
+**Data collection rule support:** [Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
 
 **Setup Instructions:**
 
@@ -18195,7 +18195,7 @@ Configuration steps for the SentinelOne API Follow the instructions to obtain th
 
 **SentinelOne V2 (via Codeless Connector Framework)**
 
-**Supported by:**[Microsoft Corporation](https://support.microsoft.com/)
+**Supported by:** [Microsoft Corporation](https://support.microsoft.com/)
 
 The SentinelOne V2 data connector ingests Activities, Agents, Groups and Threats logs from the SentinelOne REST API, and security alerts from the SentinelOne Unified Alert Management (UAM) GraphQL API, into Microsoft Sentinel. It is built on the Microsoft Sentinel Codeless Connector Framework and uses DCR-based ingestion-time transformations. See: [SentinelOne UAM GraphQL API](https://usea1-partners.sentinelone.net/soc-docs/en/unified-alert-management-graphql-api.html)
 
@@ -18209,7 +18209,7 @@ The SentinelOne V2 data connector ingests Activities, Agents, Groups and Threats
 | `SentinelOneThreats_CL` | Yes | Yes |
 | `SentinelOneAlertsV2_CL` | Yes | Yes |
 
-**Data collection rule support:**[Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
+**Data collection rule support:** [Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
 
 **Setup Instructions:**
 
@@ -18227,7 +18227,7 @@ Configuration steps for the SentinelOne API Follow the instructions below to obt
 
 **Seraphic Web Security**
 
-**Supported by:**[Seraphic Security](https://seraphicsecurity.com/)
+**Supported by:** [Seraphic Security](https://seraphicsecurity.com/)
 
 The Seraphic Web Security data connector provides the capability to ingest [Seraphic Web Security](https://seraphicsecurity.com/) events and alerts into Microsoft Sentinel.
 
@@ -18251,7 +18251,7 @@ Please insert the integration name, the Seraphic integration URL and your worksp
 
 **ServiceNow CMDB (via Codeless Connector Framework)**
 
-**Supported by:**[Microsoft Corporation](https://support.microsoft.com/)
+**Supported by:** [Microsoft Corporation](https://support.microsoft.com/)
 
 The [ServiceNow CMDB Data Connector](https://www.servicenow.com/) allows ingesting Configuration Management Database (CMDB) and Asset Management records from ServiceNow into Microsoft Sentinel. This connector retrieves multiple records from the ServiceNow Table API for specified tables including Asset Management (alm\_asset), Configuration Items (cmdb\_ci), Computer CIs (cmdb\_ci\_computer), and Server CIs (cmdb\_ci\_server). This connector is built on the Microsoft Sentinel Codeless Connector Framework and supports DCR-based ingestion time transformations for efficient query execution. Refer to [ServiceNow Table API documentation](https://www.servicenow.com/docs/r/api-reference/rest-apis/c_TableAPI.html?section=c_TableAPI) for more information.
 
@@ -18277,7 +18277,7 @@ Configure your ServiceNow instance connection and select a CMDB table to collect
 
 **SilentPush Feeds**
 
-**Supported by:**[SilentPush](https://www.silentpush.com/contact/)
+**Supported by:** [SilentPush](https://www.silentpush.com/contact/)
 
 Native codeless data connector for monitoring Silent Push threat actor feeds. Supports feed exports in CSV format with a header row (e.g. `*_enriched.csv`). Not compatible with headerless plaintext indicator lists (e.g. `*_ips.txt`, `*_domains.txt`) -- use the SilentPush Export Enrichment playbooks for those instead. The feed is polled once every 24 hours and each poll ingests the full export, so the same indicator can appear once per day. To get the latest row per indicator, use `SLP_Feeds_CL | summarize arg_max(TimeGenerated, *) by indicator`. The SLP\_Feeds\_CL table uses the workspace's retention settings. If you change the table's retention by hand, reconnecting the connector resets it to the workspace default.
 
@@ -18306,7 +18306,7 @@ In order to start collecting Silent Push feeds, please provide the required info
 
 **Silverfort Admin Console**
 
-**Supported by:**[Silverfort](https://support.silverfort.com/hc/en-us)
+**Supported by:** [Silverfort](https://support.silverfort.com/hc/en-us)
 
 The [Silverfort](https://silverfort.com) ITDR Admin Console connector solution allows ingestion of Silverfort events and logging into Microsoft Sentinel. Silverfort provides syslog based events and logging using Common Event Format (CEF). By forwarding your Silverfort ITDR Admin Console CEF data into Microsoft Sentinel, you can take advantage of Sentinels's search & correlation, alerting, and threat intelligence enrichment on Silverfort data. Please contact Silverfort or consult the Silverfort documentation for more information.
 
@@ -18316,7 +18316,7 @@ The [Silverfort](https://silverfort.com) ITDR Admin Console connector solution a
 | --- | --- | --- |
 | [`CommonSecurityLog`](/en-us/azure/azure-monitor/reference/tables/CommonSecurityLog) | Yes | Yes |
 
-**Data collection rule support:**[Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
+**Data collection rule support:** [Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
 
 **Setup Instructions:**
 
@@ -18366,7 +18366,7 @@ Make sure to configure the machine's security according to your organization's s
 
 **SlackAudit (via Codeless Connector Framework)**
 
-**Supported by:**[Microsoft Corporation](https://support.microsoft.com/)
+**Supported by:** [Microsoft Corporation](https://support.microsoft.com/)
 
 The SlackAudit data connector provides the capability to ingest [Slack Audit logs](https://api.slack.com/admins/audit-logs) into Microsoft Sentinel through the REST API. Refer to [API documentation](https://api.slack.com/admins/audit-logs-call) for more information.
 
@@ -18376,7 +18376,7 @@ The SlackAudit data connector provides the capability to ingest [Slack Audit log
 | --- | --- | --- |
 | `SlackAuditV2_CL` | Yes | Yes |
 
-**Data collection rule support:**[Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
+**Data collection rule support:** [Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
 
 **Prerequisites:**
 
@@ -18394,7 +18394,7 @@ To ingest data from SlackAudit to Microsoft Sentinel, you have to click on Add D
 
 **Snowflake (via Codeless Connector Framework)**
 
-**Supported by:**[Microsoft Corporation](https://support.microsoft.com/)
+**Supported by:** [Microsoft Corporation](https://support.microsoft.com/)
 
 The Snowflake data connector provides the capability to ingest Snowflake [Login History Logs](https://docs.snowflake.com/en/sql-reference/account-usage/login_history), [Query History Logs](https://docs.snowflake.com/en/sql-reference/account-usage/query_history), [User-Grant Logs](https://docs.snowflake.com/en/sql-reference/account-usage/grants_to_users), [Role-Grant Logs](https://docs.snowflake.com/en/sql-reference/account-usage/grants_to_roles), [Load History Logs](https://docs.snowflake.com/en/sql-reference/account-usage/load_history), [Materialized View Refresh History Logs](https://docs.snowflake.com/en/sql-reference/account-usage/materialized_view_refresh_history), [Roles Logs](https://docs.snowflake.com/en/sql-reference/account-usage/roles), [Tables Logs](https://docs.snowflake.com/en/sql-reference/account-usage/tables), [Table Storage Metrics Logs](https://docs.snowflake.com/en/sql-reference/account-usage/table_storage_metrics), [Users Logs](https://docs.snowflake.com/en/sql-reference/account-usage/users) into Microsoft Sentinel using the Snowflake SQL API. Refer to [Snowflake SQL API documentation](https://docs.snowflake.com/en/developer-guide/sql-api/reference) for more information.
 
@@ -18413,7 +18413,7 @@ The Snowflake data connector provides the capability to ingest Snowflake [Login 
 | `SnowflakeTableStorageMetricsV3_CL` | Yes | Yes |
 | `SnowflakeUsersV3_CL` | Yes | Yes |
 
-**Data collection rule support:**[Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
+**Data collection rule support:** [Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
 
 **Setup Instructions:**
 
@@ -18436,7 +18436,7 @@ For detailed instructions on retrieving the Account Identifier and configuring S
 
 **SOC Prime Platform Audit Logs Data Connector**
 
-**Supported by:**[SOC Prime](https://socprime.atlassian.net/servicedesk/customer/portal/1)
+**Supported by:** [SOC Prime](https://socprime.atlassian.net/servicedesk/customer/portal/1)
 
 The [SOC Prime Audit Logs](https://tdm.socprime.com/login) data connector allows ingesting logs from the SOC Prime Platform API into Microsoft Sentinel. The data connector is built on Microsoft Sentinel Codeless Connector Framework. It uses the SOC Prime Platform API to fetch SOC Prime platform audit logs and it supports DCR-based [ingestion time transformations](/en-us/azure/azure-monitor/logs/custom-logs-overview) that parses the received security data into a custom table, thus resulting in better performance.
 
@@ -18446,7 +18446,7 @@ The [SOC Prime Audit Logs](https://tdm.socprime.com/login) data connector allows
 | --- | --- | --- |
 | `SOCPrimeAuditLogs_CL` | Yes | Yes |
 
-**Data collection rule support:**[Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
+**Data collection rule support:** [Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
 
 **Setup Instructions:**
 
@@ -18466,7 +18466,7 @@ Retrieve API Key
 
 **SonicWall Cloud Secure Edge Events**
 
-**Supported by:**[SonicWall](https://www.sonicwall.com/support)
+**Supported by:** [SonicWall](https://www.sonicwall.com/support)
 
 The SonicWall Cloud Secure Edge (CSE) connector ingests CSE events (sign-ins, private access, device trust, Internet Access, malware protection, and Command Center sign-ins) from the CSE events API into the `CSEEvents_CL` table, using the Codeless Connector Framework. Events are polled every 5 minutes and usually reach Microsoft Sentinel within 10 minutes.
 
@@ -18499,7 +18499,7 @@ Select the Command Center region, enter the CSE API key, and select Connect.
 
 **Sonrai Data Connector**
 
-**Supported by:**[N/A](https://sonraisecurity.com/contact/)
+**Supported by:** [N/A](https://sonraisecurity.com/contact/)
 
 Use this data connector to integrate with Sonrai Security and get Sonrai tickets sent directly to Microsoft Sentinel.
 
@@ -18525,7 +18525,7 @@ Use this data connector to integrate with Sonrai Security and get Sonrai tickets
 
 **Sophos Endpoint Protection (via Codeless Connector Framework)**
 
-**Supported by:**[Microsoft Corporation](https://support.microsoft.com/)
+**Supported by:** [Microsoft Corporation](https://support.microsoft.com/)
 
 The [Sophos Endpoint Protection](https://www.sophos.com/en-us/products/endpoint-antivirus.aspx) data connector provides the capability to ingest [Sophos events](https://developer.sophos.com) and [Sophos alerts](https://developer.sophos.com) into Microsoft Sentinel. Refer to [Sophos Central Admin documentation](https://docs.sophos.com/central/Customer/help/en-us/central/Customer/concepts/Logs.html) for more information.
 
@@ -18535,7 +18535,7 @@ The [Sophos Endpoint Protection](https://www.sophos.com/en-us/products/endpoint-
 | --- | --- | --- |
 | `SophosEPEvents_CL` | Yes | Yes |
 
-**Data collection rule support:**[Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
+**Data collection rule support:** [Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
 
 **Prerequisites:**
 
@@ -18553,7 +18553,7 @@ Follow [Sophos instructions](https://developer.sophos.com/getting-started-tenant
 
 **StealthTalk Anomalous Authentication**
 
-**Supported by:**[StealthTalk Support](https://stealthtalk.com/contact-us)
+**Supported by:** [StealthTalk Support](https://stealthtalk.com/contact-us)
 
 The StealthTalk Anomalous Authentication connector ingests four classes of anomalous user-authentication events from the StealthTalk Enterprise messenger into a custom Log Analytics table via the Logs Ingestion API.
 
@@ -18583,9 +18583,9 @@ Events:
 
 When the Solution is installed via the Microsoft Sentinel Content Hub, the following resources are deployed automatically into the workspace's resource group:
 
-1. **Custom log table**`StealthTalkAnomalousAuth_CL` (21-field stream).
-2. **Data Collection Endpoint**`StealthTalk-Sentinel-DCE`.
-3. **Data Collection Rule**`StealthTalk-Sentinel-DCR` with `Custom-StealthTalkAnomalousAuth_CL` stream declaration and a one-to-one transform.
+1. **Custom log table** `StealthTalkAnomalousAuth_CL` (21-field stream).
+2. **Data Collection Endpoint** `StealthTalk-Sentinel-DCE`.
+3. **Data Collection Rule** `StealthTalk-Sentinel-DCR` with `Custom-StealthTalkAnomalousAuth_CL` stream declaration and a one-to-one transform.
 4. **ASIM Authentication 0.1.3 parsers** as workspace saved-search functions: `vimAuthenticationStealthTalk` (filtering) and `ASimAuthenticationStealthTalk` (non-filtering).
 5. **`imAuthentication` extension parser** that registers the StealthTalk source in the workspace ASIM Authentication union (overrides Microsoft's `imAuthentication` saved-search to include the StealthTalk vim parser).
 6. **`ASimDisabledParsers` watchlist** + Microsoft Sentinel onboarding state (idempotent).
@@ -18641,7 +18641,7 @@ In the Microsoft Sentinel **Content hub, open the StealthTalk Anomalous Authenti
 
 **Symantec Integrated Cyber Defense Exchange**
 
-**Supported by:**[Microsoft Corporation](https://support.microsoft.com/)
+**Supported by:** [Microsoft Corporation](https://support.microsoft.com/)
 
 Symantec ICDx connector allows you to easily connect your Symantec security solutions logs with Microsoft Sentinel, to view dashboards, create custom alerts, and improve investigation. This gives you more insight into your organization’s network and improves your security operation capabilities.
 
@@ -18673,7 +18673,7 @@ Symantec ICDx connector allows you to easily connect your Symantec security solu
 
 **Synqly Integration Connector**
 
-**Supported by:**[Synqly](http://www.synqly.com/support)
+**Supported by:** [Synqly](http://www.synqly.com/support)
 
 The [Synqly](https://synqly.com) connector provides the capability to push security events and asset entities from Synqly integrations into Microsoft Sentinel using the Azure Logs Ingestion API. Records are automatically normalized to ASIM (Advanced Security Information Model) tables for use with Microsoft Sentinel analytics, workbooks, and hunting queries.
 
@@ -18727,7 +18727,7 @@ Go to **Microsoft Sentinel &gt; Analytics &gt; Rule templates, find Synqly Alert
 
 **Syslog via AMA**
 
-**Supported by:**[Microsoft Corporation](https://support.microsoft.com/)
+**Supported by:** [Microsoft Corporation](https://support.microsoft.com/)
 
 Syslog is an event logging protocol that is common to Linux. Applications will send messages that may be stored on the local machine or delivered to a Syslog collector. When the Agent for Linux is installed, it configures the local Syslog daemon to forward messages to the agent. The agent then sends the message to the workspace.
 
@@ -18739,11 +18739,11 @@ Syslog is an event logging protocol that is common to Linux. Applications will s
 | --- | --- | --- |
 | [`Syslog`](/en-us/azure/azure-monitor/reference/tables/Syslog) | Yes | Yes |
 
-**Data collection rule support:**[Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
+**Data collection rule support:** [Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
 
 **Talon Insights**
 
-**Supported by:**[Talon Security](https://talon-sec.com/contact/)
+**Supported by:** [Talon Security](https://talon-sec.com/contact/)
 
 The Talon Security Logs connector allows you to easily connect your Talon events and audit logs with Microsoft Sentinel, to view dashboards, create custom alerts, and improve investigation.
 
@@ -18764,7 +18764,7 @@ Please note the values below and follow the instructions [here](https://docs.con
 
 **Tanium's CCF Push Connector**
 
-**Supported by:**[Tanium Inc.](https://www.tanium.com/contact-us/)
+**Supported by:** [Tanium Inc.](https://www.tanium.com/contact-us/)
 
 This data feeds Microsoft Sentinel workbooks and playbooks so analysts can enrich incidents, visualize endpoint risk and health, and automate investigation and response workflows. For more details about Tanium, head to https://www.tanium.com/contact-us/
 
@@ -18783,7 +18783,7 @@ This data feeds Microsoft Sentinel workbooks and playbooks so analysts can enric
 | `TaniumSCCMClientHealth_CL` | Yes | Yes |
 | `TaniumThreatResponse_CL` | Yes | Yes |
 
-**Data collection rule support:**[Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
+**Data collection rule support:** [Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
 
 **Prerequisites:**
 
@@ -18829,7 +18829,7 @@ After you've successfully deployed the data connector in Azure, create the requi
 
 **Team Cymru Scout Data Connector (using Azure Functions)**
 
-**Supported by:**[Team Cymru](https://www.team-cymru.com/contact-us)
+**Supported by:** [Team Cymru](https://www.team-cymru.com/contact-us)
 
 The [TeamCymruScout](https://scout.cymru.com/) Data Connector allows users to bring Team Cymru Scout IP, domain and account usage data in Microsoft Sentinel for enrichment.
 
@@ -18884,7 +18884,7 @@ This integration requires an App registration in the Azure portal. Follow the st
 5. Select **Register** to complete the initial app registration.
 6. When registration finishes, the Azure portal displays the app registration's Overview pane. You see the **Application (client) ID and Tenant ID**. The client ID and Tenant ID is required as configuration parameters for the execution of TeamCymruScout Data Connector.
 
-**Reference link:**[/azure/active-directory/develop/quickstart-register-app](/en-us/azure/active-directory/develop/quickstart-register-app)
+**Reference link:** [/azure/active-directory/develop/quickstart-register-app](/en-us/azure/active-directory/develop/quickstart-register-app)
 
 STEP 3 - Add a client secret for application in Microsoft Entra ID
 
@@ -18897,7 +18897,7 @@ Sometimes called an application password, a client secret is a string value requ
 5. Select **Add**.
 6. *Record the secret's value for use in your client application code. This secret value is never displayed again after you leave this page.* The secret value is required as configuration parameter for the execution of TeamCymruScout Data Connector.
 
-**Reference link:**[/azure/active-directory/develop/quickstart-register-app#add-a-client-secret](/en-us/azure/active-directory/develop/quickstart-register-app#add-a-client-secret)
+**Reference link:** [/azure/active-directory/develop/quickstart-register-app#add-a-client-secret](/en-us/azure/active-directory/develop/quickstart-register-app#add-a-client-secret)
 
 STEP 4 - Get Object ID of your application in Microsoft Entra ID
 
@@ -18921,7 +18921,7 @@ Follow the steps in this section to assign the role:
 6. Click on **add members and type your app name** that you have created and select it.
 7. Now click on **Review + assign and then again click on Review + assign**.
 
-**Reference link:**[/azure/role-based-access-control/role-assignments-portal](/en-us/azure/role-based-access-control/role-assignments-portal)
+**Reference link:** [/azure/role-based-access-control/role-assignments-portal](/en-us/azure/role-based-access-control/role-assignments-portal)
 
 STEP 6 - Upload csv with indictaors in Watchlist
 
@@ -18934,7 +18934,7 @@ Follow the steps in this section to upload csv containing indicators in watchlis
 5. Once validation is successful, click on **Update**.
 6. Follow the same steps to update *TeamCymruScoutIPData* watchlist for ip indicators.
 
-**Reference link:**[Bulk update a watchlist](/en-us/azure/sentinel/watchlists-manage#bulk-update-a-watchlist)
+**Reference link:** [Bulk update a watchlist](/en-us/azure/sentinel/watchlists-manage#bulk-update-a-watchlist)
 
 STEP 7 - Choose ONE from the following two deployment options to deploy the connector and the associated Azure Function
 
@@ -18989,7 +18989,7 @@ Use the following step-by-step instructions to deploy the TeamCymruScout data co
 
 **Tenable Identity Exposure**
 
-**Supported by:**[Tenable](https://www.tenable.com/support/technical-support)
+**Supported by:** [Tenable](https://www.tenable.com/support/technical-support)
 
 Tenable Identity Exposure connector allows Indicators of Exposure, Indicators of Attack and trailflow logs to be ingested into Microsoft Sentinel.The different work books and data parsers allow you to more easily manipulate logs and monitor your Active Directory environment. The analytic templates allow you to automate responses regarding different events, exposures and attacks.
 
@@ -18999,7 +18999,7 @@ Tenable Identity Exposure connector allows Indicators of Exposure, Indicators of
 | --- | --- | --- |
 | `Tenable_IE_CL` | Yes | Yes |
 
-**Data collection rule support:**[Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
+**Data collection rule support:** [Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
 
 **Prerequisites:**
 
@@ -19085,7 +19085,7 @@ You should now be able to receive logs in the *Tenable\_IE\_CL* table, logs data
 
 **Tenable Vulnerability Management (using Azure Functions)**
 
-**Supported by:**[Tenable](https://www.tenable.com/support/technical-support)
+**Supported by:** [Tenable](https://www.tenable.com/support/technical-support)
 
 The TVM data connector provides the ability to ingest Asset, Vulnerability, Compliance, WAS assets and WAS vulnerabilities data into Microsoft Sentinel using TVM REST APIs. Refer to [API documentation](https://developer.tenable.com/reference) for more information. The connector provides the ability to get data which helps to examine potential security risks, get insight into your computing assets, diagnose configuration problems and more
 
@@ -19099,7 +19099,7 @@ The TVM data connector provides the ability to ingest Asset, Vulnerability, Comp
 | `Tenable_WAS_Asset_CL` | Yes | Yes |
 | `Tenable_WAS_Vuln_CL` | Yes | Yes |
 
-**Data collection rule support:**[Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
+**Data collection rule support:** [Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
 
 **Prerequisites:**
 
@@ -19131,7 +19131,7 @@ This integration requires an App registration in the Azure portal. Follow the st
 5. Select **Register** to complete the initial app registration.
 6. When registration finishes, the Azure portal displays the app registration's Overview pane. You see the **Application (client) ID and Tenant ID**. The client ID and Tenant ID is required as configuration parameters for the execution of TenableVM Data Connector.
 
-**Reference link:**[/azure/active-directory/develop/quickstart-register-app](/en-us/azure/active-directory/develop/quickstart-register-app)
+**Reference link:** [/azure/active-directory/develop/quickstart-register-app](/en-us/azure/active-directory/develop/quickstart-register-app)
 
 STEP 3 - Add a client secret for application in Microsoft Entra ID
 
@@ -19144,7 +19144,7 @@ Sometimes called an application password, a client secret is a string value requ
 5. Select **Add**.
 6. *Record the secret's value for use in your client application code. This secret value is never displayed again after you leave this page.* The secret value is required as configuration parameter for the execution of TenableVM Data Connector.
 
-**Reference link:**[/azure/active-directory/develop/quickstart-register-app#add-a-client-secret](/en-us/azure/active-directory/develop/quickstart-register-app#add-a-client-secret)
+**Reference link:** [/azure/active-directory/develop/quickstart-register-app#add-a-client-secret](/en-us/azure/active-directory/develop/quickstart-register-app#add-a-client-secret)
 
 STEP 4 - Get Object ID of your application in Microsoft Entra ID
 
@@ -19164,7 +19164,7 @@ Use this method for automated deployment of the TenableVM Vulnerability Manageme
 
 1. Click the **Deploy to Azure** button below.
 
-    [aka.ms](https://aka.ms/sentinel-TenableVM-azuredeploy)[aka.ms](https://aka.ms/sentinel-TenableVM-azuredeploy-gov)
+    [aka.ms](https://aka.ms/sentinel-TenableVM-azuredeploy) [aka.ms](https://aka.ms/sentinel-TenableVM-azuredeploy-gov)
 2. Select the preferred **Subscription, Resource Group, FunctionApp Name and Location**.
 3. Enter the below information :
 
@@ -19284,7 +19284,7 @@ Use the following step-by-step instructions to deploy the TenableVM Vulnerabilit
 
 **Tenant-based Microsoft Defender for Cloud**
 
-**Supported by:**[Microsoft Corporation](https://support.microsoft.com/)
+**Supported by:** [Microsoft Corporation](https://support.microsoft.com/)
 
 Microsoft Defender for Cloud is a security management tool that allows you to detect and quickly respond to threats across Azure, hybrid, and multi-cloud workloads. This connector allows you to stream your MDC security alerts from Microsoft 365 Defender into Microsoft Sentinel, so you can can leverage the advantages of XDR correlations connecting the dots across your cloud resources, devices and identities and view the data in workbooks, queries and investigate and respond to incidents. For more information, see the [Microsoft Sentinel documentation](https://go.microsoft.com/fwlink/p/?linkid=2269832&amp;wt.mc_id=sentinel_dataconnectordocs_content_cnl_csasci).
 
@@ -19294,7 +19294,7 @@ Microsoft Defender for Cloud is a security management tool that allows you to de
 | --- | --- | --- |
 | [`SecurityAlert`](/en-us/azure/azure-monitor/reference/tables/SecurityAlert) | Yes | Yes |
 
-**Data collection rule support:**[Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
+**Data collection rule support:** [Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
 
 **Setup Instructions:**
 
@@ -19306,7 +19306,7 @@ Your Microsoft Defender for Cloud alerts are connected to stream through the Mic
 
 **TheHive (via Codeless Connector Framework)**
 
-**Supported by:**[Microsoft Corporation](https://support.microsoft.com/)
+**Supported by:** [Microsoft Corporation](https://support.microsoft.com/)
 
 The TheHive data connector provides the capability to ingest [TheHive](https://thehive-project.org/) security incident response platform data into Microsoft Sentinel through the REST API. Refer to [API documentation](https://docs.thehive-project.org/thehive/legacy/thehive3/api/api-guide/) for more information. The connector provides the ability to get cases, tasks, and alerts from TheHive and visualize them in Microsoft Sentinel.
 
@@ -19340,7 +19340,7 @@ Add independent TheHive connections. Select one or more connections to delete th
 
 **Theom**
 
-**Supported by:**[Microsoft](https://support.microsoft.com/)
+**Supported by:** [Microsoft](https://support.microsoft.com/)
 
 Theom Data Connector enables organizations to connect their Theom environment to Microsoft Sentinel. This solution enables users to receive alerts on data security risks, create and enrich incidents, check statistics and trigger SOAR playbooks in Microsoft Sentinel
 
@@ -19366,7 +19366,7 @@ Theom Data Connector enables organizations to connect their Theom environment to
 
 **Theom (via Codeless Connector Framework)**
 
-**Supported by:**[Microsoft](https://support.microsoft.com/)
+**Supported by:** [Microsoft](https://support.microsoft.com/)
 
 Theom Data Connector enables organizations to connect their Theom environment to Microsoft Sentinel. This solution enables users to receive alerts on data security risks, create and enrich incidents, check statistics and trigger SOAR playbooks in Microsoft Sentinel.
 
@@ -19477,7 +19477,7 @@ Then click **SAVE SETTINGS** in Theom.
 
 **Thinkst Canary**
 
-**Supported by:**[Thinkst Applied Research](https://canary.tools/)
+**Supported by:** [Thinkst Applied Research](https://canary.tools/)
 
 The Thinkst Canary connector allows you to ingest security incidents from your Thinkst Canary honeypot network into Microsoft Sentinel. Canary devices detect unauthorized access attempts including SSH logins, RDP sessions, HTTP requests, database queries, file share access, and Canarytoken triggers. This connector automatically pulls all incident data for analysis and alerting.
 
@@ -19487,7 +19487,7 @@ The Thinkst Canary connector allows you to ingest security incidents from your T
 | --- | --- | --- |
 | `ThinkstCanaryIncidents_CL` | Yes | Yes |
 
-**Data collection rule support:**[Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
+**Data collection rule support:** [Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
 
 **Prerequisites:**
 
@@ -19505,7 +19505,7 @@ Provide your Thinkst Canary Console domain (e.g. 'yourhash' from yourhash.canary
 
 **Threat intelligence - TAXII**
 
-**Supported by:**[Microsoft Corporation](https://support.microsoft.com/)
+**Supported by:** [Microsoft Corporation](https://support.microsoft.com/)
 
 Microsoft Sentinel integrates with TAXII 2.0 and 2.1 data sources to enable monitoring, alerting, and hunting using your threat intelligence. Use this connector to send the supported STIX object types from TAXII servers to Microsoft Sentinel. Threat indicators can include IP addresses, domains, URLs, and file hashes. For more information, see the [Microsoft Sentinel documentation &gt;](https://go.microsoft.com/fwlink/p/?linkid=2224105&amp;wt.mc_id=sentinel_dataconnectordocs_content_cnl_csasci).
 
@@ -19515,11 +19515,11 @@ Microsoft Sentinel integrates with TAXII 2.0 and 2.1 data sources to enable moni
 | --- | --- | --- |
 | [`ThreatIntelligenceIndicator`](/en-us/azure/azure-monitor/reference/tables/ThreatIntelligenceIndicator) | Yes | No |
 
-**Data collection rule support:**[Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
+**Data collection rule support:** [Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
 
 **Threat Intelligence Platforms**
 
-**Supported by:**[Microsoft Corporation](https://support.microsoft.com/)
+**Supported by:** [Microsoft Corporation](https://support.microsoft.com/)
 
 Microsoft Sentinel integrates with Microsoft Graph Security API data sources to enable monitoring, alerting, and hunting using your threat intelligence. Use this connector to send threat indicators to Microsoft Sentinel from your Threat Intelligence Platform (TIP), such as Threat Connect, Palo Alto Networks MindMeld, MISP, or other integrated applications. Threat indicators can include IP addresses, domains, URLs, and file hashes. For more information, see the [Microsoft Sentinel documentation &gt;](https://go.microsoft.com/fwlink/p/?linkid=2223729&amp;wt.mc_id=sentinel_dataconnectordocs_content_cnl_csasci).
 
@@ -19529,11 +19529,11 @@ Microsoft Sentinel integrates with Microsoft Graph Security API data sources to 
 | --- | --- | --- |
 | [`ThreatIntelligenceIndicator`](/en-us/azure/azure-monitor/reference/tables/ThreatIntelligenceIndicator) | Yes | No |
 
-**Data collection rule support:**[Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
+**Data collection rule support:** [Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
 
 **Threat Intelligence Upload API (Preview)**
 
-**Supported by:**[Microsoft Corporation](https://support.microsoft.com/)
+**Supported by:** [Microsoft Corporation](https://support.microsoft.com/)
 
 Microsoft Sentinel offers a data plane API to bring in threat intelligence from your Threat Intelligence Platform (TIP), such as Threat Connect, Palo Alto Networks MineMeld, MISP, or other integrated applications. Threat indicators can include IP addresses, domains, URLs, file hashes and email addresses. For more information, see the [Microsoft Sentinel documentation](https://go.microsoft.com/fwlink/p/?linkid=2269830&amp;wt.mc_id=sentinel_dataconnectordocs_content_cnl_csasci).
 
@@ -19543,7 +19543,7 @@ Microsoft Sentinel offers a data plane API to bring in threat intelligence from 
 | --- | --- | --- |
 | [`ThreatIntelligenceIndicator`](/en-us/azure/azure-monitor/reference/tables/ThreatIntelligenceIndicator) | Yes | No |
 
-**Data collection rule support:**[Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
+**Data collection rule support:** [Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
 
 **Setup Instructions:**
 
@@ -19581,7 +19581,7 @@ Body: The body is a JSON object containing an array of STIX objects.
 
 **Transmit Security Data Connector (via Codeless Connector Framework)**
 
-**Supported by:**[Transmit Security](https://transmitsecurity.com/support)
+**Supported by:** [Transmit Security](https://transmitsecurity.com/support)
 
 The [Transmit Security](https://transmitsecurity.com/) data connector provides the capability to ingest Transmit Security activity events into Microsoft Sentinel through the REST API. Refer to API documentation for more information. The connector provides the ability to get events from Transmit Security platform.
 
@@ -19618,7 +19618,7 @@ These credentials will be required in the next step.
 
 **Trellix Endpoint Security (via Codeless Connector Framework)**
 
-**Supported by:**[Microsoft Corporation](https://support.microsoft.com/)
+**Supported by:** [Microsoft Corporation](https://support.microsoft.com/)
 
 The [Trellix Endpoint Security](https://www.trellix.com/) data connector enables you to ingest security events from Trellix ePO (ePolicy Orchestrator) into Microsoft Sentinel. This connector uses OAuth2 client credentials authentication and automatically handles pagination to collect comprehensive endpoint security data including threat detections, analyzer information, source and target system details, and threat response actions.
 
@@ -19651,7 +19651,7 @@ Add a connection for each Trellix instance or domain. Delete only the selected c
 
 **Trend Micro Cloud App Security (using Azure Functions)**
 
-**Supported by:**[Microsoft Corporation](https://support.microsoft.com/)
+**Supported by:** [Microsoft Corporation](https://support.microsoft.com/)
 
 The [Trend Micro Cloud App Security](https://www.trendmicro.com/en_be/business/products/user-protection/sps/email-and-collaboration/cloud-app-security.html) data connector provides the capability to retrieve security event logs of the services that Cloud App Security protects and more events into Microsoft Sentinel through the Log Retrieval API. Refer to API [documentation](https://docs.trendmicro.com/en-us/enterprise/cloud-app-security-integration-api-online-help/supported-cloud-app-/log-retrieval-api/get-security-logs.aspx) for more information. The connector enables event retrieval to assess potential security risks, monitor collaboration, and diagnose and troubleshoot configuration issues.
 
@@ -19661,7 +19661,7 @@ The [Trend Micro Cloud App Security](https://www.trendmicro.com/en_be/business/p
 | --- | --- | --- |
 | `TrendMicroCAS_CL` | Yes | Yes |
 
-**Data collection rule support:**[Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
+**Data collection rule support:** [Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
 
 **Prerequisites:**
 
@@ -19744,7 +19744,7 @@ Use the following step-by-step instructions to deploy the Trend Micro Cloud App 
 
 **Trend Micro Cloud App Security (via Codeless Connector Framework)**
 
-**Supported by:**[Microsoft Corporation](https://support.microsoft.com/)
+**Supported by:** [Microsoft Corporation](https://support.microsoft.com/)
 
 The [Trend Micro Cloud App Security](https://www.trendmicro.com/en_be/business/products/user-protection/sps/email-and-collaboration/cloud-app-security.html) data connector provides the capability to retrieve security event logs of the services that Cloud App Security protects into Microsoft Sentinel through the SIEM API. The connector provides the ability to get events which helps to examine potential security risks, analyze your team's use of collaboration, diagnose configuration problems and more. It supports DCR-based [ingestion time transformations](/en-us/azure/azure-monitor/logs/custom-logs-overview) that parse the received security event data into custom columns so that queries don't need to parse it again, thus resulting in better performance.
 
@@ -19754,7 +19754,7 @@ The [Trend Micro Cloud App Security](https://www.trendmicro.com/en_be/business/p
 | --- | --- | --- |
 | `TrendMicroCASV2_CL` | Yes | Yes |
 
-**Data collection rule support:**[Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
+**Data collection rule support:** [Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
 
 **Prerequisites:**
 
@@ -19770,7 +19770,7 @@ Add one or more data streams by selecting the cloud service and event type combi
 
 **Trend Vision One (using Azure Functions)**
 
-**Supported by:**[Trend Micro](https://success.trendmicro.com/)
+**Supported by:** [Trend Micro](https://success.trendmicro.com/)
 
 The [Trend Vision One](https://www.trendmicro.com/en_us/business/products/detection-response/xdr.html) connector allows you to easily connect your Workbench alert data with Microsoft Sentinel to view dashboards, create custom alerts, and to improve monitoring and investigation capabilities. This gives you more insight into your organization's networks/systems and improves your security operation capabilities.
 
@@ -19785,7 +19785,7 @@ The Trend Vision One connector is supported in Microsoft Sentinel in the followi
 | `TrendMicro_XDR_RCA_Result_CL` | No | No |
 | `TrendMicro_XDR_OAT_CL` | Yes | Yes |
 
-**Data collection rule support:**[Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
+**Data collection rule support:** [Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
 
 **Prerequisites:**
 
@@ -19829,7 +19829,7 @@ This method provides an automated deployment of the Trend Vision One connector u
 
 **TrendAI Vision One™ - OAT Detections (via Codeless Connector Framework)**
 
-**Supported by:**[TrendAI](https://success.trendmicro.com/)
+**Supported by:** [TrendAI](https://success.trendmicro.com/)
 
 The [TrendAI Vision One™](https://www.trendmicro.com/en_us/business/products/detection-response/xdr.html) OAT data connector ingests Observed Attack Techniques (OAT) detections from TrendAI Vision One™ into Microsoft Sentinel. Detections include full process trees, file hashes, network indicators, and MITRE ATT&CK mappings.
 
@@ -19839,7 +19839,7 @@ The [TrendAI Vision One™](https://www.trendmicro.com/en_us/business/products/d
 | --- | --- | --- |
 | `TrendAI_XDR_OAT_V2_CL` | Yes | Yes |
 
-**Data collection rule support:**[Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
+**Data collection rule support:** [Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
 
 **Setup Instructions:**
 
@@ -19851,7 +19851,7 @@ Each Vision One tenant is configured as an independent connection. Existing conn
 
 **TrendAI Vision One™ - Workbench Alerts (via Codeless Connector Framework)**
 
-**Supported by:**[TrendAI](https://success.trendmicro.com/)
+**Supported by:** [TrendAI](https://success.trendmicro.com/)
 
 The [TrendAI Vision One™](https://www.trendmicro.com/en_us/business/products/detection-response/xdr.html) Workbench data connector ingests security alerts from TrendAI Vision One™ into Microsoft Sentinel.
 
@@ -19861,7 +19861,7 @@ The [TrendAI Vision One™](https://www.trendmicro.com/en_us/business/products/d
 | --- | --- | --- |
 | `TrendAI_XDR_WORKBENCH_V2_CL` | Yes | Yes |
 
-**Data collection rule support:**[Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
+**Data collection rule support:** [Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
 
 **Setup Instructions:**
 
@@ -19873,7 +19873,7 @@ Each Vision One tenant is configured as an independent connection. Existing conn
 
 **Tropico Security - Alerts**
 
-**Supported by:**[TROPICO Security](https://tropicosecurity.com/)
+**Supported by:** [TROPICO Security](https://tropicosecurity.com/)
 
 Ingest security alerts from Tropico Security Platform in OCSF Security Finding format.
 
@@ -19896,7 +19896,7 @@ Enter your read-only API key from Tropico Settings.
 
 **Tropico Security - Events**
 
-**Supported by:**[TROPICO Security](https://tropicosecurity.com/)
+**Supported by:** [TROPICO Security](https://tropicosecurity.com/)
 
 Ingest security events from Tropico Security Platform in OCSF Security Finding format.
 
@@ -19919,7 +19919,7 @@ Enter your read-only API key from Tropico Settings.
 
 **Tropico Security - Incidents**
 
-**Supported by:**[TROPICO Security](https://tropicosecurity.com/)
+**Supported by:** [TROPICO Security](https://tropicosecurity.com/)
 
 Ingest attacker session incidents from Tropico Security Platform.
 
@@ -19942,7 +19942,7 @@ Enter your read-only API key from Tropico Settings.
 
 **Uniqkey Security Events**
 
-**Supported by:**[Uniqkey](https://uniqkey.eu/)
+**Supported by:** [Uniqkey](https://uniqkey.eu/)
 
 The Uniqkey connector ingests security and audit events from the [Uniqkey](https://uniqkey.eu/) business password management platform into Microsoft Sentinel. Events cover authentication, credential access, credential management, sharing, policy management, threat detection and other administrative activity across your organization.
 
@@ -19957,7 +19957,7 @@ The Uniqkey connector ingests security and audit events from the [Uniqkey](https
 | --- | --- | --- |
 | `UniqkeyEvents_CL` | Yes | Yes |
 
-**Data collection rule support:**[Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
+**Data collection rule support:** [Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
 
 **Prerequisites:**
 
@@ -19981,7 +19981,7 @@ Enter your Uniqkey SIEM API token below, then select **Connect**. Microsoft Sent
 
 **Upwind Catalog Loader (Ingestion API)**
 
-**Supported by:**[Upwind](https://www.upwind.io/about)
+**Supported by:** [Upwind](https://www.upwind.io/about)
 
 The **Upwind Catalog Loader** data connector ingests compute platform assets from the [Upwind](https://upwind.io) cloud security platform into a Microsoft Sentinel custom table using an Azure Function and the [Azure Monitor Ingestion API](/en-us/azure/azure-monitor/logs/logs-ingestion-api-overview) (DCE/DCR).
 
@@ -19993,7 +19993,7 @@ Upwind provides runtime-powered cloud security, correlating cloud posture with l
 | --- | --- | --- |
 | `UpwindCatalogAssets_CL` | Yes | Yes |
 
-**Data collection rule support:**[Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
+**Data collection rule support:** [Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
 
 **Prerequisites:**
 
@@ -20037,7 +20037,7 @@ Parameters to fill in:
 
 **Utimaco Enterprise Secure Key Manager (ESKM)**
 
-**Supported by:**[Utimaco](https://support.hsm.utimaco.com/)
+**Supported by:** [Utimaco](https://support.hsm.utimaco.com/)
 
 The Utimaco ESKM connector ingests KMIP server logs from Utimaco Enterprise Secure Key Manager (ESKM) into Microsoft Sentinel.
 
@@ -20074,7 +20074,7 @@ Provide your Utimaco ESKM management API base URL and account credentials below,
 
 **Vaikora AI Agent Behavioral Signals**
 
-**Supported by:**[Data443 Risk Mitigation, Inc.](https://www.data443.com/support)
+**Supported by:** [Data443 Risk Mitigation, Inc.](https://www.data443.com/support)
 
 Ingest AI agent behavioral signals from the Vaikora API into Microsoft Sentinel using the Codeless Connector Framework (CCF). Monitor agent actions, policy decisions, anomaly scores, and risk levels to detect suspicious AI activity in your environment.
 
@@ -20084,7 +20084,7 @@ Ingest AI agent behavioral signals from the Vaikora API into Microsoft Sentinel 
 | --- | --- | --- |
 | `Vaikora_AgentSignals_CL` | Yes | Yes |
 
-**Data collection rule support:**[Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
+**Data collection rule support:** [Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
 
 **Prerequisites:**
 
@@ -20104,7 +20104,7 @@ Your API key is available in the [Vaikora dashboard](https://vaikora.com) under 
 
 **Valimail Enforce Configuration Events**
 
-**Supported by:**[Valimail](https://support.valimail.com/support/solutions)
+**Supported by:** [Valimail](https://support.valimail.com/support/solutions)
 
 The [Valimail Configuration Events](https://support.valimail.com/en/articles/13133390-microsoft-sentinel) data connector allows ingesting email domain's configuration events from the Valimail's Reporting API into Microsoft Sentinel. The data connector is built on Microsoft Sentinel Codeless Connector Framework.
 
@@ -20114,7 +20114,7 @@ The [Valimail Configuration Events](https://support.valimail.com/en/articles/131
 | --- | --- | --- |
 | `ValimailEnforceEvents_CL` | Yes | Yes |
 
-**Data collection rule support:**[Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
+**Data collection rule support:** [Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
 
 **Setup Instructions:**
 
@@ -20127,7 +20127,7 @@ Configuration steps for the Valimail Events API Follow the instructions in the [
 
 **Varonis Purview Push Connector**
 
-**Supported by:**[Varonis](https://www.varonis.com/resources/support)
+**Supported by:** [Varonis](https://www.varonis.com/resources/support)
 
 The [Varonis Purview](https://www.varonis.com/) connector provides the capability to sync resources from Varonis to Microsoft Purview.
 
@@ -20137,7 +20137,7 @@ The [Varonis Purview](https://www.varonis.com/) connector provides the capabilit
 | --- | --- | --- |
 | `VaronisResources_CL` | Yes | Yes |
 
-**Data collection rule support:**[Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
+**Data collection rule support:** [Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
 
 **Prerequisites:**
 
@@ -20165,7 +20165,7 @@ Use the following parameters to configure the Varonis Purview Connector in your 
 
 **Varonis SaaS (Push)**
 
-**Supported by:**[Varonis](https://www.varonis.com/resources/support)
+**Supported by:** [Varonis](https://www.varonis.com/resources/support)
 
 The [Varonis SaaS](https://www.varonis.com/) connector provides the capability to push real-time DatAlert security alerts from your Varonis application directly into Microsoft Sentinel using the Codeless Connector Framework (CCF) Push pattern. Varonis prioritizes deep data visibility, classification capabilities, and automated remediation for data access. This connector ingests alert severity, event types, user information, and related details into a custom Log Analytics table for analysis, alerting, and visualization.
 
@@ -20175,7 +20175,7 @@ The [Varonis SaaS](https://www.varonis.com/) connector provides the capability t
 | --- | --- | --- |
 | `VaronisAlertsV2_CL` | Yes | Yes |
 
-**Data collection rule support:**[Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
+**Data collection rule support:** [Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
 
 **Prerequisites:**
 
@@ -20206,9 +20206,9 @@ Use the following parameters to configure your Varonis SaaS application to push 
 
 **Vectra RUX Security Data Connector (via Codeless Connector Framework)**
 
-**Supported by:**[Vectra Support](https://www.vectra.ai/support)
+**Supported by:** [Vectra Support](https://www.vectra.ai/support)
 
-The [Vectra RUX](https://www.vectra.ai/) data connector enables you to ingest security data from the Vectra AI platform into Microsoft Sentinel through the REST API using the Codeless Connector Framework (CCF). This connector supports 3 data streams using OAuth2 client credentials:- **Detections**: Security detections, filtered by triaged status.- **Lockdown**: Entity isolation and containment status. Live state captured every 5 minutes.- **Entities**: Host and account entities with scoring, assignment, and enrichment data, incrementally ingested ordered by last modification time.The connector is built on the Microsoft Sentinel Codeless Connector Framework and supports DCR-based [ingestion time transformations](/en-us/azure/azure-monitor/logs/custom-logs-overview) for optimized query performance.
+The [Vectra RUX](https://www.vectra.ai/) data connector enables you to ingest security data from the Vectra AI platform into Microsoft Sentinel through the REST API using the Codeless Connector Framework (CCF). This connector supports 3 data streams using OAuth2 client credentials: - **Detections**: Security detections, filtered by triaged status. - **Lockdown**: Entity isolation and containment status. Live state captured every 5 minutes. - **Entities**: Host and account entities with scoring, assignment, and enrichment data, incrementally ingested ordered by last modification time. The connector is built on the Microsoft Sentinel Codeless Connector Framework and supports DCR-based [ingestion time transformations](/en-us/azure/azure-monitor/logs/custom-logs-overview) for optimized query performance.
 
 **Log Analytics table(s):**
 
@@ -20216,7 +20216,7 @@ The [Vectra RUX](https://www.vectra.ai/) data connector enables you to ingest se
 | --- | --- | --- |
 | `Detections_Data_CCF_CL` | Yes | Yes |
 
-**Data collection rule support:**[Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
+**Data collection rule support:** [Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
 
 **Prerequisites:**
 
@@ -20270,7 +20270,7 @@ The Detections poller uses `PersistentToken` — the `next_checkpoint` value ret
 
 **Vectra XDR (using Azure Functions)**
 
-**Supported by:**[Vectra Support](https://www.vectra.ai/support)
+**Supported by:** [Vectra Support](https://www.vectra.ai/support)
 
 The [Vectra XDR](https://www.vectra.ai/) connector gives the capability to ingest Vectra Detections, Audits, Entity Scoring, Lockdown, Health and Entities data into Microsoft Sentinel through the Vectra REST API. Refer to the API documentation: `https://support.vectra.ai/s/article/KB-VS-1666` for more information.
 
@@ -20285,7 +20285,7 @@ The [Vectra XDR](https://www.vectra.ai/) connector gives the capability to inges
 | `Health_Data_CL` | Yes | Yes |
 | `Entities_Data_CL` | Yes | Yes |
 
-**Data collection rule support:**[Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
+**Data collection rule support:** [Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
 
 **Prerequisites:**
 
@@ -20323,7 +20323,7 @@ This integration requires an App registration in the Azure portal. Follow the st
 5. Select **Register** to complete the initial app registration.
 6. When registration finishes, the Azure portal displays the app registration's Overview pane. You see the **Application (client) ID and Tenant ID**. The client ID and Tenant ID is required as configuration parameters for the execution of Vectra Data Connector.
 
-**Reference link:**[/azure/active-directory/develop/quickstart-register-app](/en-us/azure/active-directory/develop/quickstart-register-app)
+**Reference link:** [/azure/active-directory/develop/quickstart-register-app](/en-us/azure/active-directory/develop/quickstart-register-app)
 
 STEP 3 - Add a client secret for application in Microsoft Entra ID
 
@@ -20336,7 +20336,7 @@ Sometimes called an application password, a client secret is a string value requ
 5. Select **Add**.
 6. *Record the secret's value for use in your client application code. This secret value is never displayed again after you leave this page.* The secret value is required as configuration parameter for the execution of Vectra Data Connector.
 
-**Reference link:**[/azure/active-directory/develop/quickstart-register-app#add-a-client-secret](/en-us/azure/active-directory/develop/quickstart-register-app#add-a-client-secret)
+**Reference link:** [/azure/active-directory/develop/quickstart-register-app#add-a-client-secret](/en-us/azure/active-directory/develop/quickstart-register-app#add-a-client-secret)
 
 STEP 4 - Get Object ID of your application in Microsoft Entra ID
 
@@ -20360,7 +20360,7 @@ Follow the steps in this section to assign the role:
 6. Click on **add members and type your app name** that you have created and select it.
 7. Now click on **Review + assign and then again click on Review + assign**.
 
-**Reference link:**[/azure/role-based-access-control/role-assignments-portal](/en-us/azure/role-based-access-control/role-assignments-portal)
+**Reference link:** [/azure/role-based-access-control/role-assignments-portal](/en-us/azure/role-based-access-control/role-assignments-portal)
 
 STEP 6 - Create a Keyvault
 
@@ -20390,7 +20390,7 @@ Use this method for automated deployment of the Vectra connector.
 
 1. Click the **Deploy to Azure** button below.
 
-    [aka.ms](https://aka.ms/sentinel-VectraXDRAPI-azuredeploy)[aka.ms](https://aka.ms/sentinel-VectraXDRAPI-azuredeploy-gov)
+    [aka.ms](https://aka.ms/sentinel-VectraXDRAPI-azuredeploy) [aka.ms](https://aka.ms/sentinel-VectraXDRAPI-azuredeploy-gov)
 2. Select the preferred **Subscription, Resource Group and Location**.
 3. Enter the below information : Function Name Workspace Name Vectra Base URL (https://&lt;vectra-portal-url&gt;) Vectra Client Id - Health Vectra Client Secret Key - Health Vectra Client Id - Entity Scoring Vectra Client Secret - Entity Scoring Vectra Client Id - Detections Vectra Client Secret - Detections Vectra Client Id - Audits Vectra Client Secret - Audits Vectra Client Id - Lockdown Vectra Client Secret - Lockdown Vectra Client Id - Host-Entity Vectra Client Secret - Host-Entity Vectra Client Id - Account-Entity Vectra Client Secret - Account-Entity Key Vault Name Azure Client Id Azure Client Secret Tenant Id Azure Entra ObjectID StartTime (in MM/DD/YYYY HH:MM:SS Format) Include Score Decrease Audits Table Name Detections Table Name Entity Scoring Table Name Lockdown Table Name Health Table Name Entities Table Name Exclude Group Details From Detections Log Level (Default: INFO) Lockdown Schedule Health Schedule Detections Schedule Audits Schedule Entity Scoring Schedule Entities Schedule
 4. Mark the checkbox labeled **I agree to the terms and conditions stated above**.
@@ -20435,7 +20435,7 @@ Use the following step-by-step instructions to deploy the Vectra data connector 
 
 **Veeam Data Connector (using Azure Functions)**
 
-**Supported by:**[Veeam Software](https://www.veeam.com/support.html)
+**Supported by:** [Veeam Software](https://www.veeam.com/support.html)
 
 Veeam Data Connector allows you to ingest Veeam telemetry data from multiple custom tables into Microsoft Sentinel.
 
@@ -20461,7 +20461,7 @@ The connector supports integration with Veeam Backup & Replication, Veeam ONE an
 | `VeeamCovewareFindings_CL` | Yes | Yes |
 | `VeeamSessions_CL` | Yes | Yes |
 
-**Data collection rule support:**[Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
+**Data collection rule support:** [Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
 
 **Prerequisites:**
 
@@ -20493,7 +20493,7 @@ Use this method for automated deployment of the Veeam data connector using an AR
 
 **VersasecCms**
 
-**Supported by:**[Versasec Support](https://support.versasec.com/)
+**Supported by:** [Versasec Support](https://support.versasec.com/)
 
 The VersasecCms data connector allows ingesting logs into Microsoft Sentinel.
 
@@ -20520,7 +20520,7 @@ Enter credentials for VersasecCms.
 
 **VirtualMetric DataStream for Microsoft Sentinel**
 
-**Supported by:**[VirtualMetric](https://support.virtualmetric.com/)
+**Supported by:** [VirtualMetric](https://support.virtualmetric.com/)
 
 VirtualMetric DataStream connector deploys Data Collection Rules to ingest security telemetry into Microsoft Sentinel.
 
@@ -20530,7 +20530,7 @@ VirtualMetric DataStream connector deploys Data Collection Rules to ingest secur
 | --- | --- | --- |
 | [`CommonSecurityLog`](/en-us/azure/azure-monitor/reference/tables/CommonSecurityLog) | Yes | Yes |
 
-**Data collection rule support:**[Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
+**Data collection rule support:** [Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
 
 **Prerequisites:**
 
@@ -20698,7 +20698,7 @@ Set up VirtualMetric DataStream to send security telemetry to Microsoft Sentinel
 
 **VirtualMetric DataStream for Microsoft Sentinel data lake**
 
-**Supported by:**[VirtualMetric](https://support.virtualmetric.com/)
+**Supported by:** [VirtualMetric](https://support.virtualmetric.com/)
 
 VirtualMetric DataStream connector deploys Data Collection Rules to ingest security telemetry into Microsoft Sentinel data lake.
 
@@ -20708,7 +20708,7 @@ VirtualMetric DataStream connector deploys Data Collection Rules to ingest secur
 | --- | --- | --- |
 | [`CommonSecurityLog`](/en-us/azure/azure-monitor/reference/tables/CommonSecurityLog) | Yes | Yes |
 
-**Data collection rule support:**[Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
+**Data collection rule support:** [Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
 
 **Prerequisites:**
 
@@ -20876,7 +20876,7 @@ Set up VirtualMetric DataStream to send security telemetry to Microsoft Sentinel
 
 **VirtualMetric Director Proxy**
 
-**Supported by:**[VirtualMetric](https://support.virtualmetric.com/)
+**Supported by:** [VirtualMetric](https://support.virtualmetric.com/)
 
 VirtualMetric Director Proxy deploys an Azure Function App to securely bridge VirtualMetric DataStream with Azure services including Microsoft Sentinel, Azure Data Explorer, and Azure Storage.
 
@@ -20886,7 +20886,7 @@ VirtualMetric Director Proxy deploys an Azure Function App to securely bridge Vi
 | --- | --- | --- |
 | [`CommonSecurityLog`](/en-us/azure/azure-monitor/reference/tables/CommonSecurityLog) | Yes | Yes |
 
-**Data collection rule support:**[Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
+**Data collection rule support:** [Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
 
 **Prerequisites:**
 
@@ -21007,7 +21007,7 @@ Set up VirtualMetric DataStream to send security telemetry to Microsoft Sentinel
 
 **VMRayThreatIntelligence (using Azure Functions)**
 
-**Supported by:**[VMRay](https://www.vmray.com/)
+**Supported by:** [VMRay](https://www.vmray.com/)
 
 VMRayThreatIntelligence connector automatically generates and feeds threat intelligence for all submissions to VMRay, improving threat detection and incident response in Sentinel. This seamless integration empowers teams to proactively address emerging threats.
 
@@ -21017,7 +21017,7 @@ VMRayThreatIntelligence connector automatically generates and feeds threat intel
 | --- | --- | --- |
 | [`ThreatIntelligenceIndicator`](/en-us/azure/azure-monitor/reference/tables/ThreatIntelligenceIndicator) | Yes | No |
 
-**Data collection rule support:**[Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
+**Data collection rule support:** [Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
 
 **Prerequisites:**
 
@@ -21048,7 +21048,7 @@ VMRayThreatIntelligence connector automatically generates and feeds threat intel
 
 **VMware Carbon Black Cloud via AWS S3 (via Codeless Connector Framework)**
 
-**Supported by:**[Microsoft](https://support.microsoft.com/)
+**Supported by:** [Microsoft](https://support.microsoft.com/)
 
 The [VMware Carbon Black Cloud](https://www.broadcom.com/products/carbon-black/threat-prevention/carbon-black-cloud) via AWS S3 data connector provides the capability to ingest watchlist, alerts, auth and endpoints events via AWS S3 and stream them to ASIM normalized tables. The connector enables event retrieval to assess potential security risks, monitor collaboration, and diagnose and troubleshoot configuration issues.
 
@@ -21058,7 +21058,7 @@ The [VMware Carbon Black Cloud](https://www.broadcom.com/products/carbon-black/t
 | --- | --- | --- |
 | `CarbonBlack_Alerts_CL` | Yes | Yes |
 
-**Data collection rule support:**[Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
+**Data collection rule support:** [Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
 
 **Prerequisites:**
 
@@ -21105,7 +21105,7 @@ The [VMware Carbon Black Cloud](https://www.broadcom.com/products/carbon-black/t
 
 **VMware Workspace ONE (via Codeless Connector Framework)**
 
-**Supported by:**[Microsoft](https://support.microsoft.com/)
+**Supported by:** [Microsoft](https://support.microsoft.com/)
 
 The VMware Workspace ONE connector ingests enrolled device inventory and installed application details from the Workspace ONE Unified Endpoint Management (UEM) platform into Microsoft Sentinel. It supports device compliance tracking, non-compliant endpoint detection, and unauthorized application discovery across iOS, Android, Windows, and macOS managed devices.
 
@@ -21154,7 +21154,7 @@ Select the Auth URL that matches your Workspace ONE tenant's data center region:
 
 **WhoisFreaks Threat & NRD Feeds (via Codeless Connector Framework)**
 
-**Supported by:**[WhoisFreaks](https://whoisfreaks.com/)
+**Supported by:** [WhoisFreaks](https://whoisfreaks.com/)
 
 Ingest WhoisFreaks threat feeds and newly registered domain data into Microsoft Sentinel. Threat payload fields retain their API names. WHOIS NRD payload fields retain their API names. No-WHOIS NRD domains are stored in a dedicated table. Both NRD tables include an `nrd_type` column (`gtld` or `cctld`).
 
@@ -21181,7 +21181,7 @@ Enter your commercial API key and select the feeds enabled by your subscription.
 
 **WhoisXML API Domain Feeds (via Codeless Connector Framework)**
 
-**Supported by:**[WhoisXML API](https://whoisxmlapi.com/contact-us)
+**Supported by:** [WhoisXML API](https://whoisxmlapi.com/contact-us)
 
 Brings three WhoisXML API data feeds into Microsoft Sentinel: **Newly Registered Domains 2.0**, **Threat Intelligence** (malicious domains) and **Bulk Registration Risk** (typosquatting groups). The solution's analytics rules match them against your DNS, web proxy, endpoint and email logs.
 
@@ -21228,7 +21228,7 @@ Enter your API key, select the feeds your subscription includes, then select Con
 
 **Windows DNS Events via AMA**
 
-**Supported by:**[Microsoft Corporation](https://support.microsoft.com/)
+**Supported by:** [Microsoft Corporation](https://support.microsoft.com/)
 
 The Windows DNS log connector allows you to easily filter and stream all analytics logs from your Windows DNS servers to your Microsoft Sentinel workspace using the Azure Monitoring agent (AMA). Having this data in Microsoft Sentinel helps you identify issues and security threats such as:
 
@@ -21253,11 +21253,11 @@ For more information, see the [Microsoft Sentinel documentation](https://go.micr
 | --- | --- | --- |
 | [`ASimDnsActivityLogs`](/en-us/azure/azure-monitor/reference/tables/ASimDnsActivityLogs) | Yes | Yes |
 
-**Data collection rule support:**[Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
+**Data collection rule support:** [Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
 
 **Windows Firewall**
 
-**Supported by:**[Microsoft Corporation](https://support.microsoft.com/)
+**Supported by:** [Microsoft Corporation](https://support.microsoft.com/)
 
 Windows Firewall is a Microsoft Windows application that filters information coming to your system from the Internet and blocking potentially harmful programs. The software blocks most programs from communicating through the firewall. Users simply add a program to the list of allowed programs to allow it to communicate through the firewall. When using a public network, Windows Firewall can also secure the system by blocking all unsolicited attempts to connect to your computer. For more information, see the [Microsoft Sentinel documentation](https://go.microsoft.com/fwlink/p/?linkid=2219791&amp;wt.mc_id=sentinel_dataconnectordocs_content_cnl_csasci).
 
@@ -21267,11 +21267,11 @@ Windows Firewall is a Microsoft Windows application that filters information com
 | --- | --- | --- |
 | [`WindowsFirewall`](/en-us/azure/azure-monitor/reference/tables/WindowsFirewall) | Yes | Yes |
 
-**Data collection rule support:**[Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
+**Data collection rule support:** [Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
 
 **Windows Firewall Events via AMA**
 
-**Supported by:**[Microsoft Corporation](https://support.microsoft.com/)
+**Supported by:** [Microsoft Corporation](https://support.microsoft.com/)
 
 Windows Firewall is a Microsoft Windows application that filters information coming to your system from the internet and blocking potentially harmful programs. The firewall software blocks most programs from communicating through the firewall. To stream your Windows Firewall application logs collected from your machines, use the Azure Monitor agent (AMA) to stream those logs to the Microsoft Sentinel workspace.
 
@@ -21288,11 +21288,11 @@ For more information, see the following articles:
 | --- | --- | --- |
 | [`ASimNetworkSessionLogs`](/en-us/azure/azure-monitor/reference/tables/ASimNetworkSessionLogs) | Yes | Yes |
 
-**Data collection rule support:**[Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
+**Data collection rule support:** [Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
 
 **Windows Forwarded Events**
 
-**Supported by:**[Microsoft Corporation](https://support.microsoft.com/)
+**Supported by:** [Microsoft Corporation](https://support.microsoft.com/)
 
 You can stream all Windows Event Forwarding (WEF) logs from the Windows Servers connected to your Microsoft Sentinel workspace using Azure Monitor Agent (AMA). This connection enables you to view dashboards, create custom alerts, and improve investigation. This gives you more insight into your organization’s network and improves your security operation capabilities. For more information, see the [Microsoft Sentinel documentation](https://go.microsoft.com/fwlink/p/?linkid=2219963&amp;wt.mc_id=sentinel_dataconnectordocs_content_cnl_csasci).
 
@@ -21302,11 +21302,11 @@ You can stream all Windows Event Forwarding (WEF) logs from the Windows Servers 
 | --- | --- | --- |
 | [`WindowsEvent`](/en-us/azure/azure-monitor/reference/tables/WindowsEvent) | Yes | Yes |
 
-**Data collection rule support:**[Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
+**Data collection rule support:** [Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
 
 **Windows Security Events via AMA**
 
-**Supported by:**[Microsoft Corporation](https://support.microsoft.com/)
+**Supported by:** [Microsoft Corporation](https://support.microsoft.com/)
 
 You can stream all security events from the Windows machines connected to your Microsoft Sentinel workspace using the Windows agent. This connection enables you to view dashboards, create custom alerts, and improve investigation. This gives you more insight into your organization’s network and improves your security operation capabilities. For more information, see the [Microsoft Sentinel documentation](https://go.microsoft.com/fwlink/p/?linkid=2220225&amp;wt.mc_id=sentinel_dataconnectordocs_content_cnl_csasci).
 
@@ -21316,7 +21316,7 @@ You can stream all security events from the Windows machines connected to your M
 | --- | --- | --- |
 | [`SecurityEvent`](/en-us/azure/azure-monitor/reference/tables/SecurityEvent) | Yes | Yes |
 
-**Data collection rule support:**[Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
+**Data collection rule support:** [Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
 
 **Prerequisites:**
 
@@ -21332,7 +21332,7 @@ Security Events logs are collected only from **Windows** agents.
 
 **WithSecure Elements (CCF)**
 
-**Supported by:**[WithSecure](https://www.withsecure.com/en/support)
+**Supported by:** [WithSecure](https://www.withsecure.com/en/support)
 
 WithSecure Elements security events ingested via Microsoft Sentinel's Codeless Connector Framework (CCF) — a fully SaaS deployment with no Azure Function, Storage Account or Key Vault to manage.
 
@@ -21344,7 +21344,7 @@ The connector polls the [WithSecure Elements security-events API](https://connec
 | --- | --- | --- |
 | `WsSecurityEvents_CL` | Yes | Yes |
 
-**Data collection rule support:**[Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
+**Data collection rule support:** [Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
 
 **Prerequisites:**
 
@@ -21366,7 +21366,7 @@ Provide the Elements API URL together with the client id and client secret you c
 
 **Wiz for Microsoft Sentinel**
 
-**Supported by:**[Wiz](https://support.wiz.io/)
+**Supported by:** [Wiz](https://support.wiz.io/)
 
 The Wiz integration pushes Wiz **Issues**, **Detections**, and **Audit Logs** into Microsoft Sentinel in real time. Wiz sends data to a Data Collection Endpoint using the Wiz service principal, so there is no Azure Function to host and no shared keys to manage. This connector grants that service principal the least-privilege RBAC it needs; Wiz then creates the data collection rule and tables and begins pushing once you configure the integration in the Wiz portal.
 
@@ -21378,7 +21378,7 @@ The Wiz integration pushes Wiz **Issues**, **Detections**, and **Audit Logs** in
 | `WizDetectionsV3_CL` | Yes | Yes |
 | `WizAuditLogsV3_CL` | No | No |
 
-**Data collection rule support:**[Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
+**Data collection rule support:** [Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
 
 **Prerequisites:**
 
@@ -21415,7 +21415,7 @@ In Wiz, go to **Settings &gt; Integrations &gt; Add &gt; Microsoft Sentinel. Pas
 
 **Workday User Activity (via Codeless Connector Framework)**
 
-**Supported by:**[Microsoft Corporation](https://support.microsoft.com/)
+**Supported by:** [Microsoft Corporation](https://support.microsoft.com/)
 
 The [Workday](https://www.workday.com/) User Activity data connector provides the capability to ingest User Activity Logs from [Workday API](https://community.workday.com/sites/default/files/file-hosting/restapi/index.html#privacy/v1/get-/activityLogging) into Microsoft Sentinel.
 
@@ -21425,7 +21425,7 @@ The [Workday](https://www.workday.com/) User Activity data connector provides th
 | --- | --- | --- |
 | [`ASimAuditEventLogs`](/en-us/azure/azure-monitor/reference/tables/ASimAuditEventLogs) | Yes | Yes |
 
-**Data collection rule support:**[Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
+**Data collection rule support:** [Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
 
 **Prerequisites:**
 
@@ -21483,7 +21483,7 @@ Add, view, and delete Workday connections
 
 **Workplace from Facebook (using Azure Functions)**
 
-**Supported by:**[Microsoft Corporation](https://support.microsoft.com/)
+**Supported by:** [Microsoft Corporation](https://support.microsoft.com/)
 
 The [Workplace](https://www.workplace.com/) data connector provides the capability to ingest common Workplace events into Microsoft Sentinel through Webhooks. Webhooks enable custom integration apps to subscribe to events in Workplace and receive updates in real time. When a change occurs in Workplace, an HTTPS POST request with event information is sent to a callback data connector URL. Refer to [Webhooks documentation](https://developers.facebook.com/docs/workplace/reference/webhooks) for more information. The connector enables event retrieval to assess potential security risks, monitor collaboration, and diagnose and troubleshoot configuration issues.
 
@@ -21540,7 +21540,7 @@ Use this method for automated deployment of the Workplace data connector using a
 
 1. Click the **Deploy to Azure** button below.
 
-    [aka.ms](https://aka.ms/sentinel-WorkplaceFacebook-azuredeploy)[aka.ms](https://aka.ms/sentinel-WorkplaceFacebook-azuredeploy-gov)
+    [aka.ms](https://aka.ms/sentinel-WorkplaceFacebook-azuredeploy) [aka.ms](https://aka.ms/sentinel-WorkplaceFacebook-azuredeploy-gov)
 2. Select the preferred **Subscription, Resource Group and Location**.
 
 >
@@ -21570,7 +21570,7 @@ Use the following step-by-step instructions to deploy the Sophos Endpoint Protec
 
 **XBOW Security Platform (via Azure Function)**
 
-**Supported by:**[XBOW](https://xbow.com/contact)
+**Supported by:** [XBOW](https://xbow.com/contact)
 
 The **XBOW** data connector ingests asset snapshots, vulnerability findings, and assessment activity from the [XBOW Security Platform](https://console.xbow.com) into Microsoft Sentinel. An Azure Function polls the XBOW API on a timer and pushes asset JSON snapshots into `XbowAssets_CL`, enriched findings (with evidence, PoC recipes, impact, and mitigations) into `XbowFindings_CL`, and assessment lifecycle events into `XbowAssessments_CL`, using the [Azure Monitor Ingestion API](/en-us/azure/azure-monitor/logs/logs-ingestion-api-overview) (DCE/DCR).
 
@@ -21643,7 +21643,7 @@ Parameters to fill in:
 
 **Zero Networks Segment (Push)**
 
-**Supported by:**[Zero Networks](https://zeronetworks.com/)
+**Supported by:** [Zero Networks](https://zeronetworks.com/)
 
 The [Zero Networks Segment](https://zeronetworks.com/) push connector allows Zero Networks to send Audits, Network Activities, Identity Activities, and RPC Activities directly to Microsoft Sentinel in real time. Deploy the connector to create a Data Collection Rule (DCR) and Microsoft Entra app; then configure your Zero Networks application with the connection details to push events.
 
@@ -21656,7 +21656,7 @@ The [Zero Networks Segment](https://zeronetworks.com/) push connector allows Zer
 | `ZNIdentityActivity_CL` | Yes | Yes |
 | `ZNRPCActivity_CL` | Yes | Yes |
 
-**Data collection rule support:**[Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
+**Data collection rule support:** [Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
 
 **Prerequisites:**
 
@@ -21687,7 +21687,7 @@ Use the following values to configure your Zero Networks application to push Aud
 
 **Zero Networks Segment Audit**
 
-**Supported by:**[Zero Networks](https://zeronetworks.com/)
+**Supported by:** [Zero Networks](https://zeronetworks.com/)
 
 The [Zero Networks Segment](https://zeronetworks.com/) Audit data connector provides the capability to ingest Zero Networks Audit events into Microsoft Sentinel through the REST API. This data connector uses Microsoft Sentinel native polling capability.
 
@@ -21697,7 +21697,7 @@ The [Zero Networks Segment](https://zeronetworks.com/) Audit data connector prov
 | --- | --- | --- |
 | `ZNSegmentAuditNativePoller_CL` | Yes | Yes |
 
-**Data collection rule support:**[Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
+**Data collection rule support:** [Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
 
 **Prerequisites:**
 
@@ -21716,7 +21716,7 @@ Enter the Zero Networks API URL (e.g. portal.zeronetworks.com). The connector ad
 
 **ZeroFox Alerts**
 
-**Supported by:**[ZeroFox](https://www.zerofox.com/contact-us/)
+**Supported by:** [ZeroFox](https://www.zerofox.com/contact-us/)
 
 Collects alerts from ZeroFox API.
 
@@ -21726,7 +21726,7 @@ Collects alerts from ZeroFox API.
 | --- | --- | --- |
 | `ZeroFoxAlertPoller_CL` | Yes | Yes |
 
-**Data collection rule support:**[Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
+**Data collection rule support:** [Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
 
 **Prerequisites:**
 
@@ -21743,7 +21743,7 @@ To enable the connector, provide the required information below and click Connec
 
 **ZeroFox CTI**
 
-**Supported by:**[ZeroFox](https://www.zerofox.com/contact-us/)
+**Supported by:** [ZeroFox](https://www.zerofox.com/contact-us/)
 
 The ZeroFox CTI data connectors provide the capability to ingest the different [ZeroFox](https://www.zerofox.com/threat-intelligence/) cyber threat intelligence alerts into Microsoft Sentinel.
 
@@ -21811,7 +21811,7 @@ STEP 2 - Deploy the Azure Function data connectors using the Azure Resource Mana
 
 **ZeroFox Enterprise - Advanced Dark Web**
 
-**Supported by:**[ZeroFox](https://www.zerofox.com/contact-us/)
+**Supported by:** [ZeroFox](https://www.zerofox.com/contact-us/)
 
 Collects advanced dark web data from the [ZeroFox](https://www.zerofox.com/threat-intelligence/) API into Microsoft Sentinel.
 
@@ -21821,7 +21821,7 @@ Collects advanced dark web data from the [ZeroFox](https://www.zerofox.com/threa
 | --- | --- | --- |
 | `ZeroFoxAdvancedDarkWeb_CL` | Yes | Yes |
 
-**Data collection rule support:**[Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
+**Data collection rule support:** [Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
 
 **Prerequisites:**
 
@@ -21839,7 +21839,7 @@ To enable the connector, provide the required information below and click Connec
 
 **ZeroFox Enterprise - Alerts (Polling CCF)**
 
-**Supported by:**[ZeroFox](https://www.zerofox.com/contact-us/)
+**Supported by:** [ZeroFox](https://www.zerofox.com/contact-us/)
 
 Collects alerts from ZeroFox API.
 
@@ -21849,7 +21849,7 @@ Collects alerts from ZeroFox API.
 | --- | --- | --- |
 | `ZeroFoxAlertPoller_CL` | Yes | Yes |
 
-**Data collection rule support:**[Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
+**Data collection rule support:** [Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
 
 **Prerequisites:**
 
@@ -21866,7 +21866,7 @@ Connect ZeroFox to Microsoft Sentinel
 
 **ZeroFox Enterprise - Botnet**
 
-**Supported by:**[ZeroFox](https://www.zerofox.com/contact-us/)
+**Supported by:** [ZeroFox](https://www.zerofox.com/contact-us/)
 
 Collects botnet data from the [ZeroFox](https://www.zerofox.com/threat-intelligence/) API into Microsoft Sentinel.
 
@@ -21876,7 +21876,7 @@ Collects botnet data from the [ZeroFox](https://www.zerofox.com/threat-intellige
 | --- | --- | --- |
 | `ZeroFoxBotnet_CL` | Yes | Yes |
 
-**Data collection rule support:**[Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
+**Data collection rule support:** [Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
 
 **Prerequisites:**
 
@@ -21894,7 +21894,7 @@ To enable the connector, provide the required information below and click Connec
 
 **ZeroFox Enterprise - Botnet Compromised Credentials**
 
-**Supported by:**[ZeroFox](https://www.zerofox.com/contact-us/)
+**Supported by:** [ZeroFox](https://www.zerofox.com/contact-us/)
 
 Collects botnet compromised credentials data from the [ZeroFox](https://www.zerofox.com/threat-intelligence/) API into Microsoft Sentinel.
 
@@ -21904,7 +21904,7 @@ Collects botnet compromised credentials data from the [ZeroFox](https://www.zero
 | --- | --- | --- |
 | `ZeroFoxBotnetCC_CL` | Yes | Yes |
 
-**Data collection rule support:**[Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
+**Data collection rule support:** [Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
 
 **Prerequisites:**
 
@@ -21922,7 +21922,7 @@ To enable the connector, provide the required information below and click Connec
 
 **ZeroFox Enterprise - Breaches**
 
-**Supported by:**[ZeroFox](https://www.zerofox.com/contact-us/)
+**Supported by:** [ZeroFox](https://www.zerofox.com/contact-us/)
 
 Collects breaches data from the [ZeroFox](https://www.zerofox.com/threat-intelligence/) API into Microsoft Sentinel.
 
@@ -21932,7 +21932,7 @@ Collects breaches data from the [ZeroFox](https://www.zerofox.com/threat-intelli
 | --- | --- | --- |
 | `ZeroFoxBreaches_CL` | Yes | Yes |
 
-**Data collection rule support:**[Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
+**Data collection rule support:** [Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
 
 **Prerequisites:**
 
@@ -21950,7 +21950,7 @@ To enable the connector, provide the required information below and click Connec
 
 **ZeroFox Enterprise - Compromised Credentials**
 
-**Supported by:**[ZeroFox](https://www.zerofox.com/contact-us/)
+**Supported by:** [ZeroFox](https://www.zerofox.com/contact-us/)
 
 Collects compromised credentials data from the [ZeroFox](https://www.zerofox.com/threat-intelligence/) API into Microsoft Sentinel.
 
@@ -21960,7 +21960,7 @@ Collects compromised credentials data from the [ZeroFox](https://www.zerofox.com
 | --- | --- | --- |
 | `ZeroFoxCompromisedCredentials_CL` | Yes | Yes |
 
-**Data collection rule support:**[Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
+**Data collection rule support:** [Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
 
 **Prerequisites:**
 
@@ -21978,7 +21978,7 @@ To enable the connector, provide the required information below and click Connec
 
 **ZeroFox Enterprise - Credit Cards**
 
-**Supported by:**[ZeroFox](https://www.zerofox.com/contact-us/)
+**Supported by:** [ZeroFox](https://www.zerofox.com/contact-us/)
 
 Collects credit cards data from the [ZeroFox](https://www.zerofox.com/threat-intelligence/) API into Microsoft Sentinel.
 
@@ -21988,7 +21988,7 @@ Collects credit cards data from the [ZeroFox](https://www.zerofox.com/threat-int
 | --- | --- | --- |
 | `ZeroFoxCreditCards_CL` | Yes | Yes |
 
-**Data collection rule support:**[Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
+**Data collection rule support:** [Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
 
 **Prerequisites:**
 
@@ -22006,7 +22006,7 @@ To enable the connector, provide the required information below and click Connec
 
 **ZeroFox Enterprise - Dark Web**
 
-**Supported by:**[ZeroFox](https://www.zerofox.com/contact-us/)
+**Supported by:** [ZeroFox](https://www.zerofox.com/contact-us/)
 
 Collects dark web data from the [ZeroFox](https://www.zerofox.com/threat-intelligence/) API into Microsoft Sentinel.
 
@@ -22016,7 +22016,7 @@ Collects dark web data from the [ZeroFox](https://www.zerofox.com/threat-intelli
 | --- | --- | --- |
 | `ZeroFoxDarkWeb_CL` | Yes | Yes |
 
-**Data collection rule support:**[Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
+**Data collection rule support:** [Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
 
 **Prerequisites:**
 
@@ -22034,7 +22034,7 @@ To enable the connector, provide the required information below and click Connec
 
 **ZeroFox Enterprise - Discord**
 
-**Supported by:**[ZeroFox](https://www.zerofox.com/contact-us/)
+**Supported by:** [ZeroFox](https://www.zerofox.com/contact-us/)
 
 Collects discord data from the [ZeroFox](https://www.zerofox.com/threat-intelligence/) API into Microsoft Sentinel.
 
@@ -22044,7 +22044,7 @@ Collects discord data from the [ZeroFox](https://www.zerofox.com/threat-intellig
 | --- | --- | --- |
 | `ZeroFoxDiscord_CL` | Yes | Yes |
 
-**Data collection rule support:**[Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
+**Data collection rule support:** [Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
 
 **Prerequisites:**
 
@@ -22062,7 +22062,7 @@ To enable the connector, provide the required information below and click Connec
 
 **ZeroFox Enterprise - Disruption**
 
-**Supported by:**[ZeroFox](https://www.zerofox.com/contact-us/)
+**Supported by:** [ZeroFox](https://www.zerofox.com/contact-us/)
 
 Collects disruption data from the [ZeroFox](https://www.zerofox.com/threat-intelligence/) API into Microsoft Sentinel.
 
@@ -22072,7 +22072,7 @@ Collects disruption data from the [ZeroFox](https://www.zerofox.com/threat-intel
 | --- | --- | --- |
 | `ZeroFoxDisruption_CL` | Yes | Yes |
 
-**Data collection rule support:**[Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
+**Data collection rule support:** [Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
 
 **Prerequisites:**
 
@@ -22090,7 +22090,7 @@ To enable the connector, provide the required information below and click Connec
 
 **ZeroFox Enterprise - Email Addresses**
 
-**Supported by:**[ZeroFox](https://www.zerofox.com/contact-us/)
+**Supported by:** [ZeroFox](https://www.zerofox.com/contact-us/)
 
 Collects email addresses data from the [ZeroFox](https://www.zerofox.com/threat-intelligence/) API into Microsoft Sentinel.
 
@@ -22100,7 +22100,7 @@ Collects email addresses data from the [ZeroFox](https://www.zerofox.com/threat-
 | --- | --- | --- |
 | `ZeroFoxEmailAddresses_CL` | Yes | Yes |
 
-**Data collection rule support:**[Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
+**Data collection rule support:** [Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
 
 **Prerequisites:**
 
@@ -22118,7 +22118,7 @@ To enable the connector, provide the required information below and click Connec
 
 **ZeroFox Enterprise - Exploits**
 
-**Supported by:**[ZeroFox](https://www.zerofox.com/contact-us/)
+**Supported by:** [ZeroFox](https://www.zerofox.com/contact-us/)
 
 Collects exploits data from the [ZeroFox](https://www.zerofox.com/threat-intelligence/) API into Microsoft Sentinel.
 
@@ -22128,7 +22128,7 @@ Collects exploits data from the [ZeroFox](https://www.zerofox.com/threat-intelli
 | --- | --- | --- |
 | `ZeroFoxExploits_CL` | Yes | Yes |
 
-**Data collection rule support:**[Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
+**Data collection rule support:** [Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
 
 **Prerequisites:**
 
@@ -22146,7 +22146,7 @@ To enable the connector, provide the required information below and click Connec
 
 **ZeroFox Enterprise - Indicators**
 
-**Supported by:**[ZeroFox](https://www.zerofox.com/contact-us/)
+**Supported by:** [ZeroFox](https://www.zerofox.com/contact-us/)
 
 Collects indicators data from the [ZeroFox](https://www.zerofox.com/threat-intelligence/) API into Microsoft Sentinel.
 
@@ -22156,7 +22156,7 @@ Collects indicators data from the [ZeroFox](https://www.zerofox.com/threat-intel
 | --- | --- | --- |
 | `ZeroFoxIndicators_CL` | Yes | Yes |
 
-**Data collection rule support:**[Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
+**Data collection rule support:** [Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
 
 **Prerequisites:**
 
@@ -22174,7 +22174,7 @@ To enable the connector, provide the required information below and click Connec
 
 **ZeroFox Enterprise - Key Incidents**
 
-**Supported by:**[ZeroFox](https://www.zerofox.com/contact-us/)
+**Supported by:** [ZeroFox](https://www.zerofox.com/contact-us/)
 
 Collects key incidents data from the [ZeroFox](https://www.zerofox.com/threat-intelligence/) API into Microsoft Sentinel.
 
@@ -22184,7 +22184,7 @@ Collects key incidents data from the [ZeroFox](https://www.zerofox.com/threat-in
 | --- | --- | --- |
 | `ZeroFoxKeyIncidents_CL` | Yes | Yes |
 
-**Data collection rule support:**[Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
+**Data collection rule support:** [Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
 
 **Prerequisites:**
 
@@ -22202,7 +22202,7 @@ To enable the connector, provide the required information below and click Connec
 
 **ZeroFox Enterprise - National IDs**
 
-**Supported by:**[ZeroFox](https://www.zerofox.com/contact-us/)
+**Supported by:** [ZeroFox](https://www.zerofox.com/contact-us/)
 
 Collects national ids data from the [ZeroFox](https://www.zerofox.com/threat-intelligence/) API into Microsoft Sentinel.
 
@@ -22212,7 +22212,7 @@ Collects national ids data from the [ZeroFox](https://www.zerofox.com/threat-int
 | --- | --- | --- |
 | `ZeroFoxNationalIds_CL` | Yes | Yes |
 
-**Data collection rule support:**[Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
+**Data collection rule support:** [Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
 
 **Prerequisites:**
 
@@ -22230,7 +22230,7 @@ To enable the connector, provide the required information below and click Connec
 
 **ZeroFox Enterprise - Physical Threats**
 
-**Supported by:**[ZeroFox](https://www.zerofox.com/contact-us/)
+**Supported by:** [ZeroFox](https://www.zerofox.com/contact-us/)
 
 Collects physical threats data from the [ZeroFox](https://www.zerofox.com/threat-intelligence/) API into Microsoft Sentinel.
 
@@ -22240,7 +22240,7 @@ Collects physical threats data from the [ZeroFox](https://www.zerofox.com/threat
 | --- | --- | --- |
 | `ZeroFoxPhysicalThreats_CL` | Yes | Yes |
 
-**Data collection rule support:**[Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
+**Data collection rule support:** [Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
 
 **Prerequisites:**
 
@@ -22258,7 +22258,7 @@ To enable the connector, provide the required information below and click Connec
 
 **ZeroFox Enterprise - Telegram**
 
-**Supported by:**[ZeroFox](https://www.zerofox.com/contact-us/)
+**Supported by:** [ZeroFox](https://www.zerofox.com/contact-us/)
 
 Collects telegram data from the [ZeroFox](https://www.zerofox.com/threat-intelligence/) API into Microsoft Sentinel.
 
@@ -22268,7 +22268,7 @@ Collects telegram data from the [ZeroFox](https://www.zerofox.com/threat-intelli
 | --- | --- | --- |
 | `ZeroFoxTelegram_CL` | Yes | Yes |
 
-**Data collection rule support:**[Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
+**Data collection rule support:** [Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
 
 **Prerequisites:**
 
@@ -22286,7 +22286,7 @@ To enable the connector, provide the required information below and click Connec
 
 **ZeroFox Enterprise - Vulnerabilities**
 
-**Supported by:**[ZeroFox](https://www.zerofox.com/contact-us/)
+**Supported by:** [ZeroFox](https://www.zerofox.com/contact-us/)
 
 Collects vulnerabilities data from the [ZeroFox](https://www.zerofox.com/threat-intelligence/) API into Microsoft Sentinel.
 
@@ -22296,7 +22296,7 @@ Collects vulnerabilities data from the [ZeroFox](https://www.zerofox.com/threat-
 | --- | --- | --- |
 | `ZeroFoxVulnerabilities_CL` | Yes | Yes |
 
-**Data collection rule support:**[Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
+**Data collection rule support:** [Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
 
 **Prerequisites:**
 
@@ -22314,7 +22314,7 @@ To enable the connector, provide the required information below and click Connec
 
 **Zimperium Mobile Threat Defense CCF**
 
-**Supported by:**[Zimperium](https://www.zimperium.com/support/)
+**Supported by:** [Zimperium](https://www.zimperium.com/support/)
 
 Zimperium Mobile Threat Defense connector gives you the ability to connect the Zimperium threat log with Microsoft Sentinel to view dashboards, create custom alerts, and improve investigation. This gives you more insight into your organization's mobile threat landscape and enhances your security operation capabilities.
 
@@ -22327,7 +22327,7 @@ Zimperium Mobile Threat Defense connector gives you the ability to connect the Z
 | `ZimperiumIncidentLog_CL` | Yes | Yes |
 | `ZimperiumIncidentMitigationLog_CL` | Yes | Yes |
 
-**Data collection rule support:**[Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
+**Data collection rule support:** [Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
 
 **Prerequisites:**
 
@@ -22354,7 +22354,7 @@ Automated Configuration and Secure Data Ingestion with Entra Application Clickin
 - **Data Type:** Select datatype as *Threats* or *Incidents* depending on the data you want to export.
 - **Destination Type:** From the available destination types, select Microsoft Sentinel.
 - **Severity Criteria:** Select a Filter Level for the threat data you wish to push to Microsoft Sentinel.(**Note:** This field is applicable only for *threats* datatype)
-- **Team Criteria:**This is an optional criterion to filter data based on teams.
+- **Team Criteria:** This is an optional criterion to filter data based on teams.
     - **External Tracking Id 1:** This is an optional criterion to match for exported data.
 - **External Tracking Id 2:** This is an optional criterion to match for exported data.
 - **Tenant Id:** Enter from the fields below.
@@ -22374,7 +22374,7 @@ Automated Configuration and Secure Data Ingestion with Entra Application Clickin
 
 **Zoom Reports Connector (via Codeless Connector Framework)**
 
-**Supported by:**[Microsoft Corporation](https://support.microsoft.com/)
+**Supported by:** [Microsoft Corporation](https://support.microsoft.com/)
 
 The [Zoom Reports](https://developers.zoom.us/docs/api/) data connector enables you to ingest Zoom Reports data into Microsoft Sentinel through the Zoom REST API v2, allowing you to monitor and audit Zoom usage across your organization. This connector uses server-to-server OAuth account credentials for authentication and supports ingestion of multiple report types including Daily Usage Reports for meeting statistics and usage metrics, User Reports for active/inactive user host information, Telephony Reports for telephony usage statistics, Cloud Recording Usage Reports for cloud storage and recording usage, Operation Logs for administrative operations and audit trail, and Activity Logs for user sign-in/sign-out activities. Each report type is collected in a separate polling configuration with automatic pagination support using NextPageToken. The data connector is built on Microsoft Sentinel Codeless Connector Framework and supports DCR-based [ingestion time transformations](/en-us/azure/azure-monitor/logs/custom-logs-overview) for optimized query performance.
 
@@ -22384,7 +22384,7 @@ The [Zoom Reports](https://developers.zoom.us/docs/api/) data connector enables 
 | --- | --- | --- |
 | `ZoomV2_CL` | Yes | Yes |
 
-**Data collection rule support:**[Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
+**Data collection rule support:** [Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
 
 **Prerequisites:**
 
@@ -22464,7 +22464,7 @@ ZoomV2_CL
 
 **Zscaler Internet Access Cloud NSS Audit Log Push Connector**
 
-**Supported by:**[Zscaler](https://www.zscaler.com/)
+**Supported by:** [Zscaler](https://www.zscaler.com/)
 
 The [Zscaler](https://www.zscaler.com/) connector provides the capability to read ZIA Audit log data in Microsoft Sentinel.
 
@@ -22474,7 +22474,7 @@ The [Zscaler](https://www.zscaler.com/) connector provides the capability to rea
 | --- | --- | --- |
 | [`CommonSecurityLog`](/en-us/azure/azure-monitor/reference/tables/CommonSecurityLog) | Yes | Yes |
 
-**Data collection rule support:**[Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
+**Data collection rule support:** [Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
 
 **Prerequisites:**
 
@@ -22501,7 +22501,7 @@ Use the following parameters to configure the your machine to send the logs to t
 
 **Zscaler Internet Access Cloud NSS CASB Activity Log Push Connector**
 
-**Supported by:**[Zscaler](https://www.zscaler.com/)
+**Supported by:** [Zscaler](https://www.zscaler.com/)
 
 The [Zscaler](https://www.zscaler.com/) connector provides the capability to read ZIA CASB Activity log data in Microsoft Sentinel.
 
@@ -22511,7 +22511,7 @@ The [Zscaler](https://www.zscaler.com/) connector provides the capability to rea
 | --- | --- | --- |
 | [`CommonSecurityLog`](/en-us/azure/azure-monitor/reference/tables/CommonSecurityLog) | Yes | Yes |
 
-**Data collection rule support:**[Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
+**Data collection rule support:** [Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
 
 **Prerequisites:**
 
@@ -22538,7 +22538,7 @@ Use the following parameters to configure the your machine to send the logs to t
 
 **Zscaler Internet Access Cloud NSS CASB Cloud Storage Log Push Connector**
 
-**Supported by:**[Zscaler](https://www.zscaler.com/)
+**Supported by:** [Zscaler](https://www.zscaler.com/)
 
 The [Zscaler](https://www.zscaler.com/) connector provides the capability to read ZIA CASB Cloud Storage log data in Microsoft Sentinel.
 
@@ -22548,7 +22548,7 @@ The [Zscaler](https://www.zscaler.com/) connector provides the capability to rea
 | --- | --- | --- |
 | [`CommonSecurityLog`](/en-us/azure/azure-monitor/reference/tables/CommonSecurityLog) | Yes | Yes |
 
-**Data collection rule support:**[Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
+**Data collection rule support:** [Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
 
 **Prerequisites:**
 
@@ -22575,7 +22575,7 @@ Use the following parameters to configure the your machine to send the logs to t
 
 **Zscaler Internet Access Cloud NSS CASB Collaboration Log Push Connector**
 
-**Supported by:**[Zscaler](https://www.zscaler.com/)
+**Supported by:** [Zscaler](https://www.zscaler.com/)
 
 The [Zscaler](https://www.zscaler.com/) connector provides the capability to read ZIA CASB Collaboration log data in Microsoft Sentinel.
 
@@ -22585,7 +22585,7 @@ The [Zscaler](https://www.zscaler.com/) connector provides the capability to rea
 | --- | --- | --- |
 | [`CommonSecurityLog`](/en-us/azure/azure-monitor/reference/tables/CommonSecurityLog) | Yes | Yes |
 
-**Data collection rule support:**[Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
+**Data collection rule support:** [Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
 
 **Prerequisites:**
 
@@ -22612,7 +22612,7 @@ Use the following parameters to configure the your machine to send the logs to t
 
 **Zscaler Internet Access Cloud NSS CASB CRM Log Push Connector**
 
-**Supported by:**[Zscaler](https://www.zscaler.com/)
+**Supported by:** [Zscaler](https://www.zscaler.com/)
 
 The [Zscaler](https://www.zscaler.com/) connector provides the capability to read ZIA CASB CRM log data in Microsoft Sentinel.
 
@@ -22622,7 +22622,7 @@ The [Zscaler](https://www.zscaler.com/) connector provides the capability to rea
 | --- | --- | --- |
 | [`CommonSecurityLog`](/en-us/azure/azure-monitor/reference/tables/CommonSecurityLog) | Yes | Yes |
 
-**Data collection rule support:**[Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
+**Data collection rule support:** [Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
 
 **Prerequisites:**
 
@@ -22649,7 +22649,7 @@ Use the following parameters to configure the your machine to send the logs to t
 
 **Zscaler Internet Access Cloud NSS CASB Email Log Push Connector**
 
-**Supported by:**[Zscaler](https://www.zscaler.com/)
+**Supported by:** [Zscaler](https://www.zscaler.com/)
 
 The [Zscaler](https://www.zscaler.com/) connector provides the capability to read ZIA CASB Email log data in Microsoft Sentinel.
 
@@ -22659,7 +22659,7 @@ The [Zscaler](https://www.zscaler.com/) connector provides the capability to rea
 | --- | --- | --- |
 | [`CommonSecurityLog`](/en-us/azure/azure-monitor/reference/tables/CommonSecurityLog) | Yes | Yes |
 
-**Data collection rule support:**[Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
+**Data collection rule support:** [Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
 
 **Prerequisites:**
 
@@ -22686,7 +22686,7 @@ Use the following parameters to configure the your machine to send the logs to t
 
 **Zscaler Internet Access Cloud NSS CASB File Sharing Log Push Connector**
 
-**Supported by:**[Zscaler](https://www.zscaler.com/)
+**Supported by:** [Zscaler](https://www.zscaler.com/)
 
 The [Zscaler](https://www.zscaler.com/) connector provides the capability to read ZIA CASB File Sharing log data in Microsoft Sentinel.
 
@@ -22696,7 +22696,7 @@ The [Zscaler](https://www.zscaler.com/) connector provides the capability to rea
 | --- | --- | --- |
 | [`CommonSecurityLog`](/en-us/azure/azure-monitor/reference/tables/CommonSecurityLog) | Yes | Yes |
 
-**Data collection rule support:**[Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
+**Data collection rule support:** [Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
 
 **Prerequisites:**
 
@@ -22723,7 +22723,7 @@ Use the following parameters to configure the your machine to send the logs to t
 
 **Zscaler Internet Access Cloud NSS CASB ITSM Log Push Connector**
 
-**Supported by:**[Zscaler](https://www.zscaler.com/)
+**Supported by:** [Zscaler](https://www.zscaler.com/)
 
 The [Zscaler](https://www.zscaler.com/) connector provides the capability to read ZIA CASB ITSM log data in Microsoft Sentinel.
 
@@ -22733,7 +22733,7 @@ The [Zscaler](https://www.zscaler.com/) connector provides the capability to rea
 | --- | --- | --- |
 | [`CommonSecurityLog`](/en-us/azure/azure-monitor/reference/tables/CommonSecurityLog) | Yes | Yes |
 
-**Data collection rule support:**[Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
+**Data collection rule support:** [Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
 
 **Prerequisites:**
 
@@ -22760,7 +22760,7 @@ Use the following parameters to configure the your machine to send the logs to t
 
 **Zscaler Internet Access Cloud NSS CASB Repo Log Push Connector**
 
-**Supported by:**[Zscaler](https://www.zscaler.com/)
+**Supported by:** [Zscaler](https://www.zscaler.com/)
 
 The [Zscaler](https://www.zscaler.com/) connector provides the capability to read ZIA CASB Repository log data in Microsoft Sentinel.
 
@@ -22770,7 +22770,7 @@ The [Zscaler](https://www.zscaler.com/) connector provides the capability to rea
 | --- | --- | --- |
 | [`CommonSecurityLog`](/en-us/azure/azure-monitor/reference/tables/CommonSecurityLog) | Yes | Yes |
 
-**Data collection rule support:**[Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
+**Data collection rule support:** [Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
 
 **Prerequisites:**
 
@@ -22797,7 +22797,7 @@ Use the following parameters to configure the your machine to send the logs to t
 
 **Zscaler Internet Access Cloud NSS DNS Log Push Connector**
 
-**Supported by:**[Zscaler](https://www.zscaler.com/)
+**Supported by:** [Zscaler](https://www.zscaler.com/)
 
 The [Zscaler](https://www.zscaler.com/) connector provides the capability to read ZIA DNS log data in Microsoft Sentinel.
 
@@ -22807,7 +22807,7 @@ The [Zscaler](https://www.zscaler.com/) connector provides the capability to rea
 | --- | --- | --- |
 | [`CommonSecurityLog`](/en-us/azure/azure-monitor/reference/tables/CommonSecurityLog) | Yes | Yes |
 
-**Data collection rule support:**[Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
+**Data collection rule support:** [Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
 
 **Prerequisites:**
 
@@ -22834,7 +22834,7 @@ Use the following parameters to configure the your machine to send the logs to t
 
 **Zscaler Internet Access Cloud NSS Email DLP Log Push Connector**
 
-**Supported by:**[Zscaler](https://www.zscaler.com/)
+**Supported by:** [Zscaler](https://www.zscaler.com/)
 
 The [Zscaler](https://www.zscaler.com/) connector provides the capability to read ZIA Email DLP log data in Microsoft Sentinel.
 
@@ -22844,7 +22844,7 @@ The [Zscaler](https://www.zscaler.com/) connector provides the capability to rea
 | --- | --- | --- |
 | [`CommonSecurityLog`](/en-us/azure/azure-monitor/reference/tables/CommonSecurityLog) | Yes | Yes |
 
-**Data collection rule support:**[Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
+**Data collection rule support:** [Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
 
 **Prerequisites:**
 
@@ -22871,7 +22871,7 @@ Use the following parameters to configure the your machine to send the logs to t
 
 **Zscaler Internet Access Cloud NSS Endpoint DLP Log Push Connector**
 
-**Supported by:**[Zscaler](https://www.zscaler.com/)
+**Supported by:** [Zscaler](https://www.zscaler.com/)
 
 The [Zscaler](https://www.zscaler.com/) connector provides the capability to read ZIA Endpoint DLP log data in Microsoft Sentinel.
 
@@ -22881,7 +22881,7 @@ The [Zscaler](https://www.zscaler.com/) connector provides the capability to rea
 | --- | --- | --- |
 | [`CommonSecurityLog`](/en-us/azure/azure-monitor/reference/tables/CommonSecurityLog) | Yes | Yes |
 
-**Data collection rule support:**[Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
+**Data collection rule support:** [Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
 
 **Prerequisites:**
 
@@ -22908,7 +22908,7 @@ Use the following parameters to configure the your machine to send the logs to t
 
 **Zscaler Internet Access Cloud NSS Firewall Log Push Connector**
 
-**Supported by:**[Zscaler](https://www.zscaler.com/)
+**Supported by:** [Zscaler](https://www.zscaler.com/)
 
 The [Zscaler](https://www.zscaler.com/) connector provides the capability to read ZIA firewall log data in Microsoft Sentinel.
 
@@ -22918,7 +22918,7 @@ The [Zscaler](https://www.zscaler.com/) connector provides the capability to rea
 | --- | --- | --- |
 | [`CommonSecurityLog`](/en-us/azure/azure-monitor/reference/tables/CommonSecurityLog) | Yes | Yes |
 
-**Data collection rule support:**[Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
+**Data collection rule support:** [Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
 
 **Prerequisites:**
 
@@ -22945,7 +22945,7 @@ Use the following parameters to configure the your machine to send the logs to t
 
 **Zscaler Internet Access Cloud NSS Tunnel Log Push Connector**
 
-**Supported by:**[Zscaler](https://www.zscaler.com/)
+**Supported by:** [Zscaler](https://www.zscaler.com/)
 
 The [Zscaler](https://www.zscaler.com/) connector provides the capability to read ZIA tunnel log data in Microsoft Sentinel.
 
@@ -22955,7 +22955,7 @@ The [Zscaler](https://www.zscaler.com/) connector provides the capability to rea
 | --- | --- | --- |
 | [`CommonSecurityLog`](/en-us/azure/azure-monitor/reference/tables/CommonSecurityLog) | Yes | Yes |
 
-**Data collection rule support:**[Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
+**Data collection rule support:** [Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
 
 **Prerequisites:**
 
@@ -22982,7 +22982,7 @@ Use the following parameters to configure the your machine to send the logs to t
 
 **Zscaler Internet Access Cloud NSS Web Log Push Connector**
 
-**Supported by:**[Zscaler](https://www.zscaler.com/)
+**Supported by:** [Zscaler](https://www.zscaler.com/)
 
 The [Zscaler](https://www.zscaler.com/) connector provides the capability to read ZIA web log data in Microsoft Sentinel.
 
@@ -22992,7 +22992,7 @@ The [Zscaler](https://www.zscaler.com/) connector provides the capability to rea
 | --- | --- | --- |
 | [`CommonSecurityLog`](/en-us/azure/azure-monitor/reference/tables/CommonSecurityLog) | Yes | Yes |
 
-**Data collection rule support:**[Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
+**Data collection rule support:** [Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
 
 **Prerequisites:**
 
@@ -23025,7 +23025,7 @@ The following table lists the deprecated and legacy data connectors. Deprecated 
 
 **[Deprecated] Atlassian Jira Audit (using Azure Function) (using Azure Functions)**
 
-**Supported by:**[Microsoft Corporation](https://support.microsoft.com/)
+**Supported by:** [Microsoft Corporation](https://support.microsoft.com/)
 
 The [Atlassian Jira](https://www.atlassian.com/software/jira) Audit data connector provides the capability to ingest [Jira Audit Records](https://support.atlassian.com/jira-cloud-administration/docs/audit-activities-in-jira-applications/) events into Microsoft Sentinel through the REST API. Refer to [API documentation](https://developer.atlassian.com/cloud/jira/platform/rest/v3/api-group-audit-records/) for more information. The connector enables event retrieval to assess potential security risks, monitor collaboration, and diagnose and troubleshoot configuration issues.
 
@@ -23035,7 +23035,7 @@ The [Atlassian Jira](https://www.atlassian.com/software/jira) Audit data connect
 | --- | --- | --- |
 | `Jira_Audit_CL` | Yes | Yes |
 
-**Data collection rule support:**[Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
+**Data collection rule support:** [Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
 
 **Prerequisites:**
 
@@ -23070,7 +23070,7 @@ Use this method for automated deployment of the Jira Audit data connector using 
 
 1. Click the **Deploy to Azure** button below.
 
-    [aka.ms](https://aka.ms/sentineljiraauditazuredeploy)[aka.ms](https://aka.ms/sentineljiraauditazuredeploy-gov)
+    [aka.ms](https://aka.ms/sentineljiraauditazuredeploy) [aka.ms](https://aka.ms/sentineljiraauditazuredeploy-gov)
 2. Select the preferred **Subscription, Resource Group and Location**.
 
 >
@@ -23115,7 +23115,7 @@ Use the following step-by-step instructions to deploy the Jira Audit data connec
 
 **[Deprecated] Auth0 Logs (using Azure Function) (using Azure Functions)**
 
-**Supported by:**[Microsoft Corporation](https://support.microsoft.com/)
+**Supported by:** [Microsoft Corporation](https://support.microsoft.com/)
 
 The [Auth0 Logs (using Azure Function)](https://auth0.com/access-management) data connector provides the capability to ingest [Auth0 log events](https://auth0.com/docs/api/management/v2/#!/Logs/get_logs) into Microsoft Sentinel
 
@@ -23125,7 +23125,7 @@ The [Auth0 Logs (using Azure Function)](https://auth0.com/access-management) dat
 | --- | --- | --- |
 | `Auth0AM_CL` | Yes | Yes |
 
-**Data collection rule support:**[Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
+**Data collection rule support:** [Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
 
 **Prerequisites:**
 
@@ -23206,7 +23206,7 @@ Use the following step-by-step instructions to deploy the Auth0 Access Managemen
 
 **[Deprecated] Box Events (using Azure Function) (using Azure Functions)**
 
-**Supported by:**[Microsoft Corporation](https://support.microsoft.com/)
+**Supported by:** [Microsoft Corporation](https://support.microsoft.com/)
 
 The Box data connector provides the capability to ingest [Box enterprise's events](https://developer.box.com/guides/events/#admin-events) into Microsoft Sentinel using the Box REST API. Refer to [Box documentation](https://developer.box.com/guides/events/enterprise-events/for-enterprise/) for more information.
 
@@ -23280,7 +23280,7 @@ Use the following step-by-step instructions to deploy the Box data connector man
 
 **[Deprecated] Dynatrace Attacks V1**
 
-**Supported by:**[Dynatrace](http://support.dynatrace.com/)
+**Supported by:** [Dynatrace](http://support.dynatrace.com/)
 
 This connector uses the Dynatrace Attacks REST API to ingest detected attacks into Microsoft Sentinel Log Analytics
 
@@ -23307,7 +23307,7 @@ Configure and Enable Dynatrace [Application Security](https://www.dynatrace.com/
 
 **[Deprecated] Dynatrace Audit Logs V1**
 
-**Supported by:**[Dynatrace](http://support.dynatrace.com/)
+**Supported by:** [Dynatrace](http://support.dynatrace.com/)
 
 This connector uses the [Dynatrace Audit Logs REST API](https://docs.dynatrace.com/docs/dynatrace-api/environment-api/audit-logs) to ingest tenant audit logs into Microsoft Sentinel Log Analytics
 
@@ -23319,7 +23319,7 @@ NOTE: This connector is deprecated and will be removed in a future version. Plea
 | --- | --- | --- |
 | `DynatraceAuditLogs_CL` | Yes | Yes |
 
-**Data collection rule support:**[Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
+**Data collection rule support:** [Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
 
 **Prerequisites:**
 
@@ -23334,7 +23334,7 @@ Enable Dynatrace Audit [Logging](https://docs.dynatrace.com/docs/shortlink/audit
 
 **[Deprecated] Dynatrace Problems V1**
 
-**Supported by:**[Dynatrace](http://support.dynatrace.com/)
+**Supported by:** [Dynatrace](http://support.dynatrace.com/)
 
 This connector uses the [Dynatrace Problem REST API](https://docs.dynatrace.com/docs/dynatrace-api/environment-api/problems-v2) to ingest problem events into Microsoft Sentinel Log Analytics
 
@@ -23361,7 +23361,7 @@ Follow [these instructions](https://docs.dynatrace.com/docs/shortlink/token#crea
 
 **[Deprecated] Dynatrace Runtime Vulnerabilities V1**
 
-**Supported by:**[Dynatrace](http://support.dynatrace.com/)
+**Supported by:** [Dynatrace](http://support.dynatrace.com/)
 
 This connector uses the [Dynatrace Security Problem REST API](https://docs.dynatrace.com/docs/dynatrace-api/environment-api/application-security/vulnerabilities/get-vulnerabilities) to ingest detected runtime vulnerabilities into Microsoft Sentinel Log Analytics.
 
@@ -23388,7 +23388,7 @@ Configure and Enable Dynatrace [Application Security](https://www.dynatrace.com/
 
 **[Deprecated] GitHub Enterprise Audit Log**
 
-**Supported by:**[Microsoft Corporation](https://azure.microsoft.com/support/options/)
+**Supported by:** [Microsoft Corporation](https://azure.microsoft.com/support/options/)
 
 The GitHub audit log connector provides the capability to ingest GitHub logs into Microsoft Sentinel. By connecting GitHub audit logs into Microsoft Sentinel, you can view this data in workbooks, use it to create custom alerts, and improve your investigation process.
 
@@ -23402,7 +23402,7 @@ NOTE: This data connector has been deprecated, consider moving to the CCF data c
 | --- | --- | --- |
 | `GitHubAuditLogPolling_CL` | Yes | Yes |
 
-**Data collection rule support:**[Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
+**Data collection rule support:** [Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
 
 **Prerequisites:**
 
@@ -23417,7 +23417,7 @@ Enable GitHub audit logs. Follow [this guide](https://docs.github.com/en/github/
 
 **[Deprecated] IONIX Security Logs (Push)**
 
-**Supported by:**[IONIX](https://ionix.io/)
+**Supported by:** [IONIX](https://ionix.io/)
 
 ⚠️ **This connector is deprecated and will be removed in June 2026.** Please use the new 'IONIX Security Logs (via Codeless Connector Framework)' connector instead, which provides automatic daily polling without requiring manual configuration in the IONIX portal.
 
@@ -23429,7 +23429,7 @@ The IONIX Security Logs data connector ingests logs from the IONIX system direct
 | --- | --- | --- |
 | `CyberpionActionItems_CL` | Yes | Yes |
 
-**Data collection rule support:**[Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
+**Data collection rule support:** [Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
 
 **Prerequisites:**
 
@@ -23444,7 +23444,7 @@ Follow the [instructions](https://www.ionix.io/integrations/azure-sentinel/) to 
 
 **[Deprecated] Lookout**
 
-**Supported by:**[Lookout](https://www.lookout.com/support)
+**Supported by:** [Lookout](https://www.lookout.com/support)
 
 The [Lookout](https://lookout.com) data connector provides the capability to ingest [Lookout](https://esupport.lookout.com/s/article/Mobile-Risk-API-V2-Guide#commoneventfields) events into Microsoft Sentinel through the Mobile Risk API. Refer to [API documentation](https://esupport.lookout.com/s/article/Mobile-Risk-API-V2-Guide) for more information. The [Lookout](https://lookout.com) data connector provides ability to get events which helps to examine potential security risks and more.
 
@@ -23497,7 +23497,7 @@ Follow below steps for automated deployment of the [Lookout](https://lookout.com
 
 **[Deprecated] Microsoft Exchange Logs and Events**
 
-**Supported by:**[Community](https://github.com/Azure/Azure-Sentinel/issues)
+**Supported by:** [Community](https://github.com/Azure/Azure-Sentinel/issues)
 
 Deprecated, use the 'ESI-Opt' dataconnectors. You can stream all Exchange Audit events, IIS Logs, HTTP Proxy logs and Security Event logs from the Windows machines connected to your Microsoft Sentinel workspace using the Windows agent. This connection enables you to view dashboards, create custom alerts, and improve investigation. This is used by Microsoft Exchange Security Workbooks to provide security insights of your On-Premises Exchange environment
 
@@ -23511,7 +23511,7 @@ Deprecated, use the 'ESI-Opt' dataconnectors. You can stream all Exchange Audit 
 | `MessageTrackingLog_CL` | Yes | Yes |
 | `ExchangeHttpProxy_CL` | Yes | Yes |
 
-**Data collection rule support:**[Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
+**Data collection rule support:** [Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
 
 **Prerequisites:**
 
@@ -23938,7 +23938,7 @@ Click on save button. No parameter is needed for this parser. Click save again.
 
 **[Deprecated] Netskope Web Transactions Data Connector (using Azure Function)**
 
-**Supported by:**[Netskope](https://support.netskope.com/access/)
+**Supported by:** [Netskope](https://support.netskope.com/access/)
 
 The [Netskope Web Transactions](https://docs.netskope.com/en/netskope-help/data-security/transaction-events/netskope-transaction-events/) data connector provides the functionality of a docker image to pull the Netskope Web Transactions data from google pubsublite, process the data and ingest the processed data to Log Analytics. As part of this data connector two tables will be formed in Log Analytics, one for Web Transactions data and other for errors encountered during execution.
 
@@ -24024,7 +24024,7 @@ Use the following step-by-step instructions to deploy the docker based data conn
 
 **[Deprecated] SecurityScorecard Cybersecurity Ratings (using Azure Functions)**
 
-**Supported by:**[SecurityScorecard](https://securityscorecard.com/company/contact-us)
+**Supported by:** [SecurityScorecard](https://securityscorecard.com/company/contact-us)
 
 NOTE: This data connector has been deprecated. Consider moving to the **SecurityScorecard Ratings (via Codeless Connector Framework)** CCF data connector available in the solution, which replaces ingestion via the [deprecated HTTP Data Collector API](/en-us/azure/azure-monitor/logs/custom-logs-migrate).
 
@@ -24122,7 +24122,7 @@ Use the following step-by-step instructions to deploy the SecurityScorecard Rati
 
 **[Deprecated] SecurityScorecard Factor (using Azure Functions)**
 
-**Supported by:**[SecurityScorecard](https://securityscorecard.com/company/contact-us)
+**Supported by:** [SecurityScorecard](https://securityscorecard.com/company/contact-us)
 
 NOTE: This data connector has been deprecated. Consider moving to the **SecurityScorecard Factors (via Codeless Connector Framework)** CCF data connector available in the solution, which replaces ingestion via the [deprecated HTTP Data Collector API](/en-us/azure/azure-monitor/logs/custom-logs-migrate).
 
@@ -24220,7 +24220,7 @@ Use the following step-by-step instructions to deploy the SecurityScorecard Fact
 
 **[Deprecated] SecurityScorecard Issue (using Azure Functions)**
 
-**Supported by:**[SecurityScorecard](https://securityscorecard.com/company/contact-us)
+**Supported by:** [SecurityScorecard](https://securityscorecard.com/company/contact-us)
 
 NOTE: This data connector has been deprecated. Consider moving to the **SecurityScorecard Issues (via Codeless Connector Framework)** CCF data connector available in the solution, which replaces ingestion via the [deprecated HTTP Data Collector API](/en-us/azure/azure-monitor/logs/custom-logs-migrate).
 
@@ -24318,7 +24318,7 @@ Use the following step-by-step instructions to deploy the SecurityScorecard Issu
 
 **[Deprecated] Sophos Endpoint Protection (using Azure Function) (using Azure Functions)**
 
-**Supported by:**[Microsoft Corporation](https://support.microsoft.com/)
+**Supported by:** [Microsoft Corporation](https://support.microsoft.com/)
 
 The [Sophos Endpoint Protection](https://www.sophos.com/en-us/products/endpoint-antivirus.aspx) data connector provides the capability to ingest [Sophos events](https://docs.sophos.com/central/Customer/help/en-us/central/Customer/common/concepts/Events.html) into Microsoft Sentinel. Refer to [Sophos Central Admin documentation](https://docs.sophos.com/central/Customer/help/en-us/central/Customer/concepts/Logs.html) for more information.
 
@@ -24328,7 +24328,7 @@ The [Sophos Endpoint Protection](https://www.sophos.com/en-us/products/endpoint-
 | --- | --- | --- |
 | `SophosEP_CL` | Yes | Yes |
 
-**Data collection rule support:**[Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
+**Data collection rule support:** [Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
 
 **Prerequisites:**
 
@@ -24399,7 +24399,7 @@ Use the following step-by-step instructions to deploy the Sophos Endpoint Protec
 
 **[Deprecated] VMware Carbon Black Cloud (using Azure Function) (using Azure Functions)**
 
-**Supported by:**[Microsoft](https://support.microsoft.com/)
+**Supported by:** [Microsoft](https://support.microsoft.com/)
 
 The [VMware Carbon Black Cloud](https://www.broadcom.com/products/carbon-black/threat-prevention/carbon-black-cloud) connector provides the capability to ingest Carbon Black data into Microsoft Sentinel. The connector provides visibility into Audit, Notification and Event logs in Microsoft Sentinel to view dashboards, create custom alerts, and to improve monitoring and investigation capabilities.
 
@@ -24446,7 +24446,7 @@ This method provides an automated deployment of the VMware Carbon Black connecto
 
 1. Click the **Deploy to Azure** button below.
 
-    [aka.ms](https://aka.ms/sentinelcarbonblackazuredeploy)[aka.ms](https://aka.ms/sentinelcarbonblackazuredeploy-gov)
+    [aka.ms](https://aka.ms/sentinelcarbonblackazuredeploy) [aka.ms](https://aka.ms/sentinelcarbonblackazuredeploy-gov)
 2. Select the preferred **Subscription, Resource Group and Location**.
 3. Enter the **Workspace ID, Workspace Key, Log Types, API ID(s), API Key(s), Carbon Black Org Key, S3 Bucket Name, AWS Access Key Id, AWS Secret Access Key, EventPrefixFolderName**,**AlertPrefixFolderName, and validate the URI**.
 
@@ -24489,7 +24489,7 @@ Use the following step-by-step instructions to deploy the VMware Carbon Black co
 
 **[Deprecated] Zoom Reports (using Azure Functions)**
 
-**Supported by:**[Microsoft Corporation](https://support.microsoft.com/)
+**Supported by:** [Microsoft Corporation](https://support.microsoft.com/)
 
 The [Zoom](https://zoom.us/) Reports data connector provides the capability to ingest [Zoom Reports](https://developers.zoom.us/docs/api/rest/reference/zoom-api/methods/#tag/Reports) events into Microsoft Sentinel through the REST API. Refer to [API documentation](https://developers.zoom.us/docs/api/) for more information. The connector enables event retrieval to assess potential security risks, monitor collaboration, and diagnose and troubleshoot configuration issues.
 
@@ -24533,7 +24533,7 @@ Use this method for automated deployment of the Zoom Audit data connector using 
 
 1. Click the **Deploy to Azure** button below.
 
-    [aka.ms](https://aka.ms/sentinel-ZoomAPI-azuredeployV2)[aka.ms](https://aka.ms/sentinel-ZoomAPI-azuredeployV2-gov)
+    [aka.ms](https://aka.ms/sentinel-ZoomAPI-azuredeployV2) [aka.ms](https://aka.ms/sentinel-ZoomAPI-azuredeployV2-gov)
 2. Select the preferred **Subscription, Resource Group and Region**.
 
 >
@@ -24576,7 +24576,7 @@ Use the following step-by-step instructions to deploy the Zoom Reports data conn
 
 **Darktrace Connector for Microsoft Sentinel REST API (Legacy)**
 
-**Supported by:**[Darktrace](https://darktrace.com/contact)
+**Supported by:** [Darktrace](https://darktrace.com/contact)
 
 The Darktrace REST API connector pushes real-time events from Darktrace to Microsoft Sentinel and is designed to be used with the Darktrace Solution for Microsoft Sentinel. The connector writes logs to a custom log table titled "darktrace\_model\_alerts\_CL"; Model Breaches, AI Analyst Incidents, System Alerts and Email Alerts can be ingested - additional filters can be set up on the Darktrace System Configuration page. Data is pushed to Microsoft Sentinel from Darktrace masters.
 
@@ -24586,7 +24586,7 @@ The Darktrace REST API connector pushes real-time events from Darktrace to Micro
 | --- | --- | --- |
 | `darktrace_model_alerts_CL` | Yes | Yes |
 
-**Data collection rule support:**[Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
+**Data collection rule support:** [Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
 
 **Prerequisites:**
 
@@ -24614,7 +24614,7 @@ The Darktrace REST API connector pushes real-time events from Darktrace to Micro
 
 **Island Enterprise Browser Admin Events (Legacy)**
 
-**Supported by:**[Island](https://www.island.io/contact-us)
+**Supported by:** [Island](https://www.island.io/contact-us)
 
 This is a legacy connector and is no longer recommended. Please use the **Island Enterprise Browser V2 Data Connector** instead, which supports user, admin and system events within a single connector.
 
@@ -24624,7 +24624,7 @@ This is a legacy connector and is no longer recommended. Please use the **Island
 | --- | --- | --- |
 | `Island_Admin_CL` | Yes | Yes |
 
-**Data collection rule support:**[Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
+**Data collection rule support:** [Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
 
 **Prerequisites:**
 
@@ -24638,7 +24638,7 @@ This is a legacy connector. For full setup instructions, refer to the [official 
 
 **Island Enterprise Browser User Events (Legacy)**
 
-**Supported by:**[Island](https://www.island.io/contact-us)
+**Supported by:** [Island](https://www.island.io/contact-us)
 
 This is a legacy connector and is no longer recommended. Please use the **Island Enterprise Browser V2 Data Connector** instead, which supports user, admin and system events within a single connector.
 
@@ -24648,7 +24648,7 @@ This is a legacy connector and is no longer recommended. Please use the **Island
 | --- | --- | --- |
 | `Island_User_CL` | Yes | Yes |
 
-**Data collection rule support:**[Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
+**Data collection rule support:** [Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
 
 **Prerequisites:**
 
@@ -24662,7 +24662,7 @@ This is a legacy connector. For full setup instructions, refer to the [official 
 
 **Security Events via Legacy Agent**
 
-**Supported by:**[Microsoft Corporation](https://support.microsoft.com/)
+**Supported by:** [Microsoft Corporation](https://support.microsoft.com/)
 
 You can stream all security events from the Windows machines connected to your Microsoft Sentinel workspace using the Windows agent. This connection enables you to view dashboards, create custom alerts, and improve investigation. This gives you more insight into your organization’s network and improves your security operation capabilities. For more information, see the [Microsoft Sentinel documentation](https://go.microsoft.com/fwlink/p/?linkid=2220093&amp;wt.mc_id=sentinel_dataconnectordocs_content_cnl_csasci).
 
@@ -24672,7 +24672,7 @@ You can stream all security events from the Windows machines connected to your M
 | --- | --- | --- |
 | [`SecurityEvent`](/en-us/azure/azure-monitor/reference/tables/SecurityEvent) | Yes | Yes |
 
-**Data collection rule support:**[Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
+**Data collection rule support:** [Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
 
 **Setup Instructions:**
 
@@ -24703,7 +24703,7 @@ Select the machine to install the agent and then click **Connect**.
 
 **Subscription-based Microsoft Defender for Cloud (Legacy)**
 
-**Supported by:**[Microsoft Corporation](https://support.microsoft.com/)
+**Supported by:** [Microsoft Corporation](https://support.microsoft.com/)
 
 Microsoft Defender for Cloud is a security management tool that allows you to detect and quickly respond to threats across Azure, hybrid, and multi-cloud workloads. This connector allows you to stream your security alerts from Microsoft Defender for Cloud into Microsoft Sentinel, so you can view Defender data in workbooks, query it to produce alerts, and investigate and respond to incidents.
 
@@ -24715,11 +24715,11 @@ Microsoft Defender for Cloud is a security management tool that allows you to de
 | --- | --- | --- |
 | [`SecurityAlert`](/en-us/azure/azure-monitor/reference/tables/SecurityAlert) | Yes | Yes |
 
-**Data collection rule support:**[Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
+**Data collection rule support:** [Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
 
 **Syslog via Legacy Agent**
 
-**Supported by:**[Microsoft Corporation](https://support.microsoft.com/)
+**Supported by:** [Microsoft Corporation](https://support.microsoft.com/)
 
 Syslog is an event logging protocol that is common to Linux. Applications will send messages that may be stored on the local machine or delivered to a Syslog collector. When the Agent for Linux is installed, it configures the local Syslog daemon to forward messages to the agent. The agent then sends the message to the workspace.
 
@@ -24731,4 +24731,4 @@ Syslog is an event logging protocol that is common to Linux. Applications will s
 | --- | --- | --- |
 | [`Syslog`](/en-us/azure/azure-monitor/reference/tables/Syslog) | Yes | Yes |
 
-**Data collection rule support:**[Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
+**Data collection rule support:** [Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)

@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/entra/identity/conditional-access/policy-autonomous-agents
-read_on: 2026-12-12
-checked_on: 2026-12-12
+read_on: 2026-12-14
+checked_on: 2026-12-14
 etag: "Ndnx5MBlfmu1YJTsCgJH3KgkANY="
 last_modified: Sat, 05 Dec 2026 09:53:17 GMT
 learn_updated_at: 2026-10-07T17:38:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/conditional-access/policy-autonomous-agents
-sha256: 77a969a35147bd4b974c04fea1787b8bb75c7bb06f8b801adb5e073fa5c21f8e
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: 5add33f8825b5f48330074794a15138c49b35f8554ca0cb010942daf457bc618
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Secure autonomous agents with Conditional Access - Microsoft Entra ID
 
@@ -76,11 +76,11 @@ The recommended approach for creating this policy is to create and assign custom
 
 1. Create the custom security attributes:
     1. Create an **Attribute set** named *AgentAttributes*.
-    2. Create a **New attribute** named *AgentApprovalStatus* that has **Allow multiple values to be assigned** and **Only allow predefined values to be assigned**selected.
+    2. Create a **New attribute** named *AgentApprovalStatus* that has **Allow multiple values to be assigned** and **Only allow predefined values to be assigned** selected.
         1. Add the following predefined values: **New**, **In\_Review**, **HR\_Approved**, **Finance\_Approved**, and **IT\_Approved**.
 2. Create another attribute set to group resources that your agents are allowed to access:
     1. Create an **Attribute set** named *ResourceAttributes*.
-    2. Create a **New attribute** named *Department* that has **Allow multiple values to be assigned** and **Only allow predefined values to be assigned**selected.
+    2. Create a **New attribute** named *Department* that has **Allow multiple values to be assigned** and **Only allow predefined values to be assigned** selected.
         1. Add the following predefined values: **Finance**, **HR**, **IT**, **Marketing**, and **Sales**.
 3. Assign the appropriate value to resources that your agent is allowed to access. For example, you might want only agents that are **HR\_Approved** to access resources tagged **HR**.
 

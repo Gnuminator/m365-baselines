@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/autopilot/enrollment-autopilot
-read_on: 2026-12-12
-checked_on: 2026-12-12
+read_on: 2026-12-14
+checked_on: 2026-12-14
 etag: "Um3kfWblhq+vzOdyXvf4AcZyeMo="
 last_modified: Fri, 04 Dec 2026 06:15:13 GMT
 learn_updated_at: 2026-11-12T23:35:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/autopilot/enrollment-autopilot
-sha256: 0a5a880bd326f38403487e58a0e5fe453f1c23a01074057d30bea8ec3c60d04b
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: b520480dcd5a35d4ec568e0403768905f7b9b1836dd55d1de03a8279e558526c
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Create Device Groups for Windows Autopilot
 
@@ -109,7 +109,7 @@ Warning
 
 Because the correlator ID isn't prelisted in Intune, the device can report any correlator ID it wants. If you create a correlator ID that matches a Windows Autopilot or Apple ADE profile name, the device is added to any dynamic Microsoft Entra device group based on the enrollmentProfileName attribute. To avoid this conflict:
 
-- Always create dynamic group rules that match against the *entire***enrollmentProfileName** value.
+- Always create dynamic group rules that match against the *entire* **enrollmentProfileName** value.
 - Never name Windows Autopilot or Apple ADE profiles beginning with **OfflineAutopilotprofile-**.
 
 If you want all devices in the groups to automatically register to Windows Autopilot, set the **Convert all targeted devices to Autopilot** setting to **Yes** in any Windows Autopilot profiles assigned to the groups. All non-Windows Autopilot devices in assigned groups register with the Windows Autopilot deployment service. Allow 48 hours for the registration to be processed.

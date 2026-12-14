@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/intune/device-security/compliance/configure-wsl
-read_on: 2026-12-12
-checked_on: 2026-12-12
+read_on: 2026-12-14
+checked_on: 2026-12-14
 etag: "1FvEuoTbVO0qdH3vBrhn63eTTko="
 last_modified: Fri, 04 Dec 2026 08:29:31 GMT
 learn_updated_at: 2026-07-01T22:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/device-security/compliance/configure-wsl
-sha256: 6e5a662f46163681a699effeebea73cd1f5083f65ad34aba05ebc2e4c10eeaf1
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: c7724565505e323af8f996f16525394f9beb0ee18c1801b1037fc047d17abb32
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Compliance for Windows Subsystem for Linux - Microsoft Intune
 
@@ -85,6 +85,6 @@ When you create a compliance policy with WSL settings, it automatically generate
 
 This section describes the known limitations when using the Intune WSL plugin for compliance evaluation.
 
-- Compliance evaluation requires the installed Linux distributions in WSL to run at least once before it works. If you install a Linux distribution by using the `--no-launch`[command for WSL](/en-us/windows/wsl/basic-commands), the compliance evaluation doesn't work.
+- Compliance evaluation requires the installed Linux distributions in WSL to run at least once before it works. If you install a Linux distribution by using the `--no-launch` [command for WSL](/en-us/windows/wsl/basic-commands), the compliance evaluation doesn't work.
 - Compliance evaluation might not function as expected on custom Linux images or Linux images without the `etc/os-release` directory.
 - Even with the Intune WSL plugin, malicious software or user actions can compromise the compliance evaluation mechanism.

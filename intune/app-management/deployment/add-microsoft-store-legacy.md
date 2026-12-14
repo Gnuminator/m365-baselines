@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/intune/app-management/deployment/add-microsoft-store-legacy
-read_on: 2026-12-12
-checked_on: 2026-12-12
+read_on: 2026-12-14
+checked_on: 2026-12-14
 etag: "5v8YI2RIjCtwU6pZUbCqD5GFvdg="
 last_modified: Fri, 04 Dec 2026 08:23:24 GMT
 learn_updated_at: 2026-11-12T23:35:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/app-management/deployment/add-microsoft-store-legacy
-sha256: 131275f213fe2dc0ede767d2dfb0cf30e57071f4b73de757d5771e50d3dfcfc3
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: c4e84ccfd49e04edfc1b52f3d0cfa801ef2b8c62592447f67c2c7d87042d73b7
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Add Microsoft Store Apps to Intune (Legacy) - Microsoft Intune
 
@@ -27,7 +27,7 @@ You can add a Microsoft Store app to Intune by doing the following:
 3. In the **Select app type** pane, under the available **Store app** types, select **Microsoft store app (Legacy)**.
 4. Click **Select**. The **Add app** steps are displayed.
 5. To configure the **App information** for Microsoft store apps, click **Select app**, and search for the app you want to assign to members of your organization. Display the app page and make a note of the app details.
-6. In the **App information**page, add the app details:
+6. In the **App information** page, add the app details:
     - **Name**: Enter the name of the app as it is to be displayed in the company portal. Make sure that any app name that you use is unique. If an app name is duplicated, only one name is displayed to users in the company portal.
     - **Description**: Enter a description for the app. This description is displayed to users in the company portal.
     - **Publisher**: Enter the name of the publisher of the app.

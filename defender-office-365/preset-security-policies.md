@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/defender-office-365/preset-security-policies
-read_on: 2026-12-12
-checked_on: 2026-12-12
+read_on: 2026-12-14
+checked_on: 2026-12-14
 etag: "WuHd5eOtJhDfM3pDbKTl/tOsVgo="
 last_modified: Sat, 05 Dec 2026 09:23:06 GMT
 learn_updated_at: 2026-12-05T08:32:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/defender-office-365/preset-security-policies
-sha256: af5a5c6514ef8571df797d0e2176e8ac5280fadf8adeb7852ca60cd450017ae8
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: 7eb19a75c6c8e362a08f9a2e4570ecbbb9e21925a88333e57fa3c252b687ffef
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Preset security policies - Microsoft Defender for Office 365
 
@@ -24,7 +24,7 @@ The following preset security policies are available:
 
 - **Standard** preset security policy.
 - **Strict** preset security policy.
-- **Built-in protection**preset security policy. Gives basic Safe Attachments and Safe Links protection in Defender for Office 365 to all users who:
+- **Built-in protection** preset security policy. Gives basic Safe Attachments and Safe Links protection in Defender for Office 365 to all users who:
     - Aren't excluded from Built-in protection.
     - Aren't included in the **Standard** or **Strict** preset security policies.
     - Aren't included in custom Safe Attachments or Safe Links policies.
@@ -85,7 +85,7 @@ Use the following steps to assign the Standard or Strict preset security policy 
         - Users: `romain@contoso.com`
         - Groups: Executives
 
-        The policy is applied to `romain@contoso.com`*only* if he's also a member of the Executives group. Otherwise, the policy isn't applied to him.
+        The policy is applied to `romain@contoso.com` *only* if he's also a member of the Executives group. Otherwise, the policy isn't applied to him.
     - **None**
     - **Exclude these recipients**: If you selected **All recipients** or **Specific recipients**, select this option to configure recipient exceptions.
 
@@ -416,7 +416,7 @@ You can use a recipient condition or exception only once, but the condition or e
     - Users: `romain@contoso.com`
     - Groups: Executives
 
-    The policy is applied to `romain@contoso.com`*only* if he's also a member of the Executives group. Otherwise, the policy isn't applied to him.
+    The policy is applied to `romain@contoso.com` *only* if he's also a member of the Executives group. Otherwise, the policy isn't applied to him.
 
 For the Built-in protection preset security policy, you can specify only recipient exceptions. If all exception parameter values are empty (`$null`), there are no exceptions to the policy.
 
@@ -574,4 +574,4 @@ Consider applying the Standard or Strict preset security policies to a subset of
     - Configure recipients who should get the settings of custom threat policies as exceptions in the **Standard** preset security policy.
     - Configure recipients who should get the settings of the Built-in protection preset security policy or default threat policies as exceptions to custom threat policies.
 
-The **Built-in protection** preset security policy doesn't affect recipients in existing Safe Links or Safe Attachments policies. If you already configured **Standard protection**, **Strict protection**, custom Safe Links policies, or custom Safe Attachments policies, those policies are *always* applied *before***Built-in protection**.
+The **Built-in protection** preset security policy doesn't affect recipients in existing Safe Links or Safe Attachments policies. If you already configured **Standard protection**, **Strict protection**, custom Safe Links policies, or custom Safe Attachments policies, those policies are *always* applied *before* **Built-in protection**.

@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/defender-office-365/air-about
-read_on: 2026-12-12
-checked_on: 2026-12-12
+read_on: 2026-12-14
+checked_on: 2026-12-14
 etag: "nY8PyXV8ChRU8MYfIF3oL3Xjvwc="
 last_modified: Tue, 08 Dec 2026 18:46:34 GMT
 learn_updated_at: 2026-12-05T08:32:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/defender-office-365/air-about
-sha256: c74ceb4d90e1fe481f16e9f1c266a803a72e3a40f9983694d2452d604243ab88
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: 64aaf7fb32e0242950485744288b97a0e86e70c06581030609137ffa3bd2423e
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Automated investigation and response in Microsoft Defender for Office 365 - Microsoft Defender for Office 365
 
@@ -104,7 +104,7 @@ You need to be assigned permissions to use AIR. You have the following options:
     - *Start an automated investigation* or *Approve or reject recommended actions*:
         - Membership in the **Organization Management**, **Security Administrator**, **Security Operator**, **Security Reader**, or **Global Reader** role groups.
         - The **Search and Purge** role, which is assigned only to the **Data Investigator** or **Organization Management** role groups by default. Or you can [create a new role group](mdo-portal-permissions#create-email--collaboration-role-groups-in-the-microsoft-defender-portal) with the **Search and Purge** role assigned, and add the users to the custom role group.
-- [Microsoft Entra permissions](/en-us/entra/identity/role-based-access-control/manage-roles-portal): Give users the required permissions *and*permissions for other features in Microsoft 365:
+- [Microsoft Entra permissions](/en-us/entra/identity/role-based-access-control/manage-roles-portal): Give users the required permissions *and* permissions for other features in Microsoft 365:
     - *Set up AIR features*: Membership in the **Global Administrator** or **Security Administrator** roles.
     - *Start an automated investigation* or *Approve or reject recommended actions*:
         - Membership in the **Global Administrator**, **Security Administrator**, **Security Operator**, **Security Reader**, or **Global Reader** roles. *and*
