@@ -1,0 +1,7 @@
+https://learn.microsoft.com/azure/sentinel/watchlists
+https://learn.microsoft.com/azure/sentinel/watchlists-create
+https://learn.microsoft.com/azure/sentinel/watchlists-manage
+https://learn.microsoft.com/azure/sentinel/watchlists-queries
+https://learn.microsoft.com/azure/sentinel/watchlist-schemas
+https://learn.microsoft.com/azure/sentinel/watchlist-templates
+https://learn.microsoft.com/azure/sentinel/watchlists-research-large
