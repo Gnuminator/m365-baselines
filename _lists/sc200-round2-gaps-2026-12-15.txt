@@ -1,0 +1,5 @@
+https://learn.microsoft.com/azure/sentinel/sentinel-service-limits
+https://learn.microsoft.com/azure/sentinel/configure-data-retention
+https://learn.microsoft.com/azure/sentinel/near-real-time-rules
+https://learn.microsoft.com/defender-cloud-apps/user-activity-policies
+https://learn.microsoft.com/copilot/security/experiences-security-copilot
