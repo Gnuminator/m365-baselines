@@ -1,0 +1,6 @@
+https://learn.microsoft.com/graph/microsoft-graph-activity-logs-overview
+https://learn.microsoft.com/purview/insider-risk-management
+https://learn.microsoft.com/purview/insider-risk-management-configure
+https://learn.microsoft.com/purview/insider-risk-management-activities
+https://learn.microsoft.com/purview/insider-risk-management-settings-intelligent-detections
+https://learn.microsoft.com/purview/communication-compliance-investigate-remediate
