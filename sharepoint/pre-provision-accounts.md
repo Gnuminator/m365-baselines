@@ -1,0 +1,114 @@
+---
+source: https://learn.microsoft.com/sharepoint/pre-provision-accounts
+read_on: 2026-12-15
+checked_on: 2026-12-15
+etag: "GVIV+JOkPUBg+EBhQxGedPXLUGg="
+last_modified: Fri, 04 Dec 2026 19:27:50 GMT
+learn_updated_at: 2025-11-17T04:37:00.0000000Z
+learn_canonical: https://learn.microsoft.com/en-us/sharepoint/pre-provision-accounts
+sha256: 0aceb489a4063d08ec7daed8ba0139f0190ac5df6e8db63b7b6ec83337108ca7
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
+---
+# Pre-provision OneDrive for users in your organization - SharePoint in Microsoft 365
+
+By default, the first time that a user browses to their OneDrive it's automatically created (provisioned) for them. In some cases, such as the following, you might want your users' OneDrive locations to be ready beforehand, or pre-provisioned:
+
+- Your organization has a custom process for adding new employees, and you want to create a OneDrive when you add a new employee.
+- Your organization plans to migrate from SharePoint Server on-premises to Microsoft 365.
+- Your organization plans to migrate from another online storage service.
+
+This article describes how to pre-provision OneDrive for your users by using PowerShell.
+
+- For info about setting the default storage size, see [Set the default storage space for OneDrive users](set-default-storage-space).
+- For info about the storage you get with each plan, see [OneDrive Service Description](/en-us/office365/servicedescriptions/onedrive-for-business-service-description).
+
+Important
+
+The user accounts that you're pre-provisioning must be allowed to sign in and must also have a SharePoint license assigned. To provision OneDrive by using this cmdlet, you must be a SharePoint Administrator and must be assigned a SharePoint license.
+
+Note
+
+If you're pre-provisioning OneDrive for a large number of users, it might take multiple days for the OneDrive locations to be created.
+
+## Pre-provision OneDrive for users
+
+1. If you're pre-provisioning OneDrive for many users, create a list of these users and save it as a file. For example, create a text file named Users.txt that contains:
+
+    ```
+    user1@contoso.com
+    user2@contoso.com
+    user3@contoso.com
+    ```
+2. [Download the latest SharePoint Online Management Shell](https://go.microsoft.com/fwlink/p/?LinkId=255251).
+
+    Note
+
+    If you installed a previous version of the SharePoint Online Management Shell, go to Add or remove programs and uninstall "SharePoint Online Management Shell."
+3. Connect to SharePoint as a [SharePoint Administrator](/en-us/sharepoint/sharepoint-admin-role) in Microsoft 365. To learn how, see [Getting started with SharePoint Online Management Shell](/en-us/powershell/sharepoint/sharepoint-online/connect-sharepoint-online).
+
+    Note
+
+    The PowerShell command Request-SPOPersonalSite works only for users who are allowed to sign in. If you've blocked users from signing in, you can allow them to sign in by running the PowerShell command **Update-MgUser** using the text file you created in Step 1.
+
+    ```PowerShell
+    Get-Content -path "C:\Users.txt" | ForEach-Object { Update-MgUser -UserPrincipalName $_ -BlockCredential $False }
+    ```
+4. Run the PowerShell command [Request-SPOPersonalSite](/en-us/powershell/module/sharepoint-online/request-spopersonalsite?view=sharepoint-ps&amp;preserve-view=true), consuming the text file you previously created in Step 1.
+
+    ```PowerShell
+    $users = Get-Content -path "C:\Users.txt"
+    Request-SPOPersonalSite -UserEmails $users
+    ```
+
+To verify that OneDrive has been created for your users, see [Get a list of all user OneDrive URLs in your organization](list-onedrive-urls).
+
+## Pre-provision OneDrive for all licensed users in your organization
+
+The following code snippet pre-provisions OneDrive in batches of 199.
+
+Note
+
+You need to provide your Microsoft 365 Tenant ID. For more information, see [Find IDs and domain names](/en-us/partner-center/account-settings/find-ids-and-domain-names).
+
+```PowerShell
+Param(
+    [Parameter(Mandatory = $True)]
+    [String]
+    $SharepointURL,
+    [Parameter(Mandatory = $True)]
+    [String]
+    $tenantID
+)
+
+$scope = 'User.Read.All'
+Connect-MgGraph -TenantId $tenantId -Scopes $scope
+Connect-SPOService -Url $SharepointURL;
+
+$list = @() #list of UPN to pass to the SP command
+$Totalusers = 0 #total user provisioned.
+
+#Get licensed users
+$users = Get-MgUser -Filter 'assignedLicenses/$count ne 0' -ConsistencyLevel eventual -CountVariable licensedUserCount -All -Select UserPrincipalName
+
+foreach ($u in $users) {
+    $Totalusers++
+    Write-Host "$Totalusers/$($users.Count)"
+    $list += $u.userprincipalname
+
+    if ($list.Count -eq 199) {
+        #We reached the limit
+        Write-Host "Batch limit reached, requesting provision for the current batch"
+        Request-SPOPersonalSite -UserEmails $list -NoWait
+        Start-Sleep -Milliseconds 655
+        $list = @()
+    }
+}
+
+if ($list.Count -gt 0) {
+    Request-SPOPersonalSite -UserEmails $list -NoWait
+}
+Disconnect-SPOService
+Disconnect-MgGraph
+Write-Host "Completed OneDrive Provisioning for $Totalusers users"
+```
