@@ -1,0 +1,104 @@
+---
+source: https://learn.microsoft.com/entra/identity/saas-apps/benq-iam-provisioning-tutorial
+read_on: 2026-12-15
+checked_on: 2026-12-15
+etag: "e3ZqifZSCYleg3u1qtzSYhQLY4E="
+last_modified: Sat, 05 Dec 2026 09:55:13 GMT
+learn_updated_at: 2026-06-26T22:37:00.0000000Z
+learn_canonical: https://learn.microsoft.com/en-us/entra/identity/saas-apps/benq-iam-provisioning-tutorial
+sha256: 51c50210eb1b22f5076342d34370c70887bf4a47d400c415d542274c0a96b836
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
+---
+# Configure BenQ IAM for automatic user provisioning with Microsoft Entra ID - Microsoft Entra ID
+
+This article describes the steps you need to perform in both BenQ IAM and Microsoft Entra ID to configure automatic user provisioning. When configured, Microsoft Entra ID automatically provisions and de-provisions users and groups to [BenQ IAM](https://service-portal.benq.com/login) using the Microsoft Entra provisioning service. For important details on what this service does, how it works, and frequently asked questions, see [Automate user provisioning and deprovisioning to SaaS applications with Microsoft Entra ID](../app-provisioning/user-provisioning).
+
+## Supported capabilities
+
+- Create users in BenQ IAM
+- Remove users in BenQ IAM when they don't require access anymore
+- Keep user attributes synchronized between Microsoft Entra ID and BenQ IAM
+- [Single sign-on](benq-iam-tutorial) to BenQ IAM (recommended)
+- Long lived bearer token authentication supported.
+
+## Prerequisites
+
+The scenario outlined in this article assumes that you already have the following prerequisites:
+
+- [A Microsoft Entra tenant](../../identity-platform/quickstart-create-new-tenant)
+- A user account in Microsoft Entra ID with [permission](../role-based-access-control/permissions-reference) to configure provisioning (like [Application Administrator](/en-us/entra/identity/role-based-access-control/permissions-reference#application-administrator), [Cloud Application Administrator](/en-us/entra/identity/role-based-access-control/permissions-reference#cloud-application-administrator), or [Application Owner](/en-us/entra/fundamentals/users-default-permissions#owned-enterprise-applications)).
+- An administrator account with BenQ IAM.
+
+## Step 1: Plan your provisioning deployment
+
+1. Learn about [how the provisioning service works](../app-provisioning/user-provisioning).
+2. Determine who's in [scope for provisioning](../app-provisioning/define-conditional-rules-for-provisioning-user-accounts).
+3. Determine what data to [map between Microsoft Entra ID and BenQ IAM](../app-provisioning/customize-application-attributes).
+
+## Step 2: Configure BenQ IAM to support provisioning with Microsoft Entra ID
+
+1. Sign in to the BenQ IAM portal with BenQ administrator account, select **SSO Setting** in the Account Management section. ![SSO Setting](media/benq-iam-provisioning-tutorial/sso-setting.png)
+2. Select **SSO by SAML** as SSO Setting in the pop up and select Next. ![sso-with-saml](media/benq-iam-provisioning-tutorial/sso-by-saml.png)
+3. Follow [the article for Microsoft Entra SSO integration with BenQ IAM](benq-iam-tutorial) to complete the required settings.
+4. After finishing the settings for SSO by SAML, you see a success message as shown in the image below. Select **Create Token** in the Automated User Provisioning section. ![created-token](media/benq-iam-provisioning-tutorial/create-token.png)
+5. Copy the token to a safe place. This token is used in Azure portal in **Step 5**. ![copying-token](media/benq-iam-provisioning-tutorial/copy-token.png)
+
+## Step 3: Add BenQ IAM from the Microsoft Entra application gallery
+
+Add BenQ IAM from the Microsoft Entra application gallery to start managing provisioning to BenQ IAM. If you have previously setup BenQ IAM for SSO you can use the same application. However, we recommend that you create a separate app when testing out the integration initially. Learn more about adding an application from the gallery [here](../enterprise-apps/add-application-portal).
+
+## Step 4: Define who is in scope for provisioning
+
+The Microsoft Entra provisioning service allows you to scope who is provisioned based on assignment to the application, or based on attributes of the user or group. If you choose to scope who is provisioned to your app based on assignment, you can use the [steps to assign users and groups to the application](../enterprise-apps/assign-user-or-group-access-portal). If you choose to scope who is provisioned based solely on attributes of the user or group, you can [use a scoping filter](../app-provisioning/define-conditional-rules-for-provisioning-user-accounts).
+
+- Start small. Test with a small set of users and groups before rolling out to everyone. When scope for provisioning is set to assigned users and groups, you can control this by assigning one or two users or groups to the app. When scope is set to all users and groups, you can specify an [attribute based scoping filter](../app-provisioning/define-conditional-rules-for-provisioning-user-accounts).
+- If you need extra roles, you can [update the application manifest](../../identity-platform/howto-add-app-roles-in-apps) to add new roles.
+
+## Step 5: Configure automatic user provisioning to BenQ IAM
+
+This section guides you through the steps to configure the Microsoft Entra provisioning service to create, update, and disable users and/or groups in TestApp based on user and/or group assignments in Microsoft Entra ID.
+
+### To configure automatic user provisioning for BenQ IAM in Microsoft Entra ID:
+
+1. Sign in to the [Microsoft Entra admin center](https://entra.microsoft.com) as at least a [Cloud Application Administrator](../role-based-access-control/permissions-reference#cloud-application-administrator).
+2. Browse to **Entra ID** &gt; **Enterprise apps**
+
+    ![Enterprise applications blade](common/enterprise-applications.png)
+3. In the applications list, select **BenQ IAM**.
+
+    ![The BenQ IAM link in the Applications list](common/all-applications.png)
+4. Select the **Provisioning** tab.
+
+    ![Provision tab](common/provisioning.png)
+5. Set **+ New configuration**.
+
+    ![Screenshot of Provisioning tab automatic.](common/application-provisioning.png)
+6. In the **Tenant URL** field, input your BenQ IAM Tenant URL and Secret Token. Select **Test Connection** to ensure Microsoft Entra ID can connect to BenQ IAM. If the connection fails, ensure your BenQ IAM account has the required admin permissions and try again.
+
+    ![Screenshot of Provisioning test connection.](common/provisioning-test-connection.png)
+7. Select **Create** to create your configuration.
+8. Select **Properties** in the **Overview** page.
+9. Select the pencil to edit the properties. Enable notification emails and provide an email to receive quarantine emails. Enable accidental deletions prevention. Select **Apply** to save the changes.
+
+    ![Screenshot of Provisioning properties.](common/provisioning-properties.png)
+10. Select **Attribute Mapping** in the left panel and select users.
+11. Review the user attributes that are synchronized from Microsoft Entra ID to BenQ IAM in the **Attribute-Mapping** section. The attributes selected as **Matching** properties are used to match the user accounts in BenQ IAM for update operations. If you choose to change the [matching target attribute](../app-provisioning/customize-application-attributes), you need to ensure that the BenQ IAM API supports filtering users based on that attribute. Select the **Save** button to commit any changes.
+
+    | Attribute | Type | Supported for filtering |
+    | --- | --- | --- |
+    | userName | String | ✓ |
+    | externalId | String |  |
+    | active | Boolean |  |
+    | displayName | String |  |
+12. To configure scoping filters, refer to the following instructions provided in the [Scoping filter article](../app-provisioning/define-conditional-rules-for-provisioning-user-accounts) article.
+13. Use [on-demand provisioning](../app-provisioning/provision-on-demand) to validate sync with a small number of users before deploying more broadly in your organization.
+14. When you're ready to provision, select **Start Provisioning** from the **Overview** page.
+
+## Step 6: Monitor your deployment
+
+Once you configure provisioning, use the following resources to monitor your deployment:
+
+1. Use the [provisioning logs](../monitoring-health/concept-provisioning-logs) to determine which users are provisioned successfully or unsuccessfully
+2. Check the [progress bar](../app-provisioning/application-provisioning-when-will-provisioning-finish-specific-user) to see the status of the provisioning cycle and how close it's to completion
+3. If the provisioning configuration seems to be in an unhealthy state, the application goes into quarantine. Learn more about quarantine states the [application provisioning quarantine status](../app-provisioning/application-provisioning-quarantine-status) article.

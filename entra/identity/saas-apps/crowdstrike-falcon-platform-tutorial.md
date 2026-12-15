@@ -1,0 +1,140 @@
+---
+source: https://learn.microsoft.com/entra/identity/saas-apps/crowdstrike-falcon-platform-tutorial
+read_on: 2026-12-15
+checked_on: 2026-12-15
+etag: "OzUucFrINcPSsnD40ydJIGObCCc="
+last_modified: Mon, 07 Dec 2026 10:39:14 GMT
+learn_updated_at: 2026-12-07T08:34:00.0000000Z
+learn_canonical: https://learn.microsoft.com/en-us/entra/identity/saas-apps/crowdstrike-falcon-platform-tutorial
+sha256: df326b3b2adbfc25d5e8237eba2af0d8cd6cd12728a29477ec66511f22d5fc79
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
+---
+# Configure CrowdStrike Falcon Platform for Single sign-on with Microsoft Entra ID - Microsoft Entra ID
+
+In this article, you learn how to integrate CrowdStrike Falcon Platform with Microsoft Entra ID. When you integrate CrowdStrike Falcon Platform with Microsoft Entra ID, you can:
+
+- Control in Microsoft Entra ID who has access to CrowdStrike Falcon Platform.
+- Enable your users to be automatically signed-in to CrowdStrike Falcon Platform with their Microsoft Entra accounts.
+- Manage your accounts in one central location.
+
+CrowdStrike Falcon Platform is available in the following [national cloud deployments](/en-us/graph/deployments).
+
+| Global service | US Government | China operated by 21Vianet |
+| --- | --- | --- |
+| ✅ | ✅ |  |
+
+## Prerequisites
+
+To get started, you need the following items:
+
+- A Microsoft Entra subscription. If you don't have a subscription, you can get a [free account](https://azure.microsoft.com/pricing/purchase-options/azure-account?cid=msft_learn).
+- A valid CrowdStrike Falcon subscription.
+- Along with Cloud Application Administrator, Application Administrator can also add or manage applications in Microsoft Entra ID. For more information, see [Azure built-in roles](../role-based-access-control/permissions-reference).
+
+## Scenario description
+
+In this article, you configure and test Microsoft Entra SSO in a test environment.
+
+- CrowdStrike Falcon Platform supports **SP and IDP** initiated SSO.
+
+Note
+
+Identifier of this application is a fixed string value so only one instance can be configured in one tenant.
+
+## Adding CrowdStrike Falcon Platform from the gallery
+
+To configure the integration of CrowdStrike Falcon Platform into Microsoft Entra ID, you need to add CrowdStrike Falcon Platform from the gallery to your list of managed SaaS apps.
+
+1. Sign in to the [Microsoft Entra admin center](https://entra.microsoft.com) as at least a [Cloud Application Administrator](../role-based-access-control/permissions-reference#cloud-application-administrator).
+2. Browse to **Entra ID** &gt; **Enterprise apps** &gt; **New application**.
+3. In the **Add from the gallery** section, type **CrowdStrike Falcon Platform** in the search box.
+4. Select **CrowdStrike Falcon Platform** from results panel and then add the app. Wait a few seconds while the app is added to your tenant.
+
+Alternatively, you can also use the [Enterprise App Configuration Wizard](https://portal.office.com/AdminPortal/home?Q=Docs#/azureadappintegration). In this wizard, you can add an application to your tenant, add users/groups to the app, assign roles, and walk through the SSO configuration as well. [Learn more about Microsoft 365 wizards](/en-us/microsoft-365/admin/misc/azure-ad-setup-guides).
+
+## Configure and test Microsoft Entra SSO for CrowdStrike Falcon Platform
+
+Configure and test Microsoft Entra SSO with CrowdStrike Falcon Platform using a test user called **B.Simon**. For SSO to work, you need to establish a link relationship between a Microsoft Entra user and the related user in CrowdStrike Falcon Platform.
+
+To configure and test Microsoft Entra SSO with CrowdStrike Falcon Platform, perform the following steps:
+
+1. **Configure Microsoft Entra SSO**- to enable your users to use this feature.
+    1. **Create a Microsoft Entra test user** - to test Microsoft Entra single sign-on with B.Simon.
+    2. **Assign the Microsoft Entra test user** - to enable B.Simon to use Microsoft Entra single sign-on.
+2. **Configure CrowdStrike Falcon Platform SSO**- to configure the single sign-on settings on application side.
+    1. **Create CrowdStrike Falcon Platform test user** - to have a counterpart of B.Simon in CrowdStrike Falcon Platform that's linked to the Microsoft Entra representation of user.
+3. **Test SSO** - to verify whether the configuration works.
+
+## Configure Microsoft Entra SSO
+
+Follow these steps to enable Microsoft Entra SSO.
+
+1. Sign in to the [Microsoft Entra admin center](https://entra.microsoft.com) as at least a [Cloud Application Administrator](../role-based-access-control/permissions-reference#cloud-application-administrator).
+2. Browse to **Entra ID** &gt; **Enterprise apps** &gt; **CrowdStrike Falcon Platform** &gt; **Single sign-on**.
+3. On the **Select a single sign-on method** page, select **SAML**.
+4. On the **Set up single sign-on with SAML** page, select the pencil icon for **Basic SAML Configuration** to edit the settings.
+
+    ![Screenshot shows to edit Basic SAML Configuration.](common/edit-urls.png)
+5. On the **Basic SAML Configuration** section, perform the following steps:
+
+    a. In the **Identifier** text box, type one of the following URLs:
+
+    | Identifier |
+    | --- |
+    | `https://falcon.crowdstrike.com/saml/metadata` |
+    | `https://falcon.us-2.crowdstrike.com/saml/metadata` |
+    | `https://falcon.eu-1.crowdstrike.com/saml/metadata` |
+    | `https://falcon.laggar.gcw.crowdstrike.com/saml/metadata` |
+    |  |
+
+    b. In the **Reply URL** text box, type one of the following URLs:
+
+    | Reply URL |
+    | --- |
+    | `https://falcon.crowdstrike.com/saml/acs` |
+    | `https://falcon.us-2.crowdstrike.com/saml/acs` |
+    | `https://falcon.eu-1.crowdstrike.com/saml/acs` |
+    | `https://falcon.laggar.gcw.crowdstrike.com/saml/acs` |
+    |  |
+6. Select **Set additional URLs** and perform the following step, if you wish to configure the application in **SP** initiated mode:
+
+    In the **Sign-on URL** text box, type one of the following URLs:
+
+    | Sign-on URL |
+    | --- |
+    | `https://falcon.crowdstrike.com/login/sso` |
+    | `https://falcon.us-2.crowdstrike.com/login/sso` |
+    | `https://falcon.eu-1.crowdstrike.com/login/sso` |
+    | `https://falcon.laggar.gcw.crowdstrike.com/login/sso` |
+    |  |
+7. On the **Set up single sign-on with SAML** page, In the **SAML Signing Certificate** section, select copy button to copy **App Federation Metadata Url** and save it on your computer.
+
+    ![Screenshot shows the Certificate download link.](common/copy-metadataurl.png)
+
+### Create and assign Microsoft Entra test user
+
+Follow the guidelines in the [create and assign a user account](../enterprise-apps/add-application-portal-assign-users) quickstart to create a test user account called B.Simon.
+
+## Configure CrowdStrike Falcon Platform SSO
+
+To configure single sign-on on **CrowdStrike Falcon Platform** side, you need to send the **App Federation Metadata Url** to [CrowdStrike Falcon Platform support team](mailto:support@crowdstrike.com). They set this setting to have the SAML SSO connection set properly on both sides.
+
+### Create CrowdStrike Falcon Platform test user
+
+In this section, you create a user called Britta Simon in CrowdStrike Falcon Platform. Work with [CrowdStrike Falcon Platform support team](mailto:support@crowdstrike.com) to add the users in the CrowdStrike Falcon Platform platform. Users must be created and activated before you use single sign-on.
+
+## Test SSO
+
+In this section, you test your Microsoft Entra single sign-on configuration with following options.
+
+#### SP initiated:
+
+- Select **Test this application**, this option redirects to CrowdStrike Falcon Platform Sign-on URL where you can initiate the login flow.
+- Go to CrowdStrike Falcon Platform Sign-on URL directly and initiate the login flow from there.
+
+#### IDP initiated:
+
+- Select **Test this application**, and you should be automatically signed in to the CrowdStrike Falcon Platform for which you set up the SSO.
+
+You can also use Microsoft My Apps to test the application in any mode. When you select the CrowdStrike Falcon Platform tile in the My Apps, if configured in SP mode you would be redirected to the application sign-on page for initiating the login flow and if configured in IDP mode, you should be automatically signed in to the CrowdStrike Falcon Platform for which you set up the SSO. For more information, see [Microsoft Entra My Apps](/en-us/azure/active-directory/manage-apps/end-user-experiences#azure-ad-my-apps).

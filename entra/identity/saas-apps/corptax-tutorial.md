@@ -1,0 +1,106 @@
+---
+source: https://learn.microsoft.com/entra/identity/saas-apps/corptax-tutorial
+read_on: 2026-12-15
+checked_on: 2026-12-15
+etag: "4s+hF7aAOr27+1PDnhyDioXwXG8="
+last_modified: Sat, 05 Dec 2026 09:55:41 GMT
+learn_updated_at: 2026-06-15T17:40:00.0000000Z
+learn_canonical: https://learn.microsoft.com/en-us/entra/identity/saas-apps/corptax-tutorial
+sha256: 3ad544858d7544ea5a036629d89b9b6b45002d402a3744e1cb8e6971fb954b2e
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
+---
+# Configure Corptax for Single sign-on with Microsoft Entra ID - Microsoft Entra ID
+
+In this article, you learn how to integrate Corptax with Microsoft Entra ID. Integrating Corptax with Microsoft Entra ID provides you with the following benefits:
+
+- You can control in Microsoft Entra ID who has access to Corptax.
+- You can enable your users to be automatically signed-in to Corptax (Single Sign-On) with their Microsoft Entra accounts.
+- You can manage your accounts in one central location.
+
+If you want to know more details about SaaS app integration with Microsoft Entra ID, see [What is application access and single sign-on with Microsoft Entra ID](../enterprise-apps/what-is-single-sign-on). If you don't have an Azure subscription, [create a free account](https://azure.microsoft.com/pricing/purchase-options/azure-account?cid=msft_learn) before you begin.
+
+## Prerequisites
+
+The scenario outlined in this article assumes that you already have the following prerequisites:
+
+- A Microsoft Entra user account with an active subscription. If you don't already have one, you can [Create an account for free](https://azure.microsoft.com/pricing/purchase-options/azure-account?cid=msft_learn).
+- One of the following roles:
+    - [Application Administrator](/en-us/entra/identity/role-based-access-control/permissions-reference#application-administrator)
+    - [Cloud Application Administrator](/en-us/entra/identity/role-based-access-control/permissions-reference#cloud-application-administrator)
+    - [Application Owner](/en-us/entra/fundamentals/users-default-permissions#owned-enterprise-applications).
+
+- Corptax single sign-on enabled subscription
+
+## Scenario description
+
+In this article, you configure and test Microsoft Entra single sign-on in a test environment.
+
+- Corptax supports **SP** initiated SSO
+
+## Adding Corptax from the gallery
+
+To configure the integration of Corptax into Microsoft Entra ID, you need to add Corptax from the gallery to your list of managed SaaS apps.
+
+**To add Corptax from the gallery, perform the following steps:**
+
+1. Sign in to the [Microsoft Entra admin center](https://entra.microsoft.com) as at least a [Cloud Application Administrator](../role-based-access-control/permissions-reference#cloud-application-administrator).
+2. Browse to **Entra ID** &gt; **Enterprise apps** &gt; **New application**.
+3. In the **Add from the gallery** section, type **Corptax** in the search box.
+4. Select **Corptax** from results panel and then add the app. Wait a few seconds while the app is added to your tenant.
+
+## Configure and test Microsoft Entra single sign-on
+
+In this section, you configure and test Microsoft Entra single sign-on with Corptax based on a test user called **Britta Simon**. For single sign-on to work, a link relationship between a Microsoft Entra user and the related user in Corptax needs to be established.
+
+To configure and test Microsoft Entra single sign-on with Corptax, you need to complete the following building blocks:
+
+1. **Configure Microsoft Entra Single Sign-On** - to enable your users to use this feature.
+2. **Configure Corptax Single Sign-On** - to configure the Single Sign-On settings on application side.
+3. **Create a Microsoft Entra test user** - to test Microsoft Entra single sign-on with Britta Simon.
+4. **Assign the Microsoft Entra test user** - to enable Britta Simon to use Microsoft Entra single sign-on.
+5. **Create Corptax test user** - to have a counterpart of Britta Simon in Corptax that's linked to the Microsoft Entra representation of user.
+6. **Test single sign-on** - to verify whether the configuration works.
+
+### Configure Microsoft Entra single sign-on
+
+In this section, you enable Microsoft Entra single sign-on.
+
+To configure Microsoft Entra single sign-on with Corptax, perform the following steps:
+
+1. Sign in to the [Microsoft Entra admin center](https://entra.microsoft.com) as at least a [Cloud Application Administrator](../role-based-access-control/permissions-reference#cloud-application-administrator).
+2. Browse to **Entra ID** &gt; **Enterprise apps** &gt; **Corptax** application integration page, select **Single sign-on**.
+
+    ![Configure single sign-on link](common/select_sso.png)
+3. On the **Select a Single sign-on method** dialog, select **SAML/WS-Fed** mode to enable single sign-on.
+4. On the **Set up Single Sign-On with SAML** page, select **Edit** icon to open **Basic SAML Configuration** dialog.
+
+    ![Edit Basic SAML Configuration](common/edit_urls.png)
+5. On the **Basic SAML Configuration** section, perform the following steps:
+
+    ![Corptax Domain and URLs single sign-on information](common/sp_intiated.png)
+
+    In the **Sign-on URL** text box, type a URL: `https://asp.corptax.com`
+6. On the **Set up Single Sign-On with SAML** page, In the **SAML Signing Certificate** section, select **Download** to download **Federation Metadata XML** and save it on your computer.
+
+    ![The Certificate download link](common/metadataxml.png)
+
+### Configure Corptax Single Sign-On
+
+To configure single sign-on on **Corptax** side, you need to send the downloaded **Federation Metadata XML** to [Corptax support team](https://connect.corptax.com/). They set this setting to have the SAML SSO connection set properly on both sides.
+
+### Create and assign Microsoft Entra test user
+
+Follow the guidelines in the [create and assign a user account](../enterprise-apps/add-application-portal-assign-users) quickstart to create a test user account called B.Simon.
+
+### Create Corptax test user
+
+In this section, you create a user called Britta Simon in Corptax. Work with [Corptax support team](https://connect.corptax.com/) to add the users in the Corptax platform. Users must be created and activated before you use single sign-on.
+
+### Test single sign-on
+
+In this section, you test your Microsoft Entra single sign-on configuration using the Access Panel. When you select the Corptax tile in the Access Panel, you should be redirected to the below Corptax page-
+
+![image](media/corptax-tutorial/corptaxlogin.png)
+
+In **Environment** text box, type your appropriate environment, you should be automatically signed in to the Corptax for which you set up SSO. For more information about the Access Panel, see [Introduction to the Access Panel](https://support.microsoft.com/account-billing/sign-in-and-start-apps-from-the-my-apps-portal-2f3b1bae-0e5a-4a86-a33e-876fbd2a4510).

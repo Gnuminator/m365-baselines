@@ -1,0 +1,157 @@
+---
+source: https://learn.microsoft.com/entra/identity/saas-apps/flatter-files-tutorial
+read_on: 2026-12-15
+checked_on: 2026-12-15
+etag: "AeAKODPeLBnkx1DFXDABRp1seDY="
+last_modified: Sat, 05 Dec 2026 09:56:10 GMT
+learn_updated_at: 2026-06-15T17:40:00.0000000Z
+learn_canonical: https://learn.microsoft.com/en-us/entra/identity/saas-apps/flatter-files-tutorial
+sha256: 8e20b51a27938446d4ac19d36be7d36c7034dc2da1bf5144c654dbe496987dc3
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
+---
+# Configure Flatter Files for Single sign-on with Microsoft Entra ID - Microsoft Entra ID
+
+In this article, you learn how to integrate Flatter Files with Microsoft Entra ID. Integrating Flatter Files with Microsoft Entra ID provides you with the following benefits:
+
+- You can control in Microsoft Entra ID who has access to Flatter Files.
+- You can enable your users to be automatically signed-in to Flatter Files (Single Sign-On) with their Microsoft Entra accounts.
+- You can manage your accounts in one central location.
+
+If you want to know more details about SaaS app integration with Microsoft Entra ID, see [What is application access and single sign-on with Microsoft Entra ID](../enterprise-apps/what-is-single-sign-on). If you don't have an Azure subscription, [create a free account](https://azure.microsoft.com/pricing/purchase-options/azure-account?cid=msft_learn) before you begin.
+
+## Prerequisites
+
+The scenario outlined in this article assumes that you already have the following prerequisites:
+
+- A Microsoft Entra user account with an active subscription. If you don't already have one, you can [Create an account for free](https://azure.microsoft.com/pricing/purchase-options/azure-account?cid=msft_learn).
+- One of the following roles:
+    - [Application Administrator](/en-us/entra/identity/role-based-access-control/permissions-reference#application-administrator)
+    - [Cloud Application Administrator](/en-us/entra/identity/role-based-access-control/permissions-reference#cloud-application-administrator)
+    - [Application Owner](/en-us/entra/fundamentals/users-default-permissions#owned-enterprise-applications).
+
+- Flatter Files single sign-on enabled subscription
+
+## Scenario description
+
+In this article, you configure and test Microsoft Entra single sign-on in a test environment.
+
+- Flatter Files supports **IDP** initiated SSO
+
+## Adding Flatter Files from the gallery
+
+To configure the integration of Flatter Files into Microsoft Entra ID, you need to add Flatter Files from the gallery to your list of managed SaaS apps.
+
+**To add Flatter Files from the gallery, perform the following steps:**
+
+1. Sign in to the [Microsoft Entra admin center](https://entra.microsoft.com) as at least a [Cloud Application Administrator](../role-based-access-control/permissions-reference#cloud-application-administrator).
+2. Browse to **Entra ID** &gt; **Enterprise apps** &gt; **New application**.
+3. In the search box, type **Flatter Files**, select **Flatter Files** from result panel then select **Add** button to add the application.
+
+    ![Flatter Files in the results list](common/search-new-app.png)
+
+## Configure and test Microsoft Entra single sign-on
+
+In this section, you configure and test Microsoft Entra single sign-on with Flatter Files based on a test user called **Britta Simon**. For single sign-on to work, a link relationship between a Microsoft Entra user and the related user in Flatter Files needs to be established.
+
+To configure and test Microsoft Entra single sign-on with Flatter Files, you need to complete the following building blocks:
+
+1. **Configure Microsoft Entra Single Sign-On** - to enable your users to use this feature.
+2. **Configure Flatter Files Single Sign-On** - to configure the Single Sign-On settings on application side.
+3. **Create a Microsoft Entra test user** - to test Microsoft Entra single sign-on with Britta Simon.
+4. **Assign the Microsoft Entra test user** - to enable Britta Simon to use Microsoft Entra single sign-on.
+5. **Create Flatter Files test user** - to have a counterpart of Britta Simon in Flatter Files that's linked to the Microsoft Entra representation of user.
+6. **Test single sign-on** - to verify whether the configuration works.
+
+### Configure Microsoft Entra single sign-on
+
+In this section, you enable Microsoft Entra single sign-on.
+
+To configure Microsoft Entra single sign-on with Flatter Files, perform the following steps:
+
+1. Sign in to the [Microsoft Entra admin center](https://entra.microsoft.com) as at least a [Cloud Application Administrator](../role-based-access-control/permissions-reference#cloud-application-administrator).
+2. Browse to **Entra ID** &gt; **Enterprise apps** &gt; **Flatter Files** application integration page, select **Single sign-on**.
+
+    ![Configure single sign-on link](common/select-sso.png)
+3. On the **Select a Single sign-on method** dialog, select **SAML/WS-Fed** mode to enable single sign-on.
+
+    ![Single sign-on select mode](common/select-saml-option.png)
+4. On the **Set up Single Sign-On with SAML** page, select **Edit** icon to open **Basic SAML Configuration** dialog.
+
+    ![Edit Basic SAML Configuration](common/edit-urls.png)
+5. On the **Basic SAML Configuration** section, the user doesn't have to perform any step as the app is already pre-integrated with Azure.
+
+    ![Flatter Files Domain and URLs single sign-on information](common/preintegrated.png)
+6. On the **Set up Single Sign-On with SAML** page, in the **SAML Signing Certificate** section, select **Download** to download the **Certificate (Base64)** from the given options as per your requirement and save it on your computer.
+
+    ![The Certificate download link](common/certificatebase64.png)
+7. On the **Set up Flatter Files** section, copy the appropriate URL(s) as per your requirement.
+
+    ![Copy configuration URLs](common/copy-configuration-urls.png)
+
+    a. Login URL
+
+    b. Microsoft Entra Identifier
+
+    c. Logout URL
+
+### Configure Flatter Files Single Sign-On
+
+1. Sign-on to your Flatter Files application as an administrator.
+2. Select **DASHBOARD**.
+
+    ![Screenshot that shows &quot;DASHBOARD&quot; selected in the &quot;Flatter Files&quot; app.](media/flatter-files-tutorial/tutorial_flatter_files_05.png)
+3. Select **Settings**, and then perform the following steps on the **Company** tab:
+
+    ![Screenshot that shows the &quot;Company&quot; tab with &quot;Use S A M L 2.0 for Authentication&quot; checked and the &quot;Configure S A M L&quot; button selected.](media/flatter-files-tutorial/tutorial_flatter_files_06.png)
+
+    1. Select **Use SAML 2.0 for Authentication**.
+    2. Select **Configure SAML**.
+4. On the **SAML Configuration** dialog, perform the following steps:
+
+    ![Configure Single Sign-On](media/flatter-files-tutorial/tutorial_flatter_files_08.png)
+
+    a. In the **Domain** textbox, type your registered domain.
+
+    Note
+
+    If you don't have a registered domain yet, contact your Flatter Files support team via support@flatterfiles.com.
+
+    b. In **Identity Provider URL** textbox, paste the value of **Login URL** which you have copied form Azure portal.
+
+    c. Open your base-64 encoded certificate in notepad, copy the content of it into your clipboard, and then paste it to the **Identity Provider Certificate** textbox.
+
+    d. Select **Update**.
+
+### Create and assign Microsoft Entra test user
+
+Follow the guidelines in the [create and assign a user account](../enterprise-apps/add-application-portal-assign-users) quickstart to create a test user account called B.Simon.
+
+### Create Flatter Files test user
+
+The objective of this section is to create a user called Britta Simon in Flatter Files.
+
+**To create a user called Britta Simon in Flatter Files, perform the following steps:**
+
+1. Sign on to your **Flatter Files** company site as administrator.
+2. In the navigation pane on the left, select **Settings**, and then select the **Users** tab.
+
+    ![Screenshot that shows the &quot;Settings&quot; page with the &quot;Users&quot; tab selected.](media/flatter-files-tutorial/tutorial_flatter_files_09.png)
+3. Select **Add User**.
+4. On the **Add User** dialog, perform the following steps:
+
+    ![Create a Flatter Files User](media/flatter-files-tutorial/tutorial_flatter_files_10.png)
+
+    a. In the **First Name** textbox, type **Britta**.
+
+    b. In the **Last Name** textbox, type **Simon**.
+
+    c. In the **Email Address** textbox, type Britta's email address.
+
+    d. Select **Submit**.
+
+### Test single sign-on
+
+In this section, you test your Microsoft Entra single sign-on configuration using the Access Panel.
+
+When you select the Flatter Files tile in the Access Panel, you should be automatically signed in to the Flatter Files for which you set up SSO. For more information about the Access Panel, see [Introduction to the Access Panel](https://support.microsoft.com/account-billing/sign-in-and-start-apps-from-the-my-apps-portal-2f3b1bae-0e5a-4a86-a33e-876fbd2a4510).

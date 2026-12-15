@@ -1,0 +1,252 @@
+---
+source: https://learn.microsoft.com/entra/identity/managed-identities-azure-resources/managed-identities-status
+read_on: 2026-12-15
+checked_on: 2026-12-15
+etag: "kzDfm5512+Lsf88Y+Ndgi3PhG+E="
+last_modified: Mon, 07 Dec 2026 10:27:51 GMT
+learn_updated_at: 2026-12-07T08:34:00.0000000Z
+learn_canonical: https://learn.microsoft.com/en-us/entra/identity/managed-identities-azure-resources/managed-identities-status
+sha256: fb196c0177f56f60acfced01050554ea7ccee892f07031068610210f0cfa6d9d
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
+---
+# Azure Services and resources with managed identities - Managed identities for Azure resources
+
+Managed identities for Azure resources provide an automatically managed identity in Microsoft Entra ID, enabling secure, credential-free authentication to Azure services. This article lists Azure services and resource types that support managed identities.
+
+This page provides links to services' content that can use managed identities to access other Azure resources as well as a list of Azure resource providers and resource types that support managed identities.
+
+Additional resource provider namespace information is available in [Resource providers for Azure services](/en-us/azure/azure-resource-manager/management/azure-services-resource-providers).
+
+Important
+
+New technical content is added daily. This list does not include every article that talks about managed identities. Please refer to each service's content set for details on their managed identities support.
+
+## Services supporting managed identities
+
+The following Azure services support managed identities for Azure resources:
+
+| Service Name | Documentation |
+| --- | --- |
+| API Management | [Use managed identities in Azure API Management](/en-us/azure/api-management/api-management-howto-use-managed-service-identity) |
+| Application Gateway | [TLS termination with Key Vault certificates](/en-us/azure/application-gateway/key-vault-certs) |
+| Azure App Configuration | [How to use managed identities for Azure App Configuration](/en-us/azure/azure-app-configuration/overview-managed-identity) |
+| Azure App Services | [How to use managed identities for App Service and Azure Functions](/en-us/azure/app-service/overview-managed-identity) |
+| Azure Arc enabled Kubernetes | [Quickstart: Connect an existing Kubernetes cluster to Azure Arc](/en-us/azure/azure-arc/kubernetes/quickstart-connect-cluster) |
+| Azure Arc enabled servers | [Authenticate against Azure resources with Azure Arc-enabled servers](/en-us/azure/azure-arc/servers/managed-identity-authentication) |
+| Azure Automanage | [Repair an Automanage Account](/en-us/azure/automanage/repair-automanage-account) |
+| Azure Automation | [Azure Automation account authentication overview](/en-us/azure/automation/automation-security-overview#managed-identities) |
+| Azure Batch | [Configure customer-managed keys for your Azure Batch account with Azure Key Vault and Managed Identity](/en-us/azure/batch/batch-customer-managed-key) [Configure managed identities in Batch pools](/en-us/azure/batch/managed-identity-pools) |
+| Azure Blueprints | [Stages of a blueprint deployment](/en-us/azure/governance/blueprints/concepts/deployment-stages) |
+| Azure Cache for Redis | [Managed identity for storage accounts with Azure Cache for Redis](/en-us/azure/azure-cache-for-redis/cache-managed-identity) |
+| Azure Chaos Studio | [Permissions and identity in Chaos Studio Workspaces](/en-us/azure/chaos-studio/chaos-studio-workspace-permissions) [Permissions and security in Azure Chaos Studio (classic)](/en-us/azure/chaos-studio/chaos-studio-permissions-security#user-assigned-managed-identity) |
+| Azure Communications Gateway | [Deploy Azure Communications Gateway](/en-us/azure/communications-gateway/deploy) |
+| Azure Communication Services | [How to use Managed Identity with Azure Communication Services](/en-us/azure/communication-services/how-tos/managed-identity) |
+| Azure Container Apps | [Managed identities in Azure Container Apps](/en-us/azure/container-apps/managed-identity) |
+| Azure Container Instance | [How to use managed identities with Azure Container Instances](/en-us/azure/container-instances/container-instances-managed-identity) |
+| Azure Container Registry | [Use an Azure-managed identity in ACR Tasks](/en-us/azure/container-registry/container-registry-tasks-authentication-managed-identity) |
+| Azure CycleCloud | [Using Managed Identities](/en-us/azure/cyclecloud/how-to/managed-identities?view=cyclecloud-8&amp;preserve-view=true) |
+| Azure AI services | [Configure customer-managed keys with Azure Key Vault for Azure AI services](/en-us/azure/ai-services/encryption/cognitive-services-encryption-keys-portal) |
+| Azure Data Box | [Use customer-managed keys in Azure Key Vault for Azure Data Box](/en-us/azure/databox/data-box-customer-managed-encryption-key-portal) |
+| Azure Data Explorer | [Configure managed identities for your Azure Data Explorer cluster](/en-us/azure/data-explorer/configure-managed-identities-cluster?tabs=portal) |
+| Azure Data Factory | [Managed identity for Data Factory](/en-us/azure/data-factory/data-factory-service-identity) |
+| Azure Data Lake Storage Gen1 | [Customer-managed keys for Azure Storage encryption](/en-us/azure/storage/common/customer-managed-keys-overview) |
+| Azure Data Share | [Roles and requirements for Azure Data Share](/en-us/azure/data-share/concepts-roles-permissions) |
+| Azure DevTest Labs | [Enable user-assigned managed identities on lab virtual machines in Azure DevTest Labs](/en-us/azure/devtest-labs/enable-managed-identities-lab-vms) |
+| Azure Digital Twins | [Enable a managed identity for routing Azure Digital Twins events](/en-us/azure/digital-twins/how-to-enable-managed-identities-portal) |
+| Azure Event Grid | [Event delivery with a managed identity](/en-us/azure/event-grid/managed-service-identity) |
+| Azure Event Hubs | [Authenticate a managed identity with Microsoft Entra ID to access Event Hubs Resources](/en-us/azure/event-hubs/authenticate-managed-identity) |
+| Azure File Sync | [How to use managed identities with Azure File Sync](/en-us/azure/storage/file-sync/file-sync-managed-identities) |
+| Azure Files | [Access SMB Azure file shares using managed identities with Microsoft Entra ID](/en-us/azure/storage/files/files-managed-identities) |
+| Azure Health Data Services workspace services | [Authentication and authorization for Azure Health Data Services](/en-us/azure/healthcare-apis/authentication-authorization) |
+| Azure Health Data Services de-identification service | [Use managed identities with the de-identification service](/en-us/azure/healthcare-apis/deidentification/managed-identities) |
+| Azure Image Builder | [Azure Image Builder overview](/en-us/azure/virtual-machines/image-builder-overview#permissions) |
+| Azure Import/Export | [Use customer-managed keys in Azure Key Vault for Import/Export service](/en-us/azure/import-export/storage-import-export-encryption-key-portal) |
+| Azure IoT Hub | [IoT Hub support for virtual networks with Private Link and Managed Identity](/en-us/azure/iot-hub/virtual-network-support) |
+| Azure Kubernetes Service (AKS) | [Use managed identities in Azure Kubernetes Service](/en-us/azure/aks/use-managed-identity) |
+| Azure Load Testing | [Use managed identities for Azure Load Testing](/en-us/azure/load-testing/how-to-use-a-managed-identity) |
+| Azure Logic Apps | [Authenticate access to Azure resources using managed identities in Azure Logic Apps](/en-us/azure/logic-apps/create-managed-service-identity) |
+| Azure Log Analytics workspace | [Enable managed identity for Log Analytics workspace](/en-us/azure/azure-monitor/logs/private-storage?tabs=azure-portal##link-storage-accounts-to-your-log-analytics-workspace) |
+| Azure Log Analytics cluster | [Azure Monitor customer-managed key](/en-us/azure/azure-monitor/logs/customer-managed-keys) |
+| Azure Machine Learning Services | [Use Managed identities with Azure Machine Learning](/en-us/azure/machine-learning/how-to-identity-based-service-authentication?tabs=python) |
+| Azure Managed Disk | [Use the Azure portal to enable server-side encryption with customer-managed keys for managed disks](/en-us/azure/virtual-machines/disks-enable-customer-managed-keys-portal) |
+| Azure Media services | [Managed identities](/en-us/azure/media-services/latest/concept-managed-identities) |
+| Azure Monitor | [Azure Monitor customer-managed key](/en-us/azure/azure-monitor/logs/customer-managed-keys?tabs=portal) |
+| Azure Policy | [Remediate non-compliant resources with Azure Policy](/en-us/azure/governance/policy/how-to/remediate-resources) |
+| Microsoft Purview | [Credentials for source authentication in Microsoft Purview](/en-us/purview/manage-credentials) |
+| Azure Quantum | [Authenticate using a managed identity](/en-us/azure/quantum/optimization-authenticate-managed-identity) |
+| Azure Resource Mover | [Move resources across regions (from resource group)](/en-us/azure/resource-mover/move-region-within-resource-group) |
+| Azure Site Recovery | [Replicate machines with private endpoints](/en-us/azure/site-recovery/azure-to-azure-how-to-enable-replication-private-endpoints#enable-the-managed-identity-for-the-vault) |
+| Azure Search | [Set up an indexer connection to a data source using a managed identity](/en-us/azure/search/search-howto-managed-identities-data-sources) |
+| Azure Service Bus | [Authenticate a managed identity with Microsoft Entra ID to access Azure Service Bus resources](/en-us/azure/service-bus-messaging/service-bus-managed-service-identity) |
+| Azure Service Fabric | [Using Managed identities for Azure with Service Fabric](/en-us/azure/service-fabric/concepts-managed-identity) |
+| Azure SignalR Service | [Managed identities for Azure SignalR Service](/en-us/azure/azure-signalr/howto-use-managed-identity) |
+| Azure Spring Apps | [Enable system-assigned managed identity for an application in Azure Spring Apps](/en-us/azure/spring-apps/how-to-enable-system-assigned-managed-identity) |
+| Azure SQL | [Managed identities in Microsoft Entra for Azure SQL](/en-us/azure/azure-sql/database/authentication-azure-ad-user-assigned-managed-identity) |
+| Azure SQL Managed Instance | [Managed identities in Microsoft Entra for Azure SQL](/en-us/azure/azure-sql/database/authentication-azure-ad-user-assigned-managed-identity) |
+| Azure Stack Edge | [Manage Azure Stack Edge secrets using Azure Key Vault](/en-us/azure/databox-online/azure-stack-edge-gpu-activation-key-vault#recover-managed-identity-access) |
+| Azure Static Web Apps | [Securing authentication secrets in Azure Key Vault](/en-us/azure/static-web-apps/key-vault-secrets) |
+| Azure Stream Analytics | [Authenticate Stream Analytics to Azure Data Lake Storage Gen1 using managed identities](/en-us/azure/stream-analytics/stream-analytics-managed-identities-adls) |
+| Azure Synapse | [Azure Synapse workspace managed identity](/en-us/azure/data-factory/data-factory-service-identity) |
+| Azure VM image builder | [Configure Azure Image Builder Service permissions using Azure CLI](/en-us/azure/virtual-machines/linux/image-builder-permissions-cli#using-managed-identity-for-azure-storage-access) |
+| Azure Virtual Machine Scale Sets | [Configure managed identities on virtual machine scale set - Azure CLI](qs-configure-cli-windows-vmss) |
+| Azure Virtual Machines | [Secure and use policies on virtual machines in Azure](/en-us/azure/virtual-machines/windows/security-policy#managed-identities-for-azure-resources) |
+| Azure Web PubSub Service | [Managed identities for Azure Web PubSub Service](/en-us/azure/azure-web-pubsub/howto-use-managed-identity) |
+
+## Resource providers and resource types supporting managed identities
+
+The following resource providers and resource types support managed identities:
+
+| Namespace | ResourceType | Identity types(s) |
+| --- | --- | --- |
+| Microsoft.AVS | privateClouds | System-assigned User-assigned |
+| Microsoft.ApiManagement | service | System-assigned User-assigned |
+| Microsoft.App | builders | System-assigned User-assigned |
+| Microsoft.App | containerApps | System-assigned User-assigned |
+| Microsoft.App | jobs | System-assigned User-assigned |
+| Microsoft.App | managedEnvironments | System-assigned User-assigned |
+| Microsoft.App | sessionPools | System-assigned User-assigned |
+| Microsoft.AppConfiguration | configurationStores | System-assigned User-assigned |
+| Microsoft.AppPlatform | Spring | System-assigned |
+| Microsoft.AppPlatform | Spring/apps | System-assigned User-assigned |
+| Microsoft.Automation | automationAccounts | System-assigned User-assigned |
+| Microsoft.AzureStackHCI | clusters | System-assigned |
+| Microsoft.AzureStackHCI | devicePools | System-assigned |
+| Microsoft.AzureStackHCI | edgeMachines | System-assigned |
+| Microsoft.AzureStackHCI | virtualMachines | System-assigned |
+| Microsoft.Batch | batchAccounts | System-assigned User-assigned |
+| Microsoft.Batch | batchAccounts/pools | User-assigned |
+| Microsoft.Blueprint | blueprintAssignments | System-assigned User-assigned |
+| Microsoft.Cache | Redis | System-assigned User-assigned |
+| Microsoft.Cache | redisEnterprise | System-assigned User-assigned |
+| Microsoft.Cdn | profiles | System-assigned User-assigned |
+| Microsoft.ChangeAnalysis | profile | System-assigned |
+| Microsoft.CognitiveServices | accounts | System-assigned User-assigned |
+| Microsoft.CognitiveServices | accounts/encryptionScopes |  |
+| Microsoft.Communication | CommunicationServices | System-assigned User-assigned |
+| Microsoft.Compute | diskEncryptionSets | System-assigned User-assigned |
+| Microsoft.Compute | galleries | System-assigned User-assigned |
+| Microsoft.Compute | virtualMachineScaleSets | System-assigned User-assigned |
+| Microsoft.Compute | virtualMachines | System-assigned User-assigned |
+| Microsoft.ContainerInstance | containerGroups | System-assigned User-assigned |
+| Microsoft.ContainerInstance | containerScaleSets | System-assigned User-assigned |
+| Microsoft.ContainerInstance | nGroups | System-assigned User-assigned |
+| Microsoft.ContainerRegistry | registries | System-assigned User-assigned |
+| Microsoft.ContainerRegistry | registries/credentialSets | System-assigned |
+| Microsoft.ContainerRegistry | registries/exportPipelines | System-assigned User-assigned |
+| Microsoft.ContainerRegistry | registries/importPipelines | System-assigned User-assigned |
+| Microsoft.ContainerRegistry | registries/taskRuns | User-assigned |
+| Microsoft.ContainerRegistry | registries/tasks | System-assigned User-assigned |
+| Microsoft.ContainerService | fleets | System-assigned User-assigned |
+| Microsoft.ContainerService | managedClusters | System-assigned User-assigned |
+| Microsoft.ContainerService | managedclustersnapshots | System-assigned User-assigned |
+| Microsoft.ContainerService | snapshots | System-assigned User-assigned |
+| Microsoft.CustomProviders | resourceProviders | System-assigned |
+| Microsoft.DBforMariaDB | servers | System-assigned |
+| Microsoft.DBforMySQL | flexibleServers | User-assigned |
+| Microsoft.DBforMySQL | servers | System-assigned |
+| Microsoft.DBforPostgreSQL | flexibleServers | System-assigned User-assigned |
+| Microsoft.DBforPostgreSQL | serverGroupsv2 | User-assigned |
+| Microsoft.DBforPostgreSQL | servers | System-assigned |
+| Microsoft.DataBox | jobs | System-assigned User-assigned |
+| Microsoft.DataBoxEdge | DataBoxEdgeDevices | System-assigned |
+| Microsoft.DataFactory | factories | System-assigned User-assigned |
+| Microsoft.DataLakeStore | accounts | System-assigned |
+| Microsoft.DataMigration | SqlMigrationServices | System-assigned |
+| Microsoft.DataMigration | migrationServices | System-assigned |
+| Microsoft.DataProtection | BackupVaults | System-assigned User-assigned |
+| Microsoft.DataShare | accounts | System-assigned |
+| Microsoft.Databricks | accessConnectors | System-assigned User-assigned |
+| Microsoft.DesktopVirtualization | hostpools | System-assigned User-assigned |
+| Microsoft.DevCenter | devcenters | System-assigned User-assigned |
+| Microsoft.DevCenter | devcenters/encryptionsets | System-assigned User-assigned |
+| Microsoft.DevCenter | projects | System-assigned User-assigned |
+| Microsoft.DevCenter | projects/environmentTypes | System-assigned User-assigned |
+| Microsoft.DevOpsInfrastructure | pools | User-assigned |
+| Microsoft.DevTestLab | labs | System-assigned User-assigned |
+| Microsoft.DevTestLab | labs/serviceRunners | System-assigned User-assigned |
+| Microsoft.DeviceUpdate | accounts | System-assigned User-assigned |
+| Microsoft.DeviceUpdate | updateAccounts | System-assigned User-assigned |
+| Microsoft.Devices | IotHubs | System-assigned User-assigned |
+| Microsoft.Devices | ProvisioningServices | System-assigned User-assigned |
+| Microsoft.DigitalTwins | digitalTwinsInstances | System-assigned User-assigned |
+| Microsoft.DocumentDB | cassandraClusters | System-assigned |
+| Microsoft.DocumentDB | databaseAccounts | System-assigned User-assigned |
+| Microsoft.DocumentDB | databaseAccounts/encryptionScopes | User-assigned |
+| Microsoft.DocumentDB | garnetClusters | System-assigned |
+| Microsoft.DocumentDB | managedResources | System-assigned |
+| Microsoft.DocumentDB | throughputPools | System-assigned |
+| Microsoft.DocumentDB | throughputPools/throughputPoolAccounts | System-assigned |
+| Microsoft.ElasticSan | elasticSans/volumeGroups | System-assigned User-assigned |
+| Microsoft.EventGrid | domains | System-assigned User-assigned |
+| Microsoft.EventGrid | namespaces | System-assigned User-assigned |
+| Microsoft.EventGrid | partnerTopics | System-assigned User-assigned |
+| Microsoft.EventGrid | systemTopics | System-assigned User-assigned |
+| Microsoft.EventGrid | topics | System-assigned User-assigned |
+| Microsoft.EventHub | namespaces | System-assigned User-assigned |
+| Microsoft.HDInsight | clusters | System-assigned User-assigned |
+| Microsoft.HybridCompute | machines | System-assigned |
+| Microsoft.HybridNetwork | networkfunctions | System-assigned User-assigned |
+| Microsoft.HybridNetwork | publishers | System-assigned |
+| Microsoft.HybridNetwork | serviceManagementContainers | System-assigned User-assigned |
+| Microsoft.HybridNetwork | siteNetworkServices | System-assigned User-assigned |
+| Microsoft.IoTCentral | IoTApps | System-assigned |
+| Microsoft.KeyVault | managedHSMs | User-assigned |
+| Microsoft.Kubernetes | connectedClusters | System-assigned |
+| Microsoft.KubernetesConfiguration | extensions | System-assigned |
+| Microsoft.Kusto | clusters | System-assigned User-assigned |
+| Microsoft.LoadTestService | loadtests | System-assigned User-assigned |
+| Microsoft.Logic | integrationAccounts | System-assigned User-assigned |
+| Microsoft.Logic | integrationServiceEnvironments | System-assigned User-assigned |
+| Microsoft.Logic | workflows | System-assigned User-assigned |
+| Microsoft.MachineLearningServices | registries | System-assigned User-assigned |
+| Microsoft.MachineLearningServices | workspaces | System-assigned User-assigned |
+| Microsoft.MachineLearningServices | workspaces/batchEndpoints | System-assigned |
+| Microsoft.MachineLearningServices | workspaces/computes | System-assigned User-assigned |
+| Microsoft.MachineLearningServices | workspaces/inferencePools/groups | System-assigned User-assigned |
+| Microsoft.MachineLearningServices | workspaces/linkedServices | System-assigned |
+| Microsoft.MachineLearningServices | workspaces/onlineEndpoints | System-assigned User-assigned |
+| Microsoft.Maps | accounts | System-assigned User-assigned |
+| Microsoft.Media | mediaservices | System-assigned User-assigned |
+| Microsoft.Migrate | migrateprojects | System-assigned |
+| Microsoft.Migrate | modernizeProjects | System-assigned |
+| Microsoft.Migrate | moveCollections | System-assigned |
+| Microsoft.MobileNetwork | mobileNetworks | User-assigned |
+| Microsoft.MobileNetwork | packetCoreControlPlanes | User-assigned |
+| Microsoft.MobileNetwork | simGroups | System-assigned User-assigned |
+| Microsoft.NetApp | netAppAccounts | System-assigned User-assigned |
+| Microsoft.Network | networkWatchers/flowLogs | User-assigned |
+| Microsoft.OperationalInsights | clusters | System-assigned User-assigned |
+| Microsoft.OperationalInsights | workspaces | System-assigned User-assigned |
+| Microsoft.PowerPlatform | enterprisePolicies | System-assigned User-assigned |
+| Microsoft.Purview | accounts | System-assigned User-assigned |
+| Microsoft.Quantum | Workspaces | System-assigned |
+| Microsoft.RecoveryServices | vaults | System-assigned User-assigned |
+| Microsoft.RedHatOpenShift | OpenShiftClusters | System-assigned |
+| Microsoft.Search | searchServices | System-assigned User-assigned |
+| Microsoft.Security | dataScanners | System-assigned |
+| Microsoft.Security | pricings/securityOperators | System-assigned |
+| Microsoft.ServiceBus | namespaces | System-assigned User-assigned |
+| Microsoft.ServiceFabric | clusters | System-assigned User-assigned |
+| Microsoft.ServiceFabric | clusters/applications | System-assigned User-assigned |
+| Microsoft.ServiceFabric | managedclusters | System-assigned User-assigned |
+| Microsoft.ServiceFabric | managedclusters/applications | System-assigned User-assigned |
+| Microsoft.SignalRService | SignalR | System-assigned User-assigned |
+| Microsoft.SignalRService | WebPubSub | System-assigned User-assigned |
+| Microsoft.Solutions | applications | System-assigned User-assigned |
+| Microsoft.Sql | managedInstances | System-assigned User-assigned |
+| Microsoft.Sql | servers | System-assigned User-assigned |
+| Microsoft.Sql | servers/databases | User-assigned |
+| Microsoft.Sql | servers/jobAgents | User-assigned |
+| Microsoft.Storage | storageAccounts | System-assigned User-assigned |
+| Microsoft.Storage | storageTasks | System-assigned |
+| Microsoft.StorageCache | amlFilesystems | User-assigned |
+| Microsoft.StorageCache | caches | System-assigned User-assigned |
+| Microsoft.StorageSync | storageSyncServices | System-assigned User-assigned |
+| Microsoft.StreamAnalytics | streamingjobs | System-assigned User-assigned |
+| Microsoft.Synapse | workspaces | System-assigned User-assigned |
+| Microsoft.VirtualMachineImages | imageTemplates | User-assigned |
+| Microsoft.Web | hostingEnvironments | System-assigned User-assigned |
+| Microsoft.Web | sites | System-assigned User-assigned |
+| Microsoft.Web | sites/slots | System-assigned User-assigned |
+| Microsoft.Web | staticSites | System-assigned User-assigned |

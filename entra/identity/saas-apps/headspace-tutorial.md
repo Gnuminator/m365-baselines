@@ -1,0 +1,149 @@
+---
+source: https://learn.microsoft.com/entra/identity/saas-apps/headspace-tutorial
+read_on: 2026-12-15
+checked_on: 2026-12-15
+etag: "Byx5BKuhr2bRZ8ioy+YfWWcNzJc="
+last_modified: Sat, 05 Dec 2026 09:56:26 GMT
+learn_updated_at: 2026-06-15T17:40:00.0000000Z
+learn_canonical: https://learn.microsoft.com/en-us/entra/identity/saas-apps/headspace-tutorial
+sha256: 53390a064204922e596763bd17b1b9888e0d76f5a2cdf11c3825908428adb392
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
+---
+# Configure Headspace for Single sign-on with Microsoft Entra ID - Microsoft Entra ID
+
+In this article, you learn how to integrate Headspace with Microsoft Entra ID. When you integrate Headspace with Microsoft Entra ID, you can:
+
+- Control in Microsoft Entra ID who has access to Headspace.
+- Enable your users to be automatically signed-in to Headspace with their Microsoft Entra accounts.
+- Manage your accounts in one central location.
+
+## Prerequisites
+
+To get started, you need the following items:
+
+- A Microsoft Entra subscription. If you don't have a subscription, you can get a [free account](https://azure.microsoft.com/pricing/purchase-options/azure-account?cid=msft_learn).
+- Headspace single sign-on (SSO) enabled subscription.
+- Along with Cloud Application Administrator, Application Administrator can also add or manage applications in Microsoft Entra ID. For more information, see [Azure built-in roles](../role-based-access-control/permissions-reference).
+
+## Scenario description
+
+In this article, you configure and test Microsoft Entra SSO in a test environment.
+
+- Headspace supports **SP** initiated SSO.
+- Headspace supports **Just In Time** user provisioning.
+- Headspace supports [Automated user provisioning](headspace-provisioning-tutorial).
+
+## Add Headspace from the gallery
+
+To configure the integration of Headspace into Microsoft Entra ID, you need to add Headspace from the gallery to your list of managed SaaS apps.
+
+1. Sign in to the [Microsoft Entra admin center](https://entra.microsoft.com) as at least a [Cloud Application Administrator](../role-based-access-control/permissions-reference#cloud-application-administrator).
+2. Browse to **Entra ID** &gt; **Enterprise apps** &gt; **New application**.
+3. In the **Add from the gallery** section, type **Headspace** in the search box.
+4. Select **Headspace** from results panel and then add the app. Wait a few seconds while the app is added to your tenant.
+
+Alternatively, you can also use the [Enterprise App Configuration Wizard](https://portal.office.com/AdminPortal/home?Q=Docs#/azureadappintegration). In this wizard, you can add an application to your tenant, add users/groups to the app, assign roles, and walk through the SSO configuration as well. [Learn more about Microsoft 365 wizards](/en-us/microsoft-365/admin/misc/azure-ad-setup-guides).
+
+## Configure and test Microsoft Entra SSO for Headspace
+
+Configure and test Microsoft Entra SSO with Headspace using a test user called **B.Simon**. For SSO to work, you need to establish a link relationship between a Microsoft Entra user and the related user in Headspace.
+
+To configure and test Microsoft Entra SSO with Headspace, perform the following steps:
+
+1. **Configure Microsoft Entra SSO**- to enable your users to use this feature.
+    1. **Create a Microsoft Entra test user** - to test Microsoft Entra single sign-on with B.Simon.
+    2. **Assign the Microsoft Entra test user** - to enable B.Simon to use Microsoft Entra single sign-on.
+2. **Configure Headspace SSO**- to configure the single sign-on settings on application side.
+    1. **Create Headspace test user** - to have a counterpart of B.Simon in Headspace that's linked to the Microsoft Entra representation of user.
+3. **Test SSO** - to verify whether the configuration works.
+
+## Configure Microsoft Entra SSO
+
+Follow these steps to enable Microsoft Entra SSO.
+
+1. Sign in to the [Microsoft Entra admin center](https://entra.microsoft.com) as at least a [Cloud Application Administrator](../role-based-access-control/permissions-reference#cloud-application-administrator).
+2. Browse to **Entra ID** &gt; **Enterprise apps** &gt; **Headspace** &gt; **Single sign-on**.
+3. On the **Select a single sign-on method** page, select **SAML**.
+4. On the **Set up single sign-on with SAML** page, select the pencil icon for **Basic SAML Configuration** to edit the settings.
+
+    ![Screenshot shows to edit Basic S A M L Configuration.](common/edit-urls.png)
+5. On the **Basic SAML Configuration** section, perform the following steps:
+
+    a. In the **Identifier** textbox, type a value using the following pattern: `urn:auth0:<Auth0TenantName>:<CustomerConnectionName>`
+
+    b. In the **Reply URL** textbox, type a value using the following pattern: `https://auth.<Environment>.headspace.com/login/callback?connection=<CustomerConnectionName>`
+
+    c. In the **Sign on URL** textbox, type the URL: `https://headspace.com/sso-login`
+
+    Note
+
+    These values aren't real. Update these values with the actual Identifier and Reply URL. Contact [Headspace Client support team](mailto:employer-solution-squad@headspace.com) to get these values. You can also refer to the patterns shown in the **Basic SAML Configuration** section.
+6. Headspace application expects the SAML assertions in a specific format, which requires you to add custom attribute mappings to your SAML token attributes configuration. The following screenshot shows the list of default attributes.
+
+    ![Screenshot shows the image of Headspace application.](common/default-attributes.png)
+7. In addition to above, Headspace application expects few more attributes to be passed back in SAML response, which are shown below. These attributes are also pre populated but you can review them as per your requirements.
+
+    | Name | Source Attribute |
+    | --- | --- |
+    | email | user.userprincipalname |
+    | family\_name | user.surname |
+    | given\_name | user.givenname |
+8. In order to fill Headspace's requirements, please follow the steps below to correctly configure the necessary Attributes & Claims:
+
+    1. Select the pencil or **Edit** in the Attributes & Claims modal which should open a new page.
+    2. Update the claims to match the below image, see step 3 for configuring `email`.
+
+    ![Screenshot shows the image of Headspace attributes.](media/headspace-tutorial/claims.png)
+
+    1. Open to manage the `email` claim and select **Transform** as the Source type and configure the transformation to match the screenshot below.
+
+    ![Screenshot shows the image of Headspace email claim.](media/headspace-tutorial/email-attribute.png)
+9. On the **Set up single sign-on with SAML** page, in the **SAML Signing Certificate** section, find **Certificate (PEM)** and select **Download** to download the certificate and save it on your computer.
+
+    ![Screenshot shows the Certificate download link.](common/certificate-base64-download.png)
+10. On the **Set up Headspace** section, copy the appropriate URL(s) based on your requirement.
+
+    ![Screenshot shows to copy configuration appropriate U R L.](common/copy-configuration-urls.png)
+
+### Create a Microsoft Entra test user
+
+In this section, you create a test user called B.Simon.
+
+1. Sign in to the [Microsoft Entra admin center](https://entra.microsoft.com) as at least a [User Administrator](../role-based-access-control/permissions-reference#user-administrator).
+2. Browse to **Entra ID** &gt; **Users**.
+3. Select **New user** &gt; **Create new user**, at the top of the screen.
+4. In the **User** properties, follow these steps:
+    1. In the **Display name** field, enter `B.Simon`.
+    2. In the **User principal name** field, enter the username@companydomain.extension. For example, `B.Simon@contoso.com`.
+    3. Select the **Show password** check box, and then write down the value that's displayed in the **Password** box.
+    4. Select **Review + create**.
+5. Select **Create**.
+
+### Assign the Microsoft Entra test user
+
+In this section, you enable B.Simon to use single sign-on by granting access to Headspace.
+
+1. Sign in to the [Microsoft Entra admin center](https://entra.microsoft.com) as at least a [Cloud Application Administrator](../role-based-access-control/permissions-reference#cloud-application-administrator).
+2. Browse to **Entra ID** &gt; **Enterprise apps** &gt; **Headspace**.
+3. In the app's overview page, select **Users and groups**.
+4. Select **Add user/group**, then select **Users and groups** in the **Add Assignment** dialog.
+    1. In the **Users and groups** dialog, select **B.Simon** from the Users list, then select the **Select** button at the bottom of the screen.
+    2. If you're expecting a role to be assigned to the users, you can select it from the **Select a role** dropdown. If no role has been set up for this app, you see "Default Access" role selected.
+    3. In the **Add Assignment** dialog, select the **Assign** button.
+
+## Configure Headspace SSO
+
+To configure single sign-on on **Headspace** side, you need to send the downloaded **Certificate (PEM)** and appropriate copied URLs from the application configuration to [Headspace support team](mailto:employer-solution-squad@headspace.com). They set this setting to have the SAML SSO connection set properly on both sides.
+
+### Create Headspace test user
+
+In this section, a user called B.Simon is created in Headspace. Headspace supports just-in-time user provisioning, which is enabled by default. There's no action item for you in this section. If a user doesn't already exist in Headspace, a new one is created after authentication.
+
+## Test SSO
+
+In this section, you test your Microsoft Entra single sign-on configuration with following options.
+
+- Select **Test this application**, this option redirects to Headspace Sign on URL where you can initiate the login flow.
+- Go to Headspace Sign on URL directly and initiate the login flow from there.
+- You can use Microsoft My Apps. When you select the Headspace tile in the My Apps, this option redirects to Headspace Sign on URL. For more information, see [Microsoft Entra My Apps](/en-us/azure/active-directory/manage-apps/end-user-experiences#azure-ad-my-apps).
