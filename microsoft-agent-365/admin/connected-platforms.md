@@ -1,0 +1,253 @@
+---
+source: https://learn.microsoft.com/microsoft-agent-365/admin/connected-platforms
+read_on: 2026-12-15
+checked_on: 2026-12-15
+etag: "DEkBR96JXveJLHCT/WjL3EKuJIQ="
+last_modified: Tue, 15 Dec 2026 01:08:48 GMT
+learn_updated_at: 2026-12-15T01:03:00.0000000Z
+learn_canonical: https://learn.microsoft.com/en-us/microsoft-agent-365/admin/connected-platforms
+sha256: c7dc2ea6ad02cabaef43576040d88f2313ac353f27dc8b650aa1bee2192c2904
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
+---
+# Connected platforms in Microsoft Agent 365 (preview)
+
+Important
+
+- This is a preview feature.
+- Preview features aren't meant for production use and might have restricted functionality. These features are subject to [supplemental terms of use](/en-us/legal/microsoft-365/supplemental-terms), and are available before an official release so that customers can get early access and provide feedback.
+- Preview features are rolling out gradually and might not yet be available in your region.
+
+Use the **Connected platforms** page to connect supported third-party agent platforms to Microsoft Agent 365. A *connected platform*, also called a *source platform*, is a non-Microsoft service where your teams build and run agents, such as Amazon Bedrock or Salesforce Agentforce. After you create a connection, Agent 365 can discover supported agents on that platform and add them to the Microsoft 365 agent registry, the central inventory of agents in your organization. This process is called *synchronization*. The agents keep running on the source platform. Synchronization and management capabilities vary by platform.
+
+## How a connection works
+
+Every connection follows the same three steps:
+
+1. **Connect.** A platform administrator prepares access in the source platform. They set up secretless authentication or create a credential, grant the required permissions, and turn on telemetry when needed. The Agent 365 AI administrator then creates the connection in the Microsoft 365 admin center.
+2. **Sync.** The first sync starts automatically when you create the connection. After that, Agent 365 syncs on the schedule that you choose, and you can start a sync at any time. Each sync adds new agents to the agent registry and updates agents that changed. When observability is on, each sync also collects activity.
+3. **Verify.** After the first sync finishes, confirm with the platform administrator that the expected agents appear in the agent registry with the right details. Each configuration guide lists what to check.
+
+Start with the platform's configuration guide in Supported platforms. For the steps in the admin center, see [Create and manage connected platform connections](manage-platform-connections). For who owns each task, see Administrator responsibilities.
+
+## Supported platforms
+
+All supported third-party platforms are in public preview.
+
+| Platform | Supported environments | Configuration guide |
+| --- | --- | --- |
+| Amazon Bedrock (preview) | Agents Classic and AgentCore | [Connect Amazon Bedrock](connected-platforms-amazon-bedrock) |
+| Google (preview) | Vertex AI Agent Engine and Gemini Enterprise | [Connect Google Vertex AI](connected-platforms-google-vertex-ai) and [Connect Google Gemini Enterprise](connected-platforms-google-gemini-enterprise) |
+| Claude Managed Agents (preview) | Managed agents | [Connect Anthropic Claude Managed Agents](connected-platforms-anthropic-claude) |
+| Databricks (preview) | Genie agents, and custom agents registered as MCP services in Unity Catalog | [Connect Databricks Genie](connected-platforms-databricks-genie) and [Connect Databricks Unity Gateway](connected-platforms-databricks-unity-gateway) |
+| Salesforce Agentforce (preview) | Agentforce | [Connect Salesforce Agentforce](connected-platforms-salesforce-agent-force) |
+| ServiceNow (preview) | AI agents built in ServiceNow AI Agent Studio | [Connect ServiceNow](connected-platforms-service-now) |
+| UiPath (preview) | Agents deployed as processes in UiPath Automation Cloud Orchestrator | [Connect UiPath](connected-platforms-ui-path) |
+| Snowflake Cortex (preview) | Cortex Agents | [Connect Snowflake Cortex](connected-platforms-snowflake-cortex) |
+| Oracle Generative AI Agents (preview) | Generative AI Agents | [Connect Oracle Generative AI Agents](connected-platforms-oracle-generative-ai) |
+| OpenAI (preview) | Saved agents in an OpenAI API Platform project | [Connect OpenAI](connected-platforms-openai) |
+| SAP (preview) | Agents that SAP Agent Gateway shares with Agent 365 | Guide coming soon |
+
+For SAP, agents that SAP Agent Gateway shares with Agent 365 sync to the agent registry. Agent ID and other management capabilities for SAP are coming soon.
+
+## Security model
+
+Connected platform connections are read-only by design:
+
+- Agent 365 never invokes, executes, or interacts with agents in the source platform.
+- Agent 365 doesn't write to, modify, or delete resources in the source platform. The only exceptions are lifecycle actions, such as delete or suspend, that an administrator takes on a synchronized agent in Agent 365. Each action needs a separate, optional permission in the source platform that you can choose not to grant. See Where you manage a synchronized agent.
+- Observability data is read from the telemetry destination that the source platform already writes to on its own, such as an activity bucket or a managed logging service. Agent 365 doesn't write to that destination.
+
+For connections that use a stored credential, Agent 365 keeps the credential as encrypted connection data within Microsoft 365. Microsoft encrypts the credential at rest and in transit. Agent 365 doesn't set a rotation interval. Rotate the credential as often as the source platform or your organization's security policy requires, whichever is shorter, and rotate it immediately if you suspect that it's exposed. Connections that use secretless authentication don't store a secret, so there's nothing to rotate. For broader Agent 365 data-protection commitments, see [Data handling, data residency, and compliance in Agent 365 observability](data-residency-protection-compliance).
+
+For platform-specific permissions, see the platform's configuration guide in Supported platforms.
+
+## Management
+
+Management capabilities determine how much you can see and control for an agent after Agent 365 synchronizes it from a connected platform. Support for each capability depends on what the source platform exposes, so it varies by platform.
+
+Use the following table to find the capability that supports what you need to do.
+
+| When you need to | Use | How it works |
+| --- | --- | --- |
+| Recognize each third-party agent as a distinct agent across Microsoft Security products, rather than as the person or account that it runs as | Agent ID | Microsoft Entra assigns each synchronized agent an agent identifier that's linked to the agent's identifier on the source platform. |
+| See how agents are used and whether they're working, without signing in to each platform | Observability | Agent 365 reads activity telemetry, such as sessions, errors, and tool calls, that the source platform records about its agents. |
+| Find every agent in your organization, including agents in accounts or projects that you didn't connect individually | Organizational-level support | One connection discovers agents across every account, project, or workspace in the source platform's organization. |
+| Connect a platform without creating, sharing, or rotating a secret | Secretless authentication | The connection authenticates through a trust relationship with the source platform instead of a stored key, password, or client secret. |
+
+In the following table, **Yes** means that the capability is available. Capabilities that are in preview are called out in the capability's section. **Coming soon** means that support is planned but isn't available yet. Until it's available, use the alternative described in the capability's section.
+
+| Platform | Agent ID | Observability | Organizational-level support | Secretless authentication |
+| --- | --- | --- | --- | --- |
+| Amazon Bedrock (preview) | Yes | Yes | Yes | Yes |
+| Google (preview) | Yes | Yes | Yes | Yes |
+| Claude Managed Agents (preview) | Yes | Yes | Yes | Coming soon |
+| Databricks (preview) | Yes | Yes | Coming soon | Yes |
+| Salesforce Agentforce (preview) | Yes | Yes | Yes | Yes |
+| ServiceNow (preview) | Yes | Coming soon | Yes | Yes |
+| UiPath (preview) | Yes | Yes | Yes | Yes |
+| Snowflake Cortex (preview) | Yes | Yes | Yes | Yes |
+| Oracle Generative AI Agents (preview) | Yes | Yes | Coming soon | Yes |
+| OpenAI (preview) | Yes | Yes | Yes | Yes |
+| SAP (preview) | Coming soon | Coming soon | Coming soon | Coming soon |
+
+### Agent ID
+
+In this article, *Agent ID* refers to the [Agent ID for discovered agents](/en-us/entra/agent-id/discovered-agents), a Microsoft Entra capability that's in preview. Agents that Agent 365 syncs from a connected platform are *discovered agents*: Agent 365 found them on the source platform, and they weren't built to sign in with Microsoft Entra ID.
+
+When a platform supports Agent ID, Microsoft Entra automatically assigns each synchronized agent a stable, unique *agent identifier*. The identifier is linked to the agent's identifier on the source platform, so Microsoft Security products recognize the same agent every time it syncs. You don't need to change the agent's code or configuration.
+
+An agent identifier isn't an agent identity. The agent doesn't use it to sign in, and Agent 365 doesn't onboard the agent to Microsoft Entra Agent ID. Onboarding an agent requires developer work, such as building it with the [Agent 365 SDK](../developer/). For agents that don't go through that work, the identifier gives Microsoft Security products a common way to refer to the agent.
+
+The identifier is the foundation for runtime governance, which controls what an agent can do while it runs. Runtime governance for synchronized agents depends on the platform:
+
+| Platform | Runtime governance |
+| --- | --- |
+| Amazon Bedrock | The Global Secure Access AI Connector (private preview) uses the agent identifier to recognize the agent's traffic to resources that aren't integrated with Microsoft Entra ID, and it applies your network policies at runtime. |
+| Other connected platforms | Not available yet. Agents get an agent identifier, but runtime policies don't apply to them yet. |
+
+Syncing an agent doesn't turn on these controls by itself. The controls that you can use also depend on how the agent reaches resources and which Microsoft Security products you set up. An agent identifier doesn't replace the license requirements for Agent 365, Conditional Access, or Global Secure Access.
+
+### Observability
+
+Observability is the ability to see what an agent does while it runs. For connected platforms, Agent 365 reads activity telemetry that the source platform already records, such as agent sessions, exceptions, runtime, and tool calls. Agent 365 shows this data on the agent's **Activity** tab in the Microsoft 365 admin center, and it's available to **Defender Alerts & insights**.
+
+Observability helps you answer operational questions that an inventory can't, such as whether an agent is used, whether it fails, and which tools it calls.
+
+Keep these points in mind:
+
+- Agent 365 doesn't create telemetry. The platform administrator must turn on telemetry in the source platform, such as trace capture or log export. The configuration guide for each platform lists the required steps.
+- The metrics available differ by platform. To view activity and learn what each metric means for third-party agents, see [Monitor third-party agent activity (preview)](third-party-agent-observability).
+- Reading telemetry can incur data access or query charges from the source platform's provider.
+- You can turn collection on or off for each connection. See [Turn observability data collection on or off (preview)](manage-platform-connections#turn-observability-data-collection-on-or-off-preview).
+
+When observability is **Coming soon** for a platform, synchronized agents still appear in the agent registry, but their **Activity** tab doesn't show data. Use the source platform's own monitoring tools until support is available.
+
+### Organizational-level support
+
+Most agent platforms group resources in a hierarchy. A top-level *organization* contains smaller units, such as accounts, projects, or workspaces, and agents run inside those units. Each platform uses its own names for these levels. For example:
+
+- In Amazon Web Services (AWS), an organization contains accounts.
+- In Google Cloud, an organization contains projects.
+- In Databricks, an account contains workspaces.
+- In Oracle Cloud Infrastructure (OCI), a tenancy contains compartments.
+- In UiPath, an organization contains tenants.
+
+*Connection scope* is the part of this hierarchy that a single connection can read. Without organizational-level support, a connection's scope is one unit, such as one AWS account or one Google Cloud project. To cover every unit, you create and maintain a separate connection, with separate credentials, for each one.
+
+With organizational-level support, one connection is scoped to the organization. The connection lists the units in the organization and discovers agents in each unit where it has been granted access. This approach provides these benefits:
+
+- You create and maintain fewer connections and credentials.
+- Agents in units that you didn't know about are less likely to be missed.
+- Agent 365 can discover units that you add to the organization later, without a new connection, after the platform administrator grants access in them.
+
+When you create the connection, choose the organization-wide option on the **Access** step, such as **Entire organization** under **Connect to** for Amazon Bedrock, Google Vertex AI, Salesforce Agentforce, and UiPath, or under **Connection scope** for Claude Managed Agents. For OpenAI, select **Whole organization** under **Connection scope**. For Databricks, organizational-level support is coming soon: Databricks Genie and Databricks Unity Gateway connections each read one workspace. For UiPath, the connection covers every tenant in the UiPath organization, or up to 50 tenants that you list. For Snowflake Cortex, leave **Database** and **Schema** blank. For the steps, see [Step 3: Access](manage-platform-connections#step-3-access).
+
+Because an organization-scoped connection can read more resources, grant it only the permissions that synchronization needs in each unit. When the platform supports it, restrict access so that it applies only to units in your organization.
+
+The following examples show how organizational-level support works on two platforms:
+
+- **Amazon Bedrock**: The connection uses an AWS Identity and Access Management (IAM) user in the AWS Organizations management account. That user lists the accounts in the organization, and then assumes a synchronization role in each target account. The role grants the Amazon Bedrock and Amazon Bedrock AgentCore permissions that synchronization requires. The IAM user needs the `organizations:ListAccounts` and `sts:AssumeRole` permissions.
+- **Google**: The connection uses a service account in a management project. The service account has the **Browser** role on the Google Cloud organization, which lets it list projects. It also has a custom role with the required Vertex AI permissions in each target project.
+
+For other platforms, see the configuration guide in Supported platforms.
+
+When organizational-level support is **Coming soon** for a platform, create one connection for each account, project, or workspace that contains agents.
+
+### Secretless authentication
+
+To read from a source platform, a connection must prove its identity to that platform. Many connections use a *secret*, which is a long-lived credential such as an access key, client secret, API key, or private key. Agent 365 stores the secret, encrypted, as part of the connection and presents it each time the connection signs in.
+
+Secrets carry risk. Anyone who obtains a secret can use it until someone revokes it. Secrets also expire, and rotating them requires coordination between the platform administrator and the Agent 365 AI administrator.
+
+Secretless authentication, also called keyless authentication, removes the stored secret. Instead, the platform administrator configures the source platform to trust Microsoft. When the connection needs access, the source platform verifies a token issued by Microsoft and returns a short-lived credential that expires automatically. Common standards for this pattern include workload identity federation and OpenID Connect (OIDC) federation.
+
+In the **Add a connection** pane, secretless authentication appears as the **Workload identity federation (recommended)** sign-in method, which is selected by default. Agent 365 signs in with a short-lived token that Microsoft Entra ID issues to Agent 365 for your organization. A platform administrator sets up the source platform to trust that token only when it comes from Agent 365 in your organization's Microsoft Entra tenant. Tokens for other apps or other organizations don't work. The alternative sign-in method, **Stored credential**, uses a secret. For the steps, see [Step 3: Access](manage-platform-connections#step-3-access).
+
+On most platforms, the pane generates a setup script that already contains your organization's values. The platform administrator runs it in the source platform, and then enters the IDs that it prints in the pane.
+
+| Platform | What the platform administrator sets up | Steps |
+| --- | --- | --- |
+| Amazon Bedrock | An IAM OpenID Connect identity provider and an IAM role, created by a CloudFormation stack that the setup script deploys from AWS CloudShell. | [Set up workload identity federation](connected-platforms-amazon-bedrock#set-up-workload-identity-federation) |
+| Claude Managed Agents (coming soon) | Not available yet. Connections use an API key for now. | [Connect Claude Managed Agents](connected-platforms-anthropic-claude) |
+| Databricks | On Databricks platform, a service principal with a federation policy, created by a Python setup script. On Azure Databricks, the **M365 App Management Service** application, added to the workspace as a service principal. | Genie: [Set up workload identity federation](connected-platforms-databricks-genie#set-up-workload-identity-federation) Unity Gateway: [Set up workload identity federation](connected-platforms-databricks-unity-gateway#set-up-workload-identity-federation) |
+| Google | A workload identity pool and provider, and roles for the pool's identity, created by a setup script in Cloud Shell. | [Set up workload identity federation for Vertex AI](connected-platforms-google-vertex-ai#set-up-workload-identity-federation)[Set up workload identity federation for Gemini Enterprise](connected-platforms-google-gemini-enterprise#set-up-workload-identity-federation) |
+| OpenAI | A workload identity provider and a service account mapping, created in the OpenAI organization settings. | [Set up workload identity federation](connected-platforms-openai#set-up-workload-identity-federation) |
+| Oracle Generative AI Agents | An identity propagation trust with an OCI confidential app in an identity domain, created by a setup script in OCI Cloud Shell. The connection still uses the confidential app's client ID and client secret, but they work only together with the token from Microsoft Entra ID. | [Set up workload identity federation](connected-platforms-oracle-generative-ai#set-up-workload-identity-federation) |
+| Salesforce Agentforce | An external client app and an Apex token exchange handler, deployed by a setup script that uses the Salesforce CLI. | [Set up workload identity federation](connected-platforms-salesforce-agent-force#set-up-workload-identity-federation) |
+| ServiceNow | An OpenID Connect (OIDC) provider and a service account, created by a setup script that the ServiceNow administrator runs in **Scripts - Background**. | [Workload identity federation](connected-platforms-service-now#workload-identity-federation) |
+| Snowflake Cortex | A service user that trusts Agent 365, created by a SQL setup script in a Snowsight worksheet. | [Set up workload identity federation](connected-platforms-snowflake-cortex#set-up-workload-identity-federation) |
+| UiPath | An external application with a federated credential that trusts Agent 365, added by a setup script. | [Set up workload identity federation](connected-platforms-ui-path#set-up-workload-identity-federation) |
+
+If the platform administrator sets up or changes the trust by hand instead of running the setup script, keep these three checks in it, with the values that the pane shows:
+
+- **Issuer**: exactly your organization's Microsoft Entra tenant, for example `https://sts.windows.net/<tenant-id>/`. Never use `common`, `organizations`, or a wildcard. Microsoft Entra ID signs the tokens of every organization with the same keys, so only the issuer shows which organization a token came from.
+- **Audience**: the value for that platform.
+- **Subject**: the object ID of the Agent 365 service principal in your tenant. If the platform can only match an application ID, match it together with the issuer.
+
+A trust that skips one of these checks can accept a token that another app in your organization, or another organization, got from Microsoft Entra ID.
+
+Secretless authentication provides these benefits:
+
+- No stored secret exists that can be leaked or stolen.
+- No secret expires and interrupts synchronization.
+- No secret needs to be rotated.
+
+When secretless authentication is **Coming soon** for a platform, the connection uses a stored credential. Grant the credential only the permissions that the connection needs. For how Agent 365 stores the credential and when to rotate it, see Security model.
+
+## Where you manage a synchronized agent
+
+After Agent 365 syncs an agent, you can act on it in three places. Each place controls something different, and a change in one place doesn't always carry over to the others.
+
+| Where | What you can do | What changes |
+| --- | --- | --- |
+| Agent registry, in the Microsoft 365 admin center | View the agent's details and activity. Take the lifecycle actions that the platform supports, such as delete for Amazon Bedrock, or suspend and resume (preview) for Databricks Unity Gateway. | The agent's entry in the registry. A lifecycle action also changes the agent on the source platform, but only when the connection has the optional permission for that action. |
+| Microsoft Security products, through the agent identifier | For Amazon Bedrock, apply Global Secure Access network policies to the agent's traffic (private preview). For other platforms, runtime controls aren't available yet. | What the agent can reach while it runs. The identifier isn't an identity, so the agent doesn't sign in with it, and it doesn't change the agent on the source platform. |
+| Source platform | Build, edit, publish, stop, or delete the agent, and control which data and tools it can use. | The agent itself. Agent 365 picks up the change at the next sync. |
+
+Each configuration guide lists the lifecycle actions that the platform supports and the permission that each action needs. Grant a lifecycle permission only when you want administrators to change the source platform from Agent 365.
+
+### Delete or remove a synchronized agent
+
+Deleting an agent in one place doesn't always delete it in the other. Use the following table to choose the right action.
+
+| When you | In the agent registry | On the source platform |
+| --- | --- | --- |
+| Delete the agent in Agent 365 | The agent is deleted from the registry. | If the connection has the platform's delete permission, Agent 365 also deletes the agent. Otherwise, the agent stays on the source platform. |
+| Delete the agent on the source platform | The agent might stay in the registry after the next sync. Delete it in Agent 365 if you no longer need it. | The agent is deleted. |
+| Remove the connection | Agents stay in the registry with their last synced details and stop receiving updates. | Nothing changes. Revoke the connection's access separately. |
+
+## Current limitations
+
+- **Deletion reconciliation isn't guaranteed.** An agent that you delete on the source platform might stay in the agent registry. Delete it in Agent 365 if you no longer need it. See Delete or remove a synchronized agent.
+- **Management capabilities vary by platform.** Some platforms are marked **Coming soon** for Agent ID, observability, organizational-level support, or secretless authentication. See Management.
+
+## Administrator responsibilities
+
+| Task | Agent 365 AI administrator | Platform administrator |
+| --- | --- | --- |
+| Confirm Agent 365 access and role | Owns | Informed |
+| Select the source organization, account, project, workspace, or region | Consulted | Owns |
+| Create credentials, or configure trust for secretless authentication | Informed | Owns |
+| Grant source-platform permissions | Informed | Owns |
+| Create and validate the Agent 365 connection | Owns | Supports |
+| Verify synchronized agents | Owns | Supports |
+| Enable source telemetry | Consulted | Owns |
+| Rotate or revoke credentials | Coordinates | Owns |
+
+## Network requirements
+
+See [Network requirements for connected platforms](../network-requirements#network-requirements-for-connected-platforms).
+
+## Connected platforms and the Agent 365 SDK
+
+Connected platforms give you visibility and governance for agents that you don't build or host yourself. They don't require code changes.
+
+Use the Agent 365 SDK instead of, or in addition to, connected platforms when:
+
+- You build and deploy the agent yourself, rather than connecting an externally hosted platform.
+- Your agent needs code-level Agent 365 capabilities, such as identity, observability, tooling, or notifications, that connected platforms don't provide.
+
+Connected platforms are read-only, so they can't add capabilities that the source platform doesn't already support.
+
+For a full comparison of integration options and when to choose the SDK, see [Choose an Agent 365 integration option](../developer/choose-integration-option).

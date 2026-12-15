@@ -1,0 +1,174 @@
+---
+source: https://learn.microsoft.com/microsoft-365/backup/backup-overview
+read_on: 2026-12-15
+checked_on: 2026-12-15
+etag: "7rn3tsK4UmrOF5iGIcL+lSi1a28="
+last_modified: Thu, 10 Dec 2026 01:03:31 GMT
+learn_updated_at: 2026-12-10T00:57:00.0000000Z
+learn_canonical: https://learn.microsoft.com/en-us/microsoft-365/backup/backup-overview?view=o365-worldwide
+sha256: 4b4ec13041321132381296138f75dbe2cb1b8439bf0e7442b16bbf625dd2644e
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
+---
+# Overview of Microsoft 365 Backup
+
+Note
+
+**Microsoft Entra Backup and Recovery Premium is in public preview.** You can review a [more detailed and consolidated overview of Microsoft Entra Backup and Recovery, including the Premium plan](/en-us/entra/backup/overview) in the separate Microsoft Entra documentation. For Premium pricing, see [Microsoft Entra Backup and Recovery Premium pricing](/en-us/entra/backup/backup-recovery-premium-pricing).
+
+Microsoft 365 Backup is designed to ensure your organization's data is always protected and easily recoverable. With the ability to back up all or select SharePoint sites, OneDrive accounts, Exchange mailboxes, and Entra directory objects, Microsoft 365 Backup provides comprehensive coverage for your critical data.
+
+Note
+
+Microsoft 365 Backup is now available for Government Community Cloud (GCC) organizations. Microsoft 365 Backup also supports PowerShell cmdlets. You can find the associated PowerShell cmdlets in the [Microsoft 365 Backup Storage Graph APIs](/en-us/graph/api/resources/backuprestoreroot) reference guide.
+
+## Scenarios and value proposition
+
+Business continuity assurance is a top-of-mind concern for many companies. Microsoft 365 Backup delivers business continuity peace of mind by providing performance and reliable restore confidence. When evaluating a backup and restore offering, what really matters isn't solely the backup, but the ability to restore your data to a healthy state quickly when you need to do so. Recovering large volumes of content is difficult when copying data at a scale from a remote, air-gapped location requiring weeks or even months to get your business back up and running.
+
+In cases of a ransomware attack that encrypts large swaths of your data, or instances of an internal accidental or malicious data deletion or overwrite event, you need to be able to get your business back to a healthy state as soon as possible. This is what the Microsoft 365 Backup product offers, both through the Microsoft 365 admin center, and via partner applications built on the Microsoft 365 Backup Storage platform.
+
+To summarize, applications built on top of the Microsoft 365 Backup Storage platform deliver the following benefits regardless of the size or scale of the protected tenant:
+
+- Fast backup within hours.
+- Fast restore (see performance expectations later in this article).
+- Full SharePoint site and OneDrive account restore fidelity, meaning the site and OneDrive are restored to their exact state (excluding, for example, taxonomy mastered outside the site scope) at specific prior points in time via a rollback operation.
+- Full Exchange mailbox item restores or granular item restores using search, for modified or fully deleted items.
+- Consolidated security and compliance domain management.
+
+## Feature summary
+
+Note
+
+The Microsoft Entra capabilities described in this article apply to **Microsoft Entra Backup and Recovery Premium (preview)**, enabled through Microsoft 365 Backup. Premium retains up to 30 days of daily backups. The Standard plan, included with Microsoft Entra ID P1 or P2, retains up to seven days. Premium backup history accumulates after each daily backup cycle; enabling Premium doesn't immediately provide 30 days of history. For plan differences and what happens when Premium stops, see [Microsoft Entra Backup and Recovery plans](/en-us/entra/backup/backup-recovery-plans).
+
+| Feature | OneDrive | SharePoint | Exchange Online | Entra Premium (preview) |
+| --- | --- | --- | --- | --- |
+| **Recovery window** | Configurable on a backup policy: 3 months, 6 months, or any whole number of years from 1 through 10. Existing policies and artifacts default to 1 year. | Configurable on a backup policy: 3 months, 6 months, or any whole number of years from 1 through 10. Existing policies and artifacts default to 1 year. | Configurable on a backup policy: 3 months, 6 months, 1 year, or 2 years. Existing policies and artifacts default to 1 year. | Fixed recovery window of 30 days |
+| **Recovery points** | For full account restores: 10 minutes for two weeks prior Weekly snapshots beyond two weeks, through the configured recovery window of up to 10 years. | For full site restores: 10 minutes for two weeks prior Weekly snapshots beyond two weeks, through the configured recovery window of up to 10 years. | 10 minutes for prior 52 weeks | One snapshot every day for 30 days |
+| **Backup granularity** | OneDrive account | SharePoint site | Exchange user account | Full tenant (Supported object types only) |
+| **Restore granularity** | OneDrive accounts Files restorable via versions (coming soon) | SharePoint sites Files restorable via versions (coming soon) | Mail/Contacts/Calendar/Task items | Entra objects and links |
+| **Restore options** | **Location**: Same or new URL **OneDrive** restore rolls back to the state of the site at the prior point in time, overwriting all content and metadata since that prior point in time **File version** restore rolls forward the file to the state at the prior point in time, but retains prior versions | **Location**: Same or new URL **Full site** restore rolls back to the state of the site at the prior point in time, overwriting all content and metadata since that prior point in time **File version** restore rolls forward the file to the state at the prior point in time, but retains prior versions | **Location**: Same or new folder within user's mailbox **Full and item level mailbox** restores only modified/deleted items from prior point in time | Object level recovery |
+| **Restore speeds (RTO)** | Up to 1,000 average-sized OneDrive accounts at a median rate of up to 1-3 TB per hour depending on site item counts and the size of the site. High speed restores come when using the express restore points, not necessarily the ad-hoc restore points. | Up to 1,000 average-sized sites at a median rate of up to 1-3TB per hour depending on site item counts and the size of the site. High speed restores come when using an express restore point, not necessarily with ad-hoc restore points. | Up to 1,000 average-sized mailboxes at a median rate of up to 1-3 TB per hour depending on the item counts and sizes in the mailbox. Actual performance will range between 100-500 items/mailbox/min. | Recovery performance depends on the number of changes to be recovered. Recovering 500,000 changes can take up to 30 hours |
+| **Auditability** | Actions fully auditable | Actions fully auditable | Actions fully auditable | Actions fully auditable |
+| **Geographic residency** | Physically redundant & geographically replicated Honors tenant's geographic residency requirements | Physically redundant & geographically replicated Honors tenant's geographic residency requirements | Physically redundant & geographically replicated Honors tenant's geographic residency requirements | https://learn.microsoft.com/entra/fundamentals/data-residency |
+| **Billing model** | $0.15 per GB per month for all data protected by Backup Restores are free | $0.15 per GB per month for all data protected by Backup Restores are free | $0.15 per GB per month for all data protected by Backup Restores are free | $0.025 USD per protected Microsoft Entra object per month Restores are free |
+
+## Architectural overview and performance expectations
+
+### Architecture
+
+Microsoft 365 Backup provides ultra-fast backup and restore capabilities by creating backups within the protected services' data boundaries.
+
+Microsoft 365 Backup not only provides uniquely fast recovery from common business continuity and disaster recovery (BCDR) scenarios like ransomware or accidental or malicious employee content overwrite or deletion. More BCDR scenario protections are also built directly into the service. For example, OneDrive, SharePoint, and Exchange Online have a proprietary architecture design for resiliency with replicated copies of customer data to failover to live active copies seamlessly without the need for end customer intervention.
+
+Our backups are protected from malicious overwrites because OneDrive, SharePoint, and Exchange use Append-Only backup storage. This means that SharePoint can only add new content blobs and can never change old ones until they're permanently deleted. The Exchange items are backed up in a similar append-only manner and can't be accessed by a client process (such as Outlook, OWA, or MFCMAPI). This process ensures that items can't be changed after an initial save, protecting against attackers that try to corrupt old versions. For more information about the built-in service and data resiliency, see [SharePoint and OneDrive data resiliency in Microsoft 365](/en-us/compliance/assurance/assurance-sharepoint-onedrive-data-resiliency) and [Exchange Online data resiliency in Microsoft 365](/en-us/compliance/assurance/assurance-exchange-data-resiliency).
+
+Key architectural takeaways:
+
+- Data never leaves the Microsoft 365 data trust boundary and honors the geographic locations of your current data residency. Limited metadata (for example, tenantID and siteIDs) sent to Azure for billing purposes only.
+- The backups are immutable unless expressly deleted by the Backup tool admin via product offboarding.
+- OneDrive, SharePoint, and Exchange have multiple physically redundant copies of your data to mitigate the impact of physical disasters.
+- Microsoft Entra backup data resides in the same geographic location as the Microsoft Entra tenant, in accordance with Microsoft Entra data residency requirements. Tenant administrators can’t modify or delete Microsoft Entra backups. Microsoft Entra ID replicates directory data across geographically distributed datacenters to provide resilience against datacenter failures
+
+    ![Diagram showing the Microsoft 365 data trust boundaries.](../media/m365-backup/backup-boundaries-diagram.png)
+
+### Performance expectations
+
+#### Backup policy performance
+
+Creating a new protection policy initiates the process of backing up selected OneDrive accounts, SharePoint sites, and Exchange mailboxes. Once you submit a request to activate a valid protection policy, it takes on average up to 60 minutes to process and another 60 minutes to create restore points. Initial backups take approximately 15 minutes per 1,000 protection units initially or incrementally added to a policy.
+
+Restore points are physically created in the service as soon as the policy is confirmed to be activated in the tool, even if those restore points take some more time to become visible in the restore tool.
+
+#### Restoration performance
+
+Restoration performance correlates with your recovery time objective, or the time it takes for you to restore a healthy state of your data and recover from a data destruction event.
+
+For full OneDrive account and SharePoint site restores, the fastest recovery happens when choosing in-place restore rather a new URL restore. Additionally, choosing one of the recommended "express" restore points presented in the restore workflow user interface yields the quickest recovery results, sometimes significantly faster.
+
+All restore points and restores to new URLs are relatively fast, but same URL restores using a recommended express restore point will typically yield better results. The Exchange Online restore workflow doesn't have or require the "express" restore points.
+
+We have a number of restore capabilities depending on the scenario, each optimized for that scenario. The restore is not dependent on the amount of data, rather the number of sites and the type of restore point chosen.
+
+1. Single or subsite file restore needed: Use the granular folder/file restore option. These restores should take only a couple of mins on average.
+2. Small site restore: Use one of the ~daily express restore points recommended in the UI. This will restore full sites smaller than ~1TB in under 20 mins.
+3. Large many site restores: Use our fast or standard restore points. It may take a few hours to "warm up," but will then execute very quickly. Overall, this will be very fast as per our performance outline in the perf table below.
+
+The following table summarizes expected *median* performance for a normally distributed tenant, including tenants of large size and scale.
+
+**All numbers below assume an *express* restore point is being used for OneDrive and SharePoint** (Exchange online does not have an express RP concept). Using a standard RP for OneDrive and SharePoint may be significantly slower, especially for small-scale restores. All numbers below are median performance expectations.
+
+| Protection units | OneDrive and SharePoint | Exchange Online |
+| --- | --- | --- |
+| 1 | 30 minutes (with express restore point) | 2 hours |
+| 50 | 3 hours (with express restore point) | 2.5 hours |
+| 250 | 4 hours (with exrpress restore point) | 3 hours |
+| 1,000+ | Up to 250 protection units per hour (with express restore point) | 4 hours |
+| 1,000+ | Up to 250 protection units/hour Up to 2 TB/hour\* with express restore point at the median depending on the number of items in the site | 250+ protection units/hour Up to 2 TB/hour\* at the median depending on the number of items in the mailbox, at roughly 100-500 items/mailbox/min |
+
+^**Important Restore performance notes:**^
+
+^\*Single protection unit OneDrive and SharePoint restores using express restore points can take on average between 10 minutes and 120 minutes, depending on site size.^^For mailboxes, restore times typically fall in the 100 - 500 item/minute range at the median.^
+
+^\*1,000+ protection unit restore speeds published here are based on internal benchmarking where SharePoint sites have an average of 12GB of stored content per site, Exchange Online mailboxes have an average of 26K items and an aggregate size of 10 GB. Those bulk recoveries use the in-place restore option, which is typical for large scale attack recovery scenarios. Actual times will depend on the number and size of the items in each site/mailbox.^
+
+### Backup scale limits
+
+Microsoft 365 Backup applies the following scale limits. These limits apply to each workload independently (SharePoint, Exchange, and OneDrive).
+
+- **Items per workload:** up to 1,000,000 items per workload.
+- **Policies per workload:** up to 100 backup policies per workload.
+- **Items per policy:** up to 100,000 items per backup policy.
+
+If your organization needs to protect data beyond these limits, contact Microsoft to discuss options for a higher scale.
+
+## Pay-as-you-go billing
+
+Microsoft 365 Backup is a pay-as-you-go offering that charges based on consumption, unlike traditional user-based licenses.
+
+## Integrated partner solutions
+
+We partner with many independent software publishers to provide differentiated versions of their applications integrated with the Microsoft 365 Backup Storage platform-all providing the same underlying performance value proposition for your Microsoft 365 data.
+
+For a partner application, operation of the Microsoft 365 Backup tool will be managed and paid for entirely through the partner's application. Those applications have the ability to provide a single pane of glass for all of your data estates that require backups, and they might provide more enhanced experiences or workflows.
+
+## Multi-geo environments
+
+Microsoft 365 Backup supports the backup of sites and user accounts from both the central and satellite locations.
+
+## Append-only vs. immutable storage overview
+
+### Key points
+
+1. Immutability is formally defined as storage that can't be altered, deleted, or overwritten for a specified period of time.
+2. Microsoft 365 Backup follows that definition except for disallowing deletion. Backup uses append-only storage to prevent nondeletion modifications or alterations of existing restore point data. This protects against service or malware overwrites of the backup data.
+3. Deletion of the backups isn't blocked, giving customers the option to offboard if needed or desired. There are a couple of defenses against undesired deletions built into the tool to approximate full immutability without some of the related drawbacks (for example, lack of GDPR control). These additional features include:
+
+    a. For OneDrive, SharePoint, and Exchange Online, a fixed 90-day existing backup recovery [grace period](/en-us/microsoft-365/backup/backup-offboarding), similar to a soft-delete recycle bin within the Backup tool, allows the customer to recover their backups up to 90 days after offboarding. Microsoft Entra Premium backups instead expire under their rolling 30-day retention window; see [Microsoft Entra Premium offboarding](backup-offboarding#microsoft-entra-backup-and-recovery-premium).
+
+    b. Retention and deletion policies (for example, from Purview) don't affect the backup recovery window, which remains fully isolated from those policies.
+
+    c. The multi-admin email notification feature will automatically notify a preset group of admins if a potentially harmful action is taken on the Backup tool.
+
+### Deeper storage architectural Look
+
+Microsoft 365 Backup Storage is built on top of standard OneDrive and SharePoint infrastructure; and on top of standard Exchange Online infrastructure. Given that, Microsoft 365 Backup Storage inherits some useful implementation benefits.
+
+One of those benefits is built in append-only storage of the backups.
+
+#### OneDrive SharePoint content modification protection
+
+The service isn't capable of modifying existing copies of the backups because content backups are stored on append-only Azure blobs. Read more about [append-only resiliency](/en-us/compliance/assurance/assurance-sharepoint-onedrive-data-resiliency). As a result, our service can only create new copies of the primary data in the backups, aligning to a new restore point corresponding to a new point in time. This is at the core of our append-only functionality.
+
+#### OneDrive SharePoint metadata modification protection
+
+Metadata for OneDrive and SharePoint is stored in Azure SQL databases. The Microsoft 365 Backup tool uses a combination of the built-in Azure SQL point-in-time restore functionality and Azure Blob, to which serialized copies of the SQL DBs are periodically snapshotted.
+
+In both cases, modifications to the database result in new and nonmodifiable point in time copies of the data. Once copied to blob, the immutability explanation from the prior section applies to those Blob-stored DB copies as well. Read more about [OneDrive and SharePoint metadata resiliency](/en-us/compliance/assurance/assurance-sharepoint-onedrive-data-resiliency).
+
+#### Exchange Online item modification protection
+
+Exchange Online Backup technology creates point-in-time copies of modified and deleted mailbox items. These backup copies, once created, aren't modifiable by the service. A new copy is taken based on changes to the primary data at scheduled restore point frequency targets.
+
+Review the [Microsoft 365 service terms](https://www.microsoft.com/licensing/terms/product/ForOnlineServices/all).
