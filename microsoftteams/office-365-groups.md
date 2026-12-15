@@ -1,0 +1,39 @@
+---
+source: https://learn.microsoft.com/microsoftteams/office-365-groups
+read_on: 2026-12-15
+checked_on: 2026-12-15
+etag: "327cfcwsHu5frrXZ4MtX1ZOrRK4="
+last_modified: Wed, 09 Dec 2026 13:04:16 GMT
+learn_updated_at: 2026-12-09T12:47:00.0000000Z
+learn_canonical: https://learn.microsoft.com/en-us/microsoftteams/office-365-groups
+sha256: 89145f14d6f4f662492d220809ed8be7488cb2d72a682583f3680b2bacb48f25
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
+---
+# Microsoft 365 Groups and Microsoft Teams - Microsoft Teams
+
+Microsoft 365 Groups is the cross-application membership service in Microsoft 365. At a basic level, a Microsoft 365 group is an object in Microsoft Entra ID with a list of members and a coupling to related workloads including a SharePoint team site, shared Exchange mailbox, Planner, and OneNote notebook. You can add or remove people to the group just as you would any other group-based security object in Active Directory.
+
+![Diagram showing Microsoft 365 Groups and related services.](/en-us/microsoft-365/media/microsoft-365-groups-hub-spoke.png?view=o365-worldwide)
+
+By default, users in Microsoft 365 can create and manage groups. For more information about Microsoft 365 Groups, see [Learn about Microsoft 365 Groups](https://support.office.com/article/b565caa1-5c40-40ef-9915-60fdb2d97fa2) and the [Groups in Microsoft 365 for IT Architects](teams-architecture-solutions-posters#groups-in-microsoft-365) poster.
+
+## How Microsoft 365 Groups work with Teams
+
+When you create a team, a Microsoft 365 group is created to manage team membership. The group's related services, such as a SharePoint site, mailbox, etc. are created at the same time.
+
+People who create teams can choose to use an existing Microsoft 365 group if they're an owner of that group. Each channel in the team has a separate folder in the document library. Creating folders directly in the document library doesn't create channels in the team.
+
+When creating a Microsoft 365 group in the Teams admin center, Outlook, or SharePoint, the group mailbox is visible in Outlook. When creating a team in Teams, the group mailbox is hidden by default. You can use the [Set-UnifiedGroup](/en-us/powershell/module/exchange/users-and-groups/set-unifiedgroup) cmdlet with the **HiddenFromExchangeClientsEnabled** parameter to make a mailbox visible.
+
+## Group membership
+
+If you remove a member of a team, they are removed from the Microsoft 365 group as well. Removal from the group immediately removes the team and channels from the Teams client. If you remove a person from a group using the Microsoft 365 admin center, they will no longer have access to the other collaborative aspects such as SharePoint Online document library, Viva Engage group, or shared OneNote. However, they will still have access to the team's chat functionality for approximately two hours.
+
+As a best practice for managing team members, add and remove them from Teams to ensure that permissions updates for other group-connected workloads occur quickly. If you add or remove team members outside of Teams (by using the Microsoft 365 admin center, Microsoft Entra ID, or Exchange Online PowerShell), it can take up to 24 hours for changes to be reflected in Teams.
+
+## Deleting groups and teams
+
+Deleting a Microsoft 365 group removes the mailbox alias for persistent Outlook/OWA conversations and Teams meeting invites, and marks the SharePoint site for deletion. It takes approximately 20 minutes between the removal of a team and its effect on Outlook. Deleting a team from Teams removes it immediately from view to all who are members of the team. If you remove members of a Microsoft 365 group that is connected to Teams, there could be a delay of approximately two hours before the team is removed from view in Teams for the affected people who were removed.
+
+For details about groups and teams end of lifecycle options, see [End of lifecycle options for groups, teams, and Viva Engage](/en-us/microsoft-365/solutions/end-life-cycle-groups-teams-sites-viva-engage) and [Archive or delete a team in Microsoft Teams](archive-or-delete-a-team).

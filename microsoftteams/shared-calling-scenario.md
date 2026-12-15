@@ -1,0 +1,98 @@
+---
+source: https://learn.microsoft.com/microsoftteams/shared-calling-scenario
+read_on: 2026-12-15
+checked_on: 2026-12-15
+etag: "vu17AeOR9jMEIP8hYEA6raxDPKI="
+last_modified: Fri, 04 Dec 2026 08:59:43 GMT
+learn_updated_at: 2025-04-01T22:56:00.0000000Z
+learn_canonical: https://learn.microsoft.com/en-us/microsoftteams/shared-calling-scenario
+sha256: c158ab950a013880a950f8ebd39cbf5179e12c02267e4983e2303558ca5c4d8e
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
+---
+# Shared Calling scenario - Microsoft Teams
+
+Before reading this article, be sure you've read [Plan for Shared Calling](shared-calling-plan) and [Configure Shared Calling](shared-calling-setup). These articles describe licensing requirements, prerequisite configuration, and how to configure a Shared Calling policy.
+
+This article provides a sample scenario for setting up Shared Calling by using PowerShell or the Teams admin center for the following steps:
+
+1. Get the Shared Calling user.
+2. Enable voice for the user.
+3. Get the phone number of the Auto attendant resource account.
+4. Create the emergency call routing policy based on the phone number type of the Auto attendant and assign the policy to the user so that they can make emergency calls.
+5. Set the static emergency location on the resource account. For the Teams admin center, this step is done when creating the Shared Calling policy.
+6. Define the emergency callback numbers that are the same phone number type as the Auto attendant resource account.
+7. Create the Shared Calling policy with emergency callback numbers.
+8. Grant the Shared Calling policy to the user.
+
+## Shared Calling PowerShell example
+
+```powershell
+# Get the Shared Calling user
+$user = Get-CsOnlineUser -Identity user@contoso.com
+
+## Enable voice for the user
+Set-CsPhoneNumberAssignment -Identity user@contoso.com -EnterpriseVoiceEnabled $true
+
+## Get the phone number of the Auto attendant resource account
+$mainaa = 'main-aa@contoso.com'
+$PhoneNumber=Get-CsPhoneNumberAssignment -AssignedPstnTargetId $mainaa
+
+if ($PhoneNumber.NumberType -eq 'DirectRouting') {
+    # Define the emergency numbers for emergency calling
+    $en1=New-CsTeamsEmergencyNumber -EmergencyDialString 933 -OnlinePSTNUsage WW
+    $en2=New-CsTeamsEmergencyNumber -EmergencyDialString 911 -OnlinePSTNUsage WW
+
+    New-CsTeamsEmergencyCallRoutingPolicy -Identity TECRP-DR -EmergencyNumbers @{add=$en1,$en2} -AllowEnhancedEmergencyServices $true
+
+    # Grant the policy to the user
+    Grant-CsTeamsEmergencyCallRoutingPolicy -Identity $user -PolicyName TECRP-DR
+}
+
+else {
+    # Define the emergency numbers for emergency calling
+    $en1=New-CsTeamsEmergencyNumber -EmergencyDialString 933
+    $en2=New-CsTeamsEmergencyNumber -EmergencyDialString 911
+
+    New-CsTeamsEmergencyCallRoutingPolicy -Identity TECRP-CPOC -EmergencyNumbers @{add=$en1,$en2} -AllowEnhancedEmergencyServices $true
+
+    # Grant the policy to the user
+    Grant-CsTeamsEmergencyCallRoutingPolicy -Identity $user -PolicyName TECRP-CPOC
+}
+
+# Set the static emergency location on the resource account
+$CivicAddress = Get-CsOnlineLisCivicAddress -City Seattle
+Set-CsPhoneNumberAssignment -LocationId $CivicAddress.DefaultLocationId -PhoneNumber $PhoneNumber.TelephoneNumber
+
+# Define the emergency callback numbers that are the same phone number type as the Auto attendant resource account
+$ecbn1 = '+14255556789'
+$ecbn2 = '+14255554321'
+
+# Create the Shared Calling policy with emergency callback numbers
+$ra = Get-CsOnlineUser -Identity $mainaa
+New-CsTeamsSharedCallingRoutingPolicy -Identity Seattle -ResourceAccount $ra.Identity -EmergencyNumbers @{add=$ecbn1,$ecbn2}
+
+# Grant the Shared Calling policy to the user
+Grant-CsTeamsSharedCallingRoutingPolicy -Identity $user -PolicyName Seattle
+```
+
+## Shared Calling Teams admin center example
+
+You can set up Shared Calling from the Teams admin center, similar to this scenario, by following these steps:
+
+1. To enable Enterprise Voice for a user, go to **Users** &gt; **Manage users** and select the licensed user you want to enable for Shared Calling. This user must have a Phone System license assigned to them. For this example, we use "user@contoso.com."
+2. Under the **Account** tab &gt; **Assigned phone number**, turn **Enterprise Voice** to **On** and select **Save**.
+3. Go to **Voice** &gt; **Auto attendants** and select the Auto attendant you want to use for Shared Calling. Copy the phone number associated with the Auto attendant's resource account from the **Resource accounts** section of the Auto attendant wizard. To verify the phone number type assigned the resource account, select the resource account and select **Assign/Unassign**. For this example, we use the phone number associated with the resource account "main-aa@contoso.com."
+4. To create an emergency call routing policy, go to **Voice** &gt; **Emergency call routing policies** and select **Add**.
+    1. Enter a name and description for the emergency call routing policy. For this example, we set the name to "TECRP-DR" and the description as "Emergency call routing policy for Direct Routing."
+    2. Toggle **Dynamic emergency calling** to **On**.
+    3. Select **Add** and add the emergency numbers by including the Emergency dial string. For example, you can set an **Emergency dial string** to 911 and another to 933. Select **Save**. If your organization uses Direct Routing, you must add Public Switched Telephone Network (PSTN) usages. If not, then no action is needed. For more information, see [Routing of emergency calls for Shared Calling](shared-calling-setup#routing-of-emergency-calls).
+5. To create a Shared Calling policy, go to **Voice** &gt; **Shared calling policies** and select **Add**.
+    1. Enter a unique name and description for the policy. For this example, we set the name to "Seattle" and the description as "Shared Calling policy for Seattle."
+    2. For **Resource account**, select the resource account that you want to use for your Shared Calling policy.
+    3. To set the static emergency location to the phone number associated with the Auto attendant's resource account, select **Update phone number**. From the **Assign phone number** side panel, select the emergency location and select **Save**. You must set the assigned emergency location to save your Shared Calling policy.
+    4. If you want to use emergency callback numbers for the Shared Calling policy, select **Add emergency callback numbers**. From the side panel, select the **Phone number type** and **Assigned phone number**. Once you've added emergency callback numbers, select **Add**. For this example, we use the emergency callback numbers "+14255556789" and "+14255554321." Emergency callback numbers must match the phone number type of the Auto attendant's resource account for this policy.
+    5. Select **Save**.
+6. To apply this Shared Calling policy to a licensed and voice-enabled user, you can either:
+    - Go to **Users** &gt; **Manage users** and check the user you want to enable for Shared Calling and select **Edit settings**. From the side panel, under Shared Calling policy, select the policy you created and select **Apply**.
+    - Go to **Voice** &gt; **Shared calling policies** and select the Shared Calling policy you created. Under the **Assigned users** tab, select **Add**. From the side panel, select the user you want to enable for Shared Calling and select **Add**.

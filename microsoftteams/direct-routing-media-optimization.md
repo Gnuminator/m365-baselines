@@ -1,0 +1,288 @@
+---
+source: https://learn.microsoft.com/microsoftteams/direct-routing-media-optimization
+read_on: 2026-12-15
+checked_on: 2026-12-15
+etag: "4rwMhsVUa/xznpzXTawK8YwxWP0="
+last_modified: Fri, 04 Dec 2026 08:58:46 GMT
+learn_updated_at: 2026-09-11T02:41:00.0000000Z
+learn_canonical: https://learn.microsoft.com/en-us/microsoftteams/direct-routing-media-optimization
+sha256: 72414ed9926c4396a474cb31f07716dc5c701a5b4e42c4f5873b4f61ede670e9
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
+---
+# Local Media Optimization for Direct Routing - Microsoft Teams
+
+Public Switched Telephone Network (PSTN) voice is considered a business-critical application with high expectations for voice quality. Direct Routing for Microsoft Teams Phone lets you control media traffic flows to accommodate a multitude of network topologies and local telephony setups for various enterprises all over the world.
+
+Local Media Optimization for Direct Routing lets you manage voice quality by:
+
+- Controlling how media traffic flows between the Teams clients and the customer Session Border Controllers (SBCs).
+- Keeping media local within the boundaries of corporate network subnets.
+- Allowing media streams between the Teams clients and the SBCs even if the SBCs are behind corporate firewalls with private IPs and not visible to Microsoft directly.
+
+Local Media Optimization supports two scenarios:
+
+- Centralization of all local trunks through a centralized SBC connected to the main Session Initiation Protocol (SIP) trunk. This scenario provides telephony services to all local branch offices of the company.
+- A virtual network topology of SBCs. In this scenario, the SBCs in the local branch offices are connected to a centralized proxy SBC that is visible to, and communicating with, Teams Phone through its external IP address. In a virtual network topology, downstream SBCs are communicating through internal IPs and aren't directly visible to Teams Phone.
+
+This article describes feature functionality, customer scenarios, and solutions. For details on configuration, see [Configure Local Media Optimization](direct-routing-media-optimization-configure).
+
+Note
+
+If you want to keep media local within the boundaries of your intranet, Local Media Optimization is recommended. However, if you already have Media Bypass and only use the public IP addresses of your SBCs, you don't need to move to Local Media Optimization. You can continue to use Media Bypass. For more information, see [Plan Media Bypass](direct-routing-plan-media-bypass).
+
+For information on which SBC vendors support Local Media Optimization, see [Session Border Controllers Certified for Direct Routing](direct-routing-border-controllers).
+
+## Supported customer scenarios
+
+For this discussion, assume that Contoso runs multiple businesses across the globe as follows. (Europe and APAC regions are used as examples only. A company might have several different regions with similar requirements.)
+
+- **In Europe**, Contoso has offices in approximately 30 countries/regions. Each office has its own Private Branch Exchange (PBX).
+
+    Contoso was offered an option to centralize the trunks in one location--Amsterdam--for all 30 European offices. Contoso deployed the SBC in Amsterdam, provided enough bandwidth to run calls through the centralized location, connected a central SIP trunk to the centralized location, and started serving all European locations from Amsterdam.
+- **In the APAC region**, Contoso has multiple offices in different countries/regions.
+
+    In many countries/regions, the company still has time-division multiplexing (TDM) trunks in local branch offices. Centralization of the TDM trunks isn't an option in the APAC region, so switching to SIP isn't possible. Assume there are more than 50 Contoso branch offices across the APAC region with hundreds of gateways (SBCs). In this scenario, it's not possible to pair all gateways to the Direct Routing interface because of a lack of public IP addresses and/or local internet breakouts. In addition, some countries/regions impose regulatory requirements that can't be fulfilled without having local PSTN network connectivity.
+
+Based on their business requirements, Contoso implemented two solutions with Local Media Optimization for Direct Routing:
+
+- **In Europe**, all trunks are centralized and media flows between the central SBC and the users, based on the user location.
+
+    - If a user is connected to the local subnet of a corporate network (that is, the user is internal), media flows between the internal IP of the central SBC and the user's Teams client.
+    - If a user is outside the boundaries of the corporate network--for example, if the user is using a public wireless Internet connection--then the user is considered to be external. In this case, the media flows between the external IP of the central SBC and the Teams client.
+- **In the APAC region**, a centralized proxy SBC is paired to Microsoft Direct Routing, which directs media between the Direct Routing interface and the downstream SBCs in local branch offices.
+
+    The downstream SBCs in the local branch offices aren't directly visible to Direct Routing in APAC, but they're paired by using the Set-CSOnlinePSTNGateway cmdlet to create a virtual network topology within Teams Phone. Media always stays local when possible. External users have media flowing between the Teams client and the public IP of the proxy SBC.
+
+## Central SBC with centralized trunks
+
+To build a solution where PSTN services are provided to all local branch offices through a single central SBC with a connected centralized SIP trunk, the Contoso tenant administrator pairs one SBC (centralsbc.contoso.com) to the service. The SBC has a centralized SIP trunk connected to it.
+
+- When a user is in the internal network of the company, the SBC provides the internal IP of the SBC for media.
+- When a user is outside of the corporate network, the SBC provides the external (public) IP of the SBC.
+
+Note
+
+All values within examples, tables, or diagrams are presented for illustration purposes only.
+
+Table 1. Example network parameters for SBCs
+
+| Location | SBC FQDN | Internal subnet | External NAT (Trusted IP) | SBC external IP address | SBC internal IP address |
+| --- | --- | --- | --- | --- | --- |
+| Amsterdam | centralsbc.contoso.com | 192.168.5.0/24 | 172.16.76.73 | 172.16.76.71 | 192.168.5.5 |
+| Germany | Not deployed | 192.168.6.0/24 | 172.16.76.74 | Not deployed | Not deployed |
+| France | Not deployed | 192.168.7.0/24 | 172.16.76.75 | Not deployed | Not deployed |
+
+### Internal user
+
+The following diagram shows the traffic flow when a user is connected to the corporate network in the user's home branch office or site.
+
+While on premises, the user is assigned to the local branch office in Germany. The user makes a Direct Routing phone call through Teams.
+
+- The user's Teams client communicates to Teams Phone directly through the REST API, but the media generated during the call flows to the central SBC's internal IP address.
+- The SBC redirects the flow to Teams Phone and the connected PSTN network.
+- The central SBC is visible to Teams Phone through the external IP address only.
+
+Diagram 1. Traffic flow when the user is in the 'home' site with a centralized SBC and with a connected centralized SIP Trunk
+
+![Diagram showing traffic flow Local Media Optimization.](media/direct-routing-media-op-1.png)
+
+### External user
+
+The following diagram shows the traffic flow when a user isn't on premises and isn't connected to the corporate network (that is, the user's device is connected to the Internet through a mobile device or public Wi-Fi). The user makes a Direct Routing phone call through Teams:
+
+- The user's Teams client communicates to Teams Phone directly through the REST API, but, in this case, the media generated during the call flows to the central SBC's external IP address.
+- The SBC redirects the flow to Teams Phone and the connected PSTN network.
+- The central SBC is visible to Teams Phone through the external IP address only.
+
+In this case, the behavior is similar whether the user is local to the branch office in Germany or to any other branch office. The user is considered external because the user is outside the boundaries of the corporate network.
+
+Diagram 2. Traffic flow when the user is external with a centralized SBC and with a connected centralized SIP Trunk
+
+![Diagram shows traffic flow Local Media Optimization.](media/direct-routing-media-op-2.png)
+
+## Proxy SBC with connected downstream SBCs
+
+To build a solution where PSTN services are provided in all local branch offices in the APAC region where centralization of the TDM trunks isn't an option, the Contoso administrator pairs one SBC (proxysbc.contoso.com), also called the proxy SBC, to the Direct Routing service.
+
+Afterwards, the Contoso administrator adds some downstream SBCs indicating that they can be reached through the proxy SBC proxysbc.contoso.com. Downstream SBCs don't have public IPs; however, they can be assigned to voice routes. The following table shows example network parameters and configuration.
+
+When a user is in the local branch office where the downstream SBC is located, the media traffic flows between the user and the local downstream SBC directly. If a user is outside of the office (on a public internet), the media flows from the user to the public IP of the Proxy SBC, which proxies it to the relevant downstream SBC(s).
+
+Table 2. Example SBC network information
+
+| Location | SBC FQDN | Internal subnet | External NAT (Trusted IP) | SBC external IP address | SBC internal IP address |
+| --- | --- | --- | --- | --- | --- |
+| Vietnam | VNsbc.contoso.com | 192.168.1.0/24 | 172.16.240.110 | None | 192.168.1.5 |
+| Indonesia | IDsbc.contoso.com | 192.168.2.0/24 | 172.16.240.120 | None | 192.168.2.5 |
+| Singapore | proxysbc.contoso.com | 192.168.3.0/24 | 172.16.240.130 | 172.16.240.133 | 192.168.3.5 |
+
+### Internal user
+
+The following diagram shows the high-level traffic flow for the scenario when a user is inside the office in the APAC region. The user, who is assigned to a local branch office in Vietnam, and is on premises, makes a Direct Routing phone call through Teams.
+
+- The user's Teams client communicates with Teams Phone directly through the REST API, but media generated during the call flows to local SBC's internal IP address.
+- The local SBC redirects the flow to the proxy SBC in Singapore and to the connected local PSTN network.
+- The proxy SBC is visible to Teams Phone through the external IP address only and routes the flow from the downstream SBC (in this case the local SBC in Vietnam) to Teams Phone.
+- The downstream SBC in the local branch office isn't visible to Teams Phone directly but is mapped within the virtual network topology that's defined by the Contoso administrator while setting up Local Media Optimization.
+
+Note
+
+The behavior might be different for local users and non-local users depending on the configured Local Media Optimization mode.
+
+For more information on possible modes and relevant behavior, see [Configure Local Media Optimization](direct-routing-media-optimization-configure).
+
+Diagram 3. Traffic flow when the user is in the "home" network with a proxy SBC and with connected downstream SBCs
+
+![Diagram again showing traffic flow Local Media Optimization.](media/direct-routing-media-op-3.png)
+
+### External user
+
+The following diagram shows the traffic flow when a user is outside of the corporate network boundaries. The user isn't on premises (isn't within the boundaries of corporate network). The user makes a Direct Routing phone call through Teams to a phone number in Vietnam.
+
+- The user's Teams client communicates with Teams Phone directly through the REST API, but the media generated during the call flows first to the external IP address of the proxy SBC in Singapore.
+- Based on configuration and voice policies (see [Configure Local Media Optimization](direct-routing-media-optimization-configure)), the proxy SBC redirects the flow to the downstream SBC in Vietnam.
+- The downstream SBC in Vietnam redirects the flow to the connected local PSTN network.
+- The proxy SBC is visible to Teams Phone through the external IP address only.
+- The downstream SBC in the local branch office isn't visible to Teams Phone directly, but is mapped within the virtual network topology that's defined by the Contoso administrator while setting up Local Media Optimization. In the example, the user is considered external because the user is outside the boundaries of the corporate network.
+
+Diagram 4. Traffic flow when the user is external with a proxy SBC and with connected downstream SBCs
+
+![Diagram again shows traffic flow Local Media Optimization.](media/direct-routing-media-op-4.png)
+
+## Local Media Optimization modes
+
+Local Media Optimization supports two modes:
+
+- **Mode 1: Always bypass**. In this case, if the user is internal, the media flows through the local downstream SBC's internal IP address regardless of the actual location of the internal user--for example, within the same branch office where the downstream SBC is located or in some other branch office.
+- **Mode 2: Only for local users**. In this mode, media flows directly to the local downstream SBC's internal IP address only when generated by the internal user located in the same branch office as the downstream SBC.
+
+To distinguish between Local Media Optimization modes, the tenant administrator needs to set the -BypassMode parameter to either 'Always' or 'OnlyForLocalUsers' for every SBC by using the Set-CSonlinePSTNGateway cmdlet. For more information, see [Configure Local Media Optimization](direct-routing-media-optimization-configure).
+
+Note
+
+When users are internal, media connectivity between the user and the SBC over the internal IP address is **required**. In this case, there's no fallback to public transport relays for media as the SBC provides an internal IP for media connectivity.
+
+### Mode 1: Always bypass
+
+If you have good connection between branch offices, the recommended mode is Always bypass.
+
+For example, assume a company has a centralized SIP trunk in Amsterdam, which serves 30 countries/regions and has good connectivity between all 30 sites and local users. There's also a branch in Germany where a local SBC is deployed.
+
+The SBC in Germany can be configured in "Always bypass" mode. Users, regardless of their location, connect to the SBC directly through the internal IP address of the SBC--for example, from France to Germany. See the following diagram for reference.
+
+The following describes two scenarios:
+
+- Scenario 1. The user is in the same location as the SBC defined in the Online Voice Routing Policy.
+- Scenario 2. The user and gateways are in different sites.
+
+#### Scenario 1. The user is in the same location as the SBC defined in the Online Voice Routing Policy
+
+The SBC in Amsterdam is configured to be a proxy SBC for a local downstream SBC in Germany. The user is in Germany within the same subnet as the corporate network of the local SBC. Both SBCs (proxy and downstream) are configured for Always Bypass mode. Online voice routing policies specify that calls within Germany (with area code +49) should be routed to the local SBC in Germany. All other calls should be routed to the proxy SBC in Amsterdam. However, if the SBC in Germany fails, calls in Germany should also be routed to the proxy SBC in Amsterdam. The following table summarizes the example configuration.
+
+Table 3. Example configuration for Scenario 1
+
+| User physical location | User makes a call to a number | Online Voice Routing Policy | Mode configured for SBC | Media Flow |
+| --- | --- | --- | --- | --- |
+| Germany | +49 1 437 2800 | Priority 1: ^+49(\d{8})$ -DEsbc.contoso.com Priority 2: .\* - proxysbc.contoso.com | DEsbc.contoso.com – Always Bypass proxysbc.contoso.com – Always Bypass | Teams User &lt;–&gt; DEsbc.contoso.com |
+
+The diagram below shows the high-level traffic flow for the internal user in Germany making a Direct Routing phone call through Teams to the number in Germany.
+
+- The user's Teams client communicates with Teams Phone directly through the REST API.
+- The media generated during the call flows to the local SBC's internal IP address.
+- The local SBC redirects the flow to the proxy SBC in Amsterdam and to the connected local PSTN network.
+- The proxy SBC is visible to Teams Phone through the external IP address only and routes the flow from the downstream SBC (in this case, the local SBC in Germany) to Teams Phone.
+- The downstream SBC in the local branch office isn't visible to Teams Phone directly but is mapped within the virtual network topology that is defined by the Contoso administrator while setting up Local Media Optimization.
+
+Diagram 5. Traffic flow with "Always Bypass" mode and the user is in the "home" site
+
+![A diagram showing traffic flow Local Media Optimization.](media/direct-routing-media-op-5.png)
+
+#### Scenario 2: The user and gateways are in different sites
+
+The SBC in Amsterdam is configured to be a proxy SBC for a local downstream SBC in Germany. Both SBCs (proxy and downstream) are configured for Always Bypass mode. The internal user in France, located in the local branch office, is making a Direct Routing call to Germany. Online voice routing policies specify that calls to Germany (with area code +49) should be routed to the local SBC in Germany. All other calls should be routed to the proxy SBC in Amsterdam. However, if the SBC in Germany fails, all calls in Germany should be routed to the proxy SBC in Amsterdam. The following table summarizes the example configuration.
+
+Table 4. Example configuration for Scenario 2
+
+| User physical location | User makes a call to a number | Online Voice Routing Policy | Mode configured for SBC | Media Flow |
+| --- | --- | --- | --- | --- |
+| France | +49 1 437 2800 | Priority 1: ^+49(\d{8})$ -DEsbc.contoso.com Priority 2: .\* - proxysbc.contoso.com | DEsbc.contoso.com – Always Bypass proxysbc.contoso.com – Always Bypass | Teams User &lt;– &gt; DEsbc.contoso.com |
+
+The following diagram shows the high-level traffic flow when the internal German user located in France makes a Direct Routing phone call through Teams to the number in Germany.
+
+- The user's Teams client communicates with Teams Phone directly through the REST API.
+- The media generated during the call flows directly to the SBC in Germany's internal IP address.
+- The SBC in Germany redirects the flow to the proxy SBC in Amsterdam and to the connected local PSTN network.
+
+Diagram 6. Traffic flow with "Always Bypass" mode and the user isn't in "home" site but in the internal network
+
+![A diagram shows traffic flow Local Media Optimization.](media/direct-routing-media-op-6.png)
+
+### Mode 2: Only for local users
+
+If there are bad connections between local branch offices but good connections between each local branch office and regional office, then the recommended mode is "Only For Local Users".
+
+For example, in the APAC region, assume Contoso has multiple offices in different countries/regions. For many countries/regions, switching to SIP isn't possible because the company still has TDM trunks in many local branch offices. Centralization of the TDM trunks isn't an option in the APAC region. Moreover, there are more than 50 Contoso branch offices across the APAC region with hundreds of gateways (SBCs).
+
+To build a solution where PSTN services are provided in all local branch offices in the APAC region where centralization of the TDM trunks isn't an option, the Contoso administrator pairs one regional SBC in Singapore as the proxy SBC to the Direct Routing service. The direct connection between the local branch offices isn't good, but there's a good connection between each local branch office and the regional SBC in Singapore. For the regional SBC, the administrator chooses 'Always Bypass' mode. For the local downstream SBCs, the administrator chooses 'Only For Local Users' mode.
+
+The following describes two scenarios:
+
+- Scenario 1. The user is in the same location as the SBC defined in the Online Voice Routing Policy
+- Scenario 2. The user and gateways are in different sites
+
+#### Scenario 1. The user is in the same location as the SBC defined in Online Voice Routing Policy
+
+Assume the SBC in Singapore is configured to be a proxy SBC for the local downstream SBCs in Vietnam and Indonesia. The user is in Vietnam within the same location as the local SBC. Online voice routing policies specify that calls in Vietnam (with area code +84) should be routed to the local SBC in Vietnam. All other calls should be routed to the proxy SBC in Singapore. If the SBC in Vietnam fails, however, calls in Vietnam should be routed to the proxy SBC in Singapore. The following table summarizes the example configuration.
+
+Table 5. Example configuration for 'Only For Local Users' mode Scenario 1
+
+| User physical location | User makes a call to a number | Online Voice Routing Policy | Mode configured for SBC | Media Flow |
+| --- | --- | --- | --- | --- |
+| Vietnam | +84 4 3926 3000 | Priority 1: ^+84(\d{9})$ -VNsbc.contoso.com Priority 2: .\* - proxysbc.contoso.com | VNsbc.contoso.com – Only For Local Users  proxysbc.contoso.com – Always Bypass | Teams User &lt;–&gt; VNsbc.contoso.com |
+
+In the following diagram, a user assigned to the local branch office in Vietnam, while on premises, makes a Direct Routing phone call through Teams.
+
+- The user's Teams client communicates with Teams Phone directly through the REST API.
+- Media generated during the call flows to the local SBC's internal IP address.
+- The local SBC redirects the flow to the proxy SBC in Singapore and to the connected local PSTN network.
+- The proxy SBC is visible to Teams Phone through the external IP address only and routes the flow from the downstream SBC (in this case, the local SBC in Vietnam) to Teams Phone.
+- The downstream SBC in the local branch office isn't visible to Teams Phone directly but is mapped within the virtual network topology.
+
+Diagram 7. Traffic flow with "Only For Local Users" mode and the user is in "home" site
+
+![Another diagram showing traffic flow Local Media Optimization.](media/direct-routing-media-op-7.png)
+
+#### Scenario 2. The user and gateways are in different sites
+
+Assume the SBC in Singapore is configured to be a proxy SBC for the local downstream SBCs in Vietnam and Indonesia. The internal user in Indonesia, located in the local branch office, is making a Direct Routing call to Vietnam. Online Voice routing policies specify that calls to Vietnam (with area code +84) should be routed to the local SBC in Vietnam. All other calls should be routed to the proxy SBC in Singapore. If the SBC in Vietnam fails, however, calls to Vietnam should be routed to the proxy SBC in Singapore. The proxy SBC in Singapore is set to 'Always Bypass' mode, and the local SBC in Vietnam is set to 'Only For Local Users' mode. The following table summarizes the example configuration.
+
+Table 6. User configuration
+
+| User physical location | User makes a call to a number | Online Voice Routing Policy | Mode configured for SBC | Media Flow |
+| --- | --- | --- | --- | --- |
+| Indonesia | +84 4 3926 3000 | Priority 1: ^+84(\d{9})$ -VNsbc.contoso.com  Priority 2: .\* - proxysbc.contoso.com | VNsbc.contoso.com – Only For Local Users  proxysbc.contoso.com – Always Bypass | Teams User &lt;–&gt; proxysbc.contoso.com &lt;–&gt; VNsbc.contoso.com |
+
+In the following diagram, the internal user, while on premises in the Indonesian branch office, makes a Direct Routing phone call through Teams to a number in Vietnam.
+
+- The user's Teams client communicates with Teams Phone directly through the REST API.
+- Media generated during the call flows to proxy SBC's internal IP address first.
+- The proxy SBC in Singapore redirects the flow to the internal IP address of the downstream SBC in Vietnam and to Teams Phone.
+- The Downstream SBC in Vietnam routes the flow to the connected local PSTN network.
+- The proxy SBC is visible to Teams Phone through the external IP address only.
+- The downstream SBCs in local branch offices aren't visible to Teams Phone directly but are mapped within the virtual network topology.
+
+Diagram 8. Traffic flow with "Only For Local Users" mode, and the user isn't in "home" site but in the internal network
+
+![Another diagram shows traffic flow Local Media Optimization.](media/direct-routing-media-op-8.png)
+
+## Known behaviors
+
+The following list of behaviors might be observed when using Local Media Optimization:
+
+| Product behaviors | Notes |
+| --- | --- |
+| Teams client isn't identified as **internal** when the Teams client public IP matches the customer trusted IP list, but doesn't match the network site. | Local Media Optimization requires a matching [network site](/en-us/powershell/module/teams/new-cstenantnetworksubnet) for every connection made from a listed trusted IP. |
+| Teams user puts the call On Hold. Music plays on the PSTN end and Local Media Optimization is working. The Teams user resumes the call. The call to PSTN resumes but Local Media Optimization isn't working and the call continues via Central (Proxy) SBC. | When a user parks a call to initiate music on hold (MoH), the call escalates from a 1:1 call to a multiparty call by the Call Controller to invoke Media Controller and Media Processor (serving as AVMCU mixer) through which MoH reaches a user who has been put on hold. De-escalation to a 1:1 call after the call resumes never happens, as per design. |
+| While a call is being established, the user might hear silence for a few seconds. | This silence might occur in some cases due to the complexity of Local Media Optimization architecture. |
+| Voice apps (for example, Auto Attendant and Call Queue). | Voice apps can be deployed in an environment with LMO configured. However, calls involving voice apps aren't optimized for Local Media Optimization. Instead, they flow through the proxy SBC, except for transfers from Auto Attendant to Local Media Optimization users. In such cases, the call follows the Local Media Optimization optimized path, as it's a direct 1:1 call. For Location-Based Routing scenarios, see [Voice apps (Auto Attendant or Call Queue)](location-based-routing-plan). |

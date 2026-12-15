@@ -1,0 +1,57 @@
+---
+source: https://learn.microsoft.com/microsoftteams/considerations-teams-phone-mobile
+read_on: 2026-12-15
+checked_on: 2026-12-15
+etag: "9JDKF3HCpr1a786kbpn4ynFmyEQ="
+last_modified: Fri, 04 Dec 2026 08:58:19 GMT
+learn_updated_at: 2025-08-11T21:27:00.0000000Z
+learn_canonical: https://learn.microsoft.com/en-us/microsoftteams/considerations-teams-phone-mobile
+sha256: 1d7a9a7866cb423c42fb8bf5e9e2281c77b418f6f848b8d9ef91eb31546dafde
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
+---
+# Considerations for Teams Phone Mobile - Microsoft Teams
+
+This article describes considerations for emergency calling for Teams Phone Mobile users. Before reading this article, see emergency calling concepts and definitions in [Plan and manage emergency calling](what-are-emergency-locations-addresses-and-call-routing).
+
+To find out if Teams Phone Mobile is the right solution for your business, see [PSTN connectivity options](pstn-connectivity) and [Plan for Teams Phone Mobile](operator-connect-mobile-plan).
+
+## Emergency call enablement for Teams Phone Mobile
+
+Each Teams Phone Mobile user is automatically enabled for emergency calling. Emergency calls are routed automatically to the Teams Phone Mobile carrier for a given number.
+
+The ability for a tenant admin to set the registered address for a Teams Phone Mobile user depends on the capabilities assigned to the number when the carrier uploads them into a customer's inventory. The tenant administrator may or may not be required--or able--to set, modify, or delete the emergency location of a user.
+
+When calls are made through the native dialer of the SIM-enabled smartphone, your operator may use geographic coordinates or cell tower location to approximate the emergency location for assistance.
+
+## Dynamic emergency calling for Teams Phone Mobile
+
+Dynamic emergency calling for Teams Phone Mobile provides the capability to configure and route emergency calls based on the current location of the Teams client. The ability to automatically route to the appropriate Public Safety Answering Point (PSAP), or to notify security desk personnel, varies depending on the country/region of the Teams user.
+
+Dynamic location for routing emergency calls is supported in the United States as follows.
+
+- If a Teams client for a United States user dynamically acquires an emergency address within the United States, that address is used for emergency routing instead of the registered address, and the call is automatically routed to the PSAP in the serving area of the address.
+- If a Teams client for a United States user doesn't dynamically acquire an emergency address within the United States, then the registered emergency address is used to help screen and route the call. However, the call is screened to determine if an updated address is required before connecting the caller to the appropriate PSAP.
+
+Dynamic location for routing emergency calls is supported in Canada the same as in the United States with the following exceptions: all emergency calls are screened nationally before being transferred to the PSAP.
+
+For more information, see [Plan and configure dynamic emergency calling](configure-dynamic-emergency-calling).
+
+## Emergency call routing for Teams Phone Mobile
+
+Your Teams Phone Mobile operator manages all emergency calls made through your SIM-enabled Smartphone’s cellular dialer **and** from your Teams app. The mobile operator may use multiple technologies to approximate emergency location for assistance, like geographic coordinates or which cell towers are handling the call.
+
+**Your Teams Phone Mobile operator is responsible for ensuring all emergency calls connect to the correct emergency services based on your location, regardless of whether the call is made from your device's native cellular dialer or made from the Teams app.** Contact your operator for more details.
+
+When a Teams Phone Mobile user dials an emergency number using any Microsoft Teams client other than the Teams app on your SIM-enabled Smartphone, how the call is routed to the PSAP depends on the following:
+
+- Whether the emergency address is dynamically determined by the Teams client
+- Whether the emergency address is the registered address associated with the user's phone number
+- The emergency calling network of that country/region
+- In the United States and Canada, dynamic routing is part of the carrier's service. You don't need to procure this service from another service provider.
+- If a Teams client is located at a tenant-defined dynamic emergency location:
+
+    - In the United States, emergency calls from that client are automatically routed to the PSAP serving that geographic location.
+    - In Canada, all emergency calls are screened by a national call center before transferring the call to the PSAP serving that geographic location.
+- If a Teams client isn't located at a tenant-defined dynamic emergency location, emergency calls from that client are screened by a national call center to determine the location of the caller before transferring the call to the PSAP serving that geographic location.
+- If an emergency caller is unable to update their emergency location to the screening center, the call is transferred to the PSAP serving the caller's registered address.

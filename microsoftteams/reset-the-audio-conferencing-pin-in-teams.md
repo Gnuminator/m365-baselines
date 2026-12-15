@@ -1,0 +1,62 @@
+---
+source: https://learn.microsoft.com/microsoftteams/reset-the-audio-conferencing-pin-in-teams
+read_on: 2026-12-15
+checked_on: 2026-12-15
+etag: "C6oik5J4ZZGYdqqdlnrhfulOHEU="
+last_modified: Fri, 04 Dec 2026 08:59:27 GMT
+learn_updated_at: 2026-10-23T08:43:00.0000000Z
+learn_canonical: https://learn.microsoft.com/en-us/microsoftteams/reset-the-audio-conferencing-pin-in-teams
+sha256: 5e8f02223933ac04b91fdd596933235088a16e3432d18f4aed69e9fd1af18b57
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
+---
+# Reset the Audio Conferencing PIN in Microsoft Teams - Microsoft Teams
+
+A PIN is a code made up of numbers that's created for each Microsoft Teams Audio Conferencing user. Meeting organizers use Audio Conferencing PINs to start meetings over the phone. If organizers use the Microsoft Teams app to start the meeting, a PIN isn't required. If users forget their PIN and can't locate it in their activation email, as an admin, you can reset it. Your users can also reset their own PIN.
+
+Meetings start when an authenticated user joins using the Microsoft Teams app or when the organizer joins with their PIN over the phone. When a meeting requires a PIN to start, users who join over the phone are placed in the lobby. These users listen to music on hold until the organizer admits them. If the meeting organizer doesn't require a PIN to start the meeting over the phone, then callers aren't asked to provide a PIN when they join the meeting.
+
+## Reset a user's PIN
+
+Using the Microsoft Teams admin center:
+
+1. In the left navigation, select **Users**, and then select the user from the list of available users.
+2. Select **Edit**.
+3. Under **Audio Conferencing**, select **Reset PIN**.
+4. Select **Reset**.
+
+## Have a user reset their own PIN
+
+1. Have your user go to https://dialin.teams.microsoft.com/usp.
+2. Select **Reset PIN**.
+
+    Note
+
+    For GCCHs go to: https://dialin.cpc.gov.teams.microsoft.us/usp. For DoD go to: https://dialin.cpc.dod.teams.microsoft.us/usp.
+
+    Note
+
+    A PIN reset email isn't sent to the user if they use this method.
+
+## What else should you know about PINs?
+
+- For security purposes, the PIN is only shown to you, as an admin, once- when the PIN is reset. After you reset the PIN, the PIN is listed as \*\*\*\*\*\*\*\*\*\*\*.
+- Automatically sending emails to users is on by default. When users are set up for Audio Conferencing or when their PIN is reset, they receive an email. If you turn off automatically sending emails, PIN reset emails aren't sent to the user and you have to manually send the PIN information to the user.
+- When a meeting starts, the organizer needs to admit all Public Switched Telephone Network (PSTN) users in the lobby to join the meeting. If two PSTN participants try to join a meeting that already started, they're placed in the lobby with hold music. When the meeting organizer joins via phone using their PIN, they can start the meeting and use the in-meeting command (\*21) to admit all PSTN users in the lobby.
+- The default setting is to not allow anonymous callers to start a meeting.
+- When you set up a user for Audio Conferencing, by default they're sent emails that include conferencing information and their PIN. The user must have a Microsoft 365 or Office 365 mailbox. When you reset a PIN, the new one is emailed to the user's primary Simple Mail Transfer Protocol (SMTP) address (alias).
+- When you set up Audio Conferencing, you set the digits that are required for the PINs in your organization. PINs can be from 4 to 12 digits - the default is 5. If you change the PIN length setting, the setting is only applied on newly generated PINs. The setting isn't applied to the PIN setting for existing Audio Conferencing users. For more information, see [Set the length of the PIN for Audio Conferencing meetings](set-the-pin-length-for-audio-conferencing-meetings-in-teams).
+- The email by default is set to the Microsoft 365 or Office 365 primary SMTP address of the user. You can send an email to a non-Microsoft 365 or non-Office 365 address such as a Hotmail or MSN email address. You can override the default email address by using Windows PowerShell. This is useful if the users don't have an Exchange mailbox in Microsoft 365 or Office 365.
+
+## Want to know more about Windows PowerShell?
+
+With Windows PowerShell, you can manage Microsoft 365 or Office 365 by using a single point of administration that can simplify your daily work when you have multiple tasks to do. To get started with Windows PowerShell, see these topics:
+
+- [Why you need to use Office 365 PowerShell](/en-us/microsoft-365/enterprise/why-you-need-to-use-microsoft-365-powershell)
+- [Best ways to manage Microsoft 365 or Office 365 with Windows PowerShell](/en-us/previous-versions//dn568025%28v=technet.10%29)
+
+For more information about Windows PowerShell, see the [Microsoft Teams PowerShell reference](/en-us/powershell/module/teams).
+
+## Related topic
+
+- [Reset a conference ID for a user](reset-a-conference-id-for-a-user-in-teams)

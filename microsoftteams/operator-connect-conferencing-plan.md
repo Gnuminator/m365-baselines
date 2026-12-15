@@ -1,0 +1,84 @@
+---
+source: https://learn.microsoft.com/microsoftteams/operator-connect-conferencing-plan
+read_on: 2026-12-15
+checked_on: 2026-12-15
+etag: "qoKhrh0PnH15a+wbArEpN0CcIGg="
+last_modified: Fri, 04 Dec 2026 08:59:16 GMT
+learn_updated_at: 2025-02-18T23:40:00.0000000Z
+learn_canonical: https://learn.microsoft.com/en-us/microsoftteams/operator-connect-conferencing-plan
+sha256: 8938e635e7920542a5582dd9e7a40fabd79c3eccfc1f6a06e9d6334e32daedbf
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
+---
+# Plan for Operator Connect Conferencing - Microsoft Teams
+
+Microsoft Audio Conferencing allows users to dial into a conference and dial out from a conference using Public Switched Telephone Network (PSTN) phone numbers. These participants join Microsoft Teams meetings using an audio-only conferencing bridge.
+
+With Operator Connect Conferencing capabilities, your organization can use phone numbers from a third-party operator to join Microsoft Teams meetings. If your current operator is part of the Microsoft Operator Connect program, you can add phone numbers from your operator to your Audio Conferencing bridge and use them to join meetings.
+
+Without Operator Connect Conferencing capabilities, you can only use phone numbers that Microsoft provides for audio conferencing bridges.
+
+Note
+
+A telephone number provider that is part of the Microsoft Operator Connect program is referenced in this article as an "operator."
+
+To see if your operator participates in the Microsoft Operator Connect program, see the [Microsoft 365 Operator Connect directory](https://cloudpartners.transform.microsoft.com/practices/microsoft-365-for-operators/directory).
+
+This article describes Operator Connect Conferencing:
+
+- Benefits
+- Licensing requirements and billing
+- Additional information on Microsoft Audio Conferencing
+
+For information about configuring Operator Connect Conferencing, see [Configure Operator Connect Conferencing](operator-connect-conferencing-configure).
+
+If some of your organization's users need to make external calls to PSTN phone numbers, you still need a calling plan. To learn about using a third-party operator for external PSTN connectivity, see [Plan for Operator Connect](operator-connect-plan).
+
+## Benefits
+
+Operator Connect Conferencing provides the following benefits:
+
+- **Flexible allocation of phone numbers between your operator and Microsoft.** Use phone numbers from both Microsoft and your operator (with a Microsoft Audio Conferencing Standard subscription only), or only use phone numbers from your operator (with an Operator Connect Conferencing license only).
+- **Operator-managed infrastructure.** Your operator manages the Session Border Controllers (SBCs) and the interconnectivity with Microsoft, saving you from extra hardware purchases and management.
+- **Faster, easier deployment.** Quickly connect to your operator and assign phone numbers to your Audio Conferencing bridge from the Teams admin center.
+- **Enhanced support and reliability.** Operators provide technical support and shared service level agreements to improve service support, and direct peering powered by Azure creates a one-to-one network connection for enhanced reliability.
+
+Operator Connect Conferencing might be the right solution for your organization if:
+
+- You want to **keep your contracts** with your existing telephone number provider
+- You want to **expand the global coverage** of your existing Microsoft Audio Conferencing bridge
+- You want to **source phone numbers for Audio Conferencing** from a new telephone number provider
+- **Microsoft Audio Conferencing isn't available in your geographic location**
+- You want to **leverage an operator for Audio Conferencing services with a pay-per-minute model**, such as use toll-free numbers and make outbound calls from Teams meetings to phone numbers in countries/regions not included in your subscription
+
+## Licensing requirements and billing
+
+Users who need Operator Connect Conferencing numbers to join the meetings they organize must have either a Microsoft Audio Conferencing Standard subscription or a Microsoft Operator Connect Conferencing license assigned to them.
+
+### Audio Conferencing Standard subscription
+
+You can purchase a Microsoft Audio Conferencing Standard subscription as an add-on to a Microsoft Teams license. This is also included in Microsoft 365 E5 and Office 365 E5 subscriptions.
+
+The Audio Conferencing Standard subscription allows subscribers to use phone numbers from Microsoft and expand their audio conferencing bridges with numbers from an operator. Subscribers can also decide which outbound calls from Teams meetings to route via Microsoft and which calls to route via an operator.
+
+For more information, see [**Configure Operator Connect Conferencing**](operator-connect-conferencing-configure).
+
+### Operator Connect Conferencing license
+
+You can purchase a Microsoft Operator Connect Conferencing license as an add-on to a Microsoft Teams license.
+
+The Operator Connect Conferencing license allows subscribers to use phone numbers from an operator, but it doesn't include phone numbers from Microsoft. All outbound calls from Teams meetings must be routed via an operator.
+
+For more information, see [**Configure Operator Connect Conferencing**](operator-connect-conferencing-configure).
+
+Note
+
+Meeting participants don't need an Audio Conferencing Standard Subscription license or an Operator Connect Conferencing license to join a meeting organized by a user with Operator Connect Conferencing capabilities.
+
+With Operator Connect Conferencing, Microsoft bills your organization based on the type of Audio Conferencing license and the use of provided phone numbers.
+
+Your operator bills your organization for the use of Operator Connect Conferencing numbers they provide.
+
+## Additional information on Microsoft Audio Conferencing
+
+Microsoft Audio Conferencing allows participants to join Microsoft Teams meetings by dialing in with a PSTN phone number or by dialing out to a PSTN phone number. For more information on Microsoft Audio Conferencing capabilities available to your organization, see [Audio Conferencing in Microsoft 365](audio-conferencing-in-office-365).

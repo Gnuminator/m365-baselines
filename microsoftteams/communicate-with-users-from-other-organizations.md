@@ -1,0 +1,88 @@
+---
+source: https://learn.microsoft.com/microsoftteams/communicate-with-users-from-other-organizations
+read_on: 2026-12-15
+checked_on: 2026-12-15
+etag: "fOnBrcz6e7J5ZJ6cK8YRhlHinBY="
+last_modified: Wed, 09 Dec 2026 13:03:59 GMT
+learn_updated_at: 2026-12-09T12:47:00.0000000Z
+learn_canonical: https://learn.microsoft.com/en-us/microsoftteams/communicate-with-users-from-other-organizations
+sha256: 8365324e36f031d6d90f127d44c4bcb074cfa5d29cb0e5b1f6cd083b2b50f4d7
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
+---
+# Use guest access and external access to collaborate with people outside your organization - Microsoft Teams
+
+This article describes two of the options for collaborating with people outside your organization:
+
+- **External access** - A feature that allows users to find, call, and chat with people who have Microsoft identities, including those from other organizations.
+- **Guest access** - A feature that allows you to invite people from outside your organization to join a team. Guests can also call, chat, and meet with people in your organization and you can share files and folders with them. Invited people get an [Microsoft Entra B2B collaboration guest account](/en-us/azure/active-directory/external-identities/what-is-b2b) in your directory.
+
+For a complete overview of the external collaboration options in Microsoft 365, see [Overview of external collaboration options in Microsoft 365](/en-us/microsoft-365/enterprise/external-guest-access).
+
+## External access
+
+Set up external access if you need to find, call, chat, and set up meetings with people outside your organization who use Teams, Skype for Business Server, or Skype. By default, external access is enabled.
+
+To configure external access, see [Manage external meetings and chat with people and organizations using Microsoft identities](trusted-organizations-external-meetings-chat).
+
+For information about cross-cloud external access, such as between commercial and GCC, see [Microsoft Teams chat experience when communicating with people outside the organization](native-chat-for-external-users).
+
+#### Teams accounts not managed by an organization
+
+You can control whether users in your organization can communicate with Teams users who are not managed by an organization by turning external access on or off at the organization level or by using a policy to control it for individual users and groups. You can also control if people with unmanaged Teams accounts can start a conversation with people in your organization.
+
+#### Skype users
+
+Warning
+
+Starting May 5, 2025, Skype Consumer Interoperability with Teams is no longer supported and the associated policies have been deprecated. You may still communicate with users outside of an organization through Teams external access.
+
+## Guest access
+
+Use guest access to add a person from outside your organization to a team, where they can chat, call, meet, and collaborate on files. A guest can be given nearly all the same Teams capabilities as a native team member. For more information, see [Guest experience in Teams](guest-experience).
+
+If you need to have meetings with people outside your organization who aren't part of another Microsoft 365 organization, you can use guest access to allow them to log in to your organization for meetings.
+
+Guests are added to your organization's Microsoft Entra ID as B2B collaboration users. They must sign in to Teams using their guest account. If they normally use Teams with another Microsoft 365 organization, they need to switch organizations in Teams to interact with your organization.
+
+Guest access is available between Microsoft 365 cloud environments (such as commercial and GCC) by using cross-cloud guest access. For more information, see [Collaborate with guests from other Microsoft 365 cloud environments](collaborate-guests-cross-cloud).
+
+To configure guest access for Teams, see [Collaborate with guests in a team](/en-us/previous-versions/microsoft-365/solutions/collaborate-as-team).
+
+## Compare external access and guest access
+
+The following tables show the differences between using external access and guests.
+
+#### Things your users can do when communicating with people outside the organization
+
+| Your users can | External access users | Guests |
+| --- | --- | --- |
+| Chat with someone in another organization | Yes | Yes |
+| Call someone in another organization | Yes | Yes |
+| See if someone from another organization is available for call or chat | Yes | Yes^1^ |
+| Search for people in other organizations | Yes^2^ | No |
+| Share files | No | Yes |
+| See the out-of-office message of someone in another organization | No | Yes |
+| Block someone in another organization | Yes | Yes |
+| Use @mentions | Yes^3^ | Yes |
+
+#### Things people outside your organization can do
+
+| People outside your organization can | External access users | Guests |
+| --- | --- | --- |
+| Access Teams resources | No | Yes |
+| Be added to a group chat | Yes | Yes |
+| Be invited to a meeting | Yes | Yes |
+| Make private calls | Yes | Yes^5^ |
+| View the phone number for dial-in meeting participants | No^4^ | Yes |
+| Use IP video | Yes | Yes^5^ |
+| Use screen sharing | Yes^3^ | Yes^5^ |
+| Use meet now | No | Yes^5^ |
+| Edit sent messages | Yes^3^ | Yes^5^ |
+| Delete sent messages | Yes^3^ | Yes^5^ |
+| Use Giphy in conversation | Yes^3^ | Yes^5^ |
+| Use stickers and memes in conversation | Yes^3^ | Yes^5^ |
+| Presence is displayed | Yes | Yes |
+| Use @mentions | Yes^3^ | Yes |
+
+^1^ Provided that the user has been added as a guest and is signed in with the guest account.^2^ Only by email or Session Initiation Protocol (SIP) address.^3^ Supported for 1:1 chat for Teams Only to Teams Only users from two different organizations. ^4^ By default, external participants can't see the phone numbers of dialed-in participants. If you want to maintain the privacy of these phone numbers, select **Tones** for **Entry/exit announcement type** (this prevents the numbers from being read out by Teams). To learn more, read [Turn on or off entry and exit announcements for meetings in Microsoft Teams](turn-on-or-off-entry-and-exit-announcements-for-meetings-in-teams). ^5^ Allowed by default, but can be turned off by the Teams admin

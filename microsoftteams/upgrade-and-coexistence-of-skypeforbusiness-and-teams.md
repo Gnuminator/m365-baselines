@@ -1,0 +1,193 @@
+---
+source: https://learn.microsoft.com/microsoftteams/upgrade-and-coexistence-of-skypeforbusiness-and-teams
+read_on: 2026-12-15
+checked_on: 2026-12-15
+etag: "5so2tyGOnvQAcmfKNIBAmwmQ6bQ="
+last_modified: Wed, 09 Dec 2026 13:19:47 GMT
+learn_updated_at: 2026-12-09T12:47:00.0000000Z
+learn_canonical: https://learn.microsoft.com/en-us/microsoftteams/upgrade-and-coexistence-of-skypeforbusiness-and-teams
+sha256: 54516866425c815a5abb41bb5c04b57cd94c6dcc47690be21f4d2fa40661025e
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
+---
+# Choose your upgrade journey from Skype for Business to Microsoft Teams - Microsoft Teams
+
+![Upgrade journey diagram, emphasizing the Project Definition stage.](media/upgrade-banner-project-definition.png)
+
+This article is part of the Project Definition stage of your upgrade journey. Before proceeding, confirm that you've completed the following activities:
+
+- [Enlisted your project stakeholders](upgrade-enlist-stakeholders)
+- [Defined your project scope](upgrade-define-project-scope)
+- [Understood coexistence and interoperability of Skype for Business and Teams](teams-and-skypeforbusiness-coexistence-and-interoperability)
+
+As an existing Skype for Business customer, your complete transition to Teams might take some time. However, you can begin realizing the value of Teams today, by enabling your users to use Teams alongside Skype for Business. Given that there's some overlapping functionality between the two apps, we recommend that you review the available coexistence and upgrade modes to help determine which path is right for your organization. For example, you might opt to enable all workloads on both solutions without interoperability. Or, you might decide to manage the user experience, either by gradually introducing Teams capabilities or by targeting groups of users for select capabilities, until your organization is ready to upgrade everyone to Teams. Use the outcome of your pilot to help assess the right upgrade journey for your organization.
+
+Important
+
+Skype for Business Online was retired on July 31, 2021. To maximize benefit realization and ensure your organization has proper time to implement your upgrade, we encourage you to begin your journey to Microsoft Teams today.
+
+This article outlines the various modes that enable you to manage which modalities in Skype for Business and Teams are available to your users. As with any deployment, we strongly encourage you to [pilot your intended plan](pilot-essentials) with a selected group of users before upgrading your organization to Teams. Remember, introducing new technology can be disruptive for users. Take time to assess user readiness and implement a communication and training plan prior to implementing any of the modes outlined herein.
+
+Tip
+
+Join us for live, interactive workshops in which we'll share guidance, best practices, and resources designed to kick start upgrade planning and implementation.
+
+Join the [Plan your upgrade](upgrade-workshops-landing-page) session first to get started.
+
+## Upgrade journey building blocks
+
+To formally prepare your organization for its journey to Teams, you need to start planning for the upgrade scenarios that will eventually let your organization fully embrace Teams as your sole communications and collaboration solution.
+
+To help guide your decision-making process, familiarize yourself with the various modes, concepts, and terminology relevant to upgrading from Skype for Business to Teams. For more information, see [Microsoft Teams and Skype for Business coexistence and interoperability](teams-and-skypeforbusiness-coexistence-and-interoperability).
+
+Note
+
+You will also need to consider your voice migration scenarios. Phone System is Microsoft's technology for enabling call control and Private Branch Exchange (PBX) capabilities in the Microsoft 365 or Office 365 cloud. To connect Phone System to the Public Switched Telephone Network (PSTN) so that users can make phone calls around the world, you have options based on your business need. For more information on Phone System and PSTN connectivity options, see [Voice - Phone System and PSTN connectivity](cloud-voice-landing-page).
+
+A user that has been migrated to Teams no longer uses a Skype for Business client except to join a meeting hosted in Skype for Business. All incoming chats and calls land in the user's Teams client, regardless of whether the sender uses Teams or Skype for Business. Any new meetings organized by the upgraded user will be scheduled as Teams meetings. If the user attempts to use the Skype for Business client, initiation of chats and calls is blocked^1^. However, the user can (and must) still use the Skype for Business client to join meetings they're invited to.
+
+Administrators manage their transition to Teams using the concept of [mode](migration-interop-guidance-for-teams-with-skype), which is a property of [TeamsUpgradePolicy](/en-us/powershell/module/teams/grant-csteamsupgradepolicy). A user that has been migrated to Teams as described above is in "TeamsOnly" mode. For an organization that is migrating to Teams, the ultimate goal is to move all users to TeamsOnly mode.
+
+There are two methods for migrating an existing organization with Skype for Business (whether online or on-premises) to Teams:
+
+- **Overlapping capabilities method** (using Islands mode): Users in an existing Skype for Business organization are introduced to Teams so that they can use both clients side by side during a transitional phase. During this period, most--but not all--functionality of Teams is available to them. The mode for this configuration is referred to as Islands, and this is the default mode for any existing organization with Skype for Business. Once the organization is ready, the administrator moves the users to TeamsOnly mode.
+- **Select capabilities method** (using one or more of the Skype for Business modes): The administrator manages the transition (from Skype for Business to Teams) of chat, calling, and meeting scheduling functionality for users in their organization. Each of these functions is available either in Skype for Business or Teams, but not both. Administrators use TeamsUpgradePolicy to control when to shift this functionality to Teams for their users. Users who aren't yet in TeamsOnly mode continue to use Skype for Business for chat and calling, and the two sets of users can communicate via interop functionality. Administrators manage the transition by progressively migrating more users into TeamsOnly mode.
+
+^1^ Older Skype for Business clients that shipped before 2017 don't honor TeamsUpgradePolicy. Make sure you're using the latest Skype for Business client available in your Office channel.
+
+After you understand and choose your upgrade method, you can learn about the [tools for managing your organization's upgrade to Teams](upgrade-to-teams-on-prem-tools).
+
+Below are the key factors to help decide the appropriate path for your organization.
+
+## Overlapping capabilities method (using Islands mode)
+
+With the overlapping capabilities method, users can use both Teams and Skype for Business clients for chat, VoIP calling, and meetings. In this method, chat and VOIP calling in Teams is intra-organization focused, while Skype for Business enables chat and VOIP/PSTN calling with external organizations (if configured). Meetings can be scheduled and attended in both products.
+
+When using the overlapping capabilities method, the communication traffic for Skype for Business and Teams remains separate (even for the same user) and the two different clients never communicate with each other (for users within the same organization). User experiences are based on the recipient's configuration. For example, assume recipient User A is in Islands mode:
+
+- Communication initiated from another user's Skype for Business client will always land in User A's Skype for Business client.
+- Communication initiated from the Teams client from a *user in the same organization* will always land in User A's Teams client.
+- Communication initiated from Teams client from a *user in an external organization* will always land in User A's Skype for Business client.
+
+If you have assigned a Microsoft 365 or Office 365 license to your users, this will be the default upgrade experience for your organization.^2^
+
+For this method to work effectively, all users must run both clients simultaneously. Incoming chats and calls from within the organization to a user in Islands mode can land in either the Skype for Business or Teams client--and this isn't under the control of the recipient. It depends on what client the sender uses to initiate the communication. If the sender and recipient are in different organizations, incoming calls and chats to a user in Islands mode always land in the Skype for Business client.
+
+For example, if an Islands mode recipient is signed in to Skype for Business but not Teams, and someone messages them from Teams, the Islands mode recipient won't see the message (but they will eventually get an email saying they missed a message in Teams). Likewise, if a user is running Teams but not Skype for Business, and someone messages that user from Skype for Business, the user won't see that chat. The behavior in each of these cases is similar for calling. If users don't run both clients, it can easily lead to frustration.
+
+Presence also functions independently between Teams and Skype for Business when you use this upgrade method. This means other users may see different presence states for User A, depending on which client they use. For more details, see [Presence](teams-and-skypeforbusiness-coexistence-and-interoperability#presence).
+
+- Other users, when using Teams, will see presence based on User A's activity in Teams.
+- Other users, when using Skype for Business, will see presence based on User A's activity in Skype for Business.
+
+Once you're ready to upgrade users to TeamsOnly mode, you can upgrade users individually or you can upgrade the entire tenant at once using the tenant-wide policy^3^. Once a user is upgraded to TeamsOnly mode, they receive all incoming chats and calls in Teams. (Note that migration of Skype for Business meetings to Teams meetings is only triggered when applying TeamsUpgradePolicy to individual users, not on a per tenant basis. See [Meeting Migration](upgrade-to-teams-on-prem-tools#meeting-migration) for details.)
+
+However, non-upgraded recipients in Islands mode may continue to receive chats and calls from a TeamsOnly user in either their Skype for Business or Teams clients. For existing conversations the TeamsOnly user will reply to the client the sender initiated the chat or call from.
+
+For new conversations from the TeamsOnly user's point of view, the chat or call will always go to the Islands mode users Teams client. This is because the Teams client maintains separate conversation threads for Teams-to-Teams and Teams-to-Skype for Business communication, even for the same user. To learn more, see [Teams Conversations - Interop versus native threads](teams-and-skypeforbusiness-coexistence-and-interoperability#interoperability).
+
+The following table summarizes the Teams experience for both Islands mode and TeamsOnly mode:
+
+| Teams experience | In Islands mode | In TeamsOnly mode |
+| --- | --- | --- |
+| Incoming chats and calls received in: | Teams or Skype for Business | Teams |
+| PSTN calls received in: | Skype for Business (Using PSTN functionality in Teams isn't supported in Islands mode.) | Teams |
+| Presence | Presence in Skype for Business and Teams is independent. Users may see different states for the same Islands user, depending on which client they use. | Presence is based solely on the user's activity in Teams. All other users, regardless of which client they use, see that presence. |
+| Meeting scheduling | Users can schedule meetings in either Teams or Skype for Business. By default, they will see both add-ins in Outlook. You can set a Teams meeting policy to control whether users can only use the Teams Meeting add-in or both the Teams Meeting and Skype for Business Meeting add-ins. To learn more, see [set the meeting provider for users in Islands mode](meeting-policies-in-teams-general#meeting-provider-for-islands-mode). | Users only schedule meetings in Teams. Only the Teams add-in is available in Outlook. |
+
+The following table summarizes the pros and cons of using the overlapping capabilities method to migrate your organization to Teams.
+
+| Pros | Cons |
+| --- | --- |
+| Allows for rapid adoption within an organization. | Potential for end user confusion because there are two clients with similar functionality, but different user interfaces. Also, they have no control over which client the incoming chats/calls land in. |
+| Allows users to learn and get familiar with Teams while still having full access to Skype for Business. | Potential for end user dissatisfaction due to missed messages if the user isn't running both clients. |
+| Minimal administration effort to get started in Teams. | Can be challenging to "get out of Islands" mode and move to TeamsOnly mode if users and those they regularly communicate with aren't actively using Teams. For example, once a subset of users is upgraded to TeamsOnly mode, those users will only send in Teams. For the rest of the population in Islands mode, those messages will always land in Teams. But if some of that population isn't running Teams, they will perceive these messages as missed. |
+| Enables users to leverage capabilities to enhance teamwork that aren't available in Skype for Business. | A user who is using Skype for Business on premises and Teams won't be able to communicate from Teams with another user who is using Skype for Business on premises but doesn't have Teams. |
+|  | When using Teams, users who have an on-premises account in Skype for Business Server don't have interop or federation support. This can potentially create confusion if you have a mix of Islands users--some who are homed in Skype for Business Online and some in Skype for Business on-premises. |
+
+^2^ This is true even if the user is homed on-premises in Skype for Business Server. Whether the user is homed on-premises or online, leave the Skype for Business Online license enabled, because it is currently needed for full Teams functionality.
+
+^3^ Note that migration of Skype for Business meetings to Teams meetings is only triggered when applying TeamsUpgradePolicy to individual users, not on a per tenant basis. See [Meeting migration](/en-us/skypeforbusiness/audio-conferencing-in-office-365/setting-up-the-meeting-migration-service-mms) for details.
+
+## Select capabilities method (using Skype for Business modes)
+
+Some organizations may prefer to provide their end users a more predictable experience as their organization transitions from Skype for Business to Teams. In this model, IT administrators use one of the Skype for Business modes in TeamsUpgradePolicy to explicitly designate which capabilities remain in Skype for Business prior to migrating to TeamsOnly mode. As they're ready to shift selected capabilities to TeamsOnly mode, the administrator updates the mode for those users to TeamsOnly. During this transition:
+
+- Administrators have options to enable certain Teams capabilities for users while keeping chat and calling capabilities in Skype for Business before users move to TeamsOnly experience. Administration can enable Teams collaboration capabilities or Teams meetings + collaboration capabilities.
+- Users still on Skype for Business receive all incoming chats and calls in their Skype for Business client, regardless of whether the communication originated from the other user's Teams or Skype for Business client. In addition, for these Skype for Business users, calling and chat functionality in the Teams client are disabled to help prevent end-user confusion and to ensure proper routing and presence.
+- Users in TeamsOnly mode receive all incoming chats and calls in their Teams client and presence is provided by Teams, regardless of where the communication originated from: Teams, Skype for Business, or any kind of federated user.
+
+Unlike the overlapping capabilities (Islands) method, in the select capabilities method, users using Skype for Business can communicate with users who are in TeamsOnly. Communication between a Skype for Business user and Teams user is known as [interoperability](teams-and-skypeforbusiness-coexistence-and-interoperability#interoperability) or "interop". Interop communication is possible on a one-to-one basis for chats and calls between a user in Skype for Business and another user in Teams. In addition, invited users can always join either a Skype for Business or Teams meeting, however, they must use a client that corresponds to the type of meeting. For more information, see [Meetings](teams-and-skypeforbusiness-coexistence-and-interoperability#meetings).
+
+For users in a select capabilities transition method, presence for a user is consistent regardless of which client is used by the other user. If the user is in one of the Skype for Business modes, all other users see presence based on that user's activity in Skype for Business. Similarly, if a user is in TeamsOnly mode, all other users see presence based on that user's activity in Teams. For details, see [Presence](teams-and-skypeforbusiness-coexistence-and-interoperability#presence).
+
+For an organization that hasn't yet started using Teams, the administrator should change the tenant-wide mode from Islands to SfbWithTeamsCollab. (For organizations that already have some Teams usage, the administrator should “grandfather” users already active in Teams to ensure this change doesn't apply to them. For details, see [A select capabilities method for an organization that is already using Teams in Islands mode](upgrade-to-teams-on-prem-implement#a-select-capabilities-upgrade-for-an-organization-that-is-already-using-teams-in-islands-mode).)
+
+Guests user experiences will adhere to the coexistence mode assigned to the tenant. If you set a Skype for Business mode at the tenant level, guests can't chat, call, or show their presence. To learn more, read [Guest access in Teams](guest-access).
+
+When the mode changes from Islands to SfbWithTeamsCollab, a user that has never used Teams will see no difference in how they use Skype for Business. However, should that user start to use Teams, they would only be exposed to functionality such as Teams & Channel and Files. Chat, calling and meeting scheduling would not be available in Teams, since the administrator has (for now) designated Skype for Business as the desired client for those functions.
+
+Note
+
+When User A changes from Islands to one of the Skype for Business modes, the Teams client of any other user that communicates with User A needs to know that User A's mode changed so it can route the communication to the appropriate client for User A. For any users who have already established native Teams-to-Teams chats with User A, it can take up to 36 hours for these other users' Teams clients to be aware of the mode change from Islands to any Skype for Business mode. In contrast, changes for an existing user to TeamsOnly mode are discovered by other clients within 2 hours. When administrators are ready, they can shift chat, calling, and meeting scheduling for a given user to Teams all at once by updating the user's mode to TeamsOnly.
+
+Alternatively, the administrator can first shift only meeting scheduling to Teams, while leaving chat and calling functions in Skype for Business using the SfBWithTeamsCollabAndMeetings mode. This mode allows organizations to transition to Teams for meetings—if users aren't yet ready to move to TeamsOnly mode (for example, if you aren't yet ready to migrate existing PSTN functionality). This transitional scenario is referred to as [Meetings First](meetings-first).
+
+| Teams experience | In SfBWithTeamsCollab mode | In SfBWithTeamsCollabAndMeetings mode | In TeamsOnly mode |
+| --- | --- | --- | --- |
+| Incoming chats and VOIP calls from users in your organization received in: | Skype for Business | Skype for Business | Teams |
+| PSTN calls received in: | Skype for Business | Skype for Business | Teams |
+| Presence | Skype for Business | Skype for Business | Teams |
+| Meeting Scheduling | Skype for Business | Teams | Teams |
+
+The following table summarizes the pros and cons of using Skype for Business modes as a transitional step toward TeamsOnly mode.
+
+| Pros | Cons |
+| --- | --- |
+| Predictable routing for the end user. All calls and chats either land in Skype for Business or Teams (but not both), based on administrator selection. | Interop conversations lack support for rich text, file sharing, and screen sharing. This can be worked around leveraging Meet Now functionality to initiate a meeting. |
+| May reduce end user confusion because a given functionality is only available in one client. | Before users are upgraded to TeamsOnly, they don't have access to Teams for common activities performed in Skype for Business such as chat and calling. Meaning, no side-by-side capability. |
+| Administrator has control over the set of capabilities available to users while transitioning from Skype for Business to Teams. This control includes the ability to incrementally introduce Teams capabilities. |  |
+| Allows an organization to use Teams for meetings, even if it isn't yet ready to move entirely to TeamsOnly mode. |  |
+| Presence of a given user as viewed by others is the same, regardless of which client they use. |  |
+
+## Summary of upgrade methods
+
+The following table summarizes the upgrade methods:
+
+| Overlapping capabilities (using Islands mode) | Selected capabilities (using Skype for Business modes) |
+| --- | --- |
+| Prior to being upgraded to TeamsOnly, users must run both clients simultaneously since incoming chats and calls may land in either client. | Chats and calls only land in one client, based on the recipient's mode. Non-upgraded users may run both clients, but there is no functional overlap (calling and chat aren't available in Teams). Administrators can also control whether users schedule meetings in Teams or Skype for Business. |
+| Allows administrators to introduce overlapping functionality (chat, meetings, VOIP calling) in both Skype for Business and Teams to end users (allowing for side-by-side functionality), as well as new capabilities (Teams and Channels) in Teams. | Allows administrators to introduce select functionality of Teams to end users (Teams and Channels), without providing same functionality that also exists in Skype for Business. |
+| Interop between Skype for Business and Teams doesn't exist while both users are in Islands mode. Once some users are upgraded to TeamsOnly interop conversation may occur between those users and others users who are still in Islands mode. However, Islands users could choose to use Teams and avoid the interop conversation. | Interop is required for communication between Skype for Business and Teams users. |
+
+Note
+
+If you're unable to follow supported methods for migrating your Skype for Business Server users to Teams, it would be possible to transition your users to Teams by removing Skype for Business Server and all related user attributes in Active Directory. Once the users Microsoft Entra attributes have been cleared of the Skype for Business Server attributes and DNS records have been re-pointed to Microsoft 365 or Office 365, it would then be possible to license the users in Microsoft 365 or Office 365 and upgrade them to Teams.
+
+Important
+
+With the cutover migration, contact data and meetings data won't be migrated from on premises environment to Microsoft Teams.
+
+| ![An icon depicting a decision point](media/audio_conferencing_image7.png)Decision point | Which upgrade journey is suitable to your organization's business requirements? |
+| --- | --- |
+| ![An icon depicting the next step](media/audio_conferencing_image9.png)Next step | Identifying your current deployment model, use case scenarios, and key considerations for your organization will inform the journey to Teams that's best suited to your organization. |
+
+| ![An icon depicting a decision point](media/audio_conferencing_image7.png)Decision point | Which upgrade scenario is applicable to your organization? |
+| --- | --- |
+| ![An icon depicting the next steps](media/audio_conferencing_image9.png)Next steps | Decide the timeline of your organization's upgrade journey based on messaging, meetings, and calling business requirements. Decide the required additional work to complete your upgrade journey. |
+
+After you've chosen the best upgrade journey for your organization, [perform your upgrade to Teams](upgrade-to-teams).
+
+## Related links
+
+[Migration and interoperability guidance for organizations using Teams together with Skype for Business](migration-interop-guidance-for-teams-with-skype)
+
+[Configure hybrid connectivity between Skype for Business Server and Microsoft 365 or Office 365](/en-us/SkypeForBusiness/hybrid/configure-hybrid-connectivity)
+
+[Move users between on-premises and cloud](/en-us/SkypeForBusiness/hybrid/move-users-between-on-premises-and-cloud)
+
+[Setting your coexistence and upgrade settings](setting-your-coexistence-and-upgrade-settings)
+
+[Grant-CsTeamsUpgradePolicy](/en-us/powershell/module/teams/grant-csteamsupgradepolicy)
+
+[Using the Meeting Migration Service (MMS)](/en-us/skypeforbusiness/audio-conferencing-in-office-365/setting-up-the-meeting-migration-service-mms)

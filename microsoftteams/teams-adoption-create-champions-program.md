@@ -1,0 +1,41 @@
+---
+source: https://learn.microsoft.com/microsoftteams/teams-adoption-create-champions-program
+read_on: 2026-12-15
+checked_on: 2026-12-15
+etag: "Hf87QDbgdjqgDzx8cfekL5ZN3TU="
+last_modified: Wed, 09 Dec 2026 13:13:48 GMT
+learn_updated_at: 2026-12-09T12:47:00.0000000Z
+learn_canonical: https://learn.microsoft.com/en-us/microsoftteams/teams-adoption-create-champions-program
+sha256: 1c26fc10c53ede878b520bbcc9b3c1efa16c7a6b2ea3fd9ee5ff63896b9e65e5
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
+---
+# Create your champions program for Microsoft Teams - Microsoft Teams
+
+Champions are essential to driving awareness, adoption, and education in your organization. A champion is a person, primarily motivated by helping others, who is interested in new technology (specifically Teams) and helping other employees use it in alignment with your best practices. Depending on the size of your organization, you might have this as a formal part of the person's role, but often employees take on this role themselves because of their core motivation to help others.
+
+Champions fit into your overall launch planning in various ways as shown below.
+
+![Illustration of Champions launch planning.](media/teams-adoption-champions.png)
+
+Champions should:
+
+- Be formally trained to increase their depth and breadth of knowledge
+- Be encouraged and empowered to guide, teach, and train their peers
+- Have consistent and positive reinforcement that affirms the impact of their efforts
+- Have a clear plan to execute
+
+Use our [Champions Program Guide](https://aka.ms/M365Champions) to build this program in your organization. Our best practices for this community are:
+
+- Join the [Champions Program](https://aka.ms/O365Champions). Make sure that at a minimum the leaders of the Champions program (and potentially all company champions) are members of the program. This free, monthly community call provides valuable information for running your own program and getting the most from Teams and other Microsoft 365 or Office 365 services. Program materials can be reused in your own internal program.
+- Use the Teamwork Champion team: Your champions should use the team you have setup for them for all program communications, feedback, and to find resources. In doing this they become increasingly familiar with the product and its benefits.
+- Hold regular monthly meetings: Promote enthusiasm and cohesiveness of your community by holding regular monthly meetings. These can be a combination of in person and virtual meetings, but their consistency is key to having a thriving champions community.
+
+    Tip
+
+    To help build your agendas, schedule your meetings for the week after the public community call.
+- Be clear about program requirements: Some champion programs require that members attend the monthly meetings, hold office hours for the group of users they support, and provide training to new users. Whatever your requirements, make sure that champions are clear on how to successfully participate in the program.
+- Visibly reward your champions: Your champions give you important insights into the progress and potential pitfalls of your project. Reward them often for their participation. Small gestures go a long way, and often employees are not looking for monetary gain but appreciate recognition for their contributions. Find appropriate and fun ways to thank your community.
+- Train champions early and often: Your program kick off and monthly meetings can be used to build skills in your champion community. Use these opportunities to bring them on board, conduct their initial training, encourage them to attend our courses, and make sure they are ready to support their employees as they move forward in the experimentation phase.
+
+![An icon representing the next step.](media/teams-adoption-next-icon.png) Next: [Complete the governance quick start](teams-adoption-governance-quick-start)
