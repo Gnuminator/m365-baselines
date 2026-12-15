@@ -1,0 +1,133 @@
+---
+source: https://learn.microsoft.com/microsoft-copilot-studio/authoring-add-other-agents
+read_on: 2026-12-15
+checked_on: 2026-12-15
+etag: "GASalqJbg8VpEL2MHUjIf/9h1Yg="
+last_modified: Sat, 05 Dec 2026 01:04:55 GMT
+learn_updated_at: 2026-12-04T01:04:00.0000000Z
+learn_canonical: https://learn.microsoft.com/en-us/microsoft-copilot-studio/authoring-add-other-agents
+sha256: 3fbd8f7e10f6fe6507758148d8c99277506dd7dadcce35198c7ab4ed067500f4
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
+---
+# Add other agents overview - Microsoft Copilot Studio
+
+Use Copilot Studio to enhance your agents by connecting them to other agents. Agents can hand off user interactions to each other or respond to autonomous triggers. Scale out your solutions efficiently by using modular agents tailored to specific tasks or data sets.
+
+You can add other agents to your existing Copilot Studio agent in several ways:
+
+- [Create child agents](add-agent-child-agent). Child agents are lightweight agents within your existing agent.
+- [Connect to other Copilot Studio agents within your environment](add-agent-copilot-studio-agent).
+- Connect to external agents:
+    - [Other agents that are available over the A2A protocol](add-agent-agent-to-agent)
+    - [Microsoft Foundry agents (preview)](add-agent-foundry-agent)
+    - [Fabric Data agents (preview)](add-agent-fabric-data-agent)
+    - [Agents built with Microsoft 365 Agents SDK (preview)](add-agent-microsoft-365-agents-sdk-agent).
+
+All agents you add to an agent appear on its **Agents** page.
+
+Connecting to agents built with Microsoft Foundry, Microsoft Fabric, and Microsoft 365 Agents SDK is currently available in public preview.
+
+Important
+
+This article contains Microsoft Copilot Studio preview documentation and is subject to change.
+
+Preview features aren't meant for production use and might have restricted functionality. These features are available before an official release so that you can get early access and [provide feedback](https://community.powerplatform.com/forums/thread/?groupid=db8f53c2-767d-47d6-a1ae-fe4c828a6553).
+
+If you're building a production-ready agent, see [Copilot Studio overview](fundamentals-what-is-copilot-studio).
+
+## Considerations for multi-agent solution design
+
+Multi-agent orchestration can be powerful, but it's not always necessary. Consider carefully before adopting a multi-agent approach to your solution. The following considerations are important when deciding if and how you should utilize child agents within your main agent or connect your agent to a separate agent.
+
+### When to use child agents
+
+Create child agents within your agent when:
+
+- You're building a single use case to respond to a single intent or complete a single task (for example, create a ticket, check a status, book a flight).
+- A single developer or a small, cohesive team manages the entire agent solution.
+- You want to logically group tools, instructions, and knowledge into clearly defined subagents within a larger agent.
+- You don't need separate configuration settings, authentication, or deployment capabilities for the subagents.
+- You don't intend to publish these agents separately or make them available independently.
+- You don't need to reuse the agent across multiple agents.
+
+### When to consider breaking your agent into multiple connected agents
+
+Consider breaking your agent into multiple connected agents when the ability for your agent to differentiate between the available tools, based on their name and description, starts to degrade.
+
+As a rule of thumb, this degradation in performance can happen when your main agent has more than 30 to 40 choices of action (tools, topics, and other agents). However, degraded performance can also happen in an agent with a smaller number of tools with similar descriptions.
+
+Ultimately, you should assess your agent's performance against your own evaluations. While you should always start by reviewing your descriptions to see if further differentiation is possible, splitting functionality across multiple agents can help maintain precision.
+
+Other reasons you might consider splitting your solution across multiple connected agents include:
+
+- Multiple teams or developers manage different agents independently.
+- You need to publish and maintain agents separately, and make them available directly on independent channels, as well as being usable by other agents.
+- Agents must have their own dedicated settings, such as which model the agent is configured to use.
+- You need independent application lifecycle management (ALM) processes for each agent.
+- You want to make your agent reusable (that is, connected to and usable by more than one agent).
+
+You can mix connected agents and child agents in your solution. For example, you could break out parts of your solution into separate agents that users could also access directly. Each of those agents could have their own child agents for key purposes.
+
+### Potential impacts of multi-agent solutions
+
+Splitting your solution across multiple agents can:
+
+- Increase latency due to the extra orchestration hops that are introduced. For example, the main agent orchestration identifies a connected agent that can handle the query. The connected agent then runs using *its own* orchestration layer to determine how to handle the query with its available tools.
+- Increase the testing, management, and governance surface area for a solution.
+
+## Redirect to an agent from a topic
+
+You can explicitly redirect to a child or connected agent from within a topic. Once the agent is done, the originating topic where you redirected from resumes. You can insert more nodes after the agent redirect node as needed.
+
+1. Select the **Add node** icon under the node after which you want the redirect to occur, and select the agent you want to redirect to in the **Add an agent** submenu.
+2. Some agents support passing input and retrieving output variables, such as when you [configure inputs and outputs on a child agent](add-agent-child-agent#manage-inputs-and-outputs). If inputs are available, add them via the node and set a value for each one. Each output for the agent automatically has a topic variable created where the values from the outputs are placed.
+3. Save and test your topic to ensure the agent redirect is working as desired.
+
+Note
+
+Redirecting to Fabric Data agents isn't currently supported.
+
+## Manage existing connected agents
+
+You can make any child or connected agent temporarily unavailable or remove it entirely from your solution.
+
+### Temporarily make a child or connected agent unavailable to your main agent
+
+On the **Agents** page for your main agent, use the **Enabled** toggle next to the agent you want to turn on or off.
+
+Turning off a child agent or a connected agent makes it inactive. It doesn't respond to users or triggers.
+
+### Delete a child agent
+
+On the **Agents** page for your main agent, select the three dots (**…**) next to the child agent you want to remove and select **Delete**.
+
+### Remove a connected agent
+
+On the **Agents** page for your main agent, select the three dots (**…**) next to the connected agent you want to remove and then select **Disconnect agent**.
+
+## Reference a child agent or connected agent in your main agent's instructions
+
+It can be useful, especially for autonomous agents, to be able to reference child agents you created or other agents you connected. By using this method, you can break down a long instruction set for an agent into smaller focused pieces.
+
+1. Go to the **Overview** page for your main agent.
+2. In the **Instructions** field, enter a slash (**/**) and select the desired agent. Copilot Studio automatically saves the instructions.
+3. Test your agent. When you use the test panel in Copilot Studio, you should see your agent referenced in the activity map.
+
+## Known limitations
+
+The following limitations apply to child and connected agents.
+
+- You can't currently redirect to Fabric Data agents by using the **Redirect** node within a topic. You also can't explicitly reference Fabric Data agents within instructions.
+- Fabric Data agents don't currently function when your main agent is deployed to Microsoft Copilot.
+- Citations might not always be maintained when passing outputs back from an agent to a calling agent.
+- Child and connected agents respect the **Use general knowledge** setting of the main agent. In this case, the other agents don't use general knowledge as a source for answers generated by the built-in knowledge tool. However, the other agents might sometimes use the underlying language model knowledge when generating questions or messages.
+- You can't call a connected agent that requires user sign-in from a main agent that uses Generic OAuth 2.0 (token passthrough) authentication. The call is blocked before the connected agent runs.
+- Variables referenced in child or connected agent instructions are evaluated when that agent starts. A topic that runs later in the same turn can't populate a global variable in time for those instructions. Instead, expose the value as an explicit topic output. In the child or connected agent instructions, tell the agent in natural language to call that topic and use the returned output.
+- If a connected agent's **Allow ungrounded responses** setting is turned off and the agent generates an ungrounded response, the response is discarded. The main agent doesn't substitute a fallback response, so the user receives no final answer for that turn. To let the connected agent answer from model knowledge, turn on [**Allow ungrounded responses**](knowledge-source-settings#allow-ungrounded-responses). Otherwise, configure the connected agent to answer only from its knowledge sources or tools.
+- If you use an agent as a *main agent* with one or more connected agents, you can't *also* use the same agent as a connected agent for a second main agent. However, you can use any agent that doesn't have connected agents as a connected agent in multiple main agents.
+- In multi-agent setups, when your parent agent relies entirely on subagents (with no topics or knowledge sources), and you set the parent agent's [after running behavior](add-agent-child-agent#configure-parent-agent-behavior-after-child-agent-completion) for the child agent to **Don’t respond**, the platform might send an additional, system-generated `explanation_of_tool_call` message after the child agent responds. The orchestration runtime (not the child agents) produces this message. The message doesn't indicate an issue with the agent configuration.
+
+## Related information
+
+- [Multi-agent orchestration patterns and best practices](/en-us/microsoft-copilot-studio/guidance/multi-agent-patterns)
