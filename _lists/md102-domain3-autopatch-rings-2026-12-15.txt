@@ -1,0 +1,3 @@
+https://learn.microsoft.com/windows/deployment/windows-autopatch/manage/windows-autopatch-update-rings
+https://learn.microsoft.com/windows/deployment/windows-autopatch/deploy/windows-autopatch-device-registration-overview
+https://learn.microsoft.com/windows/deployment/windows-autopatch/deploy/windows-autopatch-register-devices
