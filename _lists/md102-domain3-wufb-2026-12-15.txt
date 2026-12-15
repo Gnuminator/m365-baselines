@@ -1,0 +1,4 @@
+https://learn.microsoft.com/windows/deployment/update/waas-wufb-group-policy
+https://learn.microsoft.com/windows/deployment/update/waas-manage-updates-wufb
+https://learn.microsoft.com/windows/deployment/update/deployment-service-drivers
+https://learn.microsoft.com/windows/deployment/update/create-deployment
