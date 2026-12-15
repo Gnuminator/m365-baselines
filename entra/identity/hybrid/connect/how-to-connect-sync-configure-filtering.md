@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/entra/identity/hybrid/connect/how-to-connect-sync-configure-filtering
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "AJAK/CR6LsAn1IwbwEReuzCLLHk="
+etag: "FsZimZ6WxKpjZrC8XL2cwigoVMc="
 last_modified: Sat, 05 Dec 2026 09:54:13 GMT
 learn_updated_at: 2026-11-19T23:37:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/hybrid/connect/how-to-connect-sync-configure-filtering
 sha256: 9a497dd41f5d0cb7f5eb207ac78dfc329975dbc4b6d7c2781187d171714c7cce
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Microsoft Entra Connect Sync: Configure filtering - Microsoft Entra ID
 

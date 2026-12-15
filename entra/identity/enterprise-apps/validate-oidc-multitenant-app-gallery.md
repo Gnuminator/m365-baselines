@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/entra/identity/enterprise-apps/validate-oidc-multitenant-app-gallery
 read_on: 2026-12-14
 checked_on: 2026-12-14
-etag: "lQlnDER5UM3b3z4tflCJM2amgGo="
+etag: "v7lAdIZZNgek6SQzR4C+bYKY8Nw="
 last_modified: Mon, 07 Dec 2026 09:55:11 GMT
 learn_updated_at: 2026-12-07T08:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/enterprise-apps/validate-oidc-multitenant-app-gallery
 sha256: 0641b398af1e89b70d839223af665242386d4d3af5ce207c2ae8146eab4caefa
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Validate an OIDC app for Microsoft Entra App Gallery onboarding - Microsoft Entra ID
 

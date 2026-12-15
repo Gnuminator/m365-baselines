@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/defender-xdr/advanced-hunting-defender-results
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "zSrJE/LEzYGCqifCkEKpAoDTpJM="
+etag: "98ec9IxG6a03tRARO3cNwEzRHQk="
 last_modified: Mon, 14 Dec 2026 10:04:20 GMT
 learn_updated_at: 2026-12-14T08:35:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/defender-xdr/advanced-hunting-defender-results

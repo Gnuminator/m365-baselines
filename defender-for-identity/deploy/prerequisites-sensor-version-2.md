@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/defender-for-identity/deploy/prerequisites-sensor-version-2
 read_on: 2026-12-14
 checked_on: 2026-12-14
-etag: "2QLofEoqsAf94aO6ddyOegOIetM="
+etag: "Fv3P5UUdMZBoPMtLRr46ozH1jNI="
 last_modified: Sat, 05 Dec 2026 09:22:42 GMT
 learn_updated_at: 2026-11-17T18:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/defender-for-identity/deploy/prerequisites-sensor-version-2

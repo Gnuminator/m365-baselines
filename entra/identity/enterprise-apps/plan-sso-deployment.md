@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/entra/identity/enterprise-apps/plan-sso-deployment
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "z75tAA5D/Pho3HhpDM9DYvD/wWM="
+etag: "oeEn9Q7w2v7IFyYJzk3NB8P8IPE="
 last_modified: Mon, 07 Dec 2026 09:28:04 GMT
 learn_updated_at: 2026-12-07T08:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/enterprise-apps/plan-sso-deployment
 sha256: 8669f8e6f979db4dcdda4fb138c0ea9f3ed962b3963487e6a23cdfd9bd3ff489
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Plan a single sign-on deployment - Microsoft Entra ID
 

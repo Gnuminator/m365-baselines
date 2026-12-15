@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/entra/identity/role-based-access-control/custom-enterprise-app-permissions
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "DEgN9dOWUilx1RSMtlYZqUVGPaE="
+etag: "/r7eru2nFukNotEPKnOs0mUfy+U="
 last_modified: Sat, 05 Dec 2026 09:54:45 GMT
 learn_updated_at: 2026-02-19T23:10:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/role-based-access-control/custom-enterprise-app-permissions
 sha256: 9f7d1e37a95d6e684892d20e46886aef79717e6cbe6345689c244d16a529d0c8
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # App permissions for custom roles in Microsoft Entra ID - Microsoft Entra ID
 

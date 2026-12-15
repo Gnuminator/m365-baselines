@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/azure/sentinel/datalake/workbooks-for-data-lake
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "UXfj1AQw7Z0HsJGqdFEVWaipG0o="
+etag: "PPHxTdZwSy1MkCBT9prlvCSQzc0="
 last_modified: Sat, 05 Dec 2026 09:20:08 GMT
 learn_updated_at: 2026-12-05T08:32:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/azure/sentinel/datalake/workbooks-for-data-lake
 sha256: d8367b85eeb0557937dc9098d3498781883d270c94edb1493c6e9744b348d6aa
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Workbooks for Microsoft Sentinel Data Lake - Microsoft Security
 

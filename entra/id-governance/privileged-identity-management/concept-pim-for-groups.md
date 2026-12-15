@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/entra/id-governance/privileged-identity-management/concept-pim-for-groups
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "QkUIHMy8LCWnQRyTLaxebDn+GJk="
+etag: "V/JfYbX8yL+puKuooqDiB+BmPqE="
 last_modified: Sat, 05 Dec 2026 09:06:26 GMT
 learn_updated_at: 2026-09-23T17:44:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/id-governance/privileged-identity-management/concept-pim-for-groups
 sha256: 04748c9067d964feeaf17d32ef6533cd3b711e505a034237085c74018209aa32
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Privileged Identity Management (PIM) for Groups - Microsoft Entra ID Governance
 

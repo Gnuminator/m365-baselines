@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/intune/device-security/microsoft-tunnel/monitor
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "SFShC+H3G4hSYBRMurv0yuwKc+0="
+etag: "aQdGsTs0uI/YmGZNWEvEHbdo5jQ="
 last_modified: Fri, 04 Dec 2026 08:29:38 GMT
 learn_updated_at: 2026-11-17T18:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/device-security/microsoft-tunnel/monitor
 sha256: e96547a64142eb15144b57af36ceb99b809d1d7c4381bfbf7da8be748c1f1c8a
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Monitor the Microsoft Tunnel VPN solution for Microsoft Intune - Microsoft Intune
 

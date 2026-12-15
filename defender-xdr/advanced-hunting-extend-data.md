@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/defender-xdr/advanced-hunting-extend-data
 read_on: 2026-12-14
 checked_on: 2026-12-14
-etag: "l13vK46c25Z80wqKpjfkx7nu/RQ="
+etag: "1XULRgj0Ixx4g8etUga5VupSZYg="
 last_modified: Mon, 14 Dec 2026 11:59:05 GMT
 learn_updated_at: 2026-12-14T08:35:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/defender-xdr/advanced-hunting-extend-data

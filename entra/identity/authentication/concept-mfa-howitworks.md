@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/entra/identity/authentication/concept-mfa-howitworks
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "ePeETySd6BYwycKR2TDaHQHKcks="
+etag: "D5kKuu0GTuU7GtyAyLNyRicNFyA="
 last_modified: Sat, 05 Dec 2026 09:52:53 GMT
 learn_updated_at: 2026-04-01T17:23:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/authentication/concept-mfa-howitworks
 sha256: 10f2946973d4acb28426c2bffd79bb3e0f364ff32a8a5458acee496931d7969f
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Microsoft Entra multifactor authentication overview - Microsoft Entra ID
 

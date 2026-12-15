@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/entra/identity/authentication/how-to-authentication-track-linkable-identifiers
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "qlV+ivio2sb7Nlz9UlNXEz8886Q="
+etag: "cscUaKhTq/3DJHkZf3PaG1g35j4="
 last_modified: Sat, 05 Dec 2026 09:52:58 GMT
 learn_updated_at: 2026-09-08T17:35:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/authentication/how-to-authentication-track-linkable-identifiers
 sha256: 7cd1d26b6476b347e7bfdb22867bd6615cb2d6e412370ece1b0b32de61bcb856
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Track and investigate identity activities with linkable identifiers in Microsoft Entra - Microsoft Entra ID
 

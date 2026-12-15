@@ -1,12 +1,12 @@
 ---
 source: https://learn.microsoft.com/azure/defender-for-cloud/plan-defender-for-servers-select-plan
-read_on: 2026-12-14
-checked_on: 2026-12-14
-etag: "QqoBX5alkJjn4mvRcphoQsvtHc8="
-last_modified: Sat, 05 Dec 2026 09:04:29 GMT
-learn_updated_at: 2026-12-05T08:32:00.0000000Z
+read_on: 2026-12-15
+checked_on: 2026-12-15
+etag: "a4oOx+LzR+4IcfSJKc5bE/FMN2M="
+last_modified: Mon, 14 Dec 2026 23:47:57 GMT
+learn_updated_at: 2026-12-14T23:35:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/azure/defender-for-cloud/plan-defender-for-servers-select-plan
-sha256: 3b15a94d7bd87724af33377c54d9de1eff2296f89c9435a22b2f8e0550c39c08
+sha256: c1a066de9be7a6d0a675b97675976026a0b36862c61e89ef12f7e14561be61d2
 fetcher: baseline_fetch/2
 licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
@@ -25,7 +25,7 @@ This article is the *third* in the Defender for Servers planning guide. Before y
 
 Defender for Servers offers two paid plans:
 
-- **Defender for Servers Plan 1** is entry-level, and focuses on the endpoint detection and response (EDR) capabilities provided by the Defender for Endpoint integration with Defender for Cloud.
+- **Defender for Servers Plan 1** includes Microsoft Defender for Endpoint Plan 2 capabilities for [servers running supported operating systems](support-matrix-defender-for-servers#operating-system-eligibility-for-mde-provisioning), including endpoint detection and response (EDR). In Defender, the endpoint-protection setting controls MDE sensor provisioning and access to endpoint data.
 - **Defender for Servers Plan 2** provides the same features as Plan 1, and more:
 
     - [Agentless scanning](concept-agentless-data-collection) for machine posture scanning, vulnerability assessment, threat protection, malware scanning, and secrets scanning.

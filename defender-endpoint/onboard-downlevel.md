@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/defender-endpoint/onboard-downlevel
 read_on: 2026-12-14
 checked_on: 2026-12-14
-etag: "Jo3ffzjxoNVUYj7pUmBpViYCvCg="
+etag: "2KzgOrj/XF7E/oF5ien5yYntBEg="
 last_modified: Fri, 04 Dec 2026 08:23:52 GMT
 learn_updated_at: 2026-11-17T23:36:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/defender-endpoint/onboard-downlevel

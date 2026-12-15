@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/intune/app-management/configuration/manage-system-apps-android
-read_on: 2026-12-12
-checked_on: 2026-12-12
-etag: "AgjvxqeZW15CpG8rpHpI2fFDla8="
+read_on: 2026-12-15
+checked_on: 2026-12-15
+etag: "wUfrEQiM6uzo7vKx6MpGp6tpn2I="
 last_modified: Fri, 04 Dec 2026 04:10:49 GMT
 learn_updated_at: 2026-11-17T23:35:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/app-management/configuration/manage-system-apps-android
-sha256: 486c188d4b4963a7f6f1e40b12002fec78e8978270cdfb755b2e18b5bb340b7e
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: 731e421a185b093011a5efd2d273be599f9f8a054b4fe56675be1f82f77934b0
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Manage Android Enterprise System Apps in Microsoft Intune - Microsoft Intune
 
@@ -21,7 +21,7 @@ You can enable an Android Enterprise system app in Intune using the following st
 1. Sign in to the [Microsoft Intune admin center](https://go.microsoft.com/fwlink/?linkid=2109431).
 2. Select **Apps** &gt; **All Apps** &gt; **Create**.
 3. In the **Select app type** pane, select **Android** for **Platform**, **Referenced app** for **Category**, and **Android Enterprise system app** for **App type**.
-4. Click **Select**. The **Add app** steps are displayed. In the **App information**page, add the app details:
+4. Click **Select**. The **Add app** steps are displayed. In the **App information** page, add the app details:
     - **App Name**: Enter the name of the app.
     - **Publisher**: Enter the name of the publisher of the app.
     - **Package Name**: Enter a package name. Intune will validate that the package name is valid.

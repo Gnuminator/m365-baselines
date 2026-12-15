@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/entra/identity/hybrid/connect/how-to-connect-pta-quick-start
 read_on: 2026-12-14
 checked_on: 2026-12-14
-etag: "oc7lgxQpT6Nmqdfk0cCYG+aFZYc="
+etag: "5T6jWQK+bbBx37cZAhW/VQeEq4E="
 last_modified: Sat, 05 Dec 2026 09:54:11 GMT
 learn_updated_at: 2026-05-08T22:24:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/hybrid/connect/how-to-connect-pta-quick-start

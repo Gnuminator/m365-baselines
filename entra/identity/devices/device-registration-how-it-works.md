@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/entra/identity/devices/device-registration-how-it-works
 read_on: 2026-12-14
 checked_on: 2026-12-14
-etag: "YJvD1atbWprJor7rAU8oOK/EIv0="
+etag: "mB0Jd0GHXnqAmsskcOOz85WYFCQ="
 last_modified: Tue, 08 Dec 2026 09:14:09 GMT
 learn_updated_at: 2026-12-08T08:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/devices/device-registration-how-it-works

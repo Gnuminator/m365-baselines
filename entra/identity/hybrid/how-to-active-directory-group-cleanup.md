@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/entra/identity/hybrid/how-to-active-directory-group-cleanup
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "XLVi2ttZyKYRB0mYxYQsNeL23Eo="
+etag: "XP7xGEonq/X1Z+lljphRguPq5Hk="
 last_modified: Sat, 05 Dec 2026 09:54:23 GMT
 learn_updated_at: 2026-06-15T17:40:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/hybrid/how-to-active-directory-group-cleanup
 sha256: 2b05dd2c0b09303c49b91b8ce17538c15a85b628fd19150fdb454300a5c72a53
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # How to clean up unused Active Directory Domain Services (AD DS) groups in a single domain - Microsoft Entra ID
 

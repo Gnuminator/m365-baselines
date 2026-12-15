@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/defender-endpoint/attack-surface-reduction-overview
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "voQc49JtDpSC9aCAOYIIrvNQJvo="
+etag: "ihextu9zCBkf1jxC+BOg8y/SQ6A="
 last_modified: Mon, 14 Dec 2026 10:35:31 GMT
 learn_updated_at: 2026-12-14T08:35:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/defender-endpoint/attack-surface-reduction-overview

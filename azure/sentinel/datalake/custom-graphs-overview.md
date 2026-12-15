@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/azure/sentinel/datalake/custom-graphs-overview
 read_on: 2026-12-14
 checked_on: 2026-12-14
-etag: "8d/pn2zoXilA+XAf3bLv77lEgS0="
+etag: "7wBGTrd+gGD1fbwjenCa4gd1dfI="
 last_modified: Sat, 05 Dec 2026 09:20:01 GMT
 learn_updated_at: 2026-12-05T08:32:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/azure/sentinel/datalake/custom-graphs-overview

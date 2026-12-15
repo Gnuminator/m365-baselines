@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/entra/identity/enterprise-apps/f5-big-ip-oracle-peoplesoft-easy-button
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "BY9/NiLsHN0mWzsOBbQal89mYvA="
+etag: "FbEcAG+r5ZFfySbBOHjoe3SGjWg="
 last_modified: Mon, 07 Dec 2026 09:54:12 GMT
 learn_updated_at: 2026-12-07T08:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/enterprise-apps/f5-big-ip-oracle-peoplesoft-easy-button
 sha256: 28f0666786f05d6074820b64b87feeb8d62966f75824fe8724a2ee0993ecf013
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Tutorial to configure F5 BIG-IP Easy Button for SSO to Oracle PeopleSoft - Microsoft Entra ID
 

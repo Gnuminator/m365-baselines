@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/entra/identity/users/groups-lifecycle
 read_on: 2026-12-14
 checked_on: 2026-12-14
-etag: "ToBNAnRqT0e8GosvFHX3X9AZUPg="
+etag: "snXK9O7n28pKVxIgQRF8Iwmpf9M="
 last_modified: Sat, 05 Dec 2026 09:28:05 GMT
 learn_updated_at: 2026-06-23T22:38:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/users/groups-lifecycle

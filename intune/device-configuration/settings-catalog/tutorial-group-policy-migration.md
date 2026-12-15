@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/intune/device-configuration/settings-catalog/tutorial-group-policy-migration
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "BqFXZ5qX9qygu4D3c17fLctIdtw="
+etag: "XytFna/mIus6Tz3Mm/Xx0W67CSI="
 last_modified: Fri, 04 Dec 2026 10:06:02 GMT
 learn_updated_at: 2026-07-24T22:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/device-configuration/settings-catalog/tutorial-group-policy-migration
 sha256: 4ce756858d1c6e8bfb56e766e6c80d0905af7d21416a8f3dfb68e64d2c34843e
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Walkthrough-Create a settings catalog policy - Microsoft Intune
 

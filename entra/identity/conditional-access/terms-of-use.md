@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/entra/identity/conditional-access/terms-of-use
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "ZWtfDQyDRCVYI72Lq7ucwdkzgHc="
+etag: "f3gtvC9Wzx6xXI76iIwmAyhYBZ4="
 last_modified: Sat, 05 Dec 2026 09:53:19 GMT
 learn_updated_at: 2026-03-25T05:05:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/conditional-access/terms-of-use
 sha256: 0c5fcef7db7042ed52e99f319c5dfbb336fcae722ddce28fb4787814fbbea57d
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Set Up Microsoft Entra Terms of Use with Conditional Access - Microsoft Entra ID
 

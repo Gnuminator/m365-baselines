@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/intune/device-configuration/troubleshoot-device-profiles
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "9pCoxxQsBCPri/Me+MQY3CsKIPw="
+etag: "pEBob51Xlw1iuXJDHIiQMD9vzhA="
 last_modified: Fri, 04 Dec 2026 02:56:33 GMT
 learn_updated_at: 2026-11-12T08:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/device-configuration/troubleshoot-device-profiles
 sha256: 7bfdbc31f9f35ea03c7bcb1f06fd564114164a67e499e505d8c3d46a204ee482
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Questions with policies and profiles in Microsoft Intune - Microsoft Intune
 

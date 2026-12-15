@@ -1,12 +1,12 @@
 ---
 source: https://learn.microsoft.com/defender-endpoint/microsoft-defender-antivirus-exclusions-configure
-read_on: 2026-12-14
-checked_on: 2026-12-14
-etag: "bw7PtKSh0qe2odRN+9LfVsCZn/w="
+read_on: 2026-12-15
+checked_on: 2026-12-15
+etag: "BoRyH2zyTakoTi3bqqq+iDQeWTQ="
 last_modified: Sat, 05 Dec 2026 08:55:11 GMT
 learn_updated_at: 2026-12-05T08:32:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/defender-endpoint/microsoft-defender-antivirus-exclusions-configure
-sha256: 61bed389e4d80bdc21311910acb7efe862dda3bd57ba31fca8317db4088f747d
+sha256: 9584234ff0c2f9a218d9e2e6d64e3896f50740968e2362aeb3451568dd74f9db
 fetcher: baseline_fetch/2
 licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
@@ -246,7 +246,7 @@ On the target device, use the following PowerShell command syntax in an elevated
 <Add-MpPreference | Set-MpPreference | Remove-MpPreference> [-ExclusionExtension "<Value1>","<Value2>",..."<ValueN>"] [-ExclusionPath "<Value1>","<Value2>",..."<ValueN>"] [-ExclusionProcess "<Value1>","<Value2>",..."<ValueN>"]
 ```
 
-- **[Set-MpPreference](/en-us/powershell/module/defender/set-mppreference)***overwrites* any existing exclusions of the specified type with the values you specify. To display the exclusions currently configured on the device, run the following command:
+- **[Set-MpPreference](/en-us/powershell/module/defender/set-mppreference)** *overwrites* any existing exclusions of the specified type with the values you specify. To display the exclusions currently configured on the device, run the following command:
 
     ```powershell
     $p = Get-MpPreference; 'ExclusionExtension','ExclusionPath','ExclusionProcess' | ForEach-Object { $t = $_; $p.$t | ForEach-Object {[pscustomobject]@{Type=$t; Value=$_}} } | Format-Table -AutoSize

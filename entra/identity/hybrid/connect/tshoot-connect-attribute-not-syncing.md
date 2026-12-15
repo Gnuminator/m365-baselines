@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/entra/identity/hybrid/connect/tshoot-connect-attribute-not-syncing
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "JQmxIVNNYToM6pbqwPQ4q+Ga25k="
+etag: "IcIT9P6BUTzOutMACU7Dyw3NDkY="
 last_modified: Tue, 08 Dec 2026 19:52:59 GMT
 learn_updated_at: 2026-12-08T08:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/hybrid/connect/tshoot-connect-attribute-not-syncing
 sha256: 2142fbc33a6263f9a19d6063101ab7ef81c1d8e435b4fa9a7f0a67a6679297e8
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Troubleshoot an attribute not synchronizing in Microsoft Entra Connect' - Microsoft Entra ID
 

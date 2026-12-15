@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/intune/app-management/deployment/enterprise-app-management
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "QBbAJhzb1yydkmimTbIgS0Upwgw="
+etag: "5n45KRP8K0RLCfk2RIM2/AdDduI="
 last_modified: Fri, 04 Dec 2026 08:23:27 GMT
 learn_updated_at: 2026-11-12T23:35:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/app-management/deployment/enterprise-app-management
 sha256: 38862e26c53a66f2319940c68fcf061cee736c5e7f651ba08ac1aea591f77a13
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Microsoft Intune Enterprise Application Management - Microsoft Intune
 

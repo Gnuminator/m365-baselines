@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/entra/identity/authentication/how-to-register-passkey-authenticator
 read_on: 2026-12-14
 checked_on: 2026-12-14
-etag: "b5iAJWXtqk9Nh5dX9YAI2gaD9xg="
+etag: "gNOxDVXvCRiZHkXec18jXhFmRv4="
 last_modified: Sat, 05 Dec 2026 08:45:07 GMT
 learn_updated_at: 2026-11-17T08:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/authentication/how-to-register-passkey-authenticator

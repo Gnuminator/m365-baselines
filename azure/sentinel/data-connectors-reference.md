@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/azure/sentinel/data-connectors-reference
 read_on: 2026-12-14
 checked_on: 2026-12-14
-etag: "stVj02d+wLyhDXfj+E+Nb4bfXPI="
+etag: "+FAUPnajJQ9iAJZG62wHnyAtlr0="
 last_modified: Tue, 08 Dec 2026 18:54:53 GMT
 learn_updated_at: 2026-12-05T08:32:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/azure/sentinel/data-connectors-reference

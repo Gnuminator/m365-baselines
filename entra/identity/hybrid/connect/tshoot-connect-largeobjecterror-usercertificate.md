@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/entra/identity/hybrid/connect/tshoot-connect-largeobjecterror-usercertificate
 read_on: 2026-12-14
 checked_on: 2026-12-14
-etag: "HJrmDp6LM/Q2w0jWQTb7l5aAETg="
+etag: "WXrWGlfUsE/0i410KFX7U2nZqEY="
 last_modified: Tue, 08 Dec 2026 19:53:00 GMT
 learn_updated_at: 2026-12-08T08:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/hybrid/connect/tshoot-connect-largeobjecterror-usercertificate
 sha256: f3c3480c401e75d046a5ac5195549a6165af2654083b59b81affb981f4b5b146
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Microsoft Entra Connect - LargeObject errors caused by userCertificate attribute - Microsoft Entra ID
 

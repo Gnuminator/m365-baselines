@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/intune/device-security/microsoft-tunnel/mam-ios
 read_on: 2026-12-14
 checked_on: 2026-12-14
-etag: "bIBFtbqOnVVU3NF13/QSKXMQnlM="
+etag: "An/GhoUofvugCud5YbDawA1QZGw="
 last_modified: Fri, 04 Dec 2026 07:01:28 GMT
 learn_updated_at: 2026-07-01T22:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/device-security/microsoft-tunnel/mam-ios

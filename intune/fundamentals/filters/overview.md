@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/intune/fundamentals/filters/overview
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "xtyewt7FqWDhRXSdVLCvL9BwCyU="
+etag: "g614wKuHkKnb5TgNhq3Bwdx5KlA="
 last_modified: Fri, 04 Dec 2026 04:16:58 GMT
 learn_updated_at: 2026-07-24T22:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/fundamentals/filters/overview
 sha256: f61ce8da5d808589874be0a9428c97e84aee2a787727ef3459d0bf1f42db4c8a
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Create assignment filters in Microsoft Intune - Microsoft Intune
 

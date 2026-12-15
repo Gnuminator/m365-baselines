@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/entra/identity/hybrid/cloud-sync/how-provisioning-to-active-directory-works
-read_on: 2026-12-12
-checked_on: 2026-12-12
-etag: "nxjQR35NOkc2KxYXSC79WBcRDSo="
+read_on: 2026-12-15
+checked_on: 2026-12-15
+etag: "RyebGoMcMkBJTvBYkc9h2U0QsGE="
 last_modified: Tue, 08 Dec 2026 09:47:55 GMT
 learn_updated_at: 2026-12-08T08:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/hybrid/cloud-sync/how-provisioning-to-active-directory-works
-sha256: 2af4a1dc4a43747c84ad82264f940ec41ac0bdaa064e1c86f204faf37b85ceac
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: 400d84f10c804ce5581155795e50fbb9457411258f1ac8b93299406dc68eb1fd
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Microsoft Entra provisioning behavior (Preview) - Microsoft Entra ID
 
@@ -32,7 +32,7 @@ The provisioning service processes changes incrementally. Only objects that chan
 The engine uses a durable anchor rather than a name or distinguished name so objects can be renamed or moved without breaking the link.
 
 - The provisioning service stamps **`msDS-ExternalDirectoryObjectId`** on every object it provisions (`User_<objectId>` for users and `Group_<objectId>` for groups). This attribute is the join anchor between the Microsoft Entra ID object and its AD counterpart.
-- On each cycle, the engine searches the target domain for an AD object whose `msDS-ExternalDirectoryObjectId`matches the source object.
+- On each cycle, the engine searches the target domain for an AD object whose `msDS-ExternalDirectoryObjectId` matches the source object.
     - **Match found** → the existing AD object is **updated** in place.
     - **No match found** → a **new** AD object is **created** in the target container.
 

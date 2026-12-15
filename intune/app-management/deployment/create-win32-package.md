@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/intune/app-management/deployment/create-win32-package
 read_on: 2026-12-14
 checked_on: 2026-12-14
-etag: "GOKC/mnRsC1jA6CU6stgfY1DeuA="
+etag: "D/Llot8p/bpBp2DGrCNEvKBlOp4="
 last_modified: Fri, 04 Dec 2026 03:08:47 GMT
 learn_updated_at: 2026-11-12T23:35:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/app-management/deployment/create-win32-package

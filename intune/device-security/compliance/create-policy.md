@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/intune/device-security/compliance/create-policy
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "+wQKCad2h9H4dTUmblLg6WZWg/g="
+etag: "oA1CkZZuJo5NblyrDm1d85oCNKg="
 last_modified: Fri, 04 Dec 2026 04:39:24 GMT
 learn_updated_at: 2026-11-15T18:35:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/device-security/compliance/create-policy
 sha256: cc60226018bbed79e4f160368a9a623ab095728cb947b812c060634a48fb7144
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Create device compliance policies in Microsoft Intune - Microsoft Intune
 

@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/entra/identity/enterprise-apps/f5-big-ip-headers-easy-button
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "MS6faQMYXUBXeFh85ZozEJJX7TI="
+etag: "H4FXQIbuo8LrccHix2P7EnVC19k="
 last_modified: Mon, 07 Dec 2026 09:54:06 GMT
 learn_updated_at: 2026-12-07T08:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/enterprise-apps/f5-big-ip-headers-easy-button
 sha256: 279a1c64bf5182f87a8ce5566237e5cea232b72982e4fb0373191a571726d764
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Configure F5 BIG-IP Easy Button for Header-based SSO - Microsoft Entra ID
 

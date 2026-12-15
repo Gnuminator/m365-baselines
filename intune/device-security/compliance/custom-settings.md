@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/intune/device-security/compliance/custom-settings
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "+ugggTIsjRgPUVCKKs4a0JPeU1s="
+etag: "9TpWZuVbuN5JNcNZ5VcEY6hxINw="
 last_modified: Fri, 04 Dec 2026 02:39:04 GMT
 learn_updated_at: 2026-11-09T18:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/device-security/compliance/custom-settings
 sha256: 7ce40b44d8421e4318cd97f83aa6b6693a617951b0e0a9d0fb27b868784ad5b1
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Use custom compliance settings in Microsoft Intune - Microsoft Intune
 

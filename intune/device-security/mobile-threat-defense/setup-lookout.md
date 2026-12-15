@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/intune/device-security/mobile-threat-defense/setup-lookout
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "dM9dpO8JpXZrCjeEUsdnubXJTAs="
+etag: "aFn6XH4XRZy1oUVeheGMdthqdmA="
 last_modified: Fri, 04 Dec 2026 08:29:41 GMT
 learn_updated_at: 2026-07-01T22:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/device-security/mobile-threat-defense/setup-lookout
 sha256: dead2ea6d63b3901a92186f0de4ea95fee14be99b512ef7acab92f33695763d6
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Set up Lookout Mobile Endpoint Security with Microsoft Intune - Microsoft Intune
 

@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/azure/sentinel/automation/playbook-triggers-actions
 read_on: 2026-12-14
 checked_on: 2026-12-14
-etag: "KbJeg20hV6+7HaAB0F2c5cpI/Nk="
+etag: "+uUDXXczuULswU4FEDUTkO4DYDE="
 last_modified: Sat, 05 Dec 2026 09:19:50 GMT
 learn_updated_at: 2026-12-05T08:32:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/azure/sentinel/automation/playbook-triggers-actions

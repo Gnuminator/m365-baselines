@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/autopilot/manual-registration
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "5jokQuYV0bycpxzxlsXbXvTrKMU="
+etag: "fdIqhnax27iLBuJG40TMlBiZ5SE="
 last_modified: Fri, 04 Dec 2026 08:23:08 GMT
 learn_updated_at: 2026-11-12T23:35:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/autopilot/manual-registration
 sha256: baa76b129949b70443c6a0fe3a440c2811f359484a5b0d8b73c6646ebc960e6d
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Manual Registration of Devices for Windows Autopilot
 

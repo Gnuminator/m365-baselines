@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/entra/identity/hybrid/connect/harden-update-ad-fs-pingfederate
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "WjrJgFbGG2krCfTMUg1EVMJ+FnE="
+etag: "55dzRyXjOFdSoMqqmbnQ3JZACiQ="
 last_modified: Tue, 08 Dec 2026 08:43:38 GMT
 learn_updated_at: 2026-12-08T08:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/hybrid/connect/harden-update-ad-fs-pingfederate
 sha256: e926eb2cbb36027b12463f7395640b4102c59d9b99bd02a39a10915b60307a67
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Hardening updates for Microsoft Entra Connect Sync - Microsoft Entra ID
 

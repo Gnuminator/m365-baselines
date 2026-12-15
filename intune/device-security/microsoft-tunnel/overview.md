@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/intune/device-security/microsoft-tunnel/overview
 read_on: 2026-12-14
 checked_on: 2026-12-14
-etag: "gJz1WbvUW32v9jlP8Vd2J5vdUcw="
+etag: "gRAjZTOsMytvgnHVS10X3VVTcN0="
 last_modified: Fri, 04 Dec 2026 07:02:17 GMT
 learn_updated_at: 2026-07-01T22:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/device-security/microsoft-tunnel/overview

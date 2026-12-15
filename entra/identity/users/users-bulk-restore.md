@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/entra/identity/users/users-bulk-restore
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "go0Ys+xmW7Oi0Ubz+76ZTDY8EBs="
+etag: "sy+fFDwR1u3zlbCo9rKnCqGT1PA="
 last_modified: Mon, 07 Dec 2026 10:42:26 GMT
 learn_updated_at: 2026-12-07T08:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/users/users-bulk-restore
 sha256: 541f05c4ccbd7c5947b76bf44134f4edce9fdfa1919eeb0a33a1f5d296503f0e
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Bulk restore deleted users in the Azure portal - Microsoft Entra ID
 

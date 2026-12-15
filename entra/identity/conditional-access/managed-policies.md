@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/entra/identity/conditional-access/managed-policies
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "m0RZ72Ancyy3nxEntjgan/t5mDU="
+etag: "/c8w3k22ZXCEL0DL4WGCP38mI88="
 last_modified: Sat, 05 Dec 2026 08:45:02 GMT
 learn_updated_at: 2026-11-04T08:39:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/conditional-access/managed-policies
 sha256: f64a8bf3a2c7cd063794ff30ae936f05f474ee813968d5e29ec3be62f15e58b0
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Microsoft-Managed Conditional Access Policies for Enhanced Security - Microsoft Entra ID
 

@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/entra/identity/monitoring-health/howto-analyze-activity-logs-log-analytics
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "JEzJyKBT4oeSHxi5lSbwe5YbfIk="
+etag: "0VYYCLuVUAraHNPA777naqXM7BQ="
 last_modified: Sat, 05 Dec 2026 09:54:33 GMT
 learn_updated_at: 2026-02-28T06:10:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/monitoring-health/howto-analyze-activity-logs-log-analytics
 sha256: bfad3af42369b9f465fb0418f8cfa3c701be09dbf08c064b56e8c9de41ddf32e
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Analyze activity logs using Log Analytics - Microsoft Entra ID
 

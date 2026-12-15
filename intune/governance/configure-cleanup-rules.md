@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/intune/governance/configure-cleanup-rules
 read_on: 2026-12-14
 checked_on: 2026-12-14
-etag: "1P4MkFvlPdbT0VyhJJHypVqQzpU="
+etag: "Px2iypuhxYTsFm44niaPbkQdgrs="
 last_modified: Fri, 04 Dec 2026 06:02:37 GMT
 learn_updated_at: 2026-07-01T22:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/governance/configure-cleanup-rules

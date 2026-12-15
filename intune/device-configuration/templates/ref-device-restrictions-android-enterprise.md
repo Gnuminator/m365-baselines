@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/intune/device-configuration/templates/ref-device-restrictions-android-enterprise
 read_on: 2026-12-14
 checked_on: 2026-12-14
-etag: "1VtT09s/oTkL2bp41pw4rXrlnAs="
+etag: "iMoP8tC1nD5aAMhDWn1HWoh4Y10="
 last_modified: Fri, 04 Dec 2026 05:02:49 GMT
 learn_updated_at: 2026-12-03T23:33:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/device-configuration/templates/ref-device-restrictions-android-enterprise

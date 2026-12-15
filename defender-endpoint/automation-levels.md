@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/defender-endpoint/automation-levels
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "QWveuzuIIPfOahcDY6gHwtkDNpU="
+etag: "kq0saPvlvJvh12KR9yxadpfjU+g="
 last_modified: Mon, 14 Dec 2026 09:06:30 GMT
 learn_updated_at: 2026-12-14T08:35:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/defender-endpoint/automation-levels

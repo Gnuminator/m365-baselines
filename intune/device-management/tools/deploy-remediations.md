@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/intune/device-management/tools/deploy-remediations
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "ZaQelUPeSkm5wFI1YJI5tnuAC9M="
+etag: "QIi3Pm7ZHrNjmgdKIkmSQ25xWic="
 last_modified: Fri, 04 Dec 2026 02:50:46 GMT
 learn_updated_at: 2026-11-14T08:36:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/device-management/tools/deploy-remediations
 sha256: 5180b8aa3dfffb61025dfc3ee27f52808bf2fc0a3390639b818bb7bb5ee2b02b
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Use Remediations to Detect and Fix Support Issues - Microsoft Intune
 

@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/entra/identity/hybrid/cloud-sync/how-to-attribute-mapping
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "TfUyVYVI9w+U5nJtr+ABA1Dyh44="
+etag: "Zd6YRoWL05qzUQJdZX+vcn35ZcI="
 last_modified: Tue, 08 Dec 2026 17:44:33 GMT
 learn_updated_at: 2026-12-08T08:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/hybrid/cloud-sync/how-to-attribute-mapping
 sha256: fb74f9d3959de76919419962dfe77c9c05e4e44aa281daa18a3083454d927448
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Attribute mapping in Microsoft Entra Cloud Sync - Microsoft Entra ID
 

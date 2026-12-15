@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/entra/identity/monitoring-health/how-to-view-applied-conditional-access-policies
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "BfTQYnOBWQLQpHQ6wRcUReIaWD0="
+etag: "jGA0Vcle6dbg5FLzpfBm3eMZyLk="
 last_modified: Mon, 07 Dec 2026 09:55:32 GMT
 learn_updated_at: 2026-12-07T08:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/monitoring-health/how-to-view-applied-conditional-access-policies
 sha256: 1547b5c2698caf7b0dd4d317b5b6262c82011633fa9f8118839c4334b6c41441
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Conditional Access and Microsoft Entra activity logs - Microsoft Entra ID
 

@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/defender-xdr/investigate-users
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "oj2WvWMalkTz2tqEqGeAY6yuQD8="
+etag: "7LlTsogdoQBBA5xaW589kdECDts="
 last_modified: Sat, 05 Dec 2026 09:03:51 GMT
 learn_updated_at: 2026-12-05T08:32:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/defender-xdr/investigate-users
 sha256: c2145a115020e67f69bf6c24a7e14482774d3bae108d67c1bff32ea82a8ab018
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Investigate Identities - Microsoft Defender XDR
 

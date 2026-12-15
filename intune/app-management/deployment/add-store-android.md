@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/intune/app-management/deployment/add-store-android
 read_on: 2026-12-14
 checked_on: 2026-12-14
-etag: "Mmve2tAomsHQeycr5qktV9wT/rw="
+etag: "9y3RaPTyJDxLWVnXKl9G002pw2o="
 last_modified: Fri, 04 Dec 2026 08:23:24 GMT
 learn_updated_at: 2026-11-17T23:35:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/app-management/deployment/add-store-android

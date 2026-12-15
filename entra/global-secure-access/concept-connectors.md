@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/entra/global-secure-access/concept-connectors
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "/RlmpIvO5M9uh5BCu4d+hHkhbeg="
+etag: "uMTerBr58P06RYCVaKZW50ECEew="
 last_modified: Sat, 05 Dec 2026 08:51:27 GMT
 learn_updated_at: 2026-09-28T07:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/global-secure-access/concept-connectors
 sha256: 872e885c62f523a2a450e298e951af7e65dcbbf0ebeae92107f3000c2f5b0cf1
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Microsoft Entra Private Network Connectors - Global Secure Access
 

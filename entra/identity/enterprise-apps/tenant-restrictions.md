@@ -1,12 +1,12 @@
 ---
 source: https://learn.microsoft.com/entra/identity/enterprise-apps/tenant-restrictions
-read_on: 2026-12-14
-checked_on: 2026-12-14
-etag: "ZP7ZQmjwQdnHs3jvwSi4HS+dCLM="
+read_on: 2026-12-15
+checked_on: 2026-12-15
+etag: "pPagjk92BVxmlaxS4jPccVX4kB4="
 last_modified: Mon, 07 Dec 2026 08:45:02 GMT
 learn_updated_at: 2026-12-07T08:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/enterprise-apps/tenant-restrictions
-sha256: 3aca6c5412960525a286f683e235093b9d2edd006d12f41669fe328a77b9e306
+sha256: d09b60ead9b8f5fe520f1ff64ce7ace8e4779357d0b9bdc4d391d13a210f4e6f
 fetcher: baseline_fetch/2
 licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
@@ -225,7 +225,7 @@ Following the recommendation from Google, Microsoft client apps ignore user cert
 
 For such environments that can't break and inspect traffic to add the tenant restrictions parameters onto the header, other features of Microsoft Entra ID can provide protection. The following list provides more information on such Microsoft Entra features.
 
-- [Conditional Access: Only allow use of managed/compliant devices](/en-us/mem/intune/protect/conditional-access-intune-common-ways-use#device-based-conditional-access)
+- [Conditional Access: Only allow use of managed/compliant devices](/en-us/mem/intune/protect/conditional-access-intune-common-ways-use#device -based-conditional-access)
 - [Conditional Access: Manage access for guest/external users](/en-us/microsoft-365/security/office-365-security/identity-access-policies-guest-access)
 - [B2B Collaboration: Restrict outbound rules by Cross-tenant access for the same tenants listed in the parameter "Restrict-Access-To-Tenants"](../../external-id/cross-tenant-access-settings-b2b-collaboration)
 - [B2B Collaboration: Restrict invitations to B2B users to the same domains listed in the "Restrict-Access-To-Tenants" parameter](../../external-id/allow-deny-list)

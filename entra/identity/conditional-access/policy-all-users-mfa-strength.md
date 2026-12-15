@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/entra/identity/conditional-access/policy-all-users-mfa-strength
 read_on: 2026-12-14
 checked_on: 2026-12-14
-etag: "X2wqF/lO15CQTlgHxNi5cv9e4uk="
+etag: "liiuG9sQ/pCnqTrepmAI55OwkDs="
 last_modified: Sat, 05 Dec 2026 08:45:04 GMT
 learn_updated_at: 2026-03-25T05:05:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/conditional-access/policy-all-users-mfa-strength

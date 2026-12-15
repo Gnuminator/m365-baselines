@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/intune/device-management/actions/update-cellular-data-plan
 read_on: 2026-12-14
 checked_on: 2026-12-14
-etag: "vuOtGxBPH0rbISOFD/2vOtcnXYA="
+etag: "LXs9Ka1pGCfRJl85+0F4qXrGPzM="
 last_modified: Wed, 09 Dec 2026 05:06:22 GMT
 learn_updated_at: 2026-12-08T23:35:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/device-management/actions/update-cellular-data-plan

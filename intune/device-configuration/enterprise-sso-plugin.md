@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/intune/device-configuration/enterprise-sso-plugin
 read_on: 2026-12-14
 checked_on: 2026-12-14
-etag: "aepz3yhrCjmufkiwfOtv7SMTWlI="
+etag: "7riBJ90t7RHW7BhGCDitm2jBdwY="
 last_modified: Fri, 04 Dec 2026 21:23:17 GMT
 learn_updated_at: 2026-11-12T23:35:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/device-configuration/enterprise-sso-plugin

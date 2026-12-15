@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/defender-for-identity/vpn-integration
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "D7cUYiJwSyBKYrmb0Am0Kas6yyo="
+etag: "oWYgoslRuH7HANo1TYSHkQAU05o="
 last_modified: Sat, 05 Dec 2026 09:22:49 GMT
 learn_updated_at: 2026-08-19T17:35:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/defender-for-identity/vpn-integration
 sha256: 1c6ae186b4583880c5364462d6d5f61d4f8a73fee3470fadf42b502094f7cb8a
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Integrate VPN with Microsoft Defender for Identity - Microsoft Defender for Identity
 

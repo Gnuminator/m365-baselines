@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/entra/id-governance/privileged-identity-management/pim-how-to-change-default-settings
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "9HivJ/MTiKOKuNYRiJyeJyAFBwA="
+etag: "jgyDX+WZ+Hv3KZbQx+B1YfihcVo="
 last_modified: Sat, 05 Dec 2026 08:55:19 GMT
 learn_updated_at: 2026-04-24T05:08:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/id-governance/privileged-identity-management/pim-how-to-change-default-settings
 sha256: ee44f9840d82bfd4f40ea155fe6321c30cb48b09b312f2a38a99d3dc00e1831c
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Configure Microsoft Entra role settings in PIM - Microsoft Entra ID Governance
 

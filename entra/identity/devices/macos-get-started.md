@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/entra/identity/devices/macos-get-started
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "vwboUaCVw1B7NmXEAmJEolQfsIU="
+etag: "mHE5VohUvLobmUaSsPXJyqdMa84="
 last_modified: Tue, 08 Dec 2026 09:58:31 GMT
 learn_updated_at: 2026-12-08T08:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/devices/macos-get-started
 sha256: c5c21214d4d58912ecba8fa3ba69a8e98eccc07040c6bae24c63d35ebb757abf
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Add Your Work or School Account to a macOS Device - Microsoft Entra ID
 

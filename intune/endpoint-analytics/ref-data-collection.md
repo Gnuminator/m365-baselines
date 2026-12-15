@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/intune/endpoint-analytics/ref-data-collection
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "tti/8NcdokEnLrsa3TO9k9UrWW4="
+etag: "PVD7V4MYjgwAxn0Ux/7SE6giUN4="
 last_modified: Fri, 04 Dec 2026 21:45:46 GMT
 learn_updated_at: 2026-04-29T12:36:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/endpoint-analytics/ref-data-collection
 sha256: 898197b7cbbd5a1a6e1e64abedabd0ea94450d9313ad9326f66a662a04032d75
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Endpoint Analytics Data Collection - Microsoft Intune
 

@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/autopilot/tutorial/pre-provisioning/azure-ad-join-technician-flow
 read_on: 2026-12-14
 checked_on: 2026-12-14
-etag: "y6pzYsrVDRuoGrsodYu4fDGTUtY="
+etag: "gFOss8CagYka1L2fT/j5gXDYZb0="
 last_modified: Fri, 04 Dec 2026 18:51:09 GMT
 learn_updated_at: 2026-11-30T18:35:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/autopilot/tutorial/pre-provisioning/azure-ad-join-technician-flow

@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/intune/app-management/configuration/configure-managed-home-screen
 read_on: 2026-12-14
 checked_on: 2026-12-14
-etag: "DwHYPoFx6B70R1Ahivm3q1OnQYE="
+etag: "GsjY8Vetj1hVOLsZi5gubhHPih8="
 last_modified: Fri, 04 Dec 2026 08:43:52 GMT
 learn_updated_at: 2026-12-03T23:33:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/app-management/configuration/configure-managed-home-screen

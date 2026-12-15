@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/defender-xdr/advanced-hunting-query-builder-results
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "GdxXgbEUvn619wa1C+ZjYc5uj7E="
+etag: "8blvmN+kHGDMtRXTIlJQFMhhXbU="
 last_modified: Mon, 14 Dec 2026 12:32:23 GMT
 learn_updated_at: 2026-12-14T08:35:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/defender-xdr/advanced-hunting-query-builder-results

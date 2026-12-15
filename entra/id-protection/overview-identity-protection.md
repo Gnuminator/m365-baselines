@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/entra/id-protection/overview-identity-protection
 read_on: 2026-12-14
 checked_on: 2026-12-14
-etag: "sxqyPJJY1X/S2j7ALK6hc4tX2ZI="
+etag: "QiLvJInGcAkZpdDGttPLF/fEjzI="
 last_modified: Tue, 08 Dec 2026 08:46:05 GMT
 learn_updated_at: 2026-12-08T08:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/id-protection/overview-identity-protection

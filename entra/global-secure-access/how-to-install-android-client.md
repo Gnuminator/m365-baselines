@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/entra/global-secure-access/how-to-install-android-client
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "eOVftzjLJmQ599dTsKYrxf2oupQ="
+etag: "1XjKpTPN4fWyxUDNZ7ZvxJdrws4="
 last_modified: Sat, 05 Dec 2026 09:07:16 GMT
 learn_updated_at: 2026-12-05T08:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/global-secure-access/how-to-install-android-client
 sha256: 2cc5a676ef19444936edd0f69b4e77f22d9c72527f06ad05da505d6fe8dac354
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Install the Global Secure Access Client for Android - Global Secure Access
 

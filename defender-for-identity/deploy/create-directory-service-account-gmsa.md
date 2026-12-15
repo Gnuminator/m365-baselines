@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/defender-for-identity/deploy/create-directory-service-account-gmsa
 read_on: 2026-12-14
 checked_on: 2026-12-14
-etag: "Ianu5F+EU/y2wSbNFNzRU8rKZMM="
+etag: "navKTR4Xp0m4ora4Np8PfpCRG5s="
 last_modified: Sat, 05 Dec 2026 09:22:40 GMT
 learn_updated_at: 2026-08-11T07:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/defender-for-identity/deploy/create-directory-service-account-gmsa

@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/defender-xdr/identity-security/identity-security-overview
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "TSxHsq0j2El/LvX6alVuuxhMVP0="
+etag: "0lVb+qC+MeYoUbop9Ki2pxy3c4Q="
 last_modified: Sat, 05 Dec 2026 09:04:59 GMT
 learn_updated_at: 2026-12-05T08:32:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/defender-xdr/identity-security/identity-security-overview
 sha256: d7368996359dac62bf5bc8fe74d6fcb4cdb14d59c1234ad1f8a7e48f12a2ca3f
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Microsoft Defender Identity Security Overview - Microsoft Defender XDR
 

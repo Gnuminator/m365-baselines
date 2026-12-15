@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/entra/identity/authentication/howto-password-ban-bad-on-premises-operations
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "wvewfzqBXkMVcY1BwzJJLlP41RY="
+etag: "vIL/5VyEtCDSHNGWD/7SjSp3Bfg="
 last_modified: Sat, 05 Dec 2026 08:51:52 GMT
 learn_updated_at: 2026-02-13T06:06:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/authentication/howto-password-ban-bad-on-premises-operations
 sha256: 2b1b7a4121793d3b16ff9af9ffdec241a7d364516f0830c5df0794414a5d473c
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Enable on-premises Microsoft Entra Password Protection - Microsoft Entra ID
 

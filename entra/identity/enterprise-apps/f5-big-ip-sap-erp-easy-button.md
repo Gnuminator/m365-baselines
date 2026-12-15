@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/entra/identity/enterprise-apps/f5-big-ip-sap-erp-easy-button
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "19drLL6G0+tNB84DsmbzgFpDmp0="
+etag: "0PIIiD76id0u650HwIzIsFqlWn4="
 last_modified: Mon, 07 Dec 2026 09:54:13 GMT
 learn_updated_at: 2026-12-07T08:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/enterprise-apps/f5-big-ip-sap-erp-easy-button
 sha256: 628e6f3dab2f165b42032aef3a3839ee980a00650f2ac2d8301c2793d2e48f7a
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Configure F5 BIG-IP Easy Button for SSO to SAP ERP - Microsoft Entra ID
 

@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/entra/identity/app-proxy/application-proxy-configure-for-claims-aware-applications
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "b9N4RZN4hrTZGdRnEByKLp3dW7I="
+etag: "byFvND8SvhaM7QVPk9iw8QWpPWg="
 last_modified: Sat, 05 Dec 2026 09:52:41 GMT
 learn_updated_at: 2026-03-26T05:04:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/app-proxy/application-proxy-configure-for-claims-aware-applications
 sha256: f70d4687327f224ef00704e54711af9883908681ae2bca2a14c3ce731791ee36
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Claims-aware apps - Microsoft Entra application proxy - Microsoft Entra ID
 

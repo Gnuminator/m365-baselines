@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/intune/app-management/configuration/microsoft-365-policies
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "i0sRL7dEipmiRQ/4TsFR4OySjxw="
+etag: "6GL7bH17sr3kZ3fOPSMaW2RYcD4="
 last_modified: Fri, 04 Dec 2026 08:23:22 GMT
 learn_updated_at: 2026-11-11T08:32:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/app-management/configuration/microsoft-365-policies
 sha256: c3dca0795d81b38b7e416790914679fab5d930a580dc7451360f23bb0c9cef37
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Policies for Microsoft 365 Apps - Microsoft Intune
 

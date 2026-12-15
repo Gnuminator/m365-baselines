@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/entra/identity/users/groups-change-type
 read_on: 2026-12-14
 checked_on: 2026-12-14
-etag: "8UcNheKJ9wNF6QY1u2ge6bNkmQs="
+etag: "2Z64LfLKmbfapV+wmP1L1wGh2bI="
 last_modified: Sat, 05 Dec 2026 09:59:05 GMT
 learn_updated_at: 2026-07-02T07:46:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/users/groups-change-type
 sha256: 886e2574710a5c96c70020595808d6c263e9094023606a95463c2eb542d688ef
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Change Static Groups to Dynamic Membership Groups - Microsoft Entra ID
 

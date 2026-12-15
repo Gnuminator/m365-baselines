@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/intune/device-updates/windows/monitor-quality-updates
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "T+D24iDmw+opuyRt+5TUmB9hGwc="
+etag: "C+d4yoA3BE4x8TDNT6F8QhjxKr4="
 last_modified: Fri, 04 Dec 2026 08:29:50 GMT
 learn_updated_at: 2026-04-09T22:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/device-updates/windows/monitor-quality-updates
 sha256: f3c5abe2087324917616aba527d8ef8d3f5191504cdcd0e37ebf37f1ac9a1fed
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Reports for Windows Quality Update Policies - Microsoft Intune
 

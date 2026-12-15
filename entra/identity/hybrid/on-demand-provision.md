@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/entra/identity/hybrid/on-demand-provision
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "RSem82Ikm0+WI8ln01xEZX2hJgA="
+etag: "idNMMjE2xrthP9y6XLEGTRRijpg="
 last_modified: Sat, 05 Dec 2026 09:54:23 GMT
 learn_updated_at: 2026-06-15T17:40:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/hybrid/on-demand-provision
 sha256: 925646d8fda8afd75d7426de37bd3215a5d1db95fd17159a22c55c13e421716d
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # On-demand provisioning using cloud sync - Microsoft Entra ID
 

@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/defender-endpoint/configure-device-connectivity
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "aHTVjb0ZooG7bmlAdGqOtsgabzE="
+etag: "SCHSc9mej+JATB3gv9BwLPzkqVQ="
 last_modified: Fri, 04 Dec 2026 03:55:26 GMT
 learn_updated_at: 2026-11-17T23:36:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/defender-endpoint/configure-device-connectivity
 sha256: 417b6b12066c5b51ccec510789045b04b26cfcce420d41d701d178c05fffaee6
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Onboard devices using streamlined connectivity for Microsoft Defender for Endpoint - Microsoft Defender for Endpoint
 

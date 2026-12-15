@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/intune/fundamentals/get-started
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "qqqSdS59mjCQFUohvzZdLveLoH0="
+etag: "Eua+ZrldE5S5rTAUPVb+csQ9oJI="
 last_modified: Fri, 04 Dec 2026 21:45:52 GMT
 learn_updated_at: 2026-11-17T23:35:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/fundamentals/get-started
 sha256: c5186e7ac14f49b9ae4481c34fa9271beab189c376aa4ace2b8595f46124e396
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Get Started with Microsoft Intune - Microsoft Intune
 

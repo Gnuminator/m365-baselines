@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/entra/identity/authentication/concept-authentication-security-questions
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "mDr2/waXuW822AlqATa0QhveJsw="
+etag: "9wTnjqOGopnk3L1ti4t7ZJ+5h8Q="
 last_modified: Sat, 05 Dec 2026 09:52:50 GMT
 learn_updated_at: 2026-02-18T18:31:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/authentication/concept-authentication-security-questions
 sha256: df5a5a1e781e699e39f57ed42a7512953ba77f597396c7f540c117ee64d7b8d2
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Security questions authentication method - Microsoft Entra ID
 

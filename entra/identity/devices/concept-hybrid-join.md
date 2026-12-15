@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/entra/identity/devices/concept-hybrid-join
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "QimhgeDnEnJs5+g6yCt8FtqTfG0="
+etag: "OiUCQFzntsnpP3DIufLFyqxI+nI="
 last_modified: Tue, 08 Dec 2026 09:08:11 GMT
 learn_updated_at: 2026-12-08T08:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/devices/concept-hybrid-join
 sha256: 502c87ce2fdfbdcd1dee0cca02a5ba01cdbe81132696b1fb5c69f17b97da8342
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # What is a Microsoft Entra hybrid joined device? - Microsoft Entra ID
 

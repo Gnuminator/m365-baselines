@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/intune/device-configuration/certificates/pkcs-profiles
 read_on: 2026-12-14
 checked_on: 2026-12-14
-etag: "WtRpGqAG3VPtTfDlXSVANgePw2w="
+etag: "RG2fxGPtS4YreE9hN6RTLCn/EO4="
 last_modified: Fri, 04 Dec 2026 06:58:55 GMT
 learn_updated_at: 2026-08-07T07:33:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/device-configuration/certificates/pkcs-profiles

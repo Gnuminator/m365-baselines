@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/entra/identity/hybrid/user-source-of-authority-guidance
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "ZfAlkVUnbCfcMHu9rMSMQZpsPY4="
+etag: "Yc5ITZHkUf1LnoJcIZ1KWtncPrw="
 last_modified: Tue, 08 Dec 2026 08:48:02 GMT
 learn_updated_at: 2026-12-08T08:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/hybrid/user-source-of-authority-guidance
 sha256: c6272fb7551cf0541506dda4f8fdce035ea7fc88b9b7427b4403069e1caa6ed3
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Guidance for using user Source of Authority (SOA) in Microsoft Entra ID - Microsoft Entra ID
 

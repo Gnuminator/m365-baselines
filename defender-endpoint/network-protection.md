@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/defender-endpoint/network-protection
 read_on: 2026-12-14
 checked_on: 2026-12-14
-etag: "7uLIdMdai68xwrYFsyzG/fPxq/s="
+etag: "bx4Nf/SrZRNfeZ/E1dSTtm9dhcc="
 last_modified: Mon, 14 Dec 2026 09:16:20 GMT
 learn_updated_at: 2026-12-14T08:35:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/defender-endpoint/network-protection

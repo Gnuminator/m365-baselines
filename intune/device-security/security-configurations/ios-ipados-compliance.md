@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/intune/device-security/security-configurations/ios-ipados-compliance
 read_on: 2026-12-14
 checked_on: 2026-12-14
-etag: "uk2tjqgpqQ3gGXNq4q7GOdutixk="
+etag: "teJhC6gwz/las4b1bDicB+ziu9w="
 last_modified: Fri, 04 Dec 2026 08:29:46 GMT
 learn_updated_at: 2026-10-22T07:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/device-security/security-configurations/ios-ipados-compliance

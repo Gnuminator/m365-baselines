@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/entra/identity/enterprise-apps/configure-authentication-for-federated-users-portal
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "Nd24oPRgvO/tCI1cLMzNlvaGD/k="
+etag: "iu+ekcZJk/0nAZSaVbtFyjT1FSU="
 last_modified: Sat, 05 Dec 2026 09:53:40 GMT
 learn_updated_at: 2026-03-25T11:04:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/enterprise-apps/configure-authentication-for-federated-users-portal
 sha256: 8c3501437d2529582e34ae26947d36f40a49bf1a4628a4704ca744073e4b90fa
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Configure sign-in auto-acceleration - Microsoft Entra ID
 

@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/azure/sentinel/datalake/sentinel-mcp-chatgpt-claude-connector
 read_on: 2026-12-14
 checked_on: 2026-12-14
-etag: "z13lf54r5me5f7XZzE6i4RYgeFs="
+etag: "IWT0cuVhmQMgnYuwnF/KL0TnAEg="
 last_modified: Sat, 05 Dec 2026 09:20:05 GMT
 learn_updated_at: 2026-12-05T08:32:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/azure/sentinel/datalake/sentinel-mcp-chatgpt-claude-connector

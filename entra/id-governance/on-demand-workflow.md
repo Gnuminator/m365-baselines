@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/entra/id-governance/on-demand-workflow
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "pzSVOTvtc8gdGih9dSO/AS0VlCU="
+etag: "+PPPrUdnGBz8h0//KzH/Trwfin0="
 last_modified: Sat, 05 Dec 2026 09:51:18 GMT
 learn_updated_at: 2026-04-09T05:04:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/id-governance/on-demand-workflow
 sha256: 378de961d80f38d353b2773432f77e24bd027ab91b6b3ed35c7b21e080b07a40
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Run a workflow on-demand - Microsoft Entra ID Governance
 

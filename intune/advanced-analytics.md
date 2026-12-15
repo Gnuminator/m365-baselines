@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/intune/advanced-analytics
 read_on: 2026-12-14
 checked_on: 2026-12-14
-etag: "4/o7wL6KA0imTmxVP54qobR4+pE="
+etag: "5OcJUJTviPzsy7cd2vhdijKOHII="
 last_modified: Fri, 04 Dec 2026 08:23:18 GMT
 learn_updated_at: 2026-11-17T18:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/advanced-analytics/

@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/entra/identity/hybrid/connect/how-to-connect-sync-whatis
 read_on: 2026-12-14
 checked_on: 2026-12-14
-etag: "kzUO8N3fy6TmbzjD74xDpSWP5AY="
+etag: "VrNqpil2sYSt+mrHXpHcqJOncxE="
 last_modified: Tue, 08 Dec 2026 09:57:55 GMT
 learn_updated_at: 2026-12-08T08:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/hybrid/connect/how-to-connect-sync-whatis
 sha256: 1b5ab4dd3e13719860f0ae736d1c3a1a83de15993c49a696ea7acfab390f287c
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Understand Microsoft Entra Connect Sync - Microsoft Entra ID
 

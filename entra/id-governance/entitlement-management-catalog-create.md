@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/entra/id-governance/entitlement-management-catalog-create
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "uYDhdjbWjl7F3BhLXi97gce+ld4="
+etag: "qv7MUJYVmRvW+hwHQDm6TVMGV7Q="
 last_modified: Tue, 08 Dec 2026 08:39:17 GMT
 learn_updated_at: 2026-12-08T08:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/id-governance/entitlement-management-catalog-create
 sha256: 01e4afcd155af6211c9bcfa177b255ea357c8f243c80c73c8da8ae01b9e9f136
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Create and manage a catalog of resources in entitlement management - Microsoft Entra ID Governance
 

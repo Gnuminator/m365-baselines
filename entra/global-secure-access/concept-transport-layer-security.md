@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/entra/global-secure-access/concept-transport-layer-security
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "ua9eoCbzXuq9hDF+WsGBZcLYc68="
+etag: "W/7KSaL29oI2hxYNLt1r2wfws9A="
 last_modified: Sat, 05 Dec 2026 09:50:36 GMT
 learn_updated_at: 2026-12-05T08:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/global-secure-access/concept-transport-layer-security
 sha256: 6313ba1e48229be37eecf01f8874458ff39e23f83bdbb9c560d71011e9f94966
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # What is Transport Layer Security Inspection? - Global Secure Access
 

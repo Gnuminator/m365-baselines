@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/entra/identity/authentication/concept-authentication-default-enablement
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "ceQ8Hjg8ze6feHQinL/CUGzze7Y="
+etag: "T858we1ODsBF1D3bBwRKn/FwVfU="
 last_modified: Sat, 05 Dec 2026 09:52:49 GMT
 learn_updated_at: 2026-05-14T22:18:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/authentication/concept-authentication-default-enablement
 sha256: 2ea0591431c029dbfd0a6a0c1d092f48bb15e96e70c0b40b5948a3bf1252b216
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Protecting authentication methods in Microsoft Entra ID - Microsoft Entra ID
 

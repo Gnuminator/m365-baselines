@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/entra/identity/users/groups-assign-sensitivity-labels
 read_on: 2026-12-14
 checked_on: 2026-12-14
-etag: "bVyzmDYOlyxYry1HOasRv3XOiHA="
+etag: "L23kLv+zzBm3M8fpXSx76QEDGZA="
 last_modified: Sat, 05 Dec 2026 09:46:58 GMT
 learn_updated_at: 2026-04-03T05:04:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/users/groups-assign-sensitivity-labels
 sha256: ddcf6b84ff3043e68d65d8b90161608623898705224cc6df7531a4d0ada88cd5
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Assign sensitivity labels to groups - Microsoft Entra ID
 

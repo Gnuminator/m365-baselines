@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/entra/identity/users/groups-bulk-download
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "7MPX00o4KePVXYwW53QvEKz7lK0="
+etag: "l50pQrwIUhmL1giiL+LFhunIibs="
 last_modified: Sat, 05 Dec 2026 09:59:05 GMT
 learn_updated_at: 2026-03-25T05:05:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/users/groups-bulk-download
 sha256: 0ed2b868f617383a6fdc0985237fb2b7f8b00ea8b4aa2983f148ebaa77ed293f
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Download a list of groups in the Azure portal - Microsoft Entra ID
 

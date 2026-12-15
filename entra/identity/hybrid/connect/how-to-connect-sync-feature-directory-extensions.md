@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/entra/identity/hybrid/connect/how-to-connect-sync-feature-directory-extensions
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "0aMgCy0LFgbyfjA8Gpk/UdAxN6U="
+etag: "/ZTdG//59vcGQLzlIm3wMOUfUto="
 last_modified: Sat, 05 Dec 2026 09:02:21 GMT
 learn_updated_at: 2026-02-26T18:16:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/hybrid/connect/how-to-connect-sync-feature-directory-extensions
 sha256: 6a6bb1fa4ee758c5890b280e21c69c9a6ece71e70383557395cd20e531e494bc
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Microsoft Entra Connect Sync: Directory extensions - Microsoft Entra ID
 

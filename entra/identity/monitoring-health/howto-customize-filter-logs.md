@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/entra/identity/monitoring-health/howto-customize-filter-logs
 read_on: 2026-12-14
 checked_on: 2026-12-14
-etag: "9LyJBSTj5sx1RhIstk7QdZ4HQgk="
+etag: "5sXa8aZtSQqj1iKILFBZss3gBZo="
 last_modified: Sat, 05 Dec 2026 08:50:30 GMT
 learn_updated_at: 2026-02-26T06:11:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/monitoring-health/howto-customize-filter-logs

@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/defender-cloud-apps/app-governance-get-started
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "oNhccOb3s4CCk8pNy8v0ru9Xg1Y="
+etag: "pworXwmfbQaIyw3yPSI5EU8FT6g="
 last_modified: Mon, 14 Dec 2026 13:37:51 GMT
 learn_updated_at: 2026-12-14T08:35:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/defender-cloud-apps/app-governance-get-started

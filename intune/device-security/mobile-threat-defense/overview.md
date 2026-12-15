@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/intune/device-security/mobile-threat-defense/overview
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "DUJjJTOlmfa66LcGHOHbQ2DJe0w="
+etag: "z/GtwxaIcntaGLnoG6na0P26TkQ="
 last_modified: Fri, 04 Dec 2026 08:29:40 GMT
 learn_updated_at: 2026-07-01T22:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/device-security/mobile-threat-defense/overview
 sha256: 3cf1cf2bf3f633aee65e73ce613407163d76ad44b7d6a2990dd3021316f5bde0
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Mobile Threat Defense with Microsoft Intune - Microsoft Intune
 

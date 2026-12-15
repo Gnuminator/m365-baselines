@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/intune/fundamentals/assign-licenses
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "LfmqFWDPPDIUahQZvuz4GoRpHt8="
+etag: "yBJp9CHnkqGbSG2irKK0pNgZvh4="
 last_modified: Fri, 04 Dec 2026 04:39:45 GMT
 learn_updated_at: 2026-12-03T08:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/fundamentals/assign-licenses
 sha256: cd739f63cef6acc8f9ed7301324d07298a16d17b22f06a7bb852161d74451008
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Assign Microsoft Intune Licenses - Microsoft Intune
 

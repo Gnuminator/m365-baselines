@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/entra/identity/conditional-access/concept-assignment-network
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "soCfEzT9Oc7jf+3w8tHbCeA+hQU="
+etag: "MIgrHDiQcybRB+8zc6ewSJiW/Y8="
 last_modified: Sat, 05 Dec 2026 09:10:02 GMT
 learn_updated_at: 2026-04-02T05:12:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/conditional-access/concept-assignment-network
 sha256: 2422ff9994a92695c802dac1a5474d99e66d18f6266d3adedcb0f461d39fad8b
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Conditional Access Policy: Using Network Signals - Microsoft Entra ID
 

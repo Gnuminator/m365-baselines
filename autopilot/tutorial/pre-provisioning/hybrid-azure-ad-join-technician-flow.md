@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/autopilot/tutorial/pre-provisioning/hybrid-azure-ad-join-technician-flow
 read_on: 2026-12-14
 checked_on: 2026-12-14
-etag: "tOlb9Ds4iD2y/xwVuF4SCAYuzOI="
+etag: "pLPGA4b2HJVMOI4JiiSsuLDiD5w="
 last_modified: Fri, 04 Dec 2026 08:23:14 GMT
 learn_updated_at: 2026-02-05T18:36:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/autopilot/tutorial/pre-provisioning/hybrid-azure-ad-join-technician-flow

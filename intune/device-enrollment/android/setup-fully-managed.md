@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/intune/device-enrollment/android/setup-fully-managed
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "88tP2tvF+LMRBHRQjCwX+aNTniI="
+etag: "FixCTeVdAoWPGnF6+DRBrNai9AE="
 last_modified: Fri, 04 Dec 2026 05:52:15 GMT
 learn_updated_at: 2026-11-16T23:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/device-enrollment/android/setup-fully-managed
 sha256: c2425a0692196dfa6a2c07c44ae3d088d74e2d16f2b5d19b2660ad264cdb8011
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Set up enrollment for Android Enterprise fully managed devices - Microsoft Intune
 

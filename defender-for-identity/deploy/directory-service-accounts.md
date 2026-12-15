@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/defender-for-identity/deploy/directory-service-accounts
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "NNeqZI+MuoMmV8cfF5cK8pU4rtI="
+etag: "3EuaRwKO2OaKfxjMiJrspay2Vds="
 last_modified: Sat, 05 Dec 2026 09:22:41 GMT
 learn_updated_at: 2026-11-17T18:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/defender-for-identity/deploy/directory-service-accounts
 sha256: d5d4f69bc230fdea8e181e31f5ab39672fe62d11c837f972d0b0716505643a33
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Directory Service Accounts for Microsoft Defender for Identity - Microsoft Defender for Identity
 

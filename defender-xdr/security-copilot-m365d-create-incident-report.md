@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/defender-xdr/security-copilot-m365d-create-incident-report
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "CoIoEdtaCSYxCoqPITTN9BWMrTI="
+etag: "LYJo5weBsZK8HA3VU4oho+rMSvU="
 last_modified: Sat, 05 Dec 2026 09:24:04 GMT
 learn_updated_at: 2026-12-05T08:32:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/defender-xdr/security-copilot-m365d-create-incident-report
 sha256: 9dda7dc7c9d4556c16a5a229ec4cb61947b27d27cdc33ad860119babd648b24e
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Create incident reports with Microsoft Copilot in Microsoft Defender - Microsoft Defender XDR
 

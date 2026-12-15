@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/entra/identity/multi-tenant-organizations/cross-tenant-synchronization-overview
 read_on: 2026-12-14
 checked_on: 2026-12-14
-etag: "ydro9pR5nh+FvduVOCwGVNd5c0M="
+etag: "mwjLFWI0j4Dg/o+qoBm09FeF7Rg="
 last_modified: Sat, 05 Dec 2026 08:55:42 GMT
 learn_updated_at: 2026-11-04T18:39:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/multi-tenant-organizations/cross-tenant-synchronization-overview

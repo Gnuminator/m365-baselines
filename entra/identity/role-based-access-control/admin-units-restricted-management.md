@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/entra/identity/role-based-access-control/admin-units-restricted-management
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "jP/qNd7su1Sv0IiiuceTlEqV4ks="
+etag: "2oS0CmtzwWOnHcg9eWvWxZsn684="
 last_modified: Thu, 10 Dec 2026 23:39:01 GMT
 learn_updated_at: 2026-12-10T23:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/role-based-access-control/admin-units-restricted-management
 sha256: 6bba43d73784112c50d7031c87e05e63e9191758d0e1aa242a5d6139e35a6150
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Restricted management administrative units in Microsoft Entra ID - Microsoft Entra ID
 

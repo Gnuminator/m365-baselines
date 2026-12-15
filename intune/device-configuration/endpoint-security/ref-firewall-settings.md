@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/intune/device-configuration/endpoint-security/ref-firewall-settings
 read_on: 2026-12-14
 checked_on: 2026-12-14
-etag: "GmhGGDcg6Vkc87AsU8eo8AUqUhs="
+etag: "gglU+VY7AWgph3+8u62pIv7ml7c="
 last_modified: Fri, 04 Dec 2026 04:39:06 GMT
 learn_updated_at: 2026-07-01T22:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/device-configuration/endpoint-security/ref-firewall-settings

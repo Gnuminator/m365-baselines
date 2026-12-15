@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/entra/identity/monitoring-health/scenario-health-sign-ins-saml-auth
 read_on: 2026-12-14
 checked_on: 2026-12-14
-etag: "COl7lKPD+1UmNTqqBfvQtreLF+4="
+etag: "6l//lBHwB73DHaPHmjMBPq2pR2Y="
 last_modified: Mon, 07 Dec 2026 09:56:14 GMT
 learn_updated_at: 2026-12-07T08:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/monitoring-health/scenario-health-sign-ins-saml-auth

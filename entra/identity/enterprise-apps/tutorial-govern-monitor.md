@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/entra/identity/enterprise-apps/tutorial-govern-monitor
 read_on: 2026-12-14
 checked_on: 2026-12-14
-etag: "iDvqqAFe4rLlG0Q6E4YdYzCs9/4="
+etag: "a4ATAzwPebIyEOp+9KgpfvR0U1Y="
 last_modified: Mon, 07 Dec 2026 09:55:06 GMT
 learn_updated_at: 2026-12-07T08:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/enterprise-apps/tutorial-govern-monitor

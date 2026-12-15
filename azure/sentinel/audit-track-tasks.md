@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/azure/sentinel/audit-track-tasks
 read_on: 2026-12-14
 checked_on: 2026-12-14
-etag: "fQfldSbwXg+wOdwtJ/r9FzF6rzk="
+etag: "3+esx4yW6lvHC+nqDr4s2uDHFnk="
 last_modified: Sat, 05 Dec 2026 09:19:48 GMT
 learn_updated_at: 2026-12-05T08:32:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/azure/sentinel/audit-track-tasks

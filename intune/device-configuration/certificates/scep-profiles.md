@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/intune/device-configuration/certificates/scep-profiles
 read_on: 2026-12-14
 checked_on: 2026-12-14
-etag: "V9U3/4kPiZkHNQGmvWZ2t56KFxY="
+etag: "R/C3OILP39R9E1A41uy3KMqQhoM="
 last_modified: Fri, 04 Dec 2026 04:33:02 GMT
 learn_updated_at: 2026-11-16T23:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/device-configuration/certificates/scep-profiles

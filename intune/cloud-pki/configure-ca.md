@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/intune/cloud-pki/configure-ca
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "m4SO1ESzthwyKjycZuOAdE2aDro="
+etag: "X18hMMf5ggbb0eBIIdyqd1ItZFk="
 last_modified: Fri, 11 Dec 2026 00:28:55 GMT
 learn_updated_at: 2026-12-10T23:35:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/cloud-pki/configure-ca
 sha256: 27450f2913c5a853954d129da51090f5c9b4dcee7d10e1fa706e88174246d139
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Configure Microsoft Cloud PKI Root and Issuing CA for Microsoft Intune - Microsoft Intune
 

@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/entra/identity/authentication/how-to-deploy-phishing-resistant-passwordless-authentication
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "LnwY1UClmI6TRbs/fEinlq4egKM="
+etag: "EEoYFfXXts2wSnTY5jpMhOHQv8E="
 last_modified: Mon, 07 Dec 2026 18:57:04 GMT
 learn_updated_at: 2026-12-07T18:41:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/authentication/how-to-deploy-phishing-resistant-passwordless-authentication
 sha256: 5d6c771ca3120e9555b836f702020ded4fc4de5551521a46b45a2b5fa630ba0a
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Plan a phishing-resistant passwordless authentication deployment in Microsoft Entra ID - Microsoft Entra ID
 

@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/entra/identity/role-based-access-control/admin-units-members-dynamic
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "25USOGIdYedwPIzb7G/nEr/rzU4="
+etag: "lpb5gKD1MGyRQ433ltvc6mFdwsQ="
 last_modified: Sat, 05 Dec 2026 09:54:43 GMT
 learn_updated_at: 2026-02-19T23:10:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/role-based-access-control/admin-units-members-dynamic
 sha256: bf5fc59a73900f369f5c9f709d9bb896da669a3eac8a96735ffcb22b3dfad074
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Manage users or devices for an administrative unit with rules for dynamic membership groups - Microsoft Entra ID
 

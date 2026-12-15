@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/entra/identity/users/groups-dynamic-tutorial
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "3PsM8kEORV+XUbVia1CpyyPb4Ko="
+etag: "A1DbYq5HpMEJE1ABsDh7RPjGz60="
 last_modified: Sat, 05 Dec 2026 09:59:06 GMT
 learn_updated_at: 2026-07-02T07:46:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/users/groups-dynamic-tutorial
 sha256: b9b6ed9b05316775a1b0bcadbbb6b420cea6bfdab46feee9114bb8962622e606
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Add users to a dynamic group - Microsoft Entra ID
 

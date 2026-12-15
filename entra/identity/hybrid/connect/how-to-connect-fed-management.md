@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/entra/identity/hybrid/connect/how-to-connect-fed-management
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "YgeNGSRxoTLHN9xLxfaLcciiDNk="
+etag: "JXytwFl68JtK0jR3fEb5vFJJt4M="
 last_modified: Sat, 05 Dec 2026 09:54:05 GMT
 learn_updated_at: 2026-02-26T18:16:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/hybrid/connect/how-to-connect-fed-management
 sha256: fcc3a4f4f514bdb60e842701bf89fbf5ae52d6b370bf151e1f1e1b22dc21ae0e
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Microsoft Entra Connect - AD FS management and customization - Microsoft Entra ID
 

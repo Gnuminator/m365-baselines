@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/intune/device-management/reports/export-graph-apis
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "o1GKifpvVv7cebTWFrbRT6mv/IE="
+etag: "RpiIoHRmlIStdDVV8pdUeo12JR8="
 last_modified: Fri, 04 Dec 2026 04:21:28 GMT
 learn_updated_at: 2026-11-09T18:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/device-management/reports/export-graph-apis
 sha256: a5189d0ecc6f154ed5931bbe32ea9c8127b733fa1a10c3340819bb6f9fd972b9
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Use Graph APIs to Export Intune Reports - Microsoft Intune
 

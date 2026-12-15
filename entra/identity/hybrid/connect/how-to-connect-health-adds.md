@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/entra/identity/hybrid/connect/how-to-connect-health-adds
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "8LpDNH5JmmqQMPUXkeYKfyRSUzQ="
+etag: "NfaVzGVUGA+jD0RKiC/NW7sLAvo="
 last_modified: Sat, 05 Dec 2026 09:54:06 GMT
 learn_updated_at: 2026-09-18T12:45:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/hybrid/connect/how-to-connect-health-adds
 sha256: 7a09800273854c5b91ebcc5cc867b30bef9406ea40dcd5cc0ad8cd57a8de0afd
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Using Microsoft Entra Connect Health with AD DS - Microsoft Entra ID
 

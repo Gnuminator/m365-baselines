@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/intune/fundamentals/advanced-capabilities
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "0ao68z92mV2m92v6GtGdyPRKB1s="
+etag: "Qy0iI8bdyaUTrv5SiWBQOzm/ufk="
 last_modified: Fri, 04 Dec 2026 04:19:11 GMT
 learn_updated_at: 2026-11-12T23:35:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/fundamentals/advanced-capabilities
 sha256: f99c9b6981eec6836a962689d04e077bb442f0aa04a44e54628810e76042d5bd
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Microsoft Intune advanced capabilities - Microsoft Intune
 

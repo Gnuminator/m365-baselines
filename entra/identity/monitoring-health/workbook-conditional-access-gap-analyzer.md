@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/entra/identity/monitoring-health/workbook-conditional-access-gap-analyzer
 read_on: 2026-12-14
 checked_on: 2026-12-14
-etag: "JeywKGgnsiflCHe6o+FLSjzvCjA="
+etag: "H/nUSDbs++TaHyLhW7t4xwK2n5M="
 last_modified: Mon, 07 Dec 2026 08:58:32 GMT
 learn_updated_at: 2026-12-07T08:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/monitoring-health/workbook-conditional-access-gap-analyzer

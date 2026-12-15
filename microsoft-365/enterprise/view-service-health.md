@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/microsoft-365/enterprise/view-service-health
 read_on: 2026-12-14
 checked_on: 2026-12-14
-etag: "Fr/iHvzTTC3JbWyr0TWkr9d1Ay0="
+etag: "3RxU5Ih0uCyABvZD5xwkeYBzew0="
 last_modified: Fri, 04 Dec 2026 04:02:26 GMT
 learn_updated_at: 2026-10-30T14:36:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/microsoft-365/enterprise/view-service-health?view=o365-worldwide
 sha256: adbd6eb4ed725442781033099d523a1122a459fb04bdfb9afc2120d2429c1d14
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # How to check Microsoft 365 service health - Microsoft 365 Enterprise
 

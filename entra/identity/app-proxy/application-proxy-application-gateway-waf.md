@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/entra/identity/app-proxy/application-proxy-application-gateway-waf
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "E3FE2eEwV1rPIQSmgMhCCFSQDIo="
+etag: "tndPZnEyff+uu6st/SW80KGE/NM="
 last_modified: Sat, 05 Dec 2026 09:52:40 GMT
 learn_updated_at: 2026-03-25T22:09:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/app-proxy/application-proxy-application-gateway-waf
 sha256: 2c2e677662059e54cbfea5830e82b532d48ab8f2897fcf791117261f3d414b87
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Use Application Gateway WAF to protect your application - Microsoft Entra ID
 

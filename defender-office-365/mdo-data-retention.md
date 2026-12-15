@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/defender-office-365/mdo-data-retention
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "ewGujPj1DXBP0X4ynhFZ+Cfbhd0="
+etag: "xafLkh4VzUyFZVXB35dLHzJrhtQ="
 last_modified: Mon, 14 Dec 2026 09:02:32 GMT
 learn_updated_at: 2026-12-14T08:35:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/defender-office-365/mdo-data-retention

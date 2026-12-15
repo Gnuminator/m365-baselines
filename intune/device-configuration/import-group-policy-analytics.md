@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/intune/device-configuration/import-group-policy-analytics
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "IVwzxz9xoOqc2zkqZPORfBae0I4="
+etag: "+wX3d7cio9ajw6lvGGL6TNv2zF0="
 last_modified: Fri, 04 Dec 2026 08:29:01 GMT
 learn_updated_at: 2026-11-11T08:32:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/device-configuration/import-group-policy-analytics
 sha256: 26da22c224753174983f54469fc530f392fa2966aef7186f628eb0e070b431e7
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Use Microsoft Intune to import and analyze group policies - Microsoft Intune
 

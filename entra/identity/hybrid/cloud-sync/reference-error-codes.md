@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/entra/identity/hybrid/cloud-sync/reference-error-codes
 read_on: 2026-12-14
 checked_on: 2026-12-14
-etag: "hWRxevO/5ftlO+lZ8Ex8qMq6EY4="
+etag: "sH9sd27+SPn8xSjsxK4w3lmMbMM="
 last_modified: Tue, 08 Dec 2026 12:54:20 GMT
 learn_updated_at: 2026-12-08T08:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/hybrid/cloud-sync/reference-error-codes

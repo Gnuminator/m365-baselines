@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/defender-cloud-apps/cloud-discovery-policies
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "+TctDb2cSd1cmkrad1LXPwIrZFk="
+etag: "TSqBKEbVQ8S72ZqhHA0+59oF5lc="
 last_modified: Mon, 14 Dec 2026 08:47:47 GMT
 learn_updated_at: 2026-12-14T08:35:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/defender-cloud-apps/cloud-discovery-policies

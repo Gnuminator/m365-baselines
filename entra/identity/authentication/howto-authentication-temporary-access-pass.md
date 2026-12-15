@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/entra/identity/authentication/howto-authentication-temporary-access-pass
 read_on: 2026-12-14
 checked_on: 2026-12-14
-etag: "YK0twpH2nZCgVgHeGBajgsPGNR4="
+etag: "fJuWKU3W8zvIxYKz7F1NMfXeExQ="
 last_modified: Sat, 05 Dec 2026 08:40:26 GMT
 learn_updated_at: 2026-12-02T18:52:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/authentication/howto-authentication-temporary-access-pass

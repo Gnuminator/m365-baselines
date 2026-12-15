@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/microsoft-365/admin/manage/message-center
 read_on: 2026-12-14
 checked_on: 2026-12-14
-etag: "DuMO3jL4GBotleYcy7w1pboOW/M="
+etag: "lh0Q4mY47BAKwhtZxnW2vaIZeF0="
 last_modified: Fri, 11 Dec 2026 21:39:16 GMT
 learn_updated_at: 2026-12-11T21:36:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/microsoft-365/admin/manage/message-center?view=o365-worldwide
 sha256: b0e16ebfe7439d396e81dee2aabae29763b19892513d94ce9ffaf5a6208b701d
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Prepare for Microsoft 365 updates with Message center - Microsoft 365 admin
 

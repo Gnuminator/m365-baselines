@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/intune/device-management/actions
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "m/gNUZuy7L7LtnaYLviPSF3kmGc="
+etag: "csEiiydgPAsSpc8cRAtOSvdhqN8="
 last_modified: Wed, 09 Dec 2026 00:24:02 GMT
 learn_updated_at: 2026-12-08T23:35:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/device-management/actions/
 sha256: 2d6e114b2a8923e2d0b4838376b48cf5807b37614895d748d4087ed1d1a65546
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Device Actions - Wipe, Lock, Locate, and More - Microsoft Intune
 

@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/intune/app-management/deployment/manage-provisioning-profiles-ios
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "joKBMxri9Ur8p38QYLn1/lNkW3g="
+etag: "KkoOopJaDUcj65gvqlSJWqhO6mo="
 last_modified: Fri, 04 Dec 2026 21:39:17 GMT
 learn_updated_at: 2026-11-12T23:35:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/app-management/deployment/manage-provisioning-profiles-ios
 sha256: d26e537e45587871c03836a75fed890e25c76ef0a27a1a458699cba53fc7fb84
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # iOS/iPadOS App Provisioning Profiles in Microsoft Intune - Microsoft Intune
 

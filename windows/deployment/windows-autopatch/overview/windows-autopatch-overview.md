@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/windows/deployment/windows-autopatch/overview/windows-autopatch-overview
 read_on: 2026-12-14
 checked_on: 2026-12-14
-etag: "nJ5lwTpYUNAho0dOqZPRdbLCtnM="
+etag: "z5aaiNVPKrU+iPaQxI1SXPWY6lE="
 last_modified: Fri, 04 Dec 2026 04:31:34 GMT
 learn_updated_at: 2026-09-29T16:59:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/windows/deployment/windows-autopatch/overview/windows-autopatch-overview
 sha256: a2a44c94bf8814de5522deb56db443432612725bf5086c33b68d3b5f5ca1bd88
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # What is Windows Autopatch?
 

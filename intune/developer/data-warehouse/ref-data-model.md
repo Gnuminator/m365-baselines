@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/intune/developer/data-warehouse/ref-data-model
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "fx9SRYhhoWm2K3njZveWo7hYyp8="
+etag: "QGQ9WDzBF8dAMLVwVt5oOMD/agk="
 last_modified: Fri, 04 Dec 2026 04:21:53 GMT
 learn_updated_at: 2026-07-01T22:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/developer/data-warehouse/ref-data-model
 sha256: 8ed898005cc5cb789461dd1183e5d7ce13421c796b5974f98fc860caf0a4060a
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Data Warehouse Data Model - Microsoft Intune
 

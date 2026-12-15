@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/intune/device-security/security-configurations/android-fully-managed
 read_on: 2026-12-14
 checked_on: 2026-12-14
-etag: "MkjkXdOwh+lZAgiP9ygC00yScdc="
+etag: "1t1SiYuVcQDmj+O13kE9mfI+ux8="
 last_modified: Fri, 04 Dec 2026 21:45:41 GMT
 learn_updated_at: 2026-07-01T22:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/device-security/security-configurations/android-fully-managed

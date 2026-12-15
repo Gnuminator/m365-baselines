@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/entra/identity/hybrid/connect/tshoot-connect-pass-through-authentication
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "VHY/Vajhv54BFdvf4D4bgiGC4fs="
+etag: "0LWMtBxdiWUEaypcx2cwqTJDJuY="
 last_modified: Sat, 05 Dec 2026 09:54:20 GMT
 learn_updated_at: 2026-02-26T18:16:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/hybrid/connect/tshoot-connect-pass-through-authentication
 sha256: 7d4379ecd51af6c48803ff3caeb920b907fcbeab9d77ec4a7bd35200d28254b5
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Microsoft Entra Connect: Troubleshoot Pass-through Authentication - Microsoft Entra ID
 

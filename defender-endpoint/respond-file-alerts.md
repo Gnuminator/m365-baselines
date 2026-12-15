@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/defender-endpoint/respond-file-alerts
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "ejpOgQdTc759d53BGTots2S2tZQ="
+etag: "LZsV5tssbnkoMiVf4Uui7NbsTCM="
 last_modified: Mon, 14 Dec 2026 09:02:38 GMT
 learn_updated_at: 2026-12-14T08:35:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/defender-endpoint/respond-file-alerts

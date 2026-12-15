@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/entra/identity/authentication/how-to-mfa-server-migration-utility
 read_on: 2026-12-14
 checked_on: 2026-12-14
-etag: "rz90bRcG3wHzj+MA2TxZmTWP2Lo="
+etag: "QCuFcr4+5YCzE92Py8t/aV10hj8="
 last_modified: Sat, 05 Dec 2026 09:52:59 GMT
 learn_updated_at: 2026-03-27T05:06:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/authentication/how-to-mfa-server-migration-utility

@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/troubleshoot/mem/intune/device-enrollment/troubleshoot-windows-enrollment-errors
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "pkj+qlDJc5ZX4mviY+xbIa7ppVs="
+etag: "vHMhznoPFd0ULdr71cNxWlkutyU="
 last_modified: Fri, 04 Dec 2026 13:10:02 GMT
 learn_updated_at: 2026-04-17T22:03:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/troubleshoot/mem/intune/device-enrollment/troubleshoot-windows-enrollment-errors
 sha256: 0a831a5303bbd824078f471c710cd6f85946edcaf180545fc5ed5e1369fa6abf
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Troubleshooting Windows device enrollment problems in Intune - Intune
 

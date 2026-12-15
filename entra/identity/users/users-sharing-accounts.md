@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/entra/identity/users/users-sharing-accounts
 read_on: 2026-12-14
 checked_on: 2026-12-14
-etag: "EoYT8jRJAMS4hx7L79M3YE87bR0="
+etag: "Li/dx4gcyqv3Ezq/3APjbawhKxY="
 last_modified: Mon, 07 Dec 2026 09:33:14 GMT
 learn_updated_at: 2026-12-07T08:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/users/users-sharing-accounts
 sha256: 19b329edc5c41d4f0c05f0919916ed10f91e17bec347726c8098aa6b9c784f93
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Sharing accounts and credentials - Microsoft Entra ID
 

@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/intune/app-management/deployment/add-microsoft-store
 read_on: 2026-12-14
 checked_on: 2026-12-14
-etag: "No+LAhVaKjtfJ2wGxS6AVGHCyic="
+etag: "yfHrwAMMMqP6v1uehxv8IsX47XQ="
 last_modified: Fri, 04 Dec 2026 04:50:37 GMT
 learn_updated_at: 2026-11-12T23:35:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/app-management/deployment/add-microsoft-store

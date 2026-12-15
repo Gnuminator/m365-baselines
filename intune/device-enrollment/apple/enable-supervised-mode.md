@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/intune/device-enrollment/apple/enable-supervised-mode
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "KWY+7NIxuVEYFM6nA4znyweQbas="
+etag: "CErIyTR7zSYFe756uu9fXmMUZnY="
 last_modified: Fri, 04 Dec 2026 21:45:11 GMT
 learn_updated_at: 2026-11-12T23:35:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/device-enrollment/apple/enable-supervised-mode
 sha256: 120c21384b06b4a659b57c21f594820c31d6a10fb188f095f97d91cfff20c863
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Turn on iOS/iPadOS supervised mode with Microsoft Intune - Microsoft Intune
 

@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/entra/identity/authentication/tutorial-password-policy-overview-frequently-asked-questions
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "Y8ShracroJwEtXiY66DNlpaxn8M="
+etag: "FUNEj6hDV0hXvE7B0yGLEOKB5Vc="
 last_modified: Sat, 05 Dec 2026 09:53:10 GMT
 learn_updated_at: 2026-06-15T17:40:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/authentication/tutorial-password-policy-overview-frequently-asked-questions
 sha256: c22ac1639f9fea898e8a4873a95d67ad10c7cc19899f66c1e73ecceeb8210660
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Password Policy Overview and Frequently Asked Questions - Microsoft Entra ID
 

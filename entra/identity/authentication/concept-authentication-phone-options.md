@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/entra/identity/authentication/concept-authentication-phone-options
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "KnZGkKuN3E6gd9VbO+qLpugXHd0="
+etag: "XXpwebUqihT6vUsz/8bLYdVCcfc="
 last_modified: Sat, 05 Dec 2026 09:04:51 GMT
 learn_updated_at: 2026-02-13T06:06:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/authentication/concept-authentication-phone-options
 sha256: c1eb3e75be2b156d0e1114b64da783d4a91b6b6a15d8580533aaf02e537f197e
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Voice call authentication method - Microsoft Entra ID
 

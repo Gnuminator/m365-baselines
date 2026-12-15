@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/intune/device-configuration/templates/configure-wdac-hololens
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "cmQBgUHvv17vH/pQal3zML7BRI4="
+etag: "0iF1FmgtAIfM0hvKx0nV2ZHcu4c="
 last_modified: Fri, 04 Dec 2026 08:29:07 GMT
 learn_updated_at: 2026-11-12T23:35:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/device-configuration/templates/configure-wdac-hololens
 sha256: 5c5eaeaafa47c7e7036b62d815fd68dc4d15d54188e0ba80152d76d17dcac2d8
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Use Windows Defender Application Control on HoloLens 2 devices in Microsoft Intune - Microsoft Intune
 

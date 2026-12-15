@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/entra/identity/enterprise-apps/add-application-portal-setup-sso
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "cTDtjjneDbpiNIwuYuaMSUulQj4="
+etag: "uf8e8TpzqwM1pxX8laP1kmoj4wk="
 last_modified: Sat, 05 Dec 2026 09:35:29 GMT
 learn_updated_at: 2026-03-19T17:21:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/enterprise-apps/add-application-portal-setup-sso
 sha256: 0357dd6259d0050739d7313d62f6b44ee9440b0c8aa579580150fae810b99070
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Enable SAML single sign-on for an enterprise application - Microsoft Entra ID
 

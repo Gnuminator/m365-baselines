@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/entra/identity/authentication/concept-mandatory-multifactor-authentication
 read_on: 2026-12-14
 checked_on: 2026-12-14
-etag: "nT1/M2lH9tgTsQBL/Gi9tchrnrQ="
+etag: "+ReGZtr/o9jHfngxWPDQPpnmrHk="
 last_modified: Sat, 05 Dec 2026 08:44:55 GMT
 learn_updated_at: 2026-10-06T17:42:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/authentication/concept-mandatory-multifactor-authentication

@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/entra/identity/devices/howto-vm-sign-in-azure-ad-windows
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "CslV5RfbLCMbO61PNilHtM8Oshc="
+etag: "FG3Gsxj1SV+sj7s6vOh/p8+G9VY="
 last_modified: Sat, 05 Dec 2026 08:46:38 GMT
 learn_updated_at: 2026-11-18T18:36:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/devices/howto-vm-sign-in-azure-ad-windows
 sha256: c493feb96805cee375e04450032c3a17eb3e8d0ef78ccdf613a6291849e5422e
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Sign in to a Windows virtual machine in Azure by using Microsoft Entra ID - Microsoft Entra ID
 

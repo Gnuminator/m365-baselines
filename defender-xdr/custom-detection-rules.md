@@ -1,12 +1,12 @@
 ---
 source: https://learn.microsoft.com/defender-xdr/custom-detection-rules
-read_on: 2026-12-12
-checked_on: 2026-12-12
-etag: "FoL+AtRDcO/+CvnnR7Xd/hPDYPc="
+read_on: 2026-12-15
+checked_on: 2026-12-15
+etag: "HfxXRkdNAIYTfEA0M1jf8lHXVNA="
 last_modified: Mon, 14 Dec 2026 08:45:34 GMT
 learn_updated_at: 2026-12-14T08:35:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/defender-xdr/custom-detection-rules
-sha256: 2ce4a2714121ab7a5cf018718cd0fa2bdb6961611469c948b1a157a957b0e0f1
+sha256: df84907a38dafc3ed3d626392d7ad00792145e1144bee2f158f7868f847ffb3f
 fetcher: baseline_fetch/2
 licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
@@ -84,10 +84,10 @@ To prevent the service from returning too many alerts, each rule can generate on
 To create a custom detection rule by using Defender data, we recommend that the query returns the following columns:
 
 1. `Timestamp` or `TimeGenerated` - This column sets the timestamp for generated alerts. If these columns aren't projected from the KQL, the first and last event time for the generated alert is set according to the lookback window of the detection.
-2. **For Microsoft Defender for Endpoint tables**, include `DeviceId` and `ReportId`columns to ensure that:
+2. **For Microsoft Defender for Endpoint tables**, include `DeviceId` and `ReportId` columns to ensure that:
     - Alerts are tagged with the correct device group scope.
     - Process tree view is built successfully.
-3. **For all other Defender tables**, project `Timestamp` and `ReportId`from the same event to ensure Defender identifies the original event that triggered the alert so that:
+3. **For all other Defender tables**, project `Timestamp` and `ReportId` from the same event to ensure Defender identifies the original event that triggered the alert so that:
     - Alerts are tagged with the correct entity scope (only relevant for organizations that use Defender XDR scopes)
     - Alert timeline view is fully enriched with relevant data.
 4. To map an impacted asset automatically in the wizard, project one of the following columns that contain a strong identifier for an impacted asset:
@@ -315,7 +315,7 @@ Identified entities determine how alerts are grouped into incidents. Make sure t
 
 In the **Alert settings** step, the **Entity mapping** section follows **Alert details** and **Custom details**. It has two parts:
 
-- **Impacted Assets** - Select **Add assets**to add impacted assets that appear in the selected events. You can add the following types of assets:
+- **Impacted Assets** - Select **Add assets** to add impacted assets that appear in the selected events. You can add the following types of assets:
     - User
     - Device
     - Mailbox
@@ -323,7 +323,7 @@ In the **Alert settings** step, the **Entity mapping** section follows **Alert d
     - Azure resource
     - Amazon Web Services resource
     - Google Cloud Platform resource
-- **Related Evidence** - Select **Add entities**to add nonassets that appear in the selected events. The supported entity types are:
+- **Related Evidence** - Select **Add entities** to add nonassets that appear in the selected events. The supported entity types are:
     - Process
     - File
     - Registry value

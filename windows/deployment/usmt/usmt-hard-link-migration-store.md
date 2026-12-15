@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/windows/deployment/usmt/usmt-hard-link-migration-store
 read_on: 2026-12-14
 checked_on: 2026-12-14
-etag: "jgJh9VXHbIHEz/P5vNqlHtiQW3I="
+etag: "7DamaqZJrGuMNqO4ckypML+w1/M="
 last_modified: Sat, 05 Dec 2026 09:00:23 GMT
 learn_updated_at: 2025-06-04T22:40:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/windows/deployment/usmt/usmt-hard-link-migration-store

@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/defender-office-365/submissions-report-messages-files-to-microsoft
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "L2BcD1cxLfq0cjMr0sRyrS6V7kY="
+etag: "45Wh5FI3P3ivcRSkzcYqopLEaMw="
 last_modified: Sat, 05 Dec 2026 08:54:19 GMT
 learn_updated_at: 2026-12-05T08:32:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/defender-office-365/submissions-report-messages-files-to-microsoft
 sha256: 5266bcb8709f4c2f766574b9bb6fce99a4c86eff251dac7ba0c12cac1f09b257
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Report spam, non-spam, phishing, suspicious emails, Teams messages, and files to Microsoft - Microsoft Defender for Office 365
 

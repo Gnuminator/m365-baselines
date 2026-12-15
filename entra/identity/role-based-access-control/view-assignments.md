@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/entra/identity/role-based-access-control/view-assignments
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "dqBAaABXBCbUHG0whyvKlYBDPRY="
+etag: "aHfySuy/z3A86PIqi36kxnk9eFU="
 last_modified: Sat, 05 Dec 2026 09:04:15 GMT
 learn_updated_at: 2026-02-25T06:12:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/role-based-access-control/view-assignments
 sha256: 80a68732d408f92be4e67ddba20b69e14d7a26bb79746f694823472e54155c15
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # List Microsoft Entra role assignments - Microsoft Entra ID
 

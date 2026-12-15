@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/intune/fundamentals/role-based-access-control/multi-admin-approval
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "lrT2NcuzeMdhRZtuHSCfMyZHDo0="
+etag: "qMsU8+N1peWjalVJWcy+4Xi8zzg="
 last_modified: Fri, 04 Dec 2026 07:08:28 GMT
 learn_updated_at: 2026-12-01T18:35:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/fundamentals/role-based-access-control/multi-admin-approval
 sha256: 0a5e37f2db8a99adb712d2d054272fe45525899719139a9fb7156c640538a791
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Use Multi Admin Approval in Intune - Microsoft Intune
 

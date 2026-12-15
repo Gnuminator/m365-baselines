@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/entra/id-protection/howto-export-risk-data
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "aNsSf2+z5m7BdcqkqyIR10Rql9I="
+etag: "iiOJu50NHEPgsN1yyUxoKVqJlFc="
 last_modified: Sat, 05 Dec 2026 09:51:37 GMT
 learn_updated_at: 2026-09-11T22:44:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/id-protection/howto-export-risk-data
 sha256: 5b992a466ca88c747707de6a122d01747103805cffad4c4e602a0e392b2a653b
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Export and use Microsoft Entra ID Protection data - Microsoft Entra ID Protection
 

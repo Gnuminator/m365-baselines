@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/entra/identity/hybrid/connect/how-to-connect-migrate-groups
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "WK8Lce2gKt76uwoZ2+II5FtpDSE="
+etag: "2EtsvRZoQvzYIXsgEYg6fM9t5OQ="
 last_modified: Tue, 08 Dec 2026 15:52:40 GMT
 learn_updated_at: 2026-12-08T08:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/hybrid/connect/how-to-connect-migrate-groups
 sha256: fc76257a1ada1232e035b7231663765557ed29cd92684f512999cc200d7a71f1
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Microsoft Entra Connect: Migrate groups from one forest to another - Microsoft Entra ID
 

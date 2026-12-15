@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/windows/deployment/usmt/usmt-requirements
 read_on: 2026-12-14
 checked_on: 2026-12-14
-etag: "FLYmRwlmi2roI8WBoQdSqebCAws="
+etag: "NHf+PRjly2JbqLGISqQuVFIDGnk="
 last_modified: Fri, 04 Dec 2026 02:33:40 GMT
 learn_updated_at: 2025-06-04T22:40:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/windows/deployment/usmt/usmt-requirements

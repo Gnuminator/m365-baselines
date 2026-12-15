@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/entra/identity/authentication/troubleshoot-sspr-writeback
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "B72Em/zFdNv1IbuO28PTdMlB9Hg="
+etag: "9Hv/xmCsoh1miWeB79pPR0Diutk="
 last_modified: Sat, 05 Dec 2026 09:53:09 GMT
 learn_updated_at: 2026-02-13T06:06:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/authentication/troubleshoot-sspr-writeback
 sha256: 2083140846bd923b9f765e241712340314aae5d24683315ad62c309a3ff9e005
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Troubleshoot self-service password reset writeback - Microsoft Entra ID
 

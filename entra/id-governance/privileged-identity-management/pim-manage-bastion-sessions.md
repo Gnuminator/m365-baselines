@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/entra/id-governance/privileged-identity-management/pim-manage-bastion-sessions
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "U1d5JM2FeqmBbG6BPqK2764XJsI="
+etag: "+t+PkO557El9krUd5A1VMiUXInw="
 last_modified: Sat, 05 Dec 2026 09:51:22 GMT
 learn_updated_at: 2026-11-17T08:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/id-governance/privileged-identity-management/pim-manage-bastion-sessions
 sha256: 9ad6667cfa76469ec00136fb5a6e49b189c93956ff4b42ef13e795420e0d1d30
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Monitor and disconnect Azure Bastion sessions in PIM - Microsoft Entra ID Governance
 

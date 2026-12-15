@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/entra/global-secure-access/how-to-configure-connectors
 read_on: 2026-12-14
 checked_on: 2026-12-14
-etag: "GVdhSk5sQlnbqagz0uCPPJhqFnk="
+etag: "r/acgUU8iulcZ1fcHSnJTdx1GNg="
 last_modified: Sat, 05 Dec 2026 08:49:54 GMT
 learn_updated_at: 2026-09-28T07:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/global-secure-access/how-to-configure-connectors

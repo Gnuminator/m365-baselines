@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/entra/identity/hybrid/cloud-sync/how-to-prerequisites
 read_on: 2026-12-14
 checked_on: 2026-12-14
-etag: "TQ2rBLWyxgxVBfBW8YJhZpxh+/8="
+etag: "qM4bKwltl9SkzToY65L5AcBHOsM="
 last_modified: Tue, 08 Dec 2026 10:19:00 GMT
 learn_updated_at: 2026-12-08T08:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/hybrid/cloud-sync/how-to-prerequisites

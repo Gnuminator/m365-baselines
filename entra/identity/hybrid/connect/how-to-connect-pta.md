@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/entra/identity/hybrid/connect/how-to-connect-pta
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "XCGl9IuybRPbq42dA6du786iRg8="
+etag: "KxSZoDzfqS1eBZtbABVA5UDmAYg="
 last_modified: Tue, 08 Dec 2026 09:46:08 GMT
 learn_updated_at: 2026-12-08T08:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/hybrid/connect/how-to-connect-pta
 sha256: 9bc0c00bedc0f89a5ff0c62ec2718b70985ef088b4d110e3833481c72efe0e4d
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Microsoft Entra Connect: Pass-through Authentication - Microsoft Entra ID
 

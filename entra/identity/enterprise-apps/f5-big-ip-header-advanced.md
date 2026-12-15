@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/entra/identity/enterprise-apps/f5-big-ip-header-advanced
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "7+ux9HM0NdC5Yyq8nGgcR0315a0="
+etag: "R6lta4LAAg+fI1UDlv3/6tGmfBA="
 last_modified: Mon, 07 Dec 2026 09:54:05 GMT
 learn_updated_at: 2026-12-07T08:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/enterprise-apps/f5-big-ip-header-advanced
 sha256: 57c8d8f9a1b648c8adbccb12ca6cc35dccca0aa5e74db4a9620bdd4a25753354
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Configure F5 BIG-IP Access Policy Manager for header-based single sign-on - Microsoft Entra ID
 

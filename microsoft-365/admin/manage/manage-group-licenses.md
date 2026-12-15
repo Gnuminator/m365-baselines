@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/microsoft-365/admin/manage/manage-group-licenses
 read_on: 2026-12-14
 checked_on: 2026-12-14
-etag: "0AZuDAYrTnX2linEnus1uV1ZjwY="
+etag: "wi9PqCuTP85mSmCpYGto/JFrLco="
 last_modified: Fri, 04 Dec 2026 02:36:25 GMT
 learn_updated_at: 2026-10-15T23:36:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/microsoft-365/admin/manage/manage-group-licenses?view=o365-worldwide

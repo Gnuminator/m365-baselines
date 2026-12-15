@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/entra/identity/enterprise-apps/application-sign-in-problem-first-party-microsoft
-read_on: 2026-12-12
-checked_on: 2026-12-12
-etag: "AejUfYBpNb/H97v5uEJrlXUQyaE="
+read_on: 2026-12-15
+checked_on: 2026-12-15
+etag: "CuGFQcI/XvQgqgNkcny6YAmmRaA="
 last_modified: Mon, 07 Dec 2026 09:53:41 GMT
 learn_updated_at: 2026-12-07T08:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/enterprise-apps/application-sign-in-problem-first-party-microsoft
-sha256: c7d5b851f405b7962a8d41e5c41ffc3bc01ee09c50aea9a651e766d8895b9a1d
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: 6174ddaa701fafb0405a4f52587ea2c8cdd878c4a4e492678072beedc5473cb5
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Problems signing in to a Microsoft application - Microsoft Entra ID
 
@@ -41,13 +41,13 @@ Following are some common issues folks run into when their users can't sign in t
     - Make sure the user’s account is **not locked out.**
     - Make sure the **user’s account exists** in Microsoft Entra ID. Check if a user account exists in Microsoft Entra ID
     - Make sure the user’s account is **enabled** for sign-ins. Check a user’s account status
-    - Make sure the user’s **password is not expired or forgotten.**Reset a user’s password or [Enable self-service password reset](../authentication/tutorial-enable-sspr)
+    - Make sure the user’s **password is not expired or forgotten.** Reset a user’s password or [Enable self-service password reset](../authentication/tutorial-enable-sspr)
     - Make sure **multifactor authentication** isn't blocking user access. Check a user’s multifactor authentication status or Check a user’s authentication contact info
     - Make sure a **Conditional Access policy** or **legacy Identity Protection** policy isn't blocking user access. Check a specific Conditional Access policy or Check a specific application’s Conditional Access policy or Disable a specific Conditional Access policy
     - Make sure that a user’s **authentication contact info** is up to date to allow multifactor authentication or Conditional Access policies to be enforced. Check a user’s multifactor authentication status or Check a user’s authentication contact info
 - For **Microsoft** **applications that require a license** (like Office365), here are some specific issues to check once you've ruled out the general issues above:
 
-    - Ensure the user or has a **license assigned.**Check a user’s assigned licenses or Check a group’s assigned licenses
+    - Ensure the user or has a **license assigned.** Check a user’s assigned licenses or Check a group’s assigned licenses
     - If the license is **assigned to a** **static group**, ensure that the **user is a member** of that group. Check a user’s group memberships
     - If the license is **assigned to a** **dynamic group**, ensure that the **dynamic group rule is set correctly**. Check a dynamic group’s membership criteria
     - If the license is **assigned to a** **dynamic group**, ensure that the dynamic group has **finished processing** its membership and that the **user is a member** (this can take some time). Check a user’s group memberships

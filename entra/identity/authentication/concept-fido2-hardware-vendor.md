@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/entra/identity/authentication/concept-fido2-hardware-vendor
 read_on: 2026-12-14
 checked_on: 2026-12-14
-etag: "vi75cWBGUjyaN+JLDsEwojtMhhc="
+etag: "8CUTAGVtT/dyfVvzuiRRFyDI7/I="
 last_modified: Sat, 05 Dec 2026 08:49:16 GMT
 learn_updated_at: 2026-11-18T23:37:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/authentication/concept-fido2-hardware-vendor

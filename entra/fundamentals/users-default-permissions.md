@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/entra/fundamentals/users-default-permissions
 read_on: 2026-12-14
 checked_on: 2026-12-14
-etag: "HuJzEPnzG+UFOYxh3i4+1vPmJ0w="
+etag: "6h9ToOep7VccoVyYS9G/+giZzCA="
 last_modified: Sat, 05 Dec 2026 08:52:45 GMT
 learn_updated_at: 2026-06-23T22:38:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/fundamentals/users-default-permissions

@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/intune/device-management/create-device-categories
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "kb+8TzHQ2JFMNW/L0OiHBDWtTHQ="
+etag: "4grizJ4BGYodTGjtJqvqU7sPrpg="
 last_modified: Fri, 04 Dec 2026 03:30:48 GMT
 learn_updated_at: 2026-11-15T23:38:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/device-management/create-device-categories
 sha256: 7fa2db531d6a35514dd5a04b96274336d5f5bfa7ad1acc5eb471085fade8d7ff
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Create and assign device categories in Microsoft Intune - Microsoft Intune
 

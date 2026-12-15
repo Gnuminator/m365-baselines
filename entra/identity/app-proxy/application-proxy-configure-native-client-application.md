@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/entra/identity/app-proxy/application-proxy-configure-native-client-application
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "8YlvoBImRZuR6M4unHgRIC0UOG4="
+etag: "Rb30rHdkw1d9E7a7N/ky/RyqZNA="
 last_modified: Sat, 05 Dec 2026 09:17:55 GMT
 learn_updated_at: 2026-03-26T05:04:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/app-proxy/application-proxy-configure-native-client-application
 sha256: 9ccb5451b06177373ebf33e560d0f0cf1d0098a9e676c2bd07ef143e8cc4cd70
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Publish native client apps - Microsoft Entra ID
 

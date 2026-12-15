@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/windows-365/enterprise/identity-authentication
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "bXAK7Bg0iGaFW/0PEosPRdwrh90="
+etag: "I0JhPNKSxf5YZwGtVffDxfhWtGc="
 last_modified: Fri, 04 Dec 2026 04:14:41 GMT
 learn_updated_at: 2026-11-17T18:25:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/windows-365/enterprise/identity-authentication
 sha256: 803c15b5ec093714b96853dfe1a84400934352545493e4dc68b3734def89a0ec
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Windows 365 identity and authentication
 

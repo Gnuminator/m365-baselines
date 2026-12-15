@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/intune/device-configuration/settings-catalog/configure-platform-sso-macos
 read_on: 2026-12-14
 checked_on: 2026-12-14
-etag: "D3gMPGYbmZgXtjWvrR1jB8Q0lXM="
+etag: "QOXU0jwxNVInFjtSbnaIHSplxJ8="
 last_modified: Fri, 04 Dec 2026 03:52:17 GMT
 learn_updated_at: 2026-11-12T23:35:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/device-configuration/settings-catalog/configure-platform-sso-macos

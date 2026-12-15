@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/entra/identity/monitoring-health/howto-view-service-principal-creation-with-audit-log-properties
 read_on: 2026-12-14
 checked_on: 2026-12-14
-etag: "5+WV75JHktnw17h2j0kGFuJzI9c="
+etag: "XmocBPu7dnmNtrByFMABAEDWG9c="
 last_modified: Mon, 07 Dec 2026 09:55:51 GMT
 learn_updated_at: 2026-12-07T08:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/monitoring-health/howto-view-service-principal-creation-with-audit-log-properties

@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/entra/identity/managed-identities-azure-resources/how-to-configure-managed-identities
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "DOAiJUrqZt9EoNUqAqIN3Rab09c="
+etag: "NbAKrGN+f9aACEUzLjaizoVg7Hk="
 last_modified: Mon, 07 Dec 2026 09:04:15 GMT
 learn_updated_at: 2026-12-07T08:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/managed-identities-azure-resources/how-to-configure-managed-identities
 sha256: 224858d9ff2ad639486ca4914dce62ce335deaea2ef1addc238ffb1a20cc4ffd
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Configure managed identities on Azure virtual machines (VMs) - Managed identities for Azure resources
 

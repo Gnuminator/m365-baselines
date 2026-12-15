@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/intune/device-enrollment/apple/school-manager
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "HCwhMp+c/VK3DSUQdcOk7E22LHQ="
+etag: "YUoPPCrPUhekUMLKgO6c4ioblQA="
 last_modified: Fri, 04 Dec 2026 08:29:17 GMT
 learn_updated_at: 2026-11-12T23:35:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/device-enrollment/apple/school-manager
 sha256: 2dd87b58728fec0879af977b4bdaf31dc3a61e9207f111530362b8882a1be497
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Apple School Manager Program enrollment for iOS/iPadOS devices - Microsoft Intune
 

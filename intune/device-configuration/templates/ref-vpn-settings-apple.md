@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/intune/device-configuration/templates/ref-vpn-settings-apple
 read_on: 2026-12-14
 checked_on: 2026-12-14
-etag: "cC2zf2r7AWR5NKSNUXoOAWkuqSQ="
+etag: "xjdtEJbj9R7XKMINsTFFizlZUjQ="
 last_modified: Fri, 04 Dec 2026 03:24:58 GMT
 learn_updated_at: 2026-11-15T23:38:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/device-configuration/templates/ref-vpn-settings-apple

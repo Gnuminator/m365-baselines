@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/intune/endpoint-analytics/work-from-anywhere
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "8paZAuEMjM5sO+Kf9tub+p1rM8g="
+etag: "XWIYpQ0JudEB1gae1tgitkrqEE0="
 last_modified: Fri, 04 Dec 2026 08:29:52 GMT
 learn_updated_at: 2026-04-16T16:28:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/endpoint-analytics/work-from-anywhere
 sha256: fe2479c195561f0724d09c758aa68513eeb53607f73c25d615a333cb757e7e11
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Work From Anywhere Report in Endpoint Analytics - Microsoft Intune
 

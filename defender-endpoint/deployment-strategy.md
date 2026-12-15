@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/defender-endpoint/deployment-strategy
 read_on: 2026-12-14
 checked_on: 2026-12-14
-etag: "yHZRf3CHP2te7t6u1ikiZ7JEfnE="
+etag: "PxXqnaabC8p7GV+wwErjuWIv1lw="
 last_modified: Mon, 14 Dec 2026 13:38:47 GMT
 learn_updated_at: 2026-12-14T08:35:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/defender-endpoint/deployment-strategy

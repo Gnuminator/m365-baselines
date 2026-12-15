@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/defender-endpoint/configure-block-at-first-sight-microsoft-defender-antivirus
 read_on: 2026-12-14
 checked_on: 2026-12-14
-etag: "6FaleR5N0K2AYtVQHm6sYAkrR1A="
+etag: "kqJaSw9aTJKGZYMguaY2NNYUj5c="
 last_modified: Sat, 05 Dec 2026 09:21:42 GMT
 learn_updated_at: 2026-12-05T08:32:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/defender-endpoint/configure-block-at-first-sight-microsoft-defender-antivirus

@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/entra/id-protection/howto-identity-protection-configure-notifications
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "5vApV1eLqZPhrLmT2xAA1L+rk64="
+etag: "/4+ekLF0AIfrtXfVzZJS18hxJmU="
 last_modified: Sat, 05 Dec 2026 09:51:37 GMT
 learn_updated_at: 2026-05-28T17:39:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/id-protection/howto-identity-protection-configure-notifications
 sha256: 0dd329dd3717e4aeccfaaba9951985a34b11aa95a651b3bd20a1e8f88e3931ca
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Configure Microsoft Entra ID Protection notifications - Microsoft Entra ID Protection
 

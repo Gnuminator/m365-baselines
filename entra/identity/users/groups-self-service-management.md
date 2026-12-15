@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/entra/identity/users/groups-self-service-management
 read_on: 2026-12-14
 checked_on: 2026-12-14
-etag: "2gvRT19clJB9uLt71jJiOUXJEYI="
+etag: "6e29v3r5fMvabv0Jni5v/FLVMCI="
 last_modified: Sat, 05 Dec 2026 09:19:08 GMT
 learn_updated_at: 2026-04-23T17:30:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/users/groups-self-service-management

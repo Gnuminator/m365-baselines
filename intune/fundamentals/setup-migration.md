@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/intune/fundamentals/setup-migration
 read_on: 2026-12-14
 checked_on: 2026-12-14
-etag: "0y93ceyuDusd61nqWbYlOcY7sv0="
+etag: "uGxthgbfUg4TbH3nJcYzeSg+kok="
 last_modified: Fri, 04 Dec 2026 21:45:56 GMT
 learn_updated_at: 2026-11-12T23:35:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/fundamentals/setup-migration

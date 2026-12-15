@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/intune/device-configuration/endpoint-security/monitor-encryption
 read_on: 2026-12-14
 checked_on: 2026-12-14
-etag: "AevUAibeSxnBUGaDWiA2aPmOdtw="
+etag: "kmWUTsbtByOD6Itnuc0S/0uAlqQ="
 last_modified: Fri, 04 Dec 2026 05:47:32 GMT
 learn_updated_at: 2026-11-11T08:32:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/device-configuration/endpoint-security/monitor-encryption

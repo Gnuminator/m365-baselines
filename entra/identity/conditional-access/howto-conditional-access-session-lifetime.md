@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/entra/identity/conditional-access/howto-conditional-access-session-lifetime
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "b9BvETcB9xpXl30GvrWeX0yZ/Ds="
+etag: "qO6cDCENmoNBi7SNdWESt+idGCA="
 last_modified: Mon, 14 Dec 2026 08:49:45 GMT
 learn_updated_at: 2026-11-30T23:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/conditional-access/howto-conditional-access-session-lifetime

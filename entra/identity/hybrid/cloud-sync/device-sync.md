@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/entra/identity/hybrid/cloud-sync/device-sync
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "NqoXhDemWaCbULMUfMOuZJpabIY="
+etag: "nUaxL7i9XU3vwbde1KRcFqJTrTw="
 last_modified: Tue, 08 Dec 2026 08:44:07 GMT
 learn_updated_at: 2026-12-08T08:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/hybrid/cloud-sync/device-sync
 sha256: 387f2efe8da9f4057cb4e0641dfb19b2e42007a3ed04ff5ecda0315567128c7f
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Configure device sync with Microsoft Entra Cloud Sync - Microsoft Entra ID
 

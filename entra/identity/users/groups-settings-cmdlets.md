@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/entra/identity/users/groups-settings-cmdlets
 read_on: 2026-12-14
 checked_on: 2026-12-14
-etag: "MvHrElxetrFw+9F++5QVQqgoR9w="
+etag: "Glk6DbVAQA4W1Y4wz/6niAhAjVU="
 last_modified: Mon, 07 Dec 2026 09:09:17 GMT
 learn_updated_at: 2026-12-07T08:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/users/groups-settings-cmdlets

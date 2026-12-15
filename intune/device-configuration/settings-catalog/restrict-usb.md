@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/intune/device-configuration/settings-catalog/restrict-usb
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "r6aljK+JfTxtcZldObDEBlEyWhk="
+etag: "DRbTlMIjEGjZiPrrdqKW2dyB+tI="
 last_modified: Fri, 04 Dec 2026 21:44:58 GMT
 learn_updated_at: 2026-07-01T22:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/device-configuration/settings-catalog/restrict-usb
 sha256: 21b4e9be10f44bbde2ca1cad430e3c2b8c891e46a9e430e4d9f0b6d585e20aba
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Restrict USB Devices Using Settings Catalog in Microsoft Intune - Microsoft Intune
 

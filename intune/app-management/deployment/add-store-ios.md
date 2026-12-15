@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/intune/app-management/deployment/add-store-ios
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "iGy++bK8osSaeX93HgDGrDZyDwc="
+etag: "25t/vaGJjA0BxpR3CQaEb63C7+4="
 last_modified: Fri, 04 Dec 2026 04:50:26 GMT
 learn_updated_at: 2026-11-12T23:35:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/app-management/deployment/add-store-ios
 sha256: 9497319f20930a371617aace8c550077be6cd21c5b0f208da3ffde10586637c3
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Add iOS Store Apps to Microsoft Intune - Microsoft Intune
 

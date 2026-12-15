@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/azure/sentinel/automation/authenticate-playbooks-to-sentinel
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "g7tfq0l4PdMnUacABUKZKjrlSQk="
+etag: "MUjiwfCi/NxHDB1BDBEY3O+OhJ8="
 last_modified: Sat, 05 Dec 2026 09:19:49 GMT
 learn_updated_at: 2026-12-05T08:32:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/azure/sentinel/automation/authenticate-playbooks-to-sentinel
 sha256: 7f19f87bb3a40b90b03c2e5fd448c43541b76bff87c2a20a6aad971c17d91c85
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Authenticate playbooks to Microsoft Sentinel
 

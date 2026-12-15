@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/hololens/hololens-enroll-mdm
 read_on: 2026-12-14
 checked_on: 2026-12-14
-etag: "A6Mb/T0vJDOER4Dvm7LAdjZ5RWI="
+etag: "iblI0o+lE7FU5DwrngaUTFjhHoA="
 last_modified: Sat, 12 Dec 2026 16:32:14 GMT
 learn_updated_at: 2025-03-10T05:30:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/hololens/hololens-enroll-mdm

@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/intune/device-enrollment/create-terms-and-conditions
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "x5ue+rZSmnY6/QFYE8eLXN/JHpI="
+etag: "w/DRSyJwY8itNAeT25QOJUcwTXM="
 last_modified: Fri, 04 Dec 2026 08:29:21 GMT
 learn_updated_at: 2026-11-12T08:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/device-enrollment/create-terms-and-conditions
 sha256: d73efea2c2b4516b1fc5b5a4fcd6bd4650fbb5f0d2cb809ae44d2304e93eebfe
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Set terms and conditions in Microsoft Intune - Microsoft Intune
 

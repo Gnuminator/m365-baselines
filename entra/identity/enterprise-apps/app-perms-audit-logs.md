@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/entra/identity/enterprise-apps/app-perms-audit-logs
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "haor+I+Brh0zQUvK1GrGnDWc6mI="
+etag: "KmoqDDF50jM061mWCeb2cmdjLNY="
 last_modified: Mon, 07 Dec 2026 08:37:10 GMT
 learn_updated_at: 2026-12-07T08:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/enterprise-apps/app-perms-audit-logs
 sha256: 789a291b7376ff840734da4de779e61132c9b7234d92560180750289191057b5
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # View Activity logs of application permissions - Microsoft Entra ID
 

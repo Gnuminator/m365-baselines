@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/entra/identity/enterprise-apps/app-gallery-user-provisioning-requirements
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "OwShzQbxQpiFAbL/oHygBbE7iBA="
+etag: "3YjuvwrQXnQ7KI6rGm1agmSfLHE="
 last_modified: Mon, 07 Dec 2026 09:53:34 GMT
 learn_updated_at: 2026-12-07T08:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/enterprise-apps/app-gallery-user-provisioning-requirements
 sha256: f12647451f345135eac5dd4b7f31319656f77f986bfd54f22f87df76e830aede
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # User provisioning requirements for Microsoft Entra App Gallery - Microsoft Entra ID
 

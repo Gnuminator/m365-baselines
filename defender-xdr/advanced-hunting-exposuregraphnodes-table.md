@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/defender-xdr/advanced-hunting-exposuregraphnodes-table
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "qGEu2T3EOYpRCRLSjM2fgO0by7Q="
+etag: "/yu3keGE2co+K8iYWCNlnWZoFuM="
 last_modified: Mon, 14 Dec 2026 10:04:35 GMT
 learn_updated_at: 2026-12-14T08:35:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/defender-xdr/advanced-hunting-exposuregraphnodes-table

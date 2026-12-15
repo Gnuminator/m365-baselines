@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/windows/deployment/update/wufb-reports-overview
 read_on: 2026-12-14
 checked_on: 2026-12-14
-etag: "Qw6NGcYyN0xnuo+lu2SJwc9+MOc="
+etag: "9Nr9BU1Qhxr2CtEMfcoD4NdTdhY="
 last_modified: Fri, 04 Dec 2026 05:10:26 GMT
 learn_updated_at: 2025-10-02T15:02:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/windows/deployment/update/wufb-reports-overview

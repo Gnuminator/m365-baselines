@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/entra/identity/enterprise-apps/tutorial-enforce-secret-standards
 read_on: 2026-12-14
 checked_on: 2026-12-14
-etag: "4Lh/hxWislWnyM4sNDAKXBoyV4M="
+etag: "N/LY45oN4Va9qTum1lKS8g6zudM="
 last_modified: Mon, 07 Dec 2026 09:26:53 GMT
 learn_updated_at: 2026-12-07T08:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/enterprise-apps/tutorial-enforce-secret-standards

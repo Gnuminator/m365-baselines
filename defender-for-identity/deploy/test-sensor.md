@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/defender-for-identity/deploy/test-sensor
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "xuHXli/t1mvc1OAAN+EdbQMx4g4="
+etag: "AlcVQRAFIZIHmf+Yr+MXsfRrXbM="
 last_modified: Sat, 05 Dec 2026 09:22:42 GMT
 learn_updated_at: 2026-10-18T17:35:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/defender-for-identity/deploy/test-sensor
 sha256: a09ccf0f9acfe403f640cfa66df2bfb773a28884bf72c85f4596b11d22f0d8c7
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Validate sensor deployment on domain controllers - Microsoft Defender for Identity
 

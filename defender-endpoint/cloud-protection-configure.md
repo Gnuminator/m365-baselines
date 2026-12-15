@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/defender-endpoint/cloud-protection-configure
 read_on: 2026-12-14
 checked_on: 2026-12-14
-etag: "v/2qHXSa0d+vv8Q+B6xJP2gGdKI="
+etag: "n9LR2wo8Yx6eKYivno8CRTsGHt8="
 last_modified: Fri, 04 Dec 2026 05:44:19 GMT
 learn_updated_at: 2026-11-17T23:36:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/defender-endpoint/cloud-protection-configure

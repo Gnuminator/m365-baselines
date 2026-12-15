@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/entra/identity/monitoring-health/howto-configure-recommendation-email-notifications
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "DNeBbHUAEWrGiGTmi2tLQU90XQo="
+etag: "RU3+mBrgoESJTHUYFZIRFDFlnCI="
 last_modified: Mon, 07 Dec 2026 09:55:39 GMT
 learn_updated_at: 2026-12-07T08:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/monitoring-health/howto-configure-recommendation-email-notifications
 sha256: 9388ac327509413b9af2f4a79dcc4f4940b3f2e4bb49695b8727804e871e7bf5
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # How to configure Microsoft Entra recommendation emails - Microsoft Entra ID
 

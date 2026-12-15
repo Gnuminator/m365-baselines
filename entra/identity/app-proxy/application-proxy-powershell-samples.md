@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/entra/identity/app-proxy/application-proxy-powershell-samples
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "ACr5FAdlVIBQRbmD3lIY18pOdxk="
+etag: "MkKHdDkohhFK666GdWtMYyxa3MI="
 last_modified: Sat, 05 Dec 2026 09:52:44 GMT
 learn_updated_at: 2026-03-25T05:05:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/app-proxy/application-proxy-powershell-samples
 sha256: 40413c263932ace3781a30766f3994417e9af94bb9c65f9cf5879ab042dc6ce1
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # PowerShell samples for Microsoft Entra application proxy - Microsoft Entra ID
 

@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/entra/id-governance/privileged-identity-management/pim-security-wizard
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "Z1ewXTuku5bmFdL1bt6xhZfRqVo="
+etag: "uV6DKwPvGswPRw2vqR9ITBfHj20="
 last_modified: Sat, 05 Dec 2026 09:51:23 GMT
 learn_updated_at: 2026-04-24T05:08:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/id-governance/privileged-identity-management/pim-security-wizard
 sha256: 05996512f8a2734628df393431a31e49e0b0019efa3b83f730f193bf641ea5f3
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Microsoft Entra roles Discovery and insights (preview) in Privileged Identity Management former Security Wizard - Microsoft Entra ID Governance
 

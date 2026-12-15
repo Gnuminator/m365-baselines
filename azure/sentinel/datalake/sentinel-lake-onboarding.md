@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/azure/sentinel/datalake/sentinel-lake-onboarding
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "Zsijrxcof2uRsrcXAlXBAD4/U64="
+etag: "XaBA/Unfa5alUP5tKX9fW/oFJM0="
 last_modified: Sat, 05 Dec 2026 09:20:04 GMT
 learn_updated_at: 2026-12-05T08:32:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/azure/sentinel/datalake/sentinel-lake-onboarding
 sha256: 188b6d1f24803e4f547aa45009d405ffc237c079bf23ab04d532d0d18b0b2664
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Onboard to Microsoft Sentinel Data Lake and Graph - Microsoft Security
 

@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/defender-xdr/advanced-hunting-take-action
 read_on: 2026-12-14
 checked_on: 2026-12-14
-etag: "4VFTNqBFmtBEsRzCKRd0YZW4DFo="
+etag: "VF9k2c9v04f7vtHPFttIQux5sHw="
 last_modified: Mon, 14 Dec 2026 13:40:32 GMT
 learn_updated_at: 2026-12-14T08:35:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/defender-xdr/advanced-hunting-take-action

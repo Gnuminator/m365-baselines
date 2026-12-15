@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/defender-xdr/advanced-hunting-microsoft-defender
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "kd8MHC279haJKK6TrpCW61Vhsto="
+etag: "8yyGDr2eM5tCJqt/knXZfoZ30Ik="
 last_modified: Sat, 05 Dec 2026 08:59:20 GMT
 learn_updated_at: 2026-12-05T08:32:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/defender-xdr/advanced-hunting-microsoft-defender
 sha256: 5ad689d44e87a22f1d0b1dc4034dbdbd2611ed070b6d95f7948eb701efda6e67
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Advanced hunting with Microsoft Sentinel data in Microsoft Defender - Microsoft Defender XDR
 

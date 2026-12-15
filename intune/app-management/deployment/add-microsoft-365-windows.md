@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/intune/app-management/deployment/add-microsoft-365-windows
 read_on: 2026-12-14
 checked_on: 2026-12-14
-etag: "oXbHATui/z/J8DR2O7wCJ1i0s4k="
+etag: "3cr75ighpmZ9+c5jkjbf/wLY0gE="
 last_modified: Fri, 04 Dec 2026 04:50:33 GMT
 learn_updated_at: 2026-11-11T08:32:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/app-management/deployment/add-microsoft-365-windows

@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/intune/app-management/deployment/add-microsoft-store-legacy
 read_on: 2026-12-14
 checked_on: 2026-12-14
-etag: "5v8YI2RIjCtwU6pZUbCqD5GFvdg="
+etag: "9UARw5n/b8QzwiL3bsHNat8IxCM="
 last_modified: Fri, 04 Dec 2026 08:23:24 GMT
 learn_updated_at: 2026-11-12T23:35:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/app-management/deployment/add-microsoft-store-legacy

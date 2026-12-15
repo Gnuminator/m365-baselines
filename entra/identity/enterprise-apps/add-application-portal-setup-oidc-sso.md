@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/entra/identity/enterprise-apps/add-application-portal-setup-oidc-sso
 read_on: 2026-12-14
 checked_on: 2026-12-14
-etag: "z35wLoyEgy8IuaHiVkouRqPnCZA="
+etag: "CkCy/rvdBaB1c/5zVx789GhskQY="
 last_modified: Thu, 10 Dec 2026 18:56:34 GMT
 learn_updated_at: 2026-12-10T18:37:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/enterprise-apps/add-application-portal-setup-oidc-sso

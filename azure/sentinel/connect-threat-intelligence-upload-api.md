@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/azure/sentinel/connect-threat-intelligence-upload-api
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "cZRSLfPqvI+pGECG/xsovDu0YQQ="
+etag: "TjR55jnq6en2SY3p/fSkASoxTzk="
 last_modified: Sat, 05 Dec 2026 08:59:05 GMT
 learn_updated_at: 2026-12-05T08:32:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/azure/sentinel/connect-threat-intelligence-upload-api
 sha256: b99f6dea73567db6686802f0be1a353b9cbee2dbcfbc76c31a4ef9bfdae50111
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Connect your TIP with the upload API (Preview) - Microsoft Sentinel
 

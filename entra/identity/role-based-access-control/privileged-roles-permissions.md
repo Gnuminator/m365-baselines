@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/entra/identity/role-based-access-control/privileged-roles-permissions
 read_on: 2026-12-14
 checked_on: 2026-12-14
-etag: "C9SM5qPRt/VI2IquluJX27+0/sw="
+etag: "1T6Pxcas18BvXEznoWepymWzPu8="
 last_modified: Sat, 05 Dec 2026 08:46:08 GMT
 learn_updated_at: 2026-09-03T22:42:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/role-based-access-control/privileged-roles-permissions

@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/azure/sentinel/billing
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "P8WPPgy2zAV+tFH0lZ3siZTIe+8="
+etag: "zeinaNmLKiI0i/EAs0wvPI0Gxks="
 last_modified: Sat, 05 Dec 2026 08:40:34 GMT
 learn_updated_at: 2026-12-05T08:32:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/azure/sentinel/billing
 sha256: 5984d113a53b2ee6880bb044c22b92034ce38cac8b445d8048924e68bb184fd8
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Plan costs and understand pricing and billing - Microsoft Sentinel
 

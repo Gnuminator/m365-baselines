@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/entra/identity/hybrid/cloud-sync/how-to-gmsa-cmdlets
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "S3UxN3bwUYgs5EXnFJFfXbkJtn8="
+etag: "kJKZVmvKsHn7R86G+TgrgpO1e4c="
 last_modified: Tue, 08 Dec 2026 12:01:36 GMT
 learn_updated_at: 2026-12-08T08:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/hybrid/cloud-sync/how-to-gmsa-cmdlets
 sha256: 320ef89e46cf2d00facc7faee6a16b45d8f16a84d916786c301d7f4bca30c067
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Microsoft Entra provisioning Agent gMSA PowerShell cmdlets - Microsoft Entra ID
 

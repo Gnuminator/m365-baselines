@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/intune/device-security/mobile-threat-defense/assign-apps
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "ZPpX34wip0RcxtPR8yK7xOT00r0="
+etag: "imk35W8CDBsjwj9Laf5IK5vLXFQ="
 last_modified: Fri, 04 Dec 2026 07:56:39 GMT
 learn_updated_at: 2026-08-06T22:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/device-security/mobile-threat-defense/assign-apps
 sha256: c94bba6ed45dfc137ea2b609942d4a7d598096513a7a64e3811cd2a5d50766c5
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Add and assign MTD apps to Microsoft Intune - Microsoft Intune
 

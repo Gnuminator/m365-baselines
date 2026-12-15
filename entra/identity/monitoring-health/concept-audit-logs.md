@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/entra/identity/monitoring-health/concept-audit-logs
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "2dEXOW8M+mNYSkm7TFMk8XlrMnU="
+etag: "YNjVy012BCoyZbYggoGP2OKZNjM="
 last_modified: Sat, 05 Dec 2026 08:40:56 GMT
 learn_updated_at: 2026-06-16T22:43:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/monitoring-health/concept-audit-logs
 sha256: 164eb2d671ad17f12b5f3f4159b98a13fd6c4e2a781004cd27b6236b4b86f595
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Learn about the audit logs in Microsoft Entra ID - Microsoft Entra ID
 

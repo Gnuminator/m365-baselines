@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/intune/app-management/deployment/add-lob-ios
 read_on: 2026-12-14
 checked_on: 2026-12-14
-etag: "NeT75ItdWhnkIMsNkQXN1VfnDfw="
+etag: "HJ/URNzv5XN155/OQP6jtNhzhmg="
 last_modified: Fri, 04 Dec 2026 04:10:20 GMT
 learn_updated_at: 2026-11-12T23:35:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/app-management/deployment/add-lob-ios

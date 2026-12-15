@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/entra/identity/devices/troubleshoot-hybrid-join-windows-legacy
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "aFlt15U4vsTK59YayL5yNdsN8bM="
+etag: "RDyI/2rW7kfTutU9A9bhidenR0w="
 last_modified: Tue, 08 Dec 2026 09:58:24 GMT
 learn_updated_at: 2026-12-08T08:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/devices/troubleshoot-hybrid-join-windows-legacy
 sha256: d2af1e64282d899f8b2214c6a3a4e18299812ce5fd1f1b91cb96498e58c2f0cb
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Troubleshoot legacy Microsoft Entra hybrid joined devices - Microsoft Entra ID
 

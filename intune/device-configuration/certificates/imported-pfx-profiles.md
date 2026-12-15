@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/intune/device-configuration/certificates/imported-pfx-profiles
 read_on: 2026-12-14
 checked_on: 2026-12-14
-etag: "opAm8+Q3MEkcuI0ZKLLB2lyEBG8="
+etag: "aYnKBLWr2emmg/sDnLsxyPSVP18="
 last_modified: Fri, 04 Dec 2026 08:28:57 GMT
 learn_updated_at: 2026-10-22T07:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/device-configuration/certificates/imported-pfx-profiles

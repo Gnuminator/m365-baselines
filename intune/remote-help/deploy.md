@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/intune/remote-help/deploy
 read_on: 2026-12-14
 checked_on: 2026-12-14
-etag: "O7IHddQMDjlR3fuEHW1XOd2V3zA="
+etag: "11xP00m4EKpM7kGiwVB8f/NdZdM="
 last_modified: Mon, 14 Dec 2026 19:51:46 GMT
 learn_updated_at: 2026-12-14T18:35:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/remote-help/deploy

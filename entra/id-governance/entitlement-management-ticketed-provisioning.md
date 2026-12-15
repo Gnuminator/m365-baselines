@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/entra/id-governance/entitlement-management-ticketed-provisioning
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "xpdYYus3VaArlYgqmSECHrYfjaQ="
+etag: "fSOTyq6fk2DqMNlCJCznE8fJ1b0="
 last_modified: Sat, 05 Dec 2026 09:51:12 GMT
 learn_updated_at: 2026-04-09T05:04:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/id-governance/entitlement-management-ticketed-provisioning
 sha256: 02eeac7a8532222370cf3dda4699450652f6e5bcf711c6224813bf536703d606
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Automated ServiceNow Ticket Creation with Microsoft Entra Entitlement Management Integration - Microsoft Entra ID Governance
 

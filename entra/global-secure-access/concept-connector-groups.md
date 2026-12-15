@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/entra/global-secure-access/concept-connector-groups
 read_on: 2026-12-14
 checked_on: 2026-12-14
-etag: "01ZF5GRCxhrfKWAyVpsc8IJF2q4="
+etag: "dqJVk+h1SAhe6BtuvaLNdCx2lCY="
 last_modified: Mon, 14 Dec 2026 08:47:08 GMT
 learn_updated_at: 2026-12-14T08:41:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/global-secure-access/concept-connector-groups

@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/entra/identity/hybrid/connect/how-to-connect-health-diagnose-sync-errors
 read_on: 2026-12-14
 checked_on: 2026-12-14
-etag: "U3AxM5C4nTaG+WvsK3vSebNr0oc="
+etag: "8d54pkl9ExDdXFi2Nw68qUzyoIw="
 last_modified: Tue, 08 Dec 2026 15:52:57 GMT
 learn_updated_at: 2026-12-08T08:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/hybrid/connect/how-to-connect-health-diagnose-sync-errors

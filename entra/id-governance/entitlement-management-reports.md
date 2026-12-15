@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/entra/id-governance/entitlement-management-reports
 read_on: 2026-12-14
 checked_on: 2026-12-14
-etag: "lNbKKhvZUji2BDAVDlGhAMgAVDs="
+etag: "cfRwNfcjw41tHjiQH3WNCoixlzU="
 last_modified: Tue, 08 Dec 2026 11:00:19 GMT
 learn_updated_at: 2026-12-08T08:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/id-governance/entitlement-management-reports

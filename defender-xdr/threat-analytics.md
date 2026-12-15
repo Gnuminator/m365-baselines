@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/defender-xdr/threat-analytics
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "lES8H4dJzy4KVIksIVVtk+T2g44="
+etag: "u0A8rxXtbYeGitNZWK5FntuAWE0="
 last_modified: Mon, 07 Dec 2026 00:09:21 GMT
 learn_updated_at: 2026-12-06T23:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/defender-xdr/threat-analytics
 sha256: a0d7716de84a42086903ed27c154a447006816a7fd793bf9429ba58771c28045
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Threat analytics in Microsoft Defender - Microsoft Defender XDR
 

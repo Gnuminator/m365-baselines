@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/entra/identity/monitoring-health/quickstart-analyze-sign-in
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "iJ43VhEtAFaHo/BQEv/21ESQSt8="
+etag: "h0jEusKCkBI7cLFvFBDfKhtvzzE="
 last_modified: Mon, 07 Dec 2026 09:55:56 GMT
 learn_updated_at: 2026-12-07T08:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/monitoring-health/quickstart-analyze-sign-in
 sha256: 2e1db0521e9d6e2abfa98fc6cf02a54456665a4b91f22af0e9cad236319a19aa
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Quickstart guide to analyze a failed sign-in attempt - Microsoft Entra ID
 

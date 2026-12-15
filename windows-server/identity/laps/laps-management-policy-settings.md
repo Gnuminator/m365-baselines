@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/windows-server/identity/laps/laps-management-policy-settings
 read_on: 2026-12-14
 checked_on: 2026-12-14
-etag: "VdEpR0ny9cBhKO37gXhTQIO9HB0="
+etag: "HI90LAjxdDHOxqQM+JEdLVRDD4U="
 last_modified: Fri, 04 Dec 2026 03:07:29 GMT
 learn_updated_at: 2026-07-06T17:33:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/windows-server/identity/laps/laps-management-policy-settings
 sha256: 197c1334450049e1e06fb3bc0ae274c74ff08f7c690f31a2d197d380cd5fdbe8
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Configure Policy Settings for Windows LAPS
 

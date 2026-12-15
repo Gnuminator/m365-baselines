@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/microsoft-365-apps/updates/overview-update-channels
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "bPjUn+vpdb+HfwcoMZjRoYTBdyE="
+etag: "yN7xuYSZCK56KPbGKdyBgOLMGa4="
 last_modified: Fri, 04 Dec 2026 04:13:18 GMT
 learn_updated_at: 2026-06-23T03:42:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/microsoft-365-apps/updates/overview-update-channels
 sha256: a1af0502a23cdaf9d10d5045fd347e2a6b77aa16028b74188c508eeb2d5f606a
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Overview of update channels for Microsoft 365 Apps - Microsoft 365 Apps
 

@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/intune/device-updates/manage-os-versions
 read_on: 2026-12-14
 checked_on: 2026-12-14
-etag: "NoEHW+U4hox0dQjR3G92I70eoK8="
+etag: "I1jSUgd2W+7v2vfBCjUIitQqd1s="
 last_modified: Fri, 04 Dec 2026 08:29:48 GMT
 learn_updated_at: 2026-11-12T08:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/device-updates/manage-os-versions

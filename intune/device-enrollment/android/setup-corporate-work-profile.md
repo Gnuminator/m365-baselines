@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/intune/device-enrollment/android/setup-corporate-work-profile
 read_on: 2026-12-14
 checked_on: 2026-12-14
-etag: "bCJ7097JbJaiMqXIhlob7eIscKg="
+etag: "Z7iwPkARSVPh6baSnsCYDuCjP28="
 last_modified: Mon, 14 Dec 2026 19:50:54 GMT
 learn_updated_at: 2026-12-14T18:35:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/device-enrollment/android/setup-corporate-work-profile

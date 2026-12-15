@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/autopilot/enrollment-status
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "m2brzKydnjdCfIOHcpS9+33nl04="
+etag: "uboHv0U1NOu1m5Xr3ID03r5FSOY="
 last_modified: Fri, 04 Dec 2026 05:48:52 GMT
 learn_updated_at: 2026-11-12T23:35:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/autopilot/enrollment-status
 sha256: 859a445f32eff2ae6ab11736fc45f9f9c43648e822a752c348dd97d2c0fe9ebc
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Windows Autopilot Enrollment Status Page
 

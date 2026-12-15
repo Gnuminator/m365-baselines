@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/entra/identity/app-proxy/application-proxy-back-end-kerberos-constrained-delegation-how-to
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "poXzvnQnFqRPEWAPbER3PucsTbI="
+etag: "UqkD0ZlW8BfSgO92rQTYHJbQPWw="
 last_modified: Sat, 05 Dec 2026 09:52:40 GMT
 learn_updated_at: 2026-04-30T22:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/app-proxy/application-proxy-back-end-kerberos-constrained-delegation-how-to
 sha256: ecd6ac6a2a7eae1d7e68c526ef1b9e6148e9fa351947ff0d55c276193e2bb8a1
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Troubleshoot Kerberos constrained delegation - Microsoft Entra ID
 

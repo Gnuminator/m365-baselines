@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/entra/identity/hybrid/connect/how-to-connect-sync-feature-scheduler
 read_on: 2026-12-14
 checked_on: 2026-12-14
-etag: "zVpm5PCwvH4E4Jp0fWnxMZAhtsI="
+etag: "4Lwe3qKb4oW3YpyYiCaL5LrK7HA="
 last_modified: Tue, 08 Dec 2026 08:49:58 GMT
 learn_updated_at: 2026-12-08T08:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/hybrid/connect/how-to-connect-sync-feature-scheduler

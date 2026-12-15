@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/entra/fundamentals/properties-area
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "wG0VIi+tGQQafedvu0mNVyuyrYE="
+etag: "X2+qcMiIIbgBf7Ko+DZTlwwZ0Ac="
 last_modified: Sat, 05 Dec 2026 09:50:31 GMT
 learn_updated_at: 2026-04-09T22:11:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/fundamentals/properties-area
 sha256: 5abbcc33d06e3fe1de7c17b11cbf55e19b4c9506f84f27b2448fb7def8d713af
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Add your organization's privacy information - Microsoft Entra
 

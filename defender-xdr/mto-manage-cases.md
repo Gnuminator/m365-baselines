@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/defender-xdr/mto-manage-cases
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "eY2F0a6TeZv1qKs5gxzBRvcaYQ4="
+etag: "P1gx4yY2pdmTnwQUUFIsQONncOU="
 last_modified: Sat, 05 Dec 2026 09:23:59 GMT
 learn_updated_at: 2026-12-05T08:32:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/defender-xdr/mto-manage-cases
 sha256: 1726675e8d6ea44d4d9bab548d2be742bf31cedac1a1b937879c236cae92afa3
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # View and manage cases across multiple tenants in the Microsoft Defender multitenant portal - Microsoft Defender XDR
 

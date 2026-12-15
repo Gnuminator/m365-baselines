@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/defender-endpoint/ios-install
 read_on: 2026-12-14
 checked_on: 2026-12-14
-etag: "hCWdlyfYxCNaGjqpLlVg+w9vLMc="
+etag: "iPZabTsb4bQh00LWGaVmmtNMpYE="
 last_modified: Mon, 14 Dec 2026 11:11:04 GMT
 learn_updated_at: 2026-12-14T08:35:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/defender-endpoint/ios-install

@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/entra/identity/conditional-access/resilience-defaults
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "5xkuHst8N650yYuTFDqMW+Cmd9E="
+etag: "XQRNN5rL35DxD5Fg9uyLAhxeduc="
 last_modified: Sat, 05 Dec 2026 09:53:19 GMT
 learn_updated_at: 2026-03-25T05:05:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/conditional-access/resilience-defaults
 sha256: acbd903e1c7bff323741db82f3a0007254cecec672a8ee0783b17f962b674a92
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Resilience defaults for Microsoft Entra Conditional Access - Microsoft Entra ID
 

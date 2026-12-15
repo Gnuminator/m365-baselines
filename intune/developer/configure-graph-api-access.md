@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/intune/developer/configure-graph-api-access
 read_on: 2026-12-14
 checked_on: 2026-12-14
-etag: "+oI9QIkphMUd3kkvDLVORsgGxXs="
+etag: "hoIstaoX7IvX5rhMADwez2iDIsI="
 last_modified: Fri, 04 Dec 2026 03:12:56 GMT
 learn_updated_at: 2026-10-22T07:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/developer/configure-graph-api-access

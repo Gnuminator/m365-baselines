@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/entra/id-governance/privileged-identity-management/azure-pim-resource-rbac
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "9DillOBRuNsAO8QM9gLV2h8dDJQ="
+etag: "d/3+0XwJhbaqYgSVEu3/NJgnnm4="
 last_modified: Sat, 05 Dec 2026 09:51:19 GMT
 learn_updated_at: 2026-11-25T23:48:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/id-governance/privileged-identity-management/azure-pim-resource-rbac
 sha256: 6d7cef310f5a08bf47b937cfb51e72b6eb7f4b843977a0fe7385ae9c9ece0170
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # View audit report for Azure resource roles in Privileged Identity Management (PIM) - Microsoft Entra ID Governance
 

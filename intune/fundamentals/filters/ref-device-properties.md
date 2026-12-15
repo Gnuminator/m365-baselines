@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/intune/fundamentals/filters/ref-device-properties
 read_on: 2026-12-14
 checked_on: 2026-12-14
-etag: "re7XE/Jh2hD6Yp6hsHiNG19eZV8="
+etag: "6F2qJs2lmZcuuchGbKwcE2EvvjI="
 last_modified: Fri, 04 Dec 2026 03:07:11 GMT
 learn_updated_at: 2026-11-17T18:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/fundamentals/filters/ref-device-properties

@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/intune/device-configuration/endpoint-security/configure-endpoint-protection
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "KznWCDEZKoahus1dwgy4cvqvBKA="
+etag: "ZY+GiA489NSqKlIqs9Mv3GiQL4M="
 last_modified: Fri, 04 Dec 2026 08:28:59 GMT
 learn_updated_at: 2026-06-22T22:36:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/device-configuration/endpoint-security/configure-endpoint-protection
 sha256: 326e0f8c56e047ffa5cbfa69d46cdbb394f2b24d5c1bbc60c860b1fab1e09fe6
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Configure Endpoint protection settings in Microsoft Intune - Microsoft Intune
 

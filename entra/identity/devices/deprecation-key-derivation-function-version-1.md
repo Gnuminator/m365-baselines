@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/entra/identity/devices/deprecation-key-derivation-function-version-1
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "ENW3qRuK6CkurtTM2yuSNdsjfGE="
+etag: "H6t2P6Id+CYH7L4HCs8qrvrbCvc="
 last_modified: Tue, 08 Dec 2026 11:15:05 GMT
 learn_updated_at: 2026-12-08T08:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/devices/deprecation-key-derivation-function-version-1
 sha256: ee80abd49c34ad25f7378288b832f5743c4395e3fcf82b0e78daf8d2229633ce
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Security update to remove support for KDFv1 algorithm for authentication - Microsoft Entra ID
 

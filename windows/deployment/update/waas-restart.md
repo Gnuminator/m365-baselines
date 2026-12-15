@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/windows/deployment/update/waas-restart
 read_on: 2026-12-14
 checked_on: 2026-12-14
-etag: "Nc1z08dErj7kYusogP/FAGsUX+k="
+etag: "SIjqHYel6HWp1xoHjDgQKDrdaw8="
 last_modified: Fri, 04 Dec 2026 02:32:53 GMT
 learn_updated_at: 2026-12-03T01:04:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/windows/deployment/update/waas-restart

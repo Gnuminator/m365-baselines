@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/entra/identity-platform/howto-update-permissions
 read_on: 2026-12-14
 checked_on: 2026-12-14
-etag: "YUFvvGsA77OY7Y2YrQxGdIbozto="
+etag: "sCedtpF+4OBP/6QJO/igmFZxnw4="
 last_modified: Mon, 07 Dec 2026 18:58:15 GMT
 learn_updated_at: 2026-12-07T18:41:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity-platform/howto-update-permissions

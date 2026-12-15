@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/entra/id-governance/entitlement-management-access-package-approval-policy
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "gD59mDVwQgA8ypJa7Q188K6ja3c="
+etag: "UVmCddWk9nEZ85MCEkPaHObLcRQ="
 last_modified: Sat, 05 Dec 2026 09:51:05 GMT
 learn_updated_at: 2026-04-09T05:04:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/id-governance/entitlement-management-access-package-approval-policy
 sha256: 4fcd00e5bf7c89735ef46101f6d57a2af1234976982ce3c6d10730bcfef3ffde
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Change approval settings for an access package in entitlement management - Microsoft Entra - Microsoft Entra ID Governance
 

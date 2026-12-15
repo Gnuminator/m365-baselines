@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/intune/cloud-pki/fundamentals
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "/Bi3/lcKAfUFeGs1ihx1P4M2lYQ="
+etag: "pGDPRWkY6Sp8tj1Uvu+fhbqIPjI="
 last_modified: Fri, 04 Dec 2026 08:23:32 GMT
 learn_updated_at: 2026-05-26T17:37:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/cloud-pki/fundamentals
 sha256: 7cde90665e40547f697756194b663d4eabf5433283cda76870cbdc1cf13805b8
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Microsoft Intune cloud PKI fundamentals - Microsoft Intune
 

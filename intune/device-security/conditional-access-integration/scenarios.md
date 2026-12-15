@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/intune/device-security/conditional-access-integration/scenarios
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "ptMcdJ4l0o10784W0BjGp+b5lBc="
+etag: "TH07Z0WPtF9Qf7c2k9JubgAvPMk="
 last_modified: Fri, 04 Dec 2026 08:29:35 GMT
 learn_updated_at: 2026-11-11T08:32:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/device-security/conditional-access-integration/scenarios
 sha256: 84d3ecbf9d9e41fa7c70afca8d281f5edff69e5f5f7839d5da09f778baf68060
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Scenarios for using Conditional Access with Microsoft Intune - Microsoft Intune
 

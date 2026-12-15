@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/entra/identity/hybrid/cloud-sync/how-to-install-pshell
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "P9lpVXU3rdBsHnt34qci6FVDfUA="
+etag: "PHA+UmiDn2SGpb7GqlzqP+MBwHc="
 last_modified: Tue, 08 Dec 2026 19:52:36 GMT
 learn_updated_at: 2026-12-08T08:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/hybrid/cloud-sync/how-to-install-pshell
 sha256: 267e6aeb26e114408f9ee79d41df2064d125e6ae8cc0f6afcb07f273adcb0f2a
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Install the Microsoft Entra Connect cloud provisioning agent using a command-line interface (CLI) and PowerShell - Microsoft Entra ID
 

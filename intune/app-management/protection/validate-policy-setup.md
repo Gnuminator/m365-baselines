@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/intune/app-management/protection/validate-policy-setup
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "7mL6am862LGIGDPgi3OFywQP5KI="
+etag: "dChfOAvwm8+t0OuNQGsKGDLJbzA="
 last_modified: Fri, 04 Dec 2026 08:23:31 GMT
 learn_updated_at: 2026-07-01T22:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/app-management/protection/validate-policy-setup
 sha256: eb3e171f73acf50920414aea54e104ebb28c5346496c734f75e61ee66ebf5735
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Validate Your App Protection Policy Setup - Microsoft Intune
 

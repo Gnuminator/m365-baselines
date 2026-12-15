@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/entra/id-governance/privileged-identity-management/pim-configure
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "fJ8a3BSp8Lxyq5XOJEor1ZocN28="
+etag: "Tfcs2g7CJHRhl4zeUNfkm2GB/cc="
 last_modified: Sat, 05 Dec 2026 08:47:17 GMT
 learn_updated_at: 2026-11-24T08:46:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/id-governance/privileged-identity-management/pim-configure
 sha256: 8a3361ce42801d2c1e6aa18870db419365369239b3a484222541577a3be5fef5
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # What is Privileged Identity Management? - Microsoft Entra ID Governance
 

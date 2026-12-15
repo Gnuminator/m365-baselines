@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/intune/app-management/protection/troubleshoot-protection-logs
 read_on: 2026-12-14
 checked_on: 2026-12-14
-etag: "kHTc2vIRvRwBU5tV2gC9eDnfW6A="
+etag: "BD+YvPYIUTJJhgXuqjoLihfG950="
 last_modified: Fri, 04 Dec 2026 04:51:25 GMT
 learn_updated_at: 2026-07-01T22:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/app-management/protection/troubleshoot-protection-logs

@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/intune/device-enrollment/apple/overview-automated-enrollment-macos
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "a/t7M94IfYuVamN9frJYQOwjNsw="
+etag: "AEc8ap2FUAP6wq0bINYK1rl8IEk="
 last_modified: Fri, 04 Dec 2026 04:38:59 GMT
 learn_updated_at: 2026-11-12T23:35:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/device-enrollment/apple/overview-automated-enrollment-macos
 sha256: 793182b95ca6a616f88a9d1a82067a9341e1929da9dc7ac7578df3ca35b4bb75
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Overview of Apple Automated Device Enrollment for macOS in Intune - Microsoft Intune
 

@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/entra/identity/app-proxy/application-proxy-configure-single-sign-on-with-headers
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "S2UwE55M1q7YXKMgXBfGXaPiZY0="
+etag: "QikOLUP3txLtpWW+1lztGMMSCXM="
 last_modified: Sat, 05 Dec 2026 09:18:00 GMT
 learn_updated_at: 2026-03-25T17:11:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/app-proxy/application-proxy-configure-single-sign-on-with-headers
 sha256: aae6f607a77a6f91f696b44a2d95ccfeea8e2f1a0c370560862fac249e677814
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Header-based single sign-on (SSO) for on-premises apps with Microsoft Entra application proxy - Microsoft Entra ID
 

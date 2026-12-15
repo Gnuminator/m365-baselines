@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/intune/governance/admin-tasks
 read_on: 2026-12-14
 checked_on: 2026-12-14
-etag: "SCyKFgaJ4SsLKyXZrRfZaT5b12o="
+etag: "hcP4F1WtUyg3LtYyi27GErGmz3c="
 last_modified: Fri, 04 Dec 2026 21:45:23 GMT
 learn_updated_at: 2026-12-01T18:35:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/governance/admin-tasks

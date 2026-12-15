@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/entra/identity/authentication/howto-mfa-getstarted
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "oD/vVFtrTmLh1tO9Vu/9oX99x8U="
+etag: "RRXMM6VyUsoxVHUoqefS5ddmH4s="
 last_modified: Sat, 05 Dec 2026 09:32:56 GMT
 learn_updated_at: 2026-03-27T05:06:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/authentication/howto-mfa-getstarted
 sha256: 8945e635fc841101fbb6e669ac2126bdf4050b0d9cbae35b94206cac919d2155
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Deployment considerations for Microsoft Entra multifactor authentication - Microsoft Entra ID
 

@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/entra/identity/authentication/how-to-authentication-qr-code
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "MQCYwTF1PneF8zKQWIH+vgRvYN8="
+etag: "3Z+DqEAJPKkUTd3IcwL4wfFNyN0="
 last_modified: Mon, 07 Dec 2026 20:14:48 GMT
 learn_updated_at: 2026-12-07T18:41:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/authentication/how-to-authentication-qr-code
 sha256: 57fc07b95b2db291059f814c84e3f872040102aaedfb2dccf807954950786696
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # How to enable QR code authentication in Microsoft Entra ID - Microsoft Entra ID
 

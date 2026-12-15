@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/entra/identity/monitoring-health/workbook-authentication-prompts-analysis
 read_on: 2026-12-14
 checked_on: 2026-12-14
-etag: "Kb3BZ4X2q2/cgvaMF+LQVqRI3hk="
+etag: "D9Z/FP7IIL7TnwPkJHhW+2uHWg4="
 last_modified: Sat, 05 Dec 2026 09:54:40 GMT
 learn_updated_at: 2026-02-26T06:11:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/monitoring-health/workbook-authentication-prompts-analysis

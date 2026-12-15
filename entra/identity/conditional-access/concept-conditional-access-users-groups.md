@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/entra/identity/conditional-access/concept-conditional-access-users-groups
 read_on: 2026-12-14
 checked_on: 2026-12-14
-etag: "4X1QHYBw1WQTaxnVALzJ+O+728w="
+etag: "T05Ieadqybxm0JAtsQrfdDLQGms="
 last_modified: Sat, 05 Dec 2026 08:46:27 GMT
 learn_updated_at: 2026-05-18T22:35:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/conditional-access/concept-conditional-access-users-groups

@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/entra/identity/enterprise-apps/migrate-ad-fs-application-overview
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "8fafXjmtzm+D6AZjljnEGpWI9VE="
+etag: "6ZlwaSop7Z6H9Bm/588aXEk9ql0="
 last_modified: Mon, 07 Dec 2026 09:54:28 GMT
 learn_updated_at: 2026-12-07T08:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/enterprise-apps/migrate-ad-fs-application-overview
 sha256: 7b6f86e3044b96268899fef13ce219b85f11e4b5e16117f12d2b2e22de6db7f2
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Overview of AD FS application migration - Microsoft Entra ID
 

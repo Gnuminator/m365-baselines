@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/entra/identity/devices/concept-soft-delete-devices
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "3tNusbTzWWdBqEWwpa0MtDKw8/g="
+etag: "fylsNd6CEdE/hacync9BtbdxDcY="
 last_modified: Tue, 08 Dec 2026 09:10:22 GMT
 learn_updated_at: 2026-12-08T08:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/devices/concept-soft-delete-devices
 sha256: e56607a53fb85992cc76776c331b410716028bc862d4729ee9903f1fc4f79e9d
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Device soft delete in Microsoft Entra ID (preview) - Microsoft Entra ID
 

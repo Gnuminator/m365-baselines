@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/intune/fundamentals/certificates/scep-infrastructure
 read_on: 2026-12-14
 checked_on: 2026-12-14
-etag: "obHAeaUwL+m4nDAldDCD3ni3pSU="
+etag: "nS0p5aM3uzBxdttAlv9smkrhmk0="
 last_modified: Fri, 04 Dec 2026 04:33:16 GMT
 learn_updated_at: 2026-11-17T23:35:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/fundamentals/certificates/scep-infrastructure

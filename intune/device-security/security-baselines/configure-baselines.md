@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/intune/device-security/security-baselines/configure-baselines
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "qjO1WriOi+sxmUk2w/qMBycQEGk="
+etag: "Pi2BCTokDyQN+mTtKHJmubjUD2U="
 last_modified: Wed, 09 Dec 2026 02:17:06 GMT
 learn_updated_at: 2026-12-08T23:35:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/device-security/security-baselines/configure-baselines
 sha256: ad63a0adabd5d90d7e29cfbe885c94a58853b59361fea2fd9420acd7013ff288
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Configure Security Baseline Policies in Microsoft Intune - Microsoft Intune
 

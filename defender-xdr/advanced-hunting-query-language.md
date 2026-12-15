@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/defender-xdr/advanced-hunting-query-language
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "4oFTtM9qG9DNZXJN7VhnG6NEhwI="
+etag: "n9NJuRw41HtpG9HM5TgC9V+qOUo="
 last_modified: Mon, 14 Dec 2026 08:53:14 GMT
 learn_updated_at: 2026-12-14T08:35:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/defender-xdr/advanced-hunting-query-language

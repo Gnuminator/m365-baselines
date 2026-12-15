@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/azure/defender-for-cloud/alert-validation
-read_on: 2026-12-14
-checked_on: 2026-12-14
-etag: "GmL3Wsp06aKbvC9PDIfMmFcuwCo="
-last_modified: Fri, 04 Dec 2026 08:19:51 GMT
-learn_updated_at: 2026-08-08T07:35:00.0000000Z
+read_on: 2026-12-15
+checked_on: 2026-12-15
+etag: "rgMPqOxJj70AckyLXU1AyaPKrxA="
+last_modified: Mon, 14 Dec 2026 23:46:33 GMT
+learn_updated_at: 2026-12-14T23:35:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/azure/defender-for-cloud/alert-validation
-sha256: e2ec3e2b17617ebbe35a4d661bea31bd98a14419175d3075d87422f67df28975
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: aa421e21592ae51151ef01f67ac3a7b98e39ad9b90321e17afcbba593bc5c82d
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Validate alerts in Microsoft Defender for Cloud - Microsoft Defender for Cloud
 
@@ -81,7 +81,7 @@ Alternatively, you can use the [EICAR](https://www.eicar.org/download-anti-malwa
 
 Before you begin, make sure that:
 
-- The Microsoft Defender for Endpoint agent is installed on your machine as part of Defender for Servers integration.
+- The Microsoft Defender for Endpoint sensor is installed on the server. Defender for Servers Plan 1 and Plan 2 include MDE protection for [servers running supported operating systems](support-matrix-defender-for-servers#operating-system-eligibility-for-mde-provisioning). For provisioning requirements, see [Configure Defender for Endpoint protection](enable-defender-for-endpoint).
 - Microsoft Defender for Endpoint runs with Real-Time protection enabled. To verify this setting, see [Configure real-time protection in Microsoft Defender Antivirus](/en-us/microsoft-365/security/defender-endpoint/configure-real-time-protection-microsoft-defender-antivirus).
 
 On the machine where you want to simulate the attacked resource, follow these steps:

@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/entra/identity-platform/v2-oauth2-implicit-grant-flow
 read_on: 2026-12-14
 checked_on: 2026-12-14
-etag: "fzrh71NZs9z5Qb9Zkzj1aBqbIJM="
+etag: "YBgCo4PGTXyMo/EhK6X7kmphUsg="
 last_modified: Sat, 05 Dec 2026 09:52:26 GMT
 learn_updated_at: 2026-12-05T08:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity-platform/v2-oauth2-implicit-grant-flow

@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/entra/identity/app-proxy/application-proxy-add-on-premises-application
 read_on: 2026-12-14
 checked_on: 2026-12-14
-etag: "z8CP68X49Tls0YOgDMZk5CFA20A="
+etag: "V4j9v8toiKKwVMXZkxPzZwyjiqQ="
 last_modified: Sat, 05 Dec 2026 09:17:48 GMT
 learn_updated_at: 2026-07-10T17:36:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/app-proxy/application-proxy-add-on-premises-application

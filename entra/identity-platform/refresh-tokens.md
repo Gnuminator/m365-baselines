@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/entra/identity-platform/refresh-tokens
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "C7A/zHCofQtgJbiKDNmsa5fXXGA="
+etag: "6AjvumTLaE4mD9NXd8dojJUZ2Ds="
 last_modified: Thu, 10 Dec 2026 23:38:41 GMT
 learn_updated_at: 2026-12-10T23:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity-platform/refresh-tokens
 sha256: 1e934d39d51abf77c845c4a44f5b43d7eb55858b09e893ae56873be7966b6f0d
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Refresh tokens in the Microsoft identity platform - Microsoft identity platform
 

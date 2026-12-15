@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/intune/endpoint-analytics
 read_on: 2026-12-14
 checked_on: 2026-12-14
-etag: "oLJPLnEGsznR9LxXbCrxfilj3sI="
+etag: "oKMXKkJi+RdOBFlnpBL5MkVn4lA="
 last_modified: Fri, 04 Dec 2026 19:01:44 GMT
 learn_updated_at: 2026-05-21T12:36:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/endpoint-analytics/

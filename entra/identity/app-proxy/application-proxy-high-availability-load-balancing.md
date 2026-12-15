@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/entra/identity/app-proxy/application-proxy-high-availability-load-balancing
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "jDmjMbe2XN72KmM+h7McKoSzS88="
+etag: "cokWQlvBXRO+oXH9mtHSDd5Dgnk="
 last_modified: Sat, 05 Dec 2026 09:52:42 GMT
 learn_updated_at: 2026-03-25T05:05:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/app-proxy/application-proxy-high-availability-load-balancing
 sha256: a171e013972eae0e8fe2fd8a122860a887a49293ab8a92b251b2263781c29ed0
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # High availability and load balancing in Microsoft Entra application proxy - Microsoft Entra ID
 

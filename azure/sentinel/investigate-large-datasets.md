@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/azure/sentinel/investigate-large-datasets
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "ocy1M5Ogz5EpR0TSuX+C5LXlFhA="
+etag: "q5Au6jrvpuJgKCfeBP+SS4VFWGQ="
 last_modified: Sat, 05 Dec 2026 09:20:13 GMT
 learn_updated_at: 2026-12-05T08:32:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/azure/sentinel/investigate-large-datasets
 sha256: 3ab100dabc1aba6f91123ca27beb000dee82487a2eb590b62f99f943df53e7ad
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Start an Investigation by Searching Large Datasets
 

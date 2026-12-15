@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/entra/identity/conditional-access/policy-block-legacy-authentication
 read_on: 2026-12-14
 checked_on: 2026-12-14
-etag: "JT5Z49geWPmj/y22Ild8l1Bb0zs="
+etag: "uvsuvDjUzf8DixlAPprSN/DiD+Q="
 last_modified: Sat, 05 Dec 2026 09:53:17 GMT
 learn_updated_at: 2026-03-25T05:05:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/conditional-access/policy-block-legacy-authentication

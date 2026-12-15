@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/intune/device-configuration/templates/configure-per-app-vpn-ios
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "PsK9na12RG/NxJlM2lKr4+wQ04Y="
+etag: "MTfpNyh9hUgi0jCZ0GezEILvFBI="
 last_modified: Fri, 04 Dec 2026 03:25:03 GMT
 learn_updated_at: 2026-07-01T22:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/device-configuration/templates/configure-per-app-vpn-ios
 sha256: c5427dc453983e8a97776651613a78813f778d27153d18ef66fc963fc8e979e0
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Set up per-app VPN for iOS/iPadOS devices in Microsoft Intune - Microsoft Intune
 

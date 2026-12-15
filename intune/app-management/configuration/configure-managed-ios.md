@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/intune/app-management/configuration/configure-managed-ios
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "bT1ds1I2qzO9qSu//4YRO6H/Qw4="
+etag: "h+uO9StvQiPZ2B0Mm2zUmH4b/3U="
 last_modified: Fri, 04 Dec 2026 06:16:00 GMT
 learn_updated_at: 2026-11-30T18:35:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/app-management/configuration/configure-managed-ios
 sha256: 357a22b0bb22988e0b393aee24beeac671f9be037f21b21a65f0fc43f9ff8122
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Add App Configuration Policies for Managed iOS/iPadOS Devices - Microsoft Intune
 

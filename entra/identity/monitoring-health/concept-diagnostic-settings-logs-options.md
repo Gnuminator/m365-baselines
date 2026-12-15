@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/entra/identity/monitoring-health/concept-diagnostic-settings-logs-options
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "tusqhpXb02qfqf6hdmLTlVM++fs="
+etag: "8RktSXG4i9o+HED4rkO2ehdissE="
 last_modified: Mon, 07 Dec 2026 08:50:07 GMT
 learn_updated_at: 2026-12-07T08:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/monitoring-health/concept-diagnostic-settings-logs-options
 sha256: b2685b24b32a9ec8acb78eebfc54422b33cbaa1c7c6eb505504a2f013ba8cde2
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Logs available for streaming from Microsoft Entra ID - Microsoft Entra ID
 

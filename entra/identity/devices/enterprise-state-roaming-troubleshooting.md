@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/entra/identity/devices/enterprise-state-roaming-troubleshooting
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "wN4ualB5H+S5gEPORTohpy38aR4="
+etag: "JTcCpIRtdtMbEXge2nPFaPfhBmU="
 last_modified: Tue, 08 Dec 2026 09:58:42 GMT
 learn_updated_at: 2026-12-08T08:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/devices/enterprise-state-roaming-troubleshooting
 sha256: 066852594003e363f85517bf909bbe0a95c9ed89d1cb00ee375f72b09bab55de
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Troubleshoot Enterprise State Roaming in Microsoft Entra ID - Microsoft Entra ID
 

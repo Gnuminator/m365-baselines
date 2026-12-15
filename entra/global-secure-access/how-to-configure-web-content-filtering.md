@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/entra/global-secure-access/how-to-configure-web-content-filtering
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "k7nkl2q1lh+SngV/MsJGujBHDLo="
+etag: "vJxQr8/6SJHX50JJot7AXQ7xpeA="
 last_modified: Sat, 05 Dec 2026 09:50:41 GMT
 learn_updated_at: 2026-09-17T07:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/global-secure-access/how-to-configure-web-content-filtering
 sha256: 12d9c9573315409dee44d5ddc58712402de066375daf49cab336e5a37fff3e45
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # How to configure Global Secure Access web content filtering - Global Secure Access
 

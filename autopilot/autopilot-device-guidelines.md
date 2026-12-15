@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/autopilot/autopilot-device-guidelines
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "lvfNCN+LY0z24D3nXSaB/WVi15c="
+etag: "EcwRRXbgi7Oy7d9F7bjdByhiSeg="
 last_modified: Fri, 04 Dec 2026 21:20:10 GMT
 learn_updated_at: 2026-11-12T23:35:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/autopilot/autopilot-device-guidelines
 sha256: 8fc16503d93da70f47309f17e2dacdef65f91d015d4f51a8b924abe9463855fc
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Windows Autopilot device guidelines
 

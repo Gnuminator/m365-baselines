@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/autopilot/existing-devices
 read_on: 2026-12-14
 checked_on: 2026-12-14
-etag: "JrpqYeMGo8eqYLdBBd9lIFC+9ec="
+etag: "f5cf1YdSZ7HKDn2X5X3pTR0i05I="
 last_modified: Fri, 04 Dec 2026 06:22:53 GMT
 learn_updated_at: 2026-11-12T23:35:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/autopilot/existing-devices

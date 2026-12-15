@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/entra/identity/authentication/how-to-migrate-mfa-server-to-mfa-user-authentication
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "AICdPfTrwYqK6jCaK17VmcwsIWY="
+etag: "Rav36/udlYWNxE97uANIgoGLBnc="
 last_modified: Sat, 05 Dec 2026 09:53:00 GMT
 learn_updated_at: 2026-06-15T17:40:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/authentication/how-to-migrate-mfa-server-to-mfa-user-authentication
 sha256: 829a72122cd3ae1b3c01b19ee8cdc3dda540465286c1d1090c8d54221ddc5b6a
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Migrate to Microsoft Entra multifactor authentication and Microsoft Entra user authentication - Microsoft Entra ID
 

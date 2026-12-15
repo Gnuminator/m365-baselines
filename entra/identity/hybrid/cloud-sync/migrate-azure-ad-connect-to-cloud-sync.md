@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/entra/identity/hybrid/cloud-sync/migrate-azure-ad-connect-to-cloud-sync
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "bYGXlw6patZ3dmvKHIx6jtliXvE="
+etag: "+MfzJOmhAHGaR6qpx7SJHK7FZF8="
 last_modified: Tue, 08 Dec 2026 14:46:22 GMT
 learn_updated_at: 2026-12-08T08:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/hybrid/cloud-sync/migrate-azure-ad-connect-to-cloud-sync
 sha256: 21d42e306182ea92b6e9a47c7c69d7ad7749e9d6703336041f6870c5a30b4f5e
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Migrate to Microsoft Entra Cloud Sync - Microsoft Entra ID
 

@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/entra/identity/conditional-access/agent-id
 read_on: 2026-12-14
 checked_on: 2026-12-14
-etag: "q5uAdw2ndFOoOFt292PCfVaH1FY="
+etag: "gNNgGe/CMT60gZ1Qv0NJGX2k2fY="
 last_modified: Thu, 10 Dec 2026 18:43:29 GMT
 learn_updated_at: 2026-12-10T18:37:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/conditional-access/agent-id

@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/intune/device-configuration/templates/ref-wired-network-settings-windows
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "ysPFHYYkA5SFQiU1IaP82fCSk7E="
+etag: "V5DJ3iEm50l/CAVBTIOp1jFrndU="
 last_modified: Fri, 04 Dec 2026 07:51:40 GMT
 learn_updated_at: 2026-07-01T22:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/device-configuration/templates/ref-wired-network-settings-windows
 sha256: c35185c116bd3676be9e9c56d1c352e566577dadfcb6aa2187836f938c9387ac
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Configure wired network settings for Windows devices in Microsoft Intune - Microsoft Intune
 

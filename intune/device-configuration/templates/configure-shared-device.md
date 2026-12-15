@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/intune/device-configuration/templates/configure-shared-device
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "3sQIHS2tFvOy4P4cNEEWDxRzOGs="
+etag: "prDEj5RL2iiuRSF9xaYT98dk8Bg="
 last_modified: Fri, 04 Dec 2026 15:35:21 GMT
 learn_updated_at: 2026-11-16T23:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/device-configuration/templates/configure-shared-device
 sha256: d3621d2a0cd73d62eb034866ed259e44dbbc731a84aaaa6e128a06ce9affe9da
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Shared or Multi-user Windows Device Settings in Microsoft Intune - Microsoft Intune
 

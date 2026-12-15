@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/intune/developer/data-warehouse/connect-power-bi
 read_on: 2026-12-14
 checked_on: 2026-12-14
-etag: "OhMnPDGTZg+ZDPpY5lfJKKkhdGA="
+etag: "lho3AB1BybufTBexpLS/TVDHPGo="
 last_modified: Fri, 04 Dec 2026 21:44:50 GMT
 learn_updated_at: 2026-07-01T22:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/developer/data-warehouse/connect-power-bi

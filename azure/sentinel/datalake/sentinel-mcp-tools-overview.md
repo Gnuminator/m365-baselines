@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/azure/sentinel/datalake/sentinel-mcp-tools-overview
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "dP0WBzNS+Fxgxoum/pRedXI0wQs="
+etag: "E5DE762EABN6N0Uzhll2DMdK2nM="
 last_modified: Sat, 05 Dec 2026 09:20:06 GMT
 learn_updated_at: 2026-12-05T08:32:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/azure/sentinel/datalake/sentinel-mcp-tools-overview
 sha256: 8d4aa0664a8756f5788f4a463971763fd65429dee59c4300416fc7b40d4edb91
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # What is Microsoft Sentinel MCP server's tool collection? - Microsoft Security
 

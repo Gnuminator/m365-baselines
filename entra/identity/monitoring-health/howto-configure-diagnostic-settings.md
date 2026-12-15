@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/entra/identity/monitoring-health/howto-configure-diagnostic-settings
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "h/gf48RY+NJ0vWz/wp20BHGBAEs="
+etag: "pk0tV8cpo4wTmazYBFhdEZb1Lu0="
 last_modified: Mon, 07 Dec 2026 08:36:35 GMT
 learn_updated_at: 2026-12-07T08:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/monitoring-health/howto-configure-diagnostic-settings
 sha256: 0a704da332bbee95091526b9194adc434a503d849e5bf956a66510a7116a3f0f
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # How to configure Microsoft Entra diagnostic settings - Microsoft Entra ID
 

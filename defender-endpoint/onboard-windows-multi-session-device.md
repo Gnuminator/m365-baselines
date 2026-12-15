@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/defender-endpoint/onboard-windows-multi-session-device
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "W+nsfd/ETzmmpGUCM/wbBs6/F2w="
+etag: "Vp2FraHXR3Z1fTHtAce22JO/ll4="
 last_modified: Mon, 14 Dec 2026 10:22:42 GMT
 learn_updated_at: 2026-12-14T08:35:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/defender-endpoint/onboard-windows-multi-session-device

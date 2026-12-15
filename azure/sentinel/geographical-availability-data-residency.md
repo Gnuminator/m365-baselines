@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/azure/sentinel/geographical-availability-data-residency
 read_on: 2026-12-14
 checked_on: 2026-12-14
-etag: "Z0l83UB1rRvwTS+HVBo2OEvCSU4="
+etag: "exiR9nUqJGkU9P9jrM8h9d5SJ6I="
 last_modified: Tue, 08 Dec 2026 00:23:14 GMT
 learn_updated_at: 2026-12-07T23:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/azure/sentinel/geographical-availability-data-residency

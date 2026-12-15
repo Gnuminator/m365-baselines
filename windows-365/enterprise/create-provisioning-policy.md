@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/windows-365/enterprise/create-provisioning-policy
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "c9v2CpTfqOxwkMiJs5EsZ2xqNE8="
+etag: "FJid3ah47/EVPC45jiwOluFRh4k="
 last_modified: Sat, 12 Dec 2026 15:33:23 GMT
 learn_updated_at: 2026-12-12T12:41:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/windows-365/enterprise/create-provisioning-policy
 sha256: 689a86c13edefeafa174fd1225139989ceb93343ca16856d39d72df3d8be52b1
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Create provisioning policies for Windows 365
 

@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/entra/fundamentals/concept-license-usage-insights
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "RiResPHZLX/ekyKBEeVgGGlXl7M="
+etag: "hjQGPthl5EaxO5Er+oJGt1KRvXk="
 last_modified: Sat, 05 Dec 2026 09:50:26 GMT
 learn_updated_at: 2026-07-02T07:46:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/fundamentals/concept-license-usage-insights
 sha256: ff538296c8fa6740fe32ea1006a2a0cc836eb660015d72b2b257d7ff7792b2e1
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Microsoft Entra license usage insights - Microsoft Entra
 

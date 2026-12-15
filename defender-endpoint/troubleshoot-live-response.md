@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/defender-endpoint/troubleshoot-live-response
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "MJf2KG/p5Pazd3hmRoYpNR2hZ9g="
+etag: "3qGirgf4eiK58Kgc/XGy85Dzv+A="
 last_modified: Mon, 14 Dec 2026 11:57:36 GMT
 learn_updated_at: 2026-12-14T08:35:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/defender-endpoint/troubleshoot-live-response

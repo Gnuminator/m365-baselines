@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/entra/identity/authentication/concept-resilient-controls
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "ddNqqrNTCcQ90yxnXSPiEhf+Luk="
+etag: "1f2wRApaIqebRLj39n3dgX+Mtek="
 last_modified: Sat, 05 Dec 2026 09:52:54 GMT
 learn_updated_at: 2026-06-15T17:40:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/authentication/concept-resilient-controls
 sha256: a09e01bbbb86caa105ccc427158547b5842fcfc7d4262e65c771dc6525fa735c
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Create a resilient access control management strategy - Microsoft Entra ID
 

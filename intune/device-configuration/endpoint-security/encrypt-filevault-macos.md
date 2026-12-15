@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/intune/device-configuration/endpoint-security/encrypt-filevault-macos
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "t3/e3o84Fr8b8C7YYazm6giDIaI="
+etag: "9WPJoeWg8dUkJIrDrv2ydcu/8WQ="
 last_modified: Fri, 04 Dec 2026 04:39:03 GMT
 learn_updated_at: 2026-09-28T17:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/device-configuration/endpoint-security/encrypt-filevault-macos
 sha256: 1e4fff5d2f89adf88c87c39802a67ee26d388d668b5c16efa420b7e17900a78e
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Encrypt macOS devices with FileVault using Intune - Microsoft Intune
 

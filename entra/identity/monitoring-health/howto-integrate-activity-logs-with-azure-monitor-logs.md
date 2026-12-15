@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/entra/identity/monitoring-health/howto-integrate-activity-logs-with-azure-monitor-logs
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "RMeRCcHgaNAXBclQnb/oaqBnMUc="
+etag: "ZXpbDi0mGk8bFPzPm6TMYR4BY44="
 last_modified: Mon, 07 Dec 2026 08:50:54 GMT
 learn_updated_at: 2026-12-07T08:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/monitoring-health/howto-integrate-activity-logs-with-azure-monitor-logs
 sha256: 146957d6742363e7764819d678391d2e5e917283781f136d39bdae7d5eec73cf
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Integrate Microsoft Entra logs with Azure Monitor logs - Microsoft Entra ID
 

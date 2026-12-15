@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/intune/device-enrollment/apple/backup-restore-ios
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "+RoyMkFBYE8QO3w5zZBBm7l5Zjw="
+etag: "8Q48mVJ4VFKvwCQjwpQJBvS2dyU="
 last_modified: Fri, 04 Dec 2026 21:45:10 GMT
 learn_updated_at: 2026-11-12T23:35:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/device-enrollment/apple/backup-restore-ios
 sha256: 3ef7cf19977eaa46cc4d254cc0be711d3e24a4211d073aaefb4c89392e779a3a
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Back up and restore iOS/iPadOS - Microsoft Intune
 

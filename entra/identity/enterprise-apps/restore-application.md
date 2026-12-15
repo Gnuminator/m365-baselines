@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/entra/identity/enterprise-apps/restore-application
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "30sYgd7pbcuUKQyn77yhz9msScQ="
+etag: "Ekdvpr6ZDVSt8rZXpdgMsvv0iCc="
 last_modified: Mon, 07 Dec 2026 08:40:06 GMT
 learn_updated_at: 2026-12-07T08:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/enterprise-apps/restore-application
 sha256: 85825545153d0c17a989e6f56e6f5e2f3703bf1ce0b9d53f650b7ffedcffac62
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Restore a soft deleted enterprise application - Microsoft Entra ID
 

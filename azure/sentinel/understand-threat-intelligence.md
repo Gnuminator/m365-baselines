@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/azure/sentinel/understand-threat-intelligence
 read_on: 2026-12-14
 checked_on: 2026-12-14
-etag: "Ut9bIZdDj/Kn94PEPmJmwoEisWU="
+etag: "3TOGUaHlwGJ+yMbPGXS3WHDYphg="
 last_modified: Sat, 05 Dec 2026 08:59:04 GMT
 learn_updated_at: 2026-12-05T08:32:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/azure/sentinel/understand-threat-intelligence

@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/entra/identity/users/groups-dynamic-rule-more-efficient
 read_on: 2026-12-14
 checked_on: 2026-12-14
-etag: "m3Q9mZvA67tPz7BS9smYJb+idtM="
+etag: "tYVWXTZ6EAsJhn54mqtI9NkEs+I="
 last_modified: Sat, 05 Dec 2026 09:59:06 GMT
 learn_updated_at: 2026-06-02T23:08:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/users/groups-dynamic-rule-more-efficient
 sha256: 0c79a90f4d615341f875b4db210dc5ecc3c546a1daf43f361dc8c771e4dbfe65
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Create simpler and faster rules for dynamic membership groups - Microsoft Entra ID
 

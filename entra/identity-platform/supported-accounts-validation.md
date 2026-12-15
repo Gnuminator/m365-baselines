@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/entra/identity-platform/supported-accounts-validation
 read_on: 2026-12-14
 checked_on: 2026-12-14
-etag: "mBjAzqMm9Bsinb8v3D2ZY0U/R+w="
+etag: "uqiRk8Jx19Fac3oIWFlFUkXEgWQ="
 last_modified: Sat, 05 Dec 2026 08:48:32 GMT
 learn_updated_at: 2026-12-05T08:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity-platform/supported-accounts-validation

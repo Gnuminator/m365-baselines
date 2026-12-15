@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/azure/sentinel/add-entity-to-threat-intelligence
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "QilFN1NwjWXKi8r1UnxpXwhnnKk="
+etag: "roMSAYr1U7thmnMb/3D2Yu8uNk4="
 last_modified: Sat, 05 Dec 2026 09:19:48 GMT
 learn_updated_at: 2026-12-05T08:32:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/azure/sentinel/add-entity-to-threat-intelligence
 sha256: 70f119b178fa99c3e06320400313a38826341d08966c6d5ba268d48b91c96720
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Add entities to threat intelligence - Microsoft Sentinel
 

@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/intune/device-configuration/endpoint-security/ref-antivirus-defender-settings-windows
 read_on: 2026-12-14
 checked_on: 2026-12-14
-etag: "7lXCyUAU8EpNWmBX3m1p2Etnp64="
+etag: "aHGeqrzpFABFeY9DkejMl465awU="
 last_modified: Fri, 04 Dec 2026 17:54:42 GMT
 learn_updated_at: 2026-08-21T07:35:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/device-configuration/endpoint-security/ref-antivirus-defender-settings-windows

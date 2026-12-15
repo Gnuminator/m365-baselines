@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/entra/identity/hybrid/cloud-sync/tutorial-users-groups-provisioning-walkthrough
 read_on: 2026-12-14
 checked_on: 2026-12-14
-etag: "aOaTj1PWeP9Xu1NyrYCPf1mQ5vo="
+etag: "STg3DuXm4DPON3pgp4Py0aPSwaE="
 last_modified: Tue, 08 Dec 2026 19:16:21 GMT
 learn_updated_at: 2026-12-08T08:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/hybrid/cloud-sync/tutorial-users-groups-provisioning-walkthrough

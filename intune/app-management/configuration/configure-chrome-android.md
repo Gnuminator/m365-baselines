@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/intune/app-management/configuration/configure-chrome-android
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "MO49S+Q2LrDTe5Bd9nyQcvKYWRs="
+etag: "z4cJi3sxtAluFcPvPdEf7LGfYDw="
 last_modified: Fri, 04 Dec 2026 08:43:44 GMT
 learn_updated_at: 2026-11-17T23:35:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/app-management/configuration/configure-chrome-android
 sha256: 27132c4f5dfddd7d483474d585a6533f6feba2813087cf4a115e10f122d5c6cd
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Configure Google Chrome for Android Devices Using Intune - Microsoft Intune
 

@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/entra/identity/users/domains-verify-custom-subdomain
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "AZ2ve6Zkn8Jr8mUdPBd/a+rBxEI="
+etag: "OKrMKI1V5jAL+/LZTa4yDen+IR8="
 last_modified: Mon, 07 Dec 2026 10:42:37 GMT
 learn_updated_at: 2026-12-07T08:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/users/domains-verify-custom-subdomain
 sha256: 9f9138e929c0f674343c6448970e9c128cfdd1be5ad81bc824820c882c6e0b10
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Change subdomain authentication type using PowerShell and Graph - Microsoft Entra ID
 

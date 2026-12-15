@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/entra/id-governance/entitlement-management-access-reviews-self-review
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "MysOuBGFTwnM48YutEq9Y3313rQ="
+etag: "P0hO+0ChVisMgnLdcs/FRCjhtmg="
 last_modified: Sat, 05 Dec 2026 09:51:07 GMT
 learn_updated_at: 2026-04-09T05:04:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/id-governance/entitlement-management-access-reviews-self-review
 sha256: 2c8c79178969cde402708ea1d0ff837c46672cc29ab4aa8cff2a1ac80f9eb309
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Self-review of an access package in entitlement management - Microsoft Entra ID Governance
 

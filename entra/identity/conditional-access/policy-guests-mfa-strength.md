@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/entra/identity/conditional-access/policy-guests-mfa-strength
 read_on: 2026-12-14
 checked_on: 2026-12-14
-etag: "rNHS+ytL96fP2LZ9MU+Ht/RDCl0="
+etag: "Q9EOAzjnznMbSJ4EbmZQ4n79q0s="
 last_modified: Sat, 05 Dec 2026 09:53:17 GMT
 learn_updated_at: 2026-08-15T17:38:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/conditional-access/policy-guests-mfa-strength

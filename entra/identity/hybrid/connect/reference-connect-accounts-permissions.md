@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/entra/identity/hybrid/connect/reference-connect-accounts-permissions
 read_on: 2026-12-14
 checked_on: 2026-12-14
-etag: "ap9du2FoBbbwm/INWjv/l9NA5yk="
+etag: "5pxyTLvYlfvRdTRYBKGYBiG+zUA="
 last_modified: Sat, 05 Dec 2026 09:54:16 GMT
 learn_updated_at: 2026-02-26T18:16:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/hybrid/connect/reference-connect-accounts-permissions

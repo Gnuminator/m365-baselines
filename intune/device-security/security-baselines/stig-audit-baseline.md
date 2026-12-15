@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/intune/device-security/security-baselines/stig-audit-baseline
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "zaTaMMiZOw8erzBH2U2TiyuucNo="
+etag: "SlY6vdmNOE52Q3/CItgeRTiM9d8="
 last_modified: Fri, 04 Dec 2026 21:45:40 GMT
 learn_updated_at: 2026-12-03T23:33:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/device-security/security-baselines/stig-audit-baseline
 sha256: 8e8c9ad21292700d9c7525c69b4a53918227aa7e9a98f44815794948676da8c9
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Use Security Technical Implementation Guide audit baselines to assess Windows device compliance in Microsoft Intune - Microsoft Intune
 

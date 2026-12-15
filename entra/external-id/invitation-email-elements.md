@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/entra/external-id/invitation-email-elements
 read_on: 2026-12-14
 checked_on: 2026-12-14
-etag: "R14opIHEs0JtZelv8tIc8qBEL+4="
+etag: "hp1oUylbcLET1FOg+/u2/Su0i2w="
 last_modified: Sat, 05 Dec 2026 09:50:22 GMT
 learn_updated_at: 2026-06-12T17:51:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/external-id/invitation-email-elements

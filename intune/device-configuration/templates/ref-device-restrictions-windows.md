@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/intune/device-configuration/templates/ref-device-restrictions-windows
 read_on: 2026-12-14
 checked_on: 2026-12-14
-etag: "LOk6aitiT2fNYp4oTMKqQo+Gxos="
+etag: "FdGPWKJtxQD7kxsqeHsIWwihqEI="
 last_modified: Fri, 04 Dec 2026 03:02:44 GMT
 learn_updated_at: 2026-07-01T22:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/device-configuration/templates/ref-device-restrictions-windows

@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/entra/identity/hybrid/prerequisites
 read_on: 2026-12-14
 checked_on: 2026-12-14
-etag: "hSSfVcIPYX0WjDa05LuD+AWDIMc="
+etag: "kiTEzwido624dUq21wJpomhg8FY="
 last_modified: Sat, 05 Dec 2026 09:54:24 GMT
 learn_updated_at: 2026-06-15T17:40:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/hybrid/prerequisites

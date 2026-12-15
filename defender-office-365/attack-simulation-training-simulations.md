@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/defender-office-365/attack-simulation-training-simulations
-read_on: 2026-12-12
-checked_on: 2026-12-12
-etag: "Q1gRQLzDbYizKAwqPuq+a+ZvrMk="
+read_on: 2026-12-15
+checked_on: 2026-12-15
+etag: "sE1imVWF7kSFM0Jj+x8dJ0tXhLE="
 last_modified: Sat, 05 Dec 2026 09:22:58 GMT
 learn_updated_at: 2026-12-05T08:32:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/defender-office-365/attack-simulation-training-simulations
-sha256: af79c0907841a9a7bed4bfdd605e02cc377985ab275c03e64ba212c392229797
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: b36a8026c0decabd71455fa471bae3355c9cd67d548f1787fdad857cd9df46e5
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Simulate a phishing attack with Attack simulation training - Microsoft Defender for Office 365
 
@@ -375,7 +375,7 @@ Select one of the following options:
 
 - **Use landing pages from library**: The following options are available:
 
-    - **Payload indicators** section: Select **Add payload indicators to email**to help users learn how do identify phishing email.
+    - **Payload indicators** section: Select **Add payload indicators to email** to help users learn how do identify phishing email.
         - **Add payload indicators to email** isn't available if you selected **Malware Attachment** or **Link to Malware** on the Select a social engineering technique page.
         - For landing pages that you create on the **Tenant landing pages** tab, this setting is meaningful only if you use the **Dynamic tag** named **Insert Payload content** in the landing page content as described in the [Create landing pages](attack-simulation-training-landing-pages#create-landing-pages) subsection.
     - **Show the interstitial page before the landing page**: **Show the interstitial page before the landing page** is available only if you selected **Drive-by URL** on the Select a social engineering technique page. You can show the overlay that comes up for drive-by URL attacks. To hide the overlay and go directly to the landing page, don't select this option.
@@ -434,7 +434,7 @@ On the **Select end user notification** page, select from the following notifica
 - **Do not deliver notifications**: No other configuration options are available on the page. Users don't receive **Training assignment notifications**, **Training reminder notifications** or **Positive reinforcement notifications** from the simulation. Select **Proceed** in the warning dialog.
 - **Microsoft default notification (recommended)**: The notifications that users receive are shown on the page:
 
-    - **Microsoft default positive reinforcement notification** (for the **How-to Guide**social engineering technique, this notification is the only available notification)
+    - **Microsoft default positive reinforcement notification** (for the **How-to Guide** social engineering technique, this notification is the only available notification)
     - **Microsoft default training assignment notification**
     - **Microsoft default training reminder notification**
 
@@ -456,7 +456,7 @@ On the **Select end user notification** page, select from the following notifica
     - **Actions**: If you select ![](media/defender-portal-icon-view.png)**View**, a **Review notification** page opens with the following information:
 
         - **Preview** tab: View the notification message as users see it. To view the message in different languages, use the **Select notification language** box.
-        - **Details**tab: View details about the notification:
+        - **Details** tab: View details about the notification:
             - **Notification description**
             - **Source**: For built-in notifications, the value is **Global**. For custom notifications, the value is **Tenant**.
             - **Notification type**: One of the following types based on the notification you originally selected:
@@ -471,7 +471,7 @@ On the **Select end user notification** page, select from the following notifica
 
     Tip
 
-    For the **How-to Guide**social engineering technique, you can only configure a Positive reinforcement notification..
+    For the **How-to Guide** social engineering technique, you can only configure a Positive reinforcement notification..
 
 When you're finished on the **Select end user notification** page, select **Next**.
 
@@ -786,7 +786,7 @@ Use the ![](media/defender-portal-icon-create.png)**Search** box to find a user 
 
 The **Details** tab contains details about the simulation in the following sections:
 
-- **Description**section:
+- **Description** section:
     - **Delivery platform**
     - **Type**
     - **Technique**
@@ -794,11 +794,11 @@ The **Details** tab contains details about the simulation in the following secti
     - **Payload & login page**: Select **Preview payload & login page** to preview the payload and login page in a details flyout.
     - **Target users**: Select **View excluded users or groups** to see excluded users or groups in a details flyout.
     - **Landing page**: Select **Preview landing page** to preview the landing page.
-    - **Training information**section: Contains a table with the following columns:
+    - **Training information** section: Contains a table with the following columns:
         - **Training name**
         - **Assign to**
         - **Actions**: Select ![](media/defender-portal-icon-view.png)**View** to see the training.
-    - **Notifications**section: Contains a table with the following columns:
+    - **Notifications** section: Contains a table with the following columns:
         - **Notification name**
         - **Notification type**
         - **Delivery frequency**
@@ -850,7 +850,7 @@ To cancel a simulation, do the following steps:
 After you cancel the simulation, the **Status** value changes to **Canceled**.
 
 - Cancelling a simulation with the **Status** value **Scheduled** results in 100% cancellation. No training assignment messages or notifications are sent, and the campaign is fully ended.
-- Cancelling a simulation with the **Status** value **In progress**has the following results:
+- Cancelling a simulation with the **Status** value **In progress** has the following results:
     - Simulation delivery continues to the target users.
     - If you cancel the simulation after a training assignment, the training assignments are still shown as due, but subsequent training reminders are canceled.
     - If you cancel the simulation before a training assignment, the trainings aren't assigned and no training assignment notifications are sent.

@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/entra/identity/monitoring-health/concept-sign-ins
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "wFzxzhmqUykrwmEgj7RuKH0LzXI="
+etag: "AKyo/Jq4zVPa0mxdvOU6qq3LZno="
 last_modified: Sat, 05 Dec 2026 08:49:09 GMT
 learn_updated_at: 2026-02-26T06:11:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/monitoring-health/concept-sign-ins
 sha256: d7751bacc79b7861b70486c5de5b5ec583a2046a87a9ddf78a1aad1a88f17819
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Sign-in logs in Microsoft Entra ID - Microsoft Entra ID
 

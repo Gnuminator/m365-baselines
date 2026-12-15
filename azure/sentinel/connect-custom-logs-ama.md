@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/azure/sentinel/connect-custom-logs-ama
 read_on: 2026-12-14
 checked_on: 2026-12-14
-etag: "ZSSBovofUBw1jsYEsuoHOTr67j0="
+etag: "wTzahqF7bpO/Ft+qrNFyzH/UK4Y="
 last_modified: Sat, 05 Dec 2026 09:19:56 GMT
 learn_updated_at: 2026-12-05T08:32:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/azure/sentinel/connect-custom-logs-ama

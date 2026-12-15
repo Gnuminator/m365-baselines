@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/entra/identity/hybrid/connect/reference-connect-adsyncconfig
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "dhfghCAiBaLj9YC43uiNoD/gzYc="
+etag: "5PCLxGkkZQLzVfwOu54cliBpHdA="
 last_modified: Tue, 08 Dec 2026 15:30:28 GMT
 learn_updated_at: 2026-12-08T08:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/hybrid/connect/reference-connect-adsyncconfig
 sha256: 6ea7f8ba24d8f682a3f915f442479fd8f201ef9e597356ebd2aad82d00dd8188
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Microsoft Entra Connect: ADSyncConfig PowerShell Reference - Microsoft Entra ID
 

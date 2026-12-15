@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/entra/identity/enterprise-apps/prevent-domain-hints-with-home-realm-discovery
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "+yn1AcooUI36GvOGaj7UnbBVE+g="
+etag: "L8rxsMMivKLo0IHoN0/ugIlUynY="
 last_modified: Sat, 05 Dec 2026 09:53:49 GMT
 learn_updated_at: 2026-02-19T12:04:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/enterprise-apps/prevent-domain-hints-with-home-realm-discovery
 sha256: f3370bfef9ecc4b61a2133d8877b6bc52ed1335200fb2a47cf7fc7912c8105e7
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Disable auto-acceleration sign-in - Microsoft Entra ID
 

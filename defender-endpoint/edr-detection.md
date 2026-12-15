@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/defender-endpoint/edr-detection
 read_on: 2026-12-14
 checked_on: 2026-12-14
-etag: "I0uLaQlD8AUxwjX8cxIz0Fd9GeU="
+etag: "lsLRrt3C9VVxsz6FS0KCDTeVm0I="
 last_modified: Mon, 14 Dec 2026 09:46:15 GMT
 learn_updated_at: 2026-12-14T08:35:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/defender-endpoint/edr-detection

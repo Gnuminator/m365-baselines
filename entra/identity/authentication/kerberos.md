@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/entra/identity/authentication/kerberos
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "E7kh1E01GkiJEWWGJDohD/j88To="
+etag: "aLfm36h1ysGyOKCyttWE+0eTHiY="
 last_modified: Sat, 05 Dec 2026 09:53:07 GMT
 learn_updated_at: 2026-11-25T23:48:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/authentication/kerberos
 sha256: dbb5509681e3239bf1074f4f653ec61903af5f721989306164288cbbac4718e2
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Introduction to Microsoft Entra Kerberos - Microsoft Entra ID
 

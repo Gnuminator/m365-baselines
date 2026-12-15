@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/entra/identity/conditional-access/reference-office-365-application-contents
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "Rubk1RgmRUmIrzkgLSuCptLeGdg="
+etag: "dzMDmn1rjXLrexhmpe4+kN8WV3M="
 last_modified: Sat, 05 Dec 2026 09:53:18 GMT
 learn_updated_at: 2026-07-01T22:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/conditional-access/reference-office-365-application-contents
 sha256: 9486269312ceecfba60c96e75bbb5ebe15d00b22bf9b5b7fb2f65141d92182dd
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Office 365 App in Conditional Access reference - Microsoft Entra ID
 

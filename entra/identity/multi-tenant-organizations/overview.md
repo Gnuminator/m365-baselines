@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/entra/identity/multi-tenant-organizations/overview
 read_on: 2026-12-14
 checked_on: 2026-12-14
-etag: "LgrLsSRg7W2U9oaaLTAXhjFYsPg="
+etag: "nx9LUeFuunwI2RKOZI2/mNYwCpM="
 last_modified: Sat, 05 Dec 2026 09:54:43 GMT
 learn_updated_at: 2026-03-27T17:14:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/multi-tenant-organizations/overview

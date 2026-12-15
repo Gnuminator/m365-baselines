@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/autopilot/tutorial/reset/autopilot-reset-overview
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "GsLo14RMgbRPXegbwvq2YnQ1BCE="
+etag: "agyoTOdJihHWiyNdY8AAajXvu/U="
 last_modified: Fri, 04 Dec 2026 08:23:14 GMT
 learn_updated_at: 2026-04-06T19:55:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/autopilot/tutorial/reset/autopilot-reset-overview
 sha256: b281bb5f45fc04ddcc7ac97053bc77fde69aa2c1623f417f61ffbd7a8054fe2a
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Overview for Windows Autopilot Reset in Intune
 

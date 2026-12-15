@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/intune/device-updates/windows/ref-update-ring-settings
 read_on: 2026-12-14
 checked_on: 2026-12-14
-etag: "NtT3GdZ/n4EBfMKtHDS8sqvyZMo="
+etag: "1hU32y3Gt9gxJ598mk37gO65djs="
 last_modified: Fri, 04 Dec 2026 04:35:34 GMT
 learn_updated_at: 2026-11-13T23:39:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/device-updates/windows/ref-update-ring-settings

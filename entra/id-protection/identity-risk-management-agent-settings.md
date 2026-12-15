@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/entra/id-protection/identity-risk-management-agent-settings
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "L4xFPNQJgFwUGPE/HN5gYMf0PUE="
+etag: "VsM63XxAtYo8atRQdVsLrS2Xqjk="
 last_modified: Tue, 08 Dec 2026 13:08:22 GMT
 learn_updated_at: 2026-12-08T08:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/id-protection/identity-risk-management-agent-settings
 sha256: 66d891f9f34c4273c43d2e1b1efdee4c32449169c3c075355a0854af237c97d2
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Identity Risk Management Agent Settings - Microsoft Entra ID Protection
 

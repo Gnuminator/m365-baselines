@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/azure/role-based-access-control/rbac-and-directory-admin-roles
 read_on: 2026-12-14
 checked_on: 2026-12-14
-etag: "QAyf69g6NI2t7NfybZVwyck+eic="
+etag: "y2clQmp/oncj1XA+CK7ZndB8zWc="
 last_modified: Wed, 09 Dec 2026 23:31:57 GMT
 learn_updated_at: 2026-11-26T06:13:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/azure/role-based-access-control/rbac-and-directory-admin-roles

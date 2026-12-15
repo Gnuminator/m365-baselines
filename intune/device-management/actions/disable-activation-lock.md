@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/intune/device-management/actions/disable-activation-lock
 read_on: 2026-12-14
 checked_on: 2026-12-14
-etag: "9YzeGS9b6SPKHvW30P0xxbY6NmQ="
+etag: "KtFwCbTaKSMMcQxg91N/Cb2sK/E="
 last_modified: Fri, 04 Dec 2026 04:42:44 GMT
 learn_updated_at: 2026-09-28T17:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/device-management/actions/disable-activation-lock

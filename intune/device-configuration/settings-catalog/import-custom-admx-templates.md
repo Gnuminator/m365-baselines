@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/intune/device-configuration/settings-catalog/import-custom-admx-templates
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "cb2+r03jnhmOB6FrEkL+XqbO7lc="
+etag: "VntINEPckUp2JwCIkt1FvkOPiPw="
 last_modified: Fri, 04 Dec 2026 08:36:30 GMT
 learn_updated_at: 2026-11-16T23:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/device-configuration/settings-catalog/import-custom-admx-templates
 sha256: e1ca549531d5af8913396de6fb29cf5faca83c0c13028f6d76129ef662dab282
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Import Custom and Third-party Partner ADMX Templates in Microsoft Intune - Microsoft Intune
 

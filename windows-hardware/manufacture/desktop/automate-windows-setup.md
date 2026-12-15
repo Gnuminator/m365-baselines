@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/windows-hardware/manufacture/desktop/automate-windows-setup
-read_on: 2026-12-12
-checked_on: 2026-12-12
-etag: "CfOePOokFPY+LT3sVhqJHPFaJ8g="
+read_on: 2026-12-15
+checked_on: 2026-12-15
+etag: "BHWUpy6Naqpp1rzYw0/y+xyI1iI="
 last_modified: Fri, 04 Dec 2026 07:56:43 GMT
 learn_updated_at: 2021-10-29T10:54:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/windows-hardware/manufacture/desktop/automate-windows-setup?view=windows-11
-sha256: 441f421fb6a3c5b06bebc103c8a6209de8ed10e87680d8f041d5ce5df2c981ed
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: 3586c471a99014c48c048658f0bfb37c76fff3b1a45388d0a4cc3788501d3ca8
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Automate Windows Setup
 
@@ -50,7 +50,7 @@ The product key must match the Windows edition you intend to install. For more i
 | Setting | Description |
 | --- | --- |
 | Microsoft-Windows-Setup UserData ProductKey [Key](/en-us/windows-hardware/customize/desktop/unattend/microsoft-windows-setup-userdata-productkey-key) | Specifies the product key used to install Windows. |
-| Microsoft-Windows-Setup ImageInstall OSImage InstallFrom MetaData [Key](/en-us/windows-hardware/customize/desktop/unattend/microsoft-windows-setup-imageinstall-osimage-installfrom-metadata-key) and [Value](/en-us/windows-hardware/customize/desktop/unattend/microsoft-windows-setup-imageinstall-osimage-installfrom-metadata-value) | Use Key and Value together to select a specific Windows image to install.You can get the image information by using the `DISM /Get-ImageInfo` command. For more information, see [Image Management Command-Line Options](dism-image-management-command-line-options-s14). |
+| Microsoft-Windows-Setup ImageInstall OSImage InstallFrom MetaData [Key](/en-us/windows-hardware/customize/desktop/unattend/microsoft-windows-setup-imageinstall-osimage-installfrom-metadata-key) and [Value](/en-us/windows-hardware/customize/desktop/unattend/microsoft-windows-setup-imageinstall-osimage-installfrom-metadata-value) | Use Key and Value together to select a specific Windows image to install. You can get the image information by using the `DISM /Get-ImageInfo` command. For more information, see [Image Management Command-Line Options](dism-image-management-command-line-options-s14). |
 
 ### Accept Microsoft Software License Terms Page
 

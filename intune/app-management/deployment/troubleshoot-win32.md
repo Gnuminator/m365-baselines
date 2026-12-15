@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/intune/app-management/deployment/troubleshoot-win32
 read_on: 2026-12-14
 checked_on: 2026-12-14
-etag: "XRUv8uQMMrd5qpF/urar8/A7r4M="
+etag: "awc2AI8+zD18iTNp/uRVx0QOPU4="
 last_modified: Fri, 04 Dec 2026 08:23:27 GMT
 learn_updated_at: 2026-11-12T23:35:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/app-management/deployment/troubleshoot-win32

@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/entra/identity/monitoring-health/concept-usage-insights-report
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "DklqkcLCj6QHszs/MeXnm/QgAg4="
+etag: "JfyvkAJ3NJK9gic5vMjDmBHqVPM="
 last_modified: Sat, 05 Dec 2026 09:54:32 GMT
 learn_updated_at: 2026-10-29T22:32:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/monitoring-health/concept-usage-insights-report
 sha256: 12ed72b895093e2aae8df9f70a7516aafb264f183eae4cf3d73aad4ebbd83967
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Usage and insights report - Microsoft Entra ID
 

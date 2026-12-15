@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/intune/device-configuration/endpoint-security/disk-encryption
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "7WhBchhQhoWzST8fpngU4vdNkkc="
+etag: "CfTbRJuXzWsrXtfbXTlC+2mfDdc="
 last_modified: Fri, 04 Dec 2026 04:41:25 GMT
 learn_updated_at: 2026-11-11T08:32:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/device-configuration/endpoint-security/disk-encryption
 sha256: 1c46543b53173aab92771aafba0edc25ac55cc3367ec275bc7c1d0933d76bfab
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Microsoft Intune endpoint security disk encryption policy - Microsoft Intune
 

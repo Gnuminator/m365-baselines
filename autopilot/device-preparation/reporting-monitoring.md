@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/autopilot/device-preparation/reporting-monitoring
 read_on: 2026-12-14
 checked_on: 2026-12-14
-etag: "JMF5oV7hsik0DfgRJaGYz4layMo="
+etag: "kyS3CizEyuMIp2hH7rP1iCtAwzI="
 last_modified: Wed, 09 Dec 2026 01:38:44 GMT
 learn_updated_at: 2026-05-12T17:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/autopilot/device-preparation/reporting-monitoring

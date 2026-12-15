@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/intune/advanced-analytics/ref-data-platform-schema
 read_on: 2026-12-14
 checked_on: 2026-12-14
-etag: "JoEp7CNroa2iAaEBYzZIDSuW7O4="
+etag: "AxBZ6sQf5JEwDSF6ZXzzp3qUC2c="
 last_modified: Fri, 04 Dec 2026 05:00:56 GMT
 learn_updated_at: 2026-10-27T17:33:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/advanced-analytics/ref-data-platform-schema

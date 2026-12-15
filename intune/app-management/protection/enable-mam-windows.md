@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/intune/app-management/protection/enable-mam-windows
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "oJEAl2VrKtLZ6H2KAg7c6IZB5bI="
+etag: "2GXUF7Yy2EWJeAW+BFh60SUhKxM="
 last_modified: Fri, 04 Dec 2026 08:23:29 GMT
 learn_updated_at: 2026-11-17T18:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/app-management/protection/enable-mam-windows
 sha256: f128e4ce5d7773c7fbcc0ecb0b73c6aa0a60bba6469e7b52a20dde39b8137993
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Data Protection for Windows MAM - Microsoft Intune
 

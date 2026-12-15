@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/entra/id-protection/how-to-deploy-identity-protection
 read_on: 2026-12-14
 checked_on: 2026-12-14
-etag: "uYNwVYyfgnuYCuX+1+QxUI9FSGY="
+etag: "7kf465N8tPVgqYQi7yWnYn77LkY="
 last_modified: Sat, 05 Dec 2026 09:51:36 GMT
 learn_updated_at: 2026-05-08T22:24:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/id-protection/how-to-deploy-identity-protection

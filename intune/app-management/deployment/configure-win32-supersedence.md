@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/intune/app-management/deployment/configure-win32-supersedence
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "gK3JJ+s0VYx9zRA21LwE/1OZw7E="
+etag: "1JhcBazP8rmNWtnn3o7ZWfP2nTo="
 last_modified: Fri, 04 Dec 2026 03:16:11 GMT
 learn_updated_at: 2026-11-12T23:35:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/app-management/deployment/configure-win32-supersedence
 sha256: 34dc9e26231ee605682a9c7a77346c36c805e653bc0820f9730bc2eb79c9f369
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Add Win32 app supersedence - Microsoft Intune
 

@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/intune/device-updates/windows/manage-driver-updates
 read_on: 2026-12-14
 checked_on: 2026-12-14
-etag: "8HRBKUOUiGMianb29jSELWbbSnI="
+etag: "QZMyKxgG/4fbNCzVJxMxUMEnBNw="
 last_modified: Fri, 04 Dec 2026 02:47:51 GMT
 learn_updated_at: 2026-04-09T22:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/device-updates/windows/manage-driver-updates

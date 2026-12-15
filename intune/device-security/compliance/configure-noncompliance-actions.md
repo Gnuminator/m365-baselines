@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/intune/device-security/compliance/configure-noncompliance-actions
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "Q2THzYHASQPj35UCGq8tVwz3E7I="
+etag: "H/HM048HIt6GzUedAFYRFm9wytg="
 last_modified: Fri, 04 Dec 2026 04:39:19 GMT
 learn_updated_at: 2026-11-20T23:35:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/device-security/compliance/configure-noncompliance-actions
 sha256: ba4707778c5facd316069f5832bad92b6920e75944f9c23f1a8ab0d6856ef010
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Configure Compliance Policies with Actions for Noncompliance in Microsoft Intune - Microsoft Intune
 

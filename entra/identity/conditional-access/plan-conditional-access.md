@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/entra/identity/conditional-access/plan-conditional-access
 read_on: 2026-12-14
 checked_on: 2026-12-14
-etag: "CSrSDll0g/4BBLw7pjr09PzybXU="
+etag: "Aakw+yZiPESLubEf7/4EjUVY0q8="
 last_modified: Mon, 07 Dec 2026 18:48:39 GMT
 learn_updated_at: 2026-12-07T18:41:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/conditional-access/plan-conditional-access

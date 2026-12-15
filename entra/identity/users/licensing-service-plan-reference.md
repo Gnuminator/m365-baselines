@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/entra/identity/users/licensing-service-plan-reference
 read_on: 2026-12-14
 checked_on: 2026-12-14
-etag: "qFvf+SCa0VEs0tz//vJkOrnMWSg="
+etag: "J5G3JM9SvyBgIjv80Xhu5eMB8qk="
 last_modified: Mon, 07 Dec 2026 08:44:36 GMT
 learn_updated_at: 2026-12-07T08:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/users/licensing-service-plan-reference

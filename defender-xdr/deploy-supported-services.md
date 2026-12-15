@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/defender-xdr/deploy-supported-services
 read_on: 2026-12-14
 checked_on: 2026-12-14
-etag: "J71QIHxjB5snf2y+2dD8DJzwLLY="
+etag: "AlG60KjQuJ++rrMSANd/cQpQsTo="
 last_modified: Sat, 05 Dec 2026 09:23:47 GMT
 learn_updated_at: 2026-12-05T08:32:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/defender-xdr/deploy-supported-services

@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/entra/identity/hybrid/connect/how-to-connect-syncservice-features
 read_on: 2026-12-14
 checked_on: 2026-12-14
-etag: "iyXaTWjQ7w6Jejt1aHDuYsAwjA8="
+etag: "U/AGOz5H71Dpry2H2SXlc7U8t9w="
 last_modified: Tue, 08 Dec 2026 11:25:11 GMT
 learn_updated_at: 2026-12-08T08:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/hybrid/connect/how-to-connect-syncservice-features

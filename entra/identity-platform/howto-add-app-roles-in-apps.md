@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/entra/identity-platform/howto-add-app-roles-in-apps
 read_on: 2026-12-14
 checked_on: 2026-12-14
-etag: "CWYUB9+nqiG2bNmMlNeP2irPDR4="
+etag: "TvWlMGrrCxIZ3MVQ9YFkiTw+5T8="
 last_modified: Sat, 05 Dec 2026 08:43:25 GMT
 learn_updated_at: 2026-12-05T08:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity-platform/howto-add-app-roles-in-apps

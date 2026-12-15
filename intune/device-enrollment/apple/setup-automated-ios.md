@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/intune/device-enrollment/apple/setup-automated-ios
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "2JTc2bOiIrobDKtsl7JQi8JTmaI="
+etag: "Z5ReyslY8RfuRkCkt3KJUnabZ8E="
 last_modified: Fri, 04 Dec 2026 03:29:33 GMT
 learn_updated_at: 2026-11-12T23:35:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/device-enrollment/apple/setup-automated-ios
 sha256: e0863ec617c4c09650fb0e4be6a6a28cff4186fae2287d84e4fb5ee7ad01b94a
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Set up automated device enrollment (ADE) for iOS/iPadOS - Microsoft Intune
 

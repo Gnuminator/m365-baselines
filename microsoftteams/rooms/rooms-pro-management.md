@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/microsoftteams/rooms/rooms-pro-management
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "4lwWt/kmcV4AEvSjDtZUB03abZI="
+etag: "OK/x3gRN0C6JWXnjegM2Ts+YcSM="
 last_modified: Fri, 04 Dec 2026 08:59:35 GMT
 learn_updated_at: 2026-10-06T08:47:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/microsoftteams/rooms/rooms-pro-management
 sha256: 5636405e242e1d0778e992b880d032d5c4007c728895fa2f804ae28bfbba3bb7
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Microsoft Teams Rooms Pro management - Microsoft Teams
 

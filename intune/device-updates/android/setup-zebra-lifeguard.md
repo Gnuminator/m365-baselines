@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/intune/device-updates/android/setup-zebra-lifeguard
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "oGdvqeP4kt/l0sNXEvrsg/kAVRA="
+etag: "OOZyDfmv/WJhc6gzqNzbUF9u1eM="
 last_modified: Fri, 04 Dec 2026 17:35:50 GMT
 learn_updated_at: 2026-07-25T07:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/device-updates/android/setup-zebra-lifeguard
 sha256: 692252734ebc54b0d99d1f106cb5ab3c6036e422629f61b6ed51bf94a2087c5d
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Zebra LifeGuard Over-the-Air Integration with Microsoft Intune - Microsoft Intune
 

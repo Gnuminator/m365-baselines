@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/autopilot/device-preparation/compare
 read_on: 2026-12-14
 checked_on: 2026-12-14
-etag: "16wpCeWTjpjIBSv19zbFbymbD4U="
+etag: "xop/jvR98BnVeNk5JzsQ+7jc+yk="
 last_modified: Fri, 04 Dec 2026 20:46:29 GMT
 learn_updated_at: 2026-08-27T17:37:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/autopilot/device-preparation/compare

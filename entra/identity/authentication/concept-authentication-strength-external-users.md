@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/entra/identity/authentication/concept-authentication-strength-external-users
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "kedwSGid3VoBOv0OjRzxE/6cIaY="
+etag: "glicvsS746UIqv9N3iu75WCJJNo="
 last_modified: Sat, 05 Dec 2026 09:52:51 GMT
 learn_updated_at: 2026-06-15T17:40:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/authentication/concept-authentication-strength-external-users
 sha256: ecb99a60b4aa57825a2542fb0003ed703578753f8204a4f8efb6fea0fa2871ac
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # How Conditional Access Authentication Strengths Work for External Users - Microsoft Entra ID
 

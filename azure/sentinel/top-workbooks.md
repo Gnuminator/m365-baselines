@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/azure/sentinel/top-workbooks
 read_on: 2026-12-14
 checked_on: 2026-12-14
-etag: "cDNG62zDhdmq5V39/hDpRnqnnHU="
+etag: "Vps5fHnhMGs3Jg/KoNnpvG6/nsU="
 last_modified: Sat, 05 Dec 2026 08:59:06 GMT
 learn_updated_at: 2026-12-05T08:32:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/azure/sentinel/top-workbooks

@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/entra/id-governance/tutorial-mover-custom-workflow-portal
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "D74ijJIzsuUtAd8GqwIngy3qIKQ="
+etag: "LJ4nYV74a4N0c8QV315H5eM4PLM="
 last_modified: Sat, 05 Dec 2026 09:51:34 GMT
 learn_updated_at: 2026-08-19T22:38:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/id-governance/tutorial-mover-custom-workflow-portal
 sha256: 63b6f6e40b1b8148e954d223befcb38747924ae3f05c623dbeafbbb71603b2e6
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Automate employee mover tasks when they change jobs using the Microsoft Entra admin center - Microsoft Entra ID Governance
 

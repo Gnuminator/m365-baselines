@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/intune/device-enrollment/add-corporate-identifiers
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "QsfpjnbSteNMYgSuE/fCRmiXkb0="
+etag: "edRtb+uCpxnMQbKj+Zsze5V4R7g="
 last_modified: Fri, 04 Dec 2026 03:11:51 GMT
 learn_updated_at: 2026-11-16T23:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/device-enrollment/add-corporate-identifiers
 sha256: 4402e55f79efa7249cd1e23d5e561d0f1ea6b4745fbab5cfc033a5346de1b24e
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Add Corporate Identifiers to Intune - Microsoft Intune
 

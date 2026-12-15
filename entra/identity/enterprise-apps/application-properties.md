@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/entra/identity/enterprise-apps/application-properties
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "oCjVMCrzAkr8J4vw/hX7wCF5Axo="
+etag: "1AGbDCaiFRgiIPa9fKhnVnrJyB8="
 last_modified: Mon, 07 Dec 2026 08:40:05 GMT
 learn_updated_at: 2026-12-07T08:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/enterprise-apps/application-properties
 sha256: bc7f3d36d69e2584b63ce580d81d072097848c9863e604a3c37c3e2d6070c8ea
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Properties of an enterprise application - Microsoft Entra ID
 

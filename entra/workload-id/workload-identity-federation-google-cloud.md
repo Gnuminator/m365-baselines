@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/entra/workload-id/workload-identity-federation-google-cloud
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "cvp0eq//Kyt88eHwbJb5TKVpjyQ="
+etag: "Hf37KFNFwQW+/Q3VSnxC7ECmlX4="
 last_modified: Sat, 05 Dec 2026 10:05:11 GMT
 learn_updated_at: 2026-08-13T12:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/workload-id/workload-identity-federation-google-cloud
 sha256: 8ce43ade9a03fd6e18f1156636dbaad4b1752df5466ed90dc3ff1d93a41b1a21
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Federate a Google Cloud workload identity - Microsoft Entra Workload ID
 

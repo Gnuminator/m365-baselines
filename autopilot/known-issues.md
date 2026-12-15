@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/autopilot/known-issues
 read_on: 2026-12-14
 checked_on: 2026-12-14
-etag: "utt96Mv7wsXebbStC4gk0v4ThcQ="
+etag: "0DgsVe9Pa+qImD0NkbPJiYiZmOo="
 last_modified: Fri, 04 Dec 2026 07:39:31 GMT
 learn_updated_at: 2026-11-18T23:37:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/autopilot/known-issues

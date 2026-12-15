@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/defender-office-365/tenant-allow-block-list-email-spoof-configure
-read_on: 2026-12-12
-checked_on: 2026-12-12
-etag: "bMMOfSr76O5ONb0asZWnclxghBk="
+read_on: 2026-12-15
+checked_on: 2026-12-15
+etag: "wjfxBVqcjcnnowIfC0xCQX/AVOY="
 last_modified: Sat, 05 Dec 2026 09:23:15 GMT
 learn_updated_at: 2026-12-05T08:32:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/defender-office-365/tenant-allow-block-list-email-spoof-configure
-sha256: 94b22d773f917b177da93fdef58354e0d91489603b26d677e065aae74cff6e8d
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: 956a72bfc783013af27c004ec57adabb69840f330a374a136543decd52252c39
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Allow or block email using the Tenant Allow/Block List - Microsoft Defender for Office 365
 
@@ -349,7 +349,7 @@ To create allow entries for *spoofed senders*, use any of the following methods:
 - From the **Emails** tab on the **Submissions** page at https://security.microsoft.com/reportsubmission?viewid=email. For instructions, see [Submit good email to Microsoft](submissions-admin#report-good-email-to-microsoft).
     - When you submit a message that was detected and blocked by [spoof intelligence](anti-spoofing-spoof-intelligence), an allow entry for the spoofed sender is added to the **Spoofed senders** tab in the Tenant Allow/Block List.
     - If spoof intelligence didn't detect and block the sender, submitting the message to Microsoft doesn't create an allow entry for the sender in the Tenant Allow/Block List.
-- From the **Spoof intelligence insight** page at https://security.microsoft.com/spoofintelligence*if* the sender was detected and blocked by spoof intelligence. For instructions, see [Override the spoof intelligence verdict](anti-spoofing-spoof-intelligence#override-the-spoof-intelligence-verdict).
+- From the **Spoof intelligence insight** page at https://security.microsoft.com/spoofintelligence *if* the sender was detected and blocked by spoof intelligence. For instructions, see [Override the spoof intelligence verdict](anti-spoofing-spoof-intelligence#override-the-spoof-intelligence-verdict).
     - When you override the verdict in the [spoof intelligence insight](anti-spoofing-spoof-intelligence), the spoofed sender becomes a manual entry that appears only on the **Spoofed senders** tab on the **Tenant Allow/Block Lists** page.
 - From the **Spoofed senders** tab on the **Tenant Allow/Block Lists** page or in PowerShell as described in this section.
 
@@ -402,7 +402,7 @@ For detailed syntax and parameter information, see [New-TenantAllowBlockListSpoo
 To create block entries for *spoofed senders*, use any of the following methods:
 
 - From the **Emails** tab on the **Submissions** page at https://security.microsoft.com/reportsubmission?viewid=email. For instructions, see [Report questionable email to Microsoft](submissions-admin#report-questionable-email-to-microsoft).
-- From the **Spoof intelligence insight** page at https://security.microsoft.com/spoofintelligence*if* the sender was detected and allowed by spoof intelligence. For instructions, see [Override the spoof intelligence verdict](anti-spoofing-spoof-intelligence#override-the-spoof-intelligence-verdict).
+- From the **Spoof intelligence insight** page at https://security.microsoft.com/spoofintelligence *if* the sender was detected and allowed by spoof intelligence. For instructions, see [Override the spoof intelligence verdict](anti-spoofing-spoof-intelligence#override-the-spoof-intelligence-verdict).
     - When you override the verdict in the [spoof intelligence insight](anti-spoofing-spoof-intelligence), the spoofed sender becomes a manual entry that appears only on the **Spoofed senders** tab on the **Tenant Allow/Block Lists** page.
 - From the **Spoofed senders** tab on the **Tenant Allow/Block Lists** page or in PowerShell as described in this section.
 

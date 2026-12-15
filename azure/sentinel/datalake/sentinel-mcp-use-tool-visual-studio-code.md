@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/azure/sentinel/datalake/sentinel-mcp-use-tool-visual-studio-code
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "o71RxbG/+/hE0XmpY7ddMI5Ken4="
+etag: "geqODldYUUb4jdo7xBSTtQQTOU0="
 last_modified: Sat, 05 Dec 2026 09:20:07 GMT
 learn_updated_at: 2026-12-05T08:32:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/azure/sentinel/datalake/sentinel-mcp-use-tool-visual-studio-code
 sha256: 23ef82389c27f7b19dd2923f7a6669dab3cc331c6a6e04872bcff33fcea6c51a
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Use a Microsoft Sentinel MCP tool in Visual Studio Code - Microsoft Security
 

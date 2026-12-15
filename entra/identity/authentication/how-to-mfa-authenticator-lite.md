@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/entra/identity/authentication/how-to-mfa-authenticator-lite
 read_on: 2026-12-14
 checked_on: 2026-12-14
-etag: "P9/25tQEzQr+wKE1I9SdpsiAN88="
+etag: "vK9B96ESjiecKSA76OPtsNHQn0U="
 last_modified: Sat, 05 Dec 2026 09:25:33 GMT
 learn_updated_at: 2026-05-14T22:18:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/authentication/how-to-mfa-authenticator-lite

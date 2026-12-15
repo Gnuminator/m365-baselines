@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/intune/fundamentals/policy-sets
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "yhhb73TtwkxQLb37tZy4w/PR9xM="
+etag: "A4GgZ8VRe+9XD74kfIYxObSW18s="
 last_modified: Wed, 09 Dec 2026 03:58:18 GMT
 learn_updated_at: 2026-12-08T23:35:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/fundamentals/policy-sets
 sha256: bc00c09225ed2fdeb621e7522ca04b1bec04aece07db3c9e0d29ae1e5a606987
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Policy Sets - Microsoft Intune
 

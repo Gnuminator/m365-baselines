@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/entra/identity/monitoring-health/workbook-legacy-authentication
 read_on: 2026-12-14
 checked_on: 2026-12-14
-etag: "j4uvCCgAempBskqu8rM3wsRFsj8="
+etag: "nlkivGXHLOV3AyQNBntcFuB9c3s="
 last_modified: Sat, 05 Dec 2026 09:54:40 GMT
 learn_updated_at: 2026-03-27T05:06:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/monitoring-health/workbook-legacy-authentication

@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/entra/identity/enterprise-apps/overview-application-gallery
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "/ALjhhvZcSei3Ayum2vbXqcHXdo="
+etag: "G14Z3T/Sw3wkO3cgfCdZWqTTMTs="
 last_modified: Sat, 05 Dec 2026 09:13:01 GMT
 learn_updated_at: 2026-03-19T17:21:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/enterprise-apps/overview-application-gallery
 sha256: c45ec9b122fb0d0a00255f9bb8d9806cad894ee877857c9e116eff797aa7e640
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Overview of the Microsoft Entra application gallery - Microsoft Entra ID
 

@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/azure/sentinel/datalake/notebook-jobs
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "w3agzEGwsO/OZyoNTFohNfrZA/k="
+etag: "SxOS4XYRE5kuLskHyYeOaDNNi6M="
 last_modified: Sat, 05 Dec 2026 09:20:03 GMT
 learn_updated_at: 2026-12-05T08:32:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/azure/sentinel/datalake/notebook-jobs
 sha256: 62ebe0b1afdadff69be264379a2310a62611fe596ce5b1584f8660fe291c6cf8
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Create and Manage Jupyter Notebook Jobs - Microsoft Security
 

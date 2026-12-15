@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/entra/identity/hybrid/connect/concept-azure-ad-connect-sync-default-configuration
 read_on: 2026-12-14
 checked_on: 2026-12-14
-etag: "OL6dbW0ix7iCaExU4sLyHXozWuk="
+etag: "k4IqRV02R/kF83yX8LD7JhU2i9g="
 last_modified: Sat, 05 Dec 2026 09:54:03 GMT
 learn_updated_at: 2026-02-26T18:16:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/hybrid/connect/concept-azure-ad-connect-sync-default-configuration

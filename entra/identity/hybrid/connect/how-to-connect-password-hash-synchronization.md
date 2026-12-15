@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/entra/identity/hybrid/connect/how-to-connect-password-hash-synchronization
 read_on: 2026-12-14
 checked_on: 2026-12-14
-etag: "6UF2R7/OC3zKiumsIYGLltJ+VI0="
+etag: "mvepBEuGHm4enRUAP0Tja65fSoI="
 last_modified: Sat, 05 Dec 2026 09:15:48 GMT
 learn_updated_at: 2026-11-19T23:37:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/hybrid/connect/how-to-connect-password-hash-synchronization

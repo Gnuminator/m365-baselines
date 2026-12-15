@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/autopilot/self-deploying
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "d3d1Y2Z8KckVuSTG+7l2EJ0t3dw="
+etag: "qrx58oBlQvugf6HeN3gl4eA0Y4s="
 last_modified: Fri, 04 Dec 2026 07:27:34 GMT
 learn_updated_at: 2026-11-12T23:35:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/autopilot/self-deploying
 sha256: 1d1516d42e41dbde3737ada6cec5c04c184f5ccc76f7255f5c2a6ab464984a5b
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Windows Autopilot Self-deploying Mode
 

@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/azure/sentinel/map-data-fields-to-entities
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "Bb3lmlLx8UBdu0jCBtfpmbI4AAI="
+etag: "azpxfMho4pqzbvAIlppqZcDAggI="
 last_modified: Sat, 05 Dec 2026 09:20:19 GMT
 learn_updated_at: 2026-12-05T08:32:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/azure/sentinel/map-data-fields-to-entities
 sha256: e76b07f3a9ab0e82e53f1a4a48e08eee54fcd295dc1074a00fca56efdf030229
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Map Data Fields to Microsoft Sentinel Entities
 

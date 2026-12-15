@@ -1,12 +1,12 @@
 ---
 source: https://learn.microsoft.com/entra/id-protection/howto-identity-protection-configure-risk-policies
-read_on: 2026-12-14
-checked_on: 2026-12-14
-etag: "7hUP4lbUMFciO+5BkWmP2Yff2zE="
+read_on: 2026-12-15
+checked_on: 2026-12-15
+etag: "2SEF4uMkVkJp/tc4gG9QHPeHXtE="
 last_modified: Tue, 08 Dec 2026 09:00:57 GMT
 learn_updated_at: 2026-12-08T08:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/id-protection/howto-identity-protection-configure-risk-policies
-sha256: bb72bff7bc5a3affc3a17b20a266a9d6568c12814037be8b2e7f6cffaf7e798e
+sha256: 6bd2fcc061ad249c8c81488238c06f3533f78ea94e8beb5991b415d66e044725
 fetcher: baseline_fetch/2
 licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
@@ -200,7 +200,7 @@ The legacy risk policies configured in Microsoft Entra ID Protection will be ret
 
 ### Migrate to Conditional Access
 
-1. **Create equivalent**user risk-based and sign-in risk-based policies in Conditional Access in report-only mode. You can create a policy with the previous steps or using [Conditional Access templates](../identity/conditional-access/concept-conditional-access-policy-common) based on Microsoft's recommendations and your organizational requirements.
+1. **Create equivalent** user risk-based and sign-in risk-based policies in Conditional Access in report-only mode. You can create a policy with the previous steps or using [Conditional Access templates](../identity/conditional-access/concept-conditional-access-policy-common) based on Microsoft's recommendations and your organizational requirements.
     1. After administrators confirm the settings using [report-only mode](../identity/conditional-access/howto-conditional-access-insights-reporting), they can move the **Enable policy** toggle from **Report-only** to **On**.
 2. **Disable** the old risk policies in ID Protection.
     1. Browse to **ID Protection** &gt; **Dashboard** &gt; Select the **User risk** or **Sign-in risk** policy.

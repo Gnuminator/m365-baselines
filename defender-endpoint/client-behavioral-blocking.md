@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/defender-endpoint/client-behavioral-blocking
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "xqyDdpO0LK3Xo08p7P3Vjw2nNyo="
+etag: "WumaTz/U914tZPWFoUo1+Q2cGK4="
 last_modified: Sat, 05 Dec 2026 09:21:41 GMT
 learn_updated_at: 2026-12-05T08:32:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/defender-endpoint/client-behavioral-blocking
 sha256: 30759a0470d16c9c34132182466b0ff97eddf6921878b73921d1806a54b3c8dc
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Client behavioral blocking - Microsoft Defender for Endpoint
 

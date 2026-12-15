@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/defender-endpoint/microsoft-defender-antivirus-exclusions-overview
 read_on: 2026-12-14
 checked_on: 2026-12-14
-etag: "AlxzjjgvDezPJ5hHRxza1mkXSsE="
+etag: "qOjpSUiMqKchLnErv1wxHij91RU="
 last_modified: Sat, 05 Dec 2026 09:21:43 GMT
 learn_updated_at: 2026-12-05T08:32:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/defender-endpoint/microsoft-defender-antivirus-exclusions-overview

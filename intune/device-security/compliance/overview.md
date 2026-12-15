@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/intune/device-security/compliance/overview
 read_on: 2026-12-14
 checked_on: 2026-12-14
-etag: "91Bf4f51QkSesoFvqalBpWF+vpY="
+etag: "PdcsRgwgP3Z30PWwzRcsYNuoCHo="
 last_modified: Fri, 04 Dec 2026 02:55:22 GMT
 learn_updated_at: 2026-07-27T17:33:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/device-security/compliance/overview

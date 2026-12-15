@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/entra/identity/app-proxy/application-proxy-azure-front-door
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "vrWj6QMdUJ/bymyYRXQUqkbrXuE="
+etag: "aSGox9pWNt2jrBfFefDMSnt4eLc="
 last_modified: Sat, 05 Dec 2026 09:52:40 GMT
 learn_updated_at: 2026-03-25T17:11:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/app-proxy/application-proxy-azure-front-door
 sha256: 8b227d05719abc3bc8166364127dbeb287facd0e197358d3ee5888596c263cf9
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Use Azure Front Door for geo-acceleration with Microsoft Entra application proxy - Microsoft Entra ID
 

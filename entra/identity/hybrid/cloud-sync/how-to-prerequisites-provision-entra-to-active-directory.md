@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/entra/identity/hybrid/cloud-sync/how-to-prerequisites-provision-entra-to-active-directory
 read_on: 2026-12-14
 checked_on: 2026-12-14
-etag: "zdjGWQhY7wMgXhBKTNTkxc/ixqU="
+etag: "9pTow6PJ7U2vldE+mXJjxh8O1Rc="
 last_modified: Tue, 08 Dec 2026 09:47:53 GMT
 learn_updated_at: 2026-12-08T08:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/hybrid/cloud-sync/how-to-prerequisites-provision-entra-to-active-directory

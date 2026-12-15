@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/azure/sentinel/connect-threat-intelligence-taxii
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "Lv7d6sdtg/AcNb7ejAvmGdb9NZ4="
+etag: "oVh118vFbN+ibLu2Rc7zYOmfDtM="
 last_modified: Sat, 05 Dec 2026 08:59:37 GMT
 learn_updated_at: 2026-12-05T08:32:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/azure/sentinel/connect-threat-intelligence-taxii
 sha256: 3c4f06b56514db5fef8666b0ad09a0270a74e890202d24973f845e6e4edcdf31
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Connect to STIX/TAXII threat intelligence feeds - Microsoft Sentinel
 

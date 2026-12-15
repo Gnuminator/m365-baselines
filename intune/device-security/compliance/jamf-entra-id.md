@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/intune/device-security/compliance/jamf-entra-id
 read_on: 2026-12-14
 checked_on: 2026-12-14
-etag: "397ijdodQW8/AjrhcY6gYUgOmWk="
+etag: "j9OyqduUYXdRXM3CgEjb2N7HtcE="
 last_modified: Wed, 09 Dec 2026 02:50:16 GMT
 learn_updated_at: 2026-12-08T23:35:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/device-security/compliance/jamf-entra-id

@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/entra/identity/authentication/concept-mfa-regional-opt-in
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "1OKjiYAmk1L5umgfEWQ0d+J3Bso="
+etag: "iYO63yzI45t93Ng9h7kJ+8T255s="
 last_modified: Tue, 08 Dec 2026 03:15:59 GMT
 learn_updated_at: 2026-12-07T18:41:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/authentication/concept-mfa-regional-opt-in
 sha256: 84bd8a27013a4ad7827a917d6228b12225913a6bfe40b265f82627d869edb5f7
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Telephony Fraud Protections and Throttles - Microsoft Entra ID
 

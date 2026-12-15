@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/windows/deployment/do/delivery-optimization-configure
 read_on: 2026-12-14
 checked_on: 2026-12-14
-etag: "XCyM75aqsT/RSj0ltPJHVWayZpc="
+etag: "n/uc/pdoUK+4ueZw0SKjLZ1p4OI="
 last_modified: Wed, 09 Dec 2026 00:50:29 GMT
 learn_updated_at: 2026-12-09T00:49:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/windows/deployment/do/delivery-optimization-configure

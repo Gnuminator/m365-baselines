@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/intune/device-configuration/endpoint-security/manage-policies
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "ppol4EN1OGahzK8sDLRZ4AUPb90="
+etag: "hkBobYRgpaVvmtvqy4UGu/XN3WM="
 last_modified: Fri, 04 Dec 2026 08:28:59 GMT
 learn_updated_at: 2026-10-30T07:35:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/device-configuration/endpoint-security/manage-policies
 sha256: acb4786e85b165366fdc499ac115fa271b4f911e5337f3ef58e6ebf9ea1efb5d
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Manage endpoint security policies in Microsoft Intune - Microsoft Intune
 

@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/defender-office-365/quarantine-admin-manage-messages-files
 read_on: 2026-12-14
 checked_on: 2026-12-14
-etag: "z5D5h/RtvDkvmhSjr837XyIaMJ8="
+etag: "7fQ1sTRZxfZSaN1ZS3fN3O0SDTs="
 last_modified: Sat, 05 Dec 2026 08:58:35 GMT
 learn_updated_at: 2026-12-05T08:32:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/defender-office-365/quarantine-admin-manage-messages-files

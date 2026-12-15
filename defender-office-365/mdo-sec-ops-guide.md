@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/defender-office-365/mdo-sec-ops-guide
-read_on: 2026-12-12
-checked_on: 2026-12-12
-etag: "FSZyca7RyyQ+gAvLefq1HwpVBY8="
+read_on: 2026-12-15
+checked_on: 2026-12-15
+etag: "rht2ksglrKAYdMu5Jn4OgqcmuxI="
 last_modified: Sat, 05 Dec 2026 09:23:03 GMT
 learn_updated_at: 2026-12-05T08:32:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/defender-office-365/mdo-sec-ops-guide
-sha256: 7e99e604c57e563a1688cf52c9f9a4096ad7e92409920dfd2ac45db13c426c09
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: 2dff2dff4d7071ffaf1afbe07100d5a0717af58a44d9fabf25ad4d64b08cd49b
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Security Operations Guide for Defender for Office 365 - Microsoft Defender for Office 365
 
@@ -221,7 +221,7 @@ The following permissions (roles and role groups) are available in Defender for 
         You can add users to those role groups, or you can [create a new role group](mdo-portal-permissions#create-email--collaboration-role-groups-in-the-microsoft-defender-portal) with the **Search and Purge** role assigned, and add the users to the custom role group.
     - **Tenant AllowBlockList Manager** (**Exchange Online**): Manage allow and block entries in the [Tenant Allow/Block List](tenant-allow-block-list-about). Blocking URLs, files (using file hash) or senders is a useful response action to take when investigating malicious email that was delivered.
 
-        By default, this role is assigned only to the **Security Operator role group in Exchange Online**, not in Microsoft Entra ID. Membership in the **[Security Operator role in Microsoft Entra ID](/en-us/entra/identity/role-based-access-control/permissions-reference#security-operator)***doesn't* allow you to manage entries the Tenant Allow/Block List.
+        By default, this role is assigned only to the **Security Operator role group in Exchange Online**, not in Microsoft Entra ID. Membership in the **[Security Operator role in Microsoft Entra ID](/en-us/entra/identity/role-based-access-control/permissions-reference#security-operator)** *doesn't* allow you to manage entries the Tenant Allow/Block List.
 
         Members of the **Security Administrator** or **Organization management** roles in Microsoft Entra ID or the corresponding role groups in Exchange Online *are* able to manage entries in the Tenant Allow/Block List.
 

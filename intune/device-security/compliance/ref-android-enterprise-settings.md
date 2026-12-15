@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/intune/device-security/compliance/ref-android-enterprise-settings
 read_on: 2026-12-14
 checked_on: 2026-12-14
-etag: "aPXBGaOK/KVaV/Vl9gl+dVLpqs4="
+etag: "WDYhJW2126SMEHlbBxDmFka1l4E="
 last_modified: Fri, 04 Dec 2026 11:52:17 GMT
 learn_updated_at: 2026-07-01T22:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/device-security/compliance/ref-android-enterprise-settings

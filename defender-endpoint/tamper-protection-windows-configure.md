@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/defender-endpoint/tamper-protection-windows-configure
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "Oi2gzXb4Y7/PlXb4HbxXUaXYl9o="
+etag: "MrEiuS1N8MOKEAePLdd+RtFdwJY="
 last_modified: Fri, 04 Dec 2026 03:15:00 GMT
 learn_updated_at: 2026-11-17T23:36:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/defender-endpoint/tamper-protection-windows-configure
 sha256: 2907bd7d1e1d6d3a63e5dfc49824101dcc0e6e14ea214351ac062a27e105d4a7
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Configure tamper protection for Microsoft Defender Antivirus on Windows - Microsoft Defender for Endpoint
 

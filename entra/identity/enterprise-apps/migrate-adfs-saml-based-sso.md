@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/entra/identity/enterprise-apps/migrate-adfs-saml-based-sso
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "wVN7/1bvmx7hya3PkvSXT91becI="
+etag: "iL0TvIZzJEKcJdQQTHxZfc98IPE="
 last_modified: Sat, 05 Dec 2026 09:53:47 GMT
 learn_updated_at: 2026-02-19T12:04:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/enterprise-apps/migrate-adfs-saml-based-sso
 sha256: a642c84c5a820c483dba3e3e523439c39919097ca422c675f8cf1512de311e08
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # SAML-based single sign-on: Configuration and Limitations - Microsoft Entra ID
 

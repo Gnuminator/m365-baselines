@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/entra/identity/hybrid/connect/how-to-connect-health-alert-catalog
 read_on: 2026-12-14
 checked_on: 2026-12-14
-etag: "h5q+rgoB3j+BwgvEUXZ/yl/6ZVU="
+etag: "29ILfBCEiZGAc+LIwBak0D7Mj+8="
 last_modified: Tue, 08 Dec 2026 09:49:23 GMT
 learn_updated_at: 2026-12-08T08:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/hybrid/connect/how-to-connect-health-alert-catalog

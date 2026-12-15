@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/intune/app-management/monitor-assignments
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "W6a+x7WyPF6NnPVvHxWximxBwVA="
+etag: "bxz0qIzUld3UKRuHKoOb/KTNL8U="
 last_modified: Fri, 04 Dec 2026 06:45:49 GMT
 learn_updated_at: 2026-07-01T22:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/app-management/monitor-assignments
 sha256: 2757fdbfc3fbd2a8d25a8fc2968370584a3f3fa1022534802d6614887d917c8c
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Monitor App Information and Assignments - Microsoft Intune
 

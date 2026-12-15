@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/entra/identity/users/groups-troubleshooting
 read_on: 2026-12-14
 checked_on: 2026-12-14
-etag: "J5bTwJ0UIfkdhNaRacoiqtSK6ss="
+etag: "FVn/u8Je1hE3Hr2BXXIARTX7kIM="
 last_modified: Sat, 05 Dec 2026 09:42:53 GMT
 learn_updated_at: 2026-03-25T05:05:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/users/groups-troubleshooting

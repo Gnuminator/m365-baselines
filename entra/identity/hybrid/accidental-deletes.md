@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/entra/identity/hybrid/accidental-deletes
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "wBrttS+UoqfuNZElJ37pXgu+WGI="
+etag: "WKPZLlLBUOpC0ZlABLk4hDc5cqE="
 last_modified: Sat, 05 Dec 2026 09:53:54 GMT
 learn_updated_at: 2026-06-15T17:40:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/hybrid/accidental-deletes
 sha256: 3abfddfffde376325cb348cb3e75c591e27e28f7a8110bf2ca2e296aa5b25874
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Configure accidental deletion prevention with Active Directory - Microsoft Entra ID
 

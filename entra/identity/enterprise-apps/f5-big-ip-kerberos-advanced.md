@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/entra/identity/enterprise-apps/f5-big-ip-kerberos-advanced
 read_on: 2026-12-14
 checked_on: 2026-12-14
-etag: "VQNaFGOR7kHNDvkVzY0658kFXX8="
+etag: "AxjAPV4W2dU9vbkPs7mpUdCRgKw="
 last_modified: Mon, 07 Dec 2026 09:54:08 GMT
 learn_updated_at: 2026-12-07T08:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/enterprise-apps/f5-big-ip-kerberos-advanced

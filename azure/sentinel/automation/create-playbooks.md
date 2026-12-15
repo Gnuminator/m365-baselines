@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/azure/sentinel/automation/create-playbooks
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "XKxoBhmTPAF4/OwtXoFWl6fMurU="
+etag: "r63Tf3+bu9teDlcnBKIjUIEaqUc="
 last_modified: Sat, 05 Dec 2026 09:19:49 GMT
 learn_updated_at: 2026-12-05T08:32:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/azure/sentinel/automation/create-playbooks
 sha256: fd0f61d91c574fd8abfdc5b5e8a4fa1c9c4adf15ee94917bfb3c4f987a551de1
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Create and manage Microsoft Sentinel playbooks
 

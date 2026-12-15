@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/entra/external-id/google-federation
 read_on: 2026-12-14
 checked_on: 2026-12-14
-etag: "BkWqe8tzNfmPo/W/sWXdnDfuKnM="
+etag: "hUNmZYItqK9oMtNHSJ8pE7J706Y="
 last_modified: Sat, 05 Dec 2026 08:58:48 GMT
 learn_updated_at: 2026-04-25T05:05:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/external-id/google-federation

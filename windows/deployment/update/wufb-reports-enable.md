@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/windows/deployment/update/wufb-reports-enable
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "1XC91dABRuC11MoOJ4TmLGHjsJ4="
+etag: "qtf5o2fwuJit1giu444+DeP7BoA="
 last_modified: Fri, 04 Dec 2026 09:40:38 GMT
 learn_updated_at: 2025-10-02T15:02:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/windows/deployment/update/wufb-reports-enable
 sha256: 1bc38c4b18187d58fc854364f174516d392c8e81e616b06c1b4f43a4a8f56ad7
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Enable Windows Update for Business reports - Windows Update for Business reports
 

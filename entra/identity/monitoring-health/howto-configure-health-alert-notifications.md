@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/entra/identity/monitoring-health/howto-configure-health-alert-notifications
 read_on: 2026-12-14
 checked_on: 2026-12-14
-etag: "WCUyXufTKcAXwDkS+Zj5r3C/NVg="
+etag: "/S0z0Nk7ZckR+t/rLVTso/Pkmts="
 last_modified: Mon, 07 Dec 2026 09:55:38 GMT
 learn_updated_at: 2026-12-07T08:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/monitoring-health/howto-configure-health-alert-notifications

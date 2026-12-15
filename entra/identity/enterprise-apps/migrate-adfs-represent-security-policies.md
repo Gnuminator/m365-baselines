@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/entra/identity/enterprise-apps/migrate-adfs-represent-security-policies
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "WmkipF6b7u9FOpxs62w75I8CZm4="
+etag: "wnk/rMrRwqBN1/Q7L0WBkPtHkQw="
 last_modified: Sat, 05 Dec 2026 09:53:47 GMT
 learn_updated_at: 2026-02-19T12:04:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/enterprise-apps/migrate-adfs-represent-security-policies
 sha256: 1aad9b735f260d2f744f1f1664619873cd8b3baca89646496df2207512346009
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Represent AD FS security policies in Microsoft Entra ID: Mappings and examples - Microsoft Entra ID
 

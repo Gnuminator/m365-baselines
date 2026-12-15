@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/entra/identity/authentication/configure-microsoft-entra-kerberos-trust
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "5mEeC5TY+0C6waUShCUgwB/80nY="
+etag: "L3bFY0mbEfm5Wf+tCp6/2iuycMM="
 last_modified: Mon, 07 Dec 2026 23:45:15 GMT
 learn_updated_at: 2026-12-07T18:41:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/authentication/configure-microsoft-entra-kerberos-trust
 sha256: cf4b9f9aa9807d7d8403633d1f5de5cf75ba9ba7aedf8b4225982e0b9b96360b
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Configure Microsoft Entra Kerberos trust - Microsoft Entra ID
 

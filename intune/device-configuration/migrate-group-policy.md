@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/intune/device-configuration/migrate-group-policy
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "nfDXzLNRe2SdzltpGALvUQKtvcQ="
+etag: "BAY2nM4zNe5H7RoWWiu4IzRxpPg="
 last_modified: Fri, 04 Dec 2026 21:44:56 GMT
 learn_updated_at: 2026-11-11T08:32:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/device-configuration/migrate-group-policy
 sha256: a7cd3ea86d7b9d2417e0e6c0972d4460dc26378c5ed99cd93ab2e2a564a69480
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Migrate your imported group policy to a policy in Microsoft Intune - Microsoft Intune
 

@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/defender-endpoint/autoir-investigation-results
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "Ia46E0vwUnggXAzbYgcNqtRfBbo="
+etag: "2ue5nWuCJBf1+wPwu3R4R4/5ra8="
 last_modified: Mon, 14 Dec 2026 13:38:35 GMT
 learn_updated_at: 2026-12-14T08:35:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/defender-endpoint/autoir-investigation-results

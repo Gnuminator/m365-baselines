@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/entra/identity/hybrid/concept-group-source-of-authority-guidance
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "4pTgD5WjYz7UCs31YNaic7EG3YU="
+etag: "63CcVGCpHbNEb4mAdDR5u+ZypCk="
 last_modified: Sat, 05 Dec 2026 09:54:01 GMT
 learn_updated_at: 2026-09-24T16:54:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/hybrid/concept-group-source-of-authority-guidance
 sha256: 42c4d138c62056cc264b136d4281bcb5978e652e1055fcbda1f5916d9475a831
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Guidance for using Group Source of Authority (SOA) in Microsoft Entra ID - Microsoft Entra ID
 

@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/defender-office-365/mdo-about
 read_on: 2026-12-14
 checked_on: 2026-12-14
-etag: "GGJgZNO81+2gzBRCjv0zLiPEj3Y="
+etag: "sAXjSGLjNw+MNAORQ9fya/d9dic="
 last_modified: Sat, 05 Dec 2026 09:23:02 GMT
 learn_updated_at: 2026-12-05T08:32:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/defender-office-365/mdo-about

@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/defender-xdr/identity-security/coverage-maturity
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "ngdh2uhOhQ1AKRHrmHBSsCt8gFk="
+etag: "1ps2dA1z8qhGnTkOv67vfFPPC+Y="
 last_modified: Sat, 05 Dec 2026 09:23:51 GMT
 learn_updated_at: 2026-12-05T08:32:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/defender-xdr/identity-security/coverage-maturity
 sha256: 0387f27ff8a2789930c600740f194cb23f148f69418979f1bdc58ec621c60045
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # View your identity coverage and maturity - Microsoft Defender XDR
 

@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/entra/identity/multi-tenant-organizations/multi-tenant-organization-configure-graph
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "S0EhPiF77tWgMe7+XPQVgYu7hvs="
+etag: "P77iQi4kfimnClnZDbV4ZG/yEj8="
 last_modified: Sat, 05 Dec 2026 09:54:42 GMT
 learn_updated_at: 2026-03-27T17:14:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/multi-tenant-organizations/multi-tenant-organization-configure-graph
 sha256: 8093ec4f1285dd72b6d90b66974d5b86ba95d188d0c592bcaa93c1a940073497
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Configure a multitenant organization using PowerShell or Microsoft Graph API - Microsoft Entra ID
 

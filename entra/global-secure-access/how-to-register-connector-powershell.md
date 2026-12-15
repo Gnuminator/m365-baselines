@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/entra/global-secure-access/how-to-register-connector-powershell
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "SB7RMeFRKccZduL/Qhb2oUq3i7s="
+etag: "7wJs9zuG06p+w7r756ZcPlsDeGI="
 last_modified: Sat, 05 Dec 2026 09:50:46 GMT
 learn_updated_at: 2026-05-28T07:44:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/global-secure-access/how-to-register-connector-powershell
 sha256: 4c63303e723f7a9bee63b19c7cd97a09e7f1d321e75e8c781e0d980f8fdda5b1
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Silent install Microsoft Entra private network connector - Global Secure Access
 

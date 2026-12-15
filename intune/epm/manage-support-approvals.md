@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/intune/epm/manage-support-approvals
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "cA25ykFH8RQ96P0qCzmZTC6L0WA="
+etag: "DDvUKU4pSNKDu6QfYBy0hfbmaiI="
 last_modified: Fri, 04 Dec 2026 08:29:52 GMT
 learn_updated_at: 2026-07-01T22:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/epm/manage-support-approvals
 sha256: 3ca53c41e9738347c48bb474c021035a8d82aa3dd6f88aad9b54f459ed097c50
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Use EPM support approvals for file elevation requests with Intune - Microsoft Intune
 

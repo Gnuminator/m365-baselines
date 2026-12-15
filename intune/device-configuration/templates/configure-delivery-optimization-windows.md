@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/intune/device-configuration/templates/configure-delivery-optimization-windows
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "/Se/xrggSW766m6Er2cXiJyKTZY="
+etag: "9xn8l2nmYBx0JcsThd9jG0J2Mec="
 last_modified: Fri, 04 Dec 2026 08:29:05 GMT
 learn_updated_at: 2026-07-01T22:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/device-configuration/templates/configure-delivery-optimization-windows
 sha256: 38b15630181a2cf0554f1103ef3dccce3cba5023e25162e7cf3738fbf876258b
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Windows Delivery Optimization settings in Microsoft Intune - Microsoft Intune
 

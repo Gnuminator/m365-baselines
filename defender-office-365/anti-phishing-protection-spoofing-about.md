@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/defender-office-365/anti-phishing-protection-spoofing-about
 read_on: 2026-12-14
 checked_on: 2026-12-14
-etag: "Ilu01OLqK2jtw5CHoMGp1PabonM="
+etag: "7c0qY6fXA1C1W9T6sGI9y3dTgs8="
 last_modified: Sat, 05 Dec 2026 09:22:55 GMT
 learn_updated_at: 2026-12-05T08:32:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/defender-office-365/anti-phishing-protection-spoofing-about

@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/entra/external-id/cross-tenant-access-settings-b2b-collaboration
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "NUEt46VFvSdwD388czB37MaB8dU="
+etag: "4an2QPgBE+oK6ilgqpVLmAGgjc4="
 last_modified: Tue, 08 Dec 2026 08:38:55 GMT
 learn_updated_at: 2026-12-08T08:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/external-id/cross-tenant-access-settings-b2b-collaboration
 sha256: ed972d84385f2bed3d0c37ec0ca13cdd740a57e88726be875d50544f474b1fae
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Cross-tenant access settings - Microsoft Entra External ID
 

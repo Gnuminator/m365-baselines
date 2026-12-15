@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/azure/sentinel/connect-services-api-based
 read_on: 2026-12-14
 checked_on: 2026-12-14
-etag: "/h7Gk4SK++Nrh/9fkIZLsYoonWY="
+etag: "Ssq7g9IAtL9HDd0HemDuUj8J0CU="
 last_modified: Sat, 05 Dec 2026 08:58:27 GMT
 learn_updated_at: 2026-12-05T08:32:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/azure/sentinel/connect-services-api-based

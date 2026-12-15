@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/entra/identity/monitoring-health/howto-investigate-internet-access-signals
 read_on: 2026-12-14
 checked_on: 2026-12-14
-etag: "ZQe9SCDqSzfKv1LzkCNo3bgrLyY="
+etag: "XoDD1HCF9EnhR8cFrw7Sda2jfDM="
 last_modified: Mon, 07 Dec 2026 09:55:43 GMT
 learn_updated_at: 2026-12-07T08:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/monitoring-health/howto-investigate-internet-access-signals

@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/intune/app-management/configuration/configure-vpn-android
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "OFct9pWfEBI8Kqc13PrJJKollwk="
+etag: "H1konU5w8PL4IoJTStBwi5O6R3g="
 last_modified: Fri, 04 Dec 2026 07:25:32 GMT
 learn_updated_at: 2026-11-15T23:38:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/app-management/configuration/configure-vpn-android
 sha256: f5e6e701eb1161f39ea5490f2c8bf065d7fe9e3bcb5f0944f0210559548a1b63
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Configure a VPN or Per-App VPN for Android Enterprise Devices in Microsoft Intune - Microsoft Intune
 

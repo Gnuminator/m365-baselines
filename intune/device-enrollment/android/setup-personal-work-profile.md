@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/intune/device-enrollment/android/setup-personal-work-profile
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "hdzgCi3cLJC+bREGDFZ03udYcV4="
+etag: "9TJIGZ8vpSaYp/kaCF+Q5rqlDVo="
 last_modified: Fri, 04 Dec 2026 09:41:32 GMT
 learn_updated_at: 2026-08-27T07:33:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/device-enrollment/android/setup-personal-work-profile
 sha256: ca469a03daa234e1010dcb96c390e3f7130d0ead0a7d887ad1fe2d4ebf276ec8
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Enroll personal devices in Intune with Android Enterprise work profile management - Microsoft Intune
 

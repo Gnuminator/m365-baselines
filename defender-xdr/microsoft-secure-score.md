@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/defender-xdr/microsoft-secure-score
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "XFQteBfasIzN8RZk7HZUncCU+so="
+etag: "RLtrWc/5dyrD7Kg1vGi1loZuK+E="
 last_modified: Sat, 05 Dec 2026 09:23:58 GMT
 learn_updated_at: 2026-12-05T08:32:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/defender-xdr/microsoft-secure-score
 sha256: 17c775540f5512dd87d754adbe9fbc9e185f7959a7f9fe9ab9bddeb8907783b9
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Microsoft Secure Score - Microsoft Defender XDR
 

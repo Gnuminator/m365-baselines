@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/intune/device-configuration/settings-catalog/configure-recovery-lock-macos
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "k61dML4bltfxx0phkH+Obahlfrg="
+etag: "22gXCfkzwCgTFrMFml0E0weosIM="
 last_modified: Fri, 04 Dec 2026 21:01:16 GMT
 learn_updated_at: 2026-09-28T17:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/device-configuration/settings-catalog/configure-recovery-lock-macos
 sha256: b2751f12277c5e09735eb17f548f5626bd595bf00e35907cfe1bae786e10115d
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Configure Recovery Lock using the settings catalog - Microsoft Intune
 

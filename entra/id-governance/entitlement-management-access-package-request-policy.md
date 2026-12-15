@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/entra/id-governance/entitlement-management-access-package-request-policy
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "PlSTuvPBIjqUDPw4CMyLQ/MN6xc="
+etag: "jYW8EA9ZaQbsG0AXeTGjT5NQp/s="
 last_modified: Sat, 05 Dec 2026 09:51:06 GMT
 learn_updated_at: 2026-09-11T17:38:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/id-governance/entitlement-management-access-package-request-policy
 sha256: b3639bce6c33db91cb258441f216d85041696990c49b64976e2d96fd999629b2
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Change request settings for an access package in entitlement management - Microsoft Entra - Microsoft Entra ID Governance
 

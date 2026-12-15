@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/defender-office-365/campaigns
-read_on: 2026-12-12
-checked_on: 2026-12-12
-etag: "C3XQAGUe9Fau5ilE6Ect5dfjXoI="
+read_on: 2026-12-15
+checked_on: 2026-12-15
+etag: "sVZlDC4HPEystRAfZwTBTIVw6YI="
 last_modified: Sat, 05 Dec 2026 09:22:59 GMT
 learn_updated_at: 2026-12-05T08:32:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/defender-office-365/campaigns
-sha256: 563db1f1db42dd803156d596115773f02e87c154fb163b4e8bb72473f2f29f82
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: e42dc8a522f431d46c34bd888f1811fa343898d98dc7f0c28131ee0eae76c586
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Campaigns in Microsoft Defender for Office 365 Plan - Microsoft Defender for Office 365
 
@@ -253,7 +253,7 @@ The diagram contains the following information:
 
     | Value | Spam filter verdict | Description |
     | --- | --- | --- |
-    | **Allowed** | `SFV:SKN`&lt;br/ `SFV:SKI` | The message was marked as not spam and/or skipped filtering before being evaluated by spam filtering. For example, the message was marked as not spam by a mail flow rule (also known as a transport rule). &lt;br/ The message skipped spam filtering for other reasons. For example, the sender and recipient appear to be in the same organization. |
+    | **Allowed** | `SFV:SKN` &lt;br/ `SFV:SKI` | The message was marked as not spam and/or skipped filtering before being evaluated by spam filtering. For example, the message was marked as not spam by a mail flow rule (also known as a transport rule). &lt;br/ The message skipped spam filtering for other reasons. For example, the sender and recipient appear to be in the same organization. |
     | **Blocked** | `SFV:SKS` | The message was marked as spam before spam filtering evaluated it, either by [Exchange mail flow rule (transport rule) that set the SCL](/en-us/exchange/security-and-compliance/mail-flow-rules/use-rules-to-set-scl), or by a spam decision passed from on-premises Exchange in a [hybrid deployment](/en-us/exchange/exchange-hybrid). The request to mark the message as spam is an input to filtering, not a final decision, so `SFV:SKS` appears only when the request is honored. |
     | **Detected** | `SFV:SPM` | The message was marked as spam by spam filtering. |
     | **Not Detected** | `SFV:NSPM` | The message was marked as not spam by spam filtering. |

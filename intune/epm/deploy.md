@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/intune/epm/deploy
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "m6ZS6wcQ2zFFqB27wbil5sL/n5E="
+etag: "gMA/sfoASdtY9xjbS8vYjI4kmII="
 last_modified: Fri, 11 Dec 2026 00:29:42 GMT
 learn_updated_at: 2026-12-10T23:35:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/epm/deploy
 sha256: 2224d2b8e8765fcf6a1493b927782c82dbc26443f98364a6e413ce7e2293806d
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Deploy Endpoint Privilege Management with Microsoft Intune - Microsoft Intune
 

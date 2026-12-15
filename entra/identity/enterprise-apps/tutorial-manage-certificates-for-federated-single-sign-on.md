@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/entra/identity/enterprise-apps/tutorial-manage-certificates-for-federated-single-sign-on
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "14kqMa6JNDnl/S3+Gk01LTRMeQE="
+etag: "0N7i3/s7oGpeoori4Djre+3dlVk="
 last_modified: Sat, 05 Dec 2026 09:30:39 GMT
 learn_updated_at: 2026-09-29T17:33:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/enterprise-apps/tutorial-manage-certificates-for-federated-single-sign-on
 sha256: 8be446cfcb6acc61f11e542bc504966620191d68e6750910c2d8a880643a8bbc
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Tutorial: Manage federation certificates - Microsoft Entra ID
 

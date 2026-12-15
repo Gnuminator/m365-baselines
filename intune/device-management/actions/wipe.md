@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/intune/device-management/actions/wipe
 read_on: 2026-12-14
 checked_on: 2026-12-14
-etag: "mSqYyg5YbE+YPFp7f8Y3mbyvmUQ="
+etag: "Ckx2W8kQYuruBkNzaCu06FBBjEM="
 last_modified: Fri, 04 Dec 2026 04:06:36 GMT
 learn_updated_at: 2026-09-28T17:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/device-management/actions/wipe

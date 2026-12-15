@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/intune/device-configuration/templates/configure-wifi
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "4zbGYmYhBMlKAmsHmfXgBUegqa0="
+etag: "0Mgf5oMEAvpUhuqwrBk6zF1m0QE="
 last_modified: Fri, 04 Dec 2026 08:29:07 GMT
 learn_updated_at: 2026-12-02T23:35:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/device-configuration/templates/configure-wifi
 sha256: 14b90e5cd474a7e729ac85d67ddf2a9a7a8c0e34b2cb778bc53f109e883dbbfa
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Create a Wi-Fi Profile for Devices in Microsoft Intune - Microsoft Intune
 

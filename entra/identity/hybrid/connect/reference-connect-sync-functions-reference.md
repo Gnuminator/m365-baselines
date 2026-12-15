@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/entra/identity/hybrid/connect/reference-connect-sync-functions-reference
 read_on: 2026-12-14
 checked_on: 2026-12-14
-etag: "ueEWl1a7BxZtkVpGKQwMYyIZs3o="
+etag: "0yb1A+euVCejBj0TqheFFzU/tyI="
 last_modified: Tue, 08 Dec 2026 19:52:58 GMT
 learn_updated_at: 2026-12-08T08:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/hybrid/connect/reference-connect-sync-functions-reference

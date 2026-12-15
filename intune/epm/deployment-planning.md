@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/intune/epm/deployment-planning
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "o1/vG/knXLb3UnEUmJRes4xpMG4="
+etag: "CP5wsrT/rP2UkRmP172pdpkP/JA="
 last_modified: Fri, 04 Dec 2026 08:06:06 GMT
 learn_updated_at: 2026-10-16T22:35:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/epm/deployment-planning
 sha256: e0b77bc4455bc1b0f3644270519075941e40f261e2d5aac98c7ec01a3f23aeaf
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Plan and Prepare for Endpoint Privilege Management Deployment - Microsoft Intune
 

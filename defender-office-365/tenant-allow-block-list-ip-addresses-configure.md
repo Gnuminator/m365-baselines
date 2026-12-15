@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/defender-office-365/tenant-allow-block-list-ip-addresses-configure
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "YsV6c53XBPPK/x8tB+5GeH3ACeY="
+etag: "namsFkcOQzs2OQqti2kRNp+qqEY="
 last_modified: Sat, 05 Dec 2026 09:23:14 GMT
 learn_updated_at: 2026-12-05T08:32:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/defender-office-365/tenant-allow-block-list-ip-addresses-configure
 sha256: 7fdfe0775b9f368589282387e9ee9a28e223639194b23d893769ce07924e0356
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Allow or block IPv6 addresses using the Tenant Allow/Block List - Microsoft Defender for Office 365
 

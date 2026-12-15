@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/intune/device-security/microsoft-defender/deploy-android
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "MG5aceS0E9VSX8R4sEJR8hkfuB0="
+etag: "QjEfq5OZthAlidHm+IqWOG7xSMc="
 last_modified: Fri, 04 Dec 2026 04:58:31 GMT
 learn_updated_at: 2026-11-17T23:35:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/device-security/microsoft-defender/deploy-android
 sha256: e0cf3db21c118c0ac87282ac7da30c575f1cafbbede0ab2344c48e1f6c4cc09a
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Deploy and configure Microsoft Defender for Endpoint on Android - Microsoft Intune
 

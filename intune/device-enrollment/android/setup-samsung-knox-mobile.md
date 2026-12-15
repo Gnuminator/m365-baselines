@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/intune/device-enrollment/android/setup-samsung-knox-mobile
 read_on: 2026-12-14
 checked_on: 2026-12-14
-etag: "DaDzyaZ9wetVNWloIHKmeHfed38="
+etag: "4hryYk1E05L1n0lR8czRwrDusiw="
 last_modified: Mon, 14 Dec 2026 19:07:01 GMT
 learn_updated_at: 2026-12-14T18:35:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/device-enrollment/android/setup-samsung-knox-mobile

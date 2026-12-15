@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/entra/global-secure-access/how-to-install-windows-client
 read_on: 2026-12-14
 checked_on: 2026-12-14
-etag: "bdnUCAa/Ku7uQE3tnC6paRR1boo="
+etag: "6+So41em4ERPSnwTBYd9d0XNZ6g="
 last_modified: Sat, 05 Dec 2026 08:50:00 GMT
 learn_updated_at: 2026-12-05T08:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/global-secure-access/how-to-install-windows-client

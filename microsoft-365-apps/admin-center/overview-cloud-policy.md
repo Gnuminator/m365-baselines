@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/microsoft-365-apps/admin-center/overview-cloud-policy
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "EKqdZX/sfbYojimRyIoAHrB6qrQ="
+etag: "b8Q+Osgvg+XaziJMF/ivoSto1QU="
 last_modified: Fri, 04 Dec 2026 04:58:19 GMT
 learn_updated_at: 2026-07-31T06:29:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/microsoft-365-apps/admin-center/overview-cloud-policy
 sha256: 328f86ab477bc2fade21b116f7b31c86453855e29726c5962dd039d22b387b01
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Overview of Cloud Policy service for Microsoft 365 - Microsoft 365 Apps
 

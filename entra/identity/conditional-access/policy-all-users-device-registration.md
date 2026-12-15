@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/entra/identity/conditional-access/policy-all-users-device-registration
 read_on: 2026-12-14
 checked_on: 2026-12-14
-etag: "L99eXVPn/o0STkvBIHTMjxe1d3M="
+etag: "FSZarqF7sIni2QSm8/9jerQ99OE="
 last_modified: Sat, 05 Dec 2026 09:53:15 GMT
 learn_updated_at: 2026-03-25T05:05:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/conditional-access/policy-all-users-device-registration

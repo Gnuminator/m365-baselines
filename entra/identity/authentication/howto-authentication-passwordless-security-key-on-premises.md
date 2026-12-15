@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/entra/identity/authentication/howto-authentication-passwordless-security-key-on-premises
 read_on: 2026-12-14
 checked_on: 2026-12-14
-etag: "m1usXXS1uR66QmKiTl4JcaJ24LY="
+etag: "qtCHpCWk/WhHo02SVlgj3xWF0vE="
 last_modified: Sat, 05 Dec 2026 08:50:08 GMT
 learn_updated_at: 2026-03-27T05:06:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/authentication/howto-authentication-passwordless-security-key-on-premises

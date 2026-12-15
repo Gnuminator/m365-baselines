@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/entra/identity/enterprise-apps/silverfort-integration
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "v0koSuwHMXCrqbxH5Q1VEgVYPrc="
+etag: "arvZVbxRfypiveyuR0F8I1o9+Bk="
 last_modified: Mon, 07 Dec 2026 09:49:46 GMT
 learn_updated_at: 2026-12-07T08:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/enterprise-apps/silverfort-integration
 sha256: 6a6b270974e9612b0ccad470f1d5b611cfed0d96dfcd5dec5a4f65a8680056ef
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Secure hybrid access with Microsoft Entra ID and Silverfort - Microsoft Entra ID
 

@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/entra/identity/conditional-access/policy-agent-user
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "903ZjN01byX9tnNlkh1Kyp29jS8="
+etag: "+pQeBM6nMhKaZSmmMfkZRUJd1+8="
 last_modified: Mon, 07 Dec 2026 22:21:49 GMT
 learn_updated_at: 2026-12-07T18:41:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/conditional-access/policy-agent-user
 sha256: db303e078873523faaf2235afb55723094495af72bcf9487f5de7281d3c39160
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Secure agent users with Microsoft Entra Conditional Access - Microsoft Entra ID
 

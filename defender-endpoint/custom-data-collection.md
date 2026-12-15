@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/defender-endpoint/custom-data-collection
 read_on: 2026-12-14
 checked_on: 2026-12-14
-etag: "t+TcNPHkvDP7HERyPFbOvSi0ROQ="
+etag: "9ABDnpkzs4LLjHZY5cpnMOEDfb8="
 last_modified: Fri, 04 Dec 2026 08:23:17 GMT
 learn_updated_at: 2026-11-01T23:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/defender-endpoint/custom-data-collection

@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/entra/id-protection/concept-identity-protection-unified-risk
 read_on: 2026-12-14
 checked_on: 2026-12-14
-etag: "g7/5zo0Z0e4xJHIpDu+AaWU/FwI="
+etag: "6/Wzr4wW7PsDBysxykTtLp1ACsM="
 last_modified: Sat, 05 Dec 2026 09:51:36 GMT
 learn_updated_at: 2026-11-23T18:50:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/id-protection/concept-identity-protection-unified-risk

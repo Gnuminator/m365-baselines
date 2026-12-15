@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/azure/sentinel/billing-pre-purchase-plan
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "GQwQSBt7XlOWmHMoujG1D+Otri4="
+etag: "1tUh0POLCo8rV9Fkc+kqtLAabU0="
 last_modified: Sat, 05 Dec 2026 09:19:52 GMT
 learn_updated_at: 2026-12-05T08:32:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/azure/sentinel/billing-pre-purchase-plan
 sha256: bf1c9291e553fe4b92604d0043f90171351ffdff8ca94aa23e397696982835af
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Optimize Costs with a Prepurchase Plan - Microsoft Sentinel
 

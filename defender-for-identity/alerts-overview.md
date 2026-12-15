@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/defender-for-identity/alerts-overview
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "iVB2cfHW5W15TgZKyw96Z1hL3bo="
+etag: "GpYBa7g+OFDYNYYciMWS/isYX28="
 last_modified: Tue, 08 Dec 2026 19:16:28 GMT
 learn_updated_at: 2026-12-08T18:41:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/defender-for-identity/alerts-overview
 sha256: 38a264ae77134e4b12d6e170a0a1a345e8a05fb2f0a3b828b3e19460b51fc35f
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Security alerts - Microsoft Defender for Identity
 

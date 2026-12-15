@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/entra/id-governance/licensing-fundamentals
 read_on: 2026-12-14
 checked_on: 2026-12-14
-etag: "dB/iif5kmwQfGLbuoAmGk1cH2zM="
+etag: "LfDND9wvHaBoQB2t/SbybT8Y6uk="
 last_modified: Tue, 08 Dec 2026 08:36:41 GMT
 learn_updated_at: 2026-12-08T08:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/id-governance/licensing-fundamentals

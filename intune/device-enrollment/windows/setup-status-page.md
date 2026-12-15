@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/intune/device-enrollment/windows/setup-status-page
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "E/Ryl2oZXwCXuaMi7ZhpXBejGrA="
+etag: "4ydPNxSCTn6Qy2H/OeX/6o9U0ew="
 last_modified: Fri, 04 Dec 2026 03:00:49 GMT
 learn_updated_at: 2026-11-12T23:35:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/device-enrollment/windows/setup-status-page
 sha256: 09c8dad8d72d0f12ad937f1152c0bd69cbb4f67ec33922afebbd940be0770bca
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Set up the Enrollment Status Page in the admin center copy - Microsoft Intune
 

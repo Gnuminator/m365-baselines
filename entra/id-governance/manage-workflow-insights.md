@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/entra/id-governance/manage-workflow-insights
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "e/X5UUctutaZFrZRy1C1dkLLYN0="
+etag: "a/ClbJ1ZSZ1pPHyn9skWLSCJ6Bw="
 last_modified: Tue, 08 Dec 2026 12:19:17 GMT
 learn_updated_at: 2026-12-08T08:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/id-governance/manage-workflow-insights
 sha256: 71269791a7205f7440c0b6cfba03dc4070c0404c979ad1776af6e8a194241e67
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Check Workflow Insights - Microsoft Entra ID Governance
 

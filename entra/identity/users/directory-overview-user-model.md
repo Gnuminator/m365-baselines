@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/entra/identity/users/directory-overview-user-model
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "at6lZnEh4eS1gWSs5WDJ5suwonY="
+etag: "8vvtOkNgvB0q57ad7KJia/X145g="
 last_modified: Mon, 07 Dec 2026 10:42:36 GMT
 learn_updated_at: 2026-12-07T08:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/users/directory-overview-user-model
 sha256: b71d17a183b75b620bf8e7bd6f1f3e21fcfff665c73a1fb5b5c5033563ff1b09
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Users, groups, licensing, and roles in Microsoft Entra ID - Microsoft Entra ID
 

@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/intune/app-management/deployment/add-lob-windows
 read_on: 2026-12-14
 checked_on: 2026-12-14
-etag: "xJbfnR0DylicjoQJyoGegpwyirA="
+etag: "csdWhfNGF1LUSsOkYtyvBQcdwD4="
 last_modified: Fri, 04 Dec 2026 02:51:28 GMT
 learn_updated_at: 2026-11-12T23:35:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/app-management/deployment/add-lob-windows

@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/intune/device-security/conditional-access-integration/configure-jamf-cloud-connector
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "QxNoDQKr7AVhoj8ROrWctw3CvDY="
+etag: "JBvh+OHT0YxJyj90Nd6n4d3HbNM="
 last_modified: Fri, 04 Dec 2026 21:45:30 GMT
 learn_updated_at: 2026-07-01T22:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/device-security/conditional-access-integration/configure-jamf-cloud-connector
 sha256: 6a18988b55e79a26d4eaded0c1199fc952c37b8212477b538e3179076b7b2778
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Configure the Jamf Pro Cloud Connector to integrate Jamf Pro with Microsoft Intune - Microsoft Intune
 

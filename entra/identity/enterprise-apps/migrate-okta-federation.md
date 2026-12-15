@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/entra/identity/enterprise-apps/migrate-okta-federation
 read_on: 2026-12-14
 checked_on: 2026-12-14
-etag: "kjcgJvCYdZhJsUNgDS5QAy1ZDn0="
+etag: "OiB0AJm4uqQQBNOpR7WFDPv/wVY="
 last_modified: Mon, 07 Dec 2026 09:54:38 GMT
 learn_updated_at: 2026-12-07T08:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/enterprise-apps/migrate-okta-federation

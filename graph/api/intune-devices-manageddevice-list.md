@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/graph/api/intune-devices-manageddevice-list
 read_on: 2026-12-14
 checked_on: 2026-12-14
-etag: "5Rh8FklDxswQnR6o6ZbQtllR4kU="
+etag: "W3YIKBT4tXFCzNV5VX2Zu0YKIaA="
 last_modified: Fri, 04 Dec 2026 03:51:31 GMT
 learn_updated_at: 2025-11-08T00:36:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/graph/api/intune-devices-manageddevice-list?view=graph-rest-1.0
 sha256: b46f112cb35bfe7777f030b8c47c1003afd34cf8ddd6a9251be002416213c6be
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # List managedDevices - Microsoft Graph v1.0
 

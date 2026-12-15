@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/entra/identity/hybrid/connect/concept-azure-ad-connect-sync-architecture
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "Z2RPKZvmzXuYjcjBcaznYuIxzgw="
+etag: "IOhJWtiDiS5ulmpc0SS+2iQa7wU="
 last_modified: Tue, 08 Dec 2026 11:17:51 GMT
 learn_updated_at: 2026-12-08T08:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/hybrid/connect/concept-azure-ad-connect-sync-architecture
 sha256: eafc2ab55e407889ac653143961ec7ac506ea60e55145d63e6f655d740cfb66f
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Microsoft Entra Connect Sync: Understanding the architecture - Azure - Microsoft Entra ID
 

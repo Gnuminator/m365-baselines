@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/entra/id-governance/lifecycle-workflow-templates
 read_on: 2026-12-14
 checked_on: 2026-12-14
-etag: "X4auH80cS5INMAPd1E50dNeOLqc="
+etag: "L7+QaDPE5FoDsM+L1waYAyC1Uzk="
 last_modified: Sat, 05 Dec 2026 08:58:57 GMT
 learn_updated_at: 2026-11-17T08:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/id-governance/lifecycle-workflow-templates

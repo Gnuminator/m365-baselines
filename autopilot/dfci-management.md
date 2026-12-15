@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/autopilot/dfci-management
 read_on: 2026-12-14
 checked_on: 2026-12-14
-etag: "aye0TY4zVKcxfG/+fGJbcWvndFo="
+etag: "upjDdm2UnOztNfO7wQ8h01YxiIc="
 last_modified: Fri, 04 Dec 2026 05:35:56 GMT
 learn_updated_at: 2026-11-12T23:35:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/autopilot/dfci-management

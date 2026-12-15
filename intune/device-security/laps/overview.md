@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/intune/device-security/laps/overview
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "MgJinHJHlNBNvXA1L/GFI71rse8="
+etag: "/oFIuKzS3CWya6Hz5O5++4lVebA="
 last_modified: Fri, 04 Dec 2026 05:48:29 GMT
 learn_updated_at: 2026-11-20T23:35:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/device-security/laps/overview
 sha256: a370399d7796b57c419d6ae7e06467ace41ee66783785da9be52dbc8f1b22855
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Overview of Windows LAPS with Microsoft Intune - Microsoft Intune
 

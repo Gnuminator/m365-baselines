@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/intune/device-configuration/monitor-device-profile
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "Ln6mYEVkEkz+r03mk7b+2NBPAlU="
+etag: "9W4/k03mqP4sH1uVr5l3KHvjUqA="
 last_modified: Fri, 04 Dec 2026 21:05:36 GMT
 learn_updated_at: 2026-12-04T18:33:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/device-configuration/monitor-device-profile
 sha256: 45072f65b95f5e6192ddc82fa3ed6683abae7062f0e19b3b38f2c3c652d5fedc
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # See device configuration policies with Microsoft Intune - Microsoft Intune
 

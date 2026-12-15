@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/intune/app-management/protection/ref-settings-windows
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "j/YLNMM2fegSjSsnthLbw0rkjpI="
+etag: "1Ua+ud6Rsg89D9qpS2/TzrfYClU="
 last_modified: Fri, 04 Dec 2026 08:10:16 GMT
 learn_updated_at: 2026-11-17T23:35:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/app-management/protection/ref-settings-windows
 sha256: e6ffba1c2c1d51767b85106d681af6414c9e33b05003e2028fa103882328a4a0
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # App Protection Policy Settings for Windows - Microsoft Intune
 

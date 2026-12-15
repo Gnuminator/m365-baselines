@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/intune/fundamentals/planning-guide
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "ncIrd/lvfEnI5JErJ21Vs88TqHc="
+etag: "1EqrNrPSDXfuzqMH1RkTa8V93WA="
 last_modified: Fri, 04 Dec 2026 07:14:30 GMT
 learn_updated_at: 2026-11-12T23:35:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/fundamentals/planning-guide
 sha256: e05df255bf9bb561369e86d4988b43735814b2b432282d4d53e3d6ef042ca39f
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Planning guide to move to Microsoft Intune - Microsoft Intune
 

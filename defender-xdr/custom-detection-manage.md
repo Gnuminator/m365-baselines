@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/defender-xdr/custom-detection-manage
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "Tht2NbIlQFscYEaqYMmBS2XDfVA="
+etag: "aGDIxZ9mBuiUMhvotjEoQAlLVss="
 last_modified: Mon, 14 Dec 2026 09:16:34 GMT
 learn_updated_at: 2026-12-14T08:35:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/defender-xdr/custom-detection-manage

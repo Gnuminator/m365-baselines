@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/entra/id-governance/lifecycle-workflow-inactive-users
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "Tki0K+IOrjZ51p48UGdaRTk3giU="
+etag: "YknD/TdRCiif3k/gmKEK2Eydt5U="
 last_modified: Tue, 08 Dec 2026 12:19:16 GMT
 learn_updated_at: 2026-12-08T08:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/id-governance/lifecycle-workflow-inactive-users
 sha256: 1788968523f050daf9ed4d6e5158d4e28cf2d34879c9a1360a52c140ad6a4e1b
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Manage inactive users using Lifecycle Workflows - Microsoft Entra ID Governance
 

@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/intune/device-enrollment/android/device-staging
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "JD50CXFIrnjly5gx7abGNEaZlFQ="
+etag: "g0f9FCppRwS+LTQGNnFd/krNnm8="
 last_modified: Fri, 04 Dec 2026 08:29:14 GMT
 learn_updated_at: 2026-11-12T23:35:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/device-enrollment/android/device-staging
 sha256: 14b6944887879a76efd7cb967fb00e2b1efe4110e7fd4a4dd4c3be5b975aa98d
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Device staging overview - Microsoft Intune
 

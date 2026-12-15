@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/intune/fundamentals/it-pro-support/get-support-admin-center
 read_on: 2026-12-14
 checked_on: 2026-12-14
-etag: "z/c6KGd2s51DuR02729h/F/193g="
+etag: "JpIVDKSkQM7MThx8p5kP2Cb8QZQ="
 last_modified: Fri, 04 Dec 2026 08:29:57 GMT
 learn_updated_at: 2026-11-17T23:35:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/fundamentals/it-pro-support/get-support-admin-center

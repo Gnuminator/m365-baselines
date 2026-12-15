@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/entra/identity/monitoring-health/workbook-risk-analysis
 read_on: 2026-12-14
 checked_on: 2026-12-14
-etag: "h4k3OGXnpe+8PkW4xTc5nGoSJkM="
+etag: "1SPvtpoRNTWfIMbEgXgpdw1a4x8="
 last_modified: Mon, 07 Dec 2026 09:56:22 GMT
 learn_updated_at: 2026-12-07T08:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/monitoring-health/workbook-risk-analysis

@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/intune/fundamentals/endpoints
 read_on: 2026-12-14
 checked_on: 2026-12-14
-etag: "ZtB6QC7Hu90y42f+SAcl91by1/g="
+etag: "W3VkDq/YYcaTWzvfApQBgU6PaVM="
 last_modified: Fri, 04 Dec 2026 03:10:45 GMT
 learn_updated_at: 2026-11-15T23:38:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/fundamentals/endpoints

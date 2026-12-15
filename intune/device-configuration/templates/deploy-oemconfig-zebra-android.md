@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/intune/device-configuration/templates/deploy-oemconfig-zebra-android
 read_on: 2026-12-14
 checked_on: 2026-12-14
-etag: "EKAfofVD7plCPrYTrbZSgK6jFpo="
+etag: "/iU2NJNWfODvpwh5Gw0qJQpG4HA="
 last_modified: Fri, 04 Dec 2026 08:29:08 GMT
 learn_updated_at: 2026-11-11T08:32:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/device-configuration/templates/deploy-oemconfig-zebra-android

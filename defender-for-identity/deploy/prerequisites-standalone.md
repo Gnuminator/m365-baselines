@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/defender-for-identity/deploy/prerequisites-standalone
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "R6kDX73TetcPlhLlJML1P1FbY9k="
+etag: "R3/QBn++FUj79ulqicRbuu6PZaY="
 last_modified: Sat, 05 Dec 2026 09:22:42 GMT
 learn_updated_at: 2026-11-17T18:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/defender-for-identity/deploy/prerequisites-standalone
 sha256: 75883362c0f84ff1b3d67b37566b56e17d855c5585cfff1e7f320ccae4cfd123
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Standalone sensor prerequisites - Microsoft Defender for Identity
 

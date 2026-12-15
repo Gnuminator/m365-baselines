@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/entra/identity/hybrid/connect/how-to-connect-health-operations
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "Ae4yjceVwn8Pd+YP/80UFlBz4lo="
+etag: "njEhvcdH8EGBQs1+4TaJeWU9uTo="
 last_modified: Sat, 05 Dec 2026 09:54:07 GMT
 learn_updated_at: 2026-10-02T17:47:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/hybrid/connect/how-to-connect-health-operations
 sha256: fc072cbb27fcc2e458e8eef1eae96cd6db807c7104ec781c6cef3bcd3eb5ff88
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Microsoft Entra Connect Health operations - Microsoft Entra ID
 

@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/intune/app-management/deployment/configure-assignment-scope
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "33YH2btXUovTuK2iiP2s6Vb+IeQ="
+etag: "BRH7AXMEqoVdd8oBH72SXGnuWME="
 last_modified: Fri, 04 Dec 2026 05:38:00 GMT
 learn_updated_at: 2026-11-12T23:35:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/app-management/deployment/configure-assignment-scope
 sha256: 799990f450b1565cc70645ffd430a23d2dfdfcdb5573be2197e353e314e94ee6
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Include and Exclude App Assignments in Microsoft Intune - Microsoft Intune
 

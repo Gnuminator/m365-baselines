@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/entra/identity/enterprise-apps/create-service-principal-cross-tenant
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "MXqKTfoGICrVdvWzjEnoIgDQhTk="
+etag: "V2e8vcrBPVWvY/92Yr3Y18a+Bfc="
 last_modified: Mon, 07 Dec 2026 08:40:43 GMT
 learn_updated_at: 2026-12-07T08:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/enterprise-apps/create-service-principal-cross-tenant
 sha256: fd69d738fd56d02af17e8e25ca12134d6dac8d065522b91cb558137b7e96c1c5
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Create an enterprise application from a multitenant application - Microsoft Entra ID
 

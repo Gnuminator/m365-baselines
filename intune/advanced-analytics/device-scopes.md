@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/intune/advanced-analytics/device-scopes
 read_on: 2026-12-14
 checked_on: 2026-12-14
-etag: "P/D8x1O3jSUUX0DdCk/FjQUqLTA="
+etag: "46B3x/A0yFDhIX9xoypRxPFQZC0="
 last_modified: Fri, 04 Dec 2026 08:43:30 GMT
 learn_updated_at: 2026-11-12T18:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/advanced-analytics/device-scopes

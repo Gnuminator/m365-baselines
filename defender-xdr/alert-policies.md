@@ -1,12 +1,12 @@
 ---
 source: https://learn.microsoft.com/defender-xdr/alert-policies
-read_on: 2026-12-14
-checked_on: 2026-12-14
-etag: "18z0LkdNpaN4DN5mw9ftATDdPh8="
+read_on: 2026-12-15
+checked_on: 2026-12-15
+etag: "EmMiMTy46dr5X9lIeGNqSDW/LzE="
 last_modified: Tue, 08 Dec 2026 18:53:43 GMT
 learn_updated_at: 2026-12-08T18:41:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/defender-xdr/alert-policies
-sha256: efcf7cbc9a5aadcb15fb08235c6b7cb6c8e8636e4ac98249e658f0985546ae80
+sha256: fe9578ed6b00f3a82668a1d8fd13a49f92d85b809f69d5a27b08279e90cf76fa
 fetcher: baseline_fetch/2
 licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
@@ -252,7 +252,7 @@ The following screenshot shows an alert with four aggregated events. The activit
 
 Keep the following things in mind about alert aggregation:
 
-- Alerts triggered by the **A potentially malicious URL click was detected**default alert policy aren't aggregated. This behavior occurs because alerts triggered by this policy are unique to each user and email message.
+- Alerts triggered by the **A potentially malicious URL click was detected** default alert policy aren't aggregated. This behavior occurs because alerts triggered by this policy are unique to each user and email message.
 - At this time, the **Hit count** alert property doesn't indicate the number of aggregated events for all alert policies. For alerts triggered by these alert policies, you can view the aggregated events by clicking **View message list** or **View activity** on the alert. We're working to make the number of aggregated events listed in the **Hit count** alert property available for all alert policies.
 
 ## RBAC permissions required to view alerts

@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/defender-xdr/dynamic-threat-detection-agent
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "awyPUF2g8ubXznfNHezhuaE45u8="
+etag: "t7AMCiL+koNvC1N5Zba00muKy/A="
 last_modified: Sat, 05 Dec 2026 09:23:49 GMT
 learn_updated_at: 2026-12-05T08:32:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/defender-xdr/dynamic-threat-detection-agent
 sha256: 895319691b322d2ec86ef8fe055ec14770d98c33f067f3c9879234808bb7ca2b
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Microsoft Security Copilot Dynamic Threat Detection Agent - Microsoft Defender XDR
 

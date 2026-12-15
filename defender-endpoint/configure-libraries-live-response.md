@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/defender-endpoint/configure-libraries-live-response
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "zxA4IXujhKrtI5ngHGc5XlHIXzA="
+etag: "2U/YIABNqXaev0wJhh27TOtk3IQ="
 last_modified: Sat, 05 Dec 2026 09:21:44 GMT
 learn_updated_at: 2026-12-05T08:32:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/defender-endpoint/configure-libraries-live-response
 sha256: b9e75c854ce6a0e8dcf2d59d5abcccc4953020d80095e90ea091f211cfddb3e3
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Manage the live response file library in Microsoft Defender for Endpoint - Microsoft Defender for Endpoint
 

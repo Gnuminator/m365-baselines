@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/entra/identity/saas-apps/snowflake-provisioning-tutorial
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "cyS5QHi3JTfCRye3vG0eyf1fP58="
+etag: "JHj9k7WPzepDIUmOtWd2tqDIntE="
 last_modified: Wed, 09 Dec 2026 10:22:57 GMT
 learn_updated_at: 2026-12-09T08:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/saas-apps/snowflake-provisioning-tutorial
 sha256: d4504849ea5bf22e2e840ca524dae08987d9e741abb28a60982f52042a9f15e1
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Configure Snowflake for automatic user provisioning with Microsoft Entra ID - Microsoft Entra ID
 

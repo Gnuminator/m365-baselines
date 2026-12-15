@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/entra/id-protection/howto-identity-protection-investigate-risk
 read_on: 2026-12-14
 checked_on: 2026-12-14
-etag: "tuJ4BNA7uAKuIH6qG5mGHtgckXY="
+etag: "yL/CNjLprjkVJV0HviCGK4Uh43Q="
 last_modified: Sat, 05 Dec 2026 09:24:19 GMT
 learn_updated_at: 2026-11-17T08:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/id-protection/howto-identity-protection-investigate-risk

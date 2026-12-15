@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/entra/identity/app-proxy/application-proxy-network-topology
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "aFmVwDdCMlcIsB90SQYtXZ6vqcA="
+etag: "5LYAayaBwOINh4MR4tyNl8/qcrU="
 last_modified: Sat, 05 Dec 2026 09:17:50 GMT
 learn_updated_at: 2026-03-27T05:06:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/app-proxy/application-proxy-network-topology
 sha256: 6f8a7effec5cb5bd9ac2ca85d9c20773b70e1fb466e0687e238216b91f9815a2
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Network topology considerations for Microsoft Entra application proxy - Microsoft Entra ID
 

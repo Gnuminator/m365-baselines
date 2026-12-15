@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/intune/device-enrollment/create-platform-restrictions
 read_on: 2026-12-14
 checked_on: 2026-12-14
-etag: "z3McC/qI6PfcbJTBVvApAE///4U="
+etag: "yFOJYIuHEd5ZrvlaGoZznnQFONk="
 last_modified: Mon, 14 Dec 2026 19:51:00 GMT
 learn_updated_at: 2026-12-14T18:35:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/device-enrollment/create-platform-restrictions

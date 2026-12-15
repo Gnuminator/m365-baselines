@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/entra/identity/enterprise-apps/manage-group-owner-consent-policies
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "bp5L6FGyxE8lD6UG4b8Dza18NQg="
+etag: "k+JukYLDV8O5aqKRfBLQQrisrtw="
 last_modified: Mon, 07 Dec 2026 09:54:24 GMT
 learn_updated_at: 2026-12-07T08:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/enterprise-apps/manage-group-owner-consent-policies
 sha256: 36c097d9542fc8f6ba4b4e305a8cdb1fb5862b2313eb0ac087966eb43d883f5d
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Manage app consent policies for group owners - Microsoft Entra ID
 

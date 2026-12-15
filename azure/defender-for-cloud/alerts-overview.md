@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/azure/defender-for-cloud/alerts-overview
 read_on: 2026-12-14
 checked_on: 2026-12-14
-etag: "I9l1fC+SJKGdZ1t9dpXKq57tfYs="
+etag: "M4vmVXaL6hVGBmeOjcfL6II2z1w="
 last_modified: Fri, 04 Dec 2026 07:49:45 GMT
 learn_updated_at: 2026-07-07T17:36:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/azure/defender-for-cloud/alerts-overview
 sha256: 3b9bbbe84fff466207ba2de3a4e1f03a3a519f3afb5c34f55f99c557ebc40707
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Security Alerts and Incidents - Microsoft Defender for Cloud
 

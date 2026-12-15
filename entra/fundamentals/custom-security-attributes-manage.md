@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/entra/fundamentals/custom-security-attributes-manage
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "trTFUjDlqy10+ssPblzDufnxFgI="
+etag: "7qk19jJwu4aSTw4An1XZ4VN2nDY="
 last_modified: Sat, 05 Dec 2026 09:50:27 GMT
 learn_updated_at: 2026-06-15T17:40:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/fundamentals/custom-security-attributes-manage
 sha256: 1fb2de22f6894f8f5ca3cc458c167631fe312a99c5d10e7c37b837a9c4dd4bd4
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Manage access to custom security attributes in Microsoft Entra ID - Microsoft Entra
 

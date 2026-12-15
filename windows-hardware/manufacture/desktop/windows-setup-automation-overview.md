@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/windows-hardware/manufacture/desktop/windows-setup-automation-overview
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "jnDr0SrhTfWZ6T6xmKjMjB+FvKc="
+etag: "uflr9mrenbG3Tyq3vv43YQJXktU="
 last_modified: Fri, 04 Dec 2026 02:48:40 GMT
 learn_updated_at: 2021-10-01T10:54:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/windows-hardware/manufacture/desktop/windows-setup-automation-overview?view=windows-11
 sha256: 22e8ad64c35a0d36bcdaedaf2883abe89bd348280063116cc8b4202b1028f394
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Windows Setup Automation Overview
 

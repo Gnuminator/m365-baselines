@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/intune/app-management/protection/ref-settings-ios
 read_on: 2026-12-14
 checked_on: 2026-12-14
-etag: "PxisQSdPlikKiOskDzxd/0X2Jno="
+etag: "uuKFm+SnbhWMo78H9NPc2q5lppI="
 last_modified: Fri, 04 Dec 2026 03:19:11 GMT
 learn_updated_at: 2026-08-31T22:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/app-management/protection/ref-settings-ios

@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/intune/device-security/security-baselines/ref-hololens2-standard-settings
 read_on: 2026-12-14
 checked_on: 2026-12-14
-etag: "3QwvqG9JXhkpDvPGUhYMa41SVVg="
+etag: "6BLo1q354GgmH7CLgmwpIxwmI3o="
 last_modified: Fri, 04 Dec 2026 08:29:45 GMT
 learn_updated_at: 2026-07-01T22:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/device-security/security-baselines/ref-hololens2-standard-settings

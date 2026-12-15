@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/entra/identity-platform/quickstart-configure-app-access-web-apis
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "7v8tWrkR34RhTj4i/TlcQ2/8ZJg="
+etag: "0RUJvxcE7fdXk0yGxWWBJ2UW/Vg="
 last_modified: Sat, 05 Dec 2026 08:36:24 GMT
 learn_updated_at: 2026-12-05T08:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity-platform/quickstart-configure-app-access-web-apis
 sha256: 80ad0f3cad02da12aa37d1a119176875adbbcbba3157f8b479d2b1841042eb6e
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Web API app registration and API permissions - Microsoft identity platform
 

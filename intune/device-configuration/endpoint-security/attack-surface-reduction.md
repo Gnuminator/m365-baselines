@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/intune/device-configuration/endpoint-security/attack-surface-reduction
 read_on: 2026-12-14
 checked_on: 2026-12-14
-etag: "qrW6nR9Glmm1h/80CE8iZ7hAr/g="
+etag: "LsUdBucplmq3ZMCijGFe9TObt64="
 last_modified: Fri, 04 Dec 2026 07:39:36 GMT
 learn_updated_at: 2026-07-01T22:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/device-configuration/endpoint-security/attack-surface-reduction

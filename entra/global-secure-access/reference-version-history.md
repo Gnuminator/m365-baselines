@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/entra/global-secure-access/reference-version-history
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "ys5B7Z7CrZJctYzHGZPu/aDbDCE="
+etag: "eCpOdKhzih1cu9vnV1onGeWyLno="
 last_modified: Sat, 05 Dec 2026 08:38:11 GMT
 learn_updated_at: 2026-11-09T23:39:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/global-secure-access/reference-version-history
 sha256: 886b34636a24c94ddf73c504cdb58c4bdd1d3b40a3cde8b8ad7681155b3cea32
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Microsoft Entra private network connector version release notes - Global Secure Access
 

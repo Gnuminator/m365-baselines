@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/intune/fundamentals/deploy-compliance-step-3
 read_on: 2026-12-14
 checked_on: 2026-12-14
-etag: "H7icegQZ2kEzBw4RMWIlxoReRk4="
+etag: "Pu42wdS5If7VOWurBaBbRGXtwYc="
 last_modified: Sat, 12 Dec 2026 10:25:10 GMT
 learn_updated_at: 2026-12-12T08:35:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/fundamentals/deploy-compliance-step-3

@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/intune/device-configuration/collect-device-properties
 read_on: 2026-12-14
 checked_on: 2026-12-14
-etag: "HOfwc9kvE1wBB7C4eRDEwVv13Zs="
+etag: "WySb4+bsxK0nJYd0c9N4Vv91L/Y="
 last_modified: Fri, 04 Dec 2026 05:00:51 GMT
 learn_updated_at: 2026-09-28T17:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/device-configuration/collect-device-properties

@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/entra/identity/role-based-access-control/manage-roles-portal
 read_on: 2026-12-14
 checked_on: 2026-12-14
-etag: "8cLADonrqIZgFQkn7UjwBeHvDLs="
+etag: "mFxeE1957igSyWH5y26+PjNNUPM="
 last_modified: Sat, 05 Dec 2026 09:04:11 GMT
 learn_updated_at: 2026-11-17T08:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/role-based-access-control/manage-roles-portal

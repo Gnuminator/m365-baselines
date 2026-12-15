@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/entra/identity/hybrid/connect/how-to-connect-sso-faq
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "cfoXKAHUUsSrpGyoXSJzPDULlO4="
+etag: "/iWzzDwU1CnrIjokModiX4bctuk="
 last_modified: Tue, 08 Dec 2026 10:51:33 GMT
 learn_updated_at: 2026-12-08T08:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/hybrid/connect/how-to-connect-sso-faq
 sha256: 1f661071916080e191c4ed984ffd2c8fcb5cf877b0c89cd797f6d108d144217b
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Microsoft Entra Connect - Microsoft Entra ID
 

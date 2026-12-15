@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/azure/sentinel/create-analytics-rules
 read_on: 2026-12-14
 checked_on: 2026-12-14
-etag: "b27XTJQhqQuKne8nB07QsqaL+8Y="
+etag: "NRVqORGjlLSD4oZs2/5UiO+7Ojw="
 last_modified: Sat, 05 Dec 2026 09:19:57 GMT
 learn_updated_at: 2026-12-05T08:32:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/azure/sentinel/create-analytics-rules

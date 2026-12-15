@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/intune/device-enrollment/android/enterprise-work-profile
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "73fte64dFJ3kD5TVxjWCHMM3Aps="
+etag: "W7VDRmkmVmWcb08YSQt9mp4NTZI="
 last_modified: Fri, 04 Dec 2026 08:14:56 GMT
 learn_updated_at: 2026-07-01T22:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/device-enrollment/android/enterprise-work-profile
 sha256: d6163b4bb8bec99d6c89ff6d2ea49f41c8f88d050a8149e9b800ae23c90717ec
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Overview of Android work profile management in Microsoft Intune - Microsoft Intune
 

@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/intune/device-enrollment/android/ref-corporate-methods
 read_on: 2026-12-14
 checked_on: 2026-12-14
-etag: "RM67w5LZOCcN+WgN5SQyiZWXUAI="
+etag: "JFbLGvFucGdEUVjOMaPPYeAOHFE="
 last_modified: Fri, 04 Dec 2026 08:23:34 GMT
 learn_updated_at: 2026-11-12T08:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/device-enrollment/android/ref-corporate-methods

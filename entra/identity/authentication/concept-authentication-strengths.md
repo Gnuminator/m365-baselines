@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/entra/identity/authentication/concept-authentication-strengths
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "VN9k6nDtk7TzvFPYb6lTqAadlrc="
+etag: "d+D+zuaymHDQ6TMi7qCShWQJaRk="
 last_modified: Sat, 05 Dec 2026 08:40:37 GMT
 learn_updated_at: 2026-06-26T07:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/authentication/concept-authentication-strengths
 sha256: 4806c85abd94ef12b4301080ad78a1b6f6b10936bdc2b21dbf103667c7dd146a
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Overview of Conditional Access Authentication Strengths - Microsoft Entra ID
 

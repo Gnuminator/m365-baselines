@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/defender-xdr/alert-tuning
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "XBdggn4buX+SdPTIFrnog2EeSIY="
+etag: "vX8yNFNGRFKdScGsz+B1CkkHsX0="
 last_modified: Wed, 09 Dec 2026 13:49:09 GMT
 learn_updated_at: 2026-12-09T13:38:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/defender-xdr/alert-tuning
 sha256: 4ead3c10ce0d023eb1c0a0ba3acc538d1712f939b127929f1c6389ae2f712f49
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Alert tuning in Microsoft Defender XDR - Microsoft Defender XDR
 

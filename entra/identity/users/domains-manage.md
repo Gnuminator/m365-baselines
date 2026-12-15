@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/entra/identity/users/domains-manage
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "rTOwW60SlIEp9FJyiv8oIxpquo8="
+etag: "Gj340RDBn+55CL8eHMKKZBYJaA8="
 last_modified: Sat, 05 Dec 2026 09:59:04 GMT
 learn_updated_at: 2026-04-07T05:13:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/users/domains-manage
 sha256: e322884f466d24158f3fb6f4ce50189df39a401ba404b396abbc770bb525abec
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Add and verify custom domain names - Microsoft Entra ID
 

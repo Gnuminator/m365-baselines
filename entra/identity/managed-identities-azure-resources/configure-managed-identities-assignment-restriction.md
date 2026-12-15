@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/entra/identity/managed-identities-azure-resources/configure-managed-identities-assignment-restriction
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "miNEuWVI8oYJDt+g1h14QNl50sE="
+etag: "wVzsWLvNtKklejK5IyomMNmYBwA="
 last_modified: Mon, 07 Dec 2026 10:37:54 GMT
 learn_updated_at: 2026-12-07T08:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/managed-identities-azure-resources/configure-managed-identities-assignment-restriction
 sha256: d0a3e0eb9891a02839e39ae303a5c980d80b2e8641e4e6637b7c16e7599f22b1
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Configure assignment restriction for user-assigned managed identities (preview) - Managed identities for Azure resources
 

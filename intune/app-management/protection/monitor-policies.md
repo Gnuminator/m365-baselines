@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/intune/app-management/protection/monitor-policies
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "QSdj+ynjiQ7Y1UeX2kNoKc7/5ZY="
+etag: "3RVbteozQySl2LW8sUnIZBBAzRY="
 last_modified: Fri, 04 Dec 2026 12:24:16 GMT
 learn_updated_at: 2026-07-01T22:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/app-management/protection/monitor-policies
 sha256: 730d586e55e34e2dac916aa2e9a88ebcf3aee1edd910ca0ff7ef9914bfed8ab6
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # How to Monitor App Protection Policies - Microsoft Intune
 

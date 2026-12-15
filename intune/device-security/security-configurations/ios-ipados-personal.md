@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/intune/device-security/security-configurations/ios-ipados-personal
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "frDAmO/v8vUTLbNtY/3IcPo6kW4="
+etag: "Hk3gwHFPJDerad/1B35gbBq/V3s="
 last_modified: Fri, 04 Dec 2026 08:29:46 GMT
 learn_updated_at: 2026-10-22T07:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/device-security/security-configurations/ios-ipados-personal
 sha256: 53aa4183bbb6df744a61eb9adb48f4f39c25f599616482663edb576c255a6b8d
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # iOS/iPadOS personal device security configurations - Microsoft Intune
 

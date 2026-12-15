@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/entra/identity/hybrid/connect/how-to-connect-install-select-installation
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "sFswStY44DDVxk27/fBiq7Kaygw="
+etag: "fzXsdM8iX8i8L3mJKSOuAkrqcSI="
 last_modified: Tue, 08 Dec 2026 19:52:48 GMT
 learn_updated_at: 2026-12-08T08:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/hybrid/connect/how-to-connect-install-select-installation
 sha256: 6413c5f1967568fd4b7b72199dc583636424199a9b0e649de337b50adc23c9b6
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Microsoft Entra Connect: Select your installation type - Microsoft Entra ID
 

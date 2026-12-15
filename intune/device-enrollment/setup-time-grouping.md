@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/intune/device-enrollment/setup-time-grouping
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "LDlEzBoMFlbOGNT5rpanz6QgpcE="
+etag: "dotS3GW/9qQhxtWYxUz5pc+BbTE="
 last_modified: Fri, 04 Dec 2026 04:41:15 GMT
 learn_updated_at: 2026-11-12T08:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/device-enrollment/setup-time-grouping
 sha256: d430979903af8dcc644ad46d90093de98ec20d6d85f90d0a2bcd7181a1d79a09
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Set up enrollment time grouping - Microsoft Intune
 

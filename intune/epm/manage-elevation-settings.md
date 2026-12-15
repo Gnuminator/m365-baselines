@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/intune/epm/manage-elevation-settings
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "nsO1U1R+U9cj75TxttPofwnd6Ec="
+etag: "XZU9EiLyMO5XPpYBWPr4oWmEr5k="
 last_modified: Fri, 11 Dec 2026 00:29:56 GMT
 learn_updated_at: 2026-12-10T23:35:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/epm/manage-elevation-settings
 sha256: 6f50c5280a5375fe821e16f21a2dbceabb11fce36da5bfc906a2b17316e6a374
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Managing Elevation Settings for Endpoint Privilege Management - Microsoft Intune
 

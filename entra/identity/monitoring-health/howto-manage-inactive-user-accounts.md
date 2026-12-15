@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/entra/identity/monitoring-health/howto-manage-inactive-user-accounts
 read_on: 2026-12-14
 checked_on: 2026-12-14
-etag: "9urqdtqAoXzdjHpWIDD3FhI9/e8="
+etag: "QaccDeIf72eleUxj3gqG9jdheXw="
 last_modified: Sat, 05 Dec 2026 09:16:23 GMT
 learn_updated_at: 2026-05-05T22:37:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/monitoring-health/howto-manage-inactive-user-accounts

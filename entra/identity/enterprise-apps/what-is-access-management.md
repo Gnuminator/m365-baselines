@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/entra/identity/enterprise-apps/what-is-access-management
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "3xRtSgdbGjXK9RNerBKnuRInDp0="
+etag: "35Zr7ByhYV9HfiYAPVO7NVvKW4g="
 last_modified: Mon, 07 Dec 2026 08:52:17 GMT
 learn_updated_at: 2026-12-07T08:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/enterprise-apps/what-is-access-management
 sha256: f285428b9f0ef1b08fbeb2777b41db92ae1cf042acc0d05186b164bc7a4c6917
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Manage access to apps - Microsoft Entra ID
 

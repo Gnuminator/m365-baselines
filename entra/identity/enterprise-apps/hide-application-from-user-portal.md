@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/entra/identity/enterprise-apps/hide-application-from-user-portal
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "AvmmsYMqoFOGkLcbfw+xOifTyQU="
+etag: "pfoWyQryI1lXejgTjRULBBPtW7g="
 last_modified: Sat, 05 Dec 2026 09:53:45 GMT
 learn_updated_at: 2026-02-19T12:04:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/enterprise-apps/hide-application-from-user-portal
 sha256: c3059bc8191e4dbeb1c1f32b80c5a43bb323c5087d8ca79fec4c94b0c3129af8
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Hide an enterprise application - Microsoft Entra ID
 

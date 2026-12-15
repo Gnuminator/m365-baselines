@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/defender-cloud-apps/cloud-discovery-anonymizer
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "/klTdjhXQq+uWoI8T/2Mu6IYuCI="
+etag: "EvC8oSxbUlY2aExlP2/W0YzkXsM="
 last_modified: Mon, 14 Dec 2026 09:02:05 GMT
 learn_updated_at: 2026-12-14T08:35:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/defender-cloud-apps/cloud-discovery-anonymizer

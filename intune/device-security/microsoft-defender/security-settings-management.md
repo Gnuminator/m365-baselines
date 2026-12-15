@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/intune/device-security/microsoft-defender/security-settings-management
 read_on: 2026-12-14
 checked_on: 2026-12-14
-etag: "zu8G56tbLw5j+HcT2I9EUPVketw="
+etag: "pg9N+4XqM5mFa8duRVqudkDdpsM="
 last_modified: Fri, 04 Dec 2026 14:41:07 GMT
 learn_updated_at: 2026-12-04T08:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/device-security/microsoft-defender/security-settings-management

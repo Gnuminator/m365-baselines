@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/entra/identity/role-based-access-control/admin-units-members-add
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "yZLHXHWkmmcbHoxCk0cz+af+zIE="
+etag: "y//0JgmYnAxLiW8du1ijC+79pLU="
 last_modified: Sat, 05 Dec 2026 09:54:43 GMT
 learn_updated_at: 2026-03-09T22:15:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/role-based-access-control/admin-units-members-add
 sha256: 118261721ca15e236bc043d4580a9e935c0249e2c1651fd0984ef6971798dda5
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Add users, groups, or devices to an administrative unit - Microsoft Entra ID
 

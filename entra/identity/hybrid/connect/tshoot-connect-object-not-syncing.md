@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/entra/identity/hybrid/connect/tshoot-connect-object-not-syncing
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "129wN38i8nhmTg0XHrLaJvoRtXo="
+etag: "WvsellHba7wrr+3DkMG9UQ6uUKs="
 last_modified: Sat, 05 Dec 2026 09:54:19 GMT
 learn_updated_at: 2026-02-26T18:16:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/hybrid/connect/tshoot-connect-object-not-syncing
 sha256: c3cda357c3054697918b9e3b65f89f49ab74fc4749600be4fb1f714c3032ed56
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Troubleshoot an object that is not syncing with Microsoft Entra ID' - Microsoft Entra ID
 

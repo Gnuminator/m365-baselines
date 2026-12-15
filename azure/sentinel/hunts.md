@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/azure/sentinel/hunts
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "tQrWPmx4teZOZkPFBgYUFHATV2o="
+etag: "L65PzZlRIZCHxxKGag8+jLKk4Co="
 last_modified: Sat, 05 Dec 2026 09:20:11 GMT
 learn_updated_at: 2026-12-05T08:32:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/azure/sentinel/hunts
 sha256: c3eff3a7ab56054afa4383a5858e016daa6c2ed66d69a0d452330d921cf224d7
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Conduct End-to-end Threat Hunting with Hunts - Microsoft Sentinel
 

@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/entra/identity/monitoring-health/reference-sla-performance
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "OU2q4Rnj3JN0b1uke79LpwZElvk="
+etag: "QcmXuQ4S1GHlGxRwTJW5MsUMZtY="
 last_modified: Thu, 10 Dec 2026 00:01:39 GMT
 learn_updated_at: 2026-12-09T23:39:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/monitoring-health/reference-sla-performance
 sha256: 1a4041f262f7ba0aac5cceb4d7db4502d5cca5e71b9c331ee8dcfe3c7e805ab7
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Service Level Agreement performance for Microsoft Entra ID - Microsoft Entra ID
 

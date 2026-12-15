@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/entra/identity/users/licensing-powershell-graph-examples
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "srFO9WztFFrz6O+0spF4J34pfYQ="
+etag: "/uCNq1WfBxS+15x40ZL8hp6GHC8="
 last_modified: Sat, 05 Dec 2026 09:59:08 GMT
 learn_updated_at: 2026-07-02T07:46:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/users/licensing-powershell-graph-examples
 sha256: c77f796304547d1a6750e9a1b5fd6db0f81bf2c0b770512a8984b556e1c7a320
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # PowerShell examples for group-based licensing - Microsoft Entra ID
 

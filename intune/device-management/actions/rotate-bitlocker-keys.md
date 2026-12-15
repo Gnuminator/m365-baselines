@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/intune/device-management/actions/rotate-bitlocker-keys
 read_on: 2026-12-14
 checked_on: 2026-12-14
-etag: "W1cC76sDuU0Az0lT9s3ITbWuJMs="
+etag: "kyWdH6frrQWnBDCqrIhwzLYfEz0="
 last_modified: Fri, 04 Dec 2026 02:39:39 GMT
 learn_updated_at: 2026-11-11T08:32:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/device-management/actions/rotate-bitlocker-keys

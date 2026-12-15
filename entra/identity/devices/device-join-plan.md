@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/entra/identity/devices/device-join-plan
 read_on: 2026-12-14
 checked_on: 2026-12-14
-etag: "eBVtyP5xmmdo7rBxgifYF3fN+U8="
+etag: "y3iVA8cC9kBKxH/K6v50dSgEwg0="
 last_modified: Tue, 08 Dec 2026 09:58:13 GMT
 learn_updated_at: 2026-12-08T08:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/devices/device-join-plan

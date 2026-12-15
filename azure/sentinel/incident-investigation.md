@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/azure/sentinel/incident-investigation
 read_on: 2026-12-14
 checked_on: 2026-12-14
-etag: "ovRroW2JZ4/wPQA1Ei0mPGPIJ4Y="
+etag: "HltPrj2xS+wq/yppydorh07cD/U="
 last_modified: Sat, 05 Dec 2026 09:20:12 GMT
 learn_updated_at: 2026-12-05T08:32:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/azure/sentinel/incident-investigation

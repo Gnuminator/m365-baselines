@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/intune/remote-help/troubleshoot
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "onrqtzNpfic0HflEZ71uJYhFRSE="
+etag: "VYzVI14HIqnDXukGa6ZkolxUEro="
 last_modified: Fri, 04 Dec 2026 02:40:45 GMT
 learn_updated_at: 2026-08-25T22:33:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/remote-help/troubleshoot
 sha256: 7f639a81bf6e59297dc2d00f40e36832aecba1d8a1c84b9e596320f1394c1db8
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Troubleshoot and monitor Remote Help for Microsoft Intune. - Microsoft Intune
 

@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/intune/fundamentals/certificates/digicert-pkcs
 read_on: 2026-12-14
 checked_on: 2026-12-14
-etag: "Hrm8/flF/D7m9kRxkP2/Nzru9Hw="
+etag: "XVUIAdxd3jeaBmHaOeBw/6NPijw="
 last_modified: Fri, 04 Dec 2026 21:45:50 GMT
 learn_updated_at: 2026-11-12T23:35:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/fundamentals/certificates/digicert-pkcs

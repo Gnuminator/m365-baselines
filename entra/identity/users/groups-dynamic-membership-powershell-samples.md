@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/entra/identity/users/groups-dynamic-membership-powershell-samples
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "/ggBmfvD0GrYVCw69Dw83AjwxFA="
+etag: "R+J7Z0GQq0Y1YofCmaY7Pa5p86g="
 last_modified: Sat, 05 Dec 2026 09:59:06 GMT
 learn_updated_at: 2026-06-12T12:36:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/users/groups-dynamic-membership-powershell-samples
 sha256: 7ec50dc2c38eea87f558d818d5d581973915268d4730a52900062f7c0becbeb6
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # PowerShell samples for dynamic membership processing - Microsoft Entra ID
 

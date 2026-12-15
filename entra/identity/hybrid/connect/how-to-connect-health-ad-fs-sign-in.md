@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/entra/identity/hybrid/connect/how-to-connect-health-ad-fs-sign-in
 read_on: 2026-12-14
 checked_on: 2026-12-14
-etag: "DxpMViXJkCanHO8EeRuAiPQF+Tc="
+etag: "8HMeM0KLTj2DMCCmiz8ExoalrAo="
 last_modified: Sat, 05 Dec 2026 09:54:06 GMT
 learn_updated_at: 2026-06-15T17:40:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/hybrid/connect/how-to-connect-health-ad-fs-sign-in
 sha256: ab64ea3519d085ee0b8911360b19812aa51c99196575516d48b47bbb507e01ed
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # AD FS sign-ins in Microsoft Entra ID with Connect Health - Microsoft Entra ID
 

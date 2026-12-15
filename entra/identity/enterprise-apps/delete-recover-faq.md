@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/entra/identity/enterprise-apps/delete-recover-faq
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "ZXyefIMbGqTiUq0tRJV4ORlAl7o="
+etag: "CYlJr1QDnf+5t65OZL22UIZprLg="
 last_modified: Sat, 05 Dec 2026 09:53:42 GMT
 learn_updated_at: 2026-06-15T17:40:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/enterprise-apps/delete-recover-faq
 sha256: 85e1e491f3b81206c4498ea1d16f7d912929db1fc925b5ba20863d7c306aa815
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Deletion and recovery of applications FAQ - Microsoft Entra ID
 

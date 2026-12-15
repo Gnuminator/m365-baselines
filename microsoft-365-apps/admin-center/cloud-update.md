@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/microsoft-365-apps/admin-center/cloud-update
 read_on: 2026-12-14
 checked_on: 2026-12-14
-etag: "RolGEc38YxSGZ3D8daporfbn8Lg="
+etag: "xczchcbrHV8aiF6bBo9sls+skoQ="
 last_modified: Fri, 04 Dec 2026 03:21:59 GMT
 learn_updated_at: 2026-06-15T07:15:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/microsoft-365-apps/admin-center/cloud-update

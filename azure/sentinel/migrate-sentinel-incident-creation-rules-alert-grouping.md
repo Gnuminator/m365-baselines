@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/azure/sentinel/migrate-sentinel-incident-creation-rules-alert-grouping
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "rn0RpLaTlaXKmyG+E6n0gZtokAQ="
+etag: "ikByfdldNCS6053vGGZWYcB0N7s="
 last_modified: Sat, 05 Dec 2026 09:20:20 GMT
 learn_updated_at: 2026-12-05T08:32:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/azure/sentinel/migrate-sentinel-incident-creation-rules-alert-grouping
 sha256: 46ec8808893a0cd166434084f97ccf270489f6a348f6b255d82a4ca5c0fd997d
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Migrate Microsoft Sentinel incident creation rules to alert grouping in Microsoft Defender
 

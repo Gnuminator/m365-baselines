@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/intune/device-security/microsoft-defender/configure-integration
 read_on: 2026-12-14
 checked_on: 2026-12-14
-etag: "o878x7Fd57ObrJtGS/JKzVqFKzw="
+etag: "87ZlmsoxoEgW6Qhk7Xl87Hk8ygg="
 last_modified: Fri, 04 Dec 2026 08:16:06 GMT
 learn_updated_at: 2026-07-01T22:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/device-security/microsoft-defender/configure-integration

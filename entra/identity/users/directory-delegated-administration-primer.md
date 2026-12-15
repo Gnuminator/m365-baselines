@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/entra/identity/users/directory-delegated-administration-primer
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "O72AC67Il0/wPuGFbKoAave2x00="
+etag: "w3UvT7YoXpNzH0+3MZX7PO8OArU="
 last_modified: Mon, 07 Dec 2026 10:42:37 GMT
 learn_updated_at: 2026-12-07T08:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/users/directory-delegated-administration-primer
 sha256: c1173a1395ce11f2c94e4743230897b0f73690f6dce27178100801471312ef77
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Delegated administration in Microsoft Entra ID - Microsoft Entra ID
 

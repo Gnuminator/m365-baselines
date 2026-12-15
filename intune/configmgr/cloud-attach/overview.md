@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/intune/configmgr/cloud-attach/overview
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "mK0uwQgNbusefOe0I3sC0Lot5YY="
+etag: "fHM62zCWiaVPHISssNw5Lp6sl94="
 last_modified: Fri, 04 Dec 2026 21:39:28 GMT
 learn_updated_at: 2026-08-31T17:37:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/configmgr/cloud-attach/overview
 sha256: 8146116b9b94301b7e6e96eeea53268d5fe10fa1afe7a871a7efce5293ae2de0
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Cloud attach overview - Configuration Manager
 

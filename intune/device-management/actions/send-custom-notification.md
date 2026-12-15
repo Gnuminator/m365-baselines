@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/intune/device-management/actions/send-custom-notification
 read_on: 2026-12-14
 checked_on: 2026-12-14
-etag: "We10OuNolIXFwHuDJVDiFmwdzzU="
+etag: "WElxokphz/PoRlBNx4XAIyI5qdY="
 last_modified: Fri, 04 Dec 2026 17:26:52 GMT
 learn_updated_at: 2026-05-05T17:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/device-management/actions/send-custom-notification

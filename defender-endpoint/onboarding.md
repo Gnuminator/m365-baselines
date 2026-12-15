@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/defender-endpoint/onboarding
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "HCCy8NJgJD4nd81YAlR8YT+R9hA="
+etag: "WEFHm8t/3d2J3nQJh+bAmfii5Vo="
 last_modified: Mon, 14 Dec 2026 11:20:26 GMT
 learn_updated_at: 2026-12-14T08:35:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/defender-endpoint/onboarding

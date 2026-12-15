@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/entra/id-governance/entitlement-management-group-licenses
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "SZNKE5WUc7jvS+Dlpkj1a2bzaDY="
+etag: "+A79VUdGOgqUPGKUTweAsIFGmqM="
 last_modified: Sat, 05 Dec 2026 09:51:09 GMT
 learn_updated_at: 2026-07-02T07:46:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/id-governance/entitlement-management-group-licenses
 sha256: 8399297285cf64de0a080137128f43002cd6e606f3159844a2b0f89def4daf81
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Manage the lifecycle of group-based licenses in Microsoft Entra ID - Microsoft Entra ID Governance
 

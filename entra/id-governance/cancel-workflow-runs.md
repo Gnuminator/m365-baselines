@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/entra/id-governance/cancel-workflow-runs
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "JGl1ll63j5BtldpkrVkjymoSoQo="
+etag: "wQm6eps1sLvILqe4cK6/dsipqPk="
 last_modified: Tue, 08 Dec 2026 12:19:07 GMT
 learn_updated_at: 2026-12-08T08:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/id-governance/cancel-workflow-runs
 sha256: 4ffe1ef597631690105ae768434cba4a9d77e43718b5fd15241e5b4329d72f91
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Cancel workflow runs using Lifecycle Workflows - Microsoft Entra ID Governance
 

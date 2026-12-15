@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/graph/paging
 read_on: 2026-12-14
 checked_on: 2026-12-14
-etag: "0SZoj/GKyk8KvEBh48zlK/2+3ZA="
+etag: "tz6L0ATrCaHSpZfyH9/GFtXqJOc="
 last_modified: Fri, 04 Dec 2026 02:33:36 GMT
 learn_updated_at: 2025-08-06T00:47:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/graph/paging
 sha256: aa44ec89fba2021a1723a65ec7c27be0a04da8f30a2d7a095e29365e1df2dd9c
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Paging Microsoft Graph data in your app  - Microsoft Graph
 

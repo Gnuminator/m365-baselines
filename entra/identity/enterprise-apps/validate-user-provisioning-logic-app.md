@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/entra/identity/enterprise-apps/validate-user-provisioning-logic-app
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "rZA0kCQsosOGiFN8P5j3tDLdTsk="
+etag: "cjiHgTeoUe0VWnxM7JNZRmAjGzo="
 last_modified: Mon, 07 Dec 2026 09:55:15 GMT
 learn_updated_at: 2026-12-07T08:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/enterprise-apps/validate-user-provisioning-logic-app
 sha256: 573f8fcc2f6b86d63ce188cc88c7f3ce2d0d3f556ed4ff168f6d1582d7107d7b
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Set up the validation Logic App in the Azure portal (preview) - Microsoft Entra ID
 

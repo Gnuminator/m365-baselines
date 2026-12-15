@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/deployedge/edge-ie-mode
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "XO/RhcPr68U6Jwi23qAe3QtsPTY="
+etag: "IegxkbH3pJIuzRdfl8q3eWWfiEo="
 last_modified: Fri, 04 Dec 2026 02:56:35 GMT
 learn_updated_at: 2026-07-21T09:18:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/deployedge/edge-ie-mode
 sha256: c13a22c4a244766297dba2a47e2782164bcabb27260cf3242482c35967cfe5ee
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # What is Internet Explorer mode?
 

@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/intune/app-management/configuration/configure-microsoft-365-mobile
 read_on: 2026-12-14
 checked_on: 2026-12-14
-etag: "gupZ5jhRFecxBkU1+O2ygRSHhs0="
+etag: "J3SQ2rWnxOXDN2WaUiJq7DfAqAg="
 last_modified: Fri, 04 Dec 2026 08:44:06 GMT
 learn_updated_at: 2026-09-10T22:35:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/app-management/configuration/configure-microsoft-365-mobile

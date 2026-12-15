@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/entra/identity/hybrid/connect/reference-connect-sync-attributes-synchronized
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "1Q5xKiYe0GPaGMzRCKBsVpjVhPA="
+etag: "Gvp0KLE0PyR0JSZ/9KlZ3exRSEo="
 last_modified: Tue, 08 Dec 2026 10:49:00 GMT
 learn_updated_at: 2026-12-08T08:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/hybrid/connect/reference-connect-sync-attributes-synchronized
 sha256: 46c3a6e74710ef5d8215e092090d4f5b434b7ccf0522f86f0a56c276f68a3a94
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Attributes synchronized by Microsoft Entra Connect - Microsoft Entra ID
 

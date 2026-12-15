@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/intune/app-management/configuration/configure-edge-ios-android
 read_on: 2026-12-14
 checked_on: 2026-12-14
-etag: "f3aBKqifts8SdJh5Nib6UvJ5lS8="
+etag: "fuNCwq0nsPtPDoo2tBDoJWjRCxI="
 last_modified: Fri, 04 Dec 2026 02:36:02 GMT
 learn_updated_at: 2026-11-11T08:32:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/app-management/configuration/configure-edge-ios-android

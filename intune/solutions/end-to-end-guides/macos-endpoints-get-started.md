@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/intune/solutions/end-to-end-guides/macos-endpoints-get-started
 read_on: 2026-12-14
 checked_on: 2026-12-14
-etag: "QA4t5N7eT02XPOSM2MbxkWM5QTE="
+etag: "YHCwpZ+7q2/lBF9SIxNN0WapYDs="
 last_modified: Fri, 04 Dec 2026 02:50:41 GMT
 learn_updated_at: 2026-11-06T18:35:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/solutions/end-to-end-guides/macos-endpoints-get-started

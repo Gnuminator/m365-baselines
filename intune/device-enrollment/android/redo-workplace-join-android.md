@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/intune/device-enrollment/android/redo-workplace-join-android
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "MOSnnLc4c2MRM7lU9H7McON60G8="
+etag: "2CtpWAjIX/IkDEGOYMVcS6LLgjo="
 last_modified: Fri, 04 Dec 2026 08:29:14 GMT
 learn_updated_at: 2026-11-12T08:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/device-enrollment/android/redo-workplace-join-android
 sha256: 1d86587506666e431930b086f6e3adfe8fc4bccc73c43d6c043c01348f344c98
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Redo Workplace Join for Android Enterprise devices in Intune - Microsoft Intune
 

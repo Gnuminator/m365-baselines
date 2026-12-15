@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/intune/device-security/microsoft-defender/configure-web-protection-android
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "wKdjcv9yBeow/MhpeVpUkksrouA="
+etag: "GAoqpTobZvlxwNju3D43qiv8cQk="
 last_modified: Fri, 04 Dec 2026 08:29:36 GMT
 learn_updated_at: 2026-10-29T17:35:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/device-security/microsoft-defender/configure-web-protection-android
 sha256: aa523a06567b15e73cf3f9decede2a1a3821b9324ef401193a586dbffed56ad1
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Configure Defender for Endpoint web protection on Android devices in Microsoft Intune - Microsoft Intune
 

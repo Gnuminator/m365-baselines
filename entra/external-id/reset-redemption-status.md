@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/entra/external-id/reset-redemption-status
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "DTSuDKpPAJFWR7viwLzsNmjGxQ0="
+etag: "mXkxx3fKe2MDl6Cvxw0W6r1z94o="
 last_modified: Sat, 05 Dec 2026 08:43:25 GMT
 learn_updated_at: 2026-04-17T22:05:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/external-id/reset-redemption-status
 sha256: fdb33bfe05b389d70712092f46e99252fbd87feb41a3c825fa223d5389b0ac0d
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Reset guest redemption status - Microsoft Entra External ID
 

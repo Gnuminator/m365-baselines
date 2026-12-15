@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/entra/workload-id/workload-identities-set-up-flexible-federated-identity-credential
 read_on: 2026-12-14
 checked_on: 2026-12-14
-etag: "Fcu9EVTuY/Iq2zRCFqGEN+/XISc="
+etag: "N1Rc7F7NKuVH6tKYdFnynt6467c="
 last_modified: Sat, 05 Dec 2026 10:05:10 GMT
 learn_updated_at: 2026-09-23T07:33:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/workload-id/workload-identities-set-up-flexible-federated-identity-credential

@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/defender-endpoint/controlled-folder-access-overview
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "7jZlLE8wy6mZ9hTy0S6WpRMPWo8="
+etag: "2ntoPVWWOpFg8ycbG1+NjGqR1bo="
 last_modified: Mon, 14 Dec 2026 09:09:23 GMT
 learn_updated_at: 2026-12-14T08:35:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/defender-endpoint/controlled-folder-access-overview

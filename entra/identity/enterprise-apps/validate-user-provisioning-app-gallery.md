@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/entra/identity/enterprise-apps/validate-user-provisioning-app-gallery
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "WmTyOXcxvMipRKx1EaLaebF7zvg="
+etag: "/OlACraajYVrSpqqAP1vZmRHF+0="
 last_modified: Mon, 07 Dec 2026 09:55:13 GMT
 learn_updated_at: 2026-12-07T08:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/enterprise-apps/validate-user-provisioning-app-gallery
 sha256: 4464f3a38510cb8a94b4a6a976d024b4413a654bd8ca31860b9ca1725aa0caf5
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Validate user provisioning for Microsoft Entra App Gallery (preview) - Microsoft Entra ID
 

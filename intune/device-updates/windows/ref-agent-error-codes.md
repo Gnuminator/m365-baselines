@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/intune/device-updates/windows/ref-agent-error-codes
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "+IhDQulaL0cplA4q+Zx12w+plxc="
+etag: "pNTOW4wWRYIVu7WZChRP2fO8sQM="
 last_modified: Fri, 04 Dec 2026 08:29:50 GMT
 learn_updated_at: 2026-04-09T22:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/device-updates/windows/ref-agent-error-codes
 sha256: 17c3edfcbfa1626acb5e12c5e16fab3457463ecfb292611163ca5000a403cc03
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Software Update Errors and Descriptions - Microsoft Intune
 

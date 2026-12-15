@@ -1,12 +1,12 @@
 ---
 source: https://learn.microsoft.com/defender-cloud-apps/session-policy-aad
-read_on: 2026-12-14
-checked_on: 2026-12-14
-etag: "B6LABrRf3AAEEQu6Se3Kka1RNVA="
+read_on: 2026-12-15
+checked_on: 2026-12-15
+etag: "JPpMV+uu9OE7PcI/poHk7abBQBE="
 last_modified: Mon, 14 Dec 2026 08:45:12 GMT
 learn_updated_at: 2026-12-14T08:35:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/defender-cloud-apps/session-policy-aad
-sha256: bbf8bf2e36e655c4348cc64c7d4123439fbf568d5381d5967b748d79a55cddf2
+sha256: d1bb84c91b7a4383a2194e4ef0c508429a72ed090dc77e9d4f38e39b8891fea9
 fetcher: baseline_fetch/2
 licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
@@ -210,9 +210,9 @@ Defender for Cloud Apps session policies support activities including monitor on
 
 ### Monitor only
 
-The **Monitor only**session control type monitors only the *Login* activity.
+The **Monitor only** session control type monitors only the *Login* activity.
 
-To monitor other activities, select **Block activities**, **Control file download (with inspection)**, or **Control file upload (with inspection)** as the session control type, and use the **Audit**action.
+To monitor other activities, select **Block activities**, **Control file download (with inspection)**, or **Control file upload (with inspection)** as the session control type, and use the **Audit** action.
 
 To monitor activities other than downloads and uploads, you must have at least one block per activity policy in your monitor policy.
 
@@ -224,7 +224,7 @@ When a user initiates a download, a **Download restricted** message appears for 
 
 ### Require step-up authentication
 
-The **Require step-up authentication**action is available when the session control type is set to **Block activities**, **Control file download (with inspection)**, or **Control file upload (with inspection)**.
+The **Require step-up authentication** action is available when the session control type is set to **Block activities**, **Control file download (with inspection)**, or **Control file upload (with inspection)**.
 
 When this action is selected, Defender for Cloud Apps redirects the session to Microsoft Entra Conditional Access for policy reevaluation, whenever the selected activity occurs.
 
@@ -235,8 +235,8 @@ Use this option to check claims like multi-factor authentication and device comp
 When **Block activities** is set as the session control type, select specific activities to block in specific apps.
 
 - All activities from configured apps are monitored and reported in the **Cloud apps &gt; Activity log**.
-- To block specific activities, further select the **Block**action and select the activities you want to block.
-- To raise alerts for specific activities, select the **Audit**action and configure your alert settings.
+- To block specific activities, further select the **Block** action and select the activities you want to block.
+- To raise alerts for specific activities, select the **Audit** action and configure your alert settings.
 
 For example, you might want to block the following activities:
 
@@ -246,12 +246,12 @@ For example, you might want to block the following activities:
 
 ## Protect files on download
 
-Select the **Block activities**session control type to block specific activities, which you define using the **Activity type**filter.
+Select the **Block activities** session control type to block specific activities, which you define using the **Activity type** filter.
 
 All activities from configured apps are monitored and reported in the **Cloud apps &gt; Activity log**.
 
-- Select the **Block**action to block specific activities, or select the **Audit**action and define alert settings to raise alerts for specific activities.
-- Select the **Protect**action to protect files with sensitivity labeling and other protections as per the policy's file filters.
+- Select the **Block** action to block specific activities, or select the **Audit** action and define alert settings to raise alerts for specific activities.
+- Select the **Protect** action to protect files with sensitivity labeling and other protections as per the policy's file filters.
 
     Sensitivity labels are configured in Microsoft Purview and must be configured to apply encryption for it to appear as an option in the Defender for Cloud Apps session policy.
 
@@ -274,7 +274,7 @@ The **Protect** option doesn't support overwriting files with an existing label 
 
 ### Protect uploads of sensitive files
 
-Select the **Control file upload (with inspection)**session control type to prevent a user from uploading a file as per the policy's file filters.
+Select the **Control file upload (with inspection)** session control type to prevent a user from uploading a file as per the policy's file filters.
 
 If the file being upload has sensitive data and doesn't have the right label, the file upload is blocked.
 

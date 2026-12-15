@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/defender-endpoint/live-response-command-examples
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "WNVTDFCwU4+BKXQt2OdA6V+qtRk="
+etag: "ZEm17zENJndU88cvYk57lKWYjWM="
 last_modified: Mon, 14 Dec 2026 08:46:25 GMT
 learn_updated_at: 2026-12-14T08:35:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/defender-endpoint/live-response-command-examples

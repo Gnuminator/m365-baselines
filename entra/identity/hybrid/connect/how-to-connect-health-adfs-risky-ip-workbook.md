@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/entra/identity/hybrid/connect/how-to-connect-health-adfs-risky-ip-workbook
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "fDL6cToSXQVRTujHWaH49XPUiOk="
+etag: "uZjoVyO6SBLgtR+xOAV/xYBiIns="
 last_modified: Tue, 08 Dec 2026 19:52:46 GMT
 learn_updated_at: 2026-12-08T08:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/hybrid/connect/how-to-connect-health-adfs-risky-ip-workbook
 sha256: 7200f44b905241389580c02c0c72727bf8444678c78e76e588a2f8be88f26bc1
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Microsoft Entra Connect Health with AD FS risky IP report workbook - Microsoft Entra ID
 

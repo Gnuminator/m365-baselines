@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/defender-office-365/threat-explorer-threat-hunting
 read_on: 2026-12-14
 checked_on: 2026-12-14
-etag: "M77tyS671hhwCqgj8OxFB6XuJFo="
+etag: "d1UAEnl01nfC3+x7Ug9sE5wDN3c="
 last_modified: Sat, 05 Dec 2026 09:23:15 GMT
 learn_updated_at: 2026-12-05T08:32:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/defender-office-365/threat-explorer-threat-hunting

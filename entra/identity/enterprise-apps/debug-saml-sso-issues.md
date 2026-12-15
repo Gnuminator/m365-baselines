@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/entra/identity/enterprise-apps/debug-saml-sso-issues
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "nkgcbr4GM+l+2R9BK9IvEaIJdzY="
+etag: "EzdZ+BaiOj0RxpsVgVX7wrz5to0="
 last_modified: Sat, 05 Dec 2026 09:53:42 GMT
 learn_updated_at: 2026-06-15T17:40:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/enterprise-apps/debug-saml-sso-issues
 sha256: 877ecdde68bca831bc7c5be0c3fce378c6c33db9d3d8587f71072339deae9f20
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Debug SAML-based single sign-on to applications - Microsoft Entra ID
 

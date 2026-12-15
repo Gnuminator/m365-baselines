@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/entra/identity/hybrid/cloud-sync/what-is-provisioning-agent
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "7Yvcq7lnI3vwwlYFAVCRIu1ZIig="
+etag: "47ayjrRRiU8g1pZsMMNqbLNabcA="
 last_modified: Tue, 08 Dec 2026 09:11:16 GMT
 learn_updated_at: 2026-12-08T08:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/hybrid/cloud-sync/what-is-provisioning-agent
 sha256: 7b26d4dc8717ab29e12216f5c2ac5981610b0b8379a6c49160c252eb33f82c28
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # What is the provisioning agent? - Microsoft Entra ID
 

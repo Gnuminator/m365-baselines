@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/entra/identity/hybrid/cloud-sync/overview-provision-entra-id-to-active-directory
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "JClNhQaTzBJg4D3cY5koHl9DFqI="
+etag: "a0jCkez/F6MYmFwhtfGkAdPDzvs="
 last_modified: Tue, 08 Dec 2026 09:16:31 GMT
 learn_updated_at: 2026-12-08T08:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/hybrid/cloud-sync/overview-provision-entra-id-to-active-directory
 sha256: f0124e78596c4d4b90b6f364b8c1c5fa972acc026366f388c91442895e282875
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Provision Microsoft Entra ID objects to AD - Microsoft Entra ID
 

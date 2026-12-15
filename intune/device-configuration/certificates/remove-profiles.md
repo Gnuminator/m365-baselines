@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/intune/device-configuration/certificates/remove-profiles
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "MKl3CDFcGA1eIXOGJrAkik1bAxc="
+etag: "tvkPrwWGJlmSdkFRBjyUMdWJESQ="
 last_modified: Fri, 04 Dec 2026 06:21:20 GMT
 learn_updated_at: 2026-07-01T22:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/device-configuration/certificates/remove-profiles
 sha256: 779e6d6526038a83da7a42df719ca69f886d4a752552a8723280bd0e6050749b
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Remove SCEP or PKCS certificates in Microsoft Intune - Microsoft Intune
 

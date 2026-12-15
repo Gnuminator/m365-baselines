@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/intune/device-security/certificates/derived-credentials
 read_on: 2026-12-14
 checked_on: 2026-12-14
-etag: "NbuHlTELiM/2Hb0+Xy6Sf6n5q2k="
+etag: "nrRrIF8z/uR6r7WZ3VIdlnd3tlc="
 last_modified: Fri, 04 Dec 2026 21:24:18 GMT
 learn_updated_at: 2026-09-17T17:35:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/device-security/certificates/derived-credentials

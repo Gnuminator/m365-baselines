@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/intune/fundamentals/filters/ref-supported-workloads
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "JpJImAzPF4ZUU2N9Rc3pCGILwec="
+etag: "9kExN2JYNis+VM6CcmKPiA38HuY="
 last_modified: Fri, 04 Dec 2026 18:27:27 GMT
 learn_updated_at: 2026-09-23T22:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/fundamentals/filters/ref-supported-workloads
 sha256: 0e4835829d81343a749e873f16a13a66179371bf3f2123247bc4b696a978ba73
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Platforms and policy types supported by assignment filters - Microsoft Intune
 

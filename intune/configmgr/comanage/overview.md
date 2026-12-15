@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/intune/configmgr/comanage/overview
 read_on: 2026-12-14
 checked_on: 2026-12-14
-etag: "u9FcjmO5LXI41RUVxRJZF3ZC9Vs="
+etag: "wKhL6rlzBBxu9HgDbF8BhhnjihI="
 last_modified: Fri, 04 Dec 2026 19:23:37 GMT
 learn_updated_at: 2026-11-02T18:38:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/configmgr/comanage/overview

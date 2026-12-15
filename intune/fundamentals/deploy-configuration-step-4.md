@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/intune/fundamentals/deploy-configuration-step-4
 read_on: 2026-12-14
 checked_on: 2026-12-14
-etag: "MbHr6okRin7miiXNWDH69IYjuV4="
+etag: "XmIZF5NIjhlf93LqDpTfTcE0qII="
 last_modified: Fri, 04 Dec 2026 14:49:02 GMT
 learn_updated_at: 2026-07-01T22:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/fundamentals/deploy-configuration-step-4

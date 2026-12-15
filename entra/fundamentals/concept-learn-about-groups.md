@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/entra/fundamentals/concept-learn-about-groups
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "sum/Z3z2V1ihgUfoGUEHmdH3sRA="
+etag: "0bxYSXo1tjbRTk7DLhX1FGtAz7s="
 last_modified: Sat, 05 Dec 2026 08:51:12 GMT
 learn_updated_at: 2026-07-02T07:46:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/fundamentals/concept-learn-about-groups
 sha256: db5caf5959002d0ec202d8e87337f88828e6ec35a2600010456463411ea9361f
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Learn About Groups, Group Membership, and Access - Microsoft Entra
 

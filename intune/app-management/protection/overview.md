@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/intune/app-management/protection/overview
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "gdPcyn7/IQCpTv+M9M0Uo2EttDo="
+etag: "8xBnBZfpUblcn4tXtJhEzZAabxs="
 last_modified: Fri, 04 Dec 2026 02:59:28 GMT
 learn_updated_at: 2026-07-01T22:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/app-management/protection/overview
 sha256: 29417c511cdc7dcf8747be063a343c1602fb1accc1daeb601aa9fd52e198bf2d
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # App Protection Policies Overview - Microsoft Intune
 

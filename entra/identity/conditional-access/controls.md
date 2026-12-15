@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/entra/identity/conditional-access/controls
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "How4Eprd2PXcMwUXlcsAMxTCgnY="
+etag: "7ZZBSAE9ToL+zuS6jTBi9OJKGSg="
 last_modified: Sat, 05 Dec 2026 09:20:02 GMT
 learn_updated_at: 2026-05-19T22:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/conditional-access/controls
 sha256: c4a73740ce7905b57ca966cc1e12c4e7686c1314dd696840a51a2b9d3a6759d2
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Custom controls in Microsoft Entra Conditional Access - Microsoft Entra ID
 

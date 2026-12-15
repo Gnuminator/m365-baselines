@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/intune/solutions/education/tutorial-school-deployment/ref-onedrive-knownfoldermove-settings-windows
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "yEAu/+xaIo+yJBxxZedCTlMC8tQ="
+etag: "MZzq1MjblH0SPIJJyJBivFEY24o="
 last_modified: Fri, 04 Dec 2026 08:30:11 GMT
 learn_updated_at: 2026-11-12T23:35:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/solutions/education/tutorial-school-deployment/ref-onedrive-knownfoldermove-settings-windows
 sha256: 2a85916771f9aedf219bc9d2f32be426e6b4823f48a720efe7e91a604b74a861
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Common Education OneDrive Known Folder Move configuration - Microsoft Intune
 

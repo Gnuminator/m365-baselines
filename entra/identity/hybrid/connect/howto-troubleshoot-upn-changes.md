@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/entra/identity/hybrid/connect/howto-troubleshoot-upn-changes
 read_on: 2026-12-14
 checked_on: 2026-12-14
-etag: "XNqPRW0n9EBrmUXZKEpEpMTue40="
+etag: "6WEuO80ZI2f1dlbXSDSoC9wap8s="
 last_modified: Tue, 08 Dec 2026 11:14:17 GMT
 learn_updated_at: 2026-12-08T08:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/hybrid/connect/howto-troubleshoot-upn-changes

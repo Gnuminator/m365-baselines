@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/azure/sentinel/create-custom-connector
-read_on: 2026-12-12
-checked_on: 2026-12-12
-etag: "ERoQEOWFTa8RVOuLdGid6y/FhRk="
+read_on: 2026-12-15
+checked_on: 2026-12-15
+etag: "hAXUGfyImbom6YrRzFv4GbOoeZI="
 last_modified: Sat, 05 Dec 2026 09:19:58 GMT
 learn_updated_at: 2026-12-05T08:32:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/azure/sentinel/create-custom-connector
-sha256: 2625953dca0197b828ae60e58cd1dc5f0ef0f86ec70a3c4deaa2cbb3363b417f
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: 668f76889c7f561327401e07f3107ae1aad50267c9c6b5bc3bea6016be4e4815
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Resources for creating Microsoft Sentinel custom connectors
 
@@ -24,12 +24,12 @@ The following table compares essential details about each method for creating cu
 
 | Method description | Capability | Serverless | Complexity |
 | --- | --- | --- | --- |
-| **Codeless Connector Framework (CCF)**Best for less technical audiences to create SaaS connectors using a configuration file instead of advanced development. | Supports all capabilities available with the code. | Yes | Low; simple, codeless development |
-| **Azure Monitor Agent**Best for collecting files from on-premises and IaaS sources | File collection, data transformation | No | Low |
-| **Logstash**Best for on-premises and IaaS sources, any source for which a plugin is available, and organizations already familiar with Logstash | Supports all capabilities of the Azure Monitor Agent | No; requires a VM or VM cluster to run | Low; supports many scenarios with plugins |
-| **Logic Apps**High cost; avoid for high-volume data Best for low-volume cloud sources | Codeless programming allows for limited flexibility, without support for implementing algorithms. If no available action already supports your requirements, creating a custom action may add complexity. | Yes | Low; simple, codeless development |
-| **Log Ingestion API in Azure Monitor**Best for ISVs implementing integration, and for unique collection requirements | Supports all capabilities available with the code. | Depends on the implementation | High |
-| **Azure Functions**Best for high-volume cloud sources, and for unique collection requirements | Supports all capabilities available with the code. | Yes | High; requires programming knowledge |
+| **Codeless Connector Framework (CCF)** Best for less technical audiences to create SaaS connectors using a configuration file instead of advanced development. | Supports all capabilities available with the code. | Yes | Low; simple, codeless development |
+| **Azure Monitor Agent** Best for collecting files from on-premises and IaaS sources | File collection, data transformation | No | Low |
+| **Logstash** Best for on-premises and IaaS sources, any source for which a plugin is available, and organizations already familiar with Logstash | Supports all capabilities of the Azure Monitor Agent | No; requires a VM or VM cluster to run | Low; supports many scenarios with plugins |
+| **Logic Apps** High cost; avoid for high-volume data Best for low-volume cloud sources | Codeless programming allows for limited flexibility, without support for implementing algorithms. If no available action already supports your requirements, creating a custom action may add complexity. | Yes | Low; simple, codeless development |
+| **Log Ingestion API in Azure Monitor** Best for ISVs implementing integration, and for unique collection requirements | Supports all capabilities available with the code. | Depends on the implementation | High |
+| **Azure Functions** Best for high-volume cloud sources, and for unique collection requirements | Supports all capabilities available with the code. | Yes | High; requires programming knowledge |
 
 Tip
 

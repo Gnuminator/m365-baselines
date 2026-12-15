@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/intune/device-management/actions/remove-user
 read_on: 2026-12-14
 checked_on: 2026-12-14
-etag: "ermkFGLPM/J9qG4fpBsqlbtU84g="
+etag: "3EdqTdiaq2Qzftw/Z5Q26pAdme0="
 last_modified: Fri, 04 Dec 2026 21:45:21 GMT
 learn_updated_at: 2026-05-05T17:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/device-management/actions/remove-user

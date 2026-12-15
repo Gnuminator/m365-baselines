@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/entra/identity/enterprise-apps/troubleshoot-password-based-sso
 read_on: 2026-12-14
 checked_on: 2026-12-14
-etag: "LRs2AGgNFeY09yXZmUQQq6Nplt0="
+etag: "QcTMUjiBXUkuC5rpilc9rwTjAp0="
 last_modified: Mon, 07 Dec 2026 09:55:02 GMT
 learn_updated_at: 2026-12-07T08:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/enterprise-apps/troubleshoot-password-based-sso
 sha256: c537a93a97a6d361220cbda003965b95ad4b3dd53c99649ee16a351ce77b6391
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Troubleshoot password-based single sign-on - Microsoft Entra ID
 

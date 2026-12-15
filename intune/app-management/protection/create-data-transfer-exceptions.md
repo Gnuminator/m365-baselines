@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/intune/app-management/protection/create-data-transfer-exceptions
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "HbmTuVbR3nY8c3AlkhHopNNOq5U="
+etag: "dWTdr5OnJ6GrHlXgMncnt+i4O0E="
 last_modified: Fri, 04 Dec 2026 10:52:51 GMT
 learn_updated_at: 2026-07-01T22:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/app-management/protection/create-data-transfer-exceptions
 sha256: 07bf5d63ef9a9a7ca7c6d4e070215677470cbfb43d20845ae100c1d67d427268
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Data Transfer Policy Exceptions for Apps - Microsoft Intune
 

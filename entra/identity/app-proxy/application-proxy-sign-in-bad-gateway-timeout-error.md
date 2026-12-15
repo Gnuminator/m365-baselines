@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/entra/identity/app-proxy/application-proxy-sign-in-bad-gateway-timeout-error
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "Nk9K7nAZO/iztAjrv9vVkvz00kU="
+etag: "9SbvXo23WyFHKXwT8MUyo/Gsvgk="
 last_modified: Sat, 05 Dec 2026 09:52:44 GMT
 learn_updated_at: 2026-03-27T05:06:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/app-proxy/application-proxy-sign-in-bad-gateway-timeout-error
 sha256: 7f304100b23b257cba36125af553d3a58d5072eeee96b2cf5283f71c9a0cf456
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Resolve a 'Corporate app can't be accessed' error - Microsoft Entra ID
 

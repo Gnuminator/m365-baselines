@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/azure/sentinel/create-analytics-rule-from-template
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "IlJBN6CBYeoD+A02V1sApKJeW2w="
+etag: "cZCC8B56+bmJRdhp4Kgn/0kIBRE="
 last_modified: Sat, 05 Dec 2026 09:19:58 GMT
 learn_updated_at: 2026-12-05T08:32:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/azure/sentinel/create-analytics-rule-from-template
 sha256: b1ff1e970ba4f1c555c12799aaa0afa2e6674e62fbdfd66bbe7a87e7316316ab
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Create scheduled analytics rules from templates in Microsoft Sentinel
 

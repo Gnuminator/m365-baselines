@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/intune/device-management/inventory-and-status/rename-device
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "u8Xe1lh1L7vC57MMWB9VN4KEcU0="
+etag: "JKkrOLwRD7PpUKsIuPdL9bNZSsc="
 last_modified: Fri, 04 Dec 2026 08:29:25 GMT
 learn_updated_at: 2026-09-28T17:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/device-management/inventory-and-status/rename-device
 sha256: 373f8f15005d74996c3051e5e9c4eff2e68b70d801c2abf4dff796f02495d062
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Rename a device in Microsoft Intune - Microsoft Intune
 

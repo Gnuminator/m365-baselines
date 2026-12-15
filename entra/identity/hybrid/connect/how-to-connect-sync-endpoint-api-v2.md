@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/entra/identity/hybrid/connect/how-to-connect-sync-endpoint-api-v2
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "KXMxC9IkyRIwmvYAd4LniRsY4SE="
+etag: "ZIzWEAByZkE2qDhEtMJQ3OfLHA0="
 last_modified: Tue, 08 Dec 2026 11:41:23 GMT
 learn_updated_at: 2026-12-08T08:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/hybrid/connect/how-to-connect-sync-endpoint-api-v2
 sha256: 2e497d8c1228aff2a64e2d6ed7eb1355063af31dba2e2179194b50d436c393fd
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Microsoft Entra Connect Sync V2 endpoint - Microsoft Entra ID
 

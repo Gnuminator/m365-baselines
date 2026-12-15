@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/autopilot/device-preparation/known-issues
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "9yDIZ/6XtGa0C9ShvS+kePbZvMQ="
+etag: "ucX8VD0SgzY8aubpCg9ZsqWPLGQ="
 last_modified: Fri, 04 Dec 2026 08:23:05 GMT
 learn_updated_at: 2026-11-18T23:37:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/autopilot/device-preparation/known-issues
 sha256: 470b3dd9c51c57a3a195b2aa5df3773745a54768efab5ca9f74019fbc4927f20
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Windows Autopilot device preparation known issues
 

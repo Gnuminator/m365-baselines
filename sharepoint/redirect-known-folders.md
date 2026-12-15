@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/sharepoint/redirect-known-folders
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "0wZw3G2095NGi9UrZbSx7whS/p4="
+etag: "EbV2eni4BvQbHmVYOYRMotVsxpU="
 last_modified: Fri, 04 Dec 2026 04:37:25 GMT
 learn_updated_at: 2025-11-17T04:37:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/sharepoint/redirect-known-folders
 sha256: a2e94d2a23baccf44da0a7dc67aa3012498aa1c1aad5d62bfd8b70ff9522098b
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Redirect and move Windows known folders to OneDrive - SharePoint in Microsoft 365
 

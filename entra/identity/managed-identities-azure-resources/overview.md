@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/entra/identity/managed-identities-azure-resources/overview
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "lzqQyXEsxrU9kD1F5nVyTrtRkgg="
+etag: "pJ7sX0+jwpXxCW3bbf7dGXcYP7s="
 last_modified: Sat, 05 Dec 2026 08:45:40 GMT
 learn_updated_at: 2026-06-15T17:40:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/managed-identities-azure-resources/overview
 sha256: 77d3498b9cc2f144aae3d008d3060a9488275b4ca358f3f9dcf10d4b2d20d9a9
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Managed identities for Azure resources - Managed identities for Azure resources
 

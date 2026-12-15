@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/defender-cloud-apps/tutorial-shadow-it
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "rITTcHM6GstzObtylUMn7Rp6X6w="
+etag: "y1K4+f9OTL5CD5dfJjVZshGY6zY="
 last_modified: Mon, 14 Dec 2026 11:07:35 GMT
 learn_updated_at: 2026-12-14T08:35:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/defender-cloud-apps/tutorial-shadow-it

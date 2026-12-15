@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/azure/sentinel/automation/integrations
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "ucDTjhjvsRRAirUzqHfn+v2gh6c="
+etag: "BITd3YvAsqOTdj5UI15LvpbhE7E="
 last_modified: Sat, 05 Dec 2026 09:19:50 GMT
 learn_updated_at: 2026-12-05T08:32:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/azure/sentinel/automation/integrations
 sha256: 1adf82af1e1b06aa7f97d46b541d20f7e858bdc76eebfbeadb0ba315e5d8f697
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Automation integrations in Microsoft Sentinel
 

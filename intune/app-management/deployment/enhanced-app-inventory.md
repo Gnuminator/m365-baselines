@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/intune/app-management/deployment/enhanced-app-inventory
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "C+N0B+MoRtF7BiE8WrX6JQFvFf0="
+etag: "LshriZzkEiRnp1Tlew47KE9qZ3k="
 last_modified: Fri, 04 Dec 2026 03:22:50 GMT
 learn_updated_at: 2026-07-01T22:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/app-management/deployment/enhanced-app-inventory
 sha256: b19eb4c4b74aa3b8aadb9a1fd831640766b3327a89316dc7c82a3ecfed955911
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # App inventory for Windows devices - Microsoft Intune
 

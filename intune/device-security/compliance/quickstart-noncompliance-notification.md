@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/intune/device-security/compliance/quickstart-noncompliance-notification
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "KpxuJipY2/mteEVJEBUYrE8Dhc0="
+etag: "izjFMjwomuVljQyudvttwBOjC5o="
 last_modified: Fri, 04 Dec 2026 08:29:32 GMT
 learn_updated_at: 2026-10-07T22:35:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/device-security/compliance/quickstart-noncompliance-notification
 sha256: e6dc483e7c25247c4d9a6ddf2b6435a691423f5ff730f1838b6dfc7a16f3faf9
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Send Email Notifications to Noncompliant Devices - Microsoft Intune
 

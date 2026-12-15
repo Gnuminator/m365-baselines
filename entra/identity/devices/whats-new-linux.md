@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/entra/identity/devices/whats-new-linux
 read_on: 2026-12-14
 checked_on: 2026-12-14
-etag: "TWZlgIjxm8GTTR21aXzBkiALkms="
+etag: "jUd3v4ouy1tRDxK/IWqMxnspz+A="
 last_modified: Sat, 05 Dec 2026 09:49:29 GMT
 learn_updated_at: 2026-11-19T23:37:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/devices/whats-new-linux

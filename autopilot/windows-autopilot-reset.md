@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/autopilot/windows-autopilot-reset
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "LiumgInQJo8jjXKnIMudmZW93iI="
+etag: "DaarohKXaKGlrpOkBUzjVXaeKag="
 last_modified: Fri, 04 Dec 2026 07:27:33 GMT
 learn_updated_at: 2026-11-12T23:35:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/autopilot/windows-autopilot-reset
 sha256: da6efeddb6962751dc07316096955957b4acbf63b9984e197592a948d619505e
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Windows Autopilot Reset
 

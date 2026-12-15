@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/intune/device-management/actions/reset-passcode
 read_on: 2026-12-14
 checked_on: 2026-12-14
-etag: "ZJ68otpbISIpax3eRj5zaCKRk8M="
+etag: "98inzpoyHMLuA2CSZi1D/m9xXpc="
 last_modified: Fri, 04 Dec 2026 08:29:26 GMT
 learn_updated_at: 2026-09-28T17:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/device-management/actions/reset-passcode

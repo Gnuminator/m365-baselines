@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/entra/identity/authentication/tutorial-enable-security-notifications-for-audit-logs
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "q86JpA8nlok6BfRC4DoZ5UPSvto="
+etag: "zJThgjVTlWBUEnjpll0kxJjBms8="
 last_modified: Sat, 05 Dec 2026 09:53:09 GMT
 learn_updated_at: 2026-06-15T17:40:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/authentication/tutorial-enable-security-notifications-for-audit-logs
 sha256: 4dd35289451bac3524242bb7c1d9c08c137979f2e7a978082a0df0088fcc6eb0
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Enable security notifications for audit log events - Microsoft Entra ID
 

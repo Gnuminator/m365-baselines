@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/defender-xdr/activate-defender-rbac
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "L5yrUDFfJd+9OpsJur8qp89gLLA="
+etag: "6gFjfr+HvHWLAWkmpT13hgQHWwE="
 last_modified: Thu, 10 Dec 2026 19:54:10 GMT
 learn_updated_at: 2026-12-10T18:45:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/defender-xdr/activate-defender-rbac
 sha256: b6e8381a8d2fd9117f912c2a64cbe592a895bb2a5e1fdbe5166061eccf3515aa
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Activate Microsoft Defender unified role-based access control (URBAC) - Microsoft Defender XDR
 

@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/defender-xdr/okta-attack-disruption
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "mL5GtpPfQtkUYTzJKbhowNPpvhk="
+etag: "uosFpQFLt5wpKkFbJwULPyYRrkg="
 last_modified: Sat, 05 Dec 2026 09:24:01 GMT
 learn_updated_at: 2026-12-05T08:32:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/defender-xdr/okta-attack-disruption
 sha256: 8f8e685b04e962fccf5ab5bf4dbad7dfd0d53c2baeb2033859c3a78cce9974d9
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Enable attack disruption actions in Okta with Microsoft Defender XDR - Microsoft Defender XDR
 

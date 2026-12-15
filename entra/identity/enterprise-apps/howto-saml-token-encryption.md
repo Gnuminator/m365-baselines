@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/entra/identity/enterprise-apps/howto-saml-token-encryption
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "fldqVQKW5xAkL2x1f3/uHhNxEAY="
+etag: "NvtvS8qzgqUcse6Rsnwo98j6Ozw="
 last_modified: Sat, 05 Dec 2026 09:34:43 GMT
 learn_updated_at: 2026-02-19T12:04:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/enterprise-apps/howto-saml-token-encryption
 sha256: c8a4957abb82a6a1151b1bfff43e4fc0ce9913a636742ee2181121b383e3ff16
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Configure Microsoft Entra SAML token encryption - Microsoft Entra ID
 

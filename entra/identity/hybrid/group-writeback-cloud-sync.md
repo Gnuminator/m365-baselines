@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/entra/identity/hybrid/group-writeback-cloud-sync
 read_on: 2026-12-14
 checked_on: 2026-12-14
-etag: "/ELIm7PzUYZAhy9kTL/cfdJ5o3o="
+etag: "H5FkJD6c+EfNll7l8OWEoF0151w="
 last_modified: Sat, 05 Dec 2026 09:54:22 GMT
 learn_updated_at: 2026-09-24T16:54:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/hybrid/group-writeback-cloud-sync

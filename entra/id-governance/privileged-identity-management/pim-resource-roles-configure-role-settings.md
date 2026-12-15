@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/entra/id-governance/privileged-identity-management/pim-resource-roles-configure-role-settings
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "CzTQvP3hhcdPgMmGSYW5FS85z/k="
+etag: "DoDFNIXZLyYXKvtFJXqpw/aA3dE="
 last_modified: Sat, 05 Dec 2026 09:51:23 GMT
 learn_updated_at: 2026-11-17T08:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/id-governance/privileged-identity-management/pim-resource-roles-configure-role-settings
 sha256: 384cc055d7e00788a87e4444bc5114820b8375aade5da67352d04e8462ba7b45
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Configure Azure resource role settings in PIM - Microsoft Entra ID Governance
 

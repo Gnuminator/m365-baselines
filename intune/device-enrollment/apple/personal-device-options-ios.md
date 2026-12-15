@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/intune/device-enrollment/apple/personal-device-options-ios
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "KoIJ3Kig/6oc/Cxc5ujHdeTOSec="
+etag: "8Q+53A31o54jOsp/qHTvw5UyMv4="
 last_modified: Fri, 04 Dec 2026 08:29:17 GMT
 learn_updated_at: 2026-11-12T08:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/device-enrollment/apple/personal-device-options-ios
 sha256: f8090708585767d0433b9e042166aaa0f9173dc829e74abe480efdd37be1d5f1
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Overview of Apple device enrollment in Microsoft Intune - Microsoft Intune
 

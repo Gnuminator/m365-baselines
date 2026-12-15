@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/azure/defender-for-cloud/how-to-manage-attack-path
 read_on: 2026-12-14
 checked_on: 2026-12-14
-etag: "iCQPC1cl/AjM6ZE+S8fLDxVWroQ="
+etag: "Si03H3Tx2AzqlkNQQJ+No4Cyt9g="
 last_modified: Fri, 04 Dec 2026 02:35:43 GMT
 learn_updated_at: 2026-08-08T07:35:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/azure/defender-for-cloud/how-to-manage-attack-path
 sha256: e4d9f6aee06423121151b95aa233ce15c7e6e062586251dc60fdc6ed3d255d5e
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Identify and remediate attack paths in Microsoft Defender for Cloud - Microsoft Defender for Cloud
 

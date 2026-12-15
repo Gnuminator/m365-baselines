@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/entra/id-protection/concept-identity-protection-risks
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "s9OFpMCN4cCjFp8dGBGxMmkRIRQ="
+etag: "Fcj1cyeO0c8IdXTwMlol6d/b4BM="
 last_modified: Tue, 08 Dec 2026 23:42:23 GMT
 learn_updated_at: 2026-12-08T23:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/id-protection/concept-identity-protection-risks
 sha256: e69d0edeec395b30051311deb37bbdc44b58ae269786bfbab873c751cc2a4131
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # What are risk detections? - Microsoft Entra ID Protection
 

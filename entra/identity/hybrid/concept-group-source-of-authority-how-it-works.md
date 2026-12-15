@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/entra/identity/hybrid/concept-group-source-of-authority-how-it-works
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "pSFyTmF7kuw6MBhFZBA6IXK4P+U="
+etag: "8uKH9xhvN/Vl0lLIimCZ6HM/FEQ="
 last_modified: Sat, 05 Dec 2026 09:54:02 GMT
 learn_updated_at: 2026-09-24T16:54:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/hybrid/concept-group-source-of-authority-how-it-works
 sha256: 426db88a92c42c8f7ff08fbe426285b2ace6dfa9dcf047fc0071d9381b4d1aa2
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # How to use group Source of Authority (SOA) to manage Active Directory Domain Services (AD DS) groups in Microsoft Entra ID - Microsoft Entra ID
 

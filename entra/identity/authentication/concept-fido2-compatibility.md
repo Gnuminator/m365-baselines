@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/entra/identity/authentication/concept-fido2-compatibility
 read_on: 2026-12-14
 checked_on: 2026-12-14
-etag: "3I9+1LrBE6qInWjcTiNaCdx1IrY="
+etag: "5jHoaxRDyFEswN7w0Y+Q21OikFA="
 last_modified: Sat, 05 Dec 2026 09:03:47 GMT
 learn_updated_at: 2026-09-10T22:43:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/authentication/concept-fido2-compatibility

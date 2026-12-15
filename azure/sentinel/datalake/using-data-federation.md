@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/azure/sentinel/datalake/using-data-federation
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "4QaY6UK++xAECy+dP2/9bNPXghw="
+etag: "x7DD0Upd1pa7whskxQ6Ot7XNZe8="
 last_modified: Sat, 05 Dec 2026 09:20:07 GMT
 learn_updated_at: 2026-12-05T08:32:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/azure/sentinel/datalake/using-data-federation
 sha256: 16e146b2901c32b731debacc79de5541d0fb7758602275eb4256b16699874b95
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Use Federated Data Sources in Microsoft Sentinel - Microsoft Security
 

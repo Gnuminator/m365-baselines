@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/entra/identity/enterprise-apps/scripts/powershell-export-all-app-registrations-secrets-and-certs
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "Z3ZlHxTaBolej/tnMmmCI8o7x78="
+etag: "5vK/x1WS0nGuZ9eG8ETLPD7tuQA="
 last_modified: Mon, 07 Dec 2026 09:54:53 GMT
 learn_updated_at: 2026-12-07T08:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/enterprise-apps/scripts/powershell-export-all-app-registrations-secrets-and-certs
 sha256: ce792e52b2764d18c91062d1a1abae92aab1404b6dd38b5c4662a40ea357ba90
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # PowerShell sample: Export secrets and certificates for app registrations - Microsoft Entra ID
 

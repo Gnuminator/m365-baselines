@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/entra/identity/hybrid/guidance-it-architects-source-of-authority
 read_on: 2026-12-14
 checked_on: 2026-12-14
-etag: "GXP9Kl69Djul1wmeu/uOvIpAceQ="
+etag: "VwIB8yDFPsKhDLeamvBRP2s1xN8="
 last_modified: Tue, 08 Dec 2026 13:10:16 GMT
 learn_updated_at: 2026-12-08T08:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/hybrid/guidance-it-architects-source-of-authority

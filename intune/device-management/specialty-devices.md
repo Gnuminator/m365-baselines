@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/intune/device-management/specialty-devices
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "8OMc4ONEHsyU4Pq5NgDfncgMHME="
+etag: "olOQeUREyEa7u40VgPcerVeO4f8="
 last_modified: Fri, 04 Dec 2026 21:45:25 GMT
 learn_updated_at: 2026-11-12T23:35:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/device-management/specialty-devices
 sha256: c708aef69c196a3a1801dfb36cd2800d9b2b6518625fa1da98c2ad7939fdc866
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Manage Specialty devices with Microsoft Intune - Microsoft Intune
 

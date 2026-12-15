@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/defender-office-365/anti-spam-protection-about
 read_on: 2026-12-14
 checked_on: 2026-12-14
-etag: "T2DVhOKbJ6coyxCUr1tQOuyfESE="
+etag: "UWDvf7t4H8h7q9sfvbXs33dka60="
 last_modified: Sat, 05 Dec 2026 09:04:30 GMT
 learn_updated_at: 2026-12-05T08:32:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/defender-office-365/anti-spam-protection-about

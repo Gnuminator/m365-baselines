@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/entra/identity/hybrid/connect/plan-connect-topologies
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "bMQ/khSXFiH595bsVCR984CR/es="
+etag: "rB9khVmuoKdxAAzPEKdWbyIpHD4="
 last_modified: Sat, 05 Dec 2026 09:54:16 GMT
 learn_updated_at: 2026-02-26T18:16:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/hybrid/connect/plan-connect-topologies
 sha256: 1926e65a5efc9ee090001d1dc0a07d0b5cdf4cf0c23176eb78b4425197d73da4
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Microsoft Entra Connect: Supported topologies - Microsoft Entra ID
 

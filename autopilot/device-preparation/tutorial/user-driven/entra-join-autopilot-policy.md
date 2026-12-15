@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/autopilot/device-preparation/tutorial/user-driven/entra-join-autopilot-policy
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "jluexHVpuX2WtRBo36R01wH1DIQ="
+etag: "7y3n05hwkNMVfu39Puksg7JVqwc="
 last_modified: Wed, 09 Dec 2026 02:23:26 GMT
 learn_updated_at: 2026-12-08T23:35:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/autopilot/device-preparation/tutorial/user-driven/entra-join-autopilot-policy
 sha256: 8f4a1cce31c721b4b39871a2a6c61d3c1670d86cce21f43501e2fb73fc27da3f
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Windows Autopilot device preparation user-driven Microsoft Entra join - Step 6 - Create a Windows Autopilot device preparation policy
 

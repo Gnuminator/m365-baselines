@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/intune/device-security/conditional-access-integration/block-no-modern-auth
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "um6iIYzUDIvVQgckWCbVToYoQvo="
+etag: "4em/74WTixJOL5a2BgUhFflpP9k="
 last_modified: Fri, 04 Dec 2026 21:45:29 GMT
 learn_updated_at: 2026-10-07T22:35:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/device-security/conditional-access-integration/block-no-modern-auth
 sha256: 0c5e8ea6d940bd1c7bae91a3fd2e03a184c650dc39d455129ee0ca87177bd833
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Block Apps with No Modern Authentication on Intune - Microsoft Intune
 

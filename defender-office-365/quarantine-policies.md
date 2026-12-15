@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/defender-office-365/quarantine-policies
-read_on: 2026-12-12
-checked_on: 2026-12-12
-etag: "zWaNZo7SmF0000TA7ErN77wwmIg="
+read_on: 2026-12-15
+checked_on: 2026-12-15
+etag: "m19oCgKkFFcg0Br6Q274bwzN0PE="
 last_modified: Sat, 05 Dec 2026 09:23:07 GMT
 learn_updated_at: 2026-12-05T08:32:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/defender-office-365/quarantine-policies
-sha256: 3e70d17d97c8fccb69fa17f0578d18abcaa342d86ca2459a16add689a203f19d
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: 6b7534725bb066e12efe9c9a54ac843806d84a70a1ecb0f3fc6bb3a573ad2632
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Quarantine policies in Microsoft Defender for Office 365 - Microsoft Defender for Office 365
 
@@ -727,7 +727,7 @@ The effect of **No access** permissions (admin only access) on user capabilities
 
 Tip
 
-- To enable quarantine notifications while maintaining restricted access, create a custom quarantine policywith the following settings:
+- To enable quarantine notifications while maintaining restricted access, create a custom quarantine policy with the following settings:
     - **Recipient message access** page: Select **Set specific access (Advanced)**, but leave **Select release action preference** and **Select additional actions recipients can take on quarantined messages** blank/unselected (equivalent to the value 0 for the *EndUserQuarantinePermissionsValue* parameter on the **New-QuarantinePolicy** cmdlet in PowerShell).
     - **Quarantine notification** page: Select **Enable** and then select **Don't include quarantined messages from blocked sender addresses** (default) or **Include quarantined messages from blocked sender addresses**.
 

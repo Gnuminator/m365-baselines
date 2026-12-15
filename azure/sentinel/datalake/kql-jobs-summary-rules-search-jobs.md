@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/azure/sentinel/datalake/kql-jobs-summary-rules-search-jobs
 read_on: 2026-12-14
 checked_on: 2026-12-14
-etag: "hT4qoUboJk3WVGOHOgb7MZNaZmY="
+etag: "d1VC4g3EHDwTpnFwqtNwVEZowNM="
 last_modified: Sat, 05 Dec 2026 09:20:02 GMT
 learn_updated_at: 2026-12-05T08:32:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/azure/sentinel/datalake/kql-jobs-summary-rules-search-jobs

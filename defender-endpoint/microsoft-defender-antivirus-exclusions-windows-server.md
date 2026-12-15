@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/defender-endpoint/microsoft-defender-antivirus-exclusions-windows-server
 read_on: 2026-12-14
 checked_on: 2026-12-14
-etag: "rGUzD143yl3y4i7MMRLH0+BrpSs="
+etag: "fSCPv5h+qnY+FLBf94S7fcOqWHU="
 last_modified: Fri, 04 Dec 2026 02:58:32 GMT
 learn_updated_at: 2026-11-17T23:36:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/defender-endpoint/microsoft-defender-antivirus-exclusions-windows-server

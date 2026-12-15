@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/defender-for-identity/deploy/install-sensor
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "22gLiaMh52akE3AlIA+8XHcro3Q="
+etag: "Q1BH8I1K68dg8oSLM0aS10kwF7s="
 last_modified: Sat, 05 Dec 2026 09:22:41 GMT
 learn_updated_at: 2026-10-28T12:37:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/defender-for-identity/deploy/install-sensor
 sha256: 247f223fba5ff5eec05a4a0ee9c169435eba49c9418c4dab2d0a3f64fbea483b
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Install the sensor v2.x - Microsoft Defender for Identity
 

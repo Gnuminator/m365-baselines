@@ -1,12 +1,12 @@
 ---
 source: https://learn.microsoft.com/defender-office-365/threat-explorer-real-time-detections-about
-read_on: 2026-12-14
-checked_on: 2026-12-14
-etag: "SxovOlNfARWBrlmW35unfwpI2eE="
+read_on: 2026-12-15
+checked_on: 2026-12-15
+etag: "li/fBx2eGoqJZqo/1PIUBWNz++E="
 last_modified: Sat, 05 Dec 2026 09:23:15 GMT
 learn_updated_at: 2026-12-05T08:32:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/defender-office-365/threat-explorer-real-time-detections-about
-sha256: 209d2eb9d487aa40e5881cfcd6a80bda2515259b37e2ad5ad1981c8fc835262c
+sha256: d68e1d87fcc63a64af3faf842632960cbb55f4dfa4dd89208f96a55345596043
 fetcher: baseline_fetch/2
 licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
@@ -901,7 +901,7 @@ By default, no property filters are applied to the data. The steps to create fil
 
 The filterable properties that are available in the **Sender address** box in the **Malware** view are described in the following table:
 
-| Property | Type | ThreatExplorer | Real-timedetections |
+| Property | Type | Threat Explorer | Real-time detections |
 | --- | --- | --- | --- |
 | **Basic** |  |  |  |
 | Sender address | Text. Separate multiple values by commas. | ✔ | ✔ |
@@ -1055,7 +1055,7 @@ Hovering over a data point in the chart shows the count for each URL domain and 
 
 The available views (tabs) in the details area of the **Phish** view are listed in the following table, and are described in the following subsections.
 
-| View | ThreatExplorer | Real-timedetections |
+| View | Threat Explorer | Real-time detections |
 | --- | --- | --- |
 | **Email** | ✔ | ✔ |
 | **URL clicks** | ✔ | ✔ |

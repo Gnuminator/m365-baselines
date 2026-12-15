@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/entra/identity/devices/device-join-out-of-box
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "v6HoetFvPMd0FCZ3yfp8H2tO2vY="
+etag: "3aQkpzekU8EinMRflnx5x76T85c="
 last_modified: Tue, 08 Dec 2026 09:57:49 GMT
 learn_updated_at: 2026-12-08T08:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/devices/device-join-out-of-box
 sha256: ace4aa6fcf8b0d0aea32f76287c99c7f9eeec78b67d09e4e33f5cb518f2fc728
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Join Windows 11 Devices to Microsoft Entra ID During OOBE - Microsoft Entra ID
 

@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/defender-xdr/entity-page-device
-read_on: 2026-12-12
-checked_on: 2026-12-12
-etag: "c/eNr5EFoOmtJUvKLFAy8HBCN+E="
+read_on: 2026-12-15
+checked_on: 2026-12-15
+etag: "zRd1FYA10rcowgrpnxOXn9ZU9co="
 last_modified: Sat, 05 Dec 2026 09:23:48 GMT
 learn_updated_at: 2026-12-05T08:32:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/defender-xdr/entity-page-device
-sha256: bf5c6f714ef960f6c31bd15ccad3304e0287b6daf5bf038da8f5713d773015d8
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: 0bca6127c5a39db05c98847d48fd396d71a40f743e84fa2f2d13c7e124c84575
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Device entity page in Microsoft Defender - Microsoft Defender XDR
 
@@ -130,7 +130,7 @@ Drill down into the details of individual events by selecting and event and view
 
 #### Unified timeline (Preview)
 
-**As of January 2025**, if you onboarded Microsoft Sentinel to the Defender portal, device activities that appear on the Sentinel timeline on the *Sentinel events* tab*are also displayed* here on the main *Timeline* tab, so they can be viewed together with events recorded by other Microsoft Defender services in a single context. This unified timeline helps simplify investigations by providing a unified view of device activities, eliminating the need to toggle between screens, and enabling faster decision-making.
+**As of January 2025**, if you onboarded Microsoft Sentinel to the Defender portal, device activities that appear on the Sentinel timeline on the *Sentinel events* tab *are also displayed* here on the main *Timeline* tab, so they can be viewed together with events recorded by other Microsoft Defender services in a single context. This unified timeline helps simplify investigations by providing a unified view of device activities, eliminating the need to toggle between screens, and enabling faster decision-making.
 
 ![Screenshot of unified device timeline.](media/entity-page-device/entity-device-unified-timeline.png)
 

@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/intune/fundamentals/zero-trust-deployment
 read_on: 2026-12-14
 checked_on: 2026-12-14
-etag: "tF9J+o0bWlnnJZ4XGgJE70SF4W8="
+etag: "KLBmvVPlKhBwEs0V6mo9nUtubQI="
 last_modified: Fri, 04 Dec 2026 08:30:02 GMT
 learn_updated_at: 2026-10-07T22:35:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/fundamentals/zero-trust-deployment

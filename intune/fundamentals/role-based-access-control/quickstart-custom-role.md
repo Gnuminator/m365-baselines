@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/intune/fundamentals/role-based-access-control/quickstart-custom-role
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "aJ4xKLuKhU+Hy4a6hl5umF6L6QQ="
+etag: "lRGkTtVzwh8GKU8H8lVFrkHbPOQ="
 last_modified: Fri, 04 Dec 2026 08:30:00 GMT
 learn_updated_at: 2026-07-01T22:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/fundamentals/role-based-access-control/quickstart-custom-role
 sha256: 59318c60fc2b86ea547ee94df4292b00b97681767f3c98dbb6582aff8b0b07dd
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Create and assign a custom role in Intune - Microsoft Intune
 

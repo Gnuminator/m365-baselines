@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/entra/identity/managed-identities-azure-resources/managed-identities-glossary
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "X/lXQWMsDwqmGp0MV0uw8XO5aSQ="
+etag: "QQsyfJwZkvFnCIzs1BLQHaKNb3U="
 last_modified: Mon, 07 Dec 2026 10:37:57 GMT
 learn_updated_at: 2026-12-07T08:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/managed-identities-azure-resources/managed-identities-glossary
 sha256: 5c56c69938937a7b6dbec1f8b046087321d9abcc713402f86674c1bd0c6f7ed7
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Managed identities glossary - Managed identities for Azure resources
 

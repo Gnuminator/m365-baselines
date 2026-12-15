@@ -1,12 +1,12 @@
 ---
 source: https://learn.microsoft.com/azure/sentinel/ueba-reference
-read_on: 2026-12-14
-checked_on: 2026-12-14
-etag: "3rI9/uO7aIATyN7VLIkKpPC7mCg="
+read_on: 2026-12-15
+checked_on: 2026-12-15
+etag: "6tvr+91aNhEnkZh8fkGyi0EfeFs="
 last_modified: Sat, 05 Dec 2026 09:09:04 GMT
 learn_updated_at: 2026-12-05T08:32:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/azure/sentinel/ueba-reference
-sha256: f7de3a4497cd9cc8ad4651e35aebdd791c069e801d4b252e5ce70232d2c39514
+sha256: 4a38cccae86271e7e4af316662e7c297f2d96d3920397285153fd756a9e2e7bf
 fetcher: baseline_fetch/2
 licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
@@ -125,7 +125,7 @@ The following tables describe the enrichments featured in the **ActivityInsights
 
 ##### Action performed
 
-| Enrichment name | Baseline(days) | Description | Sample value |
+| Enrichment name | Baseline (days) | Description | Sample value |
 | --- | --- | --- | --- |
 | **First time user performed action** *(FirstTimeUserPerformedAction)* | 180 | The action was performed for the first time by the user. | True, False |
 | **Action uncommonly performed by user** *(ActionUncommonlyPerformedByUser)* | 10 | The action isn't commonly performed by the user. | True, False |
@@ -135,7 +135,7 @@ The following tables describe the enrichments featured in the **ActivityInsights
 
 ##### App used
 
-| Enrichment name | Baseline(days) | Description | Sample value |
+| Enrichment name | Baseline (days) | Description | Sample value |
 | --- | --- | --- | --- |
 | **First time user used app** *(FirstTimeUserUsedApp)* | 180 | The app was used for the first time by the user. | True, False |
 | **App uncommonly used by user** *(AppUncommonlyUsedByUser)* | 10 | The app isn't commonly used by the user. | True, False |
@@ -145,7 +145,7 @@ The following tables describe the enrichments featured in the **ActivityInsights
 
 ##### Browser used
 
-| Enrichment name | Baseline(days) | Description | Sample value |
+| Enrichment name | Baseline (days) | Description | Sample value |
 | --- | --- | --- | --- |
 | **First time user connected via browser** *(FirstTimeUserConnectedViaBrowser)* | 30 | The browser was observed for the first time by the user. | True, False |
 | **Browser uncommonly used by user** *(BrowserUncommonlyUsedByUser)* | 10 | The browser isn't commonly used by the user. | True, False |
@@ -155,7 +155,7 @@ The following tables describe the enrichments featured in the **ActivityInsights
 
 ##### Country/region connected from
 
-| Enrichment name | Baseline(days) | Description | Sample value |
+| Enrichment name | Baseline (days) | Description | Sample value |
 | --- | --- | --- | --- |
 | **First time user connected from country** *(FirstTimeUserConnectedFromCountry)* | 90 | The geo location, as resolved from the IP address, was connected from for the first time by the user. | True, False |
 | **Country uncommonly connected from by user** *(CountryUncommonlyConnectedFromByUser)* | 10 | The geo location, as resolved from the IP address, is not commonly connected from by the user. | True, False |
@@ -165,7 +165,7 @@ The following tables describe the enrichments featured in the **ActivityInsights
 
 ##### Device used to connect
 
-| Enrichment name | Baseline(days) | Description | Sample value |
+| Enrichment name | Baseline (days) | Description | Sample value |
 | --- | --- | --- | --- |
 | **First time user connected from device** *(FirstTimeUserConnectedFromDevice)* | 30 | The source device was connected from for the first time by the user. | True, False |
 | **Device uncommonly used by user** *(DeviceUncommonlyUsedByUser)* | 10 | The device isn't commonly used by the user. | True, False |
@@ -175,14 +175,14 @@ The following tables describe the enrichments featured in the **ActivityInsights
 
 ##### Other device-related
 
-| Enrichment name | Baseline(days) | Description | Sample value |
+| Enrichment name | Baseline (days) | Description | Sample value |
 | --- | --- | --- | --- |
 | **First time user logged on to device** *(FirstTimeUserLoggedOnToDevice)* | 180 | The destination device was connected to for the first time by the user. | True, False |
 | **Device family uncommonly used in tenant** *(DeviceFamilyUncommonlyUsedInTenant)* | 30 | The device family isn't commonly used in the organization. | True, False |
 
 ##### Internet Service Provider used to connect
 
-| Enrichment name | Baseline(days) | Description | Sample value |
+| Enrichment name | Baseline (days) | Description | Sample value |
 | --- | --- | --- | --- |
 | **First time user connected via ISP** *(FirstTimeUserConnectedViaISP)* | 30 | The ISP was observed for the first time by the user. | True, False |
 | **ISP uncommonly used by user** *(ISPUncommonlyUsedByUser)* | 10 | The ISP isn't commonly used by the user. | True, False |
@@ -192,7 +192,7 @@ The following tables describe the enrichments featured in the **ActivityInsights
 
 ##### Resource accessed
 
-| Enrichment name | Baseline(days) | Description | Sample value |
+| Enrichment name | Baseline (days) | Description | Sample value |
 | --- | --- | --- | --- |
 | **First time user accessed resource** *(FirstTimeUserAccessedResource)* | 180 | The resource was accessed for the first time by the user. | True, False |
 | **Resource uncommonly accessed by user** *(ResourceUncommonlyAccessedByUser)* | 10 | The resource isn't commonly accessed by the user. | True, False |
@@ -202,7 +202,7 @@ The following tables describe the enrichments featured in the **ActivityInsights
 
 ##### Miscellaneous
 
-| Enrichment name | Baseline(days) | Description | Sample value |
+| Enrichment name | Baseline (days) | Description | Sample value |
 | --- | --- | --- | --- |
 | **Last time user performed action** *(LastTimeUserPerformedAction)* | 180 | Last time the user performed the same action. | &lt;Timestamp&gt; |
 | **Similar action wasn't performed in the past** *(SimilarActionWasn'tPerformedInThePast)* | 30 | No action in the same resource provider was performed by the user. | True, False |

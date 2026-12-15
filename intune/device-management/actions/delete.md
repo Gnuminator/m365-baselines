@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/intune/device-management/actions/delete
 read_on: 2026-12-14
 checked_on: 2026-12-14
-etag: "DLuxNZ/ptMJruwC6GeUb9IZqDMc="
+etag: "NVpwOW/LJPV/q29PsII5rua5U0w="
 last_modified: Fri, 04 Dec 2026 09:08:15 GMT
 learn_updated_at: 2026-08-18T07:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/device-management/actions/delete

@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/entra/external-id/cross-tenant-access-overview
 read_on: 2026-12-14
 checked_on: 2026-12-14
-etag: "D704Kn+AMlYP8UImndt6bWoSwTc="
+etag: "+4wPPhC16Hu9mNDrvNZFwS7vtLc="
 last_modified: Sat, 05 Dec 2026 09:05:27 GMT
 learn_updated_at: 2026-10-13T17:41:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/external-id/cross-tenant-access-overview

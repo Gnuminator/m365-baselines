@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/entra/identity/monitoring-health/scenario-health-agent-id-interactive-sign-ins
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "y7o0mrDvnd3WGswPzYO+QXfH9Qg="
+etag: "CLfrLgFL+VQ1eVO+q/NNNc3fafA="
 last_modified: Mon, 07 Dec 2026 09:56:11 GMT
 learn_updated_at: 2026-12-07T08:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/monitoring-health/scenario-health-agent-id-interactive-sign-ins
 sha256: ad6167b7421fd40ad7b9ae8526da7fea6feae085a39030e85e4d56758dc4393c
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Investigate Agent ID interactive sign-ins - Microsoft Entra ID
 

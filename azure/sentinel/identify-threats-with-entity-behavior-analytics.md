@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/azure/sentinel/identify-threats-with-entity-behavior-analytics
-read_on: 2026-12-12
-checked_on: 2026-12-12
-etag: "dbhX0i55yKmGYJwAPlajVXt7cOQ="
+read_on: 2026-12-15
+checked_on: 2026-12-15
+etag: "yFYRcnKwDXXJhUTAcP0X1mKoUK0="
 last_modified: Sat, 05 Dec 2026 09:09:03 GMT
 learn_updated_at: 2026-12-05T08:32:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/azure/sentinel/identify-threats-with-entity-behavior-analytics
-sha256: 872c0284620aa8f796da74e20e2da25834b8c874974f9d0ea089c1194eb9df2d
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: b30cd2e257bbedcacc2e9798f2f37962fd0edfb2e16ca282fb8b4be2c0e17b61
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Advanced threat detection with User and Entity Behavior Analytics (UEBA) in Microsoft Sentinel
 
@@ -90,7 +90,7 @@ UEBA provides two scores to help security teams prioritize investigations and de
 | --- | --- | --- |
 | **Table** | `BehaviorAnalytics` | `Anomalies` |
 | **Field** | `InvestigationPriority` | `AnomalyScore` |
-| **Range** | 0–10(0 = benign, 10 = highly anomalous) | 0–1(0 = benign, 1 = highly anomalous) |
+| **Range** | 0–10 (0 = benign, 10 = highly anomalous) | 0–1(0 = benign, 1 = highly anomalous) |
 | **Indicator of** | How unusual a single event is, based on profile-driven logic | Holistic anomalous behavior across multiple events using machine learning |
 | **Used for** | Quick triage and drilling into single events | Identifying patterns and aggregated anomalies over time |
 | **Processing** | Near real-time, event-level | Batch processing, behavior-level |

@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/entra/identity/managed-identities-azure-resources/managed-identity-best-practice-recommendations
 read_on: 2026-12-14
 checked_on: 2026-12-14
-etag: "h9Xkn8s94yfq5Uu5vhO0OhAstrU="
+etag: "RDT4QVjIqPhIPXniuZDn9+5uIB0="
 last_modified: Sat, 05 Dec 2026 08:40:44 GMT
 learn_updated_at: 2026-02-19T18:10:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/managed-identities-azure-resources/managed-identity-best-practice-recommendations

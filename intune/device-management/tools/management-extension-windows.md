@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/intune/device-management/tools/management-extension-windows
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "1Bltx/APNM6iz5vyMRxSg2PhHnY="
+etag: "1xPE8Ir0Bk8tXS2vM9cVXgZWVio="
 last_modified: Fri, 04 Dec 2026 02:43:47 GMT
 learn_updated_at: 2026-11-17T18:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/device-management/tools/management-extension-windows
 sha256: af56fa015179242b2a3fb095bfabb4790fb38fb84190fc93a90d573e4dd48aa2
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Understand Microsoft Intune Management Extension - Microsoft Intune
 

@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/entra/identity/managed-identities-azure-resources/grant-managed-identity-resource-access-powershell
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "qUB4DHAPZZyXm0CvzNcRVQPADe0="
+etag: "C9ZfD8oD74ebHHt+pzDQ+aaYgmI="
 last_modified: Sat, 05 Dec 2026 09:54:26 GMT
 learn_updated_at: 2026-02-19T18:10:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/managed-identities-azure-resources/grant-managed-identity-resource-access-powershell
 sha256: c7f80a7a4ff139ebe838ead44554a1770cd89667407e47238d931baac927ccb8
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Use PowerShell to grant a managed identity access to a resource - Managed identities for Azure resources
 

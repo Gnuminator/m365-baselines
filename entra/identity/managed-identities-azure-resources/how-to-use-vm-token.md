@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/entra/identity/managed-identities-azure-resources/how-to-use-vm-token
 read_on: 2026-12-14
 checked_on: 2026-12-14
-etag: "PUtGkoXT8czuXdsVIy2I7jW3cww="
+etag: "oYiiCqo5D0MjLwtXtjVNktX9Y4Q="
 last_modified: Sat, 05 Dec 2026 08:47:58 GMT
 learn_updated_at: 2026-06-15T17:40:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/managed-identities-azure-resources/how-to-use-vm-token

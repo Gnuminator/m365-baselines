@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/entra/identity/conditional-access/deployment-guide-token-protection-windows
 read_on: 2026-12-14
 checked_on: 2026-12-14
-etag: "EpJ5iZDRaDNHZA/GUTlSwIn0xyQ="
+etag: "MgvJPy936BxgEyrQJsNdpNs8LhE="
 last_modified: Sat, 05 Dec 2026 08:52:59 GMT
 learn_updated_at: 2026-11-02T23:36:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/conditional-access/deployment-guide-token-protection-windows

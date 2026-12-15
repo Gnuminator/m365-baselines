@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/intune/device-enrollment/enroll-devices
 read_on: 2026-12-14
 checked_on: 2026-12-14
-etag: "N8LOMskIkWbOUVisGQDcYboWI0w="
+etag: "rhf/R802i+aWONXUYOuUiC1aYac="
 last_modified: Fri, 04 Dec 2026 02:37:51 GMT
 learn_updated_at: 2026-11-12T08:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/device-enrollment/enroll-devices

@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/azure/sentinel/anomalies-reference
 read_on: 2026-12-14
 checked_on: 2026-12-14
-etag: "MCCZSD9IjygomZDUvYFH6NS9x9s="
+etag: "8SgphAZ0A/K1umz1j2gGmLO0+Gs="
 last_modified: Mon, 07 Dec 2026 19:11:21 GMT
 learn_updated_at: 2026-12-07T18:36:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/azure/sentinel/anomalies-reference

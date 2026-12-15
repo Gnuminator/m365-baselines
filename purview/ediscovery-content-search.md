@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/purview/ediscovery-content-search
 read_on: 2026-12-14
 checked_on: 2026-12-14
-etag: "MTEo+Div9YG7KmpXgVcv4KYaBGk="
+etag: "vsE/kgOrw/Ttt9oJGRqIyQbleXw="
 last_modified: Wed, 09 Dec 2026 01:36:48 GMT
 learn_updated_at: 2026-12-08T23:32:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/purview/ediscovery-content-search
 sha256: d5d50b0a8792ac2b4927b349b9fc172b38703382ebdb8e85aaa16fb63b5b59e9
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Get started with Content search
 

@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/intune/device-configuration/settings-catalog/configure-admx-templates-windows
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "sLft8HTAr1QiDmipt2fGVbVWmBg="
+etag: "A3S2XRtSV7nudky/poCx2UurbO4="
 last_modified: Fri, 04 Dec 2026 08:29:02 GMT
 learn_updated_at: 2026-06-22T22:36:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/device-configuration/settings-catalog/configure-admx-templates-windows
 sha256: de8e91a8b18ebb47731534ba6d21c8bf22732996d67926d985fb493b40a884f8
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Use ADMX templates on Windows devices in Microsoft Intune - Microsoft Intune
 

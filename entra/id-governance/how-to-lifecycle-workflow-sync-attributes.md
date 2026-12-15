@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/entra/id-governance/how-to-lifecycle-workflow-sync-attributes
 read_on: 2026-12-14
 checked_on: 2026-12-14
-etag: "d+ZsYKpcONb07nYUD+L0x2p41/8="
+etag: "t+V3ygqye5XMDm2Sv4ICFwY+xIM="
 last_modified: Sat, 05 Dec 2026 09:51:12 GMT
 learn_updated_at: 2026-11-19T23:37:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/id-governance/how-to-lifecycle-workflow-sync-attributes

@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/azure/sentinel/create-manage-use-automation-rules
 read_on: 2026-12-14
 checked_on: 2026-12-14
-etag: "LA8eqXsMWGOrNIPY06DKuXHGjX8="
+etag: "9f4nGeOzcY15NfgQXIMVN8cCi6A="
 last_modified: Sat, 05 Dec 2026 08:55:01 GMT
 learn_updated_at: 2026-12-05T08:32:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/azure/sentinel/create-manage-use-automation-rules

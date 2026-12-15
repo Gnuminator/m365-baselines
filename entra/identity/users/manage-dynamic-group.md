@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/entra/identity/users/manage-dynamic-group
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "NAz9JQbMaFqjLBUCe+GCgPx7zAc="
+etag: "WaQeGZkIUc4PFcZiRpyyCmLEnrE="
 last_modified: Sat, 05 Dec 2026 09:42:59 GMT
 learn_updated_at: 2026-11-17T18:40:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/users/manage-dynamic-group
 sha256: 910849cdaa0d1838716686f00e83b45386d017e0a58e296598851ac55a657660
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Understand and manage dynamic group processing in Microsoft Entra ID - Microsoft Entra ID
 

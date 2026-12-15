@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/windows-365/enterprise/create-azure-network-connection
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "hOjd8tKH+0xoKOnu46Fg+GUj5pU="
+etag: "Z6WkffV4l46JmzvkSBN28T1YrTQ="
 last_modified: Fri, 04 Dec 2026 03:04:27 GMT
 learn_updated_at: 2026-06-03T21:33:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/windows-365/enterprise/create-azure-network-connection
 sha256: 98195bd0ec89f3b02858900f4a8c17edf40681db50c6c140876f1ab88e52cd31
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Create Azure network connections for Windows 365
 

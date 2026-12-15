@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/entra/identity/users/groups-naming-policy
 read_on: 2026-12-14
 checked_on: 2026-12-14
-etag: "dryzCsWINnUMH2+BjBJv6dUQMOA="
+etag: "0jgBFyvN3fU4CsFTEvhQVbpBO98="
 last_modified: Sat, 05 Dec 2026 09:27:53 GMT
 learn_updated_at: 2026-06-23T22:38:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/users/groups-naming-policy

@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/intune/device-management/actions/autopilot-reset
 read_on: 2026-12-14
 checked_on: 2026-12-14
-etag: "40MdQseX2h8cgvgECPyGtVs8GIg="
+etag: "Z2pD2pXwfPo+Le8GF97rFhk2ISg="
 last_modified: Fri, 04 Dec 2026 21:45:19 GMT
 learn_updated_at: 2026-11-12T23:35:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/device-management/actions/autopilot-reset

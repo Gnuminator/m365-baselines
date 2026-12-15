@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/entra/identity/authentication/howto-authentication-use-email-signin
 read_on: 2026-12-14
 checked_on: 2026-12-14
-etag: "sE2kgCyFqjDrk4r+AKs+kY9skCY="
+etag: "285dIITRIMuDuZN3YDG63uiqjAM="
 last_modified: Sat, 05 Dec 2026 09:53:03 GMT
 learn_updated_at: 2026-02-13T06:06:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/authentication/howto-authentication-use-email-signin

@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/intune/device-enrollment/windows/guide
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "143u78WyuKgneZmtyP7RKRrbeQ4="
+etag: "+DXD8Ie51QzdcjLqePnpA9+QBFY="
 last_modified: Fri, 04 Dec 2026 05:49:05 GMT
 learn_updated_at: 2026-11-17T18:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/device-enrollment/windows/guide
 sha256: b581b540a9a5cc0bb1a659617363f3ec684bc4af1382770e887bcb71f53c04c0
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Windows Device Enrollment Guide for Microsoft Intune - Microsoft Intune
 

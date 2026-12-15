@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/entra/identity/enterprise-apps/application-sign-in-other-problem-access-panel
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "qZmR/8Lg/2Qc8Amb+9YAWAp8pUM="
+etag: "0ObxBR4h5KVLDrGkMP7v0n7aHkk="
 last_modified: Mon, 07 Dec 2026 09:53:39 GMT
 learn_updated_at: 2026-12-07T08:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/enterprise-apps/application-sign-in-other-problem-access-panel
 sha256: ec6d2eff163ee43cb8d234013ad0090add6fcfe61aa34e79a37e1d8516e88354
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Troubleshoot problems signing in to an application from My Apps portal - Microsoft Entra ID
 

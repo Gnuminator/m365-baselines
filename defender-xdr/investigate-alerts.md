@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/defender-xdr/investigate-alerts
 read_on: 2026-12-14
 checked_on: 2026-12-14
-etag: "13C45HFgU5ndcJQkKEWpTl+Nnew="
+etag: "ECE4d5c+yNNkWz4N91c63wuihIk="
 last_modified: Tue, 08 Dec 2026 18:57:45 GMT
 learn_updated_at: 2026-12-08T18:41:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/defender-xdr/investigate-alerts

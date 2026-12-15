@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/entra/identity/authentication/concept-authentication-qr-code
 read_on: 2026-12-14
 checked_on: 2026-12-14
-etag: "LCrMVi0N9qvHd0GE2/oqeOLj4dg="
+etag: "5fIToXQPbF3Lr/YUjficBp+4c+I="
 last_modified: Mon, 07 Dec 2026 19:34:42 GMT
 learn_updated_at: 2026-12-07T18:41:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/authentication/concept-authentication-qr-code

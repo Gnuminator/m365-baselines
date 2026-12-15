@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/intune/device-updates/windows/manage-feature-updates
 read_on: 2026-12-14
 checked_on: 2026-12-14
-etag: "1rzPZnao6npVPhBINELWgRw75C0="
+etag: "Flqy630Z+9lkEb5SvWqt5fgiU7Y="
 last_modified: Fri, 04 Dec 2026 05:00:52 GMT
 learn_updated_at: 2026-04-09T22:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/device-updates/windows/manage-feature-updates

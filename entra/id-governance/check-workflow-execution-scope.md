@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/entra/id-governance/check-workflow-execution-scope
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "Ixsch4Yta7gEFuT7idq/2rXQX28="
+etag: "v77++11/Nkg6mZuy5HUkJMk8SJ4="
 last_modified: Sat, 05 Dec 2026 09:51:02 GMT
 learn_updated_at: 2026-04-09T05:04:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/id-governance/check-workflow-execution-scope
 sha256: cc7c549e07c6f2ae5dc4f6ea6901adb45da8734a9963918d0f83f06d7af22732
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Check execution user scope of a workflow - Microsoft Entra ID - Microsoft Entra ID Governance
 

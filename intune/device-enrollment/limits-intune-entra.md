@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/intune/device-enrollment/limits-intune-entra
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "CvlWg1Olc1Uy6L2Uk+lsVBrvWJU="
+etag: "E+8Wh84SXtb/yL6agE0XPPS+Hww="
 last_modified: Tue, 08 Dec 2026 08:52:37 GMT
 learn_updated_at: 2026-12-08T08:35:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/device-enrollment/limits-intune-entra
 sha256: 6a3feed5fb548b9f76cf7951b79f2ac15a2267ff17ed54cb62e4edb9082bf348
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Understand Intune and Microsoft Entra Device Limit Restrictions - Microsoft Intune
 

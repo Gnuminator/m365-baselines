@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/entra/identity/monitoring-health/howto-use-sign-in-diagnostics
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "U33DfPXW18/uvqjM1TPbxN5VPAI="
+etag: "i1hOCfAHu4i1nC5IvIqSx/2LlVM="
 last_modified: Sat, 05 Dec 2026 09:54:35 GMT
 learn_updated_at: 2026-04-30T17:40:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/monitoring-health/howto-use-sign-in-diagnostics
 sha256: 45c2087df4a68cbcfe259c6fece9a9e7f5ec6f902f146d19c71ef52551a18324
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # How to use Microsoft Entra Sign-in diagnostics - Microsoft Entra ID
 

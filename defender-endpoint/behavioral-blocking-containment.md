@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/defender-endpoint/behavioral-blocking-containment
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "iL15ffozqBsZK5X8kMRohs/xJ6s="
+etag: "bn+KUSVbnHfMN+3h9evMuaX3214="
 last_modified: Mon, 14 Dec 2026 09:00:43 GMT
 learn_updated_at: 2026-12-14T08:35:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/defender-endpoint/behavioral-blocking-containment

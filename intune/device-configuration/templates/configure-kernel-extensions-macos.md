@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/intune/device-configuration/templates/configure-kernel-extensions-macos
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "Mtaci5ZDkJo2w5a1tggf22WEYSU="
+etag: "Di2HO1p2wUM08/lBow9wfNEXiUw="
 last_modified: Fri, 04 Dec 2026 06:13:08 GMT
 learn_updated_at: 2026-07-01T22:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/device-configuration/templates/configure-kernel-extensions-macos
 sha256: 76c0932e8b32a3a31bcc14e3bb3ec5aa203cbe05a9212feadf8abe3863c39e7d
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Create macOS system and kernel extensions with Microsoft Intune - Microsoft Intune
 

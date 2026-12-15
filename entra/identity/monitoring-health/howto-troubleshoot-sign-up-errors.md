@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/entra/identity/monitoring-health/howto-troubleshoot-sign-up-errors
 read_on: 2026-12-14
 checked_on: 2026-12-14
-etag: "44trAxQq5PZH0DUr93moVsUDSNE="
+etag: "LanusnYXuvPkEacxxt5pD0bA+bg="
 last_modified: Mon, 07 Dec 2026 09:55:48 GMT
 learn_updated_at: 2026-12-07T08:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/monitoring-health/howto-troubleshoot-sign-up-errors
 sha256: 0bc830bf49ea3bb54a0029a67cdba4910f722bfb84c9c342538fc3d77dbc2261
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # How to troubleshoot sign-up errors - Microsoft Entra ID
 

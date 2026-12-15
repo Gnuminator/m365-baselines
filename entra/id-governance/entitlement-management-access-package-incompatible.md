@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/entra/id-governance/entitlement-management-access-package-incompatible
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "wtOOvA/eN1E+TkVnM1r9+RcjvNw="
+etag: "mDOEHFuzAMbWgLg6LxJuxdJQ18Y="
 last_modified: Sat, 05 Dec 2026 09:51:06 GMT
 learn_updated_at: 2026-04-09T05:04:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/id-governance/entitlement-management-access-package-incompatible
 sha256: 03ff751b69837cf9ffce0fcaac905618c349b7d1d7f2c9a6b1932de01ddfa9c7
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Configure separation of duties for an access package in entitlement management - Microsoft Entra ID Governance
 

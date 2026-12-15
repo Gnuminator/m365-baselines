@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/entra/workload-id/workload-identity-federation-create-trust-user-assigned-managed-identity
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "winqI8eDHwmXHXJ+Mm0Cxms3TUs="
+etag: "lj5raMEOejdyoN28pSldWln3+zU="
 last_modified: Sat, 05 Dec 2026 09:40:05 GMT
 learn_updated_at: 2026-02-26T06:11:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/workload-id/workload-identity-federation-create-trust-user-assigned-managed-identity
 sha256: 4a7d29dd5e60d8d9c3e23659b65a31871035872ed6d91c5f4499a185d36ee81e
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Create Trust Between User-Assigned Managed Identity and External Identity Provider - Microsoft Entra Workload ID
 

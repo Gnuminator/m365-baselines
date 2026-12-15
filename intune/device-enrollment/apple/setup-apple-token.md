@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/intune/device-enrollment/apple/setup-apple-token
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "+newME4C0D05zV6h/1mWOXyr8AI="
+etag: "gYzgFCXa7igqwTP/Qi4DaMVMq7M="
 last_modified: Fri, 04 Dec 2026 17:40:36 GMT
 learn_updated_at: 2026-11-12T23:35:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/device-enrollment/apple/setup-apple-token
 sha256: 1523fe4d4b519561fe8673ee5997f34c48d011b44fa6c1fe02dc37e835365f70
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Set up an iOS/iPadOS ADE token in Intune - Microsoft Intune
 

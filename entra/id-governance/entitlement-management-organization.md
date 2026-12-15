@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/entra/id-governance/entitlement-management-organization
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "Ba3LHGawrfXHDtlJpf1FyHAyn0w="
+etag: "uVIok9fm4PjaaoLJ82eHQmhHBfA="
 last_modified: Tue, 08 Dec 2026 09:46:04 GMT
 learn_updated_at: 2026-12-08T08:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/id-governance/entitlement-management-organization
 sha256: 83960fe99d762a1d25d0d8803c61e8a8b5639546ce89f6e31a1d9b3ac8d71808
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Manage connected organizations in entitlement management - Microsoft Entra ID Governance
 

@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/entra/identity/devices/troubleshoot-device-dsregcmd
 read_on: 2026-12-14
 checked_on: 2026-12-14
-etag: "hocs6ZQOAWq4E3mENhI8lj6U1yY="
+etag: "D2dbypLovl/E0SrJKnUjA6lsDTg="
 last_modified: Tue, 08 Dec 2026 08:50:31 GMT
 learn_updated_at: 2026-12-08T08:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/devices/troubleshoot-device-dsregcmd

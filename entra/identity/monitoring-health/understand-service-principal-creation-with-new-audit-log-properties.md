@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/entra/identity/monitoring-health/understand-service-principal-creation-with-new-audit-log-properties
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "GQuN4th8mqfu7NpR5hAFCD15jqg="
+etag: "TLYMwAngkw98s+V7xxirUOBo0jc="
 last_modified: Mon, 07 Dec 2026 09:49:19 GMT
 learn_updated_at: 2026-12-07T08:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/monitoring-health/understand-service-principal-creation-with-new-audit-log-properties
 sha256: e4e5b923636d5653fdf40473ab051c15b83d1c6e1531add4799bb9c870a74d92
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Understand why a service principal was created in your tenant - Microsoft Entra ID
 

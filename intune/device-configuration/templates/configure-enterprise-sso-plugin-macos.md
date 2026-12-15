@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/intune/device-configuration/templates/configure-enterprise-sso-plugin-macos
 read_on: 2026-12-14
 checked_on: 2026-12-14
-etag: "0RXOx8ZuYVIO+poqR3Ye4EMqUDU="
+etag: "62M6kZWXSOOKdAKi2pCmkZB2NmY="
 last_modified: Fri, 04 Dec 2026 08:37:22 GMT
 learn_updated_at: 2026-12-02T23:35:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/device-configuration/templates/configure-enterprise-sso-plugin-macos

@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/azure/sentinel/create-incidents-from-alerts
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "tl9/E3M87Lr5GRXNR9r2LLZW1+Y="
+etag: "ktKXUu6MPGxWNtSC8grdAnpJXzs="
 last_modified: Sat, 05 Dec 2026 09:19:59 GMT
 learn_updated_at: 2026-12-05T08:32:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/azure/sentinel/create-incidents-from-alerts
 sha256: 44dd63e04029b748ef0bd38043d0d0c8adc06d24d537252d40e9b8b81add0ac4
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Create incidents from alerts in Microsoft Sentinel
 

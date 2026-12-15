@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/defender-for-identity/sensor-settings
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "4KTSePPl6WDXpAhykM2E4qwh2/U="
+etag: "WBsnGK0Tzvz/pDwYJwJCi5zrqko="
 last_modified: Sat, 05 Dec 2026 09:22:47 GMT
 learn_updated_at: 2026-12-05T08:32:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/defender-for-identity/sensor-settings
 sha256: 979571f2bcdd9e740e34623a81ff501a438f9d676062218a82a5a46b8ef71010
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Manage and update Microsoft Defender for Identity sensors - Microsoft Defender for Identity
 

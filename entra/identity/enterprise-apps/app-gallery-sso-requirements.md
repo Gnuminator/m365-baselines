@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/entra/identity/enterprise-apps/app-gallery-sso-requirements
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "DUiR2iMvA+moNVdDgRKu3rVkCfw="
+etag: "rj6u72X8P7hqxGs4UB3+q9DPYj0="
 last_modified: Mon, 07 Dec 2026 09:53:33 GMT
 learn_updated_at: 2026-12-07T08:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/enterprise-apps/app-gallery-sso-requirements
 sha256: 600186063e91b3448970ca8e24c7d4b7d98c7f7edd940803ae8fd16ef929318e
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # SSO requirements for Microsoft Entra App Gallery - Microsoft Entra ID
 

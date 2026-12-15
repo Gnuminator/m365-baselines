@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/entra/identity/monitoring-health/reference-powershell-reporting
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "muiaCyIZInIXvcEc9KvVXCV7E1E="
+etag: "mUMWhj3sL+Y/tHytjQmmrf2H3Bw="
 last_modified: Sat, 05 Dec 2026 09:54:38 GMT
 learn_updated_at: 2026-02-26T06:11:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/monitoring-health/reference-powershell-reporting
 sha256: 0a27b9500d05ac521de7ed8050517e94c25020d78fbcef90933b28bf8083471e
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Microsoft Graph PowerShell monitoring and health cmdlets - Microsoft Entra ID
 

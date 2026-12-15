@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/intune/app-management/protection/wipe-corporate-data
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "+mVwqcLZfy5vClIA0/StlI6xe9c="
+etag: "kGi5R9R3S8mQ3RyV4xnIhpijGrk="
 last_modified: Fri, 04 Dec 2026 03:43:17 GMT
 learn_updated_at: 2026-11-30T18:35:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/app-management/protection/wipe-corporate-data
 sha256: 8d5cfd0dc6efbcb40bbe66f263c007b6c5a3c2fc1e68f8a3968c093bf169930b
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # How to Wipe Only Corporate Data From Apps - Microsoft Intune
 

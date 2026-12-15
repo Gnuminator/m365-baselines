@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/entra/id-governance/lifecycle-workflow-history
 read_on: 2026-12-14
 checked_on: 2026-12-14
-etag: "z4JQ8aFimeqTk/9/Y9mEry1uyJA="
+etag: "U28+VulF6lpkqpFx6lnWX49A1C4="
 last_modified: Sat, 05 Dec 2026 09:51:15 GMT
 learn_updated_at: 2026-04-09T05:04:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/id-governance/lifecycle-workflow-history

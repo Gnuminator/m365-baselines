@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/entra/identity/conditional-access/howto-target-agent-identities
 read_on: 2026-12-14
 checked_on: 2026-12-14
-etag: "u+Xoub3thYzmCCcyDyU9J0XjcK4="
+etag: "9PaVopPg2MeaLNfXK7NROO7VAXo="
 last_modified: Mon, 07 Dec 2026 18:53:18 GMT
 learn_updated_at: 2026-12-07T18:41:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/conditional-access/howto-target-agent-identities

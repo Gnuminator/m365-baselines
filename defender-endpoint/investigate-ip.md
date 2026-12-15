@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/defender-endpoint/investigate-ip
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "skNX7VLQs0j2jvICt7Q66hymB1E="
+etag: "NNMYuQm/lBUcJFtk5URBvdLfkbU="
 last_modified: Mon, 14 Dec 2026 11:23:04 GMT
 learn_updated_at: 2026-12-14T08:35:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/defender-endpoint/investigate-ip

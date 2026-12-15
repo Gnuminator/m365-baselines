@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/entra/identity/authentication/troubleshoot-microsoft-entra-kerberos
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "HumV6Rkp5AnvA+LNxPeUqS9xFz0="
+etag: "rAeSkKkizmwn1astca/q0SSEJ6g="
 last_modified: Sat, 05 Dec 2026 09:53:09 GMT
 learn_updated_at: 2026-11-17T18:40:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/authentication/troubleshoot-microsoft-entra-kerberos
 sha256: 1482dab0b1f1b36c326c9ca2811644cfa549287883e526e1574d00404902d832
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Troubleshoot Microsoft Entra Kerberos - Microsoft Entra ID
 

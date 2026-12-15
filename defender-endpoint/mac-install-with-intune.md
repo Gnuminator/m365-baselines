@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/defender-endpoint/mac-install-with-intune
 read_on: 2026-12-14
 checked_on: 2026-12-14
-etag: "v0XIrFIRQDhXJkGLIK/aJBdBitM="
+etag: "RKwySWT1oO84ZeKMI6GUG4ys6Ic="
 last_modified: Mon, 14 Dec 2026 09:31:39 GMT
 learn_updated_at: 2026-12-14T08:35:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/defender-endpoint/mac-install-with-intune

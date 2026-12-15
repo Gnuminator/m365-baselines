@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/entra/identity/role-based-access-control/groups-remove-assignment
 read_on: 2026-12-14
 checked_on: 2026-12-14
-etag: "kchJ18948Lo9Z36C230VgeYfh9A="
+etag: "Rk07qMAb5hDQ0VFFeiJwsEXLqDs="
 last_modified: Mon, 07 Dec 2026 10:38:13 GMT
 learn_updated_at: 2026-12-07T08:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/role-based-access-control/groups-remove-assignment

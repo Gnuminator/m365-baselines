@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/azure/sentinel/automation/define-playbook-access-restrictions
 read_on: 2026-12-14
 checked_on: 2026-12-14
-etag: "BE6y8eosez5Y+vu2mjRaCwKF9v4="
+etag: "t5eK76VQgjetAyY/is8+NnBCKVg="
 last_modified: Sat, 05 Dec 2026 09:19:49 GMT
 learn_updated_at: 2026-12-05T08:32:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/azure/sentinel/automation/define-playbook-access-restrictions

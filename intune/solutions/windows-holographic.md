@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/intune/solutions/windows-holographic
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "nryPMCPQjiRUjHawkauz5geIdpg="
+etag: "3VVPy280j9bb2Os4uJFBLRii1rc="
 last_modified: Fri, 04 Dec 2026 08:30:13 GMT
 learn_updated_at: 2026-07-01T22:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/solutions/windows-holographic
 sha256: b6c5d06f0ec26f02b982f50c8f0be41c192cc0c3671ce60daabf03d000da38bd
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Use Windows Holographic devices with Microsoft Intune - Microsoft Intune
 

@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/entra/identity/authentication/howto-mfa-mfasettings
 read_on: 2026-12-14
 checked_on: 2026-12-14
-etag: "y6CP3vIFNdH2V29Ajh6C7tiYvJM="
+etag: "2xLAVVJamDhOIEreOgoAKqEcUCc="
 last_modified: Sat, 05 Dec 2026 08:44:02 GMT
 learn_updated_at: 2026-03-27T05:06:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/authentication/howto-mfa-mfasettings

@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/defender-endpoint/attack-surface-reduction-windows-events
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "FUNpLrJG82lbtW/ogNRlBtscuoM="
+etag: "TxrF/M4Yg66gHwg4Pq6GqirpJZE="
 last_modified: Mon, 14 Dec 2026 09:18:29 GMT
 learn_updated_at: 2026-12-14T08:35:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/defender-endpoint/attack-surface-reduction-windows-events

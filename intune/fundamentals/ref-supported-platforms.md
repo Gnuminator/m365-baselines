@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/intune/fundamentals/ref-supported-platforms
 read_on: 2026-12-14
 checked_on: 2026-12-14
-etag: "YY8mK6M1ev5tcSsK1XZxiPtUpJc="
+etag: "8PXn2cJx7L+aunjgbICK6Vmu0MM="
 last_modified: Fri, 04 Dec 2026 05:08:13 GMT
 learn_updated_at: 2026-07-01T22:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/fundamentals/ref-supported-platforms

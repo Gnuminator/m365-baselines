@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/entra/identity/authentication/concept-registration-mfa-sspr-combined
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "UgXFyVlRPw30o/emr13+bBy+ouM="
+etag: "efrmENa5n8N8V4Rc5kKjgkYTDNs="
 last_modified: Sat, 05 Dec 2026 08:45:16 GMT
 learn_updated_at: 2026-10-29T22:32:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/authentication/concept-registration-mfa-sspr-combined
 sha256: 3334110b0873970918929f7c3079bc5cb6f78086b6562e8121aed04ece75cb70
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Combined registration for SSPR and Microsoft Entra multifactor authentication - Microsoft Entra ID
 

@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/intune/device-management/tools/ref-remediation-scripts
 read_on: 2026-12-14
 checked_on: 2026-12-14
-etag: "7qXlG+kQvdy2C7BmhV7jcasGQ4E="
+etag: "ReEbpPslKXLC2TIDW+24Jikk9tM="
 last_modified: Fri, 04 Dec 2026 21:45:25 GMT
 learn_updated_at: 2026-07-01T22:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/device-management/tools/ref-remediation-scripts

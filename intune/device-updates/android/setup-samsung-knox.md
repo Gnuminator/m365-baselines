@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/intune/device-updates/android/setup-samsung-knox
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "BVoVUrZ7px/vpa6o0abGVNXNAN4="
+etag: "ch5aszy5GpkzZJzSdTSzwAzItqM="
 last_modified: Fri, 04 Dec 2026 08:29:47 GMT
 learn_updated_at: 2026-10-16T22:35:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/device-updates/android/setup-samsung-knox
 sha256: 9c135e252eb6007266fc30d7ddd1654f597f678927a2a82fc1a9d3b2391dd3a3
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Integrate Samsung Knox E-FOTA with Microsoft Intune - Microsoft Intune
 

@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/entra/identity/role-based-access-control/delegate-app-roles
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "z2I2hqDzRazdt2b0XrXHHxZo7fM="
+etag: "rUPVk7TFjtRjtZ+04gfIIpzaNlM="
 last_modified: Sat, 05 Dec 2026 09:30:54 GMT
 learn_updated_at: 2026-10-14T22:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/role-based-access-control/delegate-app-roles
 sha256: 93f75507b2536b1da6a45eef08adb907f3f9f670915680c77a299cf281c41711
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Delegate application and agent management administrator permissions - Microsoft Entra ID
 

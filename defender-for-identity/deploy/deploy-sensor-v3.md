@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/defender-for-identity/deploy/deploy-sensor-v3
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "bUTt8EA2YOx+Y20gRxOM24XLyA8="
+etag: "F1GhOf7Fih4lWd4S58n4eDhTbJQ="
 last_modified: Sat, 05 Dec 2026 09:03:56 GMT
 learn_updated_at: 2026-12-01T18:40:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/defender-for-identity/deploy/deploy-sensor-v3
 sha256: bf821621fc75565acd047366826e7233087cf49cae7864d348f6bf4a64877bbb
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Deploy the Microsoft Defender for Identity sensor v3.x - Microsoft Defender for Identity
 

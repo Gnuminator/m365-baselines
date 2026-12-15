@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/entra/identity/hybrid/connect/tshoot-connect-install-issues
 read_on: 2026-12-14
 checked_on: 2026-12-14
-etag: "5841+pI+RCj75wKncdj8hHQ03pI="
+etag: "K+GFRpsDXkZG7hGGFbx+7E3oNrA="
 last_modified: Sat, 05 Dec 2026 09:54:19 GMT
 learn_updated_at: 2026-02-26T18:16:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/hybrid/connect/tshoot-connect-install-issues
 sha256: d1be5e3c9e50b809d45d2f4c8a3ea9b09494af17b23dd34ab78c38e53c9ea79f
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Troubleshoot Microsoft Entra Connect install issues' - Microsoft Entra ID
 

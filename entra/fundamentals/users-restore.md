@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/entra/fundamentals/users-restore
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "tm7Z9dqGepHbH9rXHLMSnKc9Lcs="
+etag: "s7TYCXqKnsH09Hab0aiGGhvg3Ts="
 last_modified: Sat, 05 Dec 2026 08:54:30 GMT
 learn_updated_at: 2026-06-18T17:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/fundamentals/users-restore
 sha256: 233e06876f7aa6b8e9b13ed25a940623870c6ad3087f62bc5ca8700c12acdd39
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Restore or permanently remove recently deleted user - Microsoft Entra
 

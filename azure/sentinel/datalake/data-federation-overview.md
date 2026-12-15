@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/azure/sentinel/datalake/data-federation-overview
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "7f3jVQuTTM98K0c0uwaek8s5Ddw="
+etag: "7UvNAY7OznlO6JnvF7iRRkG1pig="
 last_modified: Sat, 05 Dec 2026 09:20:01 GMT
 learn_updated_at: 2026-12-05T08:32:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/azure/sentinel/datalake/data-federation-overview
 sha256: 81f616e5dc2583e7baca9b84c4178a548e1913ae989cf63bf74b6f14604f6e95
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Data federation overview in Microsoft Sentinel data lake - Microsoft Security
 

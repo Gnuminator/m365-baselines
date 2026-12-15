@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/defender-xdr/security-alert-triage-agent
 read_on: 2026-12-14
 checked_on: 2026-12-14
-etag: "Bka4OJgAYUzw+vR2CQ03q5Fp+6M="
+etag: "SQUBqYRyZtUDUa1A22yIbZFmuuc="
 last_modified: Tue, 08 Dec 2026 18:51:08 GMT
 learn_updated_at: 2026-12-08T18:41:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/defender-xdr/security-alert-triage-agent

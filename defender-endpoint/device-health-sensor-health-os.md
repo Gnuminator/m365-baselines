@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/defender-endpoint/device-health-sensor-health-os
-read_on: 2026-12-12
-checked_on: 2026-12-12
-etag: "rOnZaCUAMNS1czPLzTeY8AH088Y="
+read_on: 2026-12-15
+checked_on: 2026-12-15
+etag: "5XEetzMP/yVlda1FS00Ju9+oLWw="
 last_modified: Sat, 05 Dec 2026 08:44:52 GMT
 learn_updated_at: 2026-12-05T08:32:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/defender-endpoint/device-health-sensor-health-os
-sha256: f08775e6edd37470256e7efaa4c6b5e57bbac695ea61597f1def3abf4bc55265
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: 02cd295cb832a0be25872aac0c68197bd531cdcf4780302940e73508006e09c0
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Device health sensor health and OS report in Microsoft Defender for Endpoint - Microsoft Defender for Endpoint
 
@@ -20,7 +20,7 @@ For Windows Server 2012 R2 and Windows Server 2016 to appear in device health re
 
 In the Microsoft Defender portal, select **Reports**, and then open **Device health and compliance**.
 
-- The **Sensor health & OS** tabprovides general operating system information, divided into three cards that display the following device attributes:
+- The **Sensor health & OS** tab provides general operating system information, divided into three cards that display the following device attributes:
     - Sensor health card
     - Operating systems and platforms card
     - Windows versions card

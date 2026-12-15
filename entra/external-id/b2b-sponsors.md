@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/entra/external-id/b2b-sponsors
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "cAxC65NQVsjdDWhbnQNMju0bU5s="
+etag: "PbRpcr8kcVZApQbQWm98QfLoeYU="
 last_modified: Sat, 05 Dec 2026 09:00:56 GMT
 learn_updated_at: 2026-04-24T22:07:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/external-id/b2b-sponsors
 sha256: 5aeb60ef087e74505ad30cc70ccd695d74452b3915f3b19b6ea5296efc72b5d1
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Add sponsors to a guest user in the Microsoft Entra admin center - External ID - Microsoft Entra External ID
 

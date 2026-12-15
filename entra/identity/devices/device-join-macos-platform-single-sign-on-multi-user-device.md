@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/entra/identity/devices/device-join-macos-platform-single-sign-on-multi-user-device
 read_on: 2026-12-14
 checked_on: 2026-12-14
-etag: "QEJ+ZT3Cm0vCsvozw3XWsFgbv90="
+etag: "Gass72a1sVH57GiHoN9aMAZlRxI="
 last_modified: Tue, 08 Dec 2026 09:57:52 GMT
 learn_updated_at: 2026-12-08T08:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/devices/device-join-macos-platform-single-sign-on-multi-user-device

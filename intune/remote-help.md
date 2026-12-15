@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/intune/remote-help
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "Jtm3BTtWQeDtWzli6e0l1PZqno0="
+etag: "XQeGqdVvelibpXfjWmwv+9pmtZY="
 last_modified: Fri, 04 Dec 2026 02:36:24 GMT
 learn_updated_at: 2026-11-17T18:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/remote-help/
 sha256: 2f154e3616dc9fe047a2623444f9f1a7367e472c8cd8899c5621b8f761c2d5c8
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Use Remote Help to Assist Users Authenticated by your Organization - Microsoft Intune
 

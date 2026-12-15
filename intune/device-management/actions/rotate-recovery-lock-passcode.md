@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/intune/device-management/actions/rotate-recovery-lock-passcode
 read_on: 2026-12-14
 checked_on: 2026-12-14
-etag: "iWbFIuX8+2YXRD2HUjg0j81RFLE="
+etag: "l2I3xJYBoWxxr1Lz3lvvhe1oPBU="
 last_modified: Fri, 04 Dec 2026 08:29:26 GMT
 learn_updated_at: 2026-09-28T17:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/device-management/actions/rotate-recovery-lock-passcode

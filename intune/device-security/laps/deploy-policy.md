@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/intune/device-security/laps/deploy-policy
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "KqmvLSgT3mpo3sv0Pen35EGqDJE="
+etag: "xrGpVTvJyCkPSNUBX+iDJqjLI7s="
 last_modified: Fri, 04 Dec 2026 09:58:14 GMT
 learn_updated_at: 2026-11-20T23:35:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/device-security/laps/deploy-policy
 sha256: 155000f38a13b85f4c469758995c44fff59d941c25fd383da597f48ad2eebfd9
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Deploy Intune Policies to Manage Windows LAPS - Microsoft Intune
 

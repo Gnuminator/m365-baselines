@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/intune/device-configuration/overview
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "eEPO8EeBto+MSGiN/20LGJoN3A0="
+etag: "prA7BznyfBbntRE7hgZ9t6UTCow="
 last_modified: Fri, 04 Dec 2026 05:57:35 GMT
 learn_updated_at: 2026-09-23T22:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/device-configuration/overview
 sha256: 5e3e06ad5a061e45cc10e45e6f0bcdbb56787064e6b02538061f58b747853463
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Device features and settings in Microsoft Intune - Microsoft Intune
 

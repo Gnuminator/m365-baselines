@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/intune/whats-new/in-development
 read_on: 2026-12-14
 checked_on: 2026-12-14
-etag: "/12ljuF2vTjF03NJWr6x5GLSECA="
+etag: "biEyRSthr+1MrHSCOEKichKnTqc="
 last_modified: Fri, 04 Dec 2026 03:09:56 GMT
 learn_updated_at: 2026-12-01T18:35:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/whats-new/in-development

@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/intune/app-management/deployment/add-lob-macos
 read_on: 2026-12-14
 checked_on: 2026-12-14
-etag: "br4F7PYcgree76ld8BEAyzHqXUc="
+etag: "8tclLg6ugbNesSt1Nu7tE4HYK/g="
 last_modified: Fri, 04 Dec 2026 03:08:47 GMT
 learn_updated_at: 2026-11-12T23:35:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/app-management/deployment/add-lob-macos

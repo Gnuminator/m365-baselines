@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/intune/fundamentals/role-based-access-control/multi-admin-approval-graph-api
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "CqhvDCBKVJbdUAA6I7GKDchkP6g="
+etag: "OtcFtjJ64bO7tSb0OLa8Ul7Jbe4="
 last_modified: Fri, 04 Dec 2026 03:21:01 GMT
 learn_updated_at: 2026-08-06T22:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/fundamentals/role-based-access-control/multi-admin-approval-graph-api
 sha256: 82609410952b4617aa79c2321264f5eda5e57b28b5a23a929ae9a161f16ae8ef
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Use Multi Admin Approval with the Microsoft Graph API - Microsoft Intune
 

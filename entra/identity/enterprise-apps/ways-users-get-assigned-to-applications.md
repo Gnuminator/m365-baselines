@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/entra/identity/enterprise-apps/ways-users-get-assigned-to-applications
 read_on: 2026-12-14
 checked_on: 2026-12-14
-etag: "dNTIqY6jCAJuohQi7ijD70yiSl0="
+etag: "FHSU6Prkx1PSjOwAVmY1CDR1M3w="
 last_modified: Mon, 07 Dec 2026 09:55:16 GMT
 learn_updated_at: 2026-12-07T08:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/enterprise-apps/ways-users-get-assigned-to-applications

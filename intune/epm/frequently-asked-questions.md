@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/intune/epm/frequently-asked-questions
 read_on: 2026-12-14
 checked_on: 2026-12-14
-etag: "1EPSa6FMeT0PW6v369MZrBU0va8="
+etag: "M7UpmmLc7Yh48xpYzZ/USzN2Hlc="
 last_modified: Fri, 04 Dec 2026 08:29:52 GMT
 learn_updated_at: 2026-07-01T22:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/epm/frequently-asked-questions

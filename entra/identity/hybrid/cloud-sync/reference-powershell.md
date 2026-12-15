@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/entra/identity/hybrid/cloud-sync/reference-powershell
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "G8cIVPxQSDtdtOKmLll4zsN0mIQ="
+etag: "yj7lDmqzXMN7h7beX+LxnXR/nnw="
 last_modified: Tue, 08 Dec 2026 12:54:27 GMT
 learn_updated_at: 2026-12-08T08:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/hybrid/cloud-sync/reference-powershell
 sha256: f3b3db02d6892fa8bce42092020ca229d762c5d8304072383ec33572529f4052
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # AADCloudSyncTools PowerShell module for Microsoft Entra Cloud Sync - Microsoft Entra ID
 

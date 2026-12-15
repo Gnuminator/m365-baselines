@@ -1,12 +1,12 @@
 ---
 source: https://learn.microsoft.com/intune/device-enrollment/apple/setup-automated-macos
-read_on: 2026-12-14
-checked_on: 2026-12-14
-etag: "/7r9rPecoxPvtO00/LzaYutp6FE="
+read_on: 2026-12-15
+checked_on: 2026-12-15
+etag: "7PuoX83SKztXZVB8WWquTVpkJRw="
 last_modified: Fri, 04 Dec 2026 04:38:52 GMT
 learn_updated_at: 2026-11-12T23:35:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/device-enrollment/apple/setup-automated-macos
-sha256: db412020409880b66ba9291115e8c4d107c407deb3b69143264bcf73f04f2ebd
+sha256: c5773a174da9f16edc34aaf4e7d14a60f0c9cea1f9660f93678bcaed514b214b
 fetcher: baseline_fetch/2
 licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
@@ -152,7 +152,7 @@ This article reflects the updated policy creation experience (**Enrollment progr
     1. Enter your department information so that users know who to contact for support:
         - **Department Name**: This name appears when device users select **About Configuration** during activation.
         - **Department Phone**: This phone number appears when device users select **Need Help** during activation.
-    2. Select the Setup Assistant screens you want to show or hide during device setup. For a description of all screens, see Setup Assistant screen reference(in this article). Your options:
+    2. Select the Setup Assistant screens you want to show or hide during device setup. For a description of all screens, see Setup Assistant screen reference (in this article). Your options:
         - **Hide**: The screen doesn't appear to users during device setup. After device setup, the user can go to their device settings to set up the feature.
         - **Show**: The screen appears to users during device setup. The user can still skip screens that don't require immediate action. After device setup, the user can go to their device settings to set up the feature.
 16. Select **Next**.

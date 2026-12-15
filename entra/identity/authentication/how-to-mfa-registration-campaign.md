@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/entra/identity/authentication/how-to-mfa-registration-campaign
 read_on: 2026-12-14
 checked_on: 2026-12-14
-etag: "BgMOBD/Wa/DEnuXBfLtsALahzZI="
+etag: "fnRVQiWSCYudDPMpzGlaVdBXpX0="
 last_modified: Thu, 10 Dec 2026 00:01:07 GMT
 learn_updated_at: 2026-12-09T23:39:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/authentication/how-to-mfa-registration-campaign

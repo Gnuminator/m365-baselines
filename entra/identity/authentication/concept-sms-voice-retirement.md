@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/entra/identity/authentication/concept-sms-voice-retirement
 read_on: 2026-12-14
 checked_on: 2026-12-14
-etag: "sxc6F5hTWsPrFDccfR2eKHqZyMU="
+etag: "T+eWcdfwQH8fZHRlgPOgSgkqW3I="
 last_modified: Mon, 07 Dec 2026 23:35:21 GMT
 learn_updated_at: 2026-12-07T23:33:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/authentication/concept-sms-voice-retirement

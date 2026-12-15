@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/entra/global-secure-access/reference-current-known-limitations
 read_on: 2026-12-14
 checked_on: 2026-12-14
-etag: "2G/P59K82rQzHcfT73O24b4y+dc="
+etag: "B4+OXIaNqtUMPP6ySRSboj992pE="
 last_modified: Sat, 05 Dec 2026 09:07:30 GMT
 learn_updated_at: 2026-12-05T08:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/global-secure-access/reference-current-known-limitations

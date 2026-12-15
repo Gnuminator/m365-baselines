@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/entra/identity/hybrid/connect/tshoot-connect-sync-errors
 read_on: 2026-12-14
 checked_on: 2026-12-14
-etag: "PozL08eCKk4Xj/AXi9JjFuU2mlQ="
+etag: "mztmwLSE2r+qwt3HKwyYFzOzRKU="
 last_modified: Tue, 08 Dec 2026 12:08:20 GMT
 learn_updated_at: 2026-12-08T08:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/hybrid/connect/tshoot-connect-sync-errors

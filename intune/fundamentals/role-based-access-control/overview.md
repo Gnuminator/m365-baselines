@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/intune/fundamentals/role-based-access-control/overview
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "qpnayseQZVPT5td93oOFCBtj3J4="
+etag: "8REwIbd2Q/30NTaUhpr5eSCmSpE="
 last_modified: Fri, 04 Dec 2026 05:00:33 GMT
 learn_updated_at: 2026-05-21T12:36:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/fundamentals/role-based-access-control/overview
 sha256: 37c62cbbe6978da64cd81373be7fa2bf211258862f2fbed8e2e729688f291b64
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Role-based access control (RBAC) with Microsoft Intune - Microsoft Intune
 

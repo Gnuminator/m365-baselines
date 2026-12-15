@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/defender-endpoint/edr-in-block-mode
 read_on: 2026-12-14
 checked_on: 2026-12-14
-etag: "eUqTbK7FxTqZQe/ZdZwYWKb1Kd0="
+etag: "7cgDlLsuQX5NkNIqxaHhKohxN3E="
 last_modified: Fri, 04 Dec 2026 03:43:40 GMT
 learn_updated_at: 2026-11-17T23:36:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/defender-endpoint/edr-in-block-mode

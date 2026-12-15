@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/intune/device-enrollment/apple/manage-devices-tokens-apple
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "Fi1OhNFBI4wXMuxhzkNPDGim3Xs="
+etag: "fOTq7c7nHALaBYL4axrgjujCoG0="
 last_modified: Fri, 04 Dec 2026 08:29:16 GMT
 learn_updated_at: 2026-11-12T23:35:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/device-enrollment/apple/manage-devices-tokens-apple
 sha256: 52b8371b01983fb07fc0dd2cc9b1a332b702161efa13573eb254070cfd8b8188
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Manage Apple mobile devices and tokens in Intune - Microsoft Intune
 

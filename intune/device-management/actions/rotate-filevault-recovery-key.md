@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/intune/device-management/actions/rotate-filevault-recovery-key
 read_on: 2026-12-14
 checked_on: 2026-12-14
-etag: "ltm3V/qRM2olopfgKOCkktpt1Vc="
+etag: "mL6Id66zcZMlgB4zPLLzvOWyMQ8="
 last_modified: Fri, 04 Dec 2026 05:44:23 GMT
 learn_updated_at: 2026-09-28T17:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/device-management/actions/rotate-filevault-recovery-key

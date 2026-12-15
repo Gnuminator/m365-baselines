@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/azure/azure-resource-manager/management/azure-subscription-service-limits
 read_on: 2026-12-14
 checked_on: 2026-12-14
-etag: "D/GwLTA40F8L/DyvApBCiyrPtPY="
+etag: "Jb0PyKqoWtzjHeDDBkP730Qi1Gc="
 last_modified: Fri, 11 Dec 2026 23:18:17 GMT
 learn_updated_at: 2026-09-29T05:17:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/azure/azure-resource-manager/management/azure-subscription-service-limits

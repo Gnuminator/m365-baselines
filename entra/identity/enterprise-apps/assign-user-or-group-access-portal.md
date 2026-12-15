@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/entra/identity/enterprise-apps/assign-user-or-group-access-portal
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "nngNYBNeQh7D2P5U9CmtfNbFv5w="
+etag: "9JdPObDY9LdfXh5SYiE0UaPGdEc="
 last_modified: Mon, 07 Dec 2026 08:36:36 GMT
 learn_updated_at: 2026-12-07T08:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/enterprise-apps/assign-user-or-group-access-portal
 sha256: feaa199ee5fe28d0caf09df1a798068e82954d9bc55f6e8072a8e2fbd07091bc
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Manage users and groups assignment to an application - Microsoft Entra ID
 

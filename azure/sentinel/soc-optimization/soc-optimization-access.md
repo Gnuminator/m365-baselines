@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/azure/sentinel/soc-optimization/soc-optimization-access
 read_on: 2026-12-14
 checked_on: 2026-12-14
-etag: "5lr+bdSTNOWO5hJVSYvgauGb10Y="
+etag: "3K5Df2/CyjkAgDxSQC8BJfG33Gw="
 last_modified: Mon, 14 Dec 2026 09:16:17 GMT
 learn_updated_at: 2026-12-05T08:32:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/azure/sentinel/soc-optimization/soc-optimization-access

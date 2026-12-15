@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/entra/id-governance/entitlement-management-access-package-auto-assignment-policy
 read_on: 2026-12-14
 checked_on: 2026-12-14
-etag: "qz5CG7JobiEc96ny/25+fQKnRcs="
+etag: "mRvkwVXq+POMOw8tRpMjeaSY8fw="
 last_modified: Sat, 05 Dec 2026 08:55:00 GMT
 learn_updated_at: 2026-10-09T17:41:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/id-governance/entitlement-management-access-package-auto-assignment-policy

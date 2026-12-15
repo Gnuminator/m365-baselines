@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/defender-office-365/quarantine-end-user
-read_on: 2026-12-12
-checked_on: 2026-12-12
-etag: "gqqPyhsFb2/7W2KLHHfojGF11q4="
+read_on: 2026-12-15
+checked_on: 2026-12-15
+etag: "Gx1ujSRAdgTRopuK30wLD8YZuww="
 last_modified: Sat, 05 Dec 2026 09:23:07 GMT
 learn_updated_at: 2026-12-05T08:32:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/defender-office-365/quarantine-end-user
-sha256: 1bf28992f42baf37984feec56e5252ce9421e0bc00e674cc14fc64607d2e9b4b
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: f99c14e1043df3f3cfb09b0f8e0e95b8cc9b35428bed643c57f47467e648919e
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Find and release quarantined messages as a user - Microsoft Defender for Office 365
 
@@ -177,7 +177,7 @@ To view the details of a quarantined message, perform the following steps:
 
 In the details flyout that opens, the following information is available:
 
-- **Quarantine details**section:
+- **Quarantine details** section:
     - **Received**: The date/time when the message was received.
     - **Expires**: The date/time when the message is automatically and permanently deleted from quarantine.
     - **Subject**
@@ -197,7 +197,7 @@ In the details flyout that opens, the following information is available:
         - Admin released: The value is **Admin**.
         - System released: The value is **System**.
         - Other: The default value is **Admin**.
-- **Email details**section:
+- **Email details** section:
     - **Sender address**
     - **Time received**
     - **Network message ID**
@@ -466,13 +466,13 @@ On the **Teams messages** tab, select the quarantined message by clicking anywhe
 
 In the details flyout that opens, the following information is available:
 
-- **Quarantine details**section: Includes quarantine reason, expiry date, quarantine policy type, and other information.
+- **Quarantine details** section: Includes quarantine reason, expiry date, quarantine policy type, and other information.
     - **Expires**
     - **Time received**
     - **Quarantine reason**
     - **Release status**
     - **Policy type**
-- **Message details**section: Includes date and time of the message sent, the sender address, Teams message ID, and the list of recipients.
+- **Message details** section: Includes date and time of the message sent, the sender address, Teams message ID, and the list of recipients.
     - **Sender address**
     - **Time received**
     - **Recipients**

@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/defender-xdr/manage-incidents
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "OLEc2X61V3jovANpWhaDw9W/x34="
+etag: "UjzZU93iHfxb00afuRTsLQo8Spc="
 last_modified: Sat, 05 Dec 2026 08:37:57 GMT
 learn_updated_at: 2026-12-05T08:32:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/defender-xdr/manage-incidents
 sha256: 66c0504f9d026c984eb7e2bf10b462cae3dc0379a64827bd9c3d494c9f4bd08b
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Manage incidents in the Microsoft Defender portal (legacy) - Microsoft Defender XDR
 

@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/entra/identity/hybrid/connect/concept-azure-ad-connect-sync-declarative-provisioning-expressions
 read_on: 2026-12-14
 checked_on: 2026-12-14
-etag: "c18Xa8h4Trc+vYIdj/BwuU0r4Sk="
+etag: "o44WjJbOPVg2coFJgrw1r+Fdo4U="
 last_modified: Tue, 08 Dec 2026 19:52:42 GMT
 learn_updated_at: 2026-12-08T08:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/hybrid/connect/concept-azure-ad-connect-sync-declarative-provisioning-expressions

@@ -2,9 +2,9 @@
 source: https://learn.microsoft.com/defender-xdr/advanced-hunting-link-to-incident
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "takr0qRXcLSP1uUuKdA3QMc8Wd4="
-last_modified: Mon, 14 Dec 2026 13:40:29 GMT
-learn_updated_at: 2026-12-14T08:35:00.0000000Z
+etag: "/JYfMtatgv5nczGcbv+lNrDDHwU="
+last_modified: Sat, 05 Dec 2026 09:23:33 GMT
+learn_updated_at: 2026-12-05T08:32:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/defender-xdr/advanced-hunting-link-to-incident
 sha256: 513d0224ceaf73af63d8a7e166a001bc355bdd08be5c2b3a3f1faccf17cafb86
 fetcher: baseline_fetch/2

@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/microsoft-365/admin/manage/assign-licenses-to-users
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "c/yerggSFo2muNjQIEFymeSR6GQ="
+etag: "7V5id3ZMJ6Wd61uqnReT9MX13Tg="
 last_modified: Fri, 04 Dec 2026 02:34:42 GMT
 learn_updated_at: 2026-06-30T21:07:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/microsoft-365/admin/manage/assign-licenses-to-users?view=o365-worldwide
 sha256: ab3b7dc322f309cef2dfb13dc30e64af2a8987fc9240b2251e3f663b2668b457
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Assign or unassign licenses for users in the Microsoft 365 admin center - Microsoft 365 admin
 

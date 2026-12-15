@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/entra/global-secure-access/how-to-configure-per-app-access
 read_on: 2026-12-14
 checked_on: 2026-12-14
-etag: "6Z1NTuuDjVLtoIrHvzrBP3eJwSE="
+etag: "OBwWogdjFTwvQJno24+Wj2cCGtc="
 last_modified: Sat, 05 Dec 2026 09:07:48 GMT
 learn_updated_at: 2026-07-23T22:36:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/global-secure-access/how-to-configure-per-app-access

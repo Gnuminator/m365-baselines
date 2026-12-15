@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/defender-endpoint/mde-planning-guide
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "gKBYxOB4qoyqSXIFbo6S2d+AwBM="
+etag: "wOvpBqedOP7+1l0QRobClq54w/Q="
 last_modified: Mon, 14 Dec 2026 09:00:44 GMT
 learn_updated_at: 2026-12-14T08:35:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/defender-endpoint/mde-planning-guide

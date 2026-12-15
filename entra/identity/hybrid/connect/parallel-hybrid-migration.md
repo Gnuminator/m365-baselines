@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/entra/identity/hybrid/connect/parallel-hybrid-migration
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "UqAExgqVLGoZsQ4FnH4kkQdHsA0="
+etag: "TwCkkyj7MMbE0d3pemhDrLYG0Lo="
 last_modified: Sat, 05 Dec 2026 09:54:15 GMT
 learn_updated_at: 2026-02-26T18:16:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/hybrid/connect/parallel-hybrid-migration
 sha256: e5639ac86174424c1d467c01336647cd7c60a0ebec1cbbf3c733e7456bcaba7e
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Multi-organizational on-premises Exchange mailbox migration for Hosters using Microsoft Entra Connect - Microsoft Entra ID
 

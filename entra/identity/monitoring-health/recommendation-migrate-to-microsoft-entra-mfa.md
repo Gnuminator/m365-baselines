@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/entra/identity/monitoring-health/recommendation-migrate-to-microsoft-entra-mfa
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "RdS2De5aJCjxY4RohK9ORMfngss="
+etag: "J+pqYRLliUv4vvxMDjtF2azk+Mg="
 last_modified: Mon, 07 Dec 2026 09:56:00 GMT
 learn_updated_at: 2026-12-07T08:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/monitoring-health/recommendation-migrate-to-microsoft-entra-mfa
 sha256: 728784cd136e232f330cb51081f62c20addd88b1761ed7a6d1f9514527bc7b8c
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Recommendation to migrate to Microsoft Entra MFA - Microsoft Entra ID
 

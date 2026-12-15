@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/intune/device-management/actions/locate
 read_on: 2026-12-14
 checked_on: 2026-12-14
-etag: "OGG3c/qYI8i11I2f65bsqyu/efI="
+etag: "2OgjK9FuN++3oDvF7Z3TI4RgtnU="
 last_modified: Fri, 04 Dec 2026 02:56:20 GMT
 learn_updated_at: 2026-09-28T17:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/device-management/actions/locate

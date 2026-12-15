@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/entra/identity/authentication/how-to-synced-passkeys
 read_on: 2026-12-14
 checked_on: 2026-12-14
-etag: "ojslnSLjKPe94YBGi1pr8JVLE4U="
+etag: "u5IC+M0XaP+jjSKejZcnkx4+LtI="
 last_modified: Sat, 05 Dec 2026 09:53:02 GMT
 learn_updated_at: 2026-07-06T17:36:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/authentication/how-to-synced-passkeys

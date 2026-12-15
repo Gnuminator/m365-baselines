@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/defender-office-365/remediate-malicious-email-delivered-office-365
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "3Q5IAk+4FK7h+FRV/48mQH0DZ4s="
+etag: "t1TdJyiYoMF2tSvkrjHVy0bKHdE="
 last_modified: Sat, 05 Dec 2026 09:23:07 GMT
 learn_updated_at: 2026-12-05T08:32:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/defender-office-365/remediate-malicious-email-delivered-office-365
 sha256: a8dabac447f35b9c12c8a213ba487ce7f920a39b9c3cfef7a79fe5c7d2850982
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Remediate malicious email that was delivered in Office 365 - Microsoft Defender for Office 365
 

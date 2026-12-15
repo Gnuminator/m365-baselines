@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/defender-xdr/security-copilot-and-defender-threat-intelligence
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "gX9toYDoHkVgnbuIZ6nYD0jDXCo="
+etag: "YFy1PedGpSmi9KnkaoYXYxgRhrg="
 last_modified: Sat, 05 Dec 2026 09:24:04 GMT
 learn_updated_at: 2026-12-05T08:32:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/defender-xdr/security-copilot-and-defender-threat-intelligence
 sha256: eee7b9c4d728e5aa57821740ebd3e5f9acfab39b1c12f5d375f94e313917e54d
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Use Microsoft Security Copilot for threat intelligence - Microsoft Defender XDR
 

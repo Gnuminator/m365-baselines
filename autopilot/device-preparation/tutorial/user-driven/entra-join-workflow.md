@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/autopilot/device-preparation/tutorial/user-driven/entra-join-workflow
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "pgIJFYXaSgbyy2/N6saX+ReYx8w="
+etag: "5FpSy63TlDu4BANZoTMW7hFQeKA="
 last_modified: Fri, 04 Dec 2026 18:50:52 GMT
 learn_updated_at: 2026-08-27T17:37:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/autopilot/device-preparation/tutorial/user-driven/entra-join-workflow
 sha256: ab757deddce2790debe84d16768efeffba760b81b73488b75b1f9a495647fa12
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Overview for Windows Autopilot device preparation user-driven Microsoft Entra join in Intune
 

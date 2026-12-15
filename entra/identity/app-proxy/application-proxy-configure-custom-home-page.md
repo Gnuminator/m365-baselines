@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/entra/identity/app-proxy/application-proxy-configure-custom-home-page
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "3BcV0ZE6H1sQqJcgwQLEARw/05Q="
+etag: "JhVKXTMXdgXy6xwbR52R/eleA64="
 last_modified: Sat, 05 Dec 2026 09:52:41 GMT
 learn_updated_at: 2026-05-01T07:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/app-proxy/application-proxy-configure-custom-home-page
 sha256: 71b50677c7b95e3f4dfba2df8cc8eb47aae3ae348c36c61aa96cfcd4cc84268c
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Custom home page for published apps using Microsoft Entra application proxy - Microsoft Entra ID
 

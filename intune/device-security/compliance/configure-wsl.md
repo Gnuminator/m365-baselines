@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/intune/device-security/compliance/configure-wsl
 read_on: 2026-12-14
 checked_on: 2026-12-14
-etag: "1FvEuoTbVO0qdH3vBrhn63eTTko="
+etag: "pGFjLSVgqOjguvDR8ivEDd76iZs="
 last_modified: Fri, 04 Dec 2026 08:29:31 GMT
 learn_updated_at: 2026-07-01T22:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/device-security/compliance/configure-wsl

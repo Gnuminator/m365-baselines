@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/entra/identity/app-proxy/application-proxy-faq
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "AFLukYJty0iFc47seKnRQrTAH/Y="
+etag: "4vm0lXoJqitkoruzgFgMyEBp0p0="
 last_modified: Sat, 05 Dec 2026 09:14:24 GMT
 learn_updated_at: 2026-11-09T23:39:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/app-proxy/application-proxy-faq
 sha256: d2779e9d6c3710e271ee8c13bf57d509cf3f3379a2b1480dac59ee5e1d8914e9
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Microsoft Entra application proxy frequently asked questions - Microsoft Entra ID
 

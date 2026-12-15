@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/entra/workload-id/workload-identity-federation-config-app-trust-managed-identity
 read_on: 2026-12-14
 checked_on: 2026-12-14
-etag: "FJVahneRSLajN5Q7DK/xC2HvZ4I="
+etag: "CWfETQmYu7fCYkpCS9QWYQzUb+U="
 last_modified: Sat, 05 Dec 2026 08:45:50 GMT
 learn_updated_at: 2026-09-29T17:33:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/workload-id/workload-identity-federation-config-app-trust-managed-identity

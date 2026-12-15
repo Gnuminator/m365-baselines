@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/defender-cloud-apps/app-onboarding
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "420/DqiXMRnlQX7Q2YJ7p+Zvrb0="
+etag: "aJXCQPvKdIBjBFK9Z1qHFhNTF9A="
 last_modified: Mon, 14 Dec 2026 13:37:53 GMT
 learn_updated_at: 2026-12-14T08:35:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/defender-cloud-apps/app-onboarding

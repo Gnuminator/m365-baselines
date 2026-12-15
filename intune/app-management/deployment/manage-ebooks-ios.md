@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/intune/app-management/deployment/manage-ebooks-ios
-read_on: 2026-12-12
-checked_on: 2026-12-12
-etag: "NBgUraDV8L3KCW+lZerkznI7KsE="
+read_on: 2026-12-15
+checked_on: 2026-12-15
+etag: "z7PtpNTrv2LWtxL7SqNC7tUxbxg="
 last_modified: Fri, 04 Dec 2026 21:39:17 GMT
 learn_updated_at: 2026-11-12T23:35:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/app-management/deployment/manage-ebooks-ios
-sha256: 6f6b91fec77bc0852553b83523b3b5abc26e59316d4b16a1147d30ec45cb5f37
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: 09f119280ec7e3f4e53f0af9a298e6291baf5378a240a49e29d3006f68bb1f4a
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Manage Volume-Purchased iOS/iPadOS eBooks - Microsoft Intune
 
@@ -43,7 +43,7 @@ Before you start, get a VPP token from Apple and upload it to your Intune accoun
 1. Sign in to the [Microsoft Intune admin center](https://go.microsoft.com/fwlink/?linkid=2109431).
 2. Select **Tenant administration** &gt; **Connectors and tokens** &gt; **Apple VPP tokens**.
 3. On the list of VPP tokens pane, select **Create**.
-4. On the **New VPP Token**pane, specify the following information:
+4. On the **New VPP Token** pane, specify the following information:
     - **VPP token file** - Make sure you sign in to [Apple Business Manager](https://business.apple.com/) or [Apple School Manager](https://school.apple.com/). Note these services were previously known as Apple's volume purchase program for business or the Apple volume purchase program for education. Then, download the Apple location/VPP token for your account and select it in Intune.
     - **Apple Account** - Enter the Apple Account of the account associated with the volume-purchase program.
     - **Type of VPP account** - Choose from **Business** or **Education**.

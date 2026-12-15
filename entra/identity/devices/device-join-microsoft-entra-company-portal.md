@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/entra/identity/devices/device-join-microsoft-entra-company-portal
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "Jhh2bJug8gUgacCeMIzq6tNNV7E="
+etag: "7hl/w86H8i+R20xq+seIP5FTtdc="
 last_modified: Tue, 08 Dec 2026 08:49:08 GMT
 learn_updated_at: 2026-12-08T08:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/devices/device-join-microsoft-entra-company-portal
 sha256: 0f14fdf857f354b313d8685064a0f9f71cb92132baf8a4d8d173b62ed3e2354f
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Join a Mac device with Microsoft Entra ID using Company Portal - Microsoft Entra ID
 

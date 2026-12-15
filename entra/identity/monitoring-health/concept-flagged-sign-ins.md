@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/entra/identity/monitoring-health/concept-flagged-sign-ins
 read_on: 2026-12-14
 checked_on: 2026-12-14
-etag: "noHbUTOEsovn73h1Na279f0qHto="
+etag: "2iEgZ0iKPo7ql/sln3LzMYkgfOQ="
 last_modified: Sat, 05 Dec 2026 09:54:31 GMT
 learn_updated_at: 2026-02-26T06:11:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/monitoring-health/concept-flagged-sign-ins

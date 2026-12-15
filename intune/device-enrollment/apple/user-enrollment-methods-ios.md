@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/intune/device-enrollment/apple/user-enrollment-methods-ios
 read_on: 2026-12-14
 checked_on: 2026-12-14
-etag: "9PpLxWPpIIlYdG4uWUpm701p5wQ="
+etag: "0UN9RHBf+aivgLTrHZvuRDoVJYg="
 last_modified: Mon, 14 Dec 2026 19:50:59 GMT
 learn_updated_at: 2026-12-14T18:35:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/device-enrollment/apple/user-enrollment-methods-ios

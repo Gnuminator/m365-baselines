@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/intune/device-updates/windows
 read_on: 2026-12-14
 checked_on: 2026-12-14
-etag: "rT3Qz/U0p2irq2DRBROW2s2hUBg="
+etag: "4PZAZou4uTYzoIk2hpr4qHez7CA="
 last_modified: Fri, 04 Dec 2026 04:30:36 GMT
 learn_updated_at: 2026-04-09T22:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/device-updates/windows/

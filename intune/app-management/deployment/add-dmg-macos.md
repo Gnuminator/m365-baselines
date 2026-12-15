@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/intune/app-management/deployment/add-dmg-macos
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "9k/RBt+pK0dI8c2/CAv43a99o8U="
+etag: "hcUxO2hoyUFikolXKaFtp2T1EpE="
 last_modified: Fri, 04 Dec 2026 03:29:56 GMT
 learn_updated_at: 2026-11-12T23:35:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/app-management/deployment/add-dmg-macos
 sha256: d46a6e562da3dffa5bda1b032f9eb5bdda9ff187c0fa41d4d6900b973ef376c2
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Add a macOS DMG App to Microsoft Intune - Microsoft Intune
 

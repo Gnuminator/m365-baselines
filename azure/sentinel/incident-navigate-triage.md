@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/azure/sentinel/incident-navigate-triage
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "fPj/QlXvnKQ1qV7Dt6Oq8aU/u78="
+etag: "9XMsX/JgyV/52SgOtPCiwP3m+Ts="
 last_modified: Sat, 05 Dec 2026 09:20:12 GMT
 learn_updated_at: 2026-12-05T08:32:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/azure/sentinel/incident-navigate-triage
 sha256: b8ccd91efd37d9d4351ae2ca390f3edff3ddbee73cfa4dbdc79bd73a8825fd42
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Basic incident tasks for Microsoft Sentinel incidents in the Azure portal
 

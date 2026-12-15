@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/intune/app-management/deployment/add-microsoft-365-macos
 read_on: 2026-12-14
 checked_on: 2026-12-14
-etag: "ax3ofNMnpgivQCyxi6vTHDNTcPw="
+etag: "65bKInbZ8YrqrMwg2rjMMdYJUdQ="
 last_modified: Fri, 04 Dec 2026 04:43:50 GMT
 learn_updated_at: 2026-11-12T23:35:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/app-management/deployment/add-microsoft-365-macos

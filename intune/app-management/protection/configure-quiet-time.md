@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/intune/app-management/protection/configure-quiet-time
 read_on: 2026-12-14
 checked_on: 2026-12-14
-etag: "a6dfT2IyTW3h87r86JW9PCXqCdo="
+etag: "8iNEKTL/DCO2AE3uqM8TpvWOmTY="
 last_modified: Fri, 04 Dec 2026 02:51:45 GMT
 learn_updated_at: 2026-06-22T22:36:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/app-management/protection/configure-quiet-time

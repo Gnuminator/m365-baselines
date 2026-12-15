@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/windows/configuration/provisioning-packages/provisioning-create-package
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "loR6Nf6LaiXSWQN6OLzDgsOmwzc="
+etag: "RHskGmL4ogXrJmwBav1VZ+M5mbo="
 last_modified: Fri, 04 Dec 2026 03:18:17 GMT
 learn_updated_at: 2024-07-09T22:51:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/windows/configuration/provisioning-packages/provisioning-create-package
 sha256: 576eef8f9260550c8fb6781fc5a4a671a4d263722b5f2ceb1baf2334d1c9b332
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Create a provisioning package (advanced)
 

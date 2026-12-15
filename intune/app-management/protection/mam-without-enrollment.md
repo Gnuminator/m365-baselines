@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/intune/app-management/protection/mam-without-enrollment
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "gErKrAH65sQW0bwkV/AgsEg48Gk="
+etag: "qYP34iFdfvSAG7p3sYUOJHWkP98="
 last_modified: Fri, 04 Dec 2026 21:39:20 GMT
 learn_updated_at: 2026-11-30T18:35:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/app-management/protection/mam-without-enrollment
 sha256: bf3c2f46b9bfa5bdbb29f9a9f4d5b81998b74473256434e6cdbdfc7f36b281b0
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Mobile Application Management for Unenrolled Devices in Microsoft Intune - Microsoft Intune
 

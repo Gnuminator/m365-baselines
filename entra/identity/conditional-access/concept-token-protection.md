@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/entra/identity/conditional-access/concept-token-protection
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "40fww8zFDccu/Z0LcDdi+RNaHqc="
+etag: "gKsb6L9nJiZbeU5pLpb4SMOuNbs="
 last_modified: Sat, 05 Dec 2026 08:45:56 GMT
 learn_updated_at: 2026-08-20T17:35:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/conditional-access/concept-token-protection
 sha256: 985affba946709daa5ea3b021e5e5af070e8437cd38598952c415a9afa484533
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # How Token Protection Enhances Conditional Access Policies - Microsoft Entra ID
 

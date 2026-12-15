@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/azure/sentinel/investigate-cases
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "Pbta5hk7r5jIAZaBxTw6ON7PIm0="
+etag: "xRQe74xIZY8ToN2LfH+dk0u9tzw="
 last_modified: Sat, 05 Dec 2026 09:20:13 GMT
 learn_updated_at: 2026-12-05T08:32:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/azure/sentinel/investigate-cases
 sha256: cc5156e8c704e5295d2bd9238b73114f49e633408c669bb2691c36bddedbf6b0
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Investigate Incidents with Microsoft Sentinel (legacy)
 

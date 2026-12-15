@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/intune/device-enrollment/configure-chrome-enterprise-connector
 read_on: 2026-12-14
 checked_on: 2026-12-14
-etag: "CkbPrzQch6Yz3/KXtsSUVCWXG+E="
+etag: "JH56m4XPYz4Bj1AWh98xAiuBrtE="
 last_modified: Fri, 04 Dec 2026 21:45:15 GMT
 learn_updated_at: 2026-11-11T08:32:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/device-enrollment/configure-chrome-enterprise-connector

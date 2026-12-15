@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/entra/identity/role-based-access-control/admin-units-members-list
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "zSC5SNBA1L+7i+hKkYvt006HSu8="
+etag: "O/aCZInu/54ccsuTEhz3glv6V7I="
 last_modified: Sat, 05 Dec 2026 09:54:43 GMT
 learn_updated_at: 2026-02-19T23:10:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/role-based-access-control/admin-units-members-list
 sha256: 5439df0c4cf21090fa2fe631107a967dcb203136e54c747dee05bed67c59aa49
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # List users, groups, or devices in an administrative unit - Microsoft Entra ID
 

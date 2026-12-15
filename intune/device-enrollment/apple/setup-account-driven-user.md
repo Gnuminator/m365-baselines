@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/intune/device-enrollment/apple/setup-account-driven-user
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "ptDQRM0z7bUQq0bTaANeqGz/qH8="
+etag: "QE/pDk37D7ixU37t4umBkz0v4YQ="
 last_modified: Fri, 04 Dec 2026 09:26:26 GMT
 learn_updated_at: 2026-11-12T08:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/device-enrollment/apple/setup-account-driven-user
 sha256: 7f9a8086c463fabb53a015e2e88c887989489348591463426be9d8ca77196726
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Set up Account Driven Apple User Enrollment - Microsoft Intune
 

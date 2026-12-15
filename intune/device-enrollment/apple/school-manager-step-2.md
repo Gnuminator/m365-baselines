@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/intune/device-enrollment/apple/school-manager-step-2
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "nNWVb9hN5Q2m9xtNvgS7q0PZTBE="
+etag: "VOnNiahhDL9NfWmVTPDA0YrKZTI="
 last_modified: Fri, 04 Dec 2026 08:29:17 GMT
 learn_updated_at: 2026-11-12T23:35:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/device-enrollment/apple/school-manager-step-2
 sha256: 943b0990dbd676bfd38c675e223a4359c429eed09fa2a4dba9f74de099bdb087
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Apple School Manager - create enrollment policy - Microsoft Intune
 

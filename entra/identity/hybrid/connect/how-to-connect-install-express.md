@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/entra/identity/hybrid/connect/how-to-connect-install-express
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "tRa8/GNBH0zajGzo9+UKKkgCy6I="
+etag: "7rkRqSXnlKYMpDY0qRk6pQyA1d0="
 last_modified: Sat, 05 Dec 2026 09:54:08 GMT
 learn_updated_at: 2026-02-26T18:16:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/hybrid/connect/how-to-connect-install-express
 sha256: 4153319836798a4a716de1591a1f2364eeb0e87d8bf6516b851e6518524c0e6f
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Microsoft Entra Connect Sync: Get started by using express settings - Microsoft Entra ID
 

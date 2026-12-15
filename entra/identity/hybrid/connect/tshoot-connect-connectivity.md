@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/entra/identity/hybrid/connect/tshoot-connect-connectivity
 read_on: 2026-12-14
 checked_on: 2026-12-14
-etag: "s/SY1vWeRn69Wf/dZGQLz9g9neA="
+etag: "sGbKNgQhpoFH9O2OOdpGHv6lCGQ="
 last_modified: Sat, 05 Dec 2026 09:54:19 GMT
 learn_updated_at: 2026-03-19T17:21:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/hybrid/connect/tshoot-connect-connectivity

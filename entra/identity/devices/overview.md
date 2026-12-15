@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/entra/identity/devices/overview
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "+T8fEChXEGnPMHMTbo7jdjfaG8w="
+etag: "poWPI6ylEhmaMl9lwCr+h/2n3ng="
 last_modified: Tue, 08 Dec 2026 09:04:51 GMT
 learn_updated_at: 2026-12-08T08:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/devices/overview
 sha256: ed1c6a6a95da16a26e7b4dbc842a8f7384195862d86042c3b26f1f453ba0d04d
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # What is device identity in Microsoft Entra ID? - Microsoft Entra ID
 

@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/entra/identity/conditional-access/service-dependencies
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "UpTeoqOG9S9mnLTATBO6uj/g/yA="
+etag: "xGklTcHs2Mbd+gS6Dd5V1xJXnq8="
 last_modified: Sat, 05 Dec 2026 09:53:19 GMT
 learn_updated_at: 2026-05-13T17:41:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/conditional-access/service-dependencies
 sha256: 6df79a46a1c38a2d98b7e08d3b748441bf3586ed74fbe34e853e0ddcc834e567
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Conditional Access service dependencies - Microsoft Entra ID
 

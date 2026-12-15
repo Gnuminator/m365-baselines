@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/entra/identity/users/groups-create-rule
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "o0K3b+8Qbq+zByBeqLm1N+ogsO4="
+etag: "154y+DYUEaOOe5s5F0/mMPfVYRE="
 last_modified: Sat, 05 Dec 2026 09:47:51 GMT
 learn_updated_at: 2026-11-10T18:35:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/users/groups-create-rule
 sha256: c73a2c4b2435b8e10d6ede77420ed2fb21e1a07c2499b1e072cee5090cf7a39f
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Create or Edit a Dynamic Membership Group and Get Its Processing Status - Microsoft Entra ID
 

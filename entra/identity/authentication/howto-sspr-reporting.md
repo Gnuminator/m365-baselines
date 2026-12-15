@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/entra/identity/authentication/howto-sspr-reporting
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "6sBK/RQ/Jvig9n8Azmjwsw+4mvg="
+etag: "U6zcvFQ4osgYhjxIgP+p/rpmTqA="
 last_modified: Sat, 05 Dec 2026 09:53:06 GMT
 learn_updated_at: 2026-02-13T06:06:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/authentication/howto-sspr-reporting
 sha256: d343665f449f5f14198f041ebb8db2bff5256471134277c3730e8847baa2d81a
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Self-service password reset reports - Microsoft Entra ID
 

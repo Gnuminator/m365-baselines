@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/intune/device-configuration/templates/import-wifi-settings-windows
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "EU5cpA3ztqX2+jUpWEedNxjGVuc="
+etag: "TLaVM5NiiWYi6yZS/4R9Kr13UNc="
 last_modified: Fri, 04 Dec 2026 08:29:08 GMT
 learn_updated_at: 2026-11-15T23:38:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/device-configuration/templates/import-wifi-settings-windows
 sha256: 4ced3c79d887feb629367439ae22cc9ad49715cd33f536bf9a05031d34f3eac7
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Import Wi-Fi settings for Windows devices in Microsoft Intune - Microsoft Intune
 

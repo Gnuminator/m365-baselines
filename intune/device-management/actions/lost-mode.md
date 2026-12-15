@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/intune/device-management/actions/lost-mode
 read_on: 2026-12-14
 checked_on: 2026-12-14
-etag: "TJ2NQLfXSX39H0lY4Nnb5vkTWKM="
+etag: "28tKzCgHYCXcXDN21+IHyvjdaiY="
 last_modified: Fri, 04 Dec 2026 19:57:49 GMT
 learn_updated_at: 2026-09-28T17:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/device-management/actions/lost-mode

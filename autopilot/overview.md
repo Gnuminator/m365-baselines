@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/autopilot/overview
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "IzNpeaPWoEMuU+iaFr+5KAWSnOw="
+etag: "x+vTD3pV5ihg2B0OZSpTme0apH8="
 last_modified: Fri, 04 Dec 2026 07:24:02 GMT
 learn_updated_at: 2026-11-12T23:35:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/autopilot/overview
 sha256: 54974c8b7fefd32e83ca2d6671d38289ab8512b000ab5893771d0d025a468c9e
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Overview of Windows Autopilot
 

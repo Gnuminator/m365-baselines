@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/windows/configuration/provisioning-packages/provisioning-apply-package
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "xxjITOLS6tEhsQDdTF/IoS1rA/8="
+etag: "pH5quAT7WY0/whwb8nJavvCHCLw="
 last_modified: Fri, 04 Dec 2026 09:40:57 GMT
 learn_updated_at: 2024-07-09T22:51:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/windows/configuration/provisioning-packages/provisioning-apply-package
 sha256: b3653b51667dc2cc14e619de8c56fcdd0798426b8ef732bc5f7324504d01ab60
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Apply a provisioning package
 

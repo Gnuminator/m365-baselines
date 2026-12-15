@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/entra/identity/authentication/how-to-register-passkey
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "9idJza9ijUFeq2Kn5xxnJM30+70="
+etag: "6exmad0mn+undzWXzIKrwNgaJUM="
 last_modified: Mon, 07 Dec 2026 18:50:16 GMT
 learn_updated_at: 2026-12-07T18:41:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/authentication/how-to-register-passkey
 sha256: 81ef8dd6c7f027edd7ce47397a2a6238211619618b4d58257b226759ab2d18bd
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Register a synced passkey (FIDO2) - Microsoft Entra ID
 

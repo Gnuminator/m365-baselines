@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/intune/endpoint-analytics/app-reliability
 read_on: 2026-12-14
 checked_on: 2026-12-14
-etag: "Ej6P5XpXeZxv0IYLoW/vjkMFh/I="
+etag: "nWOlJVBVdbtCMU3kD6xPiouohus="
 last_modified: Fri, 04 Dec 2026 08:29:50 GMT
 learn_updated_at: 2026-04-16T16:28:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/endpoint-analytics/app-reliability

@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/entra/id-governance/privileged-identity-management/pim-email-notifications
 read_on: 2026-12-14
 checked_on: 2026-12-14
-etag: "4mvPdhrVNmaCMdWXobmVoAemaHE="
+etag: "HrqnSLrmS+Fb5EKYpxV5f+0Jmws="
 last_modified: Sat, 05 Dec 2026 09:51:21 GMT
 learn_updated_at: 2026-04-24T05:08:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/id-governance/privileged-identity-management/pim-email-notifications

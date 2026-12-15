@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/azure/sentinel/datalake/sentinel-mcp-use-tool-copilot-studio
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "ttBWjVjFxWdx2pbD7l9WGI1v1+M="
+etag: "P+xJA6xb4/gQ791Oakk3+QuBp1w="
 last_modified: Sat, 05 Dec 2026 09:20:06 GMT
 learn_updated_at: 2026-12-05T08:32:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/azure/sentinel/datalake/sentinel-mcp-use-tool-copilot-studio
 sha256: 1734ef0ad03141b9f50bc085d64b1d39cd06eebe182f26926b1c2b5182cfc2b2
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Add Microsoft Sentinel MCP tools to AI agents in Microsoft Copilot Studio - Microsoft Security
 

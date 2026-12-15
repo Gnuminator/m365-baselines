@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/entra/id-governance/entitlement-management-access-package-resources
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "k6UqK+ZkAaIv6syyR5mlX+qmJP0="
+etag: "KJ6Ux+RNFIuX0O/emCg1ZSFb4F4="
 last_modified: Sat, 05 Dec 2026 09:20:54 GMT
 learn_updated_at: 2026-10-06T17:42:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/id-governance/entitlement-management-access-package-resources
 sha256: f21ec28bfba94de712b835e6a2037700339f0830d074ea2234d9fc1482f1d8e1
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Change resource roles for an access package in entitlement management - Microsoft Entra ID Governance
 

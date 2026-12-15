@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/intune/app-management/deployment/add-lob-android
 read_on: 2026-12-14
 checked_on: 2026-12-14
-etag: "SHp6dyBpstGMQzaZs4q6kUe+LZI="
+etag: "mP7h5mM61f34K1MtxScYoJ902Kw="
 last_modified: Fri, 04 Dec 2026 04:50:29 GMT
 learn_updated_at: 2026-11-17T23:35:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/app-management/deployment/add-lob-android

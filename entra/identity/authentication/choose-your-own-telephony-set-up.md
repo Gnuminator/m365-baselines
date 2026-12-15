@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/entra/identity/authentication/choose-your-own-telephony-set-up
 read_on: 2026-12-14
 checked_on: 2026-12-14
-etag: "pBkZRgdg0jP9ODfzV6Mxj62R6Qs="
+etag: "POsTYoTG/syI3JOT4Lev1mZc7eo="
 last_modified: Sat, 12 Dec 2026 04:04:48 GMT
 learn_updated_at: 2026-12-11T23:42:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/authentication/choose-your-own-telephony-set-up
 sha256: 7cb4393a7b5fac6cc91ffd8ae2b7ce9c5bb9bbbac7db417e2ceee48f8e5d05c7
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Set up SMS and voice with your own telephony provider in the Microsoft Entra admin center (CYOT) - Microsoft Entra ID
 

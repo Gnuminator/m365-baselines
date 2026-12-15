@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/entra/identity/authentication/how-to-authentication-methods-manage
 read_on: 2026-12-14
 checked_on: 2026-12-14
-etag: "XUqNB0Nu4kNeqLwG8VCz9rw8Qb0="
+etag: "lSYD9NXWYWfFatXRbBnszH/VJWM="
 last_modified: Sat, 05 Dec 2026 08:51:16 GMT
 learn_updated_at: 2026-03-27T05:06:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/authentication/how-to-authentication-methods-manage

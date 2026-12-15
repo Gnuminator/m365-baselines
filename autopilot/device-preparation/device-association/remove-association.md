@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/autopilot/device-preparation/device-association/remove-association
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "zzGsCgCV6XuUtf05lLNi+aQsljU="
+etag: "PaqIhfGgh0927zply2xJ3rdbSWE="
 last_modified: Fri, 04 Dec 2026 03:57:12 GMT
 learn_updated_at: 2026-09-11T22:35:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/autopilot/device-preparation/device-association/remove-association
 sha256: f312e38c3ae69e681429bf1c82f2afa378dfa691073d10a519ba13fa0b60e54f
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Remove a Windows Autopilot device association
 

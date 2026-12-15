@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/azure/sentinel/connect-services-diagnostic-setting-based
 read_on: 2026-12-14
 checked_on: 2026-12-14
-etag: "PNoyqqzWdkXC3anytIIbhnMqyDc="
+etag: "9cjjBqmEzN0lLEwzRW9DIklTT88="
 last_modified: Sat, 05 Dec 2026 08:58:28 GMT
 learn_updated_at: 2026-12-05T08:32:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/azure/sentinel/connect-services-diagnostic-setting-based

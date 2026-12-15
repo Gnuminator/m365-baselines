@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/entra/identity/hybrid/connect/admin-audit-logging
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "qSEqEkFlvnydmwucrIjPGkIFC4o="
+etag: "U+lf4HwVFJynn9lqBFi2g6Yoabg="
 last_modified: Sat, 05 Dec 2026 09:54:02 GMT
 learn_updated_at: 2026-02-26T18:16:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/hybrid/connect/admin-audit-logging
 sha256: 4f35233ed4b7176318e439e78a98d0ce36a3a8c3ff0fc500699fb18a4fcd8d70
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Audit Administrator Events in Microsoft Entra Connect Sync - Microsoft Entra ID
 

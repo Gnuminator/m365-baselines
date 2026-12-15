@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/entra/id-governance/governance-service-limits
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "ZLMNMg/27bYOUNdsOVbbpuyTz+0="
+etag: "F3QNPjVJDc67zzqzCxnfOBI29hE="
 last_modified: Tue, 08 Dec 2026 10:46:19 GMT
 learn_updated_at: 2026-12-08T08:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/id-governance/governance-service-limits
 sha256: f34abd14aa022b1830d8a5de18c6a839459f71ec292ba24fb536667a489ed0df
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Microsoft Entra ID Governance service limits - Microsoft Entra ID Governance
 

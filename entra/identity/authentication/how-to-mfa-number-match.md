@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/entra/identity/authentication/how-to-mfa-number-match
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "ClVev3sl+ePuKCoY2CdUsUsUFFU="
+etag: "kxpk/yqUnMuhmmrVhYW2GXdXy9A="
 last_modified: Sat, 05 Dec 2026 08:38:48 GMT
 learn_updated_at: 2026-10-21T22:36:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/authentication/how-to-mfa-number-match
 sha256: 806dac2840694bf4012b21abb07833b0f35b984346a2c9542863e0908d60a6ea
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # How number matching works in MFA push notifications for Authenticator - Microsoft Entra ID
 

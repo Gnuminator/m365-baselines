@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/intune/app-management/deployment/deploy-win32-update-package
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "AiKbeZh3HapCBq2XlH1r16Ql4jo="
+etag: "59JlKVZgnHUvr3qj/Pu4sW0aH1Y="
 last_modified: Fri, 04 Dec 2026 08:23:26 GMT
 learn_updated_at: 2026-11-12T23:35:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/app-management/deployment/deploy-win32-update-package
 sha256: aa57bf567a21c31449b301c2a1bb6c2090c3f0886ebff12000f79ffe90755198
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Deploy Windows Update Packages in Intune - Microsoft Intune
 

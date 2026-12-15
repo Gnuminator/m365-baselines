@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/deployedge/edge-ie-mode-policies
 read_on: 2026-12-14
 checked_on: 2026-12-14
-etag: "wzXHO9ZZryTUkx/eX2QESIIyR0M="
+etag: "69afVunXjAhrxPzvgy6vm/yL8WE="
 last_modified: Fri, 04 Dec 2026 03:49:35 GMT
 learn_updated_at: 2026-11-04T19:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/deployedge/edge-ie-mode-policies

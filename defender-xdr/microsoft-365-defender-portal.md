@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/defender-xdr/microsoft-365-defender-portal
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "KDtAWyTYBiznOvj61UY6/heuLoI="
+etag: "7oallOyWxl4Io6u0UkcYBZZbpXc="
 last_modified: Mon, 14 Dec 2026 10:08:34 GMT
 learn_updated_at: 2026-12-14T08:35:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/defender-xdr/microsoft-365-defender-portal

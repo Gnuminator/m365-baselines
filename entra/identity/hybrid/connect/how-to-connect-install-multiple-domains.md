@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/entra/identity/hybrid/connect/how-to-connect-install-multiple-domains
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "33Y2xM92x33HfZjqAm6q49ktrwo="
+etag: "MRQOXGxmF6K3xb6ce31fwEM3iqw="
 last_modified: Sat, 05 Dec 2026 09:54:08 GMT
 learn_updated_at: 2026-02-26T18:16:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/hybrid/connect/how-to-connect-install-multiple-domains
 sha256: eba632a4f73eb6de091dd9e26a6cddc85a309c31abbaceec8f0087034759493e
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Multiple Domain Support for Federating with Microsoft Entra ID - Microsoft Entra ID
 

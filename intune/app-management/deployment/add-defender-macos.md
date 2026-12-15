@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/intune/app-management/deployment/add-defender-macos
 read_on: 2026-12-14
 checked_on: 2026-12-14
-etag: "1GoEVyJKeu126WxdiSd0n/NnQgc="
+etag: "Eco+4x9ZqqNIPpcSehJKryR2NLA="
 last_modified: Fri, 04 Dec 2026 04:10:22 GMT
 learn_updated_at: 2026-06-22T22:36:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/app-management/deployment/add-defender-macos

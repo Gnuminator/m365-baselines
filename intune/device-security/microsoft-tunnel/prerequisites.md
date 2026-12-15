@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/intune/device-security/microsoft-tunnel/prerequisites
 read_on: 2026-12-14
 checked_on: 2026-12-14
-etag: "+puPBbqokF4Fl+G9hoEWmPXaHh8="
+etag: "6YEjSjrAPcxIJsVZM0JlUo6yI38="
 last_modified: Fri, 04 Dec 2026 08:29:38 GMT
 learn_updated_at: 2026-11-17T18:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/device-security/microsoft-tunnel/prerequisites

@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/entra/identity/authentication/tutorial-configure-custom-password-protection
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "03n8P/v8un9HED9fatw99NSvy9w="
+etag: "B6yodmo80mmuKrHECc2bgtxNiCM="
 last_modified: Sat, 05 Dec 2026 08:52:25 GMT
 learn_updated_at: 2026-05-08T22:24:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/authentication/tutorial-configure-custom-password-protection
 sha256: 3dd754237f9b46e100b8c413cfe4473b2c238a75c8e0ca08110194107d69e5a8
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Configure custom Microsoft Entra password protection lists - Microsoft Entra ID
 

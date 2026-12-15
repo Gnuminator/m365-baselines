@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/defender-endpoint/mde-linux-prerequisites
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "z7UCmd2LxNdbHUEBG5sK+Eojnzo="
+etag: "FCDm0YG2F9pG+szTusnMRh6o24s="
 last_modified: Wed, 09 Dec 2026 18:56:41 GMT
 learn_updated_at: 2026-12-09T18:40:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/defender-endpoint/mde-linux-prerequisites
 sha256: cf83f935c77ac9931853ebb00cfcc1b5ca32cc595e59f0fe459a08d3177d5b7e
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Prerequisites for Microsoft Defender for Endpoint on Linux - Microsoft Defender for Endpoint
 

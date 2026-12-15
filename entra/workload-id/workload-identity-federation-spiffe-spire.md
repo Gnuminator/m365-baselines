@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/entra/workload-id/workload-identity-federation-spiffe-spire
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "Nk8X1zPlznz1N4SleUNOa5MFhqI="
+etag: "s9Q5UxkGDJFxNmVay62xZ8Wq08I="
 last_modified: Sat, 05 Dec 2026 10:05:11 GMT
 learn_updated_at: 2026-08-13T12:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/workload-id/workload-identity-federation-spiffe-spire
 sha256: d649bb4649e2f566479fef0d94f1aead9e3f6079eb6a67563c88b9ec585b47ed
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Federate a SPIFFE/SPIRE workload identity - Microsoft Entra Workload ID
 

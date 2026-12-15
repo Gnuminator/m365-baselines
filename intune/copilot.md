@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/intune/copilot
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "jassDIKB0ssdkXljPJde7nCMd2M="
+etag: "A0XdIV67miR2em5ramUmqbRRP2E="
 last_modified: Fri, 04 Dec 2026 08:28:50 GMT
 learn_updated_at: 2026-12-01T18:35:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/copilot/
 sha256: 983ff401a3b92b938b6f30c26f54ec4c4c6dd34460607046d12a81714c851030
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Security Copilot in Intune features overview - Microsoft Intune
 

@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/entra/identity/devices/how-to-hybrid-join
 read_on: 2026-12-14
 checked_on: 2026-12-14
-etag: "3LB+CmWvZxkx43T457MURMr2jj8="
+etag: "twATNlpltcIfUTJcn4JYUQBg4Fg="
 last_modified: Tue, 08 Dec 2026 08:41:36 GMT
 learn_updated_at: 2026-12-08T08:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/devices/how-to-hybrid-join

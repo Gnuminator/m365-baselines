@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/entra/id-governance/entitlement-management-reprocess-access-package-requests
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "IfQr4TOYER8k9pJ3uuZ4xUjS7y4="
+etag: "eQXrDVIzOywZF3FNsnXQ0AaiZ6U="
 last_modified: Sat, 05 Dec 2026 09:51:10 GMT
 learn_updated_at: 2026-04-09T05:04:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/id-governance/entitlement-management-reprocess-access-package-requests
 sha256: f6e85627de14ba0cc551b3b371fa3040d79b67c8e2480b271d6a5e0081dcc6a0
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Reprocess requests for an access package in entitlement management - Microsoft Entra ID Governance
 

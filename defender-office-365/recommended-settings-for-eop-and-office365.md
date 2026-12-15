@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/defender-office-365/recommended-settings-for-eop-and-office365
 read_on: 2026-12-14
 checked_on: 2026-12-14
-etag: "mg8QX9XEaCCzqHwWkzLGq21EckA="
+etag: "ht1klheq3H6TEdDHC35auoELAFU="
 last_modified: Sat, 05 Dec 2026 09:03:38 GMT
 learn_updated_at: 2026-12-05T08:32:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/defender-office-365/recommended-settings-for-eop-and-office365

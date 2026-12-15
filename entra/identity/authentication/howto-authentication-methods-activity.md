@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/entra/identity/authentication/howto-authentication-methods-activity
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "svk3/j/MCoBsHFOKPWMd9oKwGTw="
+etag: "elShnmm5A5BN9dTh3Ajo+by2pkI="
 last_modified: Sat, 05 Dec 2026 09:16:19 GMT
 learn_updated_at: 2026-11-17T08:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/authentication/howto-authentication-methods-activity
 sha256: 3c62ac17c0d787ecfbd08a7b03075ad3659202b9ebc66d9c1fc20a740602c3f9
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Authentication Methods Activity - Microsoft Entra ID
 

@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/defender-endpoint/microsoft-defender-antivirus-compatibility
 read_on: 2026-12-14
 checked_on: 2026-12-14
-etag: "njpdlJo9LcPHBUrXTKBumv5CcvU="
+etag: "iEWZ+7Prl++At3xlpvNqssjfCRU="
 last_modified: Fri, 04 Dec 2026 02:32:26 GMT
 learn_updated_at: 2026-11-17T23:36:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/defender-endpoint/microsoft-defender-antivirus-compatibility

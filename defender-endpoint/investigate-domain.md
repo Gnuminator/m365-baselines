@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/defender-endpoint/investigate-domain
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "4mh2hpkhIBJFjD+B/4wOli0y8Ko="
+etag: "iB/SCJPOPE56TxralXFmbDXWf6g="
 last_modified: Mon, 14 Dec 2026 11:11:16 GMT
 learn_updated_at: 2026-12-14T08:35:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/defender-endpoint/investigate-domain

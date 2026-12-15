@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/azure/sentinel/entity-behaviors-layer-rai-faqs
 read_on: 2026-12-14
 checked_on: 2026-12-14
-etag: "OPNd30eidtTozMxq5y9a+66+l7w="
+etag: "JlMVG5hWRPkFwCkyu1eOEXAGfwA="
 last_modified: Sat, 05 Dec 2026 09:20:10 GMT
 learn_updated_at: 2026-12-05T08:32:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/azure/sentinel/entity-behaviors-layer-rai-faqs

@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/windows/client-management/mdm/policy-configuration-service-provider
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "NdnBRTymnCykb3cH2Ox9Iwwtfuc="
+etag: "5fc4jdzu04jF8hTkORgnOUm/aeQ="
 last_modified: Fri, 04 Dec 2026 04:48:18 GMT
 learn_updated_at: 2026-10-23T02:47:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/windows/client-management/mdm/policy-configuration-service-provider
 sha256: ca3beff4efdbb86f19600bd927b581e416791de43661ba90faa5a9962417ede7
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Policy CSP
 

@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/entra/identity/hybrid/connect/how-to-connect-pta-current-limitations
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "TeauGa0J6P8uM+qX67l3fQ8YVEc="
+etag: "z753Wxbr4tWH4PPG3739KQbEXQM="
 last_modified: Tue, 08 Dec 2026 09:21:17 GMT
 learn_updated_at: 2026-12-08T08:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/hybrid/connect/how-to-connect-pta-current-limitations
 sha256: 424cb57748695a3be8c2f0e927d71c72dc8ba94a988e6bc3c62b31d588832a49
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Microsoft Entra Connect: Pass-through Authentication - Current limitations - Microsoft Entra ID
 

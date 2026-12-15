@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/entra/identity/app-proxy/application-proxy-integrate-with-traffic-manager
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "+M++YwcMt/YOhKFOSyCl3VeUllA="
+etag: "u48kZTdPR+j+gHZ1d+NnVzTvgIU="
 last_modified: Sat, 05 Dec 2026 09:52:43 GMT
 learn_updated_at: 2026-03-25T17:11:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/app-proxy/application-proxy-integrate-with-traffic-manager
 sha256: 41831b270b3fabe9f66602043cd34ce65cbe73c0f45d00cb4408eff4b7bba247
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Add your own Traffic Manager solution to application proxy - Microsoft Entra ID
 

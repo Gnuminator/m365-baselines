@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/intune/fundamentals/role-based-access-control/scope-tags
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "pOfCTrSQT5wy6nnig85drE6khwg="
+etag: "cpt8cGGOmSho6QO12ZiAgPujiAE="
 last_modified: Fri, 04 Dec 2026 06:35:37 GMT
 learn_updated_at: 2026-07-01T22:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/fundamentals/role-based-access-control/scope-tags
 sha256: cde14e4d126a78e994512a004dc4ae1e10840b80453252454a666ce45788c285
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Use role-based access control (RBAC) and scope tags for distributed IT - Microsoft Intune
 

@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/intune/device-enrollment/android/setup-aosp-corporate-user-associated
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "zlR7eS53XoBmsgVTRzcuo4x6lro="
+etag: "gtIs8an8TYRNaNDut523pdJDskc="
 last_modified: Fri, 04 Dec 2026 08:30:48 GMT
 learn_updated_at: 2026-11-11T08:32:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/device-enrollment/android/setup-aosp-corporate-user-associated
 sha256: 50f336a4b107d192683f51290b11880436a83394caca4f43150e6f516e67cca4
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Set up Android (AOSP) device management in Intune for corporate-owned user-associated devices - Microsoft Intune
 

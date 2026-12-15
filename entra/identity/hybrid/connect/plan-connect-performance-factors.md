@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/entra/identity/hybrid/connect/plan-connect-performance-factors
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "sV/n5o9SSoT5QD7pLC8Rc9kepjs="
+etag: "5/BiSjPLRb7SfRL2jZj9cSlh7kI="
 last_modified: Tue, 08 Dec 2026 14:12:42 GMT
 learn_updated_at: 2026-12-08T08:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/hybrid/connect/plan-connect-performance-factors
 sha256: 1e59d0f8fba866f96979a9859625cf8c956dd1b839b8575cdefece5fb8cce1b7
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Factors influencing the performance of Microsoft Entra Connect - Microsoft Entra ID
 

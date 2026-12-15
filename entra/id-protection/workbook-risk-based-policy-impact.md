@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/entra/id-protection/workbook-risk-based-policy-impact
 read_on: 2026-12-14
 checked_on: 2026-12-14
-etag: "qAfWlF2wqTdLpkOIcwG26cnoVfs="
+etag: "bV8emsWAO7V6VnR/fwN7abQm5eo="
 last_modified: Sat, 05 Dec 2026 09:51:39 GMT
 learn_updated_at: 2026-02-10T23:11:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/id-protection/workbook-risk-based-policy-impact

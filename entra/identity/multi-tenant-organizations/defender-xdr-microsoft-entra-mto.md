@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/entra/identity/multi-tenant-organizations/defender-xdr-microsoft-entra-mto
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "FUjp+LW7o+eg5B+LveRsJISFP4M="
+etag: "X+Em6Dj/Ao8ikh91eiN/2lEum50="
 last_modified: Sat, 05 Dec 2026 09:54:42 GMT
 learn_updated_at: 2026-03-27T17:14:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/multi-tenant-organizations/defender-xdr-microsoft-entra-mto
 sha256: 1f910ca99d083ae8814c2f6cadb8e68de424ace54ad4156d92ef7e867ba23f88
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Secure and govern security operations center (SOC) access in a multitenant organization with Microsoft Defender for Cloud XDR and Microsoft Entra ID Governance - Microsoft Entra ID
 

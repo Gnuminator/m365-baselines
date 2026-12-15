@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/defender-office-365/anti-spam-policies-configure
 read_on: 2026-12-14
 checked_on: 2026-12-14
-etag: "zkXebPrH3ZKpY2vHtqafqdd21Xg="
+etag: "wRhy2K4zDHdv9zkh6BliR1UV0+0="
 last_modified: Sat, 05 Dec 2026 09:22:55 GMT
 learn_updated_at: 2026-12-05T08:32:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/defender-office-365/anti-spam-policies-configure

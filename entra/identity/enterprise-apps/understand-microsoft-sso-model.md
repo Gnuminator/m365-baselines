@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/entra/identity/enterprise-apps/understand-microsoft-sso-model
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "usfaFyAAcmdmVnqy/Pmut9GmpDQ="
+etag: "XgIq7AVEI3PeuOGO2U+O81IISw4="
 last_modified: Mon, 07 Dec 2026 09:55:09 GMT
 learn_updated_at: 2026-12-07T08:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/enterprise-apps/understand-microsoft-sso-model
 sha256: 0c8a17b8c43bc9fa7ce6378ce03844e83c74f3d785a9e6093f2a36e942ab199c
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Understand Microsoft's SSO model - Microsoft Entra ID
 

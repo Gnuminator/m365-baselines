@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/defender-cloud-apps/access-policy-aad
 read_on: 2026-12-14
 checked_on: 2026-12-14
-etag: "kj/ejKGIISDCiAzP17NTQcfHhlA="
+etag: "8xkDZwDzzb4vtVtHfb53HRCx+FM="
 last_modified: Mon, 14 Dec 2026 09:44:51 GMT
 learn_updated_at: 2026-12-14T08:35:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/defender-cloud-apps/access-policy-aad

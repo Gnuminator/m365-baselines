@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/intune/device-updates/windows/configure-rollout-options
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "w8VPQzX/Lmal/97uo3wCtUMKJ80="
+etag: "1kV58tNx5DIPBnA856CZsEtzlB4="
 last_modified: Fri, 04 Dec 2026 05:42:38 GMT
 learn_updated_at: 2026-04-29T12:36:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/device-updates/windows/configure-rollout-options
 sha256: 286836051cbef7e437598f6a1b6b1d292eda5b80bbf9374a98de19fd0df6fd96
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Configure Rollout Options for Feature Update Policies - Microsoft Intune
 

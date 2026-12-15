@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/intune/device-management/actions/fresh-start
 read_on: 2026-12-14
 checked_on: 2026-12-14
-etag: "XoveYdGH6yv2bWwcuYvQ0BjBKeM="
+etag: "ZTlAk+ZuG2HsxERe56bDdGrMmWw="
 last_modified: Fri, 04 Dec 2026 05:56:58 GMT
 learn_updated_at: 2026-09-28T17:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/device-management/actions/fresh-start

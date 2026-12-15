@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/entra/identity/enterprise-apps/disable-user-sign-in-portal
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "HBJxmzXdWux+b+sMcaaxFpshOCM="
+etag: "cLwPvfag/n7V/UDIfPk5m8IhtNM="
 last_modified: Mon, 07 Dec 2026 08:43:08 GMT
 learn_updated_at: 2026-12-07T08:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/enterprise-apps/disable-user-sign-in-portal
 sha256: 1a43108954b7d2385278f18faab149afd819040019b9fc6ee3fe53f69369c01a
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Disable user sign-in for application - Microsoft Entra ID
 

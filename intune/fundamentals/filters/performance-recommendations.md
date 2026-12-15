@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/intune/fundamentals/filters/performance-recommendations
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "zg4H970e34nUYMg57BbKy/NEE5M="
+etag: "L9lg1WEmT6MnURvBcI9oA9bIhCc="
 last_modified: Fri, 04 Dec 2026 04:50:56 GMT
 learn_updated_at: 2026-07-24T22:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/fundamentals/filters/performance-recommendations
 sha256: ed12308ee888b13dca2bf375b2e019bc440caf66915648a5ff34629ed1d21d95
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Assignment Filter Performance Tips for Intune - Microsoft Intune
 

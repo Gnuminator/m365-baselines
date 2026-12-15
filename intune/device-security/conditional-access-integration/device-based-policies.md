@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/intune/device-security/conditional-access-integration/device-based-policies
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "EcAFDarQsGpItBq23fHG63jx13M="
+etag: "9sgTh8Z98KNbF2ixFXm2IS+3TVw="
 last_modified: Fri, 04 Dec 2026 08:29:35 GMT
 learn_updated_at: 2026-11-11T08:32:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/device-security/conditional-access-integration/device-based-policies
 sha256: a91ec4ad053a6b1e8421654b8a21d9a5d400c88d407702d612c0ea06ae334123
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Set up device-based Conditional Access policies with Intune - Microsoft Intune
 

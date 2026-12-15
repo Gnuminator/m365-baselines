@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/entra/id-governance/privileged-identity-management/app-roles-settings
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "1Dlgb5vrlsp8aEZlmnbFx6BFt/0="
+etag: "KTFFm54Lsy+870Br1lHBmlF4OfE="
 last_modified: Sat, 05 Dec 2026 09:51:19 GMT
 learn_updated_at: 2026-11-17T08:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/id-governance/privileged-identity-management/app-roles-settings
 sha256: 84723ddf9bdb095adfd87bdbca77f6f653e85c7aa9a2956fad37a39cf65e9426
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Configure app role settings in PIM (preview) - Microsoft Entra ID Governance
 

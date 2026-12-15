@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/entra/identity/monitoring-health/tutorial-configure-log-analytics-workspace
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "VwskwX/KYzTzZTknS+2h0u9mNE4="
+etag: "z8g8LDxASFEZk1MRDdObfTyDqQw="
 last_modified: Mon, 07 Dec 2026 09:56:16 GMT
 learn_updated_at: 2026-12-07T08:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/monitoring-health/tutorial-configure-log-analytics-workspace
 sha256: c8f34ad24649f5ee36ba79029f4dc24d50d5c54226d3b1953581a1241e3afb45
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Configure a Log Analytics workspace and a custom workbook - Microsoft Entra ID
 

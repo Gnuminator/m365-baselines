@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/intune/app-management/deployment/ref-lob-app-versioning
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "VWnYaLAoJH+HiSukX+QLij15ULw="
+etag: "gTkb59EpZ9FiHmPe7CVC+OsHaKw="
 last_modified: Fri, 04 Dec 2026 21:39:18 GMT
 learn_updated_at: 2026-07-01T22:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/app-management/deployment/ref-lob-app-versioning
 sha256: 0d47cc9cfa5e2c7543b8e9303790e3d13624db56579ffd3498631c7f79316251
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Line-of-Business App Versioning in Intune - Microsoft Intune
 

@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/entra/id-governance/privileged-identity-management/concept-pim-for-app-roles
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "eIYuZ6Xj+HvYBpoZ+i4hxMq5SlM="
+etag: "9+UbayFqp5mtvTItd50cMWV/hcw="
 last_modified: Sat, 05 Dec 2026 09:51:19 GMT
 learn_updated_at: 2026-11-24T23:39:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/id-governance/privileged-identity-management/concept-pim-for-app-roles
 sha256: 1f8e169ea5d5de0005c4a94747a39d8bfb2bd895a77114f63eb7b3b153dc4ff7
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Privileged Identity Management for app roles (preview) - Microsoft Entra ID Governance
 

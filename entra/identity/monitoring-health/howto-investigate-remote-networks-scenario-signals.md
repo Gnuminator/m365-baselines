@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/entra/identity/monitoring-health/howto-investigate-remote-networks-scenario-signals
 read_on: 2026-12-14
 checked_on: 2026-12-14
-etag: "fYS5/ddZ/Q3ISPBwm4MNDdFOkJc="
+etag: "wRXrbHJQ9OJFvhCUzD/aJGY1aMM="
 last_modified: Mon, 07 Dec 2026 09:55:45 GMT
 learn_updated_at: 2026-12-07T08:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/monitoring-health/howto-investigate-remote-networks-scenario-signals

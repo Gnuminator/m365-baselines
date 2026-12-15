@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/intune/device-configuration/templates/ref-device-restrictions-apple
 read_on: 2026-12-14
 checked_on: 2026-12-14
-etag: "otf2JUGXZOXmEEAFPjyEyqkRMeY="
+etag: "OdSZS6PI8tO7+Vd/4L3klksGRN0="
 last_modified: Fri, 04 Dec 2026 04:39:37 GMT
 learn_updated_at: 2026-10-29T22:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/device-configuration/templates/ref-device-restrictions-apple

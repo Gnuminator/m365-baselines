@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/intune/device-configuration/settings-catalog/configure-universal-print
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "PE5GWkWRXKxXQOYaHUwG0KSIYsI="
+etag: "vEMG0jy5U9p451Oe5/8w+7O5B5U="
 last_modified: Fri, 04 Dec 2026 08:05:02 GMT
 learn_updated_at: 2026-07-01T22:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/device-configuration/settings-catalog/configure-universal-print
 sha256: 72b3cf661b153eacdefc1f851a889e66fb4b2030ffda26239d76c6ec6c3ac97e
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Configure Universal Print Policy Using Settings Catalog - Microsoft Intune
 

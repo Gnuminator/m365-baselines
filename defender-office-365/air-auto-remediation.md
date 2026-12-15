@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/defender-office-365/air-auto-remediation
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "+HRk9GDQB1PsNrwp17T8Ihua+W4="
+etag: "6SLm+8Tz9WJ1MW0U1nBgBgqeETM="
 last_modified: Sat, 05 Dec 2026 09:22:52 GMT
 learn_updated_at: 2026-12-05T08:32:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/defender-office-365/air-auto-remediation
 sha256: d737157f5c829a79adb6df8527db5fd319c21951012c2c57c3794f7278a216dd
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Automated remediation in AIR - Microsoft Defender for Office 365
 

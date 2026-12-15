@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/entra/identity/monitoring-health/howto-use-recommendations
 read_on: 2026-12-14
 checked_on: 2026-12-14
-etag: "l7sKCANG8XpfhfNo2p4tHQl5gnk="
+etag: "hPxjwIv5B9xwIqx6sB6cnP9cVvk="
 last_modified: Sat, 05 Dec 2026 09:54:35 GMT
 learn_updated_at: 2026-02-26T06:11:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/monitoring-health/howto-use-recommendations

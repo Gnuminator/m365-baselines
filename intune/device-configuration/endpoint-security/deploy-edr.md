@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/intune/device-configuration/endpoint-security/deploy-edr
 read_on: 2026-12-14
 checked_on: 2026-12-14
-etag: "ettqAFS2Bcnre2XT4NFsPL9gcJ0="
+etag: "5EGdw5hQtnNAI55o8XdCmPYY/gk="
 last_modified: Fri, 04 Dec 2026 08:28:58 GMT
 learn_updated_at: 2026-07-01T22:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/device-configuration/endpoint-security/deploy-edr

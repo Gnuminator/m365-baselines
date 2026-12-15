@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/autopilot/autopilot-motherboard-replacement
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "iqJT5c54b8gkHYDuMB1rayzm8E4="
+etag: "tbKxaEWAraEnlTeHkMBgtTEl9m0="
 last_modified: Fri, 04 Dec 2026 06:01:09 GMT
 learn_updated_at: 2026-11-12T23:35:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/autopilot/autopilot-motherboard-replacement
 sha256: fd850df2a6eb41ccedb828833257c1fb46533c513852cfa625b966d9c8e31ab8
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Windows Autopilot Motherboard Replacement
 

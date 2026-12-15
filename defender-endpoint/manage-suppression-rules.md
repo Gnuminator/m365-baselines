@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/defender-endpoint/manage-suppression-rules
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "ABOL9OPae8hK/3KQgeqhURFgWT4="
+etag: "6U3SGBE3loLCDvnZpzHEQjh1VVM="
 last_modified: Mon, 14 Dec 2026 09:45:39 GMT
 learn_updated_at: 2026-12-14T08:35:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/defender-endpoint/manage-suppression-rules

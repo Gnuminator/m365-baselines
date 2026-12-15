@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/defender-xdr/m365d-action-center
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "FlOZGS0eyyJyIhJ5Bzxrl6dTxQ4="
+etag: "nq8dfv/CgRZoqyGlWqnc9/YgBh0="
 last_modified: Sat, 05 Dec 2026 09:23:54 GMT
 learn_updated_at: 2026-12-05T08:32:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/defender-xdr/m365d-action-center
 sha256: c3e4d0f004f12ac4d741135350bc6d885d8a1af0bb4b35866cb69799ea776383
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Go to the Action center to view and approve your automated investigation and remediation tasks - Microsoft Defender XDR
 

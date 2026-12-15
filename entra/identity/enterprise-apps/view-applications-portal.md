@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/entra/identity/enterprise-apps/view-applications-portal
 read_on: 2026-12-14
 checked_on: 2026-12-14
-etag: "41K3Cg0YzeAF1PE1HUMzFAkjk2g="
+etag: "NVjMIQpBjtb1SsIHL7MlaCJ5/K0="
 last_modified: Sat, 05 Dec 2026 08:50:28 GMT
 learn_updated_at: 2026-02-19T12:04:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/enterprise-apps/view-applications-portal

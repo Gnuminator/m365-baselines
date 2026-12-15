@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/windows/whats-new/windows-11-requirements
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "EtMUGPrFiDtmQ1aNAXv02EarCiY="
+etag: "wq8EPWYItxqZsVJrVU/02xnkbik="
 last_modified: Fri, 04 Dec 2026 03:12:35 GMT
 learn_updated_at: 2026-07-21T09:20:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/windows/whats-new/windows-11-requirements
 sha256: 50c7eb868ade1fe689d6f5d9851004a650889d4cbd74e2aa3b5240b20b252f52
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Windows 11 requirements
 

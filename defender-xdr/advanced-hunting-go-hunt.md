@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/defender-xdr/advanced-hunting-go-hunt
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "U29Mo0bvW0IHyEIF23C+GT1imjc="
+etag: "r6F0m4PQzLQJHZPQ598S2SU1fdA="
 last_modified: Mon, 14 Dec 2026 13:40:28 GMT
 learn_updated_at: 2026-12-14T08:35:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/defender-xdr/advanced-hunting-go-hunt

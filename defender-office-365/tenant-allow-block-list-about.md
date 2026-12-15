@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/defender-office-365/tenant-allow-block-list-about
-read_on: 2026-12-12
-checked_on: 2026-12-12
-etag: "MDQv3JWrk6o7N0XFnxEzuIteS7s="
+read_on: 2026-12-15
+checked_on: 2026-12-15
+etag: "IMsrTOEVj984FKlbikVRqESaw5U="
 last_modified: Sat, 05 Dec 2026 09:23:15 GMT
 learn_updated_at: 2026-12-05T08:32:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/defender-office-365/tenant-allow-block-list-about
-sha256: 1785caae479f7a7ce00eb9b662f3562fcb7ba38055e9b5b8b3ded656d31e86bc
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: ed0af87dd03b27de8feebdc933c05f86d70e1f058c2b70fa01c97a0ccc870c1b
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Manage allows and blocks in the Tenant Allow/Block List - Microsoft Defender for Office 365
 
@@ -20,7 +20,7 @@ You might occasionally disagree with the Microsoft filtering verdict for email m
 
 The Tenant Allow/Block List in the Microsoft Defender portal gives you a way to manually override filtering verdicts. The list is used during mail flow (for email) or time of click (for email, Teams, or Office apps).
 
-The Tenant Allow/Block List is available in the Microsoft Defender portal at https://security.microsoft.com**Email & collaboration** &gt; **Policies & rules** &gt; **Threat policies** &gt; **Rules** section &gt; **Tenant Allow/Block Lists**. Or, to go directly to the **Tenant Allow/Block Lists** page, use https://security.microsoft.com/tenantAllowBlockList.
+The Tenant Allow/Block List is available in the Microsoft Defender portal at https://security.microsoft.com **Email & collaboration** &gt; **Policies & rules** &gt; **Threat policies** &gt; **Rules** section &gt; **Tenant Allow/Block Lists**. Or, to go directly to the **Tenant Allow/Block Lists** page, use https://security.microsoft.com/tenantAllowBlockList.
 
 For usage and configuration instructions, see the following articles:
 

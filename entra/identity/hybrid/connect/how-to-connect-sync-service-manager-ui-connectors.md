@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/entra/identity/hybrid/connect/how-to-connect-sync-service-manager-ui-connectors
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "/6MRYJ0GziI4ybjMddMIv2eZBaw="
+etag: "iHyh5f+b4ZpD/tI1eQV01V2H1F0="
 last_modified: Sat, 05 Dec 2026 09:54:14 GMT
 learn_updated_at: 2026-11-19T23:37:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/hybrid/connect/how-to-connect-sync-service-manager-ui-connectors
 sha256: 5eca786b57413d60723c92956eeb73e43bf76b9fef554301038b004765ff2ea2
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Connectors in the Microsoft Entra Connect Sync Service Manager UI' - Microsoft Entra ID
 

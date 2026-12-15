@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/intune/fundamentals/tutorial-admin-center-walkthrough
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "WU3al3cpxXDHhslsVnv3Zk4orSQ="
+etag: "xJ3hS+aviWdKqX/FPa3nN4N5Z5s="
 last_modified: Fri, 04 Dec 2026 21:45:57 GMT
 learn_updated_at: 2026-11-17T23:35:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/fundamentals/tutorial-admin-center-walkthrough
 sha256: 1808fd90e0e593c7efe33eb3270e60a84b178d6b07890e0f211727f7fe4231c5
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Tutorial - Walkthrough the Microsoft Intune Admin Center - Microsoft Intune
 

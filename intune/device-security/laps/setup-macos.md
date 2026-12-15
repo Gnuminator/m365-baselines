@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/intune/device-security/laps/setup-macos
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "YpMCI6FRmE9wJIX06gmZjIVC3zM="
+etag: "wtpWSVvyE0x+UVSYj24UAluakTE="
 last_modified: Fri, 04 Dec 2026 02:39:32 GMT
 learn_updated_at: 2026-11-12T23:35:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/device-security/laps/setup-macos
 sha256: 6fd3c6d1ea1d61327beda78afac69c08f7d1df5cdc0b335b8820e0e6be6c732e
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Set up local admin account creation and password management for macOS devices - Microsoft Intune
 

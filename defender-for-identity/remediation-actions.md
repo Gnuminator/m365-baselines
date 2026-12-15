@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/defender-for-identity/remediation-actions
 read_on: 2026-12-14
 checked_on: 2026-12-14
-etag: "H7fjttyHGMzkj1nx87wlQTBYm4g="
+etag: "P9VIz0IZ53Ec7ZcUire9/E2qWWo="
 last_modified: Sat, 05 Dec 2026 09:04:31 GMT
 learn_updated_at: 2026-12-03T18:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/defender-for-identity/remediation-actions

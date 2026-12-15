@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/autopilot/device-preparation/device-association/lifecycle-management
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "NeYq1+uyrxyKFI4pLXUgtS4CCTI="
+etag: "10+CpxkJe+ME2gQz7DRbVN05ykg="
 last_modified: Fri, 04 Dec 2026 08:23:04 GMT
 learn_updated_at: 2026-09-01T17:38:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/autopilot/device-preparation/device-association/lifecycle-management
 sha256: 239c929f4460c2e69f52daf351377cc613d6d79e516401c4245762577f002a2e
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Device association lifecycle management
 

@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/entra/identity/monitoring-health/workbook-cross-tenant-access-activity
 read_on: 2026-12-14
 checked_on: 2026-12-14
-etag: "F092isGpMISV8UjGI52RAC+Jo3Y="
+etag: "31p3BkviCzFXXSWEaDyUCkchb+w="
 last_modified: Sat, 05 Dec 2026 09:54:40 GMT
 learn_updated_at: 2026-02-26T06:11:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/monitoring-health/workbook-cross-tenant-access-activity

@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/azure/sentinel/automation/migrate-playbooks-to-automation-rules
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "bfEsZbr0gxLbx8m9PzhWFksuzFo="
+etag: "nm5vNK56C0iKtxvtUHaUvF667Jw="
 last_modified: Fri, 04 Dec 2026 07:51:37 GMT
 learn_updated_at: 2026-11-17T08:37:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/azure/sentinel/automation/migrate-playbooks-to-automation-rules
 sha256: d9c440e0cfae24d49ed3ba0d68537d4d573174e7df05eea732b812fc7d2cc6ae
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Migrate Microsoft Sentinel alert-trigger playbooks to automation rules
 

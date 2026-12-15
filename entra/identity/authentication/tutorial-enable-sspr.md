@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/entra/identity/authentication/tutorial-enable-sspr
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "uN27udvmk8vYDRTlBvUJj4tMJhg="
+etag: "3uj+JGJvJn1ZxViwgC8kuD2P/Cs="
 last_modified: Sat, 05 Dec 2026 08:39:13 GMT
 learn_updated_at: 2026-05-08T22:24:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/authentication/tutorial-enable-sspr
 sha256: 7a70cf7fe313173deb8ccc89d2a6b1fb142b46c22edd92efac5ebc20d11e2cb4
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Enable Microsoft Entra self-service password reset - Microsoft Entra ID
 

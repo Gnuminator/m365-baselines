@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/intune/endpoint-analytics/configure
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "1nmudy5CeIPQVNEvWUhi2klbgRY="
+etag: "9FYFIL0GOBX0Avrn35Ty5dbkADU="
 last_modified: Fri, 04 Dec 2026 08:29:51 GMT
 learn_updated_at: 2026-05-05T17:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/endpoint-analytics/configure
 sha256: 4e2436a5a267c45de39913efed4627bf76ff0fa6e37e94a6df469a6853f13666
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Configure Endpoint Analytics - Microsoft Intune
 

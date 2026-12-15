@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/intune/advanced-analytics/device-query
 read_on: 2026-12-14
 checked_on: 2026-12-14
-etag: "emmNEcS4u8Q2Qwj+2hAOrNQqN5s="
+etag: "FyhqJafQMEAxZZJ83CnwK1ozfK4="
 last_modified: Fri, 04 Dec 2026 05:00:57 GMT
 learn_updated_at: 2026-09-02T17:33:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/advanced-analytics/device-query

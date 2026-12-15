@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/entra/identity/app-proxy/application-proxy-configure-cookie-settings
 read_on: 2026-12-14
 checked_on: 2026-12-14
-etag: "2RSJ/h6C+oH7YQRKUWfGt6hAxEk="
+etag: "AHG/SIbNqs5A2b2QwPdDAuceIbE="
 last_modified: Mon, 07 Dec 2026 20:14:54 GMT
 learn_updated_at: 2026-12-07T18:41:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/app-proxy/application-proxy-configure-cookie-settings

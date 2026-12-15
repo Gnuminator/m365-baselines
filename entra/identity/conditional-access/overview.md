@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/entra/identity/conditional-access/overview
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "WTIVLN3EWH8wvjLXUpxiLspBA+w="
+etag: "cYs9DPsqThcTVky3AFgFUKIYap4="
 last_modified: Sat, 05 Dec 2026 08:45:47 GMT
 learn_updated_at: 2026-04-28T05:19:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/conditional-access/overview
 sha256: e2bd18fde54a7d12feab994b54790105a838f544cf05886dd51e76c38906bf4a
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Microsoft Entra Conditional Access: Zero Trust Policy Engine - Microsoft Entra ID
 

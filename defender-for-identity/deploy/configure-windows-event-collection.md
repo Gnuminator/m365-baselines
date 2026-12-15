@@ -1,12 +1,12 @@
 ---
 source: https://learn.microsoft.com/defender-for-identity/deploy/configure-windows-event-collection
-read_on: 2026-12-14
-checked_on: 2026-12-14
-etag: "eQ+BaK6xq4f+eTnbWZF6jsnvXKs="
+read_on: 2026-12-15
+checked_on: 2026-12-15
+etag: "noAgTpIeo3Be9QLHBRVhTc3FS0w="
 last_modified: Sat, 05 Dec 2026 09:22:40 GMT
 learn_updated_at: 2026-11-17T18:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/defender-for-identity/deploy/configure-windows-event-collection
-sha256: e4f24a563fd8791c343bcbc1310c582bf6c0e006b6e82e6cae379901e0d62961
+sha256: 0d3ddbb25edf3c31ade59f4fb51922393a321acf6653e8b005b7b28d720421e4
 fetcher: baseline_fetch/2
 licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
@@ -67,7 +67,7 @@ When enabled, the v3.x sensor automatically:
 Note
 
 - Automatic Windows event auditing is supported only for domain controllers and AD FS, AD CS, and Microsoft Entra Connect servers that use Defender for Identity sensor v3.x. For servers that use sensor v2.x, configure Windows event auditing manually.
-- If you don't turn on automatic Windows auditing, you **must**configure Windows event auditing manually or by configuring Windows event collection using PowerShell.
+- If you don't turn on automatic Windows auditing, you **must** configure Windows event auditing manually or by configuring Windows event collection using PowerShell.
 - GPO settings can conflict with local settings set by the sensor.
 
 ## Required Windows events

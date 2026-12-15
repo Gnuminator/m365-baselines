@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/intune/device-configuration/create-device-profile
 read_on: 2026-12-14
 checked_on: 2026-12-14
-etag: "mlP3IjjCG1KsETYAs0/xHxKwRPs="
+etag: "MiTpje2Ci8Ib66HUMFptzdDmmjE="
 last_modified: Fri, 04 Dec 2026 08:28:58 GMT
 learn_updated_at: 2026-12-02T23:35:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/device-configuration/create-device-profile

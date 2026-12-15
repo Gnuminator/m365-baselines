@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/intune/device-enrollment/apple/shared-ipad
 read_on: 2026-12-14
 checked_on: 2026-12-14
-etag: "KzKGPJ0W4TEodECMDvBXcYS2aRU="
+etag: "4R8R3k6BS7/2Yptcz+1Jaz2oYcI="
 last_modified: Tue, 08 Dec 2026 08:52:27 GMT
 learn_updated_at: 2026-12-08T08:35:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/device-enrollment/apple/shared-ipad

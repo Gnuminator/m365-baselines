@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/defender-endpoint/fix-unhealthy-sensors
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "3qH5gbjJZrzl/+0BUg8g40tw0TM="
+etag: "LP1yfdWMAUJaBAa0aipATmOpcGc="
 last_modified: Mon, 14 Dec 2026 09:04:21 GMT
 learn_updated_at: 2026-12-14T08:35:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/defender-endpoint/fix-unhealthy-sensors

@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/entra/identity/users/groups-dynamic-membership
 read_on: 2026-12-14
 checked_on: 2026-12-14
-etag: "NLv1VTJ/2Fq8iKcHeUjR/gYczok="
+etag: "CNe+/pDfwYdt5bjsOYSgiLWKk+8="
 last_modified: Sat, 05 Dec 2026 08:46:02 GMT
 learn_updated_at: 2026-11-17T18:40:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/users/groups-dynamic-membership

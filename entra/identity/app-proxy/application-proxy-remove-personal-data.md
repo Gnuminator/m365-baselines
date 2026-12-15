@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/entra/identity/app-proxy/application-proxy-remove-personal-data
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "6LXefHgKGJMXFq5fjRST6ALmWfc="
+etag: "is0Mr5yTproHnQIjrIRtqwX9vao="
 last_modified: Sat, 05 Dec 2026 09:52:44 GMT
 learn_updated_at: 2026-03-26T05:04:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/app-proxy/application-proxy-remove-personal-data
 sha256: 2bc636414487f64344c5723c49eac031edb6a8f0b0f7307b2f01de208dd5d3ba
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Remove personal data - Microsoft Entra application proxy - Microsoft Entra ID
 

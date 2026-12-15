@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/entra/identity/monitoring-health/howto-download-logs
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "dUUrAu8lGe8n6S3sVqSTAdR9RVo="
+etag: "Vx+vUZ1n/ZBsRMQZRrog3XkNgoY="
 last_modified: Sat, 05 Dec 2026 08:45:36 GMT
 learn_updated_at: 2026-02-26T06:11:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/monitoring-health/howto-download-logs
 sha256: 22be47e5819c7304c52be6e9b7e3321edb1f09c0879ced121c2f23ff744d9065
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # How to download logs in Microsoft Entra ID - Microsoft Entra ID
 

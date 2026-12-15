@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/defender-endpoint/linux-preferences
 read_on: 2026-12-14
 checked_on: 2026-12-14
-etag: "dbZEpZgBloo7lGkpQEntdwspaY8="
+etag: "3w3xZhxvEzW0rwkpW0Sky+VAmBQ="
 last_modified: Mon, 14 Dec 2026 08:43:58 GMT
 learn_updated_at: 2026-12-14T08:35:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/defender-endpoint/linux-preferences

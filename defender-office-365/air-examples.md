@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/defender-office-365/air-examples
 read_on: 2026-12-14
 checked_on: 2026-12-14
-etag: "Ia7xS6n2fRsnOaE5UwPmRg89ya0="
+etag: "P7cR9TBe6oPi2sIUBYkkPozz1Is="
 last_modified: Sat, 05 Dec 2026 09:22:52 GMT
 learn_updated_at: 2026-12-05T08:32:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/defender-office-365/air-examples

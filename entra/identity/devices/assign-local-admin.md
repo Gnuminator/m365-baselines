@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/entra/identity/devices/assign-local-admin
-read_on: 2026-12-12
-checked_on: 2026-12-12
-etag: "uGNwPwrD7q6EPN5+SbTGGyn9oEw="
+read_on: 2026-12-15
+checked_on: 2026-12-15
+etag: "Nlskxv4awHhdhOT/AHkWhtIXPWk="
 last_modified: Tue, 08 Dec 2026 08:44:59 GMT
 learn_updated_at: 2026-12-08T08:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/devices/assign-local-admin
-sha256: 0d4f470ff9d2e537da6bf0733bcead50b9f760d1c5b908331af8cf4133504112
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: 7d9a83816a44b1c961dc2171b58b6a3038276bfbab99d1b52edbb4ce27f8d32e
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # How to manage local administrators on Microsoft Entra joined devices - Microsoft Entra ID
 
@@ -82,7 +82,7 @@ Windows sign-in with Microsoft Entra ID supports evaluation of up to 20 groups f
 By default, Microsoft Entra ID adds the user performing the Microsoft Entra join to the administrator group on the device. If you want to prevent regular users from becoming local administrators, you have the following options:
 
 - **Device registration policy** - The device registration policy controls whether users who perform Microsoft Entra join become local administrators on the devices they join. This setting affects membership in the local Administrators group on the joined device. It doesn't assign a Microsoft Entra directory role, such as Global Administrator, and it doesn't add the user to the Microsoft Entra Joined Device Local Administrator role. In Microsoft Graph, this setting is represented by the `azureADJoin.localAdmins.registeringUsers` property of the [device registration policy](/en-us/graph/api/resources/deviceregistrationpolicy).
-- [Windows Autopilot](/en-us/autopilot/windows-autopilot) - Windows Autopilot provides you with an option to prevent primary user performing the join from becoming a local administrator by [creating an Autopilot profile](/en-us/autopilot/enrollment-autopilot#create-an-autopilot-deployment-profile).
+- [Windows Autopilot](/en-us/autopilot/windows-autopilot) - Windows Autopilot provides you with an option to prevent primary user performing the join from becoming a local administrator by [creating an Autopilot profile](/en-us/autopilot/enrollment -autopilot#create-an-autopilot-deployment-profile).
 - [Bulk enrollment](/en-us/mem/intune/enrollment/windows-bulk-enroll) - a Microsoft Entra join that is performed in the context of a bulk enrollment happens in the context of an autocreated user. Users signing in after a device is joined aren't added to the administrators group.
 
 ## Manually elevate a user on a device

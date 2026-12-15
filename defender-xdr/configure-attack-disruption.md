@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/defender-xdr/configure-attack-disruption
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "R66cDiVhdIrsQil1suTmwG2R5/s="
+etag: "6Aa0QgE/cbLND3xlOx3T4nNqTmM="
 last_modified: Sat, 05 Dec 2026 09:23:40 GMT
 learn_updated_at: 2026-12-05T08:32:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/defender-xdr/configure-attack-disruption
 sha256: e669b64aeb37a5f0619228b87b139ccd9fb4bf2917a52e9ecea9d0058daf40f7
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Configure automatic attack disruption in Microsoft Defender XDR - Microsoft Defender XDR
 

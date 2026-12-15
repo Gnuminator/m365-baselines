@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/entra/identity/role-based-access-control/custom-group-permissions
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "W3/ZCc/WFRbrufV6FL+XRPPNXOo="
+etag: "AJYJcPGtyCfJGN6Ol6U8M1oqsj0="
 last_modified: Sat, 05 Dec 2026 09:54:45 GMT
 learn_updated_at: 2026-02-19T23:10:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/role-based-access-control/custom-group-permissions
 sha256: 3a89dde9f5c9f67f35948ed30cee6c20e32bc2426f5cdbe60291dadbe56618e0
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Group management permissions for Microsoft Entra custom roles - Microsoft Entra ID
 

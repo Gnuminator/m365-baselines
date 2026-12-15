@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/windows/deployment/windows-autopatch/deploy/windows-autopatch-groups-overview
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "pFPkEbPF/+8J7JS+aHo3y7yKzuo="
+etag: "ZWjyRBxOWOXaZI5X9FRyjkeyhdM="
 last_modified: Fri, 04 Dec 2026 09:40:37 GMT
 learn_updated_at: 2026-10-28T23:32:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/windows/deployment/windows-autopatch/deploy/windows-autopatch-groups-overview
 sha256: d9b723d187e2a2c335226b961e9b8a0e3da40f584aafe161eed1762c500ce86f
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Windows Autopatch groups overview
 

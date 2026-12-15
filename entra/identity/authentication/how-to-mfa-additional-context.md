@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/entra/identity/authentication/how-to-mfa-additional-context
 read_on: 2026-12-14
 checked_on: 2026-12-14
-etag: "7x0RvpxR+mmBpLCwDC7E4GrQRfI="
+etag: "mT8b8hGhsPRFkRsG81nNa0ngDsQ="
 last_modified: Sat, 05 Dec 2026 09:25:48 GMT
 learn_updated_at: 2026-06-15T17:40:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/authentication/how-to-mfa-additional-context

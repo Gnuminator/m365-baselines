@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/entra/identity/authentication/certificate-based-authentication-federation-android
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "A8D4uNVkkVx21Hrtb3n3PTG7Lzo="
+etag: "l7j/dgWJEHbVmz92dYSieIwCv+M="
 last_modified: Sat, 05 Dec 2026 09:52:48 GMT
 learn_updated_at: 2026-02-13T06:06:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/authentication/certificate-based-authentication-federation-android
 sha256: 07effc57f776d1295c60cbce205e964b639856f6ebf69621ddbc73781e9783bc
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Android certificate-based authentication with federation - Microsoft Entra ID
 

@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/intune/device-security/mobile-threat-defense/enable-connector
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "Urkb1HAG9nMiFSPFJNGJ5XI6rWc="
+etag: "xvExMaO7LPyomcS6qcd2OT0eRwI="
 last_modified: Fri, 04 Dec 2026 08:29:39 GMT
 learn_updated_at: 2026-10-06T17:33:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/device-security/mobile-threat-defense/enable-connector
 sha256: 729ef7d236c1ae26b75fc14e6d8ddd3503d661452c48538e9cc06ce663bd4e8e
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Enable Mobile Threat Defense connector in Microsoft Intune - Microsoft Intune
 

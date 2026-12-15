@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/azure/sentinel/roles
 read_on: 2026-12-14
 checked_on: 2026-12-14
-etag: "8LQgRS1H0xp6O6M6vlnykkrGOaY="
+etag: "M826lZ+C335ZDFshwXY4JGa+D8k="
 last_modified: Sat, 05 Dec 2026 08:38:51 GMT
 learn_updated_at: 2026-12-05T08:32:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/azure/sentinel/roles

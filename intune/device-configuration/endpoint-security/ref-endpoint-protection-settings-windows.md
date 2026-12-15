@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/intune/device-configuration/endpoint-security/ref-endpoint-protection-settings-windows
 read_on: 2026-12-14
 checked_on: 2026-12-14
-etag: "gzjcY99e2DFKA1l0ndawwHkFw0Y="
+etag: "TbSJys3KgnaOwG94AwhVOGyJnCY="
 last_modified: Fri, 04 Dec 2026 21:44:55 GMT
 learn_updated_at: 2026-05-21T12:36:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/device-configuration/endpoint-security/ref-endpoint-protection-settings-windows

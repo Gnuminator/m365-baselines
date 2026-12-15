@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/entra/identity/authentication/concept-sspr-policy
 read_on: 2026-12-14
 checked_on: 2026-12-14
-etag: "dNQuhhj4p20mghUnxdO5Q9kLb9M="
+etag: "497LmdKNSHedaQKEacmNHCpLII8="
 last_modified: Sat, 05 Dec 2026 08:43:15 GMT
 learn_updated_at: 2026-09-17T17:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/authentication/concept-sspr-policy

@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/entra/id-governance/entitlement-management-external-users
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "+cEgw3F1diagHmiCgEREWr6von8="
+etag: "JK3ISVgFmA3sjkM38gAO85sTlBo="
 last_modified: Tue, 08 Dec 2026 09:22:11 GMT
 learn_updated_at: 2026-12-08T08:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/id-governance/entitlement-management-external-users
 sha256: 43dda847c0ebfec0918c8cbc0015d1b95e82c3cbef34ec9584c43ee879f8e06c
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Govern access for external users in entitlement management - Microsoft Entra ID Governance
 

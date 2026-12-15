@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/azure/sentinel/entity-pages
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "q70mtKoARteWp5oC4+Rx5PlbW4M="
+etag: "t+kjk6keNghjjqV7H1xOPpUElUs="
 last_modified: Sat, 05 Dec 2026 09:20:09 GMT
 learn_updated_at: 2026-12-05T08:32:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/azure/sentinel/entity-pages
 sha256: e6c67d5e33364f69c2ec63b050a94e25cd100bbb1d16da6d7418f9db6ddf3b7a
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Entity pages in Microsoft Sentinel
 

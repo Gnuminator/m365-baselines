@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/entra/identity/authentication/troubleshoot-sspr
 read_on: 2026-12-14
 checked_on: 2026-12-14
-etag: "3PwcEX7u83/vhEBcZMdfUqAWapA="
+etag: "hC3M4f3GfqFL8otg8Miidkex/7A="
 last_modified: Sat, 05 Dec 2026 09:53:08 GMT
 learn_updated_at: 2026-07-02T07:46:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/authentication/troubleshoot-sspr

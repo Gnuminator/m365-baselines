@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/defender-for-identity/deploy/test-connectivity
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "MMUY8KNvvc+8RU8pLjgmaKtm4YY="
+etag: "SfXdM/VeAyXrtn8/hM1AYG1B8MQ="
 last_modified: Sat, 05 Dec 2026 09:22:42 GMT
 learn_updated_at: 2026-11-17T18:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/defender-for-identity/deploy/test-connectivity
 sha256: c42e7d6771400d3c17dfd3e9c4aaf668af92aa2dc8f2941292ee9434626485aa
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Test connectivity for Microsoft Defender for Identity sensor servers - Microsoft Defender for Identity
 

@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/intune/solutions/azure-virtual-desktop-multi-session
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "lpnRnDWt5eQR2FV2xmrkTuvSFvY="
+etag: "oGUVSkcF3zXGSZbIzTOcV77EsF0="
 last_modified: Fri, 04 Dec 2026 03:07:08 GMT
 learn_updated_at: 2026-12-02T23:35:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/solutions/azure-virtual-desktop-multi-session
 sha256: 916283cd31882c5c920ff8ad757e24c7553b3c245dc3f82f0dc08fc1ddd8a019
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Using Azure Virtual Desktop Multi-session with Microsoft Intune - Microsoft Intune
 

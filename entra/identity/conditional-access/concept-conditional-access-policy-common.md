@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/entra/identity/conditional-access/concept-conditional-access-policy-common
 read_on: 2026-12-14
 checked_on: 2026-12-14
-etag: "qs318/+gPEICceh2G1MivHo2x2U="
+etag: "IkjbfqdUPMMY7XB1VyiG6KYVWR0="
 last_modified: Sat, 05 Dec 2026 09:18:00 GMT
 learn_updated_at: 2026-07-02T22:40:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/conditional-access/concept-conditional-access-policy-common

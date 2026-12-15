@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/entra/identity/hybrid/connect/how-to-connect-create-custom-sync-rule
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "2E24jGTAfSTsfJfuf5/1Lfv0ly4="
+etag: "8U0MVxWMrsuZv35ZpYJ3uQ9nRu4="
 last_modified: Sat, 05 Dec 2026 09:54:04 GMT
 learn_updated_at: 2026-02-26T18:16:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/hybrid/connect/how-to-connect-create-custom-sync-rule
 sha256: fa21d9907d45554ae7c7ee8ed45901055ab05980c5a66b0f25850584e187dafe
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # How to customize a synchronization rule in Microsoft Entra Connect' - Microsoft Entra ID
 

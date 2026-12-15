@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/intune/device-enrollment/windows/enable-automatic-mdm
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "Nu7sBAML3WJFLsB60OHA+Gk+QXI="
+etag: "Cl6WivGOw94RvNiR7lxsVKAmWfo="
 last_modified: Fri, 04 Dec 2026 04:11:14 GMT
 learn_updated_at: 2026-11-11T08:32:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/device-enrollment/windows/enable-automatic-mdm
 sha256: d6c8ac9df5b9d0b08305be735281a18e70475332e66b9ce892f6b800973b36f3
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Enable MDM automatic enrollment for Windows - Microsoft Intune
 

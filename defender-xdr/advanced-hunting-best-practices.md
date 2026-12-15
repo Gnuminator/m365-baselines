@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/defender-xdr/advanced-hunting-best-practices
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "8LIwVJxS4cowpQ9/N2zB/C512ls="
+etag: "yKag6yQR/UtrjqLwx1Mv03CD7Lg="
 last_modified: Mon, 14 Dec 2026 10:41:09 GMT
 learn_updated_at: 2026-12-14T08:35:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/defender-xdr/advanced-hunting-best-practices

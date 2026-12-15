@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/defender-xdr/create-custom-rbac-roles
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "p7Td5EyMqzGPZtb1f3Lmo4lnWBE="
+etag: "bJcS3JjOyHKo4PqCEamYbVkuuTA="
 last_modified: Sat, 05 Dec 2026 09:04:14 GMT
 learn_updated_at: 2026-12-05T08:32:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/defender-xdr/create-custom-rbac-roles
 sha256: 36489be8ba3479f9e90d0048656f6b602d4622c484c05d1d2004c601e9b22913
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Create custom roles with Microsoft Defender unified role-based access control (RBAC) - Microsoft Defender XDR
 

@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/windows/deployment/windows-autopatch/manage/windows-autopatch-manage-autopatch-groups
 read_on: 2026-12-14
 checked_on: 2026-12-14
-etag: "O/5brJH3/DxLOY0D2PW8PNjHeAg="
+etag: "HRpplYn5vky6cGosQWnG8ulTipI="
 last_modified: Fri, 04 Dec 2026 05:42:39 GMT
 learn_updated_at: 2026-10-28T23:32:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/windows/deployment/windows-autopatch/manage/windows-autopatch-manage-autopatch-groups

@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/intune/app-management/configuration/configure-launcher-android
 read_on: 2026-12-14
 checked_on: 2026-12-14
-etag: "SH7SoesO7Q45NvX2hXvKraWuh0o="
+etag: "umL4Ac+llt2qmRAYzc/D4fyRkm8="
 last_modified: Fri, 04 Dec 2026 08:43:54 GMT
 learn_updated_at: 2026-11-12T08:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/app-management/configuration/configure-launcher-android

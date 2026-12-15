@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/entra/id-governance/entitlement-management-access-package-requests
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "htViYjd+sP8mTk6Nwb+9r5gyvjk="
+etag: "AjpRbs6+o9S/96cYsACQbf91VnE="
 last_modified: Sat, 05 Dec 2026 09:51:07 GMT
 learn_updated_at: 2026-04-09T05:04:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/id-governance/entitlement-management-access-package-requests
 sha256: 9d8cf69a4caeba5a23cdbff507248e437faa94b8e6c77cae05a05da46096f302
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # View and remove requests for an access package in entitlement management - Microsoft Entra - Microsoft Entra ID Governance
 

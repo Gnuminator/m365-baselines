@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/defender-office-365/safe-attachments-about
 read_on: 2026-12-14
 checked_on: 2026-12-14
-etag: "XeK48xY10N6qn1w6eDeW6IPLK+0="
+etag: "3QhOLTmYEXrtvp5w7HsDtMxSXQc="
 last_modified: Sat, 05 Dec 2026 09:20:24 GMT
 learn_updated_at: 2026-12-05T08:32:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/defender-office-365/safe-attachments-about

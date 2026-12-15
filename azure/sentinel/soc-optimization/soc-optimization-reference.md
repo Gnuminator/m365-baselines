@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/azure/sentinel/soc-optimization/soc-optimization-reference
 read_on: 2026-12-14
 checked_on: 2026-12-14
-etag: "ahBpphrklGMEnESegMMLdUrRQU0="
+etag: "93dzRZdg0ty4V3UoaBcACImX+PI="
 last_modified: Mon, 14 Dec 2026 09:16:16 GMT
 learn_updated_at: 2026-12-05T08:32:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/azure/sentinel/soc-optimization/soc-optimization-reference

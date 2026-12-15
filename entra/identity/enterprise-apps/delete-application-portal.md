@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/entra/identity/enterprise-apps/delete-application-portal
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "jAeWPNZn16QPehBc9KQK97sDk0Q="
+etag: "rV4aRTEXKC/oakkdxaLjOiPAYrc="
 last_modified: Sat, 05 Dec 2026 09:03:31 GMT
 learn_updated_at: 2026-03-03T18:22:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/enterprise-apps/delete-application-portal
 sha256: 1cc7165cefb1800c416a0608b5d78073b547bcf0c71ccfd21917e9714bdd16d7
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Delete an enterprise application - Microsoft Entra ID
 

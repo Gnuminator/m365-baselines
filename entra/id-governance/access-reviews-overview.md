@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/entra/id-governance/access-reviews-overview
 read_on: 2026-12-14
 checked_on: 2026-12-14
-etag: "d/ZjHnpGF6MlOZMFR6uVVPv4JqU="
+etag: "W53qbKmCGXn6v7OCRmMB6JYE3Y0="
 last_modified: Tue, 08 Dec 2026 08:44:31 GMT
 learn_updated_at: 2026-12-08T08:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/id-governance/access-reviews-overview

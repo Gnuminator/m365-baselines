@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/intune/device-security/security-baselines/overview
 read_on: 2026-12-14
 checked_on: 2026-12-14
-etag: "+5lFqNkmzCae0d40R5ZmZ1uCo68="
+etag: "SCnqDv0wLJrBiWldhomRj+4nqZ8="
 last_modified: Fri, 04 Dec 2026 07:27:10 GMT
 learn_updated_at: 2026-11-17T18:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/device-security/security-baselines/overview

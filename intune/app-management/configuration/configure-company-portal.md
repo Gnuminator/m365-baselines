@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/intune/app-management/configuration/configure-company-portal
 read_on: 2026-12-14
 checked_on: 2026-12-14
-etag: "LMjCF/FokgJ0FD8GmicUBeApKNM="
+etag: "mpRYvj5leMkD6MEWxu2E149BWok="
 last_modified: Fri, 04 Dec 2026 08:33:17 GMT
 learn_updated_at: 2026-11-12T08:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/app-management/configuration/configure-company-portal

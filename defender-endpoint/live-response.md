@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/defender-endpoint/live-response
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "qunM5vmsMH1oMBfXQiCZAB1KScQ="
+etag: "UgSa56Z90CDXZIbjas6Gg5GZyKo="
 last_modified: Mon, 14 Dec 2026 08:50:44 GMT
 learn_updated_at: 2026-12-14T08:35:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/defender-endpoint/live-response

@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/entra/identity/enterprise-apps/protect-against-consent-phishing
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "3TgGIH3S7nLleZLQlUo9QM/r1NE="
+etag: "P5dg08EZnyY2ggtNd4FYxNyF4V8="
 last_modified: Mon, 07 Dec 2026 09:54:47 GMT
 learn_updated_at: 2026-12-07T08:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/enterprise-apps/protect-against-consent-phishing
 sha256: efe17b34474a361b520e1f3f05900de1ebb2fc8d939928c54d12509281e37f53
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Protect against consent phishing - Microsoft Entra ID
 

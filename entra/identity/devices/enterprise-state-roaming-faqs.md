@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/entra/identity/devices/enterprise-state-roaming-faqs
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "Amz/Ax59FMCV1FyG0+eZLS7oTLc="
+etag: "4lwKkvE6KjaR/O/XPCnBJne3Zgg="
 last_modified: Sat, 05 Dec 2026 09:53:22 GMT
 learn_updated_at: 2026-06-15T17:40:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/devices/enterprise-state-roaming-faqs
 sha256: 3f1c06545d29f1ed6473c61110895def168f054c8979e4369f2cb07eee26a566
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Enterprise State Roaming FAQ - Microsoft Entra ID
 

@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/intune/device-enrollment/apple/shared-device-solutions-ios
 read_on: 2026-12-14
 checked_on: 2026-12-14
-etag: "96ehNq2RLU9RM+JwNjHtsolK6IM="
+etag: "k8N8Xvi4esWCzktAV274CCM3eXs="
 last_modified: Mon, 14 Dec 2026 19:50:59 GMT
 learn_updated_at: 2026-12-14T18:35:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/device-enrollment/apple/shared-device-solutions-ios

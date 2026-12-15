@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/entra/workload-id/workload-identity-federation-create-trust
 read_on: 2026-12-14
 checked_on: 2026-12-14
-etag: "SylD9wOJ37dcvzlf+NwCt9NuQNU="
+etag: "ytX2YeJWdRMm3OvIAwz6R0UJx7c="
 last_modified: Sat, 05 Dec 2026 08:58:41 GMT
 learn_updated_at: 2026-02-26T06:11:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/workload-id/workload-identity-federation-create-trust

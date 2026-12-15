@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/defender-endpoint/configure-automated-investigations-remediation
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "Olwq/6/4WzV/DjM00PqZZsIlSfI="
+etag: "1kGUs7tpVoKGrlw1LmA6LUP4E8Y="
 last_modified: Mon, 14 Dec 2026 09:24:11 GMT
 learn_updated_at: 2026-12-14T08:35:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/defender-endpoint/configure-automated-investigations-remediation

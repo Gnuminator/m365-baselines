@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/entra/identity/monitoring-health/concept-noninteractive-sign-ins
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "tob3VccTtuE+FcAjs6SWzB8fCyg="
+etag: "PlVF23TjyCJ48+NzDY+06Ko0lu0="
 last_modified: Sat, 05 Dec 2026 08:45:51 GMT
 learn_updated_at: 2026-02-26T06:11:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/monitoring-health/concept-noninteractive-sign-ins
 sha256: 4ab2fc8a4034a80f3e9e86191695e11b41649c563b5d05d9cb7e34a104ac3e71
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Non-interactive sign-in logs - Microsoft Entra ID
 

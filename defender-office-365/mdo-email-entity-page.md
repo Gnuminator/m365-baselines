@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/defender-office-365/mdo-email-entity-page
 read_on: 2026-12-14
 checked_on: 2026-12-14
-etag: "X5Hjzu11ihKDlM0LEJbBZ24wqQs="
+etag: "7T/LrSlhDx+Um8txUhK6Y1Je61A="
 last_modified: Fri, 04 Dec 2026 08:17:22 GMT
 learn_updated_at: 2026-11-03T13:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/defender-office-365/mdo-email-entity-page

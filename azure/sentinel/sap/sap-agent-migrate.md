@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/azure/sentinel/sap/sap-agent-migrate
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "EQeOBsoYXGEPp9E0VIBydaPIIX0="
+etag: "zFN3leajwadGLPpaRTPWL2ZvH1c="
 last_modified: Mon, 14 Dec 2026 12:16:48 GMT
 learn_updated_at: 2026-12-05T08:32:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/azure/sentinel/sap/sap-agent-migrate

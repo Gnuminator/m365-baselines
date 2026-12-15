@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/intune/device-enrollment/apple/guide-macos
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "E1Z38Bbacu8dC872rMep60OJCpI="
+etag: "pkXiPFXvGZaEdqb/LONdhcd1AEA="
 last_modified: Fri, 04 Dec 2026 05:50:18 GMT
 learn_updated_at: 2026-11-12T23:35:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/device-enrollment/apple/guide-macos
 sha256: a4a753020e5b8a2917490d6333afcd0de6d1f6519a6c8c606e2a9f991ccf5ad5
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # macOS device enrollment guide for  Microsoft Intune - Microsoft Intune
 

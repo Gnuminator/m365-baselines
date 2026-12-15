@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/defender-cloud-apps/app-permission-policy
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "e46zSbdYM7BN8sE+jv57r3OYPzw="
+etag: "PtlgL3u2wCilJQ31DIahGf5khVo="
 last_modified: Mon, 14 Dec 2026 09:12:45 GMT
 learn_updated_at: 2026-12-14T08:35:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/defender-cloud-apps/app-permission-policy

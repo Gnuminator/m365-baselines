@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/defender-for-identity/deploy/activate-sensor
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "eas6mfnLHEv/BPK/qz0cC2k6bmU="
+etag: "5hyC54agqWX8LjNuGzusd3TCl/w="
 last_modified: Sat, 05 Dec 2026 09:04:04 GMT
 learn_updated_at: 2026-11-17T18:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/defender-for-identity/deploy/activate-sensor
 sha256: 898c207fc47863ff7b0bb284a049132fe2fdc4a9cfbfdff76abc8b280e975a31
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Activate the Microsoft Defender for Identity sensor v3.x - Microsoft Defender for Identity
 

@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/intune/device-enrollment/configure-multifactor-authentication
 read_on: 2026-12-14
 checked_on: 2026-12-14
-etag: "LsddfCiEpUuKctxogZvmStSfaNM="
+etag: "6HRmAdJ+teZszQCGVs7H9POOA0c="
 last_modified: Tue, 08 Dec 2026 08:52:31 GMT
 learn_updated_at: 2026-12-08T08:35:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/device-enrollment/configure-multifactor-authentication

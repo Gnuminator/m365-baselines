@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/intune/device-management/tools/run-powershell-scripts-windows
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "W6UHenAdVVlyCoYsO+zwakIRtpo="
+etag: "kF6fMGPMGoGm1ZDMVwaBeCI85YQ="
 last_modified: Fri, 04 Dec 2026 02:40:45 GMT
 learn_updated_at: 2026-11-13T23:39:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/device-management/tools/run-powershell-scripts-windows
 sha256: 41b4f455d93e734e5528b36e4209c385dd65784f2cf97c97ac3d72afb2d4d292
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Add PowerShell Scripts to Windows Devices in Microsoft Intune - Microsoft Intune
 

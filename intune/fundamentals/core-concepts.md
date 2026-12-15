@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/intune/fundamentals/core-concepts
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "VzbaJpDt9vOtBEQlfh6UCastxz4="
+etag: "9yxEueJG1qTRtveKjRn0xQjs3xQ="
 last_modified: Fri, 04 Dec 2026 08:29:55 GMT
 learn_updated_at: 2026-07-01T22:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/fundamentals/core-concepts
 sha256: 9a4a41b72c1126a2e94bcd3cf20aa465d5d92bcd8d0449982d1291af57ad4493
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Microsoft Intune core concepts - Microsoft Intune
 

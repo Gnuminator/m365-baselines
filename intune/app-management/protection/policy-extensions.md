@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/intune/app-management/protection/policy-extensions
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "sHx8kgwjfYFdzMrQRN2ywh8g8mE="
+etag: "sIWn1HMYVwDyZg+RIbkA8TsrTj0="
 last_modified: Fri, 04 Dec 2026 08:23:30 GMT
 learn_updated_at: 2026-07-01T22:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/app-management/protection/policy-extensions
 sha256: 389cd482c0c46fdcaf35a70ca7818f21aaf5716910109f51549f80cbc84d04d3
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # App Protection Policies for Extensions - Microsoft Intune
 

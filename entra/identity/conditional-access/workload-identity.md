@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/entra/identity/conditional-access/workload-identity
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "PmYL22M0BjLnLYcSosPaCjSlg9Q="
+etag: "xEC6YqpAbZm+4nFZYQMFxgesGbI="
 last_modified: Sat, 05 Dec 2026 08:44:21 GMT
 learn_updated_at: 2026-05-18T22:35:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/conditional-access/workload-identity
 sha256: 7cb89e09211913b4af5c173ae10790c5ec8f2624866a5b71d4a119c6fb98f9bf
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Microsoft Entra Conditional Access for workload identities - Microsoft Entra ID
 

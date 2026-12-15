@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/intune/device-security/security-baselines/monitor-baselines
 read_on: 2026-12-14
 checked_on: 2026-12-14
-etag: "WAV2h+aoEn/7ImLyKfAfQHJb4OU="
+etag: "7gNPWzALIgaA2xZtdloNpphU0Ls="
 last_modified: Fri, 04 Dec 2026 07:28:06 GMT
 learn_updated_at: 2026-11-17T18:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/device-security/security-baselines/monitor-baselines

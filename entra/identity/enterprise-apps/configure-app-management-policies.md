@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/entra/identity/enterprise-apps/configure-app-management-policies
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "s17OCuQOWb81KdYp6/yDpb/U9UM="
+etag: "Gb6Bb92Msyyojf4fXEG3uK2bv8w="
 last_modified: Mon, 07 Dec 2026 18:54:02 GMT
 learn_updated_at: 2026-12-07T18:41:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/enterprise-apps/configure-app-management-policies
 sha256: 8ede3bd7060bf4cc5ef7b07f7da8290ab7fb2888c03e2ce8c0b0989d94657ae7
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Configure restrictions on how applications can be configured - Microsoft Entra ID
 

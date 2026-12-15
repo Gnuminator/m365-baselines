@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/azure/sentinel/sap/deploy-data-connector-agentless
 read_on: 2026-12-14
 checked_on: 2026-12-14
-etag: "SkmlRjar1fEp4l/QKAQzw/jZGAo="
+etag: "+G6yhA5CFtiah6yFdApA85/+y90="
 last_modified: Mon, 14 Dec 2026 12:16:48 GMT
 learn_updated_at: 2026-12-05T08:32:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/azure/sentinel/sap/deploy-data-connector-agentless

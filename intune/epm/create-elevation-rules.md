@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/intune/epm/create-elevation-rules
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "/kd/RjdINDi/XFpoOf6CEuLNpaI="
+etag: "42YVSz+XAV7u/NLGSFT9O289HjY="
 last_modified: Fri, 04 Dec 2026 08:29:51 GMT
 learn_updated_at: 2026-10-16T22:35:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/epm/create-elevation-rules
 sha256: c095323f99bb9f3d7b6a7ae2b38bfb1d3a9ba505fb12c24a89e96f67f00ca4fd
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Creating elevation rules with Endpoint Privilege Management - Microsoft Intune
 

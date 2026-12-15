@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/entra/identity/hybrid/connect/tshoot-connect-source-anchor
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "ffQ+DIBV+f8j+SJYuOMP8i2F9Lw="
+etag: "ukm+T2oQKBHr9+jWcbkY+k5glls="
 last_modified: Sat, 05 Dec 2026 09:54:20 GMT
 learn_updated_at: 2026-02-26T18:16:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/hybrid/connect/tshoot-connect-source-anchor
 sha256: 807512a39106ed0090376fa8cbcd7d02d2e2208e3e31976d0dd2b1e8b61d2682
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Microsoft Entra Connect: Troubleshoot Source Anchor Issues during Installation - Microsoft Entra ID
 

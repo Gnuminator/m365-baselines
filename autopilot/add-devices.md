@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/autopilot/add-devices
 read_on: 2026-12-14
 checked_on: 2026-12-14
-etag: "CcVHRHZ/E7mF1c85Gi/LsG9vL30="
+etag: "o2F38jZm1pamSVw9pqj1eb8S3u8="
 last_modified: Fri, 04 Dec 2026 04:34:11 GMT
 learn_updated_at: 2026-11-12T23:35:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/autopilot/add-devices

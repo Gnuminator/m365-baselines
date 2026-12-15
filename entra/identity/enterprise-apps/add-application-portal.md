@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/entra/identity/enterprise-apps/add-application-portal
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "ovoJPVnMIgcKrswl5bokNo8IeoE="
+etag: "EVX1eAzfXpxxYnO6Iced0No8gsE="
 last_modified: Sat, 05 Dec 2026 09:36:27 GMT
 learn_updated_at: 2026-06-15T17:40:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/enterprise-apps/add-application-portal
 sha256: b2ebbc2e86d5d0d368c1645c29d5049eb00c522190e2e0124b49e25cacfc8f99
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Quickstart: Add an enterprise application - Microsoft Entra ID
 

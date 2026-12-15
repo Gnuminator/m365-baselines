@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/entra/identity/conditional-access/concept-continuous-access-evaluation
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "FpX9aIOHwf6lkZig5aQz9Lsuja8="
+etag: "Y6DVQq6l7BGqrf0VZn/7Ggkief8="
 last_modified: Sat, 05 Dec 2026 08:45:21 GMT
 learn_updated_at: 2026-09-22T17:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/conditional-access/concept-continuous-access-evaluation
 sha256: ece35b7c053f520e02d826ccee363e835573fcda54f79166ddbecf728aa49476
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Continuous access evaluation in Microsoft Entra - Microsoft Entra ID
 

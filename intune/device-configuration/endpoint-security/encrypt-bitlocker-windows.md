@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/intune/device-configuration/endpoint-security/encrypt-bitlocker-windows
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "6gJCiaDZV5HIciDAaRoGBYIBtDQ="
+etag: "+RcHmUv42yEd3XEba7NXVoMvfMM="
 last_modified: Fri, 04 Dec 2026 05:00:32 GMT
 learn_updated_at: 2026-11-11T08:32:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/device-configuration/endpoint-security/encrypt-bitlocker-windows
 sha256: d97dfb07acd1f673a103ece29f5d3dc61cd7a388b51af8c7698426c5cefdef55
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Encrypt Windows devices with BitLocker using Intune - Microsoft Intune
 

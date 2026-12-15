@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/entra/identity/hybrid/connect/tshoot-clear-on-premises-attributes
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "6BPotnN9lDcBt9Hc4rhnhhsA+Lw="
+etag: "5NRwuKklgber9kI/Rx3PX8Ls7Aw="
 last_modified: Sat, 05 Dec 2026 09:54:19 GMT
 learn_updated_at: 2026-11-19T23:37:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/hybrid/connect/tshoot-clear-on-premises-attributes
 sha256: 08689fe8d8353ca7fafc4d0f548df88227ede8aa29abcd3fd968e24a11f1a18c
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Microsoft Entra Connect: Clear on-premises attributes from migrated Microsoft Entra ID users - Microsoft Entra ID
 

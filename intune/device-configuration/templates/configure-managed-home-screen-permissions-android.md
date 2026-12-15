@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/intune/device-configuration/templates/configure-managed-home-screen-permissions-android
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "D/+vbQ2e13bpeUP8X6LTPIVw70E="
+etag: "AdEizjW/4E/X2ApafwGvH7fgNDs="
 last_modified: Fri, 04 Dec 2026 21:45:02 GMT
 learn_updated_at: 2026-11-15T23:38:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/device-configuration/templates/configure-managed-home-screen-permissions-android
 sha256: 7ff997924aa13f9cdcfd06a865d74d366e48809706357d14fcb4d86a1fe022af
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Grant Android app permissions by using Android Enterprise OEMConfig - Microsoft Intune
 

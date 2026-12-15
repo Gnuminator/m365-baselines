@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/intune/device-enrollment/apple/school-manager-step-3
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "gdkb33Sl3q/sjse5SWjtI338y+M="
+etag: "lpHKBobHVzq+d5Vmjr4D59bHiNY="
 last_modified: Fri, 04 Dec 2026 08:29:17 GMT
 learn_updated_at: 2026-11-12T23:35:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/device-enrollment/apple/school-manager-step-3
 sha256: 2905d1e0e014c023f637a96532fc113a279b6230188d452470ebe4958399ee7c
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Apple School Manager - sync and distribute devices - Microsoft Intune
 

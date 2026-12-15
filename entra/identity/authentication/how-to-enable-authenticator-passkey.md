@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/entra/identity/authentication/how-to-enable-authenticator-passkey
 read_on: 2026-12-14
 checked_on: 2026-12-14
-etag: "B/AvC8cynk0PksFMI8gYVuzeikQ="
+etag: "Lbr0t+LHt6Wv4loM+Lq2sqxXWQs="
 last_modified: Sat, 05 Dec 2026 09:01:44 GMT
 learn_updated_at: 2026-12-04T23:44:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/authentication/how-to-enable-authenticator-passkey

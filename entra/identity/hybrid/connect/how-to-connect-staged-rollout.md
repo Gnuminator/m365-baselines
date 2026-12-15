@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/entra/identity/hybrid/connect/how-to-connect-staged-rollout
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "lS+rmgPo8xHhVFmLX3g+AGhnRNo="
+etag: "LV4h6aXQTee79PFBgePjIBzFJYY="
 last_modified: Sat, 05 Dec 2026 09:54:12 GMT
 learn_updated_at: 2026-11-18T18:36:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/hybrid/connect/how-to-connect-staged-rollout
 sha256: 97562d933ed4b1db89adac8079dd06e601844f29a29751e2ce79541a572e132f
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Microsoft Entra Connect: Cloud authentication via Staged Rollout - Microsoft Entra ID
 

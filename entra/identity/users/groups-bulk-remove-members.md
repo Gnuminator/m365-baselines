@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/entra/identity/users/groups-bulk-remove-members
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "stArgsji5CPQ1V7kmQaY3oQi8bw="
+etag: "7qDUO2o39tU4QbHqYGRHalii2KA="
 last_modified: Sat, 05 Dec 2026 09:59:05 GMT
 learn_updated_at: 2026-06-18T22:37:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/users/groups-bulk-remove-members
 sha256: 97ae66a3c1e06e4ae7c413c3b83133be6aeac0cbf18bd5e9ba718a81a2a8ad1a
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Bulk remove group members by uploading a CSV file - Microsoft Entra ID
 

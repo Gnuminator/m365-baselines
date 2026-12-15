@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/intune/app-management/deployment/add-unmanaged-pkg-macos
 read_on: 2026-12-14
 checked_on: 2026-12-14
-etag: "zsAsswr3mHoelm8FJzvxxltEFdU="
+etag: "s5QaBXYEKgPzbUPmEg8NCCZ348s="
 last_modified: Fri, 04 Dec 2026 03:29:56 GMT
 learn_updated_at: 2026-11-12T23:35:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/app-management/deployment/add-unmanaged-pkg-macos

@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/windows/deployment/update/wufb-reports-prerequisites
 read_on: 2026-12-14
 checked_on: 2026-12-14
-etag: "9Huem2D9CimzVTUalGSvPIsXun0="
+etag: "pI5ZQQTPDlO8EXywbHm2MdtVZD8="
 last_modified: Fri, 04 Dec 2026 15:34:23 GMT
 learn_updated_at: 2025-10-02T15:02:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/windows/deployment/update/wufb-reports-prerequisites

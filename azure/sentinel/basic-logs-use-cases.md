@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/azure/sentinel/basic-logs-use-cases
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "cxL2U/Oi/aVzohV+vHyxpmxRnY8="
+etag: "U2sIQFmDae5T2PoeGHOyMLLGRVY="
 last_modified: Sat, 05 Dec 2026 09:19:51 GMT
 learn_updated_at: 2026-12-05T08:32:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/azure/sentinel/basic-logs-use-cases
 sha256: c872b3e8ec57501c8e460c9b0d878c0890eaed0b63a0b87ccfdc537d4a83c759
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # When to use the Microsoft Sentinel data lake
 

@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/entra/global-secure-access/concept-private-access
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "jeSaj6SLk1yPRH22zwPoyJmUQUM="
+etag: "c2zb2AztAvPnftvG38NN16FI8ZY="
 last_modified: Sat, 05 Dec 2026 09:07:26 GMT
 learn_updated_at: 2026-03-25T05:05:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/global-secure-access/concept-private-access
 sha256: 215869264e6796b86d30577699befbda14bb74839939c99eb6db77ec6b129020
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Learn about Microsoft Entra Private Access - Global Secure Access
 

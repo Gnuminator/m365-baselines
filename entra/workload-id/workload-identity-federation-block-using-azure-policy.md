@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/entra/workload-id/workload-identity-federation-block-using-azure-policy
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "M8jaLZoIQno9g83dMnBOuT/8TLw="
+etag: "T+NKG7UbyznIkDvlyeZgiRUD220="
 last_modified: Mon, 07 Dec 2026 10:43:42 GMT
 learn_updated_at: 2026-12-07T08:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/workload-id/workload-identity-federation-block-using-azure-policy
 sha256: 36f71c35ce8e5615d6ad1c0cbbea10505c6de2af33f8767340dad80828c1dbb2
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Block workload identity federation using Azure Policy - Microsoft Entra Workload ID
 

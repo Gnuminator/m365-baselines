@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/entra/identity/devices/hybrid-join-plan
 read_on: 2026-12-14
 checked_on: 2026-12-14
-etag: "gJTukOhvO7w2+2FfzedszpBGei4="
+etag: "VO1bJ+qxJt81RZXyczrvG8YxENk="
 last_modified: Tue, 08 Dec 2026 09:22:10 GMT
 learn_updated_at: 2026-12-08T08:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/devices/hybrid-join-plan

@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/windows/configuration/provisioning-packages/provisioning-command-line
 read_on: 2026-12-14
 checked_on: 2026-12-14
-etag: "yBrAUkUL67HGcexvZ3PYC11pRGA="
+etag: "OU1gRyklC7jpABX4zEHllCVn7XU="
 last_modified: Sat, 05 Dec 2026 08:59:32 GMT
 learn_updated_at: 2024-07-09T22:51:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/windows/configuration/provisioning-packages/provisioning-command-line

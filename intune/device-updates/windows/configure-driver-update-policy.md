@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/intune/device-updates/windows/configure-driver-update-policy
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "HXGCFfugIA8r/8hax3hDXBU/Zsg="
+etag: "qzpxr9o6THukbflCzB/lmKYt31w="
 last_modified: Fri, 04 Dec 2026 04:33:03 GMT
 learn_updated_at: 2026-04-24T12:33:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/device-updates/windows/configure-driver-update-policy
 sha256: 7d5a3fdbf790cb77b5d13c2c235b2d6c46f9ba39d7ac2161401fffe17bb9790f
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Configure Windows Driver Update Policies - Microsoft Intune
 

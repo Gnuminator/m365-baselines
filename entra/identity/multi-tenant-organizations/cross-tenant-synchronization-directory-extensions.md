@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/entra/identity/multi-tenant-organizations/cross-tenant-synchronization-directory-extensions
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "p7SoaLn1Gkrtbow6sHg3y/XCcac="
+etag: "DSIq8rVnUXdKBJLnh9B7eCgyjSc="
 last_modified: Sat, 05 Dec 2026 09:54:41 GMT
 learn_updated_at: 2026-03-27T17:14:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/multi-tenant-organizations/cross-tenant-synchronization-directory-extensions
 sha256: c94c9003730174673dbd4c25ef0eb78833a0d5f8a3aa89597a2afd43db66829e
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Map directory extensions in cross-tenant synchronization - Microsoft Entra ID
 

@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/defender-xdr/advanced-hunting-find-ransomware
 read_on: 2026-12-14
 checked_on: 2026-12-14
-etag: "hgIXRdCn6A/LJHPnOeOe6TNJPWU="
+etag: "g1pW28mnJwF5HUTz3e6Lyi76t5Q="
 last_modified: Mon, 14 Dec 2026 09:49:37 GMT
 learn_updated_at: 2026-12-14T08:35:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/defender-xdr/advanced-hunting-find-ransomware

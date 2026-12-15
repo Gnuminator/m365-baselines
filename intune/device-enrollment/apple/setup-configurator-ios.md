@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/intune/device-enrollment/apple/setup-configurator-ios
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "KCbPHcTBAMRLMCNu+obx5kefWDs="
+etag: "cie2agLKua33P2/+rlTMXGLKpS4="
 last_modified: Fri, 04 Dec 2026 21:45:14 GMT
 learn_updated_at: 2026-11-16T23:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/device-enrollment/apple/setup-configurator-ios
 sha256: b1e5d710a358a72566800f3074b53deb1e82a3abfbf0483ad15c544315ffd528
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # iOS/iPadOS Direct Enrollment - Apple Configurator-Setup Assistant - Microsoft Intune
 

@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/entra/identity/devices/howto-arc-sign-in-windows
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "/VDh8bAgu8LQy+wTGMvcA8g6K+A="
+etag: "93wGBv+PTtS5o1vIa3H4BIDSUgw="
 last_modified: Sat, 05 Dec 2026 09:53:23 GMT
 learn_updated_at: 2026-11-18T18:36:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/devices/howto-arc-sign-in-windows
 sha256: d71a6124f7506cba44ec6599a7b9066c8c977554d272ab211a23358c16e29b7c
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Sign in to an Azure Arc-enabled server using Microsoft Entra ID - Microsoft Entra ID
 

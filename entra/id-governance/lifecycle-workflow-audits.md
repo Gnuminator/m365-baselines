@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/entra/id-governance/lifecycle-workflow-audits
 read_on: 2026-12-14
 checked_on: 2026-12-14
-etag: "CvldALSk9I/L174ZYwZyuoT566M="
+etag: "SH7XieQDW01ea2mHRPLwcGowNBw="
 last_modified: Sat, 05 Dec 2026 09:51:14 GMT
 learn_updated_at: 2026-04-09T05:04:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/id-governance/lifecycle-workflow-audits

@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/azure/sentinel/datalake/sentinel-lake-overview
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "XOo9wuCulwAXcDXD08OHWqTGhBY="
+etag: "/DsTcWj372pABATk+YFN080ROFM="
 last_modified: Sat, 05 Dec 2026 09:20:04 GMT
 learn_updated_at: 2026-12-05T08:32:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/azure/sentinel/datalake/sentinel-lake-overview
 sha256: 089ff878df89ca568f0bb3e6503f0cd88fe3d27fdd22a2e4d1691c32efe1dca3
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Microsoft Sentinel data lake overview - Microsoft Security
 

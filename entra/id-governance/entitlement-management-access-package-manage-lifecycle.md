@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/entra/id-governance/entitlement-management-access-package-manage-lifecycle
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "0pSa3cEHj9tPRONPFpLgjzhNdZU="
+etag: "9+JMl9UgghSrplVDUx8ZxU0M3YQ="
 last_modified: Sat, 05 Dec 2026 09:51:06 GMT
 learn_updated_at: 2026-06-17T17:38:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/id-governance/entitlement-management-access-package-manage-lifecycle
 sha256: 3e38ae4a126c208ece21927b534e9e68db4e68af07152c4fc8e899b79e20d543
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Convert guest user lifecycle in entitlement management - Microsoft Entra - Microsoft Entra ID Governance
 

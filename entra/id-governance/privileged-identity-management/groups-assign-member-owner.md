@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/entra/id-governance/privileged-identity-management/groups-assign-member-owner
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "ubpyAXRQcZn2/IRrVvOam9jXXCg="
+etag: "Wo8SpHksPzdi9ORdjqU3+fKQX+U="
 last_modified: Sat, 05 Dec 2026 08:48:54 GMT
 learn_updated_at: 2026-11-17T08:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/id-governance/privileged-identity-management/groups-assign-member-owner
 sha256: 487b2e0d179b071404397c4b31f68014af959ea92e7a86de8d18e33be581f8e5
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Assign eligibility for a group in Privileged Identity Management - Microsoft Entra ID Governance
 

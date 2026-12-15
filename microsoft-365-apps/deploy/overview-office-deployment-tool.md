@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/microsoft-365-apps/deploy/overview-office-deployment-tool
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "XVl5FxWTu9HSpN1OpboZSI4VJKI="
+etag: "MLVDT5US+8jTBLHVgVk3nsTpxcE="
 last_modified: Fri, 04 Dec 2026 04:20:50 GMT
 learn_updated_at: 2026-07-19T11:47:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/microsoft-365-apps/deploy/overview-office-deployment-tool
 sha256: 0708c84e85809efdb2f697734dc7ab3ce0509147db9f01da19477ae2e67ff6ec
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Overview of the Office Deployment Tool - Microsoft 365 Apps
 

@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/entra/identity/role-based-access-control/groups-concept
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "4Wt5v7pxG2TNqMYyiG3TGBV6bJI="
+etag: "JX4G4zTVK3ZNn1LEpAFuoKpdt5o="
 last_modified: Mon, 07 Dec 2026 08:37:09 GMT
 learn_updated_at: 2026-12-07T08:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/role-based-access-control/groups-concept
 sha256: bb2c8f59ce2f6934610263e626f0e2a561e90e88fe5be5bf38b2ec0c99c68fcc
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Use Microsoft Entra groups to manage role assignments - Microsoft Entra ID
 

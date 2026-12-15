@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/defender-for-identity/deploy/manage-action-accounts
 read_on: 2026-12-14
 checked_on: 2026-12-14
-etag: "it8JxCRRiy7PqmQ3epdZ3neHAVA="
+etag: "X8Ji0RfAdExuLBTSJBtdW5AnRBk="
 last_modified: Sat, 05 Dec 2026 09:13:00 GMT
 learn_updated_at: 2026-11-17T18:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/defender-for-identity/deploy/manage-action-accounts

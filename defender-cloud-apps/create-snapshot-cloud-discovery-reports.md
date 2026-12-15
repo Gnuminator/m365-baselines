@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/defender-cloud-apps/create-snapshot-cloud-discovery-reports
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "G+rg/25asGyRPMJmt0zOKwbEXxs="
+etag: "Fo+v78anJ5+uQ3A+SAZUUaO4kuM="
 last_modified: Mon, 14 Dec 2026 13:37:56 GMT
 learn_updated_at: 2026-12-14T08:35:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/defender-cloud-apps/create-snapshot-cloud-discovery-reports

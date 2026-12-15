@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/intune/device-enrollment/android/connect-managed-google-play
 read_on: 2026-12-14
 checked_on: 2026-12-14
-etag: "zaK+7ITdnufcQfKQl78rvaE6CQQ="
+etag: "eufFklYWefAhFNG49bTteJHsuqo="
 last_modified: Fri, 04 Dec 2026 08:23:33 GMT
 learn_updated_at: 2026-11-16T23:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/device-enrollment/android/connect-managed-google-play

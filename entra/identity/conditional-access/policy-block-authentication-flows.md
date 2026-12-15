@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/entra/identity/conditional-access/policy-block-authentication-flows
 read_on: 2026-12-14
 checked_on: 2026-12-14
-etag: "85pUY07rjAx3Q2lcsFJvZ5c88K8="
+etag: "lxdejgic6B+JHr1xHF9msJE8iBk="
 last_modified: Sat, 05 Dec 2026 08:37:31 GMT
 learn_updated_at: 2026-04-07T22:13:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/conditional-access/policy-block-authentication-flows

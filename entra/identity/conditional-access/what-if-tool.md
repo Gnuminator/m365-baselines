@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/entra/identity/conditional-access/what-if-tool
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "kx1XHTMxoeu4zKgxde4RDBPS214="
+etag: "Eg10mUZrKg9ipDMDhU1kKa0gqVc="
 last_modified: Sat, 05 Dec 2026 08:46:31 GMT
 learn_updated_at: 2026-08-27T22:38:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/conditional-access/what-if-tool
 sha256: 28827c5801d3640ab47f181320116e8325828005442021edbec65ca87c935af2
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # The Conditional Access What If tool - Microsoft Entra ID
 

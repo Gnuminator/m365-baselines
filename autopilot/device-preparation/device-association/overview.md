@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/autopilot/device-preparation/device-association/overview
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "Gop8trfdvp1UyYh3m67e7MLDk9c="
+etag: "tpqS2oOz3HattkNs8rTzHldGfu8="
 last_modified: Fri, 04 Dec 2026 03:57:09 GMT
 learn_updated_at: 2026-12-02T23:35:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/autopilot/device-preparation/device-association/overview
 sha256: 9607b8fdba443019916e789007dacb582239b4a3ca27f3e3b294bd6905a55370
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Overview of Windows Autopilot device association
 

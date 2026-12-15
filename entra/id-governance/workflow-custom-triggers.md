@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/entra/id-governance/workflow-custom-triggers
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "li8P1bMMHciDU3B1wqWkWrk8sz4="
+etag: "ahNgYRzHDOBwroIeNNvZKuqG4oE="
 last_modified: Tue, 08 Dec 2026 12:19:21 GMT
 learn_updated_at: 2026-12-08T08:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/id-governance/workflow-custom-triggers
 sha256: d1da718c1b6dfcf415f4e942ef1a595e4179f2ce75a5a8969bde4b07876f84a7
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Use custom attribute triggers in lifecycle workflows - Microsoft Entra ID Governance
 

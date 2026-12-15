@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/entra/identity/devices/protecting-tokens-microsoft-entra-id
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "xi7+hu46USz7FrFY8vWjcEh5wGc="
+etag: "awx3+nGWVvV1k3ff0f/vfBnHtfQ="
 last_modified: Tue, 08 Dec 2026 08:57:32 GMT
 learn_updated_at: 2026-12-08T08:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/devices/protecting-tokens-microsoft-entra-id
 sha256: a05249f25f0aa646320b13b5532ff918be31d8914f315a668475b9e9b25a1afb
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Protecting Tokens in Microsoft Entra ID - Microsoft Entra ID
 

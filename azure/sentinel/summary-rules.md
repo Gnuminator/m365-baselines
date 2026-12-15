@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/azure/sentinel/summary-rules
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "GuXCjl106YeaPP0tUveJVouoMxk="
+etag: "hihB8RRq/N1TUX4bKGgwoiA1rhg="
 last_modified: Sat, 05 Dec 2026 09:20:39 GMT
 learn_updated_at: 2026-12-05T08:32:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/azure/sentinel/summary-rules
 sha256: dface1d204facaa5243e9797e84d3dabf266d14b682f22f8ceb0a83ca3406b52
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Aggregate Microsoft Sentinel data with summary rules
 

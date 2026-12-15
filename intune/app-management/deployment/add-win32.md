@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/intune/app-management/deployment/add-win32
 read_on: 2026-12-14
 checked_on: 2026-12-14
-etag: "/8/m66ndQlSICjUU7Bvd0QS/Ggk="
+etag: "WEqJf+PdUM8kF1Jq0jeIeCFn+lA="
 last_modified: Fri, 04 Dec 2026 02:35:15 GMT
 learn_updated_at: 2026-11-17T18:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/app-management/deployment/add-win32

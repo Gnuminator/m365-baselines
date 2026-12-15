@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/entra/identity/devices/enterprise-state-roaming-group-policy-settings
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "XxW9WEx8McP7g0SorGf48KMrzWI="
+etag: "pJw0jPf4IVWZ96jGXIPJ2nMQRY4="
 last_modified: Tue, 08 Dec 2026 09:58:43 GMT
 learn_updated_at: 2026-12-08T08:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/devices/enterprise-state-roaming-group-policy-settings
 sha256: e2d195074067d077a33c64b05aefe433dc9f0394beff4a174fe6fe37861cf218
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Group Policy and MDM settings for ESR - Microsoft Entra ID
 

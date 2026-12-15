@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/entra/id-governance/lifecycle-workflow-insights
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "MH9jBdYysNcONzo/5U2xe4o64ls="
+etag: "l7gPLDcVh+aALKQH7DGwYCnG464="
 last_modified: Tue, 08 Dec 2026 12:19:16 GMT
 learn_updated_at: 2026-12-08T08:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/id-governance/lifecycle-workflow-insights
 sha256: 668304a68c76cb313232f63ee16dffb4709e76217a371ee08aa7cc89bc62634e
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Lifecycle Workflow Insights - Microsoft Entra ID Governance
 

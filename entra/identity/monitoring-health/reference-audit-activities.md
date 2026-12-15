@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/entra/identity/monitoring-health/reference-audit-activities
 read_on: 2026-12-14
 checked_on: 2026-12-14
-etag: "FQIoewIrVssfSfDGAwXKk9Nu6Gg="
+etag: "PPE97j34zCOZVt0inNNQNtGzFaY="
 last_modified: Mon, 07 Dec 2026 08:38:21 GMT
 learn_updated_at: 2026-12-07T08:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/monitoring-health/reference-audit-activities
 sha256: b3e4f8785359fc400e0264bc4b4dfe9166d4c3793bb3c4652532fcdac5cc9c81
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Microsoft Entra audit log activity reference - Microsoft Entra ID
 

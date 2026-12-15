@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/defender-xdr/threat-analytics-indicators
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "30c30Rn6rfJ6+yCA6wZYq3FCHLY="
+etag: "ds4P2/n7uLMv3lPexCK47WV4UPk="
 last_modified: Mon, 14 Dec 2026 13:41:06 GMT
 learn_updated_at: 2026-12-14T08:35:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/defender-xdr/threat-analytics-indicators

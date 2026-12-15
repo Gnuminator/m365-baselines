@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/intune/device-security/conditional-access-integration/assign-jamf-policies
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "Pm+8071yx1O/qL5vspTFlhpZS74="
+etag: "5oMdMcdSNfvTSb7dTaaltzrF4dc="
 last_modified: Fri, 04 Dec 2026 16:27:36 GMT
 learn_updated_at: 2026-11-11T08:32:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/device-security/conditional-access-integration/assign-jamf-policies
 sha256: 47062a98d1029fa00ed1dbc911025715548e34c6d2eea240f00dae2192105603
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Use Intune compliance and Microsoft Entra Conditional Access policies with Jamf Pro - Microsoft Intune
 

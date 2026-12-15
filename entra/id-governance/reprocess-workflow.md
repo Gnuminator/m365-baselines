@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/entra/id-governance/reprocess-workflow
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "f3iYTgUrC7F3h1VO/JySp38J538="
+etag: "quLOnVNPt066KpDahkreQWID0ec="
 last_modified: Tue, 08 Dec 2026 12:19:18 GMT
 learn_updated_at: 2026-12-08T08:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/id-governance/reprocess-workflow
 sha256: 492b5b1a6fd7c2667925b7be618c149365c04df4325eb9928f27a62f01e20f86
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Reprocess workflow runs using Lifecycle Workflows - Microsoft Entra ID Governance
 

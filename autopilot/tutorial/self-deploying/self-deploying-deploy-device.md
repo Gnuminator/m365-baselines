@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/autopilot/tutorial/self-deploying/self-deploying-deploy-device
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "zB0VRff5U7F7IWV6oVv0AeA3PBs="
+etag: "woGKQHzNeGKJW/YxEIgqkNtVokI="
 last_modified: Fri, 04 Dec 2026 18:51:15 GMT
 learn_updated_at: 2026-06-22T22:36:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/autopilot/tutorial/self-deploying/self-deploying-deploy-device
 sha256: c77f88e43e731ac85a627cde4a4c367c7faf31603e3bc53b31a33c926204a61b
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Windows Autopilot self-deploying mode - Step 6 of 6 - Deploy the device
 

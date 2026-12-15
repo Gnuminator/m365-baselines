@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/windows-365/enterprise/azure-network-connections
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "J2JnFxUDOf2tZNC1ojXfmhKqJmQ="
+etag: "oPguT/mZ8uCgpVygGOHMEPYVCE0="
 last_modified: Fri, 04 Dec 2026 05:29:48 GMT
 learn_updated_at: 2026-11-11T00:55:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/windows-365/enterprise/azure-network-connections
 sha256: 792c0466525978e1d65b08ff08557ae8d6aeb20ccd70053e3b41991dbcc4f9f9
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Azure network connection overview
 

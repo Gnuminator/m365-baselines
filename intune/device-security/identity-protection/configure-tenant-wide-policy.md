@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/intune/device-security/identity-protection/configure-tenant-wide-policy
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "ijL6OervJ9hu33uxlaj6vgpByq4="
+etag: "CfGA/OeGIfG1/hqoUBVihZ/DQ9c="
 last_modified: Fri, 04 Dec 2026 07:33:46 GMT
 learn_updated_at: 2026-11-20T23:35:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/device-security/identity-protection/configure-tenant-wide-policy
 sha256: 7cfa47ffaf38d85c38edf39fa91da17829aabadbf985499c5458eec62354517b
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Configure a Tenant-wide Windows Hello for Business Policy with Microsoft Intune - Microsoft Intune
 

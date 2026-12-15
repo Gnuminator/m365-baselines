@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/windows/configuration/provisioning-packages/provisioning-packages
 read_on: 2026-12-14
 checked_on: 2026-12-14
-etag: "TheLI3EWU4bYto1BG6qC4a3pHkg="
+etag: "aE489CMhRMV43OUgBYSI/LvhDDA="
 last_modified: Fri, 04 Dec 2026 05:34:16 GMT
 learn_updated_at: 2025-03-10T23:44:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/windows/configuration/provisioning-packages/provisioning-packages

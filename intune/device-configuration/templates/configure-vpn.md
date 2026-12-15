@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/intune/device-configuration/templates/configure-vpn
 read_on: 2026-12-14
 checked_on: 2026-12-14
-etag: "Uc8arEAI7+qvGi6HbJE8k0xscbM="
+etag: "iLH7GfIeYtXIkMUmhiIZDVHoCPw="
 last_modified: Fri, 04 Dec 2026 09:14:56 GMT
 learn_updated_at: 2026-11-15T23:38:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/device-configuration/templates/configure-vpn

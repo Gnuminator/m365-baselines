@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/entra/identity/authentication/how-to-authentication-passkeys-fido2
 read_on: 2026-12-14
 checked_on: 2026-12-14
-etag: "lryAOH/o+Utr+4qU2D2SsyOnZsA="
+etag: "FfTuMgCeP671VY4V1L9ckZ7d39M="
 last_modified: Sat, 05 Dec 2026 08:39:45 GMT
 learn_updated_at: 2026-12-01T23:36:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/authentication/how-to-authentication-passkeys-fido2

@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/intune/fundamentals/servicing-information
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "feAz8lztuCStvJ5Re/bvw3CNAz4="
+etag: "flQSg06ykcLNjOoCUz53nNqY8T0="
 last_modified: Fri, 04 Dec 2026 17:04:35 GMT
 learn_updated_at: 2026-11-12T23:35:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/fundamentals/servicing-information
 sha256: 94f931dc18c79820b576566bf3774d18497d03c7b1b677e63e8556c4456a7b33
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Microsoft Intune servicing information and details - Microsoft Intune
 

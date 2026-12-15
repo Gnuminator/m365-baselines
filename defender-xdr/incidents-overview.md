@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/defender-xdr/incidents-overview
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "xSS3qZeicqS2X2cSjl5UspmxFWQ="
+etag: "4pDeKNjBCxaiXVawlJJ+BrRDO3E="
 last_modified: Sat, 05 Dec 2026 09:23:52 GMT
 learn_updated_at: 2026-12-05T08:32:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/defender-xdr/incidents-overview
 sha256: bc57c1349400e2c09a12d42aaa55979bb73432ecaa4d1ca40c794b37d4a65ce7
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Incidents and alerts in the Microsoft Defender portal - Microsoft Defender XDR
 

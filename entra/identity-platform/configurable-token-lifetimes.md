@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/entra/identity-platform/configurable-token-lifetimes
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "e089qUqBN5MON1hwq9N16LGz+3I="
+etag: "Psn2cGBrQl+LrScV3J2vwybrHp4="
 last_modified: Sat, 05 Dec 2026 08:42:05 GMT
 learn_updated_at: 2026-12-05T08:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity-platform/configurable-token-lifetimes
 sha256: 1b38002848d7810ec274d973d0e1bc609c973a73f2f4c12a92bb66c876d4a584
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Configurable Token Lifetimes - Microsoft identity platform
 

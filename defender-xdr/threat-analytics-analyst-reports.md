@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/defender-xdr/threat-analytics-analyst-reports
 read_on: 2026-12-14
 checked_on: 2026-12-14
-etag: "qjLteomZlhAu/Eiv6tiPth7aTuU="
+etag: "DRGYS4eCHcSHMz/D/rqznTXL2YI="
 last_modified: Mon, 14 Dec 2026 09:14:41 GMT
 learn_updated_at: 2026-12-14T08:35:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/defender-xdr/threat-analytics-analyst-reports

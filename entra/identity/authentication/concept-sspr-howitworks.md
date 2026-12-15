@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/entra/identity/authentication/concept-sspr-howitworks
 read_on: 2026-12-14
 checked_on: 2026-12-14
-etag: "e/tXBPK+ULV9Rvj33pUx1n76Dwg="
+etag: "QwLyruCbjawvPlFF9ImKf7TwSpI="
 last_modified: Wed, 09 Dec 2026 23:49:00 GMT
 learn_updated_at: 2026-12-09T23:39:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/authentication/concept-sspr-howitworks

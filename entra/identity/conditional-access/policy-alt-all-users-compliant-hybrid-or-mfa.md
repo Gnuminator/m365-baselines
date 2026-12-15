@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/entra/identity/conditional-access/policy-alt-all-users-compliant-hybrid-or-mfa
 read_on: 2026-12-14
 checked_on: 2026-12-14
-etag: "Fp0NajEbkI2m76YippeTt9xocMk="
+etag: "j4c90Bf0ROHHIsbb9XxXPGP9El0="
 last_modified: Sat, 05 Dec 2026 09:53:16 GMT
 learn_updated_at: 2026-04-07T22:13:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/conditional-access/policy-alt-all-users-compliant-hybrid-or-mfa

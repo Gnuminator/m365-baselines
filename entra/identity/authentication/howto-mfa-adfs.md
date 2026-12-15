@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/entra/identity/authentication/howto-mfa-adfs
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "4wx4/T6Ds5R2Gzv7n2BioVl2SL0="
+etag: "zmgTwjV9Z3rYzKbePMeIPRolj0s="
 last_modified: Sat, 05 Dec 2026 09:53:03 GMT
 learn_updated_at: 2026-02-13T06:06:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/authentication/howto-mfa-adfs
 sha256: 326348d878bf0e85bd098a7eb75399cd6a61b84c9f3153dd3f708278a2496575
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Secure resources with Microsoft Entra multifactor authentication and ADFS - Microsoft Entra ID
 

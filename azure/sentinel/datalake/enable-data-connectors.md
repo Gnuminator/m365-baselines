@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/azure/sentinel/datalake/enable-data-connectors
 read_on: 2026-12-14
 checked_on: 2026-12-14
-etag: "BH91YU0beU9kfe1KW6gKHV0PIFo="
+etag: "mst/Hm6H362skmz1k4zlwFUi7b4="
 last_modified: Sat, 05 Dec 2026 09:20:01 GMT
 learn_updated_at: 2026-12-05T08:32:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/azure/sentinel/datalake/enable-data-connectors

@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/intune/device-configuration/settings-catalog/common-tasks
-read_on: 2026-12-12
-checked_on: 2026-12-12
-etag: "pFVxMtv4s3QLUyBxpKmMOxwWaP4="
+read_on: 2026-12-15
+checked_on: 2026-12-15
+etag: "Wzq4pjB6980i4LNTx4lH2Ye0R2o="
 last_modified: Fri, 04 Dec 2026 08:29:01 GMT
 learn_updated_at: 2026-11-16T23:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/device-configuration/settings-catalog/common-tasks
-sha256: 096e5a6ade6cb5b2d298ee2db20e7bd5ed3e30a23abc7b008114b744e770e52b
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: b1f06bee4ec2ffbb33a8528247c750997e80f70a23106268e358732a8bfe6c6b
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Common tasks and features in the settings catalog - Microsoft Intune
 
@@ -107,7 +107,7 @@ On macOS, you can use property list (plist) files to configure features and sett
 - **Microsoft Defender for Endpoint**: For a list of the settings you can configure, go to [Set preferences for Microsoft Defender for Endpoint on macOS](/en-us/microsoft-365/security/defender-endpoint/mac-preferences) (opens another Microsoft website).
 
     Previously, you had to [use a property list (plist) file to configure Microsoft Defender for Endpoint](/en-us/microsoft-365/security/defender-endpoint/mac-install-with-intune) (opens another Microsoft website).
-- **Microsoft AutoUpdate (MAU), Microsoft Office and Microsoft Outlook**: For a list of the settings you can configure, go to:
+- **Microsoft Auto Update (MAU), Microsoft Office and Microsoft Outlook**: For a list of the settings you can configure, go to:
 
     - [Use preferences to manage privacy controls for Office for Mac - Deploy Office](/en-us/deployoffice/privacy/mac-privacy-preferences)
     - [Set preferences for Outlook for Mac - Deploy Office](/en-us/deployoffice/mac/preferences-outlook)

@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/entra/identity/managed-identities-azure-resources/grant-managed-identity-resource-access-azure-portal
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "8RZMswH0vU/XhztJNRJXAT6tGsI="
+etag: "b0Bnrg4F9Aqvn599bsni0ZgByTk="
 last_modified: Sat, 05 Dec 2026 09:54:26 GMT
 learn_updated_at: 2026-02-19T18:10:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/managed-identities-azure-resources/grant-managed-identity-resource-access-azure-portal
 sha256: 3258545f42b820b57c12bd703118290f70b64b8737d304ef8c85c5295632ed72
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Use Azure portal to grant a managed identity access to a resource - Managed identities for Azure resources
 

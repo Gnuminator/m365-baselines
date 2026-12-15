@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/defender-xdr/advanced-hunting-graph-mapping-best-practices
 read_on: 2026-12-14
 checked_on: 2026-12-14
-etag: "Xl6FQoHaji867/JBRJTMJ3YpAWc="
+etag: "4UoxP+N2Ac3xqle/7tKhqi2pe5I="
 last_modified: Mon, 14 Dec 2026 13:40:28 GMT
 learn_updated_at: 2026-12-14T08:35:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/defender-xdr/advanced-hunting-graph-mapping-best-practices

@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/windows-365/enterprise/overview
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "Aqbjuth6XhrR5cPUqKGvf0SNeKo="
+etag: "dux6HH/P1XrMsnfOyJKgixqwkM8="
 last_modified: Fri, 04 Dec 2026 08:29:42 GMT
 learn_updated_at: 2026-02-10T18:55:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/windows-365/enterprise/overview
 sha256: a6efae0bb68a79161f665585bbb0c61ea6bed4a4b653fc154afc7f9d8ea0203b
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # What is Windows 365 Enterprise?
 

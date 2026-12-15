@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/intune/device-configuration/templates/configure-kiosk
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "HVXw528QeRNkfv6UKVVPoLBDxGQ="
+etag: "eIDFn4cKo865jGqT7oFgwv9FpBI="
 last_modified: Fri, 04 Dec 2026 08:29:06 GMT
 learn_updated_at: 2026-07-01T22:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/device-configuration/templates/configure-kiosk
 sha256: b9c47310fe01a05e66b61f07b26b00384cf69edd1ad6374641d9224ca869ccdb
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Kiosk settings for Windows and Holographic devices in Microsoft Intune - Microsoft Intune
 

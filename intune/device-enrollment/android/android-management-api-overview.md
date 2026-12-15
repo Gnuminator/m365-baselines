@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/intune/device-enrollment/android/android-management-api-overview
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "IVyHmfxws4MN0cJSYt4rUIRZsSk="
+etag: "BgrezM/fid1bgb67H+5SGmxTBeY="
 last_modified: Fri, 04 Dec 2026 04:57:47 GMT
 learn_updated_at: 2026-11-12T08:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/device-enrollment/android/android-management-api-overview
 sha256: 6c180033271fbb22562567f28a1b6e6911939022b0a1bd969978d0873bab5e84
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Android Management API for personally owned work profiles - Microsoft Intune
 

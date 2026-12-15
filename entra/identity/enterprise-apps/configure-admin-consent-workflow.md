@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/entra/identity/enterprise-apps/configure-admin-consent-workflow
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "U36gIt0ch/IhI9pa5wK7tYaimNU="
+etag: "DBxiQDv868zT6Jjk6UzuqIKQlPI="
 last_modified: Sat, 05 Dec 2026 08:51:14 GMT
 learn_updated_at: 2026-02-19T12:04:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/enterprise-apps/configure-admin-consent-workflow
 sha256: 116baacafe4d0aa0c272b401b1e0fa794225f401269a39d52db01b6d6270559e
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Configure the admin consent workflow - Microsoft Entra ID
 

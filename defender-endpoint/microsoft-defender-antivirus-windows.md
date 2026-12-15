@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/defender-endpoint/microsoft-defender-antivirus-windows
 read_on: 2026-12-14
 checked_on: 2026-12-14
-etag: "Qm1dvjHTgu2ZrGpwJyihvZ+KpEo="
+etag: "zD4wQSyXOkR87gR1b5MrCth313Y="
 last_modified: Fri, 04 Dec 2026 03:32:46 GMT
 learn_updated_at: 2026-11-17T23:36:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/defender-endpoint/microsoft-defender-antivirus-windows

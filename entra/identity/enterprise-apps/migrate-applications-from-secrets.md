@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/entra/identity/enterprise-apps/migrate-applications-from-secrets
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "LmmXYLs5LoqVD+L4JOTZElSx8C4="
+etag: "74bgstuNTRuSF3yOgfc3TR3ozD8="
 last_modified: Mon, 07 Dec 2026 09:54:37 GMT
 learn_updated_at: 2026-12-07T08:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/enterprise-apps/migrate-applications-from-secrets
 sha256: da5a2007c252512ad022131d5a4dc544a256ef5f3b956713b46b3f4ad86ca9ad
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Migrate applications away from secret-based authentication - Microsoft Entra ID
 

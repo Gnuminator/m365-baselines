@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/entra/identity/users/convert-external-users-internal
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "z5/Xg4bu2djdG/vXHxMgtu6iEd0="
+etag: "0lmDX1zo5BUKbFwQ5j+x/SNvy9Y="
 last_modified: Sat, 05 Dec 2026 09:59:03 GMT
 learn_updated_at: 2026-03-25T05:05:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/users/convert-external-users-internal
 sha256: d9d6f3c3f2c20f617c9d420d0140adffd827a2314605145cc88c9ae8673b1dc5
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Convert external users to internal users - Microsoft Entra ID
 

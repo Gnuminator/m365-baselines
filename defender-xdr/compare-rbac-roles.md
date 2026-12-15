@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/defender-xdr/compare-rbac-roles
 read_on: 2026-12-14
 checked_on: 2026-12-14
-etag: "4WtNwemWjfZILJPjMWQLwqdVit8="
+etag: "VF4QUk1IFFb59CJhGVMp8QDJ9ZY="
 last_modified: Thu, 10 Dec 2026 19:54:12 GMT
 learn_updated_at: 2026-12-10T18:45:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/defender-xdr/compare-rbac-roles

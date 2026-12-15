@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/azure/sentinel/datalake/sentinel-mcp-create-custom-tool
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "Jslt7WWu1ufXjj3cErdkanwj3rQ="
+etag: "az6Prz7BH3DFtNK19N5IndzXFak="
 last_modified: Sat, 05 Dec 2026 09:20:05 GMT
 learn_updated_at: 2026-12-05T08:32:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/azure/sentinel/datalake/sentinel-mcp-create-custom-tool
 sha256: 9d18e4325547e9e87e264e60ca162df8a4cbc864f188a7c654f87eaef0457816
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Create and use custom Microsoft Sentinel MCP tools - Microsoft Security
 

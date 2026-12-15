@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/intune/device-configuration/templates/ref-device-restrictions-surface-hub
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "D0kn0S4NHyDZiZ8EkmLR0emJPNo="
+etag: "61+vGGVTlFud+BoSUdwcYaJtR68="
 last_modified: Fri, 04 Dec 2026 08:29:09 GMT
 learn_updated_at: 2026-07-01T22:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/device-configuration/templates/ref-device-restrictions-surface-hub
 sha256: 020f749ddafe669b9f5bb74aabf6d35a5941cbb2c73b7547324263beb5aa5f7e
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Surface Hub Windows 10 Team device restrictions in Microsoft Intune - Microsoft Intune
 

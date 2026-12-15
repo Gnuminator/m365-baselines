@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/windows/deployment/windows-autopatch/overview/windows-autopatch-faq
 read_on: 2026-12-14
 checked_on: 2026-12-14
-etag: "WnlvGN3ocTSRaA6ApVB1hmkbA0U="
+etag: "gBH89sxVa7MuBJj0sR1R8WdXSFA="
 last_modified: Fri, 04 Dec 2026 08:03:41 GMT
 learn_updated_at: 2026-05-28T23:03:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/windows/deployment/windows-autopatch/overview/windows-autopatch-faq
 sha256: a183f2b28533ac6d2b23e298ea26bd56c1b5f645ca14931f83192de62a73a337
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Windows Autopatch - Frequently Asked Questions (FAQ)
 

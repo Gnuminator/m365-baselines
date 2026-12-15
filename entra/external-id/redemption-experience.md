@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/entra/external-id/redemption-experience
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "MufytnGcru6Diwad/ppxptVwA9w="
+etag: "Zwqexsov/RseSbu8cbFFmn7TnQo="
 last_modified: Sat, 05 Dec 2026 08:58:12 GMT
 learn_updated_at: 2026-04-22T11:07:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/external-id/redemption-experience
 sha256: aba9d1455cba8162479262538503ce752e196153d175e8bbc3c80c047f2d53fd
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Microsoft Entra B2B collaboration invitation redemption - Microsoft Entra External ID
 

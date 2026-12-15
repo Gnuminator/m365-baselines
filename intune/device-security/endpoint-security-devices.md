@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/intune/device-security/endpoint-security-devices
 read_on: 2026-12-14
 checked_on: 2026-12-14
-etag: "FVrDO8LKIN/ZCUK0yG8L2dOJOP4="
+etag: "ZJ7rOWnUM+yIpGDk9U0NxHDM1YI="
 last_modified: Fri, 04 Dec 2026 08:29:29 GMT
 learn_updated_at: 2026-10-07T22:35:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/device-security/endpoint-security-devices

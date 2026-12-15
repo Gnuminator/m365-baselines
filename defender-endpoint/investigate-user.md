@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/defender-endpoint/investigate-user
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "FwCVCiZr2Rp/9Whe3S+qp+nSRoQ="
+etag: "m6dM+4mcDryUXh3wTjy5ISvKNtg="
 last_modified: Mon, 14 Dec 2026 13:38:56 GMT
 learn_updated_at: 2026-12-14T08:35:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/defender-endpoint/investigate-user

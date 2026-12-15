@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/defender-endpoint/overview-endpoint-detection-response
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "KVveFomj92dIpLGoNQMbjv59tBg="
+etag: "TJ6xMuMDehbE6vQfd+uNBjqEOq4="
 last_modified: Mon, 14 Dec 2026 09:03:15 GMT
 learn_updated_at: 2026-12-14T08:35:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/defender-endpoint/overview-endpoint-detection-response

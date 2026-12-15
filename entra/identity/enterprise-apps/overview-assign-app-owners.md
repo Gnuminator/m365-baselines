@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/entra/identity/enterprise-apps/overview-assign-app-owners
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "dYMRTytKVa8ZsfKpj5VaaPgitcI="
+etag: "ZdGsNFi64L1Ley41xewnqhEcPpg="
 last_modified: Mon, 07 Dec 2026 08:36:29 GMT
 learn_updated_at: 2026-12-07T08:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/enterprise-apps/overview-assign-app-owners
 sha256: 238ed851206cb73636f0bf1b5e6c9b302507faa2f6ec595354aedc05243347c9
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Overview of Enterprise Application Ownership - Microsoft Entra ID
 

@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/entra/identity/devices/concept-tokens-microsoft-entra-id
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "ZNDR7sN+pf2X2aRhkSVupUc7TeA="
+etag: "rc6OqvI+iQJQQ5cgKlcxnO7FJNk="
 last_modified: Tue, 08 Dec 2026 09:01:25 GMT
 learn_updated_at: 2026-12-08T08:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/devices/concept-tokens-microsoft-entra-id
 sha256: edd055c2232df174895885591c93010d8e5024fa9a618084ccf78a7c5785e428
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Understanding Tokens in Microsoft Entra ID - Microsoft Entra ID
 

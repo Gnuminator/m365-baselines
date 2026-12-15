@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/azure/sentinel/datalake/notebooks-troubleshooting
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "2gtbYIxPZy+rLibk3kRK0n69T98="
+etag: "4Zwm0ThKovkAPa7gMwfO9Z4xVkE="
 last_modified: Sat, 05 Dec 2026 09:20:04 GMT
 learn_updated_at: 2026-12-05T08:32:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/azure/sentinel/datalake/notebooks-troubleshooting
 sha256: ba5f0578bcf0e975b0f49ce16ce2d9fd25c3313fa2b1c0773e9129c20adfd9a0
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Troubleshoot notebooks on the Microsoft Sentinel data lake - Microsoft Security
 

@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/entra/identity/hybrid/prepare-user-source-of-authority-environment
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "CTY/MpsZACwkbmnUbE7jBcPH3oo="
+etag: "MrwzXvbyBlQxFu0Uz8nrFqcURbU="
 last_modified: Tue, 08 Dec 2026 08:47:58 GMT
 learn_updated_at: 2026-12-08T08:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/hybrid/prepare-user-source-of-authority-environment
 sha256: b2a2c015e7ea56b2a48a040d579b4c5cbb770c5eed9877774bc712ab1080b33c
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Prepare Your Environment for User SOA - Microsoft Entra ID
 

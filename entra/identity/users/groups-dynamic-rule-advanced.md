@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/entra/identity/users/groups-dynamic-rule-advanced
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "lIClz+nxlHwy5gNCzRkzu/E+IBU="
+etag: "LkuWmejpcD81DVWdtw2pMVCIkEg="
 last_modified: Sat, 05 Dec 2026 09:59:06 GMT
 learn_updated_at: 2026-11-19T08:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/users/groups-dynamic-rule-advanced
 sha256: fe9ab9e8747373f824a25b59031f599721f3be1999a02cd2ee0112805e6463d0
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Use MemberOf Next and Transitive Reports To in dynamic membership groups (preview) - Microsoft Entra ID
 

@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/entra/identity/hybrid/connect/how-to-connect-install-existing-tenant
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "aiqnUqagvHYpvrsUWXA0m+hw8Qg="
+etag: "/zT0+FvFcQYBIH2y6DVG+QK8oi8="
 last_modified: Sat, 05 Dec 2026 09:54:08 GMT
 learn_updated_at: 2026-08-09T12:45:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/hybrid/connect/how-to-connect-install-existing-tenant
 sha256: 0de48a1b58408d5fec4a853d675f0fd988fe78749224a6db7322184073e20999
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Configure Microsoft Entra Connect for an existing tenant - Microsoft Entra ID
 

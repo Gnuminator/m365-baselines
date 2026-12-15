@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/defender-endpoint/attack-surface-reduction-rules-configure
 read_on: 2026-12-14
 checked_on: 2026-12-14
-etag: "MVCfYIk5DkEGMabFpe8oGUi3OIw="
+etag: "yQPqj3L22HlnNotC4O1cCX/DO+M="
 last_modified: Mon, 14 Dec 2026 08:51:26 GMT
 learn_updated_at: 2026-12-14T08:35:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/defender-endpoint/attack-surface-reduction-rules-configure

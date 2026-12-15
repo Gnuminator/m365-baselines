@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/azure/defender-for-cloud/workload-protections-dashboard
 read_on: 2026-12-14
 checked_on: 2026-12-14
-etag: "hUOCEp/rVdf9rJkDx1vQrLJgZ80="
+etag: "zHuBF6b5W+Kt1MXFeLpD5WfbXOc="
 last_modified: Fri, 04 Dec 2026 07:23:45 GMT
 learn_updated_at: 2026-09-16T17:36:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/azure/defender-for-cloud/workload-protections-dashboard
 sha256: 1b8ddfc9ef153b724c34d062303a8f91c3083883c1e3f89acedec11188ba5377
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Review Workload Protection in Microsoft Defender for Cloud - Microsoft Defender for Cloud
 

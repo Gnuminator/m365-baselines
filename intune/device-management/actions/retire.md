@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/intune/device-management/actions/retire
 read_on: 2026-12-14
 checked_on: 2026-12-14
-etag: "p6rZ1g+bj2+ZbdrBtSXLUn5ynX4="
+etag: "nqkvIxr4hUAB+KSWa8DmFm748qs="
 last_modified: Fri, 04 Dec 2026 05:56:35 GMT
 learn_updated_at: 2026-09-28T17:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/device-management/actions/retire

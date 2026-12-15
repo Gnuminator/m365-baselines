@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/entra/identity/conditional-access/deployment-guide-token-protection-apple
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "4XMqJLhrubCSzasix9lsnGHU+4w="
+etag: "mdJ5XISz0gBKuVnFOlvGFgDlfpA="
 last_modified: Sat, 05 Dec 2026 09:53:13 GMT
 learn_updated_at: 2026-08-20T17:35:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/conditional-access/deployment-guide-token-protection-apple
 sha256: 5657ea1a4efd0ef09694bb962b0166b8d061b2c0ba461bd61e9c1c0072ac616f
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Token Protection Deployment Guide - Apple Platforms - Microsoft Entra ID
 

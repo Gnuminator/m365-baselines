@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/defender-xdr/manage-rbac
 read_on: 2026-12-14
 checked_on: 2026-12-14
-etag: "lDiJyK+RmaCmRKD/RtgPOk01sdk="
+etag: "8I7OpiA0aRx7M7zq+dp19ovIT+w="
 last_modified: Sat, 05 Dec 2026 09:16:17 GMT
 learn_updated_at: 2026-12-05T08:32:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/defender-xdr/manage-rbac

@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/entra/identity/authentication/how-to-migrate-mfa-server-to-azure-mfa
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "LWFZtmz6L3r5YfRHnS2a6Ht5+/o="
+etag: "d3TJtnzhi6DOJGaA3T5Wi5tolXg="
 last_modified: Sat, 05 Dec 2026 09:53:00 GMT
 learn_updated_at: 2026-06-15T17:40:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/authentication/how-to-migrate-mfa-server-to-azure-mfa
 sha256: 119fb66a930b37a02d3501c64b5a6e948cd9189c2ea57b5f39349c3bd510d9d9
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Migrate from MFA Server to Microsoft Entra multifactor authentication - Microsoft Entra ID
 

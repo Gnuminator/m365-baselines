@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/entra/identity/role-based-access-control/best-practices
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "f4XLXRDA5fAmO/P+2u+rcD307B0="
+etag: "FDodpT4r0a6XK+3/fKivix6UcIs="
 last_modified: Sat, 05 Dec 2026 08:46:00 GMT
 learn_updated_at: 2026-06-01T22:39:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/role-based-access-control/best-practices
 sha256: 13c7ea34d43b39ee885b565676f52c146931658b889f8df870855176a66c9797
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Best practices for Microsoft Entra roles - Microsoft Entra ID
 

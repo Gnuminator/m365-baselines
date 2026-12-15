@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/defender-xdr/advanced-hunting-query-history
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "fvIm8x68pDA4ZCTbRIG9aBXtDvQ="
+etag: "KLP/zbUxn2Z+eu3OOKM/0xf2bB4="
 last_modified: Mon, 14 Dec 2026 13:40:30 GMT
 learn_updated_at: 2026-12-14T08:35:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/defender-xdr/advanced-hunting-query-history

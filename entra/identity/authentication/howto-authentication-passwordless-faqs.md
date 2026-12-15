@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/entra/identity/authentication/howto-authentication-passwordless-faqs
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "lCkNFyMCUAv2WkZGgz9vB+FJWsQ="
+etag: "r/vqMZi3QdcJOePdRv698qOyFM0="
 last_modified: Sat, 05 Dec 2026 09:53:02 GMT
 learn_updated_at: 2026-03-27T05:06:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/authentication/howto-authentication-passwordless-faqs
 sha256: 62cf5f2f019824167c54cde4aa7954975403662a79e2ad84d3ca802ce1e4c520
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # FAQs for hybrid FIDO2 security key deployment - Microsoft Entra ID
 

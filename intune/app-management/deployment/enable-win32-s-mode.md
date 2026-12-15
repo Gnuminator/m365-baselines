@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/intune/app-management/deployment/enable-win32-s-mode
 read_on: 2026-12-14
 checked_on: 2026-12-14
-etag: "hTOg3tEghvzBaGade/GjpsyiwP4="
+etag: "DXKqho1jiB8A6gTs3jtv4Y3wUok="
 last_modified: Fri, 04 Dec 2026 07:25:25 GMT
 learn_updated_at: 2026-11-12T23:35:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/app-management/deployment/enable-win32-s-mode

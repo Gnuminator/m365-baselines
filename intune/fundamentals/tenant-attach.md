@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/intune/fundamentals/tenant-attach
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "zIIa831Q4MYkmYAFtVRVMZADmIA="
+etag: "2MeVZIQOuJLrf23Yaf9l0S15LAI="
 last_modified: Fri, 04 Dec 2026 21:45:57 GMT
 learn_updated_at: 2026-10-07T22:35:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/fundamentals/tenant-attach
 sha256: 69135c9503873bdaf827b612148e4c169c8404dedc5e6071c7eaa8d5a013d48e
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Use Microsoft Intune policies with tenant attached Configuration Manager devices - Microsoft Intune
 

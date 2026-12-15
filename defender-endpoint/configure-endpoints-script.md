@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/defender-endpoint/configure-endpoints-script
 read_on: 2026-12-14
 checked_on: 2026-12-14
-etag: "FbAIrpNplmmmx3D+M32iOaZCtEg="
+etag: "WrExrll887Cv0MN8STbEJ90Le2I="
 last_modified: Fri, 04 Dec 2026 05:39:36 GMT
 learn_updated_at: 2026-11-17T23:36:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/defender-endpoint/configure-endpoints-script

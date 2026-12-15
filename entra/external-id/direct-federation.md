@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/entra/external-id/direct-federation
 read_on: 2026-12-14
 checked_on: 2026-12-14
-etag: "oV/i9bOFJmZSmDR288AgaD3Yrrk="
+etag: "7rgU/dwemL5XUdS/D9uhIIfiLzE="
 last_modified: Sat, 05 Dec 2026 09:50:20 GMT
 learn_updated_at: 2026-11-05T23:39:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/external-id/direct-federation

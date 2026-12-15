@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/intune/device-management/actions/play-lost-mode-sound
 read_on: 2026-12-14
 checked_on: 2026-12-14
-etag: "6P1KFyoQ5cFU1NQ/5QKY0CJaPD0="
+etag: "HnCQmUkrbHT7XaN0wKqgBcGxKPM="
 last_modified: Fri, 04 Dec 2026 21:45:20 GMT
 learn_updated_at: 2026-09-28T17:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/device-management/actions/play-lost-mode-sound

@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/intune/device-configuration/templates/ref-kiosk-settings-windows-holographic
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "hzWflpGQ4ljp8Sm4R6SpXYNNj2w="
+etag: "iQT8FtEzdikQ1iTmjNRzjbgADUw="
 last_modified: Fri, 04 Dec 2026 08:29:11 GMT
 learn_updated_at: 2026-07-01T22:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/device-configuration/templates/ref-kiosk-settings-windows-holographic
 sha256: 8185673e75fd6f15215a87001787a46e4d34e1f7d38f4564cd41f12f4fb7bd2d
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Kiosk settings for Windows Holographic for Business in Microsoft Intune - Microsoft Intune
 

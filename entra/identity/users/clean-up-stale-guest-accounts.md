@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/entra/identity/users/clean-up-stale-guest-accounts
 read_on: 2026-12-14
 checked_on: 2026-12-14
-etag: "uOI+6pyo+f7ksHf1FNfaaGbEbpY="
+etag: "20zisKBE18bJn8L8w2oYsVmz7G4="
 last_modified: Sat, 05 Dec 2026 09:59:03 GMT
 learn_updated_at: 2026-11-19T23:37:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/users/clean-up-stale-guest-accounts

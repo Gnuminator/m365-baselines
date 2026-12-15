@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/entra/identity/monitoring-health/concept-sign-in-log-activity-details
 read_on: 2026-12-14
 checked_on: 2026-12-14
-etag: "KgniOBtezMY4Uj4dDxNz9IesjAI="
+etag: "I45uk7mGdT8oXdQDh+gNo3+vsQk="
 last_modified: Sat, 05 Dec 2026 08:45:51 GMT
 learn_updated_at: 2026-03-17T05:03:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/monitoring-health/concept-sign-in-log-activity-details

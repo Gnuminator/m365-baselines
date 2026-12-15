@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/entra/identity/monitoring-health/recommendation-migrate-to-microsoft-graph-api
 read_on: 2026-12-14
 checked_on: 2026-12-14
-etag: "6hHHN/5amMo1w+xYiwUBOWqF+mA="
+etag: "ECgOtKi0hqvZr20B5fZk57rXETY="
 last_modified: Sat, 05 Dec 2026 09:54:37 GMT
 learn_updated_at: 2026-04-28T22:35:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/monitoring-health/recommendation-migrate-to-microsoft-graph-api
 sha256: fca0ecd96d20e6a5acb67237a4fcc98d5ff4698054138ee5f0c4b0b5c622059c
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Recommendation to migrate to Microsoft Graph API - Microsoft Entra ID
 

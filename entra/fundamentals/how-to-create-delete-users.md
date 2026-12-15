@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/entra/fundamentals/how-to-create-delete-users
 read_on: 2026-12-14
 checked_on: 2026-12-14
-etag: "ebiO4rN7+oLtJaSKAy6vwROYz2w="
+etag: "cwW7qghP5rTXGjbk6VPEvxmpyms="
 last_modified: Sat, 05 Dec 2026 08:51:10 GMT
 learn_updated_at: 2026-06-15T17:40:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/fundamentals/how-to-create-delete-users

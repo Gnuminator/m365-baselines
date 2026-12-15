@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/entra/identity/hybrid/connect/how-to-connect-sync-feature-prevent-accidental-deletes
-read_on: 2026-12-12
-checked_on: 2026-12-12
-etag: "IVlR312NSp3Ew8xLmEw0wimWmy4="
+read_on: 2026-12-15
+checked_on: 2026-12-15
+etag: "mmyLabkcZ0GPkutEV03K6WzSL5M="
 last_modified: Sat, 05 Dec 2026 09:54:13 GMT
 learn_updated_at: 2026-02-26T18:16:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/hybrid/connect/how-to-connect-sync-feature-prevent-accidental-deletes
-sha256: 2ec5708bed871a289165343a713608e1dd5b21ea670fca71e2da0df5b1919c2d
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: f073d333b64ed8a4c542234c8f0e99d584e5ea25c6c38c8a13cdfa235adcd881
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Microsoft Entra Connect Sync: Prevent accidental deletes - Microsoft Entra ID
 
@@ -32,7 +32,7 @@ If there are too many deletes staged to be exported to Microsoft Entra ID, then 
 
 ![Prevent Accidental deletes email](media/how-to-connect-sync-feature-prevent-accidental-deletes/email.png)
 
-| From: | Microsoft SecurityMSSecurity-noreply@microsoft.com |
+| From: | Microsoft Security MSSecurity-noreply@microsoft.com |
 | --- | --- |
 | Title: | Export to Microsoft Entra ID was Stopped. Accidental delete threshold was reached. |
 | Description: | The export operation to Microsoft Entra ID has failed. There were more objects to be deleted than the configured threshold. As a result, no objects were exported. |

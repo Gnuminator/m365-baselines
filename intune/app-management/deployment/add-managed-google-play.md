@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/intune/app-management/deployment/add-managed-google-play
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "OWAp3sfnE9LhBsuu1Geqp5Wd93U="
+etag: "guy7YnDVQsEx14tW9Q6B7l/wX3Q="
 last_modified: Fri, 04 Dec 2026 03:08:57 GMT
 learn_updated_at: 2026-11-17T23:35:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/app-management/deployment/add-managed-google-play
 sha256: e7a6fa1b8e13ea0ccdf22c6dba48d5d327abb4c08315981a73f2e4e31ffe86d3
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Add and Assign Managed Google Play Apps to Android Enterprise Devices - Microsoft Intune
 

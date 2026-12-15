@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/azure/sentinel/sentinel-security-copilot-incident-summary
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "t+ko/9xweIOmMzbGn2tq+DB6Nw4="
+etag: "g0VYw8mu6DITAvNkzRRs6YE2BZI="
 last_modified: Sat, 05 Dec 2026 09:20:37 GMT
 learn_updated_at: 2026-12-05T08:32:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/azure/sentinel/sentinel-security-copilot-incident-summary
 sha256: 365d3335de10e8f64abac9f29f6e46f867fb809fa7adbdd1f93327e88a216cb9
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Summarize Microsoft Sentinel incidents with Security Copilot
 

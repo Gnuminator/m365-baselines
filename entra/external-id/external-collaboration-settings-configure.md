@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/entra/external-id/external-collaboration-settings-configure
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "2MrrGU3O2N8BinAUQO9tAKBtEJs="
+etag: "FnhMyveCwY7bFhLB8CesU+5/qQ4="
 last_modified: Sat, 05 Dec 2026 08:51:19 GMT
 learn_updated_at: 2026-04-25T05:05:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/external-id/external-collaboration-settings-configure
 sha256: c5563a2b71efaba61d0775dd54c3cc41d05b0d0be63a8c05616113e1a316fbea
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Configure external collaboration - Microsoft Entra External ID
 

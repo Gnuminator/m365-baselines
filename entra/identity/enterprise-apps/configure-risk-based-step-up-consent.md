@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/entra/identity/enterprise-apps/configure-risk-based-step-up-consent
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "tPWEXolwLvTG5IzRHnj10JKoyAI="
+etag: "0hZkSRf5/hKnu/+sNFzAKk+vCGY="
 last_modified: Sat, 05 Dec 2026 09:08:38 GMT
 learn_updated_at: 2026-06-15T17:40:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/enterprise-apps/configure-risk-based-step-up-consent
 sha256: 61a74e347e355de38a9b2e764b1447b84c83470837b354421051d802babf558c
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Configure risk-based step-up consent - Microsoft Entra ID
 

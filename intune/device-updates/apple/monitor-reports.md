@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/intune/device-updates/apple/monitor-reports
 read_on: 2026-12-14
 checked_on: 2026-12-14
-etag: "CUw4v/zVslvAKY3OqPQIV3rYQdA="
+etag: "DERlPevklihxR5l8KgRflSo89Uo="
 last_modified: Fri, 04 Dec 2026 08:29:47 GMT
 learn_updated_at: 2026-11-12T23:35:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/device-updates/apple/monitor-reports

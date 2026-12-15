@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/entra/identity/hybrid/connect/authenticate-application-id
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "S4E0PZUCjvJswiyJjYaWaCUpbrk="
+etag: "ZkiRGebBLBfd6E4tdHItFcgBt0M="
 last_modified: Tue, 08 Dec 2026 08:51:56 GMT
 learn_updated_at: 2026-12-08T08:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/hybrid/connect/authenticate-application-id
 sha256: 340a9041f7fe7e4316a2faa0eb8e20224c36e44a44176e31763dee1b2cad7fdf
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Authenticate to Microsoft Entra ID by Using Application Identity - Microsoft Entra ID
 

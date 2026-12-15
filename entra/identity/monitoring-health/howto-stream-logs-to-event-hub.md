@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/entra/identity/monitoring-health/howto-stream-logs-to-event-hub
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "nT1iDjoUac7QaDUIZ4P6b6BSnrI="
+etag: "SlGMV6jpHjctT4XExIznd+Rioo0="
 last_modified: Sat, 05 Dec 2026 09:19:09 GMT
 learn_updated_at: 2026-02-26T06:11:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/monitoring-health/howto-stream-logs-to-event-hub
 sha256: 54349a26f4dfdad426e4345b1c301f21cb3fc7d080ba0b9b101cdd8d30b262c8
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Stream Microsoft Entra logs to an event hub - Microsoft Entra ID
 

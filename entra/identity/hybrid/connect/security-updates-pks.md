@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/entra/identity/hybrid/connect/security-updates-pks
 read_on: 2026-12-14
 checked_on: 2026-12-14
-etag: "k/nnwyRZFwgMZK5RuKbw8YirUAg="
+etag: "hbodfEk1RtvXqhyysLJUIjgrfmo="
 last_modified: Sat, 05 Dec 2026 09:54:19 GMT
 learn_updated_at: 2026-09-29T22:40:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/hybrid/connect/security-updates-pks
 sha256: ba961e67a4c176e4c29479d5dfb4c2d08d473d457fca526cabcff47b3ea05540
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Security hardening to the autoupgrade process for Microsoft Entra Connect and Microsoft Entra Connect Health  - Microsoft Entra ID
 

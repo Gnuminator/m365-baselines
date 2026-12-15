@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/defender-for-identity/understanding-security-alerts
 read_on: 2026-12-14
 checked_on: 2026-12-14
-etag: "YIMQDM3GzEhuCUPNvMgeek49aIs="
+etag: "CYvUCQHSbzP294yuulo1iu1Yre4="
 last_modified: Tue, 08 Dec 2026 19:35:26 GMT
 learn_updated_at: 2026-12-08T18:41:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/defender-for-identity/understanding-security-alerts

@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/entra/identity/app-proxy/application-proxy-configure-complex-application
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "jXM7uZ0yEvBm3eyUX10caAfO33c="
+etag: "ALQadXP37TQwbJ8mg9+hr/mV69s="
 last_modified: Sat, 05 Dec 2026 09:00:41 GMT
 learn_updated_at: 2026-03-27T05:06:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/app-proxy/application-proxy-configure-complex-application
 sha256: 938f8c19d83094ed47edb9424e5a00b3f64bb0a9c832fbe7bf4da740b24563ab
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Complex applications for Microsoft Entra application proxy - Microsoft Entra ID
 

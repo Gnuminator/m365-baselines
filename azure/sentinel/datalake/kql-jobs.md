@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/azure/sentinel/datalake/kql-jobs
 read_on: 2026-12-14
 checked_on: 2026-12-14
-etag: "f/rSd++V1iWioH0Fy3MnatJXQYw="
+etag: "mrxGnkrIAelwR30Eha+C97eWGuI="
 last_modified: Sat, 05 Dec 2026 09:20:02 GMT
 learn_updated_at: 2026-12-05T08:32:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/azure/sentinel/datalake/kql-jobs

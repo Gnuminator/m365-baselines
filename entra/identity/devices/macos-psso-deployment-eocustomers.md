@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/entra/identity/devices/macos-psso-deployment-eocustomers
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "8GO55a2ZuZejFbNHZkqJyd890DU="
+etag: "O8KdapZjpJ7Uvopk+e9oQTXhBg0="
 last_modified: Tue, 08 Dec 2026 09:58:34 GMT
 learn_updated_at: 2026-12-08T08:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/devices/macos-psso-deployment-eocustomers
 sha256: 79887ef38e04155a5ba6af57495778cebe315835df3fa2fe472434770aac7dfa
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Configuring macOS Platform SSO (PSSO) to meet NIST SP 800-63 and EO 14028 Requirements - Microsoft Entra ID
 

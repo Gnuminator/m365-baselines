@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/intune/fundamentals/role-based-access-control/create-custom-role
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "QZ55UcuAyqLTfbRhrZ0/0Z3R4ZI="
+etag: "uI8Hd05ijfcIcjtp8YrC/85I5xg="
 last_modified: Fri, 04 Dec 2026 08:08:52 GMT
 learn_updated_at: 2026-11-12T23:35:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/fundamentals/role-based-access-control/create-custom-role
 sha256: b1485d50ad19838627f27fe196a31bb1f192c00ab50641c67dd91d0f32f2642f
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Create a custom role in Intune - Microsoft Intune
 

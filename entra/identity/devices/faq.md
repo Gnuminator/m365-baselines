@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/entra/identity/devices/faq
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "h1cqSIpApXweqWpJ3xMnOLP4OMc="
+etag: "CtLYQ2CSrMW/w0OH6LKQdTfPyA0="
 last_modified: Sat, 05 Dec 2026 08:40:04 GMT
 learn_updated_at: 2026-06-15T17:40:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/devices/faq
 sha256: f0b0a1b60d8e6c4994a1760dffa5f195eb28428516699de72e5343b5e631fcbb
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Microsoft Entra device management FAQ - Microsoft Entra ID
 

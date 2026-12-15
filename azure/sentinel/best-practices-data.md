@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/azure/sentinel/best-practices-data
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "DUWVb8s6MsBWVKXnmqKVfe03SNI="
+etag: "tjD09Uk1x/dF9ahxDQXRx37D8PY="
 last_modified: Sat, 05 Dec 2026 09:19:51 GMT
 learn_updated_at: 2026-12-05T08:32:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/azure/sentinel/best-practices-data
 sha256: c91a05ad31c8a55854a9ae7e65f4c2f632f07bc15486b3c061cd7c5444bf0636
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Best practices for data collection in Microsoft Sentinel
 

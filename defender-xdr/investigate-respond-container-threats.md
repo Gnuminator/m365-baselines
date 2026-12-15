@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/defender-xdr/investigate-respond-container-threats
 read_on: 2026-12-14
 checked_on: 2026-12-14
-etag: "xPb+Xj+AU91Q0yKJ0u1A8cf4fNk="
+etag: "FNfH/ghV52bGwdhV5/z5xQICzMA="
 last_modified: Sat, 05 Dec 2026 09:23:53 GMT
 learn_updated_at: 2026-12-05T08:32:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/defender-xdr/investigate-respond-container-threats

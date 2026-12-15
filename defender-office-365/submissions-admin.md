@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/defender-office-365/submissions-admin
 read_on: 2026-12-14
 checked_on: 2026-12-14
-etag: "fCLHgVj1fz73Z8OBhh5MaE3J020="
+etag: "vOzOqJb/p6HGE/fOxAgL2FcCcAM="
 last_modified: Sat, 05 Dec 2026 09:23:13 GMT
 learn_updated_at: 2026-12-05T08:32:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/defender-office-365/submissions-admin

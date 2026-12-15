@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/entra/identity/conditional-access/policy-old-require-mfa-guest
 read_on: 2026-12-14
 checked_on: 2026-12-14
-etag: "2gmxQoI0WLDeV/cMJfU1hqPGyRg="
+etag: "qgMpR7SktnEiLmAZ1mwTEZmbxNk="
 last_modified: Sat, 05 Dec 2026 09:53:18 GMT
 learn_updated_at: 2026-04-07T22:13:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/conditional-access/policy-old-require-mfa-guest

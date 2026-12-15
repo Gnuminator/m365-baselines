@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/intune/device-security/microsoft-tunnel/conditional-access
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "XNcK2rRVMb10tmfT6ObR4xQ/LWM="
+etag: "YxbE2yg15Xq6jR0cTgxDCZ4Aq4Y="
 last_modified: Fri, 04 Dec 2026 08:29:37 GMT
 learn_updated_at: 2026-07-01T22:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/device-security/microsoft-tunnel/conditional-access
 sha256: e3809b877bad1e3a6af372f25dfa6ad75fd97b71d643954e9ec53ac4ad5721ac
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Use Microsoft Tunnel VPN gateway with Conditional Access policies - Microsoft Intune
 

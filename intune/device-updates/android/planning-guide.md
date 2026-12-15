@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/intune/device-updates/android/planning-guide
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "O19oG7EbTnqdZsz/3m4U1HkgCX4="
+etag: "yvvlwgy7iCw8mtKZ6FK41kfvvjA="
 last_modified: Fri, 04 Dec 2026 10:05:53 GMT
 learn_updated_at: 2026-07-01T22:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/device-updates/android/planning-guide
 sha256: 0de8366fae3468efef5525c8aa0b37bd6d36ce8f337ee695f3c8036348ec7819
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Admin checklist for Android software updates in Microsoft Intune - Microsoft Intune
 

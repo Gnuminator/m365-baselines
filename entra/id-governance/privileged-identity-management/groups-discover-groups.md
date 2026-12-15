@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/entra/id-governance/privileged-identity-management/groups-discover-groups
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "IPEFb4ljWrIDB2IrEVQHRsItIO8="
+etag: "Wqz86+IxIdxdG9AWm73i+pVAxKE="
 last_modified: Sat, 05 Dec 2026 09:51:20 GMT
 learn_updated_at: 2026-06-23T07:40:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/id-governance/privileged-identity-management/groups-discover-groups
 sha256: 9c4d4124b5b06040933ed1abc12923309df19ebd8648181a368bcb55bcf2c2d5
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Bring groups into Privileged Identity Management - Microsoft Entra ID Governance
 

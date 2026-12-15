@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/entra/identity/devices/plan-device-deployment
 read_on: 2026-12-14
 checked_on: 2026-12-14
-etag: "Kx+jprEXsa26tcimNi9j6koOmN0="
+etag: "oQ8hcHnnea6YiZ1sqjQvxvhPz9w="
 last_modified: Tue, 08 Dec 2026 09:21:56 GMT
 learn_updated_at: 2026-12-08T08:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/devices/plan-device-deployment

@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/defender-xdr/phishing-triage-agent
 read_on: 2026-12-14
 checked_on: 2026-12-14
-etag: "/6w+N2VivxL2LrJYOxiBAPpk6z8="
+etag: "gIeU2tkM217wMkpY5XfoMUNr/9U="
 last_modified: Tue, 08 Dec 2026 18:50:34 GMT
 learn_updated_at: 2026-12-08T18:41:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/defender-xdr/phishing-triage-agent

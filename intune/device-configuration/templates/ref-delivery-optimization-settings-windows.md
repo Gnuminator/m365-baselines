@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/intune/device-configuration/templates/ref-delivery-optimization-settings-windows
 read_on: 2026-12-14
 checked_on: 2026-12-14
-etag: "DpOEmbTg+pKr5JlVZgkA9cULSQc="
+etag: "eMrs6f9u7LpSSSOepqgrj42LDX0="
 last_modified: Fri, 04 Dec 2026 09:51:40 GMT
 learn_updated_at: 2026-07-01T22:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/device-configuration/templates/ref-delivery-optimization-settings-windows

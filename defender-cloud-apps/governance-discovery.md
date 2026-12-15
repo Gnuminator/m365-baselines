@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/defender-cloud-apps/governance-discovery
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "buNs8LlNZQOMS2hifkmIUl3od/s="
+etag: "Up6OrGR7iEs0lpWVk/6L8mE91GM="
 last_modified: Mon, 14 Dec 2026 09:16:30 GMT
 learn_updated_at: 2026-12-14T08:35:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/defender-cloud-apps/governance-discovery

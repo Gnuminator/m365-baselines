@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/entra/identity/app-proxy/application-proxy-understand-cors-issues
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "6jM9LP1FVmp8yWrvjn3vGI+tNkw="
+etag: "OKAEr7GNeq+5bFIX2fmsvIZEkog="
 last_modified: Sat, 05 Dec 2026 09:07:36 GMT
 learn_updated_at: 2026-05-01T07:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/app-proxy/application-proxy-understand-cors-issues
 sha256: ade8275dc3f6d60376111b0f1aa876617208cdda693e3c13b582069d796f7101
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Resolve cross-origin resource sharing issues - Microsoft Entra ID
 

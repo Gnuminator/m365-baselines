@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/autopilot/troubleshooting-faq
 read_on: 2026-12-14
 checked_on: 2026-12-14
-etag: "IbgBZz1ecLeV2Vn4oEAk/rti+gQ="
+etag: "gLdf6E28cRDlGdNBZgycQ5FsPrM="
 last_modified: Fri, 04 Dec 2026 18:20:34 GMT
 learn_updated_at: 2026-11-12T23:35:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/autopilot/troubleshooting-faq

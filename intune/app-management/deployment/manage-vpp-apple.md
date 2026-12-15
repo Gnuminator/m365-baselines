@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/intune/app-management/deployment/manage-vpp-apple
 read_on: 2026-12-14
 checked_on: 2026-12-14
-etag: "kNi9oAGePOrADwOZjhW9tiYLbC4="
+etag: "8F++WClTjS7rIwQNnJstt8eqb5c="
 last_modified: Fri, 04 Dec 2026 03:19:50 GMT
 learn_updated_at: 2026-12-01T18:35:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/app-management/deployment/manage-vpp-apple

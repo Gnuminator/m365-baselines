@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/entra/identity/hybrid/exchange-hybrid-writeback
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "gNscgok2pWj4NqB9AVxuDBqqaxE="
+etag: "cV3uqmdNM+Ur9h0u47sc8o5DvA0="
 last_modified: Sat, 05 Dec 2026 09:54:22 GMT
 learn_updated_at: 2026-02-26T18:16:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/hybrid/exchange-hybrid-writeback
 sha256: e30f0c2ebe56b128e98a2c79c4331c175f071afd66b5493602e5fb96e1687650
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Exchange hybrid writeback with sync - Microsoft Entra ID
 

@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/entra/identity/authentication/tutorial-enable-cloud-sync-sspr-writeback
 read_on: 2026-12-14
 checked_on: 2026-12-14
-etag: "iVCYt6GMgmNqabcVfLj/aujLowY="
+etag: "oLaFOpMcTh5+v5aUvKUyUKfOFYI="
 last_modified: Sat, 05 Dec 2026 09:53:09 GMT
 learn_updated_at: 2026-03-04T23:08:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/authentication/tutorial-enable-cloud-sync-sspr-writeback

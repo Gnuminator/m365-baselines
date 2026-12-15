@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/intune/device-configuration/templates/configure-custom-settings
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "vJSnDBSejEhZcs64/+7ZAfsOooo="
+etag: "apr71tcqXHuYTMK/H/h6K52n4pA="
 last_modified: Fri, 04 Dec 2026 12:10:42 GMT
 learn_updated_at: 2026-11-12T08:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/device-configuration/templates/configure-custom-settings
 sha256: 70b613a18043be785aa97bfba58afb643abd42265f773adb2f0d5244b4533f83
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Use custom device settings in Microsoft Intune - Microsoft Intune
 

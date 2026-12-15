@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/windows-365/enterprise/role-based-access
 read_on: 2026-12-14
 checked_on: 2026-12-14
-etag: "b90H/sNVLqVyHxWNvi1W/njxKU8="
+etag: "tpIduVYmeeft+HOw2VfWgNLm8dA="
 last_modified: Sat, 05 Dec 2026 05:56:33 GMT
 learn_updated_at: 2026-11-11T00:55:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/windows-365/enterprise/role-based-access

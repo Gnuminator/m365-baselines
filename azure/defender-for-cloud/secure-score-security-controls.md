@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/azure/defender-for-cloud/secure-score-security-controls
 read_on: 2026-12-14
 checked_on: 2026-12-14
-etag: "fjhZdyP+2lBkkca8rMkHDDZbWI0="
+etag: "jKXj/CjlS9yqrE0N5LAd1B/IPHw="
 last_modified: Fri, 04 Dec 2026 04:34:54 GMT
 learn_updated_at: 2026-07-07T17:36:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/azure/defender-for-cloud/secure-score-security-controls

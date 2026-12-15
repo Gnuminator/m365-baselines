@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/defender-office-365/safe-attachments-policies-configure
 read_on: 2026-12-14
 checked_on: 2026-12-14
-etag: "LjWL6GNYj2C4A8VuBrrjoLmEUu0="
+etag: "boUSqsscbQW7xfMj+yQHGiGvpZE="
 last_modified: Sat, 05 Dec 2026 09:23:08 GMT
 learn_updated_at: 2026-12-05T08:32:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/defender-office-365/safe-attachments-policies-configure

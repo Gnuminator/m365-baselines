@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/purview/ediscovery
 read_on: 2026-12-14
 checked_on: 2026-12-14
-etag: "5iKpG7jl8yCvSc9oGLELQqu4xc8="
+etag: "DGg6/dgZ2zy8sxu5bE6zYtQqPvM="
 last_modified: Tue, 08 Dec 2026 23:49:20 GMT
 learn_updated_at: 2026-12-08T23:32:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/purview/ediscovery
 sha256: 6b719bd4da366fddfdf9b23021379bb9db38d195ab04147b396789a1a149c893
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Microsoft Purview eDiscovery legacy solutions
 

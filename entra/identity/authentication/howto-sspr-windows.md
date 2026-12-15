@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/entra/identity/authentication/howto-sspr-windows
 read_on: 2026-12-14
 checked_on: 2026-12-14
-etag: "fiXAfuv3uysrPcVeXoUB0wucPEc="
+etag: "QNYqu+uTggyQoTkcx1nmmRybB1Q="
 last_modified: Sat, 05 Dec 2026 09:31:30 GMT
 learn_updated_at: 2026-09-16T22:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/authentication/howto-sspr-windows

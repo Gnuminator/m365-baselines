@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/entra/identity/authentication/concept-certificate-based-authentication-mobile-android
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "6TMoYWXiSk2rKH7bSkr54dqEcc4="
+etag: "i/37vG8SpO/OwQs6Qvg17Wwbms0="
 last_modified: Sat, 05 Dec 2026 09:10:55 GMT
 learn_updated_at: 2026-06-15T17:40:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/authentication/concept-certificate-based-authentication-mobile-android
 sha256: da3bc923d678e49869b8b5397c6c5a8a7d226f31b4076ca4925692336f70773e
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Microsoft Entra certificate-based authentication on Android devices - Microsoft Entra ID
 

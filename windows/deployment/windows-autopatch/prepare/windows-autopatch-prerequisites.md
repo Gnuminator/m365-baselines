@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/windows/deployment/windows-autopatch/prepare/windows-autopatch-prerequisites
 read_on: 2026-12-14
 checked_on: 2026-12-14
-etag: "5McgZOD3b4LSbOfjuU66+X+f1RI="
+etag: "RppL2/e8cFoMdk6odj6CaTHS6Ek="
 last_modified: Fri, 04 Dec 2026 04:31:01 GMT
 learn_updated_at: 2026-05-14T18:20:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/windows/deployment/windows-autopatch/prepare/windows-autopatch-prerequisites
 sha256: 4ee2c8c3a23e11239010e5b1b1af01dc0e9457ab7f29fc40e2c47d4ab3bba6c2
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Prerequisites
 

@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/entra/identity/enterprise-apps/block-password-addition
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "go+m2xIA8Tg9UEpus8wbECz1SrQ="
+etag: "gqVwmkY68U6X2xOGKa9lA99FmZE="
 last_modified: Sat, 05 Dec 2026 09:53:39 GMT
 learn_updated_at: 2026-11-24T23:39:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/enterprise-apps/block-password-addition
 sha256: a6f6c16e1bb2eac4791eecfc2ed6ba641e40a46b7dbed9e638187727904ea6bf
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Restrict password usage on Microsoft Entra apps - Microsoft Entra ID
 

@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/entra/identity/authentication/concept-authentication-windows-hello
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "pfZ3x1VHUAXqcYkSOhVXI9nXwTI="
+etag: "zxhE5yVZ4hIKfy6Mj1cgSYgSBpE="
 last_modified: Sat, 05 Dec 2026 09:52:51 GMT
 learn_updated_at: 2026-02-13T06:06:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/authentication/concept-authentication-windows-hello
 sha256: 3c2f900876dcb02a7edd392f6a1e4bc1cfa2c4ab8dfdd20d9f53f2a90ecc4bbb
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Windows Hello for Business authentication method in Microsoft Entra ID - Microsoft Entra ID
 

@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/windows/client-management/win32-and-centennial-app-policy-configuration
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "oNAh7YSfzZprMp2yNedV8ppmEDE="
+etag: "8MpS8ZmL3uCxgC/UeCrzywdMqto="
 last_modified: Fri, 04 Dec 2026 10:29:07 GMT
 learn_updated_at: 2025-11-20T23:37:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/windows/client-management/win32-and-centennial-app-policy-configuration
 sha256: bb108d201dc54d95b32ca1b3cd9bed4ad7a489ecd2aa909c72b08613e728633f
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Win32 and Desktop Bridge app ADMX policy Ingestion
 

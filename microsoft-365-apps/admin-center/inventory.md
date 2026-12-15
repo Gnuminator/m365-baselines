@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/microsoft-365-apps/admin-center/inventory
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "GD26G+xjLh4Ccaq1lIMa+HJiBe0="
+etag: "sAR6MzmP4Ssb+wCVFYli0R4kaAA="
 last_modified: Fri, 04 Dec 2026 04:11:46 GMT
 learn_updated_at: 2026-10-08T17:35:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/microsoft-365-apps/admin-center/inventory
 sha256: 3eaced2e1607df2012d1e07eab0ad5d927f7fc1e9815b878a0a8ca356422dd59
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Overview of inventory in the Microsoft 365 Apps admin center - Microsoft 365 Apps
 

@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/entra/identity/enterprise-apps/migrate-applications-from-okta
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "OOv/YyzD40L6F4CKs2k39qgbDUk="
+etag: "h564TRq+JP/e/AxP0dvejwlQU/k="
 last_modified: Mon, 07 Dec 2026 09:54:36 GMT
 learn_updated_at: 2026-12-07T08:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/enterprise-apps/migrate-applications-from-okta
 sha256: 30e5865a7f8949363d74dc5492676ced705d0e79397d59814bcfb6a1211b71cb
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Migrate applications from Okta to Microsoft Entra ID - Microsoft Entra ID
 

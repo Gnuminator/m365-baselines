@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/entra/identity/enterprise-apps/add-application-portal-configure
 read_on: 2026-12-14
 checked_on: 2026-12-14
-etag: "YfIp6mXP871l9znevYGkRCTM73c="
+etag: "giJEH0ozK0i4iyNNg1PBlJ0xGUo="
 last_modified: Mon, 07 Dec 2026 08:42:03 GMT
 learn_updated_at: 2026-12-07T08:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/enterprise-apps/add-application-portal-configure

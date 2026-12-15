@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/intune/device-configuration/endpoint-security/ref-endpoint-protection-macos
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "h5BmZdBmXfECHidzZa6Xc6UTPes="
+etag: "e3rFvwxhUb/bf/MI9g6oPFSZtBs="
 last_modified: Fri, 04 Dec 2026 08:29:00 GMT
 learn_updated_at: 2026-04-15T17:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/device-configuration/endpoint-security/ref-endpoint-protection-macos
 sha256: 19519fad1e5062b219adccad7df9d9443026f91babecc5eb5fd19479223973e6
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Configure endpoint protection on macOS devices with Microsoft Intune - Microsoft Intune
 

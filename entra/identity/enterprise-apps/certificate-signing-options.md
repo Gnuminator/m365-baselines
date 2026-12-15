@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/entra/identity/enterprise-apps/certificate-signing-options
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "pWMtUuHWQr+EBD8unrC6jf6Npx8="
+etag: "IOC2xS8CESQvR/peENV/mG+NopI="
 last_modified: Sat, 05 Dec 2026 09:17:19 GMT
 learn_updated_at: 2026-02-19T12:04:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/enterprise-apps/certificate-signing-options
 sha256: b58df862163299d6e47df6bfdd107f5c61a6022072d63a7b3090a0c28a6d61c3
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Certificate signing options in a SAML token - Microsoft Entra ID
 

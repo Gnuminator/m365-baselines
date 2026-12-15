@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/intune/device-management/reports/overview
 read_on: 2026-12-14
 checked_on: 2026-12-14
-etag: "hvS+6O1ap/tqDJVSIQvMfK2GM74="
+etag: "jlMvqgP/qP1Qogzx8q42sCeSXMI="
 last_modified: Fri, 04 Dec 2026 21:45:25 GMT
 learn_updated_at: 2026-12-04T18:33:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/device-management/reports/overview

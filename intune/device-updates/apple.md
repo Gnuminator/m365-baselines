@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/intune/device-updates/apple
 read_on: 2026-12-14
 checked_on: 2026-12-14
-etag: "YmgVhHp3aKKzVJ1SnLEfu1B/mRM="
+etag: "iMdL9qjOHZhB6IZiZ8PqgOHF5eU="
 last_modified: Fri, 04 Dec 2026 04:39:15 GMT
 learn_updated_at: 2026-11-12T23:35:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/device-updates/apple/

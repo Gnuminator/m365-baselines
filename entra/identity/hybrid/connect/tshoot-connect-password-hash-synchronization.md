@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/entra/identity/hybrid/connect/tshoot-connect-password-hash-synchronization
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "2KnBuswKCJaNs5PyZqYPVvoN4Ts="
+etag: "mk3SBpQjETSQY4U0CQF+buHVnik="
 last_modified: Sat, 05 Dec 2026 09:54:20 GMT
 learn_updated_at: 2026-02-26T18:16:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/hybrid/connect/tshoot-connect-password-hash-synchronization
 sha256: f22e0ee3a674cf2e78e5b50a8d123016d33f6fba09141d3fc3f507a0cb2b0d69
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Troubleshoot password hash synchronization with Microsoft Entra Connect Sync - Microsoft Entra ID
 

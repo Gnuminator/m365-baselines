@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/intune/device-configuration/templates/ref-wifi-settings-apple
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "Dj6Cnx/8fItpn0fkQfpi8xgbcRY="
+etag: "UrEhyakwFFQH03BG4pO4uQFU7qY="
 last_modified: Fri, 04 Dec 2026 06:22:16 GMT
 learn_updated_at: 2026-11-15T23:38:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/device-configuration/templates/ref-wifi-settings-apple
 sha256: 41bd5c27452a033ba2b5d3e1edda666791ffbba730253af223b143b51d5a76fa
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Configure Wi-Fi Settings for Apple Devices in Intune - Microsoft Intune
 

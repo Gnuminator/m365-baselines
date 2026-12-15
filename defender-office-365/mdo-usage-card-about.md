@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/defender-office-365/mdo-usage-card-about
-read_on: 2026-12-12
-checked_on: 2026-12-12
-etag: "g3pIIB8243Pd1VfQ0My8QpcEdfk="
+read_on: 2026-12-15
+checked_on: 2026-12-15
+etag: "F+pJyOfesk1sVhJzwKxgkN42cJQ="
 last_modified: Sat, 05 Dec 2026 09:23:04 GMT
 learn_updated_at: 2026-12-05T08:32:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/defender-office-365/mdo-usage-card-about
-sha256: e8dc09608bfa590db06a0c0e993b853a5fb58d6655e903069a8d074dd4d85dcc
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: 78bd23b0a926156839ca34396d1c119f43f4b5718465d3defd0e701cef262937
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Usage card in Microsoft Defender for Office 365 - Microsoft Defender for Office 365
 
@@ -55,11 +55,11 @@ On the **Defender for Office 365 usage** card, select **Show details**.
 The details flyout that opens contains the following information from the last 28 days:
 
 - The number of active users in the organization and the number of Plan 2 licenses.
-- **Configured prevention and detection**section:
+- **Configured prevention and detection** section:
     - **Users with Office protection**: The number of active users of Safe Links or Safe Attachments for Office 365.
     - **Users with email protection**: The number of active users of Safe Links or Safe Attachments for emails.
     - **Users with Teams protection**: The number of active users of Safe Links for Teams.
-- **Security Operations capabilities**section: The number of active users for the following categories:
+- **Security Operations capabilities** section: The number of active users for the following categories:
     - **Users for whom manual and automated investigations were triggered**.
     - **Users for whom remediations were triggered**.
     - **Users targeted by phishing simulation training**.

@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/entra/identity/conditional-access/policy-autonomous-agents
 read_on: 2026-12-14
 checked_on: 2026-12-14
-etag: "Ndnx5MBlfmu1YJTsCgJH3KgkANY="
+etag: "PLFxKGgXHpqVlJ5vtY12ow9AgFQ="
 last_modified: Sat, 05 Dec 2026 09:53:17 GMT
 learn_updated_at: 2026-10-07T17:38:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/conditional-access/policy-autonomous-agents

@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/entra/identity/authentication/howto-mfa-nps-extension-vpn
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "JFLheEmdZq+BwnUR6y/6/E07fik="
+etag: "v8Zlpu1NE2dNUB6MGa5i8KOO/7A="
 last_modified: Sat, 05 Dec 2026 09:53:04 GMT
 learn_updated_at: 2026-02-13T06:06:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/authentication/howto-mfa-nps-extension-vpn
 sha256: d1e7ffb9462ce5424c5a0dab46ea5673d9e12d9fb6b1e7eb8c59669b4b09bc9a
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # VPN with Microsoft Entra multifactor authentication using the NPS extension - Microsoft Entra ID
 

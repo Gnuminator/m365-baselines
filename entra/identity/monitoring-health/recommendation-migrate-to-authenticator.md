@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/entra/identity/monitoring-health/recommendation-migrate-to-authenticator
 read_on: 2026-12-14
 checked_on: 2026-12-14
-etag: "ANZkdTMsIWQA9OMNWHLwE/FcpiY="
+etag: "0IWUgU6YKorfVOvrErgrzEQLYiU="
 last_modified: Mon, 07 Dec 2026 09:55:59 GMT
 learn_updated_at: 2026-12-07T08:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/monitoring-health/recommendation-migrate-to-authenticator
 sha256: 44f004295a8abf3060199cecb752f26861f2e0f14d1d12872b979bd13da34863
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Recommendation to migrate to Microsoft authenticator - Microsoft Entra ID
 

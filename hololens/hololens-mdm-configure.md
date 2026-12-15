@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/hololens/hololens-mdm-configure
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "hds/xU5Y2900pak11i4VB838IwQ="
+etag: "E3Cgws1tSfNjuvQp5+rejYSWbHU="
 last_modified: Sat, 12 Dec 2026 16:32:15 GMT
 learn_updated_at: 2025-03-06T23:32:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/hololens/hololens-mdm-configure
 sha256: c5da97f11b899b7ee659289bab1ce790ef8205235faa538a662464f5c620d9f4
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Using Microsoft’s Endpoint Manager Intune to manage HoloLens devices
 

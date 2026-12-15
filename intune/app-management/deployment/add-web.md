@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/intune/app-management/deployment/add-web
 read_on: 2026-12-14
 checked_on: 2026-12-14
-etag: "k5DlD1sFbG9QXVrWgAlCUP3JieE="
+etag: "MtyhlzAt7+n5pg7QQxwFb3c2NXg="
 last_modified: Fri, 04 Dec 2026 02:43:45 GMT
 learn_updated_at: 2026-11-17T23:35:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/app-management/deployment/add-web

@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/intune/device-configuration/templates/configure-custom-settings-apple
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "wWiENy94I2xs+irwvncdQAL8ooQ="
+etag: "LtLl/+KbO+YWwjlniRzyyawgAzA="
 last_modified: Fri, 04 Dec 2026 09:14:55 GMT
 learn_updated_at: 2026-11-12T08:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/device-configuration/templates/configure-custom-settings-apple
 sha256: 17912337c33d87da7a272c807aef577bbd8e193ba1f69f7a9c9d46c7f4c10178
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Add custom settings to Apple devices in Microsoft Intune - Microsoft Intune
 

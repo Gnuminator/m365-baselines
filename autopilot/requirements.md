@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/autopilot/requirements
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "lUp7+w7GB8vL9F+17PEDAQYKhUw="
+etag: "0fPvfNPv07uxRrVS4GiNz3/lTh8="
 last_modified: Fri, 04 Dec 2026 03:10:45 GMT
 learn_updated_at: 2026-11-30T18:35:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/autopilot/requirements
 sha256: b80c175630179429f1cd1ad8483b9fa33210f5c005dcbdd18b5e38cfff5bfce3
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Windows Autopilot Requirements
 

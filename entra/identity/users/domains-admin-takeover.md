@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/entra/identity/users/domains-admin-takeover
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "MOCgyNexbntP9ELcwp4XSadiIbI="
+etag: "yEJl4TNotnAfoOi0fymGq3ddF8w="
 last_modified: Sat, 05 Dec 2026 09:00:40 GMT
 learn_updated_at: 2026-06-19T07:45:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/users/domains-admin-takeover
 sha256: 19ee5cb1fc0181089bd6a7d219d7994fc2adefcff234413db7a1070c9ebddbd9
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Admin takeover of an unmanaged directory - Microsoft Entra ID
 

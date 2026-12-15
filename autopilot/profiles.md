@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/autopilot/profiles
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "eVIi4PeLyo15TIl85+xrBAvMZlw="
+etag: "nrG6Osg0vRr8LRrrCZGyipNR/DI="
 last_modified: Fri, 04 Dec 2026 03:25:55 GMT
 learn_updated_at: 2026-11-12T23:35:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/autopilot/profiles
 sha256: 11739f1aec858dcbb71e808ed01bc9ea07b588c7722f700e4ed4899a18d59c47
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Configure Windows Autopilot Profiles
 

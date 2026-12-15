@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/entra/external-id/direct-federation-overview
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "7w7OurI4CxQWwRQrvzJNqixkgt8="
+etag: "1OkiUYb6oaLu+XjzxSVHoQ8yYhc="
 last_modified: Sat, 05 Dec 2026 09:50:21 GMT
 learn_updated_at: 2026-04-22T11:07:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/external-id/direct-federation-overview
 sha256: c56e287d012d4b82e76d117caf4ddf51b45dc4f82791861b93fec5181c0c9d27
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # SAML/WS-Fed identity provider federation - Microsoft Entra External ID
 

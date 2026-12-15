@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/azure/sentinel/work-with-anomaly-rules
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "xfkMUQrgnDFtJYgfQGoyHUw1GyI="
+etag: "D+73r324tUFefRdBbtumuWoPcX0="
 last_modified: Sat, 05 Dec 2026 09:20:45 GMT
 learn_updated_at: 2026-12-05T08:32:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/azure/sentinel/work-with-anomaly-rules
 sha256: b818417b5c1f325800e41e43595f86c7f42e09fbef1e7b4efed32a26d9e02e8c
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Work with anomaly detection analytics rules in Microsoft Sentinel
 

@@ -1,12 +1,12 @@
 ---
 source: https://learn.microsoft.com/defender-office-365/air-view-investigation-results
-read_on: 2026-12-14
-checked_on: 2026-12-14
-etag: "GHqrOvmMHrlglWVJ46+YD20ZVyE="
+read_on: 2026-12-15
+checked_on: 2026-12-15
+etag: "Gyfr3R+MPO3RF0i2f5IV024AMp8="
 last_modified: Tue, 08 Dec 2026 18:53:19 GMT
 learn_updated_at: 2026-12-08T18:41:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/defender-office-365/air-view-investigation-results
-sha256: ca19457ce7c70a0cae0adb05dda82dba748f2b44447a696c274e77ab5bb6838a
+sha256: d75fb6e5b78535f79812ad069f034d5028be9b9771afa551f77e1fe33f54ad4a
 fetcher: baseline_fetch/2
 licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
@@ -74,7 +74,7 @@ To filter the entries, select ![](media/defender-portal-icon-filter.png)**Filter
     - **URL verdict change**
     - **User compromised**
 - **Time range** section: Select **Start date** and **End date** values. Data is available for the last 72 days.
-- **Status** section: Select one or more of the following values described in the Investigation Status valuessection:
+- **Status** section: Select one or more of the following values described in the Investigation Status values section:
     - **Starting**
     - **Running**
     - **No Threats Found**

@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/windows/deployment/usmt/usmt-scanstate-syntax
 read_on: 2026-12-14
 checked_on: 2026-12-14
-etag: "LTrHJjemNsfiSEiPIT6O+e/tR9w="
+etag: "uMc+gT6/HnIOXU/9+fdQubdGqNo="
 last_modified: Fri, 04 Dec 2026 02:31:22 GMT
 learn_updated_at: 2025-06-04T22:40:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/windows/deployment/usmt/usmt-scanstate-syntax

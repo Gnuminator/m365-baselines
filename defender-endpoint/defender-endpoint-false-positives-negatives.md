@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/defender-endpoint/defender-endpoint-false-positives-negatives
 read_on: 2026-12-14
 checked_on: 2026-12-14
-etag: "GU1IN4PvYQ2VRuHYA+56hwmTpqg="
+etag: "Ay61TpiQwzn0r1mgs/cibL6kmvs="
 last_modified: Sat, 05 Dec 2026 09:00:42 GMT
 learn_updated_at: 2026-12-05T08:32:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/defender-endpoint/defender-endpoint-false-positives-negatives

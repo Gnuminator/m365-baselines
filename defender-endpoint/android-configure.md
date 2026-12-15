@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/defender-endpoint/android-configure
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "wULjXee3Eu/r/6MllzGm8Kx9exM="
+etag: "yiw3ZALBzhCMXCZETD9zVGTDsNY="
 last_modified: Mon, 14 Dec 2026 09:05:21 GMT
 learn_updated_at: 2026-12-14T08:35:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/defender-endpoint/android-configure

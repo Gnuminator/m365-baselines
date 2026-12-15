@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/intune/whats-new/archive
 read_on: 2026-12-14
 checked_on: 2026-12-14
-etag: "8Wn53S77kjz8IAszpy1SKpvIrM0="
+etag: "e6h8W/KS0UN3Gip9kEp66x65h3Q="
 last_modified: Fri, 04 Dec 2026 04:40:28 GMT
 learn_updated_at: 2026-12-01T18:35:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/whats-new/archive

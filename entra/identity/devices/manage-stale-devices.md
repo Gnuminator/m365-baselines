@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/entra/identity/devices/manage-stale-devices
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "80QEQqdaHRXVWgyghu4ReDo5NsE="
+etag: "xKZsoASfIvMaNEBKLzhs4Wdx7n0="
 last_modified: Tue, 08 Dec 2026 09:30:55 GMT
 learn_updated_at: 2026-12-08T08:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/devices/manage-stale-devices
 sha256: 476a049ee6f4c6ef4dac20b24e00c472bd8d9c021ae07e3ba008dc76e7181d14
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # How to manage stale devices in Microsoft Entra ID - Microsoft Entra ID
 

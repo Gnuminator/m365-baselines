@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/intune/device-configuration/assign-device-profile
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "dY4deIFaRVax9NBxG7pAqZpCqAU="
+etag: "sDBL2SgDk5M9J6vfW56HR8IsX48="
 last_modified: Fri, 04 Dec 2026 04:41:14 GMT
 learn_updated_at: 2026-07-24T22:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/device-configuration/assign-device-profile
 sha256: 1f32ca5d0077401e7a30f79bc98f2436f32b29a703d4c9d84e91e93717268da3
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Assign device profiles in Microsoft Intune - Microsoft Intune
 

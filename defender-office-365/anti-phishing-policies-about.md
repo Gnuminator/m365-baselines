@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/defender-office-365/anti-phishing-policies-about
 read_on: 2026-12-14
 checked_on: 2026-12-14
-etag: "fZIAtNbQT6QfaTRMHqni5YPTVp4="
+etag: "qZXv8UT52WHjgUyqcPgM5PAsmZo="
 last_modified: Sat, 05 Dec 2026 08:51:48 GMT
 learn_updated_at: 2026-12-05T08:32:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/defender-office-365/anti-phishing-policies-about

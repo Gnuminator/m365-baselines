@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/entra/global-secure-access/how-to-configure-quick-access
 read_on: 2026-12-14
 checked_on: 2026-12-14
-etag: "98eIXXItu3RomQ4cNDEfNHCTtJA="
+etag: "j8dDiYhWzMPmqXCZ/x3nTLTz0vg="
 last_modified: Sat, 05 Dec 2026 09:50:41 GMT
 learn_updated_at: 2026-03-25T22:09:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/global-secure-access/how-to-configure-quick-access

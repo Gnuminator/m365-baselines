@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/intune/device-updates/windows/upgrade-to-windows-11
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "EeLLbPAXWyEhOTVY4b/6qQuMh9M="
+etag: "8L7+rnubU5gCP0PDX1KO8ANbMk0="
 last_modified: Fri, 04 Dec 2026 06:49:51 GMT
 learn_updated_at: 2026-04-09T22:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/device-updates/windows/upgrade-to-windows-11
 sha256: 991ee42a10856927680f9b63a564d863355daf4452332ed22f9acd42b4792794
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Upgrade Devices to Windows 11 Using Feature Updates - Microsoft Intune
 

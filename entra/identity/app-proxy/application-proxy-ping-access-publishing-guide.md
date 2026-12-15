@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/entra/identity/app-proxy/application-proxy-ping-access-publishing-guide
 read_on: 2026-12-14
 checked_on: 2026-12-14
-etag: "u9IebpcxPEMhncFlThuE9XlQQnU="
+etag: "JnJ2tdjjZCMFXuukdormKhwRr/o="
 last_modified: Sat, 05 Dec 2026 09:52:43 GMT
 learn_updated_at: 2026-04-30T22:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/app-proxy/application-proxy-ping-access-publishing-guide

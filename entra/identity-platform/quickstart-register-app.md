@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/entra/identity-platform/quickstart-register-app
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "liPFo9Zfr0rtV0r1FMsWfk5oYR4="
+etag: "DGC6Yg21bC1GTdiMkh84BdbyTY8="
 last_modified: Sat, 05 Dec 2026 08:37:10 GMT
 learn_updated_at: 2026-12-05T08:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity-platform/quickstart-register-app
 sha256: c1afa94404b061bd15d7ba4c036127ab03641325972e822518a1cc68df0fc736
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # How to Register an App in Microsoft Entra ID" - Microsoft identity platform
 

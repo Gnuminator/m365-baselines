@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/intune/device-enrollment/monitor-reports
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "eLLosf1O2syP7KSTD6eZoMB/hXc="
+etag: "8WnP86TLT5DdixMFDWu7VZ0RqFQ="
 last_modified: Fri, 04 Dec 2026 05:09:34 GMT
 learn_updated_at: 2026-11-12T08:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/device-enrollment/monitor-reports
 sha256: 000b2d8b1248848d0e8a2420b8e79f6df93d4411c031e7f2930b5e77621bd0ee
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # View enrollment reports - Microsoft Intune
 

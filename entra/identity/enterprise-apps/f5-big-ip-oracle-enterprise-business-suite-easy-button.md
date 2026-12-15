@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/entra/identity/enterprise-apps/f5-big-ip-oracle-enterprise-business-suite-easy-button
 read_on: 2026-12-14
 checked_on: 2026-12-14
-etag: "cqQuXaE2F9nWi9+bGtvcaoGfzQo="
+etag: "9uLJnsHoLywObTDKHU+3ZqgxoYw="
 last_modified: Mon, 07 Dec 2026 09:54:10 GMT
 learn_updated_at: 2026-12-07T08:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/enterprise-apps/f5-big-ip-oracle-enterprise-business-suite-easy-button

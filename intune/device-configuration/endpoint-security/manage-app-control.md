@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/intune/device-configuration/endpoint-security/manage-app-control
-read_on: 2026-12-12
-checked_on: 2026-12-12
-etag: "dndN+T4VNfh80TwKzcgMrM50/PI="
+read_on: 2026-12-15
+checked_on: 2026-12-15
+etag: "Pr4rMo4/PMUENl4IFpOrIoTEBGo="
 last_modified: Fri, 04 Dec 2026 03:21:59 GMT
 learn_updated_at: 2026-11-16T23:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/device-configuration/endpoint-security/manage-app-control
-sha256: d0de1c37348a6d1245fffa92d40d424e03407045a35dc90717c52e60d2945844
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: f0f58d0a956a2de9401ca3a5bea4001e75c6ae5ddb22c3f5ab6c7c905c735db2
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Manage Approved Apps for Windows Devices with App Control for Business Policy and Managed Installers in Microsoft Intune - Microsoft Intune
 
@@ -296,7 +296,7 @@ The Policy ID of an App Control for Business base policy is determined by the co
 - Base policies that you create by using *custom XML* have a unique PolicyID that's based on that XML configuration.
 - Base policies that you create by using the *built-in controls* for App Control for Business have one of four possible PolicyIDs that are determined by the possible combinations of the built-in settings. The following table identifies the combinations and the related PolicyID:
 
-    | PolicyID of a base policy | Options in WDAC policy (*Audit*or*Enforce*) |
+    | PolicyID of a base policy | Options in WDAC policy (*Audit* or *Enforce*) |
     | --- | --- |
     | {A8012CFC-D8AE-493C-B2EA-510F035F1250} | Enable app control policy to trust Windows components and Store apps |
     | {D6D6C2D6-E8B6-4D8F-8223-14BE1DE562FF} | Enable app control policy to trust Windows components and Store apps **And** Trust apps with good reputation |

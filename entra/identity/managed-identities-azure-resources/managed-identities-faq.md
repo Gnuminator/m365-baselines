@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/entra/identity/managed-identities-azure-resources/managed-identities-faq
 read_on: 2026-12-14
 checked_on: 2026-12-14
-etag: "OyAV5qXuNIi9qag52qEzhC7bi28="
+etag: "nUzvFuIRyA5vY43m8p0TxKxokuM="
 last_modified: Sat, 05 Dec 2026 08:46:19 GMT
 learn_updated_at: 2026-10-06T17:42:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/managed-identities-azure-resources/managed-identities-faq

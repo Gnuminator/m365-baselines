@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/entra/identity/app-proxy/application-proxy-secure-api-access
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "JV2Wj6WZiHb0fdumTDWJ84uOoQQ="
+etag: "KsPDyaSVF7RDk7tt0o+BXQZlcBg="
 last_modified: Sat, 05 Dec 2026 09:17:47 GMT
 learn_updated_at: 2026-03-25T17:11:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/app-proxy/application-proxy-secure-api-access
 sha256: dce481197974ee51dacfe7996c59aa5a51cd22ae7add0cfc11535b6781b08e48
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Access on-premises Application Programming Interface (API) with Microsoft Entra application proxy - Microsoft Entra ID
 

@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/entra/identity/authentication/concept-authentication-authenticator-app
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "uj6Re5W/Iwdifv+QXbHxA5LT3OQ="
+etag: "tbXB22jeXhPPWin/WzrYepIWTi8="
 last_modified: Sat, 05 Dec 2026 09:25:14 GMT
 learn_updated_at: 2026-06-15T17:40:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/authentication/concept-authentication-authenticator-app
 sha256: 26704d666fed685aaee51998cd447788ae9bd220edaa9526645b5e45ae7045b0
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Microsoft Authenticator authentication method - Microsoft Entra ID
 

@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/autopilot/windows-autopilot-hybrid
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "JLLici7KHUDYmab3kESJK7THUiw="
+etag: "ZyTa/qy2VB+8Z8/NKpeMUOgo1fQ="
 last_modified: Fri, 04 Dec 2026 04:31:23 GMT
 learn_updated_at: 2026-11-12T23:35:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/autopilot/windows-autopilot-hybrid
 sha256: 4a98df0a0710daa69f6be4eea1d7bd5e997f8f3ef442bfb93ff9e8e4b885f23b
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Enrollment for Microsoft Entra hybrid joined devices - Windows Autopilot
 
