@@ -140,7 +140,6 @@ https://learn.microsoft.com/windows-365/enterprise/introduction-windows-365-rese
 https://learn.microsoft.com/windows-365/enterprise/license-utilization
 https://learn.microsoft.com/windows-365/enterprise/lifecycle
 https://learn.microsoft.com/windows-365/enterprise/manage-ai-enabled-features
-https://learn.microsoft.com/windows-365/enterprise/manage-cloud-pcs-using-configuration-manager
 https://learn.microsoft.com/windows-365/enterprise/manage-rdp-device-redirections
 https://learn.microsoft.com/windows-365/enterprise/migration-to-windows365
 https://learn.microsoft.com/windows-365/enterprise/monitor-cloud-pcs-configuration-monitoring

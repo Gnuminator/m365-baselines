@@ -33,7 +33,6 @@ https://learn.microsoft.com/defender-endpoint/configure-ai-agent-runtime-protect
 https://learn.microsoft.com/defender-endpoint/configure-anti-virus-scans-linux
 https://learn.microsoft.com/defender-endpoint/configure-cloud-block-timeout-period-microsoft-defender-antivirus
 https://learn.microsoft.com/defender-endpoint/configure-conditional-access
-https://learn.microsoft.com/defender-endpoint/configure-endpoints-sccm
 https://learn.microsoft.com/defender-endpoint/configure-endpoints-vdi
 https://learn.microsoft.com/defender-endpoint/configure-environment
 https://learn.microsoft.com/defender-endpoint/configure-local-policy-overrides-microsoft-defender-antivirus
@@ -228,7 +227,6 @@ https://learn.microsoft.com/defender-endpoint/network-devices
 https://learn.microsoft.com/defender-endpoint/next-generation-protection
 https://learn.microsoft.com/defender-endpoint/office-365-microsoft-defender-antivirus
 https://learn.microsoft.com/defender-endpoint/onboard-configure
-https://learn.microsoft.com/defender-endpoint/onboarding-endpoint-configuration-manager
 https://learn.microsoft.com/defender-endpoint/onboarding-endpoint-manager
 https://learn.microsoft.com/defender-endpoint/onboarding-notification
 https://learn.microsoft.com/defender-endpoint/overview-client-analyzer

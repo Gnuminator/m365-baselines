@@ -849,7 +849,6 @@ https://learn.microsoft.com/entra/identity/app-proxy/application-proxy-conceptua
 https://learn.microsoft.com/entra/identity/app-proxy/application-proxy-integrate-with-logic-apps
 https://learn.microsoft.com/entra/identity/app-proxy/application-proxy-integrate-with-power-bi
 https://learn.microsoft.com/entra/identity/app-proxy/application-proxy-integrate-with-remote-desktop-services
-https://learn.microsoft.com/entra/identity/app-proxy/application-proxy-integrate-with-sharepoint-server
 https://learn.microsoft.com/entra/identity/app-proxy/application-proxy-integrate-with-tableau
 https://learn.microsoft.com/entra/identity/app-proxy/application-proxy-qlik
 https://learn.microsoft.com/entra/identity/app-proxy/concept-continuous-access-evaluation

@@ -582,7 +582,6 @@ https://learn.microsoft.com/purview/device-onboarding-offboarding-macos-intune-m
 https://learn.microsoft.com/purview/device-onboarding-offboarding-macos-jamfpro
 https://learn.microsoft.com/purview/device-onboarding-offboarding-macos-jamfpro-mde
 https://learn.microsoft.com/purview/device-onboarding-overview
-https://learn.microsoft.com/purview/device-onboarding-sccm
 https://learn.microsoft.com/purview/device-onboarding-script
 https://learn.microsoft.com/purview/device-onboarding-vdi
 https://learn.microsoft.com/purview/disposition

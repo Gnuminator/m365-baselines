@@ -106,7 +106,6 @@ https://learn.microsoft.com/exchange/collaboration-exo/shared-mailboxes
 https://learn.microsoft.com/exchange/hybrid-deployment/block-legacy-auth-2019-hybrid
 https://learn.microsoft.com/exchange/hybrid-deployment/create-cloud-based-archive
 https://learn.microsoft.com/exchange/hybrid-deployment/create-migration-endpoint
-https://learn.microsoft.com/exchange/hybrid-deployment/decommission-last-exchange-server
 https://learn.microsoft.com/exchange/hybrid-deployment/deploy-dedicated-hybrid-app
 https://learn.microsoft.com/exchange/hybrid-deployment/deploy-hybrid
 https://learn.microsoft.com/exchange/hybrid-deployment/enable-exchange-attributes-cloud-management
@@ -169,9 +168,6 @@ https://learn.microsoft.com/exchange/mail-flow-best-practices/use-connectors-to-
 https://learn.microsoft.com/exchange/mail-flow-best-practices/use-connectors-to-configure-mail-flow/validate-connectors
 https://learn.microsoft.com/exchange/mail-flow-best-practices/use-directory-based-edge-blocking
 https://learn.microsoft.com/exchange/mail-flow-best-practices/work-with-cloud-based-message-recall
-https://learn.microsoft.com/exchange/mailbox-migration/add-an-ssl-certificate-to-exchange-2007
-https://learn.microsoft.com/exchange/mailbox-migration/add-an-ssl-certificate-to-exchange-2010
-https://learn.microsoft.com/exchange/mailbox-migration/add-an-ssl-certificate-to-exchange-2013
 https://learn.microsoft.com/exchange/mailbox-migration/assign-permissions-for-migration
 https://learn.microsoft.com/exchange/mailbox-migration/automated-large-mailbox-migration-from-imap-sources
 https://learn.microsoft.com/exchange/mailbox-migration/automated-migration-neweac
@@ -218,8 +214,6 @@ https://learn.microsoft.com/exchange/mailbox-migration/migrating-mailboxes-using
 https://learn.microsoft.com/exchange/mailbox-migration/migration-of-google-workspace-to-exo
 https://learn.microsoft.com/exchange/mailbox-migration/migration-users-status-report
 https://learn.microsoft.com/exchange/mailbox-migration/office-365-migration-best-practices
-https://learn.microsoft.com/exchange/mailbox-migration/perform-a-staged-migration/convert-exchange-2003-mailboxes
-https://learn.microsoft.com/exchange/mailbox-migration/perform-a-staged-migration/convert-exchange-2007-mailboxes
 https://learn.microsoft.com/exchange/mailbox-migration/perform-a-staged-migration/perform-a-staged-migration
 https://learn.microsoft.com/exchange/mailbox-migration/perform-g-suite-migration
 https://learn.microsoft.com/exchange/mailbox-migration/perform-gspace-migration-powershell
@@ -232,9 +226,6 @@ https://learn.microsoft.com/exchange/mailbox-migration/what-to-know-about-a-cuto
 https://learn.microsoft.com/exchange/mailbox-migration/what-to-know-about-a-staged-migration
 https://learn.microsoft.com/exchange/management/appendix-a-exchange-health-sets
 https://learn.microsoft.com/exchange/management/appendix-b-additional-resources
-https://learn.microsoft.com/exchange/management/exchange-server-2013-management-pack-guide
-https://learn.microsoft.com/exchange/management/getting-started-with-exchange-server-2013-management-pack
-https://learn.microsoft.com/exchange/management/health/exchange-2013-management-pack-health-sets
 https://learn.microsoft.com/exchange/management/health/troubleshooting-activesync-health-set
 https://learn.microsoft.com/exchange/management/health/troubleshooting-activesync-protocol-health-set
 https://learn.microsoft.com/exchange/management/health/troubleshooting-activesync-proxy-health-set
@@ -304,19 +295,14 @@ https://learn.microsoft.com/exchange/management/health/troubleshooting-um-callro
 https://learn.microsoft.com/exchange/management/health/troubleshooting-um-health-set
 https://learn.microsoft.com/exchange/management/health/troubleshooting-um-protocol-health-set
 https://learn.microsoft.com/exchange/management/health/troubleshooting-userthrottling-health-set
-https://learn.microsoft.com/exchange/management/import-the-exchange-server-2013-management-pack
 https://learn.microsoft.com/exchange/management/procedures-related-to-deployment
 https://learn.microsoft.com/exchange/management/procedures-related-to-post-deployment-operation
-https://learn.microsoft.com/exchange/management/understanding-how-exchange-server-2013-management-pack-reports-system-health
-https://learn.microsoft.com/exchange/management/using-the-exchange-server-2013-management-pack-for-troubleshooting
 https://learn.microsoft.com/exchange/multi-geo-location/multi-geo-capabilities-in-exchange-online
 https://learn.microsoft.com/exchange/multi-geo-location/understanding-ip-address-geolocation-exchange-online-audit
 https://learn.microsoft.com/exchange/new-features/build-numbers-and-release-dates
 https://learn.microsoft.com/exchange/new-features/discontinued-features
 https://learn.microsoft.com/exchange/new-features/discontinued-features-2016
 https://learn.microsoft.com/exchange/new-features/discontinued-features-2019
-https://learn.microsoft.com/exchange/new-features/exchange-server-update-status
-https://learn.microsoft.com/exchange/new-features/exchange-server-update-tab-faq
 https://learn.microsoft.com/exchange/new-features/feature-availability
 https://learn.microsoft.com/exchange/new-features/new-features
 https://learn.microsoft.com/exchange/new-features/new-features-2016
@@ -357,7 +343,6 @@ https://learn.microsoft.com/exchange/policy-and-compliance/mail-flow-rules/condi
 https://learn.microsoft.com/exchange/policy-and-compliance/mail-flow-rules/inspect-message-attachments
 https://learn.microsoft.com/exchange/policy-and-compliance/mail-flow-rules/mail-flow-rule-procedures
 https://learn.microsoft.com/exchange/policy-and-compliance/mail-flow-rules/mail-flow-rules
-https://learn.microsoft.com/exchange/policy-and-compliance/mail-flow-rules/register-filter-pack-ifilters-with-exchange-server
 https://learn.microsoft.com/exchange/policy-and-compliance/mail-flow-rules/signatures
 https://learn.microsoft.com/exchange/policy-and-compliance/mailbox-audit-logging/enable-or-disable
 https://learn.microsoft.com/exchange/policy-and-compliance/mailbox-audit-logging/mailbox-audit-logging

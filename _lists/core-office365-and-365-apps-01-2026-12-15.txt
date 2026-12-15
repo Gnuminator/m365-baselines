@@ -14,7 +14,6 @@ https://learn.microsoft.com/microsoft-365-apps/admin-center/microsoft-365-apps-u
 https://learn.microsoft.com/microsoft-365-apps/admin-center/overview-office-customization-tool
 https://learn.microsoft.com/microsoft-365-apps/admin-center/security-update-status
 https://learn.microsoft.com/microsoft-365-apps/admin-center/update-repair
-https://learn.microsoft.com/microsoft-365-apps/best-practices/build-dynamic-lean-configuration-manager
 https://learn.microsoft.com/microsoft-365-apps/best-practices/build-dynamic-lean-universal-packages
 https://learn.microsoft.com/microsoft-365-apps/best-practices/install-options
 https://learn.microsoft.com/microsoft-365-apps/best-practices/microsoft-365-change-guide
@@ -30,7 +29,6 @@ https://learn.microsoft.com/microsoft-365-apps/deploy/accessibility-guide
 https://learn.microsoft.com/microsoft-365-apps/deploy/assess-microsoft-365-apps
 https://learn.microsoft.com/microsoft-365-apps/deploy/change-bitness
 https://learn.microsoft.com/microsoft-365-apps/deploy/deploy-microsoft-365-apps-cloud
-https://learn.microsoft.com/microsoft-365-apps/deploy/deploy-microsoft-365-apps-configuration-manager
 https://learn.microsoft.com/microsoft-365-apps/deploy/deploy-microsoft-365-apps-gcc-high-dod
 https://learn.microsoft.com/microsoft-365-apps/deploy/deploy-microsoft-365-apps-local-source
 https://learn.microsoft.com/microsoft-365-apps/deploy/deploy-microsoft-365-apps-operating-system-image
@@ -67,7 +65,6 @@ https://learn.microsoft.com/microsoft-365-apps/end-of-support/windows-server-sup
 https://learn.microsoft.com/microsoft-365-apps/group-policies/enable-open-in-desktop-group-policy
 https://learn.microsoft.com/microsoft-365-apps/insider
 https://learn.microsoft.com/microsoft-365-apps/insider/compare-channels
-https://learn.microsoft.com/microsoft-365-apps/insider/deploy/configuration-manager
 https://learn.microsoft.com/microsoft-365-apps/insider/deploy/group-policy
 https://learn.microsoft.com/microsoft-365-apps/insider/deploy/intune
 https://learn.microsoft.com/microsoft-365-apps/insider/deploy/microsoft-autoupdate
@@ -229,7 +226,6 @@ https://learn.microsoft.com/microsoft-365-apps/updates/choose-how-to-deliver-upd
 https://learn.microsoft.com/microsoft-365-apps/updates/configure-update-settings-microsoft-365-apps
 https://learn.microsoft.com/microsoft-365-apps/updates/delivery-optimization
 https://learn.microsoft.com/microsoft-365-apps/updates/end-user-update-notifications-microsoft-365-apps
-https://learn.microsoft.com/microsoft-365-apps/updates/manage-microsoft-365-apps-updates-configuration-manager
 https://learn.microsoft.com/microsoft-365-apps/updates/microsoft-guidance-on-office-build-install
 https://learn.microsoft.com/microsoft-365-apps/updates/overview-update-process-microsoft-365-apps
 https://learn.microsoft.com/microsoft-365-apps/updates/software-update-status

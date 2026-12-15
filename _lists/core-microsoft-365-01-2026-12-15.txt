@@ -223,10 +223,6 @@ https://learn.microsoft.com/microsoft-365/copilot/connectors/servicenow-tickets-
 https://learn.microsoft.com/microsoft-365/copilot/connectors/servicenow-tickets-overview
 https://learn.microsoft.com/microsoft-365/copilot/connectors/servicenow-tickets-troubleshooting
 https://learn.microsoft.com/microsoft-365/copilot/connectors/set-up-custom-federated-connectors
-https://learn.microsoft.com/microsoft-365/copilot/connectors/sharepoint-server-admin-setup
-https://learn.microsoft.com/microsoft-365/copilot/connectors/sharepoint-server-deployment
-https://learn.microsoft.com/microsoft-365/copilot/connectors/sharepoint-server-overview
-https://learn.microsoft.com/microsoft-365/copilot/connectors/sharepoint-server-troubleshooting
 https://learn.microsoft.com/microsoft-365/copilot/connectors/shortcut-story-deployment
 https://learn.microsoft.com/microsoft-365/copilot/connectors/shortcut-story-overview
 https://learn.microsoft.com/microsoft-365/copilot/connectors/shortcut-story-troubleshooting
@@ -360,8 +356,6 @@ https://learn.microsoft.com/microsoft-365/education/guide/1-reference/baseline-r
 https://learn.microsoft.com/microsoft-365/education/guide/1-reference/best-practices-storage-management
 https://learn.microsoft.com/microsoft-365/education/guide/1-reference/configure-figma-organization
 https://learn.microsoft.com/microsoft-365/education/guide/1-reference/configure-microsoft-copilot-security-education
-https://learn.microsoft.com/microsoft-365/education/guide/1-reference/deploy-exchange-server-hybrid
-https://learn.microsoft.com/microsoft-365/education/guide/1-reference/deploy-sharepoint-server-hybrid
 https://learn.microsoft.com/microsoft-365/education/guide/1-reference/design-account-strategy
 https://learn.microsoft.com/microsoft-365/education/guide/1-reference/design-credential-authentication-strategies
 https://learn.microsoft.com/microsoft-365/education/guide/1-reference/design-identity-governance
