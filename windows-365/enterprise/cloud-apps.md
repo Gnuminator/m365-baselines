@@ -1,0 +1,89 @@
+---
+source: https://learn.microsoft.com/windows-365/enterprise/cloud-apps
+read_on: 2026-12-15
+checked_on: 2026-12-15
+etag: "8ZFlmu6EVgGaY7T6UXDVGfXZZQ0="
+last_modified: Sun, 13 Dec 2026 01:50:14 GMT
+learn_updated_at: 2026-12-12T12:41:00.0000000Z
+learn_canonical: https://learn.microsoft.com/en-us/windows-365/enterprise/cloud-apps
+sha256: 00c616c9a2ce01f189019eff9ac9fbe3f7640d3ba37c936cc96ad5ded30d3eb9
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
+---
+# Windows 365 Cloud Apps
+
+Windows 365 Cloud Apps allow administrators to give users secure access to individual apps hosted on a Cloud PC, without requiring a dedicated Cloud PC for every user. Windows 365 Cloud Apps run on Windows 365 Flex Cloud PCs in Shared mode, so [Windows 365 Flex licenses](/en-us/windows-365/enterprise/windows-365-flex-license) are required to use Cloud Apps.
+
+## Prerequisites
+
+To create Cloud Apps, you need a [Windows 365 Flex license](/en-us/windows-365/enterprise/windows-365-flex-license).
+
+If you'd like to create Cloud Apps from custom applications (that is, applications that aren't preinstalled in [Windows 365 gallery images](/en-us/windows-365/enterprise/device-images)), then you can either:
+
+- Add a [custom image](/en-us/windows-365/enterprise/add-device-images)
+
+    - When you upload a [custom image](/en-us/windows-365/enterprise/add-device-images), Windows 365 Cloud Apps uses a PowerShell script to scan the Start Menu for apps. However, if your tenant imposes security policies requiring extra authentication for PowerShell, then we can't discover apps. Additionally, if your custom image isn't supported, then we can't discover apps.
+- Create an [Autopilot Device Preparation Policy](/en-us/windows-365/enterprise/autopilot-device-preparation)
+
+    - Windows 365 Cloud App support for Autopilot Device Preparation is in [public preview](/en-us/windows-365/public-preview).
+
+## Create Cloud Apps
+
+1. First, [create a new](/en-us/windows-365/enterprise/create-provisioning-policy) Windows 365 provisioning policy, and complete the following steps:
+
+    1. On the **General** tab, for **Experience**, select "Access only apps." This selection defaults the License type to Windows 365 Flex and Shared mode.
+    2. In the **Image** tab, you can view the apps available on the image that you can publish after provisioning.
+    3. In the **Configuration** tab, if you select an [Autopilot Device Preparation Policy](/en-us/windows-365/enterprise/autopilot-device-preparation), then make sure to check the box to "Prevent users from connection to Cloud PC upon installation failure or timeout." You can also enable User Experience Sync so that app settings and data are saved and applied between user sessions.
+2. Once the policy is created, the Windows 365 Flex Cloud PCs in Shared mode with experience type "Cloud App" begin provisioning in **All Cloud PCs**, and a row with status "Preparing" appears in **All Cloud Apps**. After the first Cloud PC is provisioned, the apps discovered on the Cloud PC's Start Menu will show as "Ready to publish" in **All Cloud Apps.**
+
+Note
+
+Cloud Apps support for APPX and MSIX applications in existing Cloud Apps provisioning policies requires reprovisioning. This will enable the discovery of APPX and MSIX applications. Preview of apps in image during policy creation does not currently include APPX/MSIX applications. The application will be ready to publish in the All Cloud Apps blade.
+
+## Publish and edit Cloud Apps
+
+In **All Cloud Apps**, you can publish, edit, reset, and unpublish Cloud Apps.
+
+- Publish - When you publish Cloud Apps, the app status changes from "Ready to publish" to "Publishing" to "Published." Publishing an app makes it available in Windows App to all users assigned to the provisioning policy. If the app status is "Failed," then try unpublishing and republishing again.
+- Edit - You can edit individual Cloud App details, including display name, description, command line, icon path, and icon index. The Cloud App's scope tags and assignment are inherited from the provisioning policy. The edits are published immediately to Windows App.
+- Reset - You can reset the Cloud App's details to its original discovered state.
+- Unpublish - When you unpublish Cloud Apps, the app status changes from "Published" to "Ready to publish," and the app is no longer available in Windows App. App details are also reset.
+
+## Add Cloud Apps from file path
+
+In **All Cloud Apps**, you can manually add Cloud Apps by specifying a file path.
+
+- Add from file path - When you add a Cloud App from file path, you can enter the file path, app name, display name, description, command-line parameters, icon path, and icon index of an application that exists on your Cloud PCs. This lets you publish apps that are not discovered automatically from the Start Menu, including legacy apps, and apps that require custom launch parameters.
+- Validate - If the file path or the icon path is invalid, a failed status is shown on the Cloud App so you can correct the app details and republish.
+- Edit - You can edit Cloud Apps added from file path, including the file path, app name, display name, description, command line, icon path, and icon index. After editing, review and publish the Cloud App so the updated details are available to users.
+- Delete - You can delete Cloud Apps added from file path. When deleted, the app is removed from All Cloud Apps and is no longer available for publishing or launching in Windows App. Published apps will disappear from the Windows App.
+
+If Cloud PCs from a provisioning policy are reprovisioned, all the apps will be re-discovered and republished. For Cloud Apps added from file path, they will also be re-validated and republished.
+
+## Delete Cloud Apps
+
+To delete Cloud Apps, you need to delete the Cloud App provisioning policy assignment or the user group assigned to the policy.
+
+## Manage Cloud Apps and Cloud PCs
+
+Since Cloud Apps run on [Windows 365 Flex Cloud PCs in Shared mode](/en-us/windows-365/enterprise/introduction-windows-365-flex), the same management and end-user experiences that apply to Windows 365 Flex shared Cloud PCs also apply to Cloud Apps. For example:
+
+- The number of concurrent Windows 365 Cloud App sessions supported by a provisioning policy depends on the number of fully provisioned Flex Cloud PCs in shared mode available in that policy. Each Cloud PC supports one connected user at a time and requires a Windows 365 Flex license. To access a Cloud App, a user must have an available Cloud PC associated with their Cloud Apps assignment. Cloud PCs in other provisioning policies that the user cannot access are not available for their sessions, even when those Cloud PCs are idle. You can monitor concurrent usage with the [Connected Windows 365 Flex Cloud PCs report](/en-us/windows-365/enterprise/report-connected-windows-365-flex-cloud-pcs).
+- All settings applied to the underlying Windows 365 Flex Cloud PCs, such as [redirections](/en-us/windows-365/enterprise/manage-rdp-device-redirections) or [idle timeout settings](/en-us/windows-365/enterprise/windows-365-flex-cloud-pc-session-time-limits), also apply to Cloud Apps.
+
+## Connect to Cloud Apps
+
+End-users access published apps through [Windows App](/en-us/windows-365/end-user-access-cloud-pc). Published apps can also open other apps that are on the Cloud PC. For example, Microsoft Outlook as a Cloud App can launch Microsoft Edge via embedded links in emails, even if Microsoft Edge isn't published as a Cloud App. To fully control access to apps, use [Application Control for Windows](/en-us/windows/security/application-security/application-control/app-control-for-business/appcontrol).
+
+If Cloud PCs are running supported versions of Windows (Windows 11 Enterprise, version 24H2, or version 22H2 or 23H2 with the [2024-07 Cumulative Update for Windows 11 (KB5040442)](https://support.microsoft.com/kb/KB5040442) or later installed.), then Cloud Apps automatically launch OneDrive.
+
+## Enable enhanced user experiences in Cloud Apps
+
+Enhanced user experiences for Cloud Apps is now available. Enhancements include improved support for Windows Snap and full-screen mode, better DPI handling, and refined visuals like borders, shadows, and theme integration in Windows OS. To learn how to enable for Cloud Apps, see [RemoteApp enhancements](/en-us/azure/virtual-desktop/remoteapp-enhancements).
+
+## Troubleshooting
+
+- If Cloud PCs fail to provision, then see [Troubleshoot provisioning errors](/en-us/troubleshoot/windows-365/provisioning-errors).
+- If Autopilot device preparation fails to install applications, then see [Autopilot device preparation monitoring](/en-us/autopilot/device-preparation/tutorial/automatic/automatic-monitor) or [Autopilot device preparation known issues](/en-us/autopilot/device-preparation/known-issues).
+- If Cloud PCs provision successfully and Autopilot device preparation succeeds, but Intune apps don't appear in Cloud Apps, then make sure the policy configuration option "Prevent users from connection to Cloud PC upon installation failure or timeout" is selected.
+- If Cloud PCs provision successfully, but Cloud App status is stuck in "Preparing," then try bulk reprovisioning the policy. Alternatively, if that doesn't work, then try deleting and re-creating the Cloud App policy assignment.

@@ -1,0 +1,66 @@
+---
+source: https://learn.microsoft.com/windows-365/enterprise/windows-app-settings
+read_on: 2026-12-15
+checked_on: 2026-12-15
+etag: "gHVOy3eWX/i4w2scyAWqIWAn8Zs="
+last_modified: Wed, 09 Dec 2026 02:07:44 GMT
+learn_updated_at: 2026-12-09T00:51:00.0000000Z
+learn_canonical: https://learn.microsoft.com/en-us/windows-365/enterprise/windows-app-settings
+sha256: 07f6e7304a3c16f83fdd4231be61be74c7224bbc3331626e44c27f20241c9053
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
+---
+# Windows App settings (Preview)
+
+This settings object allows IT administrators the ability to customize options for users of the [Windows App](/en-us/windows-app/get-started-connect-devices-desktops-apps?tabs=windows-avd%2Cwindows-w365%2Cwindows-devbox%2Cmacos-rds%2Cmacos-pc&amp;pivots=azure-virtual-desktop). Windows App settings support targeting to user groups or all users.
+
+The **Windows App settings** page lets IT administrators manage the following settings for the user:
+
+- **Enable users to reset their Cloud PC:** Enabling this setting will allow targeted users to reprovision their Cloud PC from within the Windows 365 app and web app.
+- **Allow users to initiate a Restore:** Allow user to initiate restore service.
+- **Allow users to initiate Disaster Recovery Plus service:** Protect Cloud PCs during regional outages. Learn more about optional [Business Continuity and Disaster Recovery](/en-us/windows-365/enterprise/disaster-recovery-plus).
+- **Enable users to provision new Cloud PC instances:** Enabling this setting will allow targeted users to provision their Reserve Cloud PC from within the Windows 365 app and web app.
+
+Note
+
+Use Windows App settings to configure Enable users to reset their Cloud PC and Allow users to initiate a Restore. **User settings (legacy)** policies can no longer be created or edited. Existing policies continue to apply. To change any of these settings currently managed through a User settings (legacy) policy, configure them in Windows App settings.
+
+Note
+
+Applicable only to user groups assigned to Windows 365 Enterprise, Windows 365 Flex Dedicated, and Windows 365 Reserve provisioning policies.
+
+## Add a new setting
+
+1. Sign in to the [Microsoft Intune admin center](https://go.microsoft.com/fwlink/?linkid=2109431), select **Devices** &gt; **Cloud PC Settings** (under **Manage Windows 365 Cloud PCs**).
+2. Click on **Create** and select **Windows App settings** from the dropdown.
+3. Enter a **Name** for the setting and include a **Description** (optional).
+4. On the **Configuration settings** tab, select **Enable** or **Disable** for any of the settings you would like to configure. For any settings you do not want to configure, you can leave them as their default state of **Not configured**.
+5. Add any **Scope tags** you would like to configure. To learn more about scope tags, go [here](/en-us/intune/intune-service/fundamentals/scope-tags).
+6. Under **Assignments**, choose **Add groups** or **Add all users**.
+7. Under **Select groups to include**, choose a group of users to get the settings &gt; **Select**.
+8. Select **Next**.
+9. On the **Review + save** page, select **Create**.
+
+    ![Screenshot that shows Windows App settings in Intune.](media/windows-app-settings/windows-app-settings.png)
+
+Note
+
+When there's a conflict between **Windows App settings** and **User settings (legacy)**, the **Windows App settings** will override **User settings (legacy)**.
+
+## Edit a Windows App setting
+
+1. Sign in to the [Microsoft Intune admin center](https://go.microsoft.com/fwlink/?linkid=2109431), select **Devices** &gt; **Cloud PC Settings** (under **Manage Windows 365 Cloud PCs**).
+2. Select the **Windows App settings** policy that you want to edit.
+3. To change the name of the policy or to turn settings on or off, select **Edit** next to **Settings**.
+4. Make any changes you want.
+5. On the **Review + Save** page, select **Update**.
+6. To edit assignments, select **Edit** next to **Assignments** &gt; **Add** **groups** to add another user group, or select **Add all users** to assign the configuration to all users. To remove existing groups, select the ellipses (**…**) &gt; **Remove**.
+7. Select **Next**.
+8. On the **Review + Save** page, select **Update**.
+
+## Delete a Windows App setting
+
+1. Sign in to the [Microsoft Intune admin center](https://go.microsoft.com/fwlink/?linkid=2109431), select **Devices** &gt; **Cloud PC Settings** (under **Manage Windows 365 Cloud PCs**).
+2. On the **Settings** page, you can view the created settings.
+3. Select the ellipses (**…**) in the row of the setting you want to delete &gt; **Delete**.
+4. Select **Yes** on the confirmation pop up to delete the setting permanently.
