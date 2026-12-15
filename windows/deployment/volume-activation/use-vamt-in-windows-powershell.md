@@ -1,0 +1,97 @@
+---
+source: https://learn.microsoft.com/windows/deployment/volume-activation/use-vamt-in-windows-powershell
+read_on: 2026-12-15
+checked_on: 2026-12-15
+etag: "WWR2CmkLaY3PqqpI/P0BqZTdm4o="
+last_modified: Sat, 05 Dec 2026 09:00:32 GMT
+learn_updated_at: 2024-08-23T10:03:00.0000000Z
+learn_canonical: https://learn.microsoft.com/en-us/windows/deployment/volume-activation/use-vamt-in-windows-powershell
+sha256: e13623373c4fd1949186a8a464505ec402e2e2a24b3ddb2d419b54574f6653f9
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
+---
+# Use VAMT in Windows PowerShell
+
+The Volume Activation Management Tool (VAMT) PowerShell cmdlets can be used to perform the same functions as the Vamt.exe command-line tool.
+
+## Configuring VAMT in Windows PowerShell
+
+### Install PowerShell 3.0
+
+VAMT PowerShell cmdlets require Windows PowerShell, which is included in Windows 10 and later. To download the latest version of PowerShell, see [Installing PowerShell on Windows](/en-us/powershell/scripting/install/installing-powershell).
+
+### Install the Windows Assessment and Deployment Kit
+
+In addition to PowerShell, you must import the VAMT PowerShell module. The module is included in the VAMT 3.0 folder after you install the [Windows Assessment and Deployment Kit (Windows ADK)](/en-us/windows-hardware/get-started/adk-install).
+
+### Prepare the VAMT PowerShell environment
+
+To open PowerShell with administrative credentials, select **Start** and enter `PowerShell` to locate the program. Right-click **Windows PowerShell**, and then select **Run as administrator**. To open PowerShell in Windows 7, select **Start**, select **All Programs**, select **Accessories**, select **Windows PowerShell**, right-click **Windows PowerShell**, and then select **Run as administrator**.
+
+Important
+
+If you are using a computer that has an 64-bit processor, select **Windows PowerShell (x86)**. VAMT PowerShell cmdlets are only supported for x86 architecture. You must use an x86 version of Windows PowerShell to import the VAMT module
+
+The x86 versions of Windows PowerShell are available in the following directories:
+
+- PowerShell: `C:\Windows\SysWOW64\WindowsPowerShell\v1.0\powershell.exe`
+- PowerShell ISE: `C:\Windows\SysWOW64\WindowsPowerShell\v1.0\powershell_ise.exe`
+
+For all supported operating systems, you can use the VAMT PowerShell module included with the Windows ADK. By default, the module is installed with the Windows ADK in the VAMT folder. Change directories to the directory where VAMT is located. For example, if the Windows ADK is installed in the default location of `C:\Program Files(x86)\Windows Kits\10`, enter:
+
+```powershell
+cd "C:\Program Files (x86)\Windows Kits\10\Assessment and Deployment Kit\VAMT3"
+```
+
+### Import the VAMT PowerShell module
+
+To import the VAMT PowerShell module, enter the following command at a PowerShell command prompt:
+
+```powershell
+Import-Module .\VAMT.psd1
+```
+
+where **Import-Module** imports a module only into the current session. To import the module into all sessions, add an **Import-Module** command to a Windows PowerShell profile. For more information about profiles, enter `get-help about_profiles`.
+
+## To get help for VAMT PowerShell cmdlets
+
+You can view all of the help sections for a VAMT PowerShell cmdlet, or you can view only the section that you're interested in. To view all of the Help content for a VAMT cmdlet, enter:
+
+```powershell
+get-help <cmdlet name> -all
+```
+
+For example, enter:
+
+```powershell
+get-help get-VamtProduct -all
+```
+
+Warning
+
+The update-help cmdlet is not supported for VAMT PowerShell cmdlets. To view online help for VAMT cmdlets, you can use the `-online` option with the `get-help` cmdlet. For more information, see [Volume Activation Management Tool (VAMT) Cmdlets in Windows PowerShell](/en-us/powershell/module/vamt).
+
+### View VAMT PowerShell help sections
+
+1. To get the syntax to use with a cmdlet, enter the following command at a PowerShell command prompt:
+
+    ```powershell
+    get-help <cmdlet name>
+    ```
+
+    For example, enter:
+
+    ```powershell
+    get-help get-VamtProduct
+    ```
+2. To see examples using a cmdlet, enter:
+
+    ```powershell
+    get-help <cmdlet name> -examples
+    ```
+
+    For example, enter:
+
+    ```powershell
+    get-help get-VamtProduct -examples
+    ```

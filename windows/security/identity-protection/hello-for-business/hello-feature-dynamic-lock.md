@@ -1,0 +1,85 @@
+---
+source: https://learn.microsoft.com/windows/security/identity-protection/hello-for-business/hello-feature-dynamic-lock
+read_on: 2026-12-15
+checked_on: 2026-12-15
+etag: "7N0wbSnsdaj6LYdD3tP3vZ6Jppw="
+last_modified: Fri, 04 Dec 2026 04:21:03 GMT
+learn_updated_at: 2026-10-08T11:38:00.0000000Z
+learn_canonical: https://learn.microsoft.com/en-us/windows/security/identity-protection/hello-for-business/hello-feature-dynamic-lock
+sha256: 557dfd968fb33bdc52818d396a437576b6e0916ddc8901d6ce35abcbae122527
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
+---
+# Dynamic lock
+
+Dynamic lock is a feature that automatically locks a Windows device when a Bluetooth paired phone signal falls below the maximum Received Signal Strength Indicator (RSSI) value. The feature makes it more difficult for someone to gain access to your device if you step away from your PC and forget to lock it.
+
+Important
+
+The dynamic lock feature only locks the device if the Bluetooth signal falls **and** the system is idle. If the system isn't idle (for example, an intruder gets access *before* the Bluetooth signal falls below the limit), the device won't lock. Therefore, the dynamic lock feature is an additional barrier. It doesn't replace the need for the user to lock the computer. It only reduces the probability of someone gaining access if the user forgets to lock it.
+
+You can configure Windows devices to use the **dynamic lock** using a Group Policy Object (GPO).
+
+1. Using the Group Policy Management Console (GPMC), scope a domain-based Group Policy to computer accounts in Active Directory.
+2. Edit the Group Policy object from Step 1.
+3. Enable the **Configure dynamic lock factors** policy setting located under **Computer Configuration** &gt; **Administrative Templates** &gt; **Windows Components** &gt; **Windows Hello for Business**.
+4. Close the Group Policy Management Editor to save the Group Policy object.
+
+    The Group Policy Editor, when the policy is enabled, creates a default signal rule policy with the following value:
+
+    ```xml
+     <rule schemaVersion="1.0">
+     <signal type="bluetooth" scenario="Dynamic Lock" classOfDevice="512" rssiMin="-10" rssiMaxDelta="-10"/>
+     </rule>
+    ```
+
+Important
+
+Microsoft recommends using the default values for this policy settings. Measurements are relative based on the varying conditions of each environment. Therefore, the same values may produce different results. Test policy settings in each environment prior to broadly deploying the setting.
+
+For this policy setting, the `type` and `scenario` attribute values are static and can't change. The `classofDevice` is configurable but Phone is the only currently supported configuration. The attribute defaults to Phone and uses the values from the following table:
+
+| Description | Value |
+| --- | --- |
+| Miscellaneous | 0 |
+| Computer | 256 |
+| Phone | 512 |
+| LAN/Network Access Point | 768 |
+| Audio/Video | 1024 |
+| Peripheral | 1280 |
+| Imaging | 1536 |
+| Wearable | 1792 |
+| Toy | 2048 |
+| Health | 2304 |
+| Uncategorized | 7936 |
+
+The `rssiMin` attribute value signal indicates the strength needed for the device to be considered *in-range*. The default value of `-10` enables a user to move about an average size office or cubicle without triggering Windows to lock the device. The `rssiMaxDelta` has a default value of `-10`, which instruct Windows to lock the device once the signal strength weakens by more than measurement of 10.
+
+RSSI measurements are relative and lower as the bluetooth signals between the two paired devices reduces. Therefore a measurement of 0 is stronger than -10, which is stronger than -60, which is an indicator the devices are moving further apart from each other.
+
+## Configure Dynamic lock with Microsoft Intune
+
+To configure Dynamic lock using Microsoft Intune, follow these steps:
+
+1. Open the Microsoft Intune admin center and navigate to Devices &gt; Windows &gt; Configuration policies.
+2. Create a new policy:
+    - Platform: Windows 10 and later
+    - Profile type: Templates - Custom
+    - Select Create
+3. Configure the profile:
+    - Name: Provide a name for the profile.
+    - Description: (Optional) Add a description.
+4. Add OMA-URI settings:
+    - Enable Dynamic lock:
+        - Name: Enable Dynamic lock
+        - Description: (Optional) This setting enables Dynamic lock
+        - OMA-URI: ./Device/Vendor/MSFT/PassportForWork/DynamicLock/DynamicLock
+        - Data type: Boolean
+        - Value: True
+    - Define the Dynamic lock signal rule:
+        - Name: Dynamic lock Signal Rule
+        - Description: (Optional) This setting configures Dynamic lock values
+        - OMA-URI: ./Device/Vendor/MSFT/PassportForWork/DynamicLock/Plugins
+        - Data type: String
+        - Value: `<rule schemaVersion="1.0"><signal type="bluetooth" scenario="Dynamic Lock" classOfDevice="512" rssiMin="-10" rssiMaxDelta="-10"/></rule>`
+5. Assign the profile to the appropriate groups.
