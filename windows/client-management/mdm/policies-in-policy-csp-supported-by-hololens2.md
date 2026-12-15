@@ -1,0 +1,175 @@
+---
+source: https://learn.microsoft.com/windows/client-management/mdm/policies-in-policy-csp-supported-by-hololens2
+read_on: 2026-12-15
+checked_on: 2026-12-15
+etag: "OSn281Y8ec90pzmqwACkQOk7ucg="
+last_modified: Sat, 05 Dec 2026 08:58:12 GMT
+learn_updated_at: 2024-09-30T05:32:00.0000000Z
+learn_canonical: https://learn.microsoft.com/en-us/windows/client-management/mdm/policies-in-policy-csp-supported-by-hololens2
+sha256: 20bbdd97df9e1ad3a2a42b3267f7fbb96cd36401aea7c16187f029d946fbecab
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
+---
+# Policies in Policy CSP supported by HoloLens 2
+
+- [Accounts/AllowMicrosoftAccountConnection](policy-csp-accounts#allowmicrosoftaccountconnection)
+- [ApplicationManagement/AllowAllTrustedApps](policy-csp-applicationmanagement#allowalltrustedapps)
+- [ApplicationManagement/AllowAppStoreAutoUpdate](policy-csp-applicationmanagement#allowappstoreautoupdate)
+- [ApplicationManagement/AllowDeveloperUnlock](policy-csp-applicationmanagement#allowdeveloperunlock)
+- [ApplicationManagement/RequirePrivateStoreOnly](policy-csp-applicationmanagement#requireprivatestoreonly)^11^
+- [ApplicationManagement/ScheduleForceRestartForUpdateFailures](policy-csp-applicationmanagement#scheduleforcerestartforupdatefailures)
+- [Authentication/AllowFastReconnect](policy-csp-authentication#allowfastreconnect)
+- [Authentication/PreferredAadTenantDomainName](policy-csp-authentication#preferredaadtenantdomainname)
+- [Bluetooth/AllowDiscoverableMode](policy-csp-bluetooth#allowdiscoverablemode)
+- [Bluetooth/LocalDeviceName](policy-csp-bluetooth#localdevicename)
+- [Browser/AllowAutofill](policy-csp-browser#allowautofill)^13^
+- [Browser/AllowCookies](policy-csp-browser#allowcookies)^13^
+- [Browser/AllowDoNotTrack](policy-csp-browser#allowdonottrack)^13^
+- [Browser/AllowPasswordManager](policy-csp-browser#allowpasswordmanager)^13^
+- [Browser/AllowPopups](policy-csp-browser#allowpopups)^13^
+- [Browser/AllowSearchSuggestionsinAddressBar](policy-csp-browser#allowsearchsuggestionsinaddressbar)^13^
+- [Browser/AllowSmartScreen](policy-csp-browser#allowsmartscreen)^13^
+- [Connectivity/AllowBluetooth](policy-csp-connectivity#allowbluetooth)
+- [Connectivity/AllowConnectedDevices](policy-csp-connectivity#allowconnecteddevices)^12^
+- [Connectivity/AllowUSBConnection](policy-csp-connectivity#allowusbconnection)
+- [DeliveryOptimization/DOCacheHost](policy-csp-deliveryoptimization#docachehost)^10^
+- [DeliveryOptimization/DOCacheHostSource](policy-csp-deliveryoptimization#docachehostsource)^10^
+- [DeliveryOptimization/DODelayCacheServerFallbackBackground](policy-csp-deliveryoptimization#dodelaycacheserverfallbackbackground)^10^
+- [DeliveryOptimization/DODelayCacheServerFallbackForeground](policy-csp-deliveryoptimization#dodelaycacheserverfallbackforeground)^10^
+- [DeliveryOptimization/DODownloadMode](policy-csp-deliveryoptimization#dodownloadmode)^10^
+- [DeliveryOptimization/DOMaxBackgroundDownloadBandwidth](policy-csp-deliveryoptimization#domaxbackgrounddownloadbandwidth)^10^
+- [DeliveryOptimization/DOMaxForegroundDownloadBandwidth](policy-csp-deliveryoptimization#domaxforegrounddownloadbandwidth)^10^
+- [DeliveryOptimization/DOPercentageMaxBackgroundBandwidth](policy-csp-deliveryoptimization#dopercentagemaxbackgroundbandwidth)^10^
+- [DeliveryOptimization/DOPercentageMaxForegroundBandwidth](policy-csp-deliveryoptimization#dopercentagemaxforegroundbandwidth)^10^
+- [DeliveryOptimization/DOSetHoursToLimitForegroundDownloadBandwidth](policy-csp-deliveryoptimization#dosethourstolimitforegrounddownloadbandwidth)^10^
+- [DeliveryOptimization/DOSetHoursToLimitBackgroundDownloadBandwidth](policy-csp-deliveryoptimization#dosethourstolimitbackgrounddownloadbandwidth)^10^
+- [DeliveryOptimization/DOSetHoursToLimitBackgroundDownloadBandwidth](policy-csp-deliveryoptimization#dosethourstolimitbackgrounddownloadbandwidth)^10^
+- [Device/{TenantId}/Policies/EnableWindowsHelloProvisioningForSecurityKeys](passportforwork-csp#devicetenantidpoliciesenablewindowshelloprovisioningforsecuritykeys)^12^
+- [DeviceInstallation/AllowInstallationOfMatchingDeviceIDs](policy-csp-deviceinstallation#allowinstallationofmatchingdeviceids)^12^
+- [DeviceInstallation/DeviceInstall_Removable_Deny](policy-csp-admx-deviceinstallation#deviceinstall_removable_deny)^12^
+- [DeviceInstallation/EnableInstallationPolicyLayering](policy-csp-deviceinstallation#enableinstallationpolicylayering)^12^
+- [DeviceLock/AllowIdleReturnWithoutPassword](policy-csp-devicelock#allowidlereturnwithoutpassword)
+- [DeviceLock/AllowSimpleDevicePassword](policy-csp-devicelock#allowsimpledevicepassword)
+- [DeviceLock/AlphanumericDevicePasswordRequired](policy-csp-devicelock#alphanumericdevicepasswordrequired)
+- [DeviceLock/DevicePasswordEnabled](policy-csp-devicelock#devicepasswordenabled)
+- [DeviceLock/DevicePasswordExpiration](policy-csp-devicelock#devicepasswordexpiration)
+- [DeviceLock/DevicePasswordHistory](policy-csp-devicelock#devicepasswordhistory)
+- [DeviceLock/MaxDevicePasswordFailedAttempts](policy-csp-devicelock#maxdevicepasswordfailedattempts)
+- [DeviceLock/MaxInactivityTimeDeviceLock](policy-csp-devicelock#maxinactivitytimedevicelock)
+- [DeviceLock/MinDevicePasswordComplexCharacters](policy-csp-devicelock#mindevicepasswordcomplexcharacters)
+- [DeviceLock/MinDevicePasswordLength](policy-csp-devicelock#mindevicepasswordlength)
+- [Experience/AllowCortana](policy-csp-experience#allowcortana)
+- [Experience/AllowManualMDMUnenrollment](policy-csp-experience#allowmanualmdmunenrollment)
+- [MixedReality/AADGroupMembershipCacheValidityInDays](policy-csp-mixedreality#aadgroupmembershipcachevalidityindays)^9^
+- [MixedReality/AllowCaptivePortalBeforeLogon](policy-csp-mixedreality#allowcaptiveportalbeforelogon)^12^
+- [MixedReality/AllowLaunchUriInSingleAppKiosk](policy-csp-mixedreality#allowlaunchuriinsingleappkiosk)^10^
+- [MixedReality/AutoLogonUser](policy-csp-mixedreality#autologonuser)^11^
+- [MixedReality/BrightnessButtonDisabled](policy-csp-mixedreality#brightnessbuttondisabled)^9^
+- [MixedReality/ConfigureMovingPlatform](policy-csp-mixedreality#configuremovingplatform)^\*[Feb. 2022 Servicing release](/en-us/hololens/hololens-release-notes#windows-holographic-version-21h2---february-2022-update)^
+- [MixedReality/ConfigureNtpClient](policy-csp-mixedreality#configurentpclient)^12^
+- [MixedReality/DisallowNetworkConnectivityPassivePolling](policy-csp-mixedreality#disallownetworkconnectivitypassivepolling)^12^
+- [MixedReality/EnableStartMenuWristTap](policy-csp-mixedreality#enablestartmenuwristtap)^12^
+- [MixedReality/EnableStartMenuSingleHandGesture](policy-csp-mixedreality#enablestartmenusinglehandgesture)^12^
+- [MixedReality/EnableStartMenuVoiceCommand](policy-csp-mixedreality#enablestartmenuvoicecommand)^12^
+- [MixedReality/FallbackDiagnostics](policy-csp-mixedreality#fallbackdiagnostics)^9^
+- [MixedReality/ManualDownDirectionDisabled](policy-csp-mixedreality#manualdowndirectiondisabled)^\*[Feb. 2022 Servicing release](/en-us/hololens/hololens-release-notes#windows-holographic-version-21h2---february-2022-update)^
+- [MixedReality/MicrophoneDisabled](policy-csp-mixedreality#microphonedisabled)^9^
+- [MixedReality/NtpClientEnabled](policy-csp-mixedreality#ntpclientenabled)^12^
+- [MixedReality/PreferLogonAsOtherUser](policy-csp-mixedreality#preferlogonasotheruser)^12^
+- [MixedReality/SkipCalibrationDuringSetup](policy-csp-mixedreality#skipcalibrationduringsetup)^12^
+- [MixedReality/SkipTrainingDuringSetup](policy-csp-mixedreality#skiptrainingduringsetup)^12^
+- [MixedReality/RequireStartIconHold](policy-csp-mixedreality#requirestarticonhold)^12^
+- [MixedReality/RequireStartIconVisible](policy-csp-mixedreality#requirestarticonvisible)^12^
+- [MixedReality/VisitorAutoLogon](policy-csp-mixedreality#visitorautologon)^10^
+- [MixedReality/VolumeButtonDisabled](policy-csp-mixedreality#volumebuttondisabled)^9^
+- [Power/DisplayOffTimeoutOnBattery](policy-csp-power#displayofftimeoutonbattery)^9, 14^
+- [Power/DisplayOffTimeoutPluggedIn](policy-csp-power#displayofftimeoutpluggedin)^9, 14^
+- [Power/EnergySaverBatteryThresholdOnBattery](policy-csp-power#energysaverbatterythresholdonbattery)^9, 14^
+- [Power/EnergySaverBatteryThresholdPluggedIn](policy-csp-power#energysaverbatterythresholdpluggedin)^9, 14^
+- [Power/StandbyTimeoutOnBattery](policy-csp-power#standbytimeoutonbattery)^9, 14^
+- [Power/StandbyTimeoutPluggedIn](policy-csp-power#standbytimeoutpluggedin)^9, 14^
+- [Privacy/AllowInputPersonalization](policy-csp-privacy#allowinputpersonalization)
+- [Privacy/LetAppsAccessAccountInfo](policy-csp-privacy#letappsaccessaccountinfo)
+- [Privacy/LetAppsAccessAccountInfo_ForceAllowTheseApps](policy-csp-privacy#letappsaccessaccountinfo_forceallowtheseapps)
+- [Privacy/LetAppsAccessAccountInfo_ForceDenyTheseApps](policy-csp-privacy#letappsaccessaccountinfo_forcedenytheseapps)
+- [Privacy/LetAppsAccessAccountInfo_UserInControlOfTheseApps](policy-csp-privacy#letappsaccessaccountinfo_userincontroloftheseapps)
+- [Privacy/LetAppsAccessBackgroundSpatialPerception](policy-csp-privacy#letappsaccessbackgroundspatialperception)
+- [Privacy/LetAppsAccessBackgroundSpatialPerception_ForceAllowTheseApps](policy-csp-privacy#letappsaccessbackgroundspatialperception_forceallowtheseapps)
+- [Privacy/LetAppsAccessBackgroundSpatialPerception_ForceDenyTheseApps](policy-csp-privacy#letappsaccessbackgroundspatialperception_forcedenytheseapps)
+- [Privacy/LetAppsAccessBackgroundSpatialPerception_UserInControlOfTheseApps](policy-csp-privacy#letappsaccessbackgroundspatialperception_userincontroloftheseapps)
+- [Privacy/LetAppsAccessCamera](policy-csp-privacy#letappsaccesscamera)
+- [Privacy/LetAppsAccessCamera_ForceAllowTheseApps](policy-csp-privacy#letappsaccesscamera_forceallowtheseapps)^8^
+- [Privacy/LetAppsAccessCamera_ForceDenyTheseApps](policy-csp-privacy#letappsaccesscamera_forcedenytheseapps)^8^
+- [Privacy/LetAppsAccessCamera_UserInControlOfTheseApps](policy-csp-privacy#letappsaccesscamera_userincontroloftheseapps)^8^
+- [Privacy/LetAppsAccessGazeInput](policy-csp-privacy#letappsaccessgazeinput)^8^
+- [Privacy/LetAppsAccessGazeInput_ForceAllowTheseApps](policy-csp-privacy#letappsaccessgazeinput_forceallowtheseapps)^8^
+- [Privacy/LetAppsAccessGazeInput_ForceDenyTheseApps](policy-csp-privacy#letappsaccessgazeinput_forcedenytheseapps)^8^
+- [Privacy/LetAppsAccessGazeInput_UserInControlOfTheseApps](policy-csp-privacy#letappsaccessgazeinput_userincontroloftheseapps)^8^
+- [Privacy/LetAppsAccessLocation](policy-csp-privacy#letappsaccesslocation)
+- [Privacy/LetAppsAccessLocation_ForceAllowTheseApps](policy-csp-privacy#letappsaccesslocation_forceallowtheseapps)^12^
+- [Privacy/LetAppsAccessLocation_ForceDenyTheseApps](policy-csp-privacy#letappsaccesslocation_forcedenytheseapps)^12^
+- [Privacy/LetAppsAccessLocation_UserInControlOfTheseApps](policy-csp-privacy#letappsaccesslocation_userincontroloftheseapps)^12^
+- [Privacy/LetAppsAccessMicrophone](policy-csp-privacy#letappsaccessmicrophone)
+- [Privacy/LetAppsAccessMicrophone_ForceAllowTheseApps](policy-csp-privacy#letappsaccessmicrophone_forceallowtheseapps)^8^
+- [Privacy/LetAppsAccessMicrophone_ForceDenyTheseApps](policy-csp-privacy#letappsaccessmicrophone_forcedenytheseapps)^8^
+- [Privacy/LetAppsAccessMicrophone_UserInControlOfTheseApps](policy-csp-privacy#letappsaccessmicrophone_userincontroloftheseapps)^8^
+- [Search/AllowSearchToUseLocation](policy-csp-search#allowsearchtouselocation)
+- [Security/AllowAddProvisioningPackage](policy-csp-security#allowaddprovisioningpackage)^9^
+- [Security/AllowRemoveProvisioningPackage](policy-csp-security#allowremoveprovisioningpackage)^9^
+- [Settings/AllowDateTime](policy-csp-settings#allowdatetime)
+- [Settings/AllowVPN](policy-csp-settings#allowvpn)
+- [Settings/PageVisibilityList](policy-csp-settings#pagevisibilitylist)^9^
+- [Speech/AllowSpeechModelUpdate](policy-csp-speech#allowspeechmodelupdate)
+- [Storage/AllowStorageSenseGlobal](policy-csp-storage#allowstoragesenseglobal)^12^
+- [Storage/AllowStorageSenseTemporaryFilesCleanup](policy-csp-storage#allowstoragesensetemporaryfilescleanup)^12^
+- [Storage/ConfigStorageSenseCloudContentDehydrationThreshold](policy-csp-storage#configstoragesensecloudcontentdehydrationthreshold)^12^
+- [Storage/ConfigStorageSenseDownloadsCleanupThreshold](policy-csp-storage#configstoragesensedownloadscleanupthreshold)^12^
+- [Storage/ConfigStorageSenseGlobalCadence](policy-csp-storage#configstoragesenseglobalcadence)^12^
+- [System/AllowLocation](policy-csp-system#allowlocation)
+- [System/AllowStorageCard](policy-csp-system#allowstoragecard)
+- [System/AllowTelemetry](policy-csp-system#allowtelemetry)
+- [System/ConfigureTelemetryOptInSettingsUx](policy-csp-system#configuretelemetryoptinsettingsux)^12^
+- [System/DisableDeviceDelete](policy-csp-system#disabledevicedelete)^12^
+- [TimeLanguageSettings/ConfigureTimeZone](policy-csp-timelanguagesettings#configuretimezone)^9^
+- [Update/ActiveHoursEnd](policy-csp-update#activehoursend)^9^
+- [Update/ActiveHoursMaxRange](policy-csp-update#activehoursmaxrange)^9^
+- [Update/ActiveHoursStart](policy-csp-update#activehoursstart)^9^
+- [Update/AllowAutoUpdate](policy-csp-update#allowautoupdate)
+- [Update/AllowUpdateService](policy-csp-update#allowupdateservice)
+- [Update/AutoRestartNotificationSchedule](policy-csp-update#autorestartnotificationschedule)^11^
+- [Update/AutoRestartRequiredNotificationDismissal](policy-csp-update#autorestartrequirednotificationdismissal)^11^
+- [Update/BranchReadinessLevel](policy-csp-update#branchreadinesslevel)
+- [Update/ConfigureDeadlineForFeatureUpdates](policy-csp-update#configuredeadlineforfeatureupdates)^11^
+- [Update/ConfigureDeadlineForQualityUpdates](policy-csp-update#configuredeadlineforqualityupdates)^11^
+- [Update/ConfigureDeadlineGracePeriod](policy-csp-update#configuredeadlinegraceperiod)^11^
+- [Update/DeferFeatureUpdatesPeriodInDays](policy-csp-update#deferfeatureupdatesperiodindays)
+- [Update/DeferQualityUpdatesPeriodInDays](policy-csp-update#deferqualityupdatesperiodindays)
+- [Update/ManagePreviewBuilds](policy-csp-update#managepreviewbuilds)
+- [Update/PauseFeatureUpdates](policy-csp-update#pausefeatureupdates)
+- [Update/PauseQualityUpdates](policy-csp-update#pausequalityupdates)
+- [Update/ScheduledInstallDay](policy-csp-update#scheduledinstallday)
+- [Update/ScheduledInstallTime](policy-csp-update#scheduledinstalltime)
+- [Update/ScheduleImminentRestartWarning](policy-csp-update#scheduleimminentrestartwarning)^11^
+- [Update/ScheduleRestartWarning](policy-csp-update#schedulerestartwarning)^11^
+- [Update/SetDisablePauseUXAccess](policy-csp-update#setdisablepauseuxaccess)
+- [Update/UpdateNotificationLevel](policy-csp-update#updatenotificationlevel)^11^
+- [Wifi/AllowManualWiFiConfiguration](policy-csp-wifi#allowmanualwificonfiguration)
+- [Wifi/AllowWiFi](policy-csp-wifi#allowwifi)^8^
+
+Footnotes:
+
+- 1 - Available in Windows 10, version 1607.
+- 2 - Available in Windows 10, version 1703.
+- 3 - Available in Windows 10, version 1709.
+- 4 - Available in Windows 10, version 1803.
+- 5 - Available in Windows 10, version 1809.
+- 6 - Available in Windows 10, version 1903.
+- 7 - Available in Windows 10, version 1909.
+- 8 - Available in Windows 10, version 2004.
+- 9 - Available in [Windows Holographic, version 20H2](/en-us/hololens/hololens-release-notes-2004#windows-holographic-version-20h2)
+- 10 - Available in [Windows Holographic, version 21H1](/en-us/hololens/hololens-release-notes#windows-holographic-version-21h1)
+- 11 - Available in [Windows Holographic, version 21H2](/en-us/hololens/hololens-release-notes#windows-holographic-version-21h2)
+- 12 - Available in [Windows Holographic, version 22H2](/en-us/hololens/hololens-release-notes#windows-holographic-version-22h2)
+- 13 - Refer to [Configuring Policy Settings for the New Microsoft Edge](/en-us/hololens/hololens-new-edge#configuring-policy-settings-for-the-new-microsoft-edge)
+- 14 - Refer to [New Power Policies for Hololens 2](/en-us/hololens/hololens-release-notes-2004#new-power-policies-for-hololens-2)
+- Insider - Available in our current [HoloLens Insider builds](/en-us/hololens/hololens-insider).
