@@ -1,0 +1,4 @@
+https://learn.microsoft.com/intune/copilot/agents/change-review-agent
+https://learn.microsoft.com/intune/copilot/agents/device-offboarding-agent
+https://learn.microsoft.com/intune/copilot/agents/policy-configuration-agent
+https://learn.microsoft.com/intune/copilot/agents/manage-policy-configuration-agent
