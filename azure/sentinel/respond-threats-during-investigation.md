@@ -1,0 +1,64 @@
+---
+source: https://learn.microsoft.com/azure/sentinel/respond-threats-during-investigation
+read_on: 2026-12-15
+checked_on: 2026-12-15
+etag: "PoFVhzN1LusRFE0LyaO3vzATsm8="
+last_modified: Sat, 05 Dec 2026 09:20:30 GMT
+learn_updated_at: 2026-12-05T08:32:00.0000000Z
+learn_canonical: https://learn.microsoft.com/en-us/azure/sentinel/respond-threats-during-investigation
+sha256: dd6fdefc5db6f70b4386034cc4ab60fa7d33306223fe63584e6fce914ee1f1cb
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
+---
+# Respond to Threat Actors During Investigations and Threat Hunts in Microsoft Sentinel
+
+This article shows you how to take response actions against threat actors on the spot, during the course of an incident investigation or threat hunt, without pivoting or context switching out of the investigation or hunt. You accomplish this using playbooks based on the new entity trigger.
+
+The entity trigger currently supports the following entity types:
+
+- [Account entity reference](entities-reference#account)
+- [Host entity reference](entities-reference#host)
+- [IP address entity reference](entities-reference#ip)
+- [URL entity reference](entities-reference#url)
+- [DNS entity reference](entities-reference#dns-resolution)
+- [File hash entity reference](entities-reference#file-hash)
+
+Important
+
+The **entity trigger** is currently in **PREVIEW**. See the [Supplemental Terms of Use for Microsoft Azure Previews](https://azure.microsoft.com/support/legal/preview-supplemental-terms/) for additional legal terms that apply to Azure features that are in beta, preview, or otherwise not yet released into general availability.
+
+## Run playbooks with the entity trigger
+
+When you're investigating an incident, and you determine that a given entity - a user account, a host, an IP address, a file, and so on - represents a threat, you can take immediate remediation actions on that threat by running a playbook on-demand. You can do likewise if you encounter suspicious entities while proactively hunting for threats outside the context of incidents.
+
+1. Select the entity in whichever context you encounter it, and choose the appropriate means to run a playbook, as follows:
+
+    - In the **Entities** widget on an incident's **Overview tab** in the [new incident details page](investigate-incidents#explore-the-incidents-entities) (now in Preview), or in its [**Entities tab**](investigate-incidents#entities-tab), choose an entity from the list, select the three dots next to the entity, and select **Run playbook (Preview)** from the pop-up menu.
+
+        ![Screenshot of incident details page.](media/respond-threats-during-investigation/incident-details-overview.png)
+
+        ![Screenshot of entities tab on incident details page.](media/respond-threats-during-investigation/entities-tab.png)
+    - In an incident's **Entities** tab, choose the entity from the list and select the **Run playbook (Preview)** link at the end of its line in the list.
+
+        ![Screenshot of selecting entity from incident details page to run a playbook on it.](media/respond-threats-during-investigation/incident-details-page.png)
+    - From the **Investigation graph**, select an entity and select the **Run playbook (Preview)** button in the entity side panel.
+
+        ![Screenshot of selecting an entity from the investigation graph to run a playbook on it.](media/respond-threats-during-investigation/investigation-graph.png)
+    - From the **Entity behavior** page, select an entity. From the resulting entity page, select the **Run playbook (Preview)** button in the left-hand panel.
+
+        ![Screenshot of selecting an entity from the entity behavior page to run a playbook on it.](media/respond-threats-during-investigation/entity-behavior-page.png)
+
+        ![Screenshot of the selected entity page to run a playbook on an entity.](media/respond-threats-during-investigation/entity-page.png)
+2. Selecting **Run playbook (Preview)** from any of the views described in step 1 opens the **Run playbook on *&lt;entity type&gt;*** panel.
+
+    ![Screenshot of Run playbook on entity panel.](media/respond-threats-during-investigation/run-playbook-on-entity.png)
+
+    In the **Run playbook on *&lt;entity type&gt;*** panel, you'll see two tabs: **Playbooks** and **Runs**.
+3. In the **Playbooks** tab, you'll see a list of all the playbooks that you have access to and that use the **Microsoft Sentinel Entity** trigger for the selected entity type (for example, user accounts). Select the **Run** button for the playbook you want to run it immediately.
+
+    If you don't see the playbook you want to run in the list, it means Microsoft Sentinel doesn't have permissions to run playbooks in that resource group.
+
+    To grant those permissions, select **Settings &gt; Settings &gt; Playbooks permissions &gt; Configure permissions**. In the **Manage permissions** panel, mark the check boxes of the resource groups containing the playbooks you want to run, and select **Apply**.
+
+    For more information, see [Extra permissions required for Microsoft Sentinel to run playbooks](automation/automate-responses-with-playbooks#extra-permissions-required-for-microsoft-sentinel-to-run-playbooks).
+4. You can audit the activity of your entity-trigger playbooks in the **Runs** tab. You'll see a list of all the times any playbook has been run on the entity you selected. It might take a few seconds for any just-completed run to appear in this list. Selecting a specific run will open the full run log in Azure Logic Apps.
