@@ -1,0 +1,9 @@
+https://learn.microsoft.com/windows-server/identity/laps/laps-scenarios-windows-server-active-directory
+https://learn.microsoft.com/windows-server/identity/laps/laps-concepts-account-management-modes
+https://learn.microsoft.com/windows-server/identity/laps/laps-faq
+https://learn.microsoft.com/windows-server/identity/laps/laps-technical-reference
+https://learn.microsoft.com/windows-server/identity/laps/laps-management-event-log
+https://learn.microsoft.com/windows-server/identity/laps/laps-concepts-passwords-passphrases
+https://learn.microsoft.com/windows-server/identity/laps/laps-scenarios-azure-active-directory
+https://learn.microsoft.com/windows-server/identity/laps/laps-management-user-interface
+https://learn.microsoft.com/windows-server/identity/laps/laps-management-powershell
