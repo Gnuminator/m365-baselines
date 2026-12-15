@@ -1,0 +1,3 @@
+https://learn.microsoft.com/azure/azure-monitor/fundamentals/activity-log
+https://learn.microsoft.com/azure/azure-monitor/logs/create-custom-table
+https://learn.microsoft.com/azure/azure-monitor/data-collection/diagnostic-settings-policy
