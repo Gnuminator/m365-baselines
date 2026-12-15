@@ -1,0 +1,108 @@
+---
+source: https://learn.microsoft.com/purview/abap-functions-deployment-guide
+read_on: 2026-12-15
+checked_on: 2026-12-15
+etag: "fmuTYAa+zOmzvFlHeZVgxdkxQGo="
+last_modified: Tue, 08 Dec 2026 23:38:04 GMT
+learn_updated_at: 2026-12-08T23:32:00.0000000Z
+learn_canonical: https://learn.microsoft.com/en-us/purview/abap-functions-deployment-guide
+sha256: 8a62a2486e255ef8b3f1ffcd08e1f0f876840539f697b101451892685750875c
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
+---
+# SAP ABAP function module deployment guide - Microsoft Purview
+
+Important
+
+**Retirement of Microsoft Purview data governance capabilities only**
+
+Microsoft Purview Unified Catalog and classic Microsoft Purview data governance capabilities (formerly Azure Purview) are being retired. **Microsoft Purview as a whole is not being retired. Microsoft Purview data security and compliance capabilities are not affected by this announcement, and Microsoft will continue investing in them.**
+
+Microsoft is consolidating its **data governance** capabilities in Microsoft Fabric. New Microsoft Purview data governance accounts can no longer be created, and existing data governance capabilities will remain in maintenance mode through November 12, 2027.
+
+For retirement timelines, transition guidance, and recommended next steps, see the [Microsoft Purview data governance retirement announcement](https://aka.ms/DG-Deprecation).
+
+When you scan [SAP ECC](register-scan-sapecc-source), [SAP S/4HANA](register-scan-saps4hana-source), and [SAP BW](register-scan-sap-bw) sources in Microsoft Purview, you need to create the dependent ABAP function module in your SAP server. Microsoft Purview invokes this function module to extract the metadata from your SAP system during scan.
+
+This article describes the steps required to deploy this module.
+
+Note
+
+The following instructions were compiled based on the SAP GUI v. 7.2.
+
+## Prerequisites
+
+Download the SAP ABAP function module source code from the Microsoft Purview governance portal. After you register a source for [SAP ECC](register-scan-sapecc-source), [SAP S/4HANA](register-scan-saps4hana-source), or [SAP BW](register-scan-sap-bw), you can find a download link on top as shown in the following image. You can also see the link when you create a new scan or edit a scan. To download this code, you need to have Data Source Administrator permissions on the root collection in your data map.
+
+![Screenshot that shows the download link for the ABAP function module source code from the Microsoft Purview governance portal.](media/abap-functions-deployment-guide/download-abap-code.png)
+
+## Deploy the module
+
+Follow the instructions to deploy a module.
+
+### Create a package
+
+This step is optional, and an existing package can be used.
+
+1. Sign in to the SAP server and open **Object Navigator** (SE80 transaction).
+2. Select **Package** from the list and enter a name for the new package. For example, use **Z\_MITI**. Then select **Display**.
+3. In the **Create Package** window, select **Yes**. In the **Package Builder: Create Package** window, enter a value in the **Short Description** box. Select the **Continue** icon.
+4. In the **Prompt for local Workbench request** window, select **Own Requests**. Select the **development** request.
+
+### Create a function group
+
+1. In **Object Navigator**, select **Function Group** from the list and enter a name in the input box. For example, use **Z\_MITI\_FGROUP**. Select the **View** icon.
+2. In the **Create Object** window, select **yes** to create a new function group.
+3. Enter a description in the **Short Text** box and select **Save**.
+4. Select a package that was prepared in the **Create a Package** step, and select **Save**.
+5. Confirm a request by selecting **Continue**.
+6. Activate the function group.
+
+### Create the ABAP function module
+
+1. After the function group is created, select it.
+2. Select and hold (or right-click) the function group name in the repository browser. Select **Create** and then select **Function Module**.
+3. In the **Function module** box, enter **Z\_MITI\_DOWNLOAD** in case of SAP ECC or S/4HANA and **Z\_MITI\_BW\_DOWNLOAD** in case of SAP BW. Enter a description in the **Short Text** box.
+
+After the module is created, specify the following information:
+
+1. Go to the **Attributes** tab.
+2. Under **Processing Type**, select **Remote-Enabled Module**.
+
+    ![Screenshot that shows registering the sources option as Remote-Enabled Module.](media/abap-functions-deployment-guide/processing-type.png)
+3. Go to the **Source code** tab. There are two ways to deploy code for the function:
+
+    1. On the main menu, upload the text file you downloaded from the Microsoft Purview governance portal as described in Prerequisites. To do so, select **Utilities** &gt; **More Utilities** &gt; **Upload/Download** &gt; **Upload**.
+    2. Alternatively, open the file and copy and paste the contents in the **Source code** area.
+4. Go to the **Import** tab and create the following parameters:
+
+    1. *P\_AREA TYPE DD02L-TABNAME* (**Optional** = True)
+    2. *P\_LOCAL\_PATH TYPE STRING* (**Optional** = True)
+    3. *P\_LANGUAGE TYPE L001TAB-DATA DEFAULT 'E'*
+    4. *ROWSKIPS TYPE SO\_INT DEFAULT 0*
+    5. *ROWCOUNT TYPE SO\_INT DEFAULT 0*
+
+    Note
+
+    Select the **Pass Value** checkbox for all the parameters.
+
+    ![Screenshot that shows registering the sources option as Import parameters.](media/abap-functions-deployment-guide/import.png)
+5. Go to the **Tables** tab and define *EXPORT\_TABLE LIKE TAB512*.
+
+    ![Screenshot that shows the Tables tab.](media/abap-functions-deployment-guide/export-table.png)
+6. Go to the **Exceptions** tab and define the exception *E\_EXP\_GUI\_DOWNLOADFAILED*.
+
+    ![Screenshot that shows the Exceptions tab.](media/abap-functions-deployment-guide/exceptions.png)
+7. Save the function by selecting **Ctrl+S**. Or select **Function module** and then select **Save** on the main menu.
+8. Select the **Activate** icon on the toolbar and then select **Continue**. You can also select **Ctrl+F3**. If prompted, select the generated includes to be activated along with the main function module.
+
+### Test the function
+
+After you finish the previous steps, test the function:
+
+1. Open the **Z\_MITI\_DOWNLOAD** or **Z\_MITI\_BW\_DOWNLOAD** function module you created.
+2. On the main menu, select **Function Module** &gt; **Test** &gt; **Test Function Module**. You can also select **F8**.
+3. Enter a path to the folder on the local file system in the parameter *P\_LOCAL\_PATH*. Then select the **Execute** icon on the toolbar. You can also select **F8**.
+4. Enter the name of the area of interest in the **P\_AREA** field if a file with metadata must be downloaded or updated. After the function finishes working, the folder indicated in the *P\_LOCAL\_PATH* parameter must contain several files with metadata inside. The names of files mimic areas that can be specified in the **P\_AREA** field.
+
+The function finishes its execution and metadata is downloaded much faster if it's launched on the machine that has a high-speed network connection with the SAP server.

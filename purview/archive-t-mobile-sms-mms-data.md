@@ -1,0 +1,68 @@
+---
+source: https://learn.microsoft.com/purview/archive-t-mobile-sms-mms-data
+read_on: 2026-12-15
+checked_on: 2026-12-15
+etag: "1fBQnMoDCmK66pkVJ/MSCTZZwqI="
+last_modified: Wed, 09 Dec 2026 06:48:39 GMT
+learn_updated_at: 2026-12-08T23:32:00.0000000Z
+learn_canonical: https://learn.microsoft.com/en-us/purview/archive-t-mobile-sms-mms-data
+sha256: e4150ae3a24cebc8ed7b42c982d4b7c7007858d35c90373e9a92b7805392c412
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
+---
+# Set up a connector to archive T-Mobile SMS/MMS data
+
+Use a TeleMessage connector in the Microsoft Purview portal to import and archive SMS and MMS data from T-Mobile Mobile Network. After you set up and configure a connector, it connects to your organization's T-Mobile Network once every day, and imports SMS and MMS data to mailboxes in Microsoft Purview. Before you begin, you'll need a TeleMessage account, T-Mobile account details, corporate-owned devices on the T-Mobile network, and the appropriate Microsoft Purview permissions. For the full list of prerequisites, see Before you begin.
+
+After storing SMS and MMS messages in user mailboxes, you can apply Microsoft Purview features such as Litigation Hold, eDiscovery, and Microsoft 365 retention policies to T-Mobile Network data. For example, you can search T-Mobile Network data by using eDiscovery or associate the mailbox that contains the T-Mobile Network connector data with a custodian in an eDiscovery (Premium) case. Using a T-Mobile Network connector to import and archive data in Microsoft 365 can help your organization stay compliant with government and regulatory policies.
+
+## Overview of archiving T-Mobile Network data
+
+The following overview explains the process of using a connector to archive T-Mobile Network data in Microsoft 365.
+
+![Archiving workflow for T-Mobile SMS/MMS data.](media/t-mobile-connector-workflow.png)
+
+1. Your organization works with TeleMessage to set up a T-Mobile Network connector. For information, see [T-Mobile Network Archiver](https://www.telemessage.com).
+2. In real time, SMS and MMS messages from your organization's T-Mobile Network are copied to the TeleMessage site.
+3. The T-Mobile Network connector that you create in the Microsoft Purview portal connects to the TeleMessage site every day and transfers the SMS and MMS messages from the previous 24 hours to a secure Azure Storage location in the Microsoft cloud. The connector also converts the content of SMS and MMS messages to an email message format.
+4. The connector imports the mobile communication items to the mailbox of specific users. A new folder named **T-Mobile SMS/MMS Network Archiver** is created in the user's mailbox and the items are imported to it. The connector does this mapping by using the value of the *User's Email address* property. Every SMS and MMS message contains this property, which is populated with the email address of every participant of the message.
+
+In addition to automatic user mapping by using the value of the *User’s Email address* property, you can also define a custom mapping by uploading a CSV mapping file. This mapping file contains the mobile phone number and corresponding Microsoft 365 email address for users in your organization. If you enable both automatic user mapping and custom mapping, for every email item the connector first looks at the custom mapping file. If it doesn't find a valid Microsoft 365 user that corresponds to a mobile phone number, the connector uses the values in the email address property of the item it's trying to import. If the connector doesn't find a valid Microsoft 365 user in either the custom mapping file or in the email address property of the email item, the item won't be imported.
+
+## Before you begin
+
+Important
+
+All partner third-party data connector configurations require a provisioned [service principal](/en-us/entra/architecture/service-accounts-principal) for the partner application. This requirement isn't applicable for native Microsoft third-party data connector configurations.
+
+To provision a service principal using PowerShell, see [Provision a service principal for partner third-party data connectors](archive-third-party-data#provision-a-service-principal-for-third-party-data-connectors).
+
+Some of the implementation steps required to archive T-Mobile Network data are external to Microsoft 365. You must complete these steps before you can create the connector in the Microsoft Purview portal.
+
+- Order the [mobile archiver service from TeleMessage](https://www.telemessage.com) and get a valid administration account for your organization. You need to sign in to this account when you create the connector in the Microsoft Purview portal.
+- Obtain your T-Mobile account and billing contact details so you can fill out the TeleMessage onboarding forms and order the message archiving service from T-Mobile.
+- Register all users that require T-Mobile SMS/MMS Network archiving in the TeleMessage account. When registering users, be sure to use the same email address that's used for their Microsoft 365 account.
+- Ensure users have corporate-owned and corporate-liable mobile phones on the T-Mobile mobile network. Archiving messages in Microsoft 365 isn't available for user-owned or "Bring Your Own Devices (BYOD)" devices.
+- Assign the Data Connector Admin role to the user who creates a T-Mobile Network connector. This role is required to add connectors on the **Data connectors** page in the Microsoft Purview portal. Multiple role groups include this role by default. For a list of these role groups, see [Roles in Microsoft Defender for Office 365 and Microsoft Purview](/en-us/microsoft-365/security/office-365-security/scc-permissions#roles-in-microsoft-defender-for-office-365-and-microsoft-purview-compliance). Alternatively, an admin in your organization can create a custom role group, assign the Data Connector Admin role, and then add the appropriate users as members. For instructions, see [Permissions in the Microsoft Purview portal](purview-permissions) and [Roles and role groups in Microsoft Defender for Office 365 and Microsoft Purview](/en-us/microsoft-365/security/office-365-security/scc-permissions).
+
+This data connector is available in GCC environments in the Microsoft 365 US Government cloud. Third-party applications and services might involve storing, transmitting, and processing your organization's customer data on third-party systems that are outside of the Microsoft 365 infrastructure and therefore aren't covered by the Microsoft Purview and data protection commitments. Microsoft makes no representation that use of this product to connect to third-party applications implies that those third-party applications are FedRAMP compliant.
+
+## Create a T-Mobile Network connector
+
+After you complete the prerequisites described in Before you begin, you can create a T-Mobile Network connector in the Microsoft Purview portal. The connector uses the information you provide to connect to the TeleMessage site and transfer SMS and MMS messages to the corresponding user mailboxes in Microsoft 365.
+
+1. Go to [Microsoft Purview portal](https://purview.microsoft.com/) and then select **Data connectors** &gt; **T-Mobile Network**.
+2. On the **T-Mobile Network product** description page, select **Add connector**.
+3. On the **Terms of service** page, select **Accept**.
+4. On the **Login to TeleMessage** page, under Step 3, enter the required information in the following boxes and then select **Next**.
+
+    - **Username:** Your TeleMessage username.
+    - **Password:** Your TeleMessage password.
+5. After the connector is created, you can close the pop-up window and go to the next page.
+6. On the **User mapping** page, enable automatic user mapping. To enable custom mapping, upload a CSV file that contains the user mapping information, and then select **Next**.
+7. Review your settings, and then select **Finish** to create the connector.
+8. Go to the **Connectors** tab on the **Data connectors** page in the Microsoft Purview portal to see the progress of the import process for the new connector.
+
+## T-Mobile connector limits
+
+Importing attachments or items supports files up to 10 MB.

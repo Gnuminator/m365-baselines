@@ -1,0 +1,72 @@
+---
+source: https://learn.microsoft.com/purview/archive-mailboxes
+read_on: 2026-12-15
+checked_on: 2026-12-15
+etag: "/bMAPWpKpFXk8dVicdzi1ZBaigI="
+last_modified: Wed, 09 Dec 2026 02:21:28 GMT
+learn_updated_at: 2026-12-08T23:32:00.0000000Z
+learn_canonical: https://learn.microsoft.com/en-us/purview/archive-mailboxes
+sha256: 9460a5bd2b1bc12603a7e77dba787fa6c64092d581b3d05a4b34e9c38410bcc5
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
+---
+# Learn about archive mailboxes for Microsoft Purview
+
+>
+> *[Microsoft Purview service description](/en-us/office365/servicedescriptions/microsoft-365-service-descriptions/microsoft-365-tenantlevel-services-licensing-guidance/microsoft-purview-service-description)*
+
+Use this article if you're an Exchange or compliance administrator and want to learn about mailbox archives that provide more storage space for users' online mailboxes. This additional mailbox storage might be needed to support your organization's message retention, eDiscovery, and hold requirements.
+
+Note
+
+Mailbox users can learn more about their archive mailbox storage by using the following article: [Manage email storage with online archive mailboxes](https://support.microsoft.com/office/manage-email-storage-with-online-archive-mailboxes-1cae7d17-7813-4fe8-8ca2-9a5494e9a721)
+
+After you turn on archive mailboxes, sometimes also known as *In-Place Archiving*, a user's current mailbox becomes their *primary mailbox* and an additional and associated mailbox is created, called the *archive mailbox*.
+
+Both mailboxes are considered a user's mailbox for compliance features such as Content search from the Microsoft Purview portal, Microsoft 365 retention, and Litigation Hold.
+
+Users can access and store messages in their archive mailboxes by using Outlook and Outlook on the web. Users can also move or copy messages between their primary mailbox and their archive mailbox. They can also recover deleted items from the Recoverable Items folder in their archive mailbox by using the [Recover Deleted Items tool](https://support.microsoft.com/office/recover-deleted-items-in-outlook-for-windows-49e81f3c-c8f4-4426-a0b9-c0fd751d48ce).
+
+## Managing archive mailboxes with messaging records management (MRM)
+
+Messages can also be moved automatically to the archive mailbox by the [default Exchange retention policy](/en-us/exchange/security-and-compliance/messaging-records-management/default-retention-policy) from the [messaging records management (MRM) feature](/en-us/exchange/security-and-compliance/messaging-records-management/messaging-records-management). This default policy is automatically assigned to every mailbox and does the following actions:
+
+- Moves items that are two years or older from a user's primary mailbox to their archive mailbox.
+- Moves items that are 14 days or older from the Recoverable Items folder in the user's primary mailbox to the Recoverable Items folder in their archive mailbox.
+
+You can customize your organization's Exchange MRM policy with [retention tags](/en-us/exchange/security-and-compliance/messaging-records-management/retention-tags-and-policies). For an example configuration, see [Customize an archive and deletion policy for mailboxes in your organization](set-up-an-archive-and-deletion-policy-for-mailboxes).
+
+Note
+
+MRM, like Microsoft 365 retention policies and retention labels, can also automatically delete emails after a specified period. As an older technology than Microsoft 365 retention, MRM continues to work side-by-side with retention policies and retention labels from Microsoft Purview. For more information, see [Use retention policies and retention labels instead of older features](retention#use-retention-policies-and-retention-labels-instead-of-older-features).
+
+## Auto-expanding archiving
+
+After a user's archive mailbox is enabled, up to 100 GB of extra storage becomes available. If users need more storage space than this 100 GB, enable auto-expanding archiving to provide up to 1.5 TB of additional storage in archive mailboxes. For more information, see [Learn about auto-expanding archiving](autoexpanding-archiving).
+
+Important
+
+Microsoft is increasing the maximum auto-expanding archive capacity for eligible Exchange Online mailboxes from 1.5 TB to 3 TB. Rollout begins in mid-October 2026 and is expected to complete by late October.
+
+The increase applies to mailboxes assigned the following eligible licenses:
+
+- Office 365 E5, A5, or G5
+- Microsoft 365 E5, A5, or G5
+- Microsoft 365 Purview Suite
+- Microsoft 365 Purview Suite FLW, EDU, or GOV
+- Microsoft Defender + Purview Suite FLW
+- Microsoft 365 F5 Compliance
+- Microsoft 365 F5 Security + Compliance
+- The combination of the eDiscovery & Audit, Insider Risk Management, and Information Protection & Governance mini suites
+
+Qualifying offerings that include Microsoft Purview E5 capabilities, such as E7, also support the increase. **For all other licenses, the existing 1.5 TB limit remains unchanged.**
+
+For E5 licenses, verify that **Records Management** is selected and remains enabled in the user's license settings.
+
+If auto-expanding archiving is already enabled, no additional configuration or per-GB charge applies. Existing archive content, retention policies, and holds are unchanged. Verify license eligibility and monitor archive growth.
+
+## Auto-archiving
+
+If a user's primary mailbox fills up, auto-archiving helps prevent mail flow disruptions by automatically moving the oldest items to the archive mailbox when mailbox usage exceeds a safe threshold, which is 96% of the mailbox quota by default. Unlike the time-based MRM archive policy, auto-archiving is *threshold-based*: it's triggered by mailbox size rather than by item age, and it complements your existing archive and deletion policies without changing them.
+
+Auto-archiving requires the archive mailbox to be provisioned and to have remaining storage capacity. Items tagged **Never Move to Archive** and recently received items are excluded, and the threshold is configurable for the organization. Setting the threshold to 100 turns off auto-archiving for the tenant. For more information, see [Auto-archiving in Exchange Online](/en-us/exchange/security-and-compliance/messaging-records-management/auto-archiving).

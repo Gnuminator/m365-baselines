@@ -1,0 +1,68 @@
+---
+source: https://learn.microsoft.com/compliance/regulatory/offering-fsa-denmark
+read_on: 2026-12-15
+checked_on: 2026-12-15
+etag: "Coz4AK4W+jwN93+XKKu2gVXr+Yo="
+last_modified: Sat, 05 Dec 2026 08:23:23 GMT
+learn_updated_at: 2026-06-02T17:32:00.0000000Z
+learn_canonical: https://learn.microsoft.com/en-us/compliance/regulatory/offering-fsa-denmark
+sha256: 42d67f696f39efb542a1f9b985005d8af174afd2e9ecea4971e303171b0ddc58
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
+---
+# Financial Supervisory Authority (FSA) Denmark - Microsoft Compliance
+
+## About the FSA
+
+The [Financial Supervisory Authority](https://www.dfsa.dk/) ([Finanstilsynet](https://www.finanstilsynet.dk/)), under the Ministry of Industry, Business, and Financial Affairs, is the financial regulatory authority of the Danish government. Its principal role is to prepare regulatory guidelines for financial institutions in Denmark and monitor their compliance. It also cooperates with regional and international authorities and regulators.
+
+The FSA acts in concert with the European Banking Authority (EBA), "an independent EU authority, which works to ensure effective and consistent prudential regulation and supervision across the European banking sector." To that end, the EBA has outlined a comprehensive approach to the use of cloud computing by financial institutions in the EU, [Recommendations on outsourcing to cloud services providers](https://eba.europa.eu/documents/10180/2170121/Final+draft+Recommendations+on+Cloud+Outsourcing+%28EBA-Rec-2017-03%29.pdf/5fa5cdde-3219-4e95-946d-0c0d05494362).
+
+Financial institutions in Denmark should be aware of several guidelines when moving business functions to the cloud. In general, these guidelines prescribe contractual requirements for both financial institutions and cloud service providers. They help ensure that financial organizations can adequately monitor and audit the outsourced functions. These guidelines include those issued by the Ministry of Industry, Business, and Financial Affairs:
+
+- The Danish Act on Financial Institutions ([Danish](https://www.retsinformation.dk/Forms/R0710.aspx?id=193767))
+- The Executive Order 1304 on outsourcing of significant areas of activity ([Danish](https://www.retsinformation.dk) and [English](https://www.finanstilsynet.dk)) and the accompanying Guideline (Danish)
+- Guidance on the use of cloud services as part of IT–outsourcing ([Danish](https://www.finanstilsynet.dk)) issued by the FSA.
+
+## Microsoft and the FSA
+
+To help guide financial institutions in Denmark considering outsourcing business functions to the cloud, Microsoft has published [a compliance checklist for financial institutions in Denmark](https://servicetrust.microsoft.com/ViewPage/TrustDocumentsV3?command=Download&amp;downloadType=Document&amp;downloadId=524cc66f-b292-49e9-aa14-04560401baa0&amp;tab=7f51cb60-3d6c-11e9-b2af-7bb9f5d2d913&amp;docTab=7f51cb60-3d6c-11e9-b2af-7bb9f5d2d913_Compliance_Guides). By reviewing and completing the checklist, financial organizations can adopt Microsoft business cloud services with the confidence that they're complying with applicable regulatory requirements.
+
+When Danish financial institutions outsource business activities, they must comply with the requirements of the Financial Supervisory Authority (FSA) and work within the broad policy framework of the European Banking Authority (EBA). Specifically, those requirements focus on how contractual agreements between financial services and cloud providers can ensure adequate control of outsourced activities.
+
+The Microsoft checklist helps Danish financial firms conduct due-diligence assessments of Microsoft business cloud services. It includes:
+
+- An overview of the regulatory landscape for context.
+- A checklist that sets forth the issues to address and maps Microsoft Azure, Microsoft Dynamics 365, and Microsoft 365 services against those regulatory obligations. Use the checklist as a tool to measure compliance against a regulatory framework and provide an internal structure for documenting compliance. It helps customers conduct their own risk assessments of Microsoft business cloud services.
+
+## Microsoft in-scope cloud platforms and services
+
+- Azure
+- [Dynamics 365](https://aka.ms/d365-compliance-list)
+- [Microsoft 365](/en-us/compliance/regulatory/offering-home)
+
+## How to implement
+
+- [Compliance checklist: Denmark](https://servicetrust.microsoft.com/ViewPage/TrustDocumentsV3?command=Download&amp;downloadType=Document&amp;downloadId=524cc66f-b292-49e9-aa14-04560401baa0&amp;tab=7f51cb60-3d6c-11e9-b2af-7bb9f5d2d913&amp;docTab=7f51cb60-3d6c-11e9-b2af-7bb9f5d2d913_Compliance_Guides): Financial firms can get help in conducting risk assessments of Microsoft business cloud services.
+- [Financial use cases](/en-us/previous-versions/azure/industry-marketing/financial/index): Use case overviews, tutorials, and other resources to build Azure solutions for financial services.
+
+## Frequently asked questions
+
+**Is regulatory approval required?**
+
+No. The FSA doesn't approve outsourcing and the outsourcer (or cloud service provider) doesn't need to get advance approval from the FSA. However, the FSA does specify that the outsourcer must notify it no later than eight business days after entering into an outsourcing agreement. The notification must be in writing and use a form specified by the FSA.
+
+**Are there any mandatory terms that must be included in the contract with the cloud services provider?**
+
+Yes. The Executive Order on Outsourcing of Significant Areas of Activity (and the accompanying Guideline) stipulates some specific points that financial institutions must incorporate in their cloud services contracts. Part 2 of the Microsoft [checklist](https://servicetrust.microsoft.com/ViewPage/TrustDocumentsV3?command=Download&amp;downloadType=Document&amp;downloadId=524cc66f-b292-49e9-aa14-04560401baa0&amp;tab=7f51cb60-3d6c-11e9-b2af-7bb9f5d2d913&amp;docTab=7f51cb60-3d6c-11e9-b2af-7bb9f5d2d913_Compliance_Guides) (page 48) maps these points against the sections in the Microsoft contractual documents where they're addressed.
+
+## Use Microsoft Purview Compliance Manager to assess your risk
+
+[Microsoft Purview Compliance Manager](/en-us/purview/compliance-manager) is a feature in the [Microsoft Purview portal](/en-us/purview/purview-portal) to help you understand your organization's compliance posture and take actions to help reduce risks. Compliance Manager offers a premium template for building an assessment for this regulation. Find the template in the **assessment templates** page in Compliance Manager. Learn how to [build assessments in Compliance Manager](/en-us/purview/compliance-manager-assessments).
+
+## Resources
+
+- [Microsoft business cloud services and financial services](https://servicetrust.microsoft.com/viewpage/financialservicesoverview)
+- [Financial services compliance in Azure](/en-us/shows/microsoft-azure-azurecon-2015/acon216)
+- [Azure Financial Services Cloud Risk Assessment Tool](https://servicetrust.microsoft.com/ViewPage/FFIECBlueprint?command=Download&amp;downloadType=Document&amp;downloadId=079a1973-711a-428f-9312-9ddd290cff7b&amp;docTab=c726d5c0-2d1e-11e8-a485-57140ec19669_PaaS)
+- [Compliance on the Microsoft Trust Center](https://www.microsoft.com/trust-center/compliance/compliance-overview)

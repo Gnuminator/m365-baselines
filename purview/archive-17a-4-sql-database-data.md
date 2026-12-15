@@ -1,0 +1,75 @@
+---
+source: https://learn.microsoft.com/purview/archive-17a-4-sql-database-data
+read_on: 2026-12-15
+checked_on: 2026-12-15
+etag: "hlwagTXWn2oVWIfDPWOqJMQMIsY="
+last_modified: Wed, 09 Dec 2026 06:48:36 GMT
+learn_updated_at: 2026-12-08T23:32:00.0000000Z
+learn_canonical: https://learn.microsoft.com/en-us/purview/archive-17a-4-sql-database-data
+sha256: 674289c2cc9f591e076c23d5bfe6c53c3898abc959412e0e3dafa71b83f82e41
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
+---
+# Set up a connector to archive SQL data in Microsoft 365
+
+Use the [SQL DataParser](https://www.17a-4.com/sql-dataparser/) from 17a-4 LLC to import and archive data from a SQL database. The connector stores that data in user mailboxes in your Microsoft 365 organization. The DataParser captures items from the SQL source and converts them to an email message format. It then imports those items to Microsoft 365.
+
+After SQL data is stored in user mailboxes, you can apply Microsoft Purview features. These features include Litigation Hold, eDiscovery, retention policies, retention labels, and Communication Compliance. A SQL connector helps your organization stay compliant with government and regulatory policies.
+
+## Overview of archiving SQL data
+
+The following overview explains the process of using a data connector to archive SQL data in Microsoft 365.
+
+![Archiving workflow for SQL data from 17a-4.](media/sqldatabasedataparserconnectorworkflow.png)
+
+1. Your organization works with 17a-4 to set up and configure the SQL DataParser.
+2. The DataParser regularly collects SQL items and converts the content of a message to an email message format.
+3. You create the SQL DataParser connector in the [Microsoft Purview portal](purview-portal). The connector connects to DataParser and transfers the messages to a secure Azure Storage location in the Microsoft cloud.
+4. The connector creates a subfolder in the Inbox folder named **SQL DataParser** in the user mailboxes and imports the SQL items to that folder. The connector uses the value of the *Email* property to determine which mailbox to import items to. Every SQL item contains this property, which is populated with the email address of every participant.
+
+## Before you begin
+
+Complete the following prerequisites before you create the SQL DataParser connector:
+
+Important
+
+All partner third-party data connector configurations require a provisioned [service principal](/en-us/entra/architecture/service-accounts-principal) for the partner application. This requirement isn't applicable for native Microsoft third-party data connector configurations.
+
+To provision a service principal using PowerShell, see [Provision a service principal for partner third-party data connectors](archive-third-party-data#provision-a-service-principal-for-third-party-data-connectors).
+
+- Create a DataParser account for Microsoft connectors. To create an account, contact [17a-4 LLC](https://www.17a-4.com/contact/). You need to sign in to this account when you create the connector in the Microsoft Purview portal.
+- Assign the Data Connector Admin role to the user who creates the SQL DataParser connector in the Microsoft Purview portal and completes the user mapping configuration. This role is required to add connectors on the **Data connectors** page in the Microsoft Purview portal. Multiple role groups include this role by default. For a list of these role groups, see [Roles in Microsoft Defender for Office 365 and Microsoft Purview](/en-us/microsoft-365/security/office-365-security/scc-permissions#roles-in-microsoft-defender-for-office-365-and-microsoft-purview-compliance). Alternatively, an admin in your organization can create a custom role group, assign the Data Connector Admin role, and then add the appropriate users as members. For instructions, see [Permissions in the Microsoft Purview portal](purview-permissions) and [Roles and role groups in Microsoft Defender for Office 365 and Microsoft Purview](/en-us/microsoft-365/security/office-365-security/scc-permissions).
+- This data connector is available in GCC environments in the Microsoft 365 US Government cloud. Third-party applications and services might involve storing, transmitting, and processing your organization's customer data on third-party systems that are outside of the Microsoft 365 infrastructure and therefore aren't covered by the Microsoft Purview and data protection commitments. Microsoft makes no representation that use of this product to connect to third-party applications implies that those third-party applications are FedRAMP compliant.
+
+## Step 1: Set up a SQL DataParser connector
+
+Create a 17a-4 connector for SQL data in the Microsoft Purview portal.
+
+1. Sign in to the [Microsoft Purview portal](https://purview.microsoft.com).
+2. Select **Settings** &gt; **Data connectors**.
+3. Select **My connectors**, then select **Add connector**.
+4. From the list, select **SQL DataParser**.
+5. On the **Terms of service** page, select **Accept**.
+6. Enter a unique name that identifies the connector and then select **Next**.
+7. Sign in to your 17a-4 account and complete the steps in the SQL DataParser connection workflow.
+
+## Step 2: Configure the SQL DataParser connector
+
+Work with 17a-4 Support to configure the SQL DataParser connector.
+
+## Step 3: Map SQL source users to Microsoft 365 users
+
+The SQL DataParser connector automatically maps users to their Microsoft 365 email addresses before importing data to Microsoft 365.
+
+## Step 4: Monitor the SQL DataParser connector
+
+After you create a SQL DataParser connector, you can view the connector status in the Microsoft Purview portal.
+
+1. Sign in to the [Microsoft Purview portal](https://purview.microsoft.com).
+2. Select **Settings** &gt; **Data connectors**.
+3. Select **My connectors**, then select the SQL DataParser connector that you created to display the flyout page, which contains the properties and information about the connector.
+4. Under **Connector status with source**, select the **Download log** link to open or save the status log for the connector. This log contains information about the data that's been imported to the Microsoft cloud. For more information, see [View admin logs for data connectors](data-connector-admin-logs).
+
+## SQL data connector limits
+
+Importing attachments or items supports files up to 10 MB.

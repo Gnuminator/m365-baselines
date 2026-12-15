@@ -1,0 +1,74 @@
+---
+source: https://learn.microsoft.com/purview/data-governance-solution
+read_on: 2026-12-15
+checked_on: 2026-12-15
+etag: "mZpno3jViVcUlMb5lFMTebQ66NQ="
+last_modified: Wed, 09 Dec 2026 06:49:01 GMT
+learn_updated_at: 2026-12-08T23:32:00.0000000Z
+learn_canonical: https://learn.microsoft.com/en-us/purview/data-governance-solution
+sha256: e6e73287aafeaa35d3b76cf4a6c4ad32880b56eab39545f1fc6f04f10cf74efb
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
+---
+# Deploy data lifecycle & records management solutions
+
+>
+> *[Microsoft Purview service description](/en-us/office365/servicedescriptions/microsoft-365-service-descriptions/microsoft-365-tenantlevel-services-licensing-guidance/microsoft-purview-service-description)*
+
+Use **Microsoft Purview Data Lifecycle Management** and **Microsoft Purview Records Management** to manage compliance or regulatory requirements throughout the lifecycle of your Microsoft 365 data & records.
+
+![Overview of steps to deploy a data governance solution with Microsoft Purview](media/data-governance-solution-overview.png)
+
+For data governance that maps and manages data across your data estate, including multi-cloud, and software-as-a-service (SaaS), use [Microsoft Purview Data Map and Microsoft Purview Unified Catalog](data-governance-get-started).
+
+For a data protection solution, see [Deploy an information protection solution with Microsoft Purview](information-protection-solution).
+
+## Licensing
+
+To understand your licensing requirements and options, see the information from the Microsoft Purview Service Description, [Microsoft Purview Data Lifecycle Management & Records Management](/en-us/office365/servicedescriptions/microsoft-365-service-descriptions/microsoft-365-tenantlevel-services-licensing-guidance/microsoft-purview-service-description#microsoft-purview-data-lifecycle--records-management) section for feature-level licensing requirements.
+
+## Keep what you need and delete what you don't
+
+![Steps for data lifecycle management solution](media/data-lifecycle-management-solution.png)
+
+Use **Microsoft Purview Data Lifecycle Management** to keep what you need and delete what you don't.
+
+| Step | Description | More information |
+| --- | --- | --- |
+| 1 | Understand how retention and deletion works for Microsoft 365 services.  After you understand how you can use retention policies and retention labels, identify your workloads that need a retention policy and whether you need to create retention labels for exceptions. | [Learn about retention policies and retention labels](retention) |
+| 2 | Create retention policies and if needed, retention labels for exceptions.  The most commonly used retention policies are for Exchange, SharePoint, Teams, Microsoft 365 Groups, and Viva Engage. You can configure exceptions for documents and emails, and dynamically apply retention labels for risky users.  For exceptional circumstances, you might need to expedite the permanent deletion of sensitive information. | [Create retention policies](create-retention-policies)<br>[Create and apply retention labels for your exceptions](create-retention-labels-data-lifecycle-management)<br><br>[Dynamically mitigate the risk of accidental or malicious deletes](retention#dynamically-mitigate-the-risk-of-accidental-or-malicious-deletes)<br><br>[Expedite the permanent deletion of sensitive information from mailboxes](priority-cleanup) |
+| 3 | Manage mailboxes.  Enable mailboxes for archiving and auto-expanding archiving, consider whether you need to customize when emails are moved to the archive mailbox, and make mailboxes inactive when users leave the organization. | [Enable archive mailboxes](enable-archive-mailboxes)<br>[Enable auto-expanding archiving](enable-autoexpanding-archiving)<br><br>[Create and manage inactive mailboxes](create-and-manage-inactive-mailboxes) |
+| 4 | Import PST files to online mailboxes.  If you have PST files that contain data you want to oversee, you can import them by using network upload or drive shipping. | [Use network upload to import your organization's PST files](pst-import-network-upload)<br>[Use drive shipping to import your organization's PST files](pst-import-drive-shipping) |
+
+To learn more about the capabilities from this solution, see [Learn about data lifecycle management](data-lifecycle-management).
+
+## Manage high-value items
+
+![Steps for records management solution](media/records-management-solution.png)
+
+Use **Microsoft Purview Records Management** to manage your organization's high-value items for business, legal, or regulatory record-keeping requirements.
+
+| Step | Description | More information |
+| --- | --- | --- |
+| 1 | Understand the records management solution.  Use retention labels with more flexible configuration options and when required, declare items as records. | [Learn about records management](records-management) |
+| 2 | Use file plan to manage your retention schedules.  File plan lets you create retention labels interactively or import in bulk, and export for analysis. Labels that you create with file plan support additional administrative information to help you identify and track business or regulatory requirements. | [Use file plan to create and manage retention labels](file-plan-manager) |
+| 3 | Apply your retention labels.  Your retention labels can be published and applied manually or automatically in apps, or automatically applied based on sensitive information, keywords or searchable properties, trainable classifiers, or cloud attachments. | [Publish retention labels and apply them in apps](create-apply-retention-labels)<br>[Apply a retention label to content automatically](apply-retention-labels-automatically) |
+| 4 | Manage the permanent deletion of data.  Known as the disposition of data, you can require a manual review of content before it's permanently deleted, and provide proof of disposition for records. | [Manage content disposition](disposition) |
+
+Tip
+
+Check the list of [common scenarios](get-started-with-records-management#common-scenarios) for additional configurations supported by records management.
+
+To learn more about the capabilities from this solution, see [Learn about records management](records-management).
+
+## Training resources
+
+Interactive guides: [Microsoft Purview Purview Data Lifecycle Management and Records Management](https://mslearn.cloudguides.com/guides/Microsoft%20Purview%20Records%20Management)
+
+Learning modules for consultants and admins:
+
+- [Introduction to information protection and data lifecycle management in Microsoft Purview](/en-us/training/modules/m365-compliance-information-governance)
+- [Manage the data lifecycle in Microsoft Purview](/en-us/training/modules/m365-compliance-information-govern-information/)
+- [Manage records in Microsoft Purview](/en-us/training/modules/m365-compliance-information-manage-records/)
+
+For documentation to support users when these solutions are deployed, see the end user documentation sections for [data lifecycle management](get-started-with-data-lifecycle-management#end-user-documentation) and [records management](get-started-with-records-management#end-user-documentation).

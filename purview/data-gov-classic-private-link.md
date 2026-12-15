@@ -1,0 +1,67 @@
+---
+source: https://learn.microsoft.com/purview/data-gov-classic-private-link
+read_on: 2026-12-15
+checked_on: 2026-12-15
+etag: "QXHLJvIkg5neaxeOsDCLMbOqOLs="
+last_modified: Wed, 09 Dec 2026 01:38:52 GMT
+learn_updated_at: 2026-12-08T23:32:00.0000000Z
+learn_canonical: https://learn.microsoft.com/en-us/purview/data-gov-classic-private-link
+sha256: e3e31afb0aa6a7d6e5917fbff4d4dc765af394e18dd2b2e315e1fe3edab52b15
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
+---
+# Use private endpoints in the classic Microsoft Purview governance portal
+
+Important
+
+**Retirement of Microsoft Purview data governance capabilities only**
+
+Microsoft Purview Unified Catalog and classic Microsoft Purview data governance capabilities (formerly Azure Purview) are being retired. **Microsoft Purview as a whole is not being retired. Microsoft Purview data security and compliance capabilities are not affected by this announcement, and Microsoft will continue investing in them.**
+
+Microsoft is consolidating its **data governance** capabilities in Microsoft Fabric. New Microsoft Purview data governance accounts can no longer be created, and existing data governance capabilities will remain in maintenance mode through November 12, 2027.
+
+For retirement timelines, transition guidance, and recommended next steps, see the [Microsoft Purview data governance retirement announcement](https://aka.ms/DG-Deprecation).
+
+Important
+
+This article covers private endpoints for the classic Microsoft Purview governance portal (https://web.purview.azure.com). If you're using the new Microsoft Purview portal (https://purview.microsoft.com/), follow the [documentation for private endpoints in the Microsoft Purview portal](data-governance-private-endpoints).
+
+## Conceptual Overview
+
+You can use [Azure private endpoints](/en-us/azure/private-link/private-endpoint-overview) for your Microsoft Purview accounts to allow users on a virtual network (VNet) to securely access the catalog over a Private Link. A private endpoint uses an IP address from the VNet address space for your Microsoft Purview account. Network traffic between the clients on the VNet and the Microsoft Purview account traverses over the VNet and a private link on the Microsoft backbone network.
+
+If you're still using the [classic portal experience](use-microsoft-purview-governance-portal), you can deploy Microsoft Purview *account* private endpoint, to allow only client calls to Microsoft Purview that originate from within the private network. To connect to the classic governance portal using a private network connectivity, you can deploy *portal* private endpoint.
+
+For both the new and classic experience, you can deploy *ingestion* private endpoints if you need to scan Azure IaaS and PaaS data sources inside Azure virtual networks and on-premises data sources through a private connection. This method ensures network isolation for your metadata flowing from the data sources to Microsoft Purview Data Map.
+
+![Screenshot that shows Microsoft Purview with Private Endpoints.](media/catalog-private-link/purview-private-link-overview.png)
+
+## Prerequisites
+
+Before deploying private endpoints for Microsoft Purview account, ensure you meet the following prerequisites:
+
+1. An Azure account with an active subscription. [Create an account for free.](https://azure.microsoft.com/pricing/purchase-options/azure-account?cid=msft_learn)
+2. An existing Azure Virtual network. Deploy a new [Azure virtual network](/en-us/azure/virtual-network/quick-create-portal) if you don't have one.
+
+## Microsoft Purview private endpoint deployment scenarios
+
+Use the following recommended checklist to perform deployment of Microsoft Purview account with private endpoints:
+
+| Scenario | Objectives |
+| --- | --- |
+| **Scenario 1** - [Connect to your Microsoft Purview and scan data sources privately and securely](data-gov-classic-private-link-end-to-end) | You need to restrict access to your Microsoft Purview account only via a private endpoint, including access to the classic governance portal, Atlas APIs and scan data sources in on-premises and Azure (but inside a virtual network) using self-hosted integration runtime ensuring end to end network isolation. (Deploy *account*, \_portal, and *ingestion* private endpoints.) |
+| **Scenario 2** - [Connect privately and securely to your Microsoft Purview account](data-gov-classic-private-link-account-portal) | You need to enable access to your Microsoft Purview account, including access to *the Microsoft Purview governance portal* and Atlas API through private endpoints. (Deploy *account* and *portal* private endpoints). |
+| **Scenario 3** - [Scan data source securely using Managed Virtual Network](data-governance-private-endpoints-managed-virtual-network) | You need to scan Azure data sources securely, without having to manage a virtual network or a self-hosted integration runtime VM. (Deploy managed private endpoints for Microsoft Purview Azure data sources). |
+| **Scenario 4** - [Using the new Microsoft Purview portal](data-governance-private-endpoints) | If you're using the [new portal experience](purview-portal), [you can set up ingestion and platform private endpoints.](data-governance-private-endpoints) |
+
+## Frequently Asked Questions
+
+For FAQs related to private endpoint deployments in Microsoft Purview, see [FAQ about Microsoft Purview private endpoints](data-gov-classic-private-link-faq).
+
+## Troubleshooting guide
+
+For troubleshooting private endpoint configuration for Microsoft Purview accounts, see [Troubleshooting private endpoint configuration for Microsoft Purview accounts](data-gov-classic-private-link-troubleshoot).
+
+## Known limitations
+
+To view list of current limitations related to Microsoft Purview private endpoints, see [Microsoft Purview private endpoints known limitations](data-gov-classic-private-link-troubleshoot#known-limitations).

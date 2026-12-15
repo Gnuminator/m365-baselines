@@ -1,0 +1,186 @@
+---
+source: https://learn.microsoft.com/purview/customer-key-availability-key-roll
+read_on: 2026-12-15
+checked_on: 2026-12-15
+etag: "2Tpg5MjTemI7LX6YmQEfRqN4NLQ="
+last_modified: Wed, 09 Dec 2026 06:48:51 GMT
+learn_updated_at: 2026-12-08T23:32:00.0000000Z
+learn_canonical: https://learn.microsoft.com/en-us/purview/customer-key-availability-key-roll
+sha256: aa8d2610b17906ceb447487dbe73d91c3647b0edad55d26319bd18cea0932458
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
+---
+# Roll or rotate a Customer Key or an availability key - Microsoft Purview
+
+>
+> *[Microsoft Purview service description](/en-us/office365/servicedescriptions/microsoft-365-service-descriptions/microsoft-365-tenantlevel-services-licensing-guidance/microsoft-purview-service-description)*
+
+Caution
+
+Roll an encryption key used with Customer Key **only** if required by your organization's security or compliance policies.
+
+**Do not delete or disable any keys**, including older versions, that are or were associated with **Exchange**, **Multi-workload**, or **SharePoint** encryption policies.
+
+For example:
+
+- SharePoint retains backup content for restore and recovery, which might also rely on older keys.
+
+## Prerequisites
+
+Before you roll or rotate keys, ensure you have:
+
+- **Permissions**: Global Administrator or appropriate [Exchange permissions](/en-us/powershell/exchange/find-exchange-cmdlet-permissions)
+- **PowerShell modules installed**:
+    - [Azure PowerShell](/en-us/powershell/azure/install-azure-powershell) for Azure Key Vault operations
+    - [Exchange Online PowerShell](/en-us/powershell/exchange/connect-to-exchange-online-powershell) to run the given cmdlets
+- **Access to Azure Key Vault**: You must have permissions to create new key versions in your key vaults
+
+Important
+
+Microsoft recommends that you use roles with the fewest permissions. Minimizing the number of users with the Global Administrator role helps improve security for your organization. Learn more about Microsoft Purview [roles and permissions](purview-permissions).
+
+## Quick reference: Commands by workload
+
+Use the following table to quickly find the command you need based on your workload and scenario.
+
+| Workload | Scenario | Command |
+| --- | --- | --- |
+| **Multi-workload** | Refresh DEP with new key version | `Set-M365DataAtRestEncryptionPolicy -Identity <Policy> -Refresh` |
+| **Multi-workload** | Replace keys in DEP | `Set-M365DataAtRestEncryptionPolicy -Identity <Policy> -Replace -AzureKeyIDs <KeyURI1>,<KeyURI2>` |
+| **Exchange** | Refresh DEP with new key version | `Set-DataEncryptionPolicy -Identity <Policy> -Refresh` |
+| **Exchange** | Replace keys in DEP | `Set-DataEncryptionPolicy -Identity <Policy> -Replace -AzureKeyIDs <KeyURI1>,<KeyURI2>` |
+| **SharePoint/OneDrive** | Roll/Rotate a key | `Update-SPODataEncryptionPolicy <SPOAdminSiteUrl> -KeyVaultName <Name> -KeyName <Name> -KeyVersion <Version> -KeyType <Primary \| Secondary>` |
+| **SharePoint/OneDrive** | Check roll progress | `Get-SPODataEncryptionPolicy <SPOAdminSiteUrl>` |
+| **Azure Key Vault** | Create new key version | `Add-AzKeyVaultKey -VaultName <VaultName> -Name <KeyName> -Destination HSM -KeyOps @('wrapKey','unwrapKey')` |
+
+Note
+
+For SharePoint and OneDrive, the same cmdlet, `Update-SPODataEncryptionPolicy`, is used to roll (or rotate) and replace keys.
+
+## Choose your key rolling method
+
+There are two ways to roll customer-managed root keys. Use the following table to determine which method is right for your scenario.
+
+| Method | When to use | What happens |
+| --- | --- | --- |
+| **Update existing key** (create new version) | Routine key rotation; maintaining the same key name | Creates a new version of the existing key. The DEP references the same key name but uses the new version after refresh. |
+| **Replace with new key** | Compromised key; changing key vault; organizational restructuring | Creates an entirely new key with a new name. The DEP is updated to reference the new key URIs. |
+
+## About rolling the availability key
+
+You can't directly roll the availability key. You can only roll keys you manage in Azure Key Vault.
+
+Microsoft 365 rolls availability keys automatically on an internal schedule with no customer-facing SLA. Administrators don't have direct access to the key store. For more information, see [Understand the availability key](customer-key-availability-key-understand).
+
+Important
+
+For Exchange, creating a new DEP effectively rolls the availability key since each new data encryption policy (DEP) generates a unique availability key.
+
+For SharePoint and OneDrive, availability keys are created at the forest level and shared across DEPs. These keys roll only on Microsoft's internal schedule, but SharePoint, OneDrive, and Teams roll the tenant intermediate key (TIK) with each new DEP to mitigate this.
+
+## Roll customer-managed root keys
+
+Use one of the following methods to roll customer-managed root keys stored in Azure Key Vault. Choose the method that matches your scenario based on the guidance in Choose your key rolling method.
+
+### Method 1: Update an existing key (create a new version)
+
+Use this method to create a new version of an existing key. This approach is recommended for routine key rotations.
+
+#### Step 1: Create a new key version in Azure Key Vault
+
+To request a new version of an existing key, use the `Add-AzKeyVaultKey` cmdlet with the same key name you used when creating the original key.
+
+1. Sign in to your Azure subscription with Azure PowerShell. For instructions, see [Sign in with Azure PowerShell](/en-us/powershell/azure/authenticate-azureps).
+2. Run the `Add-AzKeyVaultKey` cmdlet:
+
+    ```powershell
+    Add-AzKeyVaultKey -VaultName <VaultName> -Name <KeyName> -Destination HSM -KeyOps @('wrapKey','unwrapKey') -NotBefore (Get-Date)
+    ```
+
+    **Example:**
+
+    ```powershell
+    Add-AzKeyVaultKey -VaultName Contoso-CK-EX-NA-VaultA1 -Name Contoso-CK-EX-NA-VaultA1-Key001 -Destination HSM -KeyOps @('wrapKey','unwrapKey') -NotBefore (Get-Date -Date "12/27/2016 12:01 AM")
+    ```
+
+    In this example, a key named Contoso-CK-EX-NA-VaultA1-Key001 already exists in the Contoso-CK-EX-NA-VaultA1 vault. The cmdlet creates a new version of the key. Previous versions are retained in the key's version history.
+3. Repeat this step in each Azure Key Vault that contains keys you want to roll.
+
+#### Step 2: Refresh the DEP to use the new key version
+
+After creating a new key version, refresh the DEP to use it. Connect to [Exchange Online PowerShell](/en-us/powershell/exchange/connect-to-exchange-online-powershell) with appropriate [Exchange cmdlet permissions](/en-us/powershell/exchange/find-exchange-cmdlet-permissions), then run the appropriate cmdlet:
+
+**For Multi-workload DEPs:**
+
+```powershell
+Set-M365DataAtRestEncryptionPolicy -Identity <Policy> -Refresh
+```
+
+**For Exchange DEPs:**
+
+```powershell
+Set-DataEncryptionPolicy -Identity <Policy> -Refresh
+```
+
+Note
+
+The `DataEncryptionPolicyID` property remains the same when refreshing with a new version of the same key. Refreshing the DEP with a new version of the same key doesn't rotate the availability key.
+
+**For SharePoint and OneDrive DEPs:**
+
+SharePoint supports rolling only one key at a time. Wait for the first operation to finish before rolling a second key.
+
+```powershell
+Update-SPODataEncryptionPolicy <SPOAdminSiteUrl> -KeyVaultName <Name> -KeyName <Name> -KeyVersion <Version> -KeyType <Primary | Secondary>
+```
+
+For Managed HSM keys, use `-KeyVaultURL` instead of `-KeyVaultName`.
+
+To check progress: `Get-SPODataEncryptionPolicy <SPOAdminSiteUrl>`
+
+### Method 2: Replace keys with newly generated keys
+
+Use this method to replace existing keys entirely with new keys.
+
+Important
+
+Keep old keys enabled and accessible until the replacement process is fully completed.
+
+Connect to [Exchange Online PowerShell](/en-us/powershell/exchange/connect-to-exchange-online-powershell) with the appropriate [Exchange cmdlet permissions](/en-us/powershell/exchange/find-exchange-cmdlet-permissions), then run the appropriate cmdlet:
+
+**For Exchange DEPs:**
+
+```powershell
+Set-DataEncryptionPolicy -Identity <Policy> -Replace -AzureKeyIDs <KeyURI1>,<KeyURI2>
+```
+
+**For Multi-workload DEPs:**
+
+```powershell
+Set-M365DataAtRestEncryptionPolicy -Identity <Policy> -Replace -AzureKeyIDs <KeyURI1>,<KeyURI2>
+```
+
+Note
+
+The order of key URIs doesn't matter. To replace only one key, you must still provide both URIs. Wait **24 hours** before disabling old keys, and then an **additional 24-48 hours** before purging.
+
+## Verify key roll status
+
+Use the following commands to verify the status of your key roll operations.
+
+| Workload | Verification command |
+| --- | --- |
+| **SharePoint/OneDrive** | `Get-SPODataEncryptionPolicy <SPOAdminSiteUrl>` |
+| **Exchange** | `Get-DataEncryptionPolicy -Identity <Policy>` |
+| **Multi-workload** | `Get-M365DataAtRestEncryptionPolicy -Identity <Policy>` |
+
+## Troubleshooting
+
+The following table lists common issues you might encounter when rolling keys and how to resolve them.
+
+| Issue | Possible cause | Resolution |
+| --- | --- | --- |
+| Key roll fails with permission error | Insufficient Azure Key Vault permissions | Verify your account has `wrapKey` and `unwrapKey` permissions on the key vault |
+| DEP refresh fails | New key version not yet propagated | Wait a few minutes and retry the refresh command |
+| SharePoint roll shows "In Progress" for extended time | Large tenant with significant data | SharePoint key rolls can take time for large tenants. Continue monitoring with `Get-SPODataEncryptionPolicy` |
+| Can't access encrypted content after key roll | Old key was disabled too soon | Re-enable the old key and wait 24-48 hours before disabling again |

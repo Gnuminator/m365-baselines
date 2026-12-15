@@ -1,0 +1,131 @@
+---
+source: https://learn.microsoft.com/purview/data-gov-classic-asset-normalization
+read_on: 2026-12-15
+checked_on: 2026-12-15
+etag: "r9pqTGHTmBh4biUUkUBqGKIq9DU="
+last_modified: Wed, 09 Dec 2026 06:48:55 GMT
+learn_updated_at: 2026-12-08T23:32:00.0000000Z
+learn_canonical: https://learn.microsoft.com/en-us/purview/data-gov-classic-asset-normalization
+sha256: 361e9eb14e92f97752924d2a58371f13f68f8b464f81fe0b325d90020f6a066b
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
+---
+# Asset normalization in Microsoft Purview Data Map
+
+Important
+
+**Retirement of Microsoft Purview data governance capabilities only**
+
+Microsoft Purview Unified Catalog and classic Microsoft Purview data governance capabilities (formerly Azure Purview) are being retired. **Microsoft Purview as a whole is not being retired. Microsoft Purview data security and compliance capabilities are not affected by this announcement, and Microsoft will continue investing in them.**
+
+Microsoft is consolidating its **data governance** capabilities in Microsoft Fabric. New Microsoft Purview data governance accounts can no longer be created, and existing data governance capabilities will remain in maintenance mode through November 12, 2027.
+
+For retirement timelines, transition guidance, and recommended next steps, see the [Microsoft Purview data governance retirement announcement](https://aka.ms/DG-Deprecation).
+
+When ingesting assets into the Microsoft Purview Data Map, different sources updating the same data asset may send similar, but slightly different qualified names. While these qualified names represent the same asset, slight differences such as an extra character may cause these assets on the surface to appear different and cause duplicate entries in Microsoft Purview. To avoid storing duplicate entries and causing confusion when consuming the Unified Catalog, Microsoft Purview automatically applies normalization during ingestion to ensure all fully qualified names of the same entity type are in the same format.
+
+For example, you scan in an Azure Blob with the qualified name `https://myaccount.file.core.windows.net/myshare/folderA/folderB/my-file.parquet`. This blob is also consumed by an Azure Data Factory pipeline that will then add lineage information to the asset. The ADF (Azure Data Factory) pipeline may be configured to read the file as `https://myAccount.file.core.windows.net//myshare/folderA/folderB/my-file.parquet`. While the qualified name is different, this ADF pipeline is consuming the same piece of data. Normalization ensures that all the metadata from both Azure Blob Storage and Azure Data Factory is visible on a single asset, `https://myaccount.file.core.windows.net/myshare/folderA/folderB/my-file.parquet`.
+
+Important
+
+The rules listed below are the only kinds of potential duplication Microsoft Purview currently recognizes. If you are experiencing accidental asset duplication, compare the assets fully qualified names to check for capitalization differences or extra characters. Update any ingestion points, for example your ADF pipelines, so that the qualified names match.
+
+## Normalization rules
+
+These are the normalization rules that Microsoft Purview automatically applies.
+
+### Encode curly brackets
+
+Applies to: All Assets
+
+Before: `https://myaccount.file.core.windows.net/myshare/{folderA}/folder{B/`
+
+After: `https://myaccount.file.core.windows.net/myshare/%7BfolderA%7D/folder%7BB/`
+
+### Trim section spaces
+
+Applies to: Azure Blob, Azure Files, Azure Data Lake Storage Gen1, Azure Data Lake Storage Gen2, Azure Data Factory, Azure SQL Database, Azure SQL Managed Instance, Azure SQL pool, Azure Cosmos DB, Azure Cognitive Search, Azure Data Explorer, Azure Data Share, Amazon S3
+
+Before: `https://myaccount.file.core.windows.net/myshare/  folder A/folderB   /`
+
+After: `https://myaccount.file.core.windows.net/myshare/folder A/folderB/`
+
+### Remove hostname spaces
+
+Applies to: Azure Blob, Azure Files, Azure Data Lake Storage Gen1, Azure Data Lake Storage Gen2, Azure SQL Database, Azure SQL Managed Instance, Azure SQL pool, Azure Cosmos DB, Azure Cognitive Search, Azure Data Explorer, Azure Data Share, Amazon S3
+
+Before: `https://myaccount .file. core.win dows. net/myshare/folderA/folderB/`
+
+After: `https://myaccount.file.core.windows.net/myshare/folderA/folderB/`
+
+### Remove square brackets
+
+Applies to: Azure SQL Database, Azure SQL Managed Instance, Azure SQL pool
+
+Before: `mssql://foo.database.windows.net/[bar]/dbo/[foo bar]`
+
+After: `mssql://foo.database.windows.net/bar/dbo/foo%20bar`
+
+Note
+
+Spaces between two square brackets will be encoded
+
+### Lowercase scheme
+
+Applies to: Azure Blob, Azure Files, Azure Data Lake Storage Gen1, Azure Data Lake Storage Gen2, Azure SQL Database, Azure SQL Managed Instance, Azure SQL pool, Azure Cosmos DB, Azure Cognitive Search, Azure Data Explorer, Amazon S3
+
+Before: `HTTPS://myaccount.file.core.windows.net/myshare/folderA/folderB/`
+
+After: `https://myaccount.file.core.windows.net/myshare/folderA/folderB/`
+
+### Lowercase hostname
+
+Applies to: Azure Blob, Azure Files, Azure Data Lake Storage Gen1, Azure Data Lake Storage Gen2, Azure SQL Database, Azure SQL Managed Instance, Azure SQL pool, Azure Cosmos DB, Azure Cognitive Search, Azure Data Explorer, Amazon S3
+
+Before: `https://myAccount.file.Core.Windows.net/myshare/folderA/folderB/`
+
+After: `https://myaccount.file.core.windows.net/myshare/folderA/folderB/`
+
+### Lowercase file extension
+
+Applies to: Azure Blob, Azure Files, Azure Data Lake Storage Gen1, Azure Data Lake Storage Gen2, Amazon S3
+
+Before: `https://myAccount.file.core.windows.net/myshare/folderA/data.TXT`
+
+After: `https://myaccount.file.core.windows.net/myshare/folderA/data.txt`
+
+### Remove duplicate slash
+
+Applies to: Azure Blob, Azure Files, Azure Data Lake Storage Gen1, Azure Data Lake Storage Gen2, Azure Data Factory, Azure SQL Database, Azure SQL Managed Instance, Azure SQL pool, Azure Cosmos DB, Azure Cognitive Search, Azure Data Explorer, Azure Data Share, Amazon S3
+
+Before: `https://myAccount.file.core.windows.net//myshare/folderA////folderB/`
+
+After: `https://myaccount.file.core.windows.net/myshare/folderA/folderB/`
+
+### Convert to ADL scheme
+
+Applies to: Azure Data Lake Storage Gen1
+
+Before: `https://mystore.azuredatalakestore.net/folderA/folderB/abc.csv`
+
+After: `adl://mystore.azuredatalakestore.net/folderA/folderB/abc.csv`
+
+### Remove Trailing Slash
+
+Remove the trailing slash from higher level assets for Azure Blob, ADLS Gen1, and ADLS Gen2.
+
+Applies to: Azure Blob, Azure Data Lake Storage Gen1, Azure Data Lake Storage Gen2
+
+Asset types: "azure\_blob\_container", "azure\_blob\_service", "azure\_storage\_account", "azure\_datalake\_gen2\_service", "azure\_datalake\_gen2\_filesystem", "azure\_datalake\_gen1\_account".
+
+Before: `https://myaccount.core.windows.net/`
+
+After: `https://myaccount.core.windows.net`
+
+## Troubleshooting
+
+If your data isn't being normalized, and you're experiencing accidental asset duplication, compare the assets fully qualified names to check for capitalization differences or additional characters.
+
+The rules listed above are the only types of duplication Microsoft Purview currently recognizes. If your data is falling outside of these rules, update any ingestion points, for example your ADF pipelines, so that the qualified names match.
+
+If your assets meet the rules but aren't being normalized, [contact support](https://portal.azure.com/?quickstart=true#view/Microsoft_Azure_Support/HelpAndSupportBlade/%7E/overview).

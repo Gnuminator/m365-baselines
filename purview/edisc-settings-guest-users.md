@@ -1,0 +1,49 @@
+---
+source: https://learn.microsoft.com/purview/edisc-settings-guest-users
+read_on: 2026-12-15
+checked_on: 2026-12-15
+etag: "t9gxlYO0zwydbzmZIJNXOW6XS1M="
+last_modified: Wed, 09 Dec 2026 06:49:37 GMT
+learn_updated_at: 2026-12-08T23:32:00.0000000Z
+learn_canonical: https://learn.microsoft.com/en-us/purview/edisc-settings-guest-users
+sha256: 0e61c288c5cada3d0076e9528ff20e40616819de3abdf56c3f8ecf16e393cfc9
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
+---
+# Configure guest user settings in eDiscovery (preview)
+
+With guest access, you can provide access to eDiscovery cases to people outside your organization. You can invite guest users to eDiscovery cases just like you can invite guests into your Teams environment.
+
+A guest is someone who doesn't have a work or school account with your organization. For example, guests can include external partners, vendors, suppliers, or consultants. Anyone who isn't part of your organization can be added as a guest for an eDiscovery case. This access means that anyone with a Microsoft Entra account or personal email account (Outlook, Gmail, or others) can participate as a guest in eDiscovery and have access to specific eDiscovery cases.
+
+Guest access in eDiscovery uses [Azure B2B technology](/en-us/azure/active-directory/external-identities/what-is-b2b), which depends on an organization-wide Azure collaboration setting. When you invite a guest to eDiscovery, a guest account is created for them in Microsoft Entra ID. They're covered by the same compliance and auditing protection as other Microsoft 365 users. Guest access is subject to Microsoft Entra ID and Microsoft 365 service limits.
+
+Note
+
+eDiscovery guests are currently limited to *Reviewer* role group permission only. The *Reviewer* role allows guests to access review sets and review case data, but it doesn't include the *Manage review set tags* role. As a result, guest users can't create, edit, delete, or apply review set tags. Review set tagging requires both the *Review* and *Manage review set tags* roles. For more information about the reviewer role, see [Assign eDiscovery permissions in the Microsoft Purview portal](edisc-permissions#rbac-roles-related-to-ediscovery).
+
+Tip
+
+Get started with Microsoft Security Copilot to explore new ways to work smarter and faster using the power of AI. Learn more about [Microsoft Security Copilot in Microsoft Purview](copilot-in-purview-overview).
+
+## Set up guest access
+
+Setting up guest access in eDiscovery requires configuring other settings in Microsoft Entra ID. To enable access to invite guests to eDiscovery cases, complete the following steps:
+
+1. Check the [B2B external collaboration settings](/en-us/microsoft-365/solutions/collaborate-as-team?toc=/purview/toc.json&amp;bc=/purview/breadcrumb/toc.json#azure-external-collaboration-settings) to ensure that collaboration with guests isn't blocked. If the **Guest invite settings** is set to *No one in the organization can invite guests including admins* then inviting guests into eDiscovery is disabled. Contact your system administrator to ensure [the B2B external collaboration settings are properly configured](/en-us/azure/active-directory/external-identities/external-collaboration-settings-configure). You can view and update the collaboration setting using the [Microsoft Graph authorizationPolicy resource](/en-us/graph/api/resources/authorizationpolicy).
+2. Depending on the specific configuration in Step 1, eDiscovery administrators might or might not need additional roles to approve a guest access request submitted from the eDiscovery user.
+
+    - If the *Anyone in the organization can invite guest including guests and nonadmins (most inclusive)* or *Member users and users assigned to specific admin roles can invite guests including guests with member permission* options are selected, then eDiscovery administrators can approve invitation requests without extra roles.
+    - If *Only users assigned to specific admin roles can invite guests* is selected, then the eDiscovery administrator who approves the invitation request requires the *Invite guest* role to approve and trigger the invitation email to the guest. See the [Assign Microsoft Entra roles to users](/en-us/azure/active-directory/roles/manage-roles-portal) article for guidance on how to add the *Guest Inviter* role to users. If you prefer to use PowerShell to add this role, see [Assign the Guest Inviter role to a user](/en-us/azure/active-directory/external-identities/external-collaboration-settings-configure#assign-the-guest-inviter-role-to-a-user).
+3. To enable collaboration with guest reviewers from other Microsoft 365 cloud environments, including if you're a Microsoft Azure Government organization, both your organization and the guest’s organization must enable specific connection settings. For detailed configuration guidance, see [Collaborate with guests from other Microsoft 365 cloud environments](/en-us/microsoft-365/solutions/collaborate-guests-cross-cloud?toc=/purview/toc.json&amp;bc=/purview/breadcrumb/toc.json).
+
+## Enable guest access in eDiscovery
+
+eDiscovery admins must enable guest access in eDiscovery before they can invite users as guests.
+
+To enable guest access for guests, complete the following steps:
+
+1. In the [Microsoft Purview portal](https://purview.microsoft.com), go to **Settings** &gt; **eDiscovery** &gt; **Guest users**.
+2. Set **Guest access** to *On*.
+
+Now eDiscovery managers and admins can start the guest invitation process within any eDiscovery case. To configure guest access to specific cases, see [Learn about access and permission settings in eDiscovery cases](edisc-settings-access-permissions#guest-access-in-ediscovery).

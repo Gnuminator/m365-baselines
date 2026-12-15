@@ -1,0 +1,74 @@
+---
+source: https://learn.microsoft.com/purview/auto-label-classification-simulation
+read_on: 2026-12-15
+checked_on: 2026-12-15
+etag: "+YnZyU3slbcVLAYD/izV4hwDweQ="
+last_modified: Wed, 09 Dec 2026 06:48:44 GMT
+learn_updated_at: 2026-12-08T23:32:00.0000000Z
+learn_canonical: https://learn.microsoft.com/en-us/purview/auto-label-classification-simulation
+sha256: 0a6a0bf5f1e06c9390d9492e2470bce39b39f0275ef045560a1efde1d741eac4
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
+---
+# Microsoft Purview Auto-Labeling Concepts
+
+In Microsoft Purview, service-side auto-labeling is a policy-based capability that applies or removes sensitivity labels. For existing files in SharePoint and OneDrive, classification, policy evaluation, and label enforcement are distinct stages. These distinctions help you interpret unexpected matches and decide whether to change a policy, update classification, or investigate a labeling failure.
+
+This article focuses on policies that use sensitive information types (SITs). A new or changed policy can evaluate existing files using available classification results. Changing a custom SIT or restarting simulation doesn't, by itself, refresh classification for unchanged historical files.
+
+## Classification, policy evaluation, and enforcement
+
+Each stage answers a different question. A policy match isn't evidence that the content was freshly classified or that a label was successfully applied.
+
+| Stage | What it does | What the result means |
+| --- | --- | --- |
+| **Classification** | Identifies sensitive content and records classification results, such as the SIT, match count, and confidence. | The results describe what classification detected when it processed the file. |
+| **Policy evaluation and simulation** | Evaluates the policy's scope and conditions using available classification results for SIT conditions. Simulation reports matches without applying or removing labels. | The file matched the evaluated policy. The match doesn't prove that classification used the latest SIT definition. |
+| **Enforcement** | Applies or removes a label according to the active policies, file eligibility, and applicable label rules. | The actual labeling outcome must be checked separately from the simulation match. |
+
+## Policy changes aren't classifier changes
+
+Changing the conditions that a policy evaluates isn't the same as changing how a SIT detects sensitive content.
+
+| Change or action | Effect on existing SharePoint and OneDrive files |
+| --- | --- |
+| **Create or change an auto-labeling policy or rule** | Can evaluate existing in-scope files using available classification results. Existing, correct classifications don't need to be refreshed for every policy change. |
+| **Change a custom SIT definition** | Doesn't by itself reclassify unchanged historical files. Available results can still reflect the earlier definition. |
+| **Restart auto-labeling simulation** | Reevaluates policy matches. It doesn't itself reclassify the underlying content. |
+| **Run on-demand classification** | Classifies files within the scan scope. If you select specific classifiers, only those classifiers have their results updated for the scanned files. |
+
+Creating a policy that references a new SIT isn't proof that all historical files have been classified with that SIT. Review classification coverage rather than assuming that either the policy creation date or the SIT creation date establishes coverage.
+
+## Why an older file can appear in simulation
+
+Supported files can be eligible for auto-labeling whether they existed before or after the policy was created. An older file can match a new policy because classification results are already available for it. The file's last-modified date alone doesn't establish when it was last classified.
+
+For example, a file already has classification results for a SIT. You create a policy that uses that SIT, or change the policy's required match count. The file can match the policy without being edited or freshly classified.
+
+In a different example, you narrow a custom SIT definition after a file was classified. If the file's classification hasn't been refreshed, simulation can still match using the earlier results. This is one possible explanation for a discrepancy, not a diagnosis for every unexpected match.
+
+## Uploaded-file tests and policy simulation answer different questions
+
+The SIT **Test** function evaluates an uploaded file against the SIT. Auto-labeling simulation evaluates the policy's scope and conditions using available classification results for existing SharePoint and OneDrive files. A successful uploaded-file test doesn't establish that historical files have the same classification results.
+
+Use [Test sensitive information types](sit-test-a-sit) with representative positive and negative examples to validate your custom detector. Your organization is responsible for deciding whether a custom SIT meets its detection requirements and obligations. A successful test or simulation doesn't certify regulatory coverage.
+
+When a direct test and simulation disagree, consider the SIT definition used for classification as well as the policy's conditions and scope. Don't assume that restarting simulation refreshes classification.
+
+## When historical files need updated classification
+
+Use [on-demand classification](on-demand-classification) when relevant historical files haven't been classified or need updated classification, such as after a custom SIT change. Scope the scan to the relevant locations, file date range, file types, and classifiers. Check that the date range includes the historical files you intend to evaluate. Review estimates and charges before starting classification.
+
+Important
+
+On-demand classification isn't an auto-labeling simulation. Updated classification can trigger actions from other active matching policies, including labeling, label removal, and other protection or lifecycle actions. Review active policies before starting the scan, even if the auto-labeling policy you're testing is still in simulation.
+
+After classification completes, review [auto-labeling simulation results](auto-label-simulation-results) before deciding whether to turn on the policy you're testing. Refreshing classification doesn't itself undo existing labels; label changes depend on the applicable policies or an authorized labeling action.
+
+## Simulation doesn't guarantee enforcement
+
+Simulation evaluates one policy. When policies are active, competing policies and [label replacement rules](apply-sensitivity-label-automatically#will-an-existing-label-be-overridden) can affect the outcome. File eligibility, protection, and labeling failures can also prevent a matching file from being labeled.
+
+Use [policy-level labeling activity](apply-sensitivity-label-automatically#policy-level-labeling-activity-for-sharepoint-and-onedrive) to review actual outcomes and failures. [Coverage by simulation context](apply-sensitivity-label-automatically#review-coverage-by-simulation-context) helps compare those outcomes with the latest simulation; it isn't an exact reconciliation or an all-time policy total.
+
+These distinctions don't explain a stalled simulation, a source view that fails to open, or results that remain inconsistent after the relevant checks. Use the [auto-labeling troubleshooting guidance](/en-us/troubleshoot/microsoft-365/purview/sensitivity-labels/troubleshoot-auto-labeling-policies) and contact Microsoft Support if the issue persists.
