@@ -1,0 +1,102 @@
+---
+source: https://learn.microsoft.com/entra/identity/saas-apps/n-able-user-provisioning-tutorial
+read_on: 2026-12-15
+checked_on: 2026-12-15
+etag: "dpKDiBlhglF2+dJ8Xes7ohLtck0="
+last_modified: Sat, 05 Dec 2026 09:57:14 GMT
+learn_updated_at: 2026-06-26T22:37:00.0000000Z
+learn_canonical: https://learn.microsoft.com/en-us/entra/identity/saas-apps/n-able-user-provisioning-tutorial
+sha256: 5086ec9c14eaaa04600de8aa2fda454d97ad1c6f60cadf750b5ec8343e8bcd6f
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
+---
+# Configure N-able User Provisioning for automatic user provisioning with Microsoft Entra ID - Microsoft Entra ID
+
+This article describes the steps you need to perform in both N-able User Provisioning and Microsoft Entra ID to configure automatic user provisioning. When configured, Microsoft Entra ID automatically provisions and deprovisions users to [N-able User Provisioning](https://www.n-able.com) using the Microsoft Entra provisioning service. For important details on what this service does, how it works, and frequently asked questions, see [Automate user provisioning and deprovisioning to SaaS applications with Microsoft Entra ID](../app-provisioning/user-provisioning).
+
+## Supported capabilities
+
+- Create users in N-able User Provisioning.
+- Remove users in N-able User Provisioning when they don't require access anymore.
+- Keep user attributes synchronized between Microsoft Entra ID and N-able User Provisioning.
+
+Note
+
+To use the OAuth2 flow, users should use the https://portal.azure.com/?feature.userProvisioningV2Authentication=true url to access the Azure portal.
+
+## Prerequisites
+
+The scenario outlined in this article assumes that you already have the following prerequisites:
+
+- [A Microsoft Entra tenant](../../identity-platform/quickstart-create-new-tenant)
+- One of the following roles: [Application Administrator](/en-us/entra/identity/role-based-access-control/permissions-reference#application-administrator), [Cloud Application Administrator](/en-us/entra/identity/role-based-access-control/permissions-reference#cloud-application-administrator), or [Application Owner](/en-us/entra/fundamentals/users-default-permissions#owned-enterprise-applications).
+- A user account in N-able User Provisioning with Admin permissions.
+
+## Step 1: Plan your provisioning deployment
+
+- Learn about [how the provisioning service works](../app-provisioning/user-provisioning).
+- Determine who's in [scope for provisioning](../app-provisioning/define-conditional-rules-for-provisioning-user-accounts).
+- Determine what data to [map between Microsoft Entra ID and N-able User Provisioning](../app-provisioning/customize-application-attributes).
+
+## Step 2: Add N-able User Provisioning from the Microsoft Entra application gallery
+
+Add N-able User Provisioning from the Microsoft Entra application gallery to start managing provisioning to N-able User Provisioning. If you have previously setup N-able User Provisioning for SSO, you can use the same application. However it's recommended that you create a separate app when testing out the integration initially. Learn more about adding an application from the gallery [here](../enterprise-apps/add-application-portal).
+
+## Step 3: Define who is in scope for provisioning
+
+The Microsoft Entra provisioning service allows you to scope who is provisioned based on assignment to the application, or based on attributes of the user or group. If you choose to scope who is provisioned to your app based on assignment, you can use the [steps to assign users and groups to the application](../enterprise-apps/assign-user-or-group-access-portal). If you choose to scope who is provisioned based solely on attributes of the user or group, you can [use a scoping filter](../app-provisioning/define-conditional-rules-for-provisioning-user-accounts).
+
+- Start small. Test with a small set of users and groups before rolling out to everyone. When scope for provisioning is set to assigned users and groups, you can control this by assigning one or two users or groups to the app. When scope is set to all users and groups, you can specify an [attribute based scoping filter](../app-provisioning/define-conditional-rules-for-provisioning-user-accounts).
+- If you need extra roles, you can [update the application manifest](../../identity-platform/howto-add-app-roles-in-apps) to add new roles.
+
+## Step 4: Configure automatic user provisioning to N-able User Provisioning
+
+This section guides you through the steps to configure the Microsoft Entra provisioning service to create, update, and disable users in N-able User Provisioning based on user assignments in Microsoft Entra ID.
+
+### To configure automatic user provisioning for N-able User Provisioning in Microsoft Entra ID:
+
+1. Sign in to the [Microsoft Entra admin center](https://entra.microsoft.com) as at least a [Cloud Application Administrator](../role-based-access-control/permissions-reference#cloud-application-administrator).
+2. Browse to **Entra ID** &gt; **Enterprise apps**
+
+    ![Screenshot of Enterprise applications blade.](common/enterprise-applications.png)
+3. In the applications list, select **N-able User Provisioning**.
+
+    ![Screenshot of the N-able User Provisioning link in the Applications list.](common/all-applications.png)
+4. Select the **Provisioning** tab.
+
+    ![Screenshot of the Provisioning tab in application settings.](common/provisioning.png)
+5. Select **+ New configuration**.
+
+    ![Screenshot of Provisioning tab automatic.](common/application-provisioning.png)
+6. In the **Tenant URL** field, enter your N-able User Provisioning Tenant URL and Secret Token. Select **Test Connection** to ensure Microsoft Entra ID can connect to N-able User Provisioning. If the connection fails, ensure your N-able User Provisioning account has the required admin permissions and try again.
+
+    Note
+
+    To use the OAuth2 flow, users should use the https://portal.azure.com/?feature.userProvisioningV2Authentication=true url to access the Azure portal.
+
+    ![Screenshot of Provisioning test connection.](common/provisioning-test-connection.png)
+7. Select **Create** to create your configuration.
+8. Select **Properties** on the **Overview** page.
+9. In the **Notification Email** field, enter the email address of a person who should receive the provisioning error notifications and select the **Send an email notification when a failure occurs** check box.
+
+    ![Screenshot of the Provisioning properties page.](common/provisioning-properties.png)
+10. Select **Attribute Mapping** in the left panel and select **users**.
+11. Review the user attributes that are synchronized from Microsoft Entra ID to N-able User Provisioning in the **Attribute-Mapping** section. The attributes selected as **Matching** properties are used to match the user accounts in N-able User Provisioning for update operations. If you choose to change the [matching target attribute](../app-provisioning/customize-application-attributes), you need to ensure that the N-able User Provisioning API supports filtering users based on that attribute. Select the **Save** button to commit any changes.
+
+    | Attribute | Type | Supported for filtering | Required by N-able User Provisioning |
+    | --- | --- | --- | --- |
+    | userName | String | ✓ | ✓ |
+    | active | Boolean |  | ✓ |
+    | name.givenName | String |  | ✓ |
+    | name.familyName | String |  | ✓ |
+12. To configure scoping filters, refer to the instructions provided in the [Scoping filter article](../app-provisioning/define-conditional-rules-for-provisioning-user-accounts).
+13. Use [on-demand provisioning](../app-provisioning/provision-on-demand) to validate sync with a small number of users before deploying more broadly in your organization.
+14. When you're ready to provision, select **Start Provisioning** from the **Overview** page.
+
+## Step 5: Monitor your deployment
+
+Once you configure provisioning, use the following resources to monitor your deployment:
+
+1. Use the [provisioning logs](../monitoring-health/concept-provisioning-logs) to determine which users are provisioned successfully or unsuccessfully
+2. Check the [progress bar](../app-provisioning/application-provisioning-when-will-provisioning-finish-specific-user) to see the status of the provisioning cycle and how close it's to completion
+3. If the provisioning configuration seems to be in an unhealthy state, the application goes into quarantine. Learn more about quarantine states the [application provisioning quarantine status](../app-provisioning/application-provisioning-quarantine-status) article.

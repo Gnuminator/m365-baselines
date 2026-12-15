@@ -1,0 +1,99 @@
+---
+source: https://learn.microsoft.com/entra/identity/saas-apps/merchlogix-provisioning-tutorial
+read_on: 2026-12-15
+checked_on: 2026-12-15
+etag: "cvyP1C3MkVbua300+vlBDaMvtAo="
+last_modified: Mon, 07 Dec 2026 10:40:37 GMT
+learn_updated_at: 2026-12-07T08:34:00.0000000Z
+learn_canonical: https://learn.microsoft.com/en-us/entra/identity/saas-apps/merchlogix-provisioning-tutorial
+sha256: fdbeb0c94874c38f213dab952c283a5b89d24381ac8f926137ca0eaca317067a
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
+---
+# Configure MerchLogix for automatic user provisioning with Microsoft Entra ID - Microsoft Entra ID
+
+The objective of this article is to demonstrate the steps to be performed in MerchLogix and Microsoft Entra ID to configure Microsoft Entra ID to automatically provision and de-provision users and/or groups to MerchLogix.
+
+Note
+
+This article describes a connector built on top of the Microsoft Entra user Provisioning Service. For important details on what this service does, how it works, and frequently asked questions, see [Automate user provisioning and deprovisioning to SaaS applications with Microsoft Entra ID](../app-provisioning/user-provisioning).
+
+## Prerequisites
+
+The scenario outlined in this article assumes that you already have the following prerequisites:
+
+- A Microsoft Entra user account with an active subscription. If you don't already have one, you can [Create an account for free](https://azure.microsoft.com/pricing/purchase-options/azure-account?cid=msft_learn).
+- One of the following roles:
+    - [Application Administrator](/en-us/entra/identity/role-based-access-control/permissions-reference#application-administrator)
+    - [Cloud Application Administrator](/en-us/entra/identity/role-based-access-control/permissions-reference#cloud-application-administrator)
+    - [Application Owner](/en-us/entra/fundamentals/users-default-permissions#owned-enterprise-applications).
+
+- A MerchLogix tenant
+- A technical contact at MerchLogix who can provide the SCIM endpoint URL and secret token required for user provisioning
+
+## Adding MerchLogix from the gallery
+
+Before configuring MerchLogix for automatic user provisioning with Microsoft Entra ID, you need to add MerchLogix from the Microsoft Entra application gallery to your list of managed SaaS applications.
+
+**To add MerchLogix from the Microsoft Entra application gallery, perform the following steps:**
+
+1. Sign in to the [Microsoft Entra admin center](https://entra.microsoft.com) as at least a [Cloud Application Administrator](../role-based-access-control/permissions-reference#cloud-application-administrator).
+2. Browse to **Entra ID** &gt; **Enterprise apps** &gt; **New application**.
+3. In the **Add from the gallery** section, type **MerchLogix** in the search box.
+4. Select **MerchLogix** from results panel and then add the app. Wait a few seconds while the app is added to your tenant.
+
+## Assigning users to MerchLogix
+
+Microsoft Entra ID uses a concept called "assignments" to determine which users should receive access to selected apps. In the context of automatic user provisioning, only the users and/or groups that have been "assigned" to an application in Microsoft Entra ID are synchronized.
+
+Before configuring and enabling automatic user provisioning, you should decide which users and/or groups in Microsoft Entra ID need access to MerchLogix. Once decided, you can assign these users and/or groups to MerchLogix by following the instructions here:
+
+- [Assign a user or group to an enterprise app](../enterprise-apps/assign-user-or-group-access-portal)
+
+### Important tips for assigning users to MerchLogix
+
+- It's recommended that a single Microsoft Entra user is assigned to MerchLogix to test your initial automatic user provisioning configuration. Additional users and/or groups may be assigned later once the tests are successful.
+- When assigning a user to MerchLogix, you must select any valid application-specific role (if available) in the assignment dialog. Users with the **Default Access** role are excluded from provisioning.
+
+## Configuring automatic user provisioning to MerchLogix
+
+This section guides you through the steps to configure the Microsoft Entra provisioning service to create, update, and disable users and/or groups in MerchLogix based on user and/or group assignments in Microsoft Entra ID.
+
+Tip
+
+You may also choose to enable SAML-based single sign-on for MerchLogix, following the instructions provided in the [MerchLogix single sign-on article](merchlogix-tutorial). Single sign-on can be configured independently of automatic user provisioning, though these two features complement each other.
+
+### To configure automatic user provisioning for MerchLogix in Microsoft Entra ID:
+
+1. Sign in to the [Microsoft Entra admin center](https://entra.microsoft.com) as at least a [Cloud Application Administrator](../role-based-access-control/permissions-reference#cloud-application-administrator).
+2. Browse to **Entra ID** &gt; **Enterprise apps**
+3. Select **MerchLogix** from your list of applications.
+4. Select the **Provisioning** tab.
+
+    ![Screenshot of the Manage options with the Provisioning option called out.](common/provisioning.png)
+5. Select **+ New configuration**.
+
+    ![Screenshot of Provisioning tab automatic.](common/application-provisioning.png)
+6. In the **Tenant URL** field, input your MerchLogix Tenant URL and Secret Token. Select **Test Connection** to ensure Microsoft Entra ID can connect to MerchLogix. If the connection fails, ensure your MerchLogix account has the required admin permissions and try again.
+
+    ![Screenshot of Provisioning test connection.](common/provisioning-test-connection.png)
+7. Select **Create** to create your configuration.
+8. Select **Properties** on the **Overview** page.
+9. Select the **Edit** icon to edit the properties. Enable notification emails and provide an email to receive quarantine emails. Enable accidental deletions prevention. Select **Apply** to save the changes.
+
+    ![Screenshot of Provisioning properties.](common/provisioning-properties.png)
+10. Select **Attribute Mapping** in the left panel and select **users**.
+11. Review the user attributes that are synchronized from Microsoft Entra ID to MerchLogix in the **Attribute Mapping** section. The attributes selected as **Matching** properties are used to match the user accounts in MerchLogix for update operations. Select the **Save** button to commit any changes.
+12. Select **Groups**.
+13. Review the group attributes that are synchronized from Microsoft Entra ID to MerchLogix in the **Attribute Mapping** section. The attributes selected as **Matching** properties are used to match the groups in MerchLogix for update operations. Select the **Save** button to commit any changes.
+14. To configure scoping filters, refer to the following instructions provided in the [Scoping filter article](../app-provisioning/define-conditional-rules-for-provisioning-user-accounts).
+15. Use [on-demand provisioning](../app-provisioning/provision-on-demand) to validate sync with a small number of users before deploying more broadly in your organization.
+16. When you're ready to provision, select **Start Provisioning** from the **Overview** page.
+
+## Monitor your deployment
+
+Once you configure provisioning, use the following resources to monitor your deployment:
+
+1. Use the [provisioning logs](../monitoring-health/concept-provisioning-logs) to determine which users are provisioned successfully or unsuccessfully
+2. Check the [progress bar](../app-provisioning/application-provisioning-when-will-provisioning-finish-specific-user) to see the status of the provisioning cycle and how close it's to completion
+3. If the provisioning configuration seems to be in an unhealthy state, the application goes into quarantine. Learn more about quarantine states the [application provisioning quarantine status](../app-provisioning/application-provisioning-quarantine-status) article.

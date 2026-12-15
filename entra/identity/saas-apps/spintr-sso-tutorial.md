@@ -1,0 +1,102 @@
+---
+source: https://learn.microsoft.com/entra/identity/saas-apps/spintr-sso-tutorial
+read_on: 2026-12-15
+checked_on: 2026-12-15
+etag: "QbgL5lNhGab3L9q6CeAc3hO+B8c="
+last_modified: Mon, 07 Dec 2026 10:41:46 GMT
+learn_updated_at: 2026-12-07T08:34:00.0000000Z
+learn_canonical: https://learn.microsoft.com/en-us/entra/identity/saas-apps/spintr-sso-tutorial
+sha256: 3b6c1dcfc4ec498a62c8652b86447995bd7ca8556c50768754e8952080380cca
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
+---
+# Configure Spintr SSO for Single sign-on with Microsoft Entra ID - Microsoft Entra ID
+
+In this article, you learn how to integrate Spintr SSO with Microsoft Entra ID. When you integrate Spintr SSO with Microsoft Entra ID, you can:
+
+- Control in Microsoft Entra ID who has access to Spintr SSO.
+- Enable your users to be automatically signed-in to Spintr SSO with their Microsoft Entra accounts.
+- Manage your accounts in one central location.
+
+To learn more about SaaS app integration with Microsoft Entra ID, see [What is application access and single sign-on with Microsoft Entra ID](../enterprise-apps/what-is-single-sign-on).
+
+## Prerequisites
+
+The scenario outlined in this article assumes that you already have the following prerequisites:
+
+- A Microsoft Entra user account with an active subscription. If you don't already have one, you can [Create an account for free](https://azure.microsoft.com/pricing/purchase-options/azure-account?cid=msft_learn).
+- One of the following roles:
+    - [Application Administrator](/en-us/entra/identity/role-based-access-control/permissions-reference#application-administrator)
+    - [Cloud Application Administrator](/en-us/entra/identity/role-based-access-control/permissions-reference#cloud-application-administrator)
+    - [Application Owner](/en-us/entra/fundamentals/users-default-permissions#owned-enterprise-applications).
+
+- Spintr SSO single sign-on (SSO) enabled subscription.
+
+## Scenario description
+
+In this article, you configure and test Microsoft Entra SSO in a test environment.
+
+- Spintr SSO supports **SP** initiated SSO
+- Spintr SSO supports **Just In Time** user provisioning
+
+## Adding Spintr SSO from the gallery
+
+To configure the integration of Spintr SSO into Microsoft Entra ID, you need to add Spintr SSO from the gallery to your list of managed SaaS apps.
+
+1. Sign in to the [Microsoft Entra admin center](https://entra.microsoft.com) as at least a [Cloud Application Administrator](../role-based-access-control/permissions-reference#cloud-application-administrator).
+2. Browse to **Entra ID** &gt; **Enterprise apps** &gt; **New application**.
+3. In the **Add from the gallery** section, type **Spintr SSO** in the search box.
+4. Select **Spintr SSO** from results panel and then add the app. Wait a few seconds while the app is added to your tenant.
+
+Alternatively, you can also use the [Enterprise App Configuration Wizard](https://portal.office.com/AdminPortal/home?Q=Docs#/azureadappintegration). In this wizard, you can add an application to your tenant, add users/groups to the app, assign roles, and walk through the SSO configuration as well. [Learn more about Microsoft 365 wizards.](/en-us/microsoft-365/admin/misc/azure-ad-setup-guides)
+
+## Configure and test Microsoft Entra single sign-on for Spintr SSO
+
+Configure and test Microsoft Entra SSO with Spintr SSO using a test user called **B.Simon**. For SSO to work, you need to establish a link relationship between a Microsoft Entra user and the related user in Spintr SSO.
+
+To configure and test Microsoft Entra SSO with Spintr SSO, complete the following building blocks:
+
+1. **Configure Microsoft Entra SSO**- to enable your users to use this feature.
+    - **Create a Microsoft Entra test user** - to test Microsoft Entra single sign-on with B.Simon.
+    - **Assign the Microsoft Entra test user** - to enable B.Simon to use Microsoft Entra single sign-on.
+2. **Configure Spintr SSO**- to configure the single sign-on settings on application side.
+    - **Create Spintr SSO test user** - to have a counterpart of B.Simon in Spintr SSO that's linked to the Microsoft Entra representation of user.
+3. **Test SSO** - to verify whether the configuration works.
+
+## Configure Microsoft Entra SSO
+
+Follow these steps to enable Microsoft Entra SSO.
+
+1. Sign in to the [Microsoft Entra admin center](https://entra.microsoft.com) as at least a [Cloud Application Administrator](../role-based-access-control/permissions-reference#cloud-application-administrator).
+2. Browse to **Entra ID** &gt; **Enterprise apps** &gt; **Spintr SSO** &gt; **Single sign-on**.
+3. On the **Select a single sign-on method** page, select **SAML**.
+4. On the **Set up single sign-on with SAML** page, select the edit/pen icon for **Basic SAML Configuration** to edit the settings.
+
+    ![Edit Basic SAML Configuration](common/edit-urls.png)
+5. On the **Basic SAML Configuration** section, enter the values for the following fields:
+
+    In the **Sign-on URL** text box, type a URL: `https://signin.spintr.me`
+6. On the **Set up single sign-on with SAML** page, in the **SAML Signing Certificate** section, find **Certificate (Base64)** and select **Download** to download the certificate and save it on your computer.
+
+    ![The Certificate download link](common/certificatebase64.png)
+7. On the **Set up Spintr SSO** section, copy the appropriate URL(s) based on your requirement.
+
+    ![Copy configuration URLs](common/copy-configuration-urls.png)
+
+### Create and assign Microsoft Entra test user
+
+Follow the guidelines in the [create and assign a user account](../enterprise-apps/add-application-portal-assign-users) quickstart to create a test user account called B.Simon.
+
+## Configure Spintr SSO
+
+To configure single sign-on on **Spintr SSO** side, you need to send the downloaded **Certificate (Base64)** and appropriate copied URLs from the application configuration to [Spintr SSO support team](mailto:support@spintr.me). They set this setting to have the SAML SSO connection set properly on both sides.
+
+### Create Spintr SSO test user
+
+In this section, a user called B.Simon is created in Spintr SSO. Spintr SSO supports just-in-time user provisioning, which is enabled by default. There's no action item for you in this section. If a user doesn't already exist in Spintr SSO, a new one is created after authentication.
+
+## Test SSO
+
+In this section, you test your Microsoft Entra single sign-on configuration using the Access Panel.
+
+When you select the Spintr SSO tile in the Access Panel, you should be automatically signed in to the Spintr SSO for which you set up SSO. For more information about the Access Panel, see [Introduction to the Access Panel](https://support.microsoft.com/account-billing/sign-in-and-start-apps-from-the-my-apps-portal-2f3b1bae-0e5a-4a86-a33e-876fbd2a4510).
