@@ -1,0 +1,81 @@
+---
+source: https://learn.microsoft.com/entra/id-governance/tenant-governance/how-to-terminate-governance-relationship
+read_on: 2026-12-15
+checked_on: 2026-12-15
+etag: "0wvEVQgNk9C9xIFRdvYv/D0rARI="
+last_modified: Sat, 05 Dec 2026 09:51:31 GMT
+learn_updated_at: 2026-11-17T08:34:00.0000000Z
+learn_canonical: https://learn.microsoft.com/en-us/entra/id-governance/tenant-governance/how-to-terminate-governance-relationship
+sha256: c6e6a905cde07bcfb4a7aa5e97ba73596ee3c90b3238cfe21c1bc93aab302a54
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
+---
+# Terminate a governance relationship - Microsoft Entra ID Governance
+
+This article describes how to terminate a governance relationship between a governing tenant and a governed tenant. When you terminate a governance relationship, Tenant Governance removes access granted only through that relationship. Resources still required by another relationship, preexisting resources, and unrelated grants are preserved.
+
+Terminate a governance relationship in two ways, depending on whether the governing tenant or the governed tenant initiates the termination.
+
+| Initiated by | Process |
+| --- | --- |
+| Governing tenant | Sends a termination request to the governed tenant. The governed tenant must confirm to complete termination. |
+| Governed tenant | Directly terminates the relationship. The governing tenant doesn't need to take any action. |
+
+## Prerequisites
+
+- You must have an active governance relationship between two tenants.
+- You need the **Tenant Governance Administrator** role.
+
+## Terminate a relationship: Governing tenant initiation
+
+The governing tenant can request to terminate a governance relationship. This process requires confirmation from the governed tenant before Tenant Governance removes the relationship and its resources.
+
+### Initiate termination as the governing tenant
+
+1. Sign in to the [Microsoft Entra admin center](https://entra.microsoft.com) as at least a **Tenant Governance Administrator** in the governing tenant.
+2. Browse to **Tenant governance** &gt; **Governed tenants**.
+3. Select the active governance relationship you want to terminate.
+4. Select **Terminate governance**.
+
+    The relationship status changes to **Termination requested**. Tenant Governance sends an email notification to the governed tenant about the termination request.
+5. Wait for the governed tenant to confirm the termination.
+
+    When the governed tenant confirms, Tenant Governance cleans up relationship-exclusive access in the governed tenant, and the relationship status changes to **Terminated**.
+
+### Confirm termination as the governed tenant
+
+When the governing tenant initiates termination, the governed tenant must confirm the request to complete the process.
+
+1. Sign in to the [Microsoft Entra admin center](https://entra.microsoft.com) as at least a **Tenant Governance Administrator** in the governed tenant.
+2. Browse to **Tenant governance** &gt; **Governing tenants**.
+3. Change the **Relationship status** filter to **Termination requested**.
+4. Select the tenant that requested termination.
+5. Select **Confirm termination**.
+
+    Tenant Governance cleans up relationship-exclusive access in the governed tenant, and the relationship status changes to **Terminated**. Tenant Governance sends an email notification to the governing tenant that termination is complete.
+
+## Directly terminate a relationship: Governed tenant
+
+As the governed tenant, directly terminate a governance relationship without requiring approval from the governing tenant.
+
+1. Sign in to the [Microsoft Entra admin center](https://entra.microsoft.com) as at least a **Tenant Governance Administrator** in the governed tenant.
+2. Browse to **Tenant governance** &gt; **Governing tenants**.
+3. Select the tenant whose governance relationship you want to terminate.
+4. Select **Terminate governance**.
+5. Review the details of the relationship, then confirm termination.
+
+    Tenant Governance cleans up relationship-exclusive access in the governed tenant, and the relationship status changes to **Terminated**. Tenant Governance sends an email notification to the governing tenant that the relationship is terminated.
+
+## What happens when you terminate a governance relationship
+
+When you terminate a governance relationship, Tenant Governance updates or deletes these resources from the governed tenant:
+
+- **Cross-tenant access policy**: Tenant Governance disables the service-provider setting when no other relationship for the same tenant pair still needs GDAP access. It preserves unrelated partner and B2B settings rather than deleting the entire partner policy.
+- **GDAP role assignments**: Tenant Governance removes assignments used only by the terminated relationship and preserves assignments required by surviving relationships. It doesn't remove the source group or its membership.
+- **Service principals and permissions**: Tenant Governance removes relationship-exclusive grants and injected applications that qualify for cleanup. It preserves shared or preexisting applications, surviving or unrelated grants, and the source application registration.
+
+After termination, users from the governing tenant can no longer sign in to the governed tenant with their governing tenant credentials through the governance relationship.
+
+Other active relationships or independently granted permissions can still provide access. Terminating one link in a multi-tier arrangement doesn't terminate the other links.
+
+Time-bound relationships can also end automatically through [expiration](how-to-manage-relationship-expiration). Automatic expiration doesn't require the manual confirmation workflow described in this article.

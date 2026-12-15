@@ -1,0 +1,37 @@
+---
+source: https://learn.microsoft.com/entra/global-secure-access/concept-private-access-sign-in-every-time
+read_on: 2026-12-15
+checked_on: 2026-12-15
+etag: "HGToSZpnbq+wYSN6mO+xzdnkj6A="
+last_modified: Sat, 05 Dec 2026 09:50:35 GMT
+learn_updated_at: 2026-11-03T18:34:00.0000000Z
+learn_canonical: https://learn.microsoft.com/en-us/entra/global-secure-access/concept-private-access-sign-in-every-time
+sha256: 0c892e3795670be820391a8c9482ab78b7d6e2a1df8d409be970f83b6caccb03
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
+---
+# Microsoft Entra Private Access sign-in every time (preview) - Global Secure Access
+
+Sign-in every time (preview) is a Microsoft Entra Private Access feature that uses Conditional Access to require reauthentication when users access sensitive private applications.
+
+Use this overview to understand the supported client requirements, Conditional Access dependency, and reauthentication behavior before you plan your deployment.
+
+Global Secure Access uses the Conditional Access **Every time strict (preview)** control for this feature. The Global Secure Access feature requires Conditional Access. You can use **Every time strict (preview)** in Conditional Access independently of Global Secure Access.
+
+## Supported clients and platforms
+
+Sign-in every time (preview) is currently supported only with the Global Secure Access client for Windows, version **2.34.222 or later**. Users with earlier Windows client versions or other operating systems are blocked from accessing applications where the feature is enforced.
+
+## Scope enforcement by operating system
+
+Depending on your requirements, you may want to allow access to these private applications from non-Windows devices, skipping sign in frequency requirements. You can use Conditional Access [device platform conditions](../identity/conditional-access/concept-conditional-access-conditions#device-platforms) to exclude non-Windows operating systems from policies that enforce sign-in every time.
+
+## Reauthentication interval
+
+Global Secure Access has a **five-minute reauthentication window**. It doesn't prompt the user to reauthenticate if it's been less than five minutes since the user signed in to a given private application. The following example illustrates sign-in prompt behavior and the user experience:
+
+1. A Global Secure Access administrator configures a policy for the private application called 'SSH admin tools jump box' to use the **Every time strict (preview)** session control.
+2. The user, a Linux administrator, opens the terminal on their Windows desktop and attempts to access the SSH admin tools application. Global Secure Access detects that more than five minutes have elapsed since the last sign-in and triggers an authentication prompt.
+3. The user completes authentication at 09:01:15, accesses the application, runs one command, and closes the terminal at 09:01:55.
+4. The user reopens the terminal at 09:03:45 and accesses the application again. Since it's been less than five minutes, a new sign-in prompt isn't triggered. The user completes the task and closes the terminal.
+5. At 09:10:34, the user reopens the terminal. Since it's been more than five minutes since 09:01:15, the user is required to reauthenticate.

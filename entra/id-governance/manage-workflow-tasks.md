@@ -1,0 +1,63 @@
+---
+source: https://learn.microsoft.com/entra/id-governance/manage-workflow-tasks
+read_on: 2026-12-15
+checked_on: 2026-12-15
+etag: "bwP9XVPF5ssHAqqkkF5ZrVeDKYk="
+last_modified: Sat, 05 Dec 2026 09:51:17 GMT
+learn_updated_at: 2026-04-09T05:04:00.0000000Z
+learn_canonical: https://learn.microsoft.com/en-us/entra/id-governance/manage-workflow-tasks
+sha256: 3d79fbbc5a200be1b7017b229c8c84ca9f5001f7ecd96728c451695d2ed19313
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
+---
+# Manage workflow versions - Microsoft Entra ID Governance
+
+Workflows created with Lifecycle Workflows are able to grow and change with the needs of your organization. Workflows exist as versions from creation. When you make changes to anything other than basic information, you create a new version of the workflow. For more information, see [Manage a workflow's properties](manage-workflow-properties).
+
+Changing a workflow's tasks or execution conditions requires the creation of a new version of that workflow. Tasks within workflows can be added, reordered, and removed at will. Updating a workflow's tasks or execution conditions within the Microsoft Entra admin center triggers the creation of a new version of the workflow automatically. Making these updates in Microsoft Graph requires the new workflow version to be created manually.
+
+## Edit the tasks of a workflow using the Microsoft Entra admin center
+
+Tasks within workflows can be added, edited, reordered, and removed at will. To edit the tasks of a workflow using the Microsoft Entra admin center, you complete the following steps:
+
+1. Sign in to the [Microsoft Entra admin center](https://entra.microsoft.com) as at least a [Lifecycle Workflows Administrator](../identity/role-based-access-control/permissions-reference#lifecycle-workflows-administrator).
+2. Browse to **ID Governance** &gt; **Lifecycle workflows** &gt; **workflows**.
+3. Select the workflow that you want to edit the tasks of and on the left side of the screen, select **Tasks**.
+4. You can add a task to the workflow by selecting the **Add task** button.
+
+    [![Screenshot of adding a task to a workflow.](media/manage-workflow-tasks/manage-tasks.png)](media/manage-workflow-tasks/manage-tasks.png#lightbox)
+5. You can enable and disable tasks as needed by using the **Enable** and **Disable** buttons.
+6. You can reorder the order in which tasks are executed in the workflow by selecting the **Reorder** button. You can also remove a task from a workflow by using the **Remove** button.
+
+    ![Screenshot of reordering tasks in a workflow.](media/manage-workflow-tasks/manage-tasks-reorder.png)
+7. After making changes, select **save** to capture changes to the tasks.
+
+## Edit the execution conditions of a workflow using the Microsoft Entra admin center
+
+To edit the execution conditions of a workflow using the Microsoft Entra admin center, you do the following steps:
+
+1. On the left menu of Lifecycle Workflows, select **Workflows**.
+2. On the left side of the screen, select **Execution conditions**. [![Screenshot of the execution condition details of a workflow.](media/manage-workflow-tasks/execution-conditions-details.png)](media/manage-workflow-tasks/execution-conditions-details.png#lightbox)
+3. On this screen, you're presented with **Trigger details**. You see a trigger type and attribute details. In the template you can edit the attribute details to define when a workflow runs.
+4. Select the **Scope details** tab. [![Screenshot of the execution scope page of a workflow.](media/manage-workflow-tasks/execution-conditions-scope.png)](media/manage-workflow-tasks/execution-conditions-scope.png#lightbox)
+5. On this screen you can define rules for who the workflow runs. If the trigger **Scope type** is set as Rule-Based, you can define the rule using expressions on user properties. For more information on supported user properties, see [supported queries on user properties](/en-us/graph/aad-advanced-queries#user-properties). If the trigger scope type is group-based, you're able to select which group is the scope of the workflow.
+6. After making changes, select **save** to capture changes to the execution conditions.
+
+## See versions of a workflow using the Microsoft Entra admin center
+
+1. On the left menu of Lifecycle Workflows, select **Workflows**.
+2. On this page, you see a list of all of your current workflows. Select the workflow that you want to see versions of.
+3. On the left side of the screen, select **Versions**.
+
+    [![Screenshot of versions of a workflow.](media/manage-workflow-tasks/manage-versions.png)](media/manage-workflow-tasks/manage-versions.png#lightbox)
+4. On this page, you see a list of the workflow versions.
+
+    [![Screenshot of managing version list of lifecycle workflows.](media/manage-workflow-tasks/manage-versions-list.png)](media/manage-workflow-tasks/manage-versions-list.png#lightbox)
+
+## Create a new version of an existing workflow using Microsoft Graph
+
+To create a new version of a workflow via API using Microsoft Graph, see: [workflow: createNewVersion](/en-us/graph/api/identitygovernance-workflow-createnewversion)
+
+### List workflow versions using Microsoft Graph
+
+To list workflow versions via API using Microsoft Graph, see: [List versions (of a lifecycle workflow)](/en-us/graph/api/identitygovernance-workflow-list-versions)

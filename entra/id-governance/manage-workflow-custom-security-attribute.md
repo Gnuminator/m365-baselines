@@ -1,0 +1,64 @@
+---
+source: https://learn.microsoft.com/entra/id-governance/manage-workflow-custom-security-attribute
+read_on: 2026-12-15
+checked_on: 2026-12-15
+etag: "H7ENLuWzV9E2TIesllA4U7q+Q6g="
+last_modified: Tue, 08 Dec 2026 12:19:17 GMT
+learn_updated_at: 2026-12-08T08:34:00.0000000Z
+learn_canonical: https://learn.microsoft.com/en-us/entra/id-governance/manage-workflow-custom-security-attribute
+sha256: 2f8f4963775bfd3a1d2fdc5dca8407d4f5c7fee5692914ed1bb960526144b563
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
+---
+# Use custom security attributes to scope a workflow - Microsoft Entra ID Governance
+
+Workflows created using Lifecycle workflows can be scoped based on attributes, including custom security attributes, configured for a user. You can use existing custom security attributes configured for your tenant, which contain sensitive data for a user, to further control the set of users for whom the workflow runs. For more information about custom security attributes, and their use cases, see: [What are custom security attributes in Microsoft Entra ID?](../fundamentals/custom-security-attributes-overview).
+
+## Prerequisites
+
+Using this feature requires Microsoft Entra ID Governance or Microsoft Entra Suite licenses. To find the right license for your requirements, see [Microsoft Entra ID Governance licensing fundamentals](licensing-fundamentals).
+
+To scope a workflow using a custom security attribute, you must have a custom security attribute set and its definitions created in your tenant. For a guide on adding a custom security attribute set, and setting its definitions, see: [Add or deactivate custom security attribute definitions in Microsoft Entra ID](../fundamentals/custom-security-attributes-add). When you have created a custom set attribute and set its definitions, you must also assign this attribute to a user. For a guide on assigning custom security attributes to a user, see: [Assign custom security attributes to a user](../identity/users/users-custom-security-attributes#assign-custom-security-attributes-to-a-user).
+
+Note
+
+The [prerequisite](manage-workflow-custom-security-attribute#prerequisites) steps of creating, defining, and assigning a custom security attribute must be performed using the [Attribute Assignment Administrator](../identity/role-based-access-control/permissions-reference#attribute-assignment-administrator) role. The Lifecycle Workflows Administrator role alone cannot create, update, or assign custom security attributes.
+
+## Add a custom security attribute to the scope of a workflow using the Microsoft Entra admin center
+
+Workflows can be created with, or edited to include, a custom security attribute as a scope. The following steps walk you through editing an existing workflow to use a custom security attribute as a scope. For a guide on creating a workflow from scratch, with which you could scope a workflow using custom security attributes, see: [Create a lifecycle workflow](create-lifecycle-workflow). To edit a workflow to include a custom security attribute to its scope, you complete the following steps.
+
+1. Sign in to the [Microsoft Entra admin center](https://entra.microsoft.com) as at least a [Lifecycle Workflows Administrator](../identity/role-based-access-control/permissions-reference#lifecycle-workflows-administrator) and [Attribute Assignment Administrator](../identity/role-based-access-control/permissions-reference#attribute-assignment-administrator).
+2. Browse to **ID Governance** &gt; **Lifecycle workflows** &gt; **Workflows**.
+3. On the Workflows page, select the workflow that you want to use a custom security attribute as part of the scope for.
+4. On the specific workflow page, select **Execution conditions**.
+5. On the execution conditions page, select **Scope details**.
+6. On the scope details page, select **Add expression**, and from the drop-down list locate your custom security attributes, and then set its value. ![Screenshot of a list of custom security attributes on the scope screen.](media/manage-workflow-custom-security-attribute/custom-attribute-list.png)
+
+    Note
+
+    Deactivated custom security attributes don't appear in this list.
+7. After setting the value for the custom security attribute, select **Save**.
+
+## Add a custom security attribute to the scope of the workflow using Microsoft Graph
+
+As adding a custom security attribute to the scope of a workflow updates its execution conditions, you'd be creating a new version of the workflow. To create a new version of a workflow via API using Microsoft Graph, see: [workflow: createNewVersion](/en-us/graph/api/identitygovernance-workflow-createnewversion).
+
+## View custom security attribute used as a scope of the workflow
+
+After you scope a workflow using a custom security attribute, you can view this information within the workflow audit logs. To view these details, do the following steps:
+
+1. Sign in to the [Microsoft Entra admin center](https://entra.microsoft.com) as at least a [Lifecycle Workflows Administrator](../identity/role-based-access-control/permissions-reference#lifecycle-workflows-administrator) and [Attribute Assignment Administrator](../identity/role-based-access-control/permissions-reference#attribute-assignment-administrator).
+2. Browse to **ID Governance** &gt; **Lifecycle workflows** &gt; **Workflows**.
+3. On the workflows page, select **Audit Logs**.
+
+    Tip
+
+    Custom security attribute information of a workflow is also viewable, with proper permissions, from a specific workflow's version page.
+4. Select an event where a custom security attribute was used to scope a workflow during creation or added to an updated workflow, and then select **Modified properties**.
+5. On the version information page, under **Configure**, you should see the custom security attribute as the rule. ![Screenshot of custom security attribute as scope.](media/manage-workflow-custom-security-attribute/custom-attribute-scope.png)
+6. Your assigned roles determine whether you can see the full details of the custom security attributes being used. If you attempt to view custom security attribute information without the [Attribute Assignment Administrator](../identity/role-based-access-control/permissions-reference#attribute-assignment-administrator) or [Attribute Assignment Reader](../identity/role-based-access-control/permissions-reference#attribute-assignment-reader) role, the information is hidden. ![Screenshot of hidden attribute information.](media/manage-workflow-custom-security-attribute/attribute-information-hidden.png)
+
+Note
+
+For more information about custom security attributes being hidden, see: [Why can’t I see any custom security attributes in the Property list?](workflows-faqs#why-cant-i-see-any-custom-security-attributes-in-the-property-list).

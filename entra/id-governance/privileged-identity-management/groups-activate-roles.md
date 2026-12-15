@@ -1,0 +1,108 @@
+---
+source: https://learn.microsoft.com/entra/id-governance/privileged-identity-management/groups-activate-roles
+read_on: 2026-12-15
+checked_on: 2026-12-15
+etag: "PraW+CdCyNGyhMeXvN1+b9K7z8w="
+last_modified: Sat, 05 Dec 2026 09:51:19 GMT
+learn_updated_at: 2026-11-17T08:34:00.0000000Z
+learn_canonical: https://learn.microsoft.com/en-us/entra/id-governance/privileged-identity-management/groups-activate-roles
+sha256: cfcbe3817509fcf777d093f2c9470feb7182b38cd9e7bee522436210690279bd
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
+---
+# Activate your group membership or ownership in Privileged Identity Management - Microsoft Entra ID Governance
+
+You can use Privileged Identity Management (PIM) in Microsoft Entra ID to have just-in-time membership in the group or just-in-time ownership of the group.
+
+This article is for eligible members or owners who want to activate their group membership or ownership in PIM.
+
+Choose the portal you use to activate your group membership or ownership.
+
+## Understand activation and deactivation
+
+Important
+
+When a group membership or ownership is activated, Microsoft Entra PIM temporarily adds an active assignment. Microsoft Entra PIM creates an active assignment (adds user as member or owner of the group) within seconds. When deactivation (manual or through activation time expiration) happens, Microsoft Entra PIM removes the user’s group membership or ownership within seconds as well.
+
+An application might provide access to users based on their group membership. In some situations, application access might not immediately reflect the fact that user was added to the group or removed from it. If application previously cached the fact that user isn't member of the group – when user tries to access application again, access might not be provided. Similarly, if application previously cached the fact that user is member of the group – when group membership is deactivated, user might still get access. Specific situation depends on the application’s architecture. For some applications, signing out and signing back in might help to get access added or removed.
+
+## PIM for Groups and ownership deactivation
+
+Microsoft Entra ID doesn't allow you to remove the last (active) owner of a group. For example, consider a group that has active owner A and eligible owner B. If user B activates their ownership with PIM and then later user A is removed from the group or from the tenant, deactivation of user B's ownership won't succeed.
+
+PIM will try to deactivate user B's ownership for up to 30 days. If another active owner C is added to the group, the deactivation will succeed. If deactivation is unsuccessful after 30 days, PIM will stop trying to deactivate user B's ownership and user B will continue to be an active owner.
+
+::: zone pivot="my-access"
+
+## Activate group membership or ownership in My Access portal
+
+Use [**Roles**](https://aka.ms/pim/roles) under **My Access** in the [My Access portal](../my-access-portal-overview) to activate your eligible group membership or ownership.
+
+Group membership and ownership activation through the My Access portal is in preview. You activate an existing eligible assignment to obtain temporary membership or ownership for your signed-in identity.
+
+1. Sign in to the [My Access portal](https://myaccess.microsoft.com) in the tenant where you have an eligible group assignment.
+2. Under **My Access**, select [**Roles**](https://aka.ms/pim/roles), and then select **Groups**.
+3. Find the group and select the eligible membership or ownership assignment you need for your task.
+
+    [![Screenshot of My Access Groups showing an eligible group membership assignment and its Activate action.](media/groups-activate-roles/my-access-groups.png)](media/groups-activate-roles/my-access-groups.png#lightbox)
+4. Review the activation details and complete the activation requirements shown for your membership or ownership assignment.
+5. Select **Activate** to submit your activation request. If approval is required, wait for approval before using the group access.
+
+The ownership deactivation restriction also applies when you activate ownership through the [My Access portal](../my-access-portal-overview).
+
+## View and cancel a pending request in My Access
+
+If you no longer need a pending membership or ownership activation, cancel the request in the My Access portal.
+
+1. Under **My Access**, select [**Roles**](https://aka.ms/pim/roles), and then select **Groups**.
+2. In the **Assignment status** dropdown, select **Pending**.
+3. Find the membership or ownership request you no longer need, and select **Cancel**.
+
+::: zone-end
+
+::: zone pivot="entra-admin-center"
+
+## Activate a role
+
+When you need to take on a group membership or ownership, you can request activation by using the **My roles** navigation option in PIM.
+
+1. Sign in to the [Microsoft Entra admin center](https://entra.microsoft.com).
+2. Browse to **ID Governance** &gt; **Privileged Identity Management** &gt; **My roles** &gt; **Groups**.
+
+    Note
+
+    You might also use this [short link](https://aka.ms/pim) to open the **My roles** page directly.
+3. In the **Eligible assignments** blade, review the list of groups that you have eligible membership or ownership for.
+
+    [![Screenshot of the list of groups that you have eligible membership or ownership for.](media/pim-for-groups/pim-group-6.png)](media/pim-for-groups/pim-group-6.png#lightbox)
+4. Select **Activate** for the eligible assignment you want to activate.
+5. Depending on the group’s setting, you might be asked to provide multifactor authentication or another form of credential.
+6. If necessary, specify a custom activation start time. The membership or ownership activates only after the selected time.
+7. Depending on the group’s setting, justification for activation might be required. If needed, provide the justification in the **Reason** box.
+
+    [![Screenshot of where to provide a justification in the Reason box.](media/pim-for-groups/pim-group-7.png)](media/pim-for-groups/pim-group-7.png#lightbox)
+8. Select **Activate**.
+
+If the [role requires approval](groups-approval-workflow) to activate, an Azure notification appears in the upper right corner of your browser informing you the request is pending approval.
+
+## View the status of your requests
+
+You can view the status of your pending requests to activate. It's important when your requests undergo approval of another person.
+
+1. Sign in to the [Microsoft Entra admin center](https://entra.microsoft.com).
+2. Browse to **ID Governance** &gt; **Privileged Identity Management** &gt; **My requests** &gt; **Groups**.
+3. Review the list of requests.
+
+    [![Screenshot of where to review the list of requests.](media/pim-for-groups/pim-group-8.png)](media/pim-for-groups/pim-group-8.png#lightbox)
+
+## Cancel a pending request
+
+1. Sign in to the [Microsoft Entra admin center](https://entra.microsoft.com).
+2. Browse to **ID Governance** &gt; **Privileged Identity Management** &gt; **My requests** &gt; **Groups**.
+
+    [![Screenshot of where to select the request you want to cancel.](media/pim-for-groups/pim-group-8.png)](media/pim-for-groups/pim-group-8.png#lightbox)
+3. For the request that you want to cancel, select **Cancel**.
+
+When you select **Cancel**, the request is canceled. To activate the role again, you have to submit a new request for activation.
+
+::: zone-end

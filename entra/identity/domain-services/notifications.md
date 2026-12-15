@@ -1,0 +1,76 @@
+---
+source: https://learn.microsoft.com/entra/identity/domain-services/notifications
+read_on: 2026-12-15
+checked_on: 2026-12-15
+etag: "xxGUJRFJ8GVsDKQFIPGuWpw1UWA="
+last_modified: Sat, 05 Dec 2026 09:53:32 GMT
+learn_updated_at: 2026-06-15T17:40:00.0000000Z
+learn_canonical: https://learn.microsoft.com/en-us/entra/identity/domain-services/notifications
+sha256: 789fc4270734dede29988eccbd4cf16fed6554151efbf3929e67f562d9036d89
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
+---
+# Email notifications for Microsoft Entra Domain Services - Microsoft Entra ID
+
+The health of a Microsoft Entra Domain Services managed domain is monitored by the Azure platform. The health status page in the Microsoft Entra admin center shows any alerts for the managed domain. To make sure issues are responded to in a timely manner, email notifications can be configured to report on health alerts as soon as they're detected in the Domain Services managed domain.
+
+This article shows you how to configure email notification recipients for a managed domain.
+
+## Email notification overview
+
+To alert you of issues with a managed domain, you can configure email notifications. These email notifications specify the managed domain that the alert is present on, give the time of detection, and a link to the health page in the Microsoft Entra admin center. You can then follow the provided troubleshooting advice to resolve the issues.
+
+The following example email notification indicates a critical warning or alert was generated on the managed domain:
+
+![Example email notification](media/entra-domain-services-alerts/email-alert.png)
+
+Warning
+
+Always make sure that the email comes from a verified Microsoft sender before you click the links in the message. The email notifications always come from the `azure-noreply@microsoft.com` address.
+
+### Why would I receive email notifications?
+
+Domain Services sends email notifications for important updates about the managed domain. These notifications are only for urgent issues that impact the service and should be addressed immediately. Each email notification is triggered by an alert on the managed domain. The alerts also appear in the Microsoft Entra admin center and can be viewed on the [Domain Services health page](check-health).
+
+Domain Services doesn't send emails for advertisement, updates, or sales purposes.
+
+### When do I receive email notifications?
+
+A notification is sent immediately when a [new alert](troubleshoot-alerts) is found on a managed domain. If the alert isn't resolved, another email notification is sent as a reminder every four days.
+
+### Who should receive the email notifications?
+
+The list of email recipients for Domain Services should be composed of people who are able to administer and make changes to the managed domain. This email list should be thought of as your "first responders" to any alerts and issues.
+
+You can add up to five more recipients for email notifications. If you want more than five recipients for email notifications, create a distribution list and add that to the notification list instead.
+
+You can also choose to have highly privileged roles in the Microsoft Entra directory and every member of the *AAD DC Administrators* group receive email notifications. Domain Services only sends notification to up to 100 email addresses, including the list of highly privileged role holders and AAD DC Administrators.
+
+## Configure email notifications
+
+To review the existing email notification recipients, or add recipients, complete the following steps:
+
+1. Sign in to the [Microsoft Entra admin center](https://entra.microsoft.com) as a [Global Administrator](../role-based-access-control/permissions-reference#global-administrator).
+2. Search for and select **Microsoft Entra Domain Services**.
+3. Select your managed domain, such as *aaddscontoso.com*.
+4. On the left-hand side of the Domain Services resource window, select **Notification settings**. The existing recipients for email notifications are shown.
+5. To add an email recipient, enter the email address in the additional recipients table.
+6. When done, select **Save** on the top-hand navigation.
+
+Warning
+
+When you change the notification settings, the notification settings for the entire managed domain are updated, not just yourself.
+
+## Frequently asked questions
+
+### I received an email notification for an alert but when I logged on to the Microsoft Entra admin center there was no alert. What happened?
+
+If an alert is resolved, the alert is cleared from the Microsoft Entra admin center. The most likely reason is that someone else who receives email notifications resolved the alert on the managed domain, or it was automatically resolved by Azure platform.
+
+### Why can I not edit the notification settings?
+
+If you're unable to access the notification settings page in the Microsoft Entra admin center, you don't have the permissions to edit the managed domain. Contact a highly privileged administrator to either get permissions to edit Domain Services resource or be removed from the recipient list.
+
+### I don't seem to be receiving email notifications even though I provided my email address. Why?
+
+Check your spam or junk folder in your email for the notification and make sure to allow the sender of `azure-noreply@microsoft.com`.
