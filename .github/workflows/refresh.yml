@@ -30,7 +30,7 @@ concurrency:
   group: refresh
   cancel-in-progress: false
 env:
-  M365_SHA: f2ddb765af373ffd7725ccd4fe006f012367b563
+  M365_SHA: 6750a75837bb4c4770418644312563eab45a7729
 jobs:
   fetch:
     runs-on: ubuntu-latest
