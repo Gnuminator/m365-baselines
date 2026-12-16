@@ -79,7 +79,9 @@ jobs:
         run: |
           set -eu
           mkdir -p "$RUNNER_TEMP/handover"
-          tar -czf "$RUNNER_TEMP/handover/tree.tgz" --exclude=.git .
+          # Only what the fetcher writes goes across (pages and _state). Capture lists, workflows, scripts and the
+          # top-level text files are left out, so a PR merged while this run is going is never put back to its old state.
+          tar -czf "$RUNNER_TEMP/handover/tree.tgz" --exclude=.git --exclude=./_lists --exclude=./.github --exclude=./scripts --exclude=./tests --exclude=./README.md --exclude=./LICENSE --exclude=./NOTICE .
           cp "$RUNNER_TEMP/report.json" "$RUNNER_TEMP/rc" "$RUNNER_TEMP/handover/"
       - name: Hand the result to the push job
         uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
@@ -114,7 +116,7 @@ jobs:
       - name: Unpack over the working tree
         run: |
           set -eu
-          tar -xzf "$RUNNER_TEMP/handover/tree.tgz" -C . --no-same-owner
+          tar -xzf "$RUNNER_TEMP/handover/tree.tgz" -C . --no-same-owner --exclude=./_lists --exclude=./.github --exclude=./scripts --exclude=./tests --exclude=./README.md --exclude=./LICENSE --exclude=./NOTICE
       - name: Commit and push what changed
         run: |
           set -eu
