@@ -1,0 +1,147 @@
+---
+source: https://learn.microsoft.com/office365/customlearning/custom_manualsetup
+read_on: 2026-12-16
+checked_on: 2026-12-16
+etag: "7gSKJb8gzbtuJQirxpnwWQvwH94="
+last_modified: Sat, 05 Dec 2026 08:33:58 GMT
+learn_updated_at: 2025-09-11T08:36:00.0000000Z
+learn_canonical: https://learn.microsoft.com/en-us/office365/customlearning/custom_manualsetup
+sha256: 198c698a092172938c6830107286eaa60b62e461b1e99e98b399ddfcfbd6cf5c
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
+---
+# Learning pathways manual setup
+
+Microsoft 365 learning pathways offers a manual setup for organizations that need support for one of the following scenarios:
+
+- Your organization has an established SharePoint Online modern communication site dedicated to training and you want to add learning pathways to that site. In this scenario, the learning pathways web part hasn't been set up on the site.
+- You want to install learning pathways for multilingual support in one of your organization's SharePoint Communication sites. The site has, or will have, a default language that isn't English and is one of the languages supported by learning pathways. Here are the languages supported by learning pathways:
+- English
+- Chinese (Simplified)
+- French
+- German
+- Italian (Italy)
+- Japanese (Japan)
+- Portuguese (Brazilian)
+- Russian (Russian)
+- Spanish
+
+Manual setup of learning pathways requires experience working with Windows PowerShell and the SharePoint Online Management Shell. Here's an overview of the steps for the manual setup of learning pathways:
+
+- Validate that you have met all the prerequisites.
+- Check the default language settings for your site. If OK, continue with manual install. If you need a different default language setting, you need to create a new site.
+- Install the customlearning.sppkg file in your SharePoint Tenant App Catalog.
+- Provision/identify a modern communication site to act as your Microsoft 365 learning pathways home site.
+- Execute a PowerShell script that configures your tenant with the artifacts that learning pathways depends on.
+- Navigate to the CustomLearningAdmin.aspx site page to load the admin web part to initialize the custom-content configuration.
+
+## Prerequisites
+
+To ensure a successful manual setup of the learning pathways web part, the following prerequisites must be met.
+
+- You must have set up and configured the tenant-wide App Catalog. See [Set up your Office 365 tenant](/en-us/sharepoint/dev/spfx/set-up-your-developer-tenant#create-app-catalog-site) and follow the "Create App Catalog" site section.
+- If your tenant-wide App Catalog is already provisioned, you need access to an account that has rights to upload a package to it. Generally this account has a SharePoint administrator role.
+- If an account with that role doesn't work, go to the SharePoint admin center and find the Site Collection Administrators for the App Catalog site collection and either sign in as one of the Site Collection Administrators, or add the SharePoint administrator account that failed to the Site Collection Administrators.
+- You'll also need access to an account that is a SharePoint Tenant Admin.
+
+## Step 1 - Check your language settings
+
+As the first step of the manual install process, check your site language settings. Here are the possible options:
+
+### Option 1 - You don't want multilingual support
+
+If you don't want multilingual support for your site, ensure it's turned off.
+
+1. From the SharePoint communication site, select **Settings** &gt; **Site information** &gt; **View all site settings** &gt; **Language settings**.
+2. Set the **Enable pages and news to be translated into multiple languages** switch to **Off**.
+3. Select **Save**.
+4. Continue to Step 2.
+
+## Option 2 - You want multilingual support and you're OK with the default language
+
+A SharePoint communication site has a default language. The default language determines the language in which you view learning pathways, including the learning pathways Administration page. The default language setting is set when the site is first created and can't be changed afterward. Before continuing with the manual setup, ensure you're OK with default language of the target site.
+
+1. From the SharePoint communication site, select **Settings** &gt; **Site information** &gt; **View all site settings** &gt; **Language settings**.
+2. Set the **Enable pages and news to be translated into multiple languages** switch to **On**.
+
+- If you're OK with the language that appears at the top of the list under **Language**, you can add additional languages, and then select **Save**. Continue to Step 2. - If you want a different default language than what's been selected for the site, you need to create a new SharePoint Communication site with the language you want. Continue to Option 3.
+
+## Option #3 - You want multilingual support but want a different default language for the site
+
+With this option, you create a new SharePoint Online communication site with the default language you want, and then set the Language settings for the site.
+
+1. To create a new SharePoint communication site, see [Create a communication site in SharePoint Online](https://support.microsoft.com/office/create-a-communication-site-in-sharepoint-online-7fb44b20-a72f-4d2c-9173-fc8f59ba50eb). When creating the site, be sure to set the language to the default language you want for learning pathways.
+2. From the site you created, select **Settings** &gt; **Site information** &gt; **View all site settings** &gt; **Language settings**.
+3. Set the **Enable pages and news to be translated into multiple languages** switch to **On**.
+4. Add additional languages, if necessary, and then select **Save**.
+5. Continue to Step 2.
+
+>
+> ![Note] If you need to migrate custom content from a site to a newly created site, see the "Migrate Custom Content" section later in this document.
+
+## Step 2 - Get the web part package and setup script from GitHub
+
+As part of the setup process, you need the Microsoft 365 learning pathways Web part package and the PowerShell Setup Script.
+
+- Go to the [learning pathways GitHub Repository](https://github.com/pnp/custom-learning-office-365).
+- Select **Download** to save the web part package and script to a local drive. You'll be using the script and the web part package in later steps of this process.
+
+## Step 2 - Upload the web part to the Tenant App Catalog
+
+To set up Microsoft 365 learning pathways, you upload the customlearning.sppkg file to the tenant-wide App Catalog and deploy it. See [Use the App Catalog to make custom business apps available for your SharePoint Online environment](/en-us/sharepoint/use-app-catalog) for detailed instructions on how to add an app to the App Catalog.
+
+## Step 3 - Provision/identify a modern communication site
+
+Either identify an existing SharePoint communication site or provision a new one in your SharePoint Online tenant. For more information about how to provision a communication site, see [Create a communication site in SharePoint Online](https://support.office.com/article/create-a-communication-site-in-sharepoint-online-7fb44b20-a72f-4d2c-9173-fc8f59ba50eb) and follow the steps to create a communication site.
+
+## Step 4 - Add the Microsoft 365 learning pathways app to the site
+
+1. From the SharePoint site, select the System menu, then select **Add an App**.
+2. Under **Your Apps**, select **From Your Organization**, and then select **learning pathways for Office 365**.
+
+## Step 5 - Set permissions for the site
+
+Ensure the following permissions are set for the site:
+
+- **Site Collection Administrator or part of the Owners group** - Permissions required to initialize the CustomConfig list item that sets up learning pathways for its first use.
+- **Members group** - permissions required to Administer learning pathways, including hiding and showing content, and administering custom playlists
+- **Visitors group** - permissions required to view site content.
+
+## Step 6- Execute PowerShell Configuration Script
+
+A PowerShell script `CustomLearningConfiguration.ps1` is included that you'll need to execute to create three [tenant properties](/en-us/sharepoint/dev/spfx/tenant-properties) that the solution uses. In addition, the script creates two [single part app pages](/en-us/sharepoint/dev/spfx/web-parts/single-part-app-pages) in the site pages library to host the admin and user web parts at a known location.
+
+1. If you haven't already downloaded the SharePoint Online Management Shell, download it now. See [SharePoint Online Management Shell Download](https://go.microsoft.com/fwlink/p/?LinkId=255251).
+2. You may need to set a PowerShell execution policy to run the script. For more information, see [About Execution Policies](/en-us/powershell/module/microsoft.powershell.core/about/about_execution_policies).
+3. Execute the `CustomLearningConfiguration.ps1` script. In addition to your Tenant Admin credentials, the script prompts you for your tenant name and site name. Considering the following example for your site URL, `https://contoso.sharepoint.com/sites/O365CL`, `contoso` is the tenant name and `O365CL` is the site name.
+
+### Disabling Telemetry Collection
+
+Part of this solution includes anonymized telemetry tracking opt in, which by default is set to on. If you're doing a manual install and you would like to turn telemetry tracking off, change the `CustomlearningConfiguration.ps1` script to set the $optInTelemetry variable to $false and run the script.
+
+## Validate Provisioning Success and Initialize the CustomConfig List
+
+After the PowerShell script is successfully run, you navigate to the site, initialize the **CustomConfig** list item that sets up learning pathways for its first use, and validate the site is working.
+
+- Go to `<YOUR-SITE-COLLECTION-URL>/SitePages/CustomLearningAdmin.aspx`. Opening **CustomLearningAdmin.aspx** initializes the **CustomConfig** list item that sets up learning pathways for first use. You should see a page that looks like this:
+
+![Admin app page](media/cg-adminapppage.png)
+
+## Add Owners to Site
+
+As the Tenant Admin, it's unlikely you'll be the person customizing the site, so you need to assign a few owners to the site. Owners have administrative privileges on the site so they can modify site pages and rebrand the site. They also have the ability to hide and show content delivered through the learning pathways Web part. In addition, they have the ability to build custom playlist and assign them to custom subcategories.
+
+1. From the SharePoint **Settings** menu, select **Site Permissions**.
+2. Select **Advanced Permission Settings**.
+3. Select **learning pathways for Office 365 Owners**.
+4. Select **New** &gt; **Add Users to this group**, and then add the people you want to be Owners.
+5. Add a link to [Explore the Site](custom_exploresite) in the Share message, and then select **Share**.
+
+## Migrate Custom Content
+
+After you reestablish your learning pathways site by following the steps above, you'll need to move the contents of your **CustomPlaylists** list and your **CustomAssets** list. You can also, optionally, move the actual custom pages that make up your custom assets if they live in the existing learning pathways site, and your intent is to delete it. The task can be difficult because for all the items in the **CustomPlaylists** list, the ID of the list item in the **CustomAssets** list is buried in the JSONData field of each playlist list item. So, simply moving the contents of the **CustomPlaylists** list from one site to the other won't be sufficient. Further, the **CustomAssets** list contains the absolute URL to the custom asset's page in the JSONData field of the list item. If the assets aren't moved and the site isn't renamed (thus changing the absolute URL to the asset's page), then **CustomAssets** can remain. But you'll need to manually correct the entries. Given the complexity of this type of migration we suggest you consider enlisting one of our learning pathways partners to assist you in making this transition.
+
+### Next Steps
+
+- See [Customize learning pathways](custom_overview).
+- See [Translate site pages](custom_translate_page_ml).
