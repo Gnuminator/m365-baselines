@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/windows/client-management/mdm/defender-csp
 read_on: 2026-12-15
 checked_on: 2026-12-15
-etag: "9nnELfRy4sX8bnQfVzG/wx9Hvfs="
+etag: "HAyTLboIWoLGkImLbRJVtIVtyTY="
 last_modified: Mon, 07 Dec 2026 08:18:02 GMT
 learn_updated_at: 2026-12-07T06:53:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/windows/client-management/mdm/defender-csp

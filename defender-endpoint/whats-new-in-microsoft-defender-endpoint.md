@@ -2,11 +2,11 @@
 source: https://learn.microsoft.com/defender-endpoint/whats-new-in-microsoft-defender-endpoint
 read_on: 2026-12-16
 checked_on: 2026-12-16
-etag: "b0W6QWiLKD351XiQW6NqTi7s4cA="
-last_modified: Fri, 04 Dec 2026 18:43:10 GMT
-learn_updated_at: 2026-12-04T18:34:00.0000000Z
+etag: "1yi3l4hDzG7JRmmcBjFpvVy07hY="
+last_modified: Wed, 16 Dec 2026 18:43:09 GMT
+learn_updated_at: 2026-12-16T18:39:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/defender-endpoint/whats-new-in-microsoft-defender-endpoint
-sha256: 768ce8dc6b86a16317df4d839056306d80368f7761a27484454e770a23b7e9f1
+sha256: 48dd1ef1b2e6bec61ae4baf4080a1a5d9659b5462d0bf7663aa588b44cb587d9
 fetcher: baseline_fetch/2
 licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
@@ -22,6 +22,7 @@ Learn more about [Preview features](/en-us/defender-xdr/preview).
 
 | Type | Feature | Preview/GA | Description |
 | --- | --- | --- | --- |
+| Feature | [Local AI agent discovery on Linux and WSL](local-agent-discovery-overview) | Preview | Discover supported local AI agents and their configured MCP servers on onboarded Linux, and investigate them in the AI agent inventory and advanced hunting. Linux requires Microsoft Defender version 101.26102.0001 or later. MCP server configuration discovery on Linux requires devices to be in the Insiders-Slow update channel. MCP server configuration discovery isn't currently supported on WSL. See the [discovery prerequisites](discover-local-ai-agents#prerequisites) and [support matrix](ai-agent-support-matrix). |
 | Release - macOS | Build 101.26102.0009 | GA | Release version 20.126102.9.0 released: See [enhancements and features for this release](microsoft-defender-endpoint-releases#macos--december-2026--101261020009). |
 | Feature | Microsoft Defender support for Linux Desktops | GA | **Microsoft Defender for Endpoint now extends support to Linux desktops .** All Linux distributions currently supported on servers are also supported on Linux desktops. Deployment methods and security capabilities remain consistent across both Linux servers and desktops. For details on licensing and supported distributions, see [prerequisites for Microsoft Defender on Linux](mde-linux-prerequisites#license-requirements) **Available in Microsoft Defender for Endpoint on Linux version 101.26102.0001 and above** |
 | Feature | [Tamper protection in audit mode for Linux](tamper-protection-linux-audit-mode) | GA | Detects and alerts on unauthorized modifications to Defender configurations, files, directories, processes, and services, including attempts by root users. Tampering activity is surfaced through alerts, the device timeline, and Advanced Hunting without blocking the activity. **Available in Microsoft Defender for Endpoint on Linux version 101.26102.0001 and later. Tamper protection in audit mode will be enabled by default, with a gradual rollout beginning in early December 2026.** |

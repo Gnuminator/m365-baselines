@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/windows/client-management/mdm/firewall-csp
 read_on: 2026-12-15
 checked_on: 2026-12-15
-etag: "egxeAmDr/davNt7PcxhftMwIqAQ="
+etag: "BrM2ShGDPJosQsWBlcdTPCF0DKU="
 last_modified: Mon, 07 Dec 2026 07:12:04 GMT
 learn_updated_at: 2026-12-07T06:53:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/windows/client-management/mdm/firewall-csp

@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/purview/data-gov-protection-policy
 read_on: 2026-12-15
 checked_on: 2026-12-15
-etag: "9cx8535YEFNiNjgfve8SbsFXPnY="
+etag: "H+l9ZaGQC/4+jXO0O2GVn9HC+kI="
 last_modified: Wed, 09 Dec 2026 00:21:31 GMT
 learn_updated_at: 2026-12-08T23:32:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/purview/data-gov-protection-policy

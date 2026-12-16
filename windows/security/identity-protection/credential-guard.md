@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/windows/security/identity-protection/credential-guard
 read_on: 2026-12-15
 checked_on: 2026-12-15
-etag: "ikR+gUrJSqH+VxM/mudehnYPdU8="
+etag: "44/OleYitDgxFoz/VVnnxKTyDPY="
 last_modified: Fri, 04 Dec 2026 02:31:09 GMT
 learn_updated_at: 2026-11-17T19:03:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/windows/security/identity-protection/credential-guard/

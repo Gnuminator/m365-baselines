@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/defender-cloud-apps/microsoft-365-security-center-defender-cloud-apps
 read_on: 2026-12-15
 checked_on: 2026-12-15
-etag: "jMQBF7TVc8l3r5i/9N5rX29+8xw="
+etag: "wSKyMnTuuexJT3U2btrZu4jAdsc="
 last_modified: Mon, 14 Dec 2026 10:10:16 GMT
 learn_updated_at: 2026-12-14T08:35:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/defender-cloud-apps/microsoft-365-security-center-defender-cloud-apps

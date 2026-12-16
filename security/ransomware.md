@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/security/ransomware
 read_on: 2026-12-16
 checked_on: 2026-12-16
-etag: "c777ovXjjp/AlwgJVdXShg3OD0Q="
+etag: "dcVw49aYjKkoxpGP1+FmLiWLcSg="
 last_modified: Fri, 04 Dec 2026 08:55:52 GMT
 learn_updated_at: 2026-04-27T22:02:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/security/ransomware/

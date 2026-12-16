@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/purview/data-classification-content-explorer
 read_on: 2026-12-15
 checked_on: 2026-12-15
-etag: "pPDU/S0WTpgUFwwsnvU5jQbYoyA="
+etag: "4vxNKqW4gZc8hQIYkVuIr/k1oXY="
 last_modified: Tue, 08 Dec 2026 23:44:28 GMT
 learn_updated_at: 2026-12-08T23:32:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/purview/data-classification-content-explorer

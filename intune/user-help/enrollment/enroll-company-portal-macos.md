@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/intune/user-help/enrollment/enroll-company-portal-macos
 read_on: 2026-12-16
 checked_on: 2026-12-16
-etag: "7Ia13nYZ6AdHRUgG43q+jnFjhzk="
+etag: "4PhRZPW5PF3yjzFbFUMyh8v5VbE="
 last_modified: Fri, 04 Dec 2026 21:46:16 GMT
 learn_updated_at: 2026-11-14T08:36:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/user-help/enrollment/enroll-company-portal-macos

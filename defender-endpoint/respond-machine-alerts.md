@@ -1,12 +1,12 @@
 ---
 source: https://learn.microsoft.com/defender-endpoint/respond-machine-alerts
-read_on: 2026-12-14
-checked_on: 2026-12-14
-etag: "Yv2U+tEsiTpA2ZkK6/3obhjup4M="
-last_modified: Mon, 14 Dec 2026 09:01:51 GMT
-learn_updated_at: 2026-12-14T08:35:00.0000000Z
+read_on: 2026-12-16
+checked_on: 2026-12-16
+etag: "ECAE7Vb37QJ1Y4gy9Z/AGbzbG4w="
+last_modified: Wed, 16 Dec 2026 13:44:27 GMT
+learn_updated_at: 2026-12-16T13:37:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/defender-endpoint/respond-machine-alerts
-sha256: a058aca17ff87a2cefe6f8fc01720edc36cd308a0002a2c04d3c17b392c90cdd
+sha256: 52a764c5209d7f2d7a8e1438aa68f74d357ebdc88e14eee98e607d049439ae07
 fetcher: baseline_fetch/2
 licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
@@ -506,17 +506,17 @@ In addition, you can expand the investigation by using advanced hunting. Look fo
 
 [![Screenshot of advanced hunting for user contain events.](/en-us/defender/media/defender-endpoint/user-contain-advanced-hunting.png)](/en-us/defender/media/defender-endpoint/user-contain-advanced-hunting.png#lightbox)
 
-## GPO hardening - predictive shielding (Preview)
+## GPO hardening
 
-The [predictive shielding](/en-us/defender-xdr/shield-predict-threats) (Preview) feature lets Defender for Endpoint apply the GPO hardening action. GPO hardening temporarily blocks new Group Policy Object policies on high-risk devices. This helps prevent compromise by limiting changes to key settings.
+Defender for Endpoint applies GPO hardening as part of [predictive shielding](/en-us/defender-xdr/shield-predict-threats). GPO hardening temporarily blocks new Group Policy Object policies on high-risk devices. This helps prevent compromise by limiting changes to key settings.
 
 To get better results from predictive shielding, use the Microsoft Defender for Identity sensor. For more information, see [Enrich predictive shielding with Microsoft Defender for Identity](/en-us/defender-xdr/shield-predict-threats-manage#enrich-predictive-shielding-data).
 
 After the action is applied, you can view its impact in the incident graph, track it in the Action center, and investigate with advanced hunting. For more information, see [Manage predictive shielding actions](/en-us/defender-xdr/shield-predict-threats-manage).
 
-## Safeboot hardening - predictive shielding (Preview)
+## Safeboot hardening
 
-As part of the [predictive shielding](/en-us/defender-xdr/shield-predict-threats) (Preview) feature, Defender for Endpoint automatically applies the Safeboot hardening action. Safeboot hardening helps protect devices from being compromised by enforcing stricter boot settings on devices that are predicted to be at high risk of compromise.
+Defender for Endpoint automatically applies Safeboot hardening as part of [predictive shielding](/en-us/defender-xdr/shield-predict-threats). Safeboot hardening helps protect devices from being compromised by enforcing stricter boot settings on devices that are predicted to be at high risk of compromise.
 
 To enrich predictive shielding actions, we recommend you use the Microsoft Defender for Identity sensor in your environment. For more information, see [Enrich predictive shielding with Microsoft Defender for Identity](/en-us/defender-xdr/shield-predict-threats-manage#enrich-predictive-shielding-data).
 

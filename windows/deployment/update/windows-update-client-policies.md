@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/windows/deployment/update/windows-update-client-policies
 read_on: 2026-12-15
 checked_on: 2026-12-15
-etag: "fMASiwfuoAIvCUlpiks3jSqw8gQ="
+etag: "fiShzMAn91O7OfO62hqhoRCQCa0="
 last_modified: Fri, 04 Dec 2026 02:32:45 GMT
 learn_updated_at: 2026-08-20T02:48:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/windows/deployment/update/windows-update-client-policies

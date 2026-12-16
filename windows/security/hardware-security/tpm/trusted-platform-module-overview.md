@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/windows/security/hardware-security/tpm/trusted-platform-module-overview
 read_on: 2026-12-15
 checked_on: 2026-12-15
-etag: "iBBwVlqACCdfBHjYjNyrKVAohCY="
+etag: "UPPFaNJZmz5AhkzJYCJSs97OwZ8="
 last_modified: Fri, 04 Dec 2026 03:01:31 GMT
 learn_updated_at: 2026-11-17T19:03:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/windows/security/hardware-security/tpm/trusted-platform-module-overview

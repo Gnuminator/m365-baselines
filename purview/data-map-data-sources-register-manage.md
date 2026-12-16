@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/purview/data-map-data-sources-register-manage
 read_on: 2026-12-15
 checked_on: 2026-12-15
-etag: "kBuvyWoJxcz8rPS0y/zolfq3rn8="
+etag: "bxiSynjbPqPT2EPiyp5lI984uvo="
 last_modified: Wed, 09 Dec 2026 06:49:03 GMT
 learn_updated_at: 2026-12-08T23:32:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/purview/data-map-data-sources-register-manage

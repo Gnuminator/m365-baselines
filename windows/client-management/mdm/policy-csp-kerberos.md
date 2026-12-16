@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/windows/client-management/mdm/policy-csp-kerberos
 read_on: 2026-12-15
 checked_on: 2026-12-15
-etag: "/5ZLGKvPBITGuT9iSWiMO5crdlA="
+etag: "+Ln8YiHdjqhc/8I1aRiC8lJbOqU="
 last_modified: Fri, 04 Dec 2026 05:48:28 GMT
 learn_updated_at: 2026-10-23T02:47:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/windows/client-management/mdm/policy-csp-kerberos

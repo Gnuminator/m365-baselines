@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/windows/client-management/mdm
 read_on: 2026-12-15
 checked_on: 2026-12-15
-etag: "xqjvyzb6F5eXZEyLzNu+SJhfWn8="
+etag: "DJy0GPqpRSKBFCKz96PEpg87eKw="
 last_modified: Fri, 04 Dec 2026 04:27:43 GMT
 learn_updated_at: 2026-10-08T11:38:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/windows/client-management/mdm/

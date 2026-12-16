@@ -1,12 +1,12 @@
 ---
 source: https://learn.microsoft.com/microsoft-agent-365/admin/agent-registry-overview
-read_on: 2026-12-15
-checked_on: 2026-12-15
-etag: "T073TFANrtJVHFRX/WC+HaU/Nl0="
-last_modified: Tue, 15 Dec 2026 01:13:50 GMT
-learn_updated_at: 2026-12-15T01:03:00.0000000Z
+read_on: 2026-12-16
+checked_on: 2026-12-16
+etag: "8LOjc1OIke21VUObSvDGgrgSR+Q="
+last_modified: Wed, 16 Dec 2026 01:08:51 GMT
+learn_updated_at: 2026-12-16T01:04:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/microsoft-agent-365/admin/agent-registry-overview
-sha256: 7594208641eb5e7f3c514dad1cd9e446a56201ebe275887e2effd1cb28c5ca53
+sha256: dfd5ec6f7952e77c7831c66cde2fc33bc1efca376b5c4e17f56635b59e77677f
 fetcher: baseline_fetch/2
 licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
@@ -193,7 +193,7 @@ To upload an agent as a ZIP packet file to the Microsoft 365 admin center:
     Note
 
     You can select a small audience for testing purposes. For instance, select **Just me**, or a single test group to narrow the availability of the agent.
-6. Choose to apply either an existing policy template, a custom policy, or the default policy. For more existing policy template information, see [Security templates](agent-settings#policy-templates). Agent 365 users can apply selected custom policies and protections. Default policies and protections are managed through their security platform. Check the status of each in the platform. Note policies and protections might not be enabled. Then, select **Next**.
+6. Choose to apply either an existing policy template, a custom policy, or the default policy. For more existing policy template information, see [Security templates](policy-template). Agent 365 users can apply selected custom policies and protections. Default policies and protections are managed through their security platform. Check the status of each in the platform. Note policies and protections might not be enabled. Then, select **Next**.
 
     [![Screenshot of 'Apply Security Template' during agent ZIP upload in Microsoft 365 admin center.](media/agents/agent-upload-02.png)](media/agents/agent-upload-02.png#lightbox)
 7. Review agent permissions. Then, select **Next**.

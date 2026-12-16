@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/windows/security/application-security/application-control/app-control-for-business/appcontrol
 read_on: 2026-12-15
 checked_on: 2026-12-15
-etag: "FDeSMQwXTSmMprj66GHju7ihApE="
+etag: "j/HOLIkgMKsuTkvtIESJAJu7lhU="
 last_modified: Fri, 04 Dec 2026 02:38:47 GMT
 learn_updated_at: 2026-11-17T19:03:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/windows/security/application-security/application-control/app-control-for-business/appcontrol

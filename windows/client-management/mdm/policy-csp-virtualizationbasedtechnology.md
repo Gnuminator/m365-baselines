@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/windows/client-management/mdm/policy-csp-virtualizationbasedtechnology
 read_on: 2026-12-15
 checked_on: 2026-12-15
-etag: "CP9MpDRC5GIb0LOXPKuZ/FxEwME="
+etag: "PGSUaiYgTw8wI28f4+PE2RbnCSQ="
 last_modified: Fri, 04 Dec 2026 05:48:59 GMT
 learn_updated_at: 2026-10-23T02:47:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/windows/client-management/mdm/policy-csp-virtualizationbasedtechnology

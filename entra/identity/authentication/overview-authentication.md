@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/entra/identity/authentication/overview-authentication
-read_on: 2026-12-12
-checked_on: 2026-12-12
-etag: "UEoeaxIZ9rMZe/+6dG5+zQYVwq4="
-last_modified: Mon, 07 Dec 2026 19:11:39 GMT
-learn_updated_at: 2026-12-07T18:41:00.0000000Z
+read_on: 2026-12-16
+checked_on: 2026-12-16
+etag: "k2YMsAMisa39fRGPsJwXlw/mmnU="
+last_modified: Mon, 14 Dec 2026 23:36:28 GMT
+learn_updated_at: 2026-12-14T23:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/authentication/overview-authentication
-sha256: c719715826d769b7001e2b6b3d9ebe960c704274d6bf321b0c4603fe619f32c8
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: 8d82df487d2db40420054ee8fb62327e0a546bb9240719ec1f80bb2778d61cba
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Microsoft Entra authentication overview - Microsoft Entra ID
 
@@ -17,6 +17,10 @@ Authentication is a security process that verifies a user's identity before gran
 ## Authentication methods supported by Microsoft Entra ID
 
 The following table outlines when an authentication method can be used for primary authentication (first factor), secondary authentication with Microsoft Entra multifactor authentication (MFA), self-service password reset (SSPR), or account recovery.
+
+Important
+
+Retirement of Microsoft-provided SMS and voice authentication starts rolling out on **February 1, 2027**. Migrate existing users away from Microsoft-provided SMS and voice authentication before the retirement rollout begins, and don't enable these methods for new users. For details about the timeline and the user and administrator experiences, see [What happens when Microsoft-provided SMS and voice retire](concept-sms-voice-retirement-experience).
 
 | Method | Primary authentication | Secondary authentication | SSPR / Account recovery |
 | --- | --- | --- | --- |

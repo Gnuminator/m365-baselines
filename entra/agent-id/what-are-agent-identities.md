@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/entra/agent-id/what-are-agent-identities
 read_on: 2026-12-15
 checked_on: 2026-12-15
-etag: "aqdH7bu/x7bYDh6ezYLEkkDpyv8="
+etag: "1y9bnHEfwA7VxIk/p7SflIZjLsA="
 last_modified: Fri, 11 Dec 2026 08:50:02 GMT
 learn_updated_at: 2026-11-17T08:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/agent-id/what-are-agent-identities

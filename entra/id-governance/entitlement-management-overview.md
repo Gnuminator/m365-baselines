@@ -1,12 +1,12 @@
 ---
 source: https://learn.microsoft.com/entra/id-governance/entitlement-management-overview
-read_on: 2026-12-12
-checked_on: 2026-12-12
-etag: "CQwy3BGiPTDqebtZOhhfN6nCnTQ="
-last_modified: Wed, 09 Dec 2026 09:05:38 GMT
-learn_updated_at: 2026-12-09T08:34:00.0000000Z
+read_on: 2026-12-16
+checked_on: 2026-12-16
+etag: "fg6w/89aQIXcpHb7FY+IJpvj0qI="
+last_modified: Wed, 16 Dec 2026 18:48:01 GMT
+learn_updated_at: 2026-12-16T18:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/id-governance/entitlement-management-overview
-sha256: 871b5ec208f38bfbc848b6aaf63c301cd3ffca97279ea4abd90b0892f6bd1445
+sha256: 84eca8edccbd525c588933f2ea9b7f0a2fd1c87c6795c604725eaa5a1d35ea94
 fetcher: baseline_fetch/2
 licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
@@ -63,7 +63,7 @@ Here are the types of resources you can manage identities' access to, with entit
 - Assignment to Microsoft Entra enterprise applications, including SaaS applications and custom-integrated applications that support federation/single sign-on and/or provisioning
 - Membership of SharePoint Online sites
 - API permissions, for agents with agent IDs or service principals, as part of Microsoft Entra Agent ID
-- SAP IAG business roles and other access rights, in preview
+- SAP IAG business roles and other access rights
 - [Snowflake account, database, and application roles](entitlement-management-snowflake-configure), in preview
 
 You can also control access to other resources that rely upon Microsoft Entra security groups or Microsoft 365 Groups. For example:

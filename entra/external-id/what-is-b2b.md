@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/entra/external-id/what-is-b2b
 read_on: 2026-12-15
 checked_on: 2026-12-15
-etag: "giDnyPuqw28TEj+Ti188aVrHu3o="
+etag: "ph4BeKcjrX42C9iIAJi6/BrGyqs="
 last_modified: Sat, 05 Dec 2026 08:51:35 GMT
 learn_updated_at: 2026-04-25T05:05:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/external-id/what-is-b2b

@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/purview/data-classification-activity-explorer
 read_on: 2026-12-15
 checked_on: 2026-12-15
-etag: "Ql11ZRgPWHypE3k0dYYGMhaEI3U="
+etag: "E5JJTTP6U25L/HAlcT+YEi4qro8="
 last_modified: Wed, 09 Dec 2026 00:10:03 GMT
 learn_updated_at: 2026-12-08T23:32:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/purview/data-classification-activity-explorer

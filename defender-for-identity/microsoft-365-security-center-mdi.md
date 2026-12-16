@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/defender-for-identity/microsoft-365-security-center-mdi
 read_on: 2026-12-15
 checked_on: 2026-12-15
-etag: "WdIkBGVVjVhXu31FIa/fU2vLKjg="
+etag: "/8OI7azHzmU8OKVRpNRBSnO4xiQ="
 last_modified: Tue, 08 Dec 2026 19:43:16 GMT
 learn_updated_at: 2026-12-08T18:41:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/defender-for-identity/microsoft-365-security-center-mdi

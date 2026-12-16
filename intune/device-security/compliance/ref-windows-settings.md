@@ -1,12 +1,12 @@
 ---
 source: https://learn.microsoft.com/intune/device-security/compliance/ref-windows-settings
-read_on: 2026-12-12
-checked_on: 2026-12-12
-etag: "7Yb88npB9QCD3suLh7yK+57lFTQ="
-last_modified: Fri, 04 Dec 2026 03:49:52 GMT
-learn_updated_at: 2026-09-17T22:33:00.0000000Z
+read_on: 2026-12-16
+checked_on: 2026-12-16
+etag: "QS7qJBIv91XXRMHc3XmVyZV/eug="
+last_modified: Wed, 16 Dec 2026 18:41:42 GMT
+learn_updated_at: 2026-12-16T18:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/device-security/compliance/ref-windows-settings
-sha256: 38524995a71732cf5114ff5c38bdd5286605629bbfe88df73c14b0d130d1929a
+sha256: ea91066a59d36781f7ae108ce67430f976004af49f7bf7035aed2bd56ab017d0
 fetcher: baseline_fetch/2
 licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
@@ -22,9 +22,13 @@ This feature applies to:
 
 Settings in this article are organized by the sections that appear in the admin center when you create a compliance policy.
 
+Important
+
+This article documents the standard Windows device compliance settings, such as OS version, encryption, firewall, and Microsoft Defender requirements. If you want to mark Windows devices noncompliant when Intune detects restricted software on a managed device, see [Software compliance policies for Windows devices](software-compliance-policy-windows).
+
 ## Before you begin
 
-[Create a compliance policy](create-policy#create-the-policy). For **Platform**, select **Windows 10 and later**.
+[Create a device compliance policy](create-policy#create-the-policy). For **Platform**, select **Windows 10 and later**.
 
 ## Device health
 

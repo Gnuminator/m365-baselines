@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/purview/autoexpanding-archiving
 read_on: 2026-12-15
 checked_on: 2026-12-15
-etag: "gGH3ucf7z2kuYPVO4t98Jj3ArJg="
+etag: "3u3sXmjU1sFKE2hzs9JhpHuStPg="
 last_modified: Wed, 09 Dec 2026 00:07:31 GMT
 learn_updated_at: 2026-12-08T23:32:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/purview/autoexpanding-archiving

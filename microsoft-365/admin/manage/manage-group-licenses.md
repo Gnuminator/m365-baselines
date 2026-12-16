@@ -2,9 +2,9 @@
 source: https://learn.microsoft.com/microsoft-365/admin/manage/manage-group-licenses
 read_on: 2026-12-14
 checked_on: 2026-12-14
-etag: "wi9PqCuTP85mSmCpYGto/JFrLco="
-last_modified: Fri, 04 Dec 2026 02:36:25 GMT
-learn_updated_at: 2026-10-15T23:36:00.0000000Z
+etag: "Oc+7D9aIHZwdTAYuumH/8wSvJk4="
+last_modified: Tue, 15 Dec 2026 17:40:05 GMT
+learn_updated_at: 2026-12-15T17:35:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/microsoft-365/admin/manage/manage-group-licenses?view=o365-worldwide
 sha256: 73a858f244854fbb359738e56367c9aeff7615b11c9ef1d52d8f27400afb5a81
 fetcher: baseline_fetch/2

@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/purview/pst-import-overview
 read_on: 2026-12-16
 checked_on: 2026-12-16
-etag: "rqpTxc81Fkpam/fWHOFleMtlY50="
+etag: "i6SJRsWutw1kbgpn3fSmUwxxH6U="
 last_modified: Wed, 09 Dec 2026 01:31:55 GMT
 learn_updated_at: 2026-12-08T23:32:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/purview/pst-import-overview

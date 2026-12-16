@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/windows/client-management/azure-active-directory-integration-with-mdm
 read_on: 2026-12-15
 checked_on: 2026-12-15
-etag: "/oUERX4u+fMG7j4Rx8TXc5qDhd4="
+etag: "3SoHRGvo+TZMuxnC2dOUU1O8s4c="
 last_modified: Fri, 04 Dec 2026 03:15:36 GMT
 learn_updated_at: 2026-05-11T15:38:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/windows/client-management/azure-active-directory-integration-with-mdm

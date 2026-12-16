@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/windows/security/identity-protection/hello-for-business/deploy
 read_on: 2026-12-15
 checked_on: 2026-12-15
-etag: "t4/kDuzZS0H8G5syltJfmJ9mHUk="
+etag: "8sfcicFgAxHPBjetJDOBc837IE4="
 last_modified: Fri, 04 Dec 2026 05:07:17 GMT
 learn_updated_at: 2026-10-08T11:38:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/windows/security/identity-protection/hello-for-business/deploy/

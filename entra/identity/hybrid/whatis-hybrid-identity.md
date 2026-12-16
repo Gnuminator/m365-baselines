@@ -2,9 +2,9 @@
 source: https://learn.microsoft.com/entra/identity/hybrid/whatis-hybrid-identity
 read_on: 2026-12-15
 checked_on: 2026-12-15
-etag: "vHks7vK3ix9w5Jjup0vCcpCKrlM="
-last_modified: Sat, 05 Dec 2026 09:04:19 GMT
-learn_updated_at: 2026-06-15T17:40:00.0000000Z
+etag: "q2GQtRFTTNPX/HDvGU0EtXxZdnI="
+last_modified: Wed, 16 Dec 2026 09:05:02 GMT
+learn_updated_at: 2026-12-16T08:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/hybrid/whatis-hybrid-identity
 sha256: b3e5e4ced3cac964511dec7390f4b4aad09e004c9250ad2ca81b8c89eab972c5
 fetcher: baseline_fetch/2

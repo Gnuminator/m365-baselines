@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/windows/client-management/mdm/policy-csp-storage
 read_on: 2026-12-15
 checked_on: 2026-12-15
-etag: "omw3/3/DKR2md8kTsUmPtGuZusM="
+etag: "lVGpM1lfDoLKV2ZWxjVSwh1S91E="
 last_modified: Fri, 04 Dec 2026 05:48:51 GMT
 learn_updated_at: 2026-10-23T02:47:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/windows/client-management/mdm/policy-csp-storage

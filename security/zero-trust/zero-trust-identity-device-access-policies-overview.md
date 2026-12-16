@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/security/zero-trust/zero-trust-identity-device-access-policies-overview
 read_on: 2026-12-16
 checked_on: 2026-12-16
-etag: "h9FMtwepY5j85m/1uI+Hw1SCngo="
+etag: "1c6s/cyaK3Zj1GU+UwVDrgcYkk0="
 last_modified: Fri, 04 Dec 2026 08:56:35 GMT
 learn_updated_at: 2026-11-15T08:35:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/security/zero-trust/zero-trust-identity-device-access-policies-overview

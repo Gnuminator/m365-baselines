@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/defender-office-365/scc-permissions
 read_on: 2026-12-15
 checked_on: 2026-12-15
-etag: "cTJZZSKEIsQl6L4rh5qYS7XR6c4="
+etag: "07Qoo/vVhw7GDs8FMl5Onhsgb68="
 last_modified: Thu, 10 Dec 2026 18:57:28 GMT
 learn_updated_at: 2026-12-10T18:45:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/defender-office-365/scc-permissions

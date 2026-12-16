@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/compliance/regulatory/gdpr-dsr-windows
 read_on: 2026-12-15
 checked_on: 2026-12-15
-etag: "dqtPAbiGWLDbdEvblb7Ma+ril/Q="
+etag: "O+2VPJd7TMXcPXmUIW+tCpd/nzs="
 last_modified: Sat, 05 Dec 2026 08:23:18 GMT
 learn_updated_at: 2026-05-05T22:32:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/compliance/regulatory/gdpr-dsr-windows

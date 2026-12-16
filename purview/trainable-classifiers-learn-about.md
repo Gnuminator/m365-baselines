@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/purview/trainable-classifiers-learn-about
 read_on: 2026-12-16
 checked_on: 2026-12-16
-etag: "29S1uW4rnjZ6c0FhxqP2q5irNF0="
+etag: "IoG/fos891irjzo1WpMRlUGZSlU="
 last_modified: Wed, 09 Dec 2026 00:10:04 GMT
 learn_updated_at: 2026-12-08T23:32:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/purview/trainable-classifiers-learn-about

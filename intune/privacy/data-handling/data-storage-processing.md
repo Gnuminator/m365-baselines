@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/intune/privacy/data-handling/data-storage-processing
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "dlHdK8yWAkyVEjhUDx8fIj2kA94="
+etag: "rWwAsAzmh3rTGqZMRQFtBrl9eKQ="
 last_modified: Fri, 04 Dec 2026 08:30:04 GMT
 learn_updated_at: 2026-07-01T22:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/privacy/data-handling/data-storage-processing
 sha256: 31f1fa38e31dfe55d0436e5e1b4ab1fd5c2dfa4d803776294557a44b7fc04aa9
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Intune Data Storage and Processing Overview - Microsoft Intune
 

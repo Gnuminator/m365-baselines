@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/purview/data-map-classification
 read_on: 2026-12-15
 checked_on: 2026-12-15
-etag: "8EqIjdR/66i+AxAPC+KpTZsbPMI="
+etag: "HKkj2zYY5cW35hfel4qzDm9xtuk="
 last_modified: Wed, 09 Dec 2026 03:35:00 GMT
 learn_updated_at: 2026-12-08T23:32:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/purview/data-map-classification

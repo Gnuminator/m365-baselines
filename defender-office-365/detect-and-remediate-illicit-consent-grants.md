@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/defender-office-365/detect-and-remediate-illicit-consent-grants
 read_on: 2026-12-15
 checked_on: 2026-12-15
-etag: "PSNg8KwSeQN4/hO21g8aQWKWvss="
+etag: "LR2so7iV+kzIIIkVEeDcw3u/M7k="
 last_modified: Sat, 05 Dec 2026 08:41:47 GMT
 learn_updated_at: 2026-12-05T08:32:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/defender-office-365/detect-and-remediate-illicit-consent-grants

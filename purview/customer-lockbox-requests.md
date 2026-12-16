@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/purview/customer-lockbox-requests
 read_on: 2026-12-15
 checked_on: 2026-12-15
-etag: "YGFdhuLJDy1o27fDMMdcsxvjNvE="
+etag: "vPLlnvox71EhF+ZmTMexPoQA8yo="
 last_modified: Tue, 08 Dec 2026 23:39:29 GMT
 learn_updated_at: 2026-12-08T23:32:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/purview/customer-lockbox-requests

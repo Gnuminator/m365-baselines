@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/compliance/regulatory/gdpr-dsr-azure
 read_on: 2026-12-15
 checked_on: 2026-12-15
-etag: "0zt5uds+KjgYkLD4/0LUaasp7sg="
+etag: "pH+NvFaEOGtPrCcwuSNN9KdTKAI="
 last_modified: Fri, 04 Dec 2026 16:36:37 GMT
 learn_updated_at: 2026-06-30T22:32:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/compliance/regulatory/gdpr-dsr-azure

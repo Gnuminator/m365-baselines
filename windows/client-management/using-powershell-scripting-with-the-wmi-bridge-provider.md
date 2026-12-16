@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/windows/client-management/using-powershell-scripting-with-the-wmi-bridge-provider
 read_on: 2026-12-15
 checked_on: 2026-12-15
-etag: "SEo/bxasgwEyNMWfZytSx14qalE="
+etag: "Mo8GJ9W3u8VBopetE5vQu8IY0BI="
 last_modified: Fri, 04 Dec 2026 09:30:29 GMT
 learn_updated_at: 2025-08-04T17:52:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/windows/client-management/using-powershell-scripting-with-the-wmi-bridge-provider

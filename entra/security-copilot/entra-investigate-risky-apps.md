@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/entra/security-copilot/entra-investigate-risky-apps
 read_on: 2026-12-15
 checked_on: 2026-12-15
-etag: "6tWuY3wsbXgG+ZE9pUMgs7xzt6g="
+etag: "53BGrWpI0GP1IEzw9W+rlUG96IU="
 last_modified: Sat, 05 Dec 2026 17:52:39 GMT
 learn_updated_at: 2026-06-15T17:40:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/security-copilot/entra-investigate-risky-apps

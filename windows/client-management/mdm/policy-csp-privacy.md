@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/windows/client-management/mdm/policy-csp-privacy
 read_on: 2026-12-15
 checked_on: 2026-12-15
-etag: "yEoX2IC7sDC6y//vJTf8+fPQxMc="
+etag: "yLy6wYWe48h6Q9Pm7J+6PNh5uS0="
 last_modified: Mon, 07 Dec 2026 07:41:14 GMT
 learn_updated_at: 2026-12-07T06:53:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/windows/client-management/mdm/policy-csp-privacy

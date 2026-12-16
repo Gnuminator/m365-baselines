@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/defender-xdr/integrate-microsoft-365-defender-secops
 read_on: 2026-12-15
 checked_on: 2026-12-15
-etag: "fx/mCeGDqp2+VK83a+3P//d1sAA="
+etag: "EyEVR4xk0d7u71pNgS4znT8xAag="
 last_modified: Sat, 05 Dec 2026 09:23:51 GMT
 learn_updated_at: 2026-12-05T08:32:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/defender-xdr/integrate-microsoft-365-defender-secops

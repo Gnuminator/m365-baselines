@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/windows/client-management/mdm/policy-csp-start
 read_on: 2026-12-15
 checked_on: 2026-12-15
-etag: "aHMHgQLcrxX4Ci8mPDSkQyS1CF4="
+etag: "6Y9e1b55AnHcxG3ZDVxkKEFyvKE="
 last_modified: Mon, 07 Dec 2026 07:09:12 GMT
 learn_updated_at: 2026-12-07T06:53:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/windows/client-management/mdm/policy-csp-start

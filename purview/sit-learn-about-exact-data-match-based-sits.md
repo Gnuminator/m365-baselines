@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/purview/sit-learn-about-exact-data-match-based-sits
 read_on: 2026-12-16
 checked_on: 2026-12-16
-etag: "sje1ssJtvXizHXU2i9NymCKqxhY="
+etag: "EL3sHs8+3XVggh29rdNGa4x84bY="
 last_modified: Tue, 08 Dec 2026 23:41:27 GMT
 learn_updated_at: 2026-12-08T23:32:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/purview/sit-learn-about-exact-data-match-based-sits

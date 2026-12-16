@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/entra/agent-id/what-is-microsoft-entra-agent-id
 read_on: 2026-12-15
 checked_on: 2026-12-15
-etag: "ljurOa0pZ0tx+hHbsPbQ4CTxokc="
+etag: "+4QuIZXtlsYypzeGn1rNy0H1bPM="
 last_modified: Fri, 11 Dec 2026 08:48:44 GMT
 learn_updated_at: 2026-12-08T08:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/agent-id/what-is-microsoft-entra-agent-id

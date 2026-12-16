@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/defender-xdr/defender-experts/defender-experts-mdr-overview
 read_on: 2026-12-15
 checked_on: 2026-12-15
-etag: "ccdi7m9QttwpcX3R5OQxPK3u/Eg="
+etag: "CvhErPc/KBrBn7y40ktH55L7dE8="
 last_modified: Fri, 04 Dec 2026 05:43:45 GMT
 learn_updated_at: 2026-08-07T17:41:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/defender-xdr/defender-experts/defender-experts-mdr-overview

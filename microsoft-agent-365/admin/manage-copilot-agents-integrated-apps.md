@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/microsoft-agent-365/admin/manage-copilot-agents-integrated-apps
 read_on: 2026-12-15
 checked_on: 2026-12-15
-etag: "JU3GdP3/LcJ9VF7G3KWwkOfu7yc="
+etag: "omBJcjf1HBlJkPn71s1neLqlem8="
 last_modified: Fri, 04 Dec 2026 02:56:00 GMT
 learn_updated_at: 2026-10-23T01:03:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/microsoft-agent-365/admin/manage-copilot-agents-integrated-apps

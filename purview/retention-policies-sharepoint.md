@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/purview/retention-policies-sharepoint
 read_on: 2026-12-15
 checked_on: 2026-12-15
-etag: "o99WozGg7EfW1ehAdY2OAK/wUIA="
+etag: "q2h576xUYsrQnydsrlWFhfEuyBI="
 last_modified: Tue, 08 Dec 2026 23:39:55 GMT
 learn_updated_at: 2026-12-08T23:32:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/purview/retention-policies-sharepoint

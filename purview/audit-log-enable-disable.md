@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/purview/audit-log-enable-disable
 read_on: 2026-12-15
 checked_on: 2026-12-15
-etag: "ZVu/jiT87qa9uECCxA8Khob3LKw="
+etag: "WDmkRzm58oPkIRWIBpMhmua98Lc="
 last_modified: Tue, 08 Dec 2026 23:36:09 GMT
 learn_updated_at: 2026-12-08T23:32:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/purview/audit-log-enable-disable

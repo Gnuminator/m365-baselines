@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/purview/parity-between-azure-information-protection
 read_on: 2026-12-16
 checked_on: 2026-12-16
-etag: "tjo7XpHmhDzw6HCJXP2RZ+terTo="
+etag: "3vFHBQdfbLX4DyKs4RP6WGY4Mpk="
 last_modified: Wed, 09 Dec 2026 06:50:16 GMT
 learn_updated_at: 2026-12-08T23:32:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/purview/parity-between-azure-information-protection

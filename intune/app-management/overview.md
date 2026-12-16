@@ -2,9 +2,9 @@
 source: https://learn.microsoft.com/intune/app-management/overview
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "lDOLruUgAivj7OYnRt8MRgNARsc="
-last_modified: Fri, 04 Dec 2026 07:05:36 GMT
-learn_updated_at: 2026-06-22T22:36:00.0000000Z
+etag: "M8M2wwzMjdNoaq+b2NQ0M6VZCvw="
+last_modified: Wed, 16 Dec 2026 19:46:54 GMT
+learn_updated_at: 2026-12-16T18:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/app-management/overview
 sha256: 0747c73c94c23666160fb3df981edfe647ab859d9ed34da8a4505b008db3c0c8
 fetcher: baseline_fetch/2

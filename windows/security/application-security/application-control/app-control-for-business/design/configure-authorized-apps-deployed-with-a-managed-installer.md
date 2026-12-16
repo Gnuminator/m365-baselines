@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/windows/security/application-security/application-control/app-control-for-business/design/configure-authorized-apps-deployed-with-a-managed-installer
 read_on: 2026-12-15
 checked_on: 2026-12-15
-etag: "XdYlP4pn+DbyXZ9HMG94uPaEubs="
+etag: "Wrsm910epUVETGUMrh4D1KgXrTo="
 last_modified: Fri, 04 Dec 2026 02:50:18 GMT
 learn_updated_at: 2026-11-17T12:37:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/windows/security/application-security/application-control/app-control-for-business/design/configure-authorized-apps-deployed-with-a-managed-installer

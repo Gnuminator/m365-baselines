@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/defender-endpoint/mac-preferences
 read_on: 2026-12-16
 checked_on: 2026-12-16
-etag: "pBWKH8mJkdRdeOaKGwzXeyj19Tw="
+etag: "r/kEV06S9y/HdqwpRTygg/5rWEw="
 last_modified: Mon, 14 Dec 2026 09:14:41 GMT
 learn_updated_at: 2026-12-14T08:35:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/defender-endpoint/mac-preferences

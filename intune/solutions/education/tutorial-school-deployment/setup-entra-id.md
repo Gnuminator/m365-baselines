@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/intune/solutions/education/tutorial-school-deployment/setup-entra-id
 read_on: 2026-12-16
 checked_on: 2026-12-16
-etag: "UgOUc6PpEjPO82IZl6uCGwLHxhY="
+etag: "ZSY40SVWOpyv/OhqLOkKTHDPzX4="
 last_modified: Fri, 04 Dec 2026 03:52:37 GMT
 learn_updated_at: 2026-12-02T23:35:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/solutions/education/tutorial-school-deployment/setup-entra-id

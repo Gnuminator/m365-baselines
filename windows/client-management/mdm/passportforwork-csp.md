@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/windows/client-management/mdm/passportforwork-csp
 read_on: 2026-12-15
 checked_on: 2026-12-15
-etag: "jZJYAapRwUmj9NW1C0ILxgZRI9E="
+etag: "D/tlWl3F2Kuv9XFPi3NdAeb1VY0="
 last_modified: Fri, 04 Dec 2026 05:37:12 GMT
 learn_updated_at: 2026-12-02T18:45:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/windows/client-management/mdm/passportforwork-csp
