@@ -1,0 +1,46 @@
+---
+source: https://learn.microsoft.com/intune/fundamentals/aosp-supported-devices
+read_on: 2026-12-16
+checked_on: 2026-12-16
+etag: "CooCSB2N02xwGj9HXqsYfwg5SkA="
+last_modified: Fri, 04 Dec 2026 21:45:49 GMT
+learn_updated_at: 2026-07-01T22:34:00.0000000Z
+learn_canonical: https://learn.microsoft.com/en-us/intune/fundamentals/aosp-supported-devices
+sha256: 17406e5a3af8827c9369f58ca0715fb809914af2b6625328b7521e0879ce22d2
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
+---
+# Android Open Source Project Supported Devices - Microsoft Intune
+
+Before setting up Microsoft Intune for Android Open Source Project devices, ensure you're using a supported device.
+
+## Intune for Android Open Source Supported Devices
+
+Note
+
+All the devices listed here support the management capabilities available for Android AOSP platform. For more information on enrollment of Android devices, see:
+
+- [Set up Intune enrollment for Android (AOSP) corporate-owned userless devices](../device-enrollment/android/setup-aosp-corporate-userless)
+- [Set up Intune enrollment for Android (AOSP) corporate-owned user-associated devices](../device-enrollment/android/setup-aosp-corporate-user-associated)
+
+| **OEM** | **Device** | **Minimum Firmware** | **Type of Device** | **Restrictions** |
+| --- | --- | --- | --- | --- |
+| DigiLens Inc. | DigiLens ARGO | DigiOS 2068 (B1.0001.2068) | AR/VR Headset |  |
+| HMD | Terra M | 1.220 | Phone |  |
+| HTC | HTC Vive Focus 3 | 5.2 - 5.0.999.624 | AR/VR Headset |  |
+| HTC | HTC Vive XR Elite | 4.0 - 1.0.999.350 | AR/VR Headset |  |
+| HTC | Vive Focus Vision | 7.0.999.159 | AR/VR Headset |  |
+| Lenovo | ThinkReality VRX | VRX\_user\_S766001\_2310192349\_kona | AR/VR Headset |  |
+| Meta | Quest 2 | v49 | AR/VR Headset | [Available in select regions only](https://work.meta.com/help/307276701907179) |
+| Meta | Quest 3 | v59 | AR/VR Headset | [Available in select regions only](https://work.meta.com/help/307276701907179) |
+| Meta | Quest 3s | v71 | AR/VR Headset |  |
+| Meta | Quest Pro | v49 | AR/VR Headset | [Available in select regions only](https://work.meta.com/help/307276701907179) |
+| PICO | PICO 4 Enterprise | PUI 5.6.0 | AR/VR Headset |  |
+| PICO | PICO Neo3 Pro/Eye | PUI 4.8.19 | AR/VR Headset |  |
+| Realwear | HMT-1 | 11.2 | AR/VR Headset |  |
+| Realwear | HMT-1Z1 | 11.2 | AR/VR Headset |  |
+| Realwear | Navigator 500 | 1.1 | AR/VR Headset |  |
+| Vuzix | Blade 2 | Vuzix Blade 2 Version 1.2.1 | AR/VR Headset |  |
+| Vuzix | M400 | M-Series Version 3.0.2 | AR/VR Headset |  |
+| Vuzix | M4000 | M-Series Version 3.0.2 | AR/VR Headset |  |
+| Zebra | WS50 | 11-49-15.00 | Wearable scanner |  |

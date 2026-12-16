@@ -1,0 +1,59 @@
+---
+source: https://learn.microsoft.com/intune/user-help/enrollment/overview-windows
+read_on: 2026-12-16
+checked_on: 2026-12-16
+etag: "KpadMmDzRraR/WmNLOB72bBkH8w="
+last_modified: Wed, 09 Dec 2026 13:02:58 GMT
+learn_updated_at: 2026-12-08T23:35:00.0000000Z
+learn_canonical: https://learn.microsoft.com/en-us/intune/user-help/enrollment/overview-windows
+sha256: f6c848f1e1ba3a13a89a932fa8a55ffd8c3544da228d609fba5de6f4ba817bf8
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
+---
+# Overview of Device Enrollment for Windows - Microsoft Intune
+
+**Applies to**
+
+- Windows
+
+By enrolling your device in Intune, you get secure access to work or school apps on your mobile device, and access to apps in Intune Company Portal. The Company Portal app also monitors your device settings to make sure they meet your organization's requirements, and syncs things, such as apps, policies, and updates, from your organization to your device.
+
+This article describes what to expect after you enroll your device for work.
+
+## What happens on all devices after enrollment
+
+After you enroll a device for work or school using Intune Company Portal:
+
+- You can access your organization's network, email, and work files on the device.
+- You can install work or school apps from the Company Portal website and app, and access them by signing in to your work or school account.
+- Your work or school email is automatically set up.
+- You can reset your phone to factory settings if it's lost or stolen.
+
+### What happens on Windows PCs after enrollment
+
+In addition to everything under [What happens on all devices after enrollment](overview-windows#what-happens-on-all-devices-after-enrollment), after you enroll a Windows device in Intune:
+
+- Software installs on the device that enables your organization to manage the device. Your support person can automatically update this software.
+- If your organization requires it, anti-malware and antivirus software is installed on the device.
+- Intune requires access to the hard drive so that it can verify that the device meets device and security requirements. This requirement is the same kind of access that Intune needs on a mobile device, such as an Android or iOS device. IT support can't view or make changes to anything on your hard drive.
+- Your IT support person can install work apps and updates on your device.
+
+## IT support permissions
+
+When you enroll your device, you are giving IT support permission to:
+
+- Reset your device back to the manufacturer's default settings. This is helpful if the device is lost or stolen.
+- Remove work-related files and business apps. Personal data and settings aren't removed.
+- See the software installed on the device, including software you personally installed.
+- Set requirements on your device, like requiring you to have a device password or PIN. Your org could limit how many times a user can enter an incorrect password, and lock the device after too many failed attempts.
+- Require you to encrypt the data on your device to help protect company data, in case your device is lost or stolen.
+- Require you to accept terms and conditions.
+- Block you from using the device camera or screenshot feature. This restriction limits the sharing of work-related data.
+
+## Device syncing for updates
+
+Every eight hours, enrolled devices sync with Intune to get the latest updates and policies from your org. During check-in the device can:
+
+- Download policy or app updates.
+- Receive hardware inventory updates.
+- Receive app inventory updates.

@@ -1,0 +1,66 @@
+---
+source: https://learn.microsoft.com/intune/device-management/overview
+read_on: 2026-12-16
+checked_on: 2026-12-16
+etag: "jiUtq1Jem5/t3N+TAlX5/InW8yU="
+last_modified: Fri, 04 Dec 2026 08:29:29 GMT
+learn_updated_at: 2026-09-28T17:34:00.0000000Z
+learn_canonical: https://learn.microsoft.com/en-us/intune/device-management/overview
+sha256: 693c96f5807ff0c745f0768443df2f1c75aae781c810b4663b3739cc5b7ec7a6
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
+---
+# Device management in Microsoft Intune - Microsoft Intune
+
+After devices enroll in Microsoft Intune, you manage them from the **Devices** area of the [Microsoft Intune admin center](https://go.microsoft.com/fwlink/?linkid=2109431). From one place, you can review the devices in your organization, inspect the information Intune collects from each one, run remote actions, deploy scripts, monitor health through reports, and connect Intune to other services.
+
+This article introduces the **Devices** area and explains how its sections are organized, so you know where to go for a given task. For step-by-step guidance, follow the links to the detailed articles in each section.
+
+## Find your managed devices
+
+To view the devices you manage, sign in to the [Microsoft Intune admin center](https://go.microsoft.com/fwlink/?linkid=2109431) and select [**Devices**](https://go.microsoft.com/fwlink/?linkid=2109431#view/Microsoft_Intune_DeviceSettings/DevicesMenu/%7E/overview) &gt; [**All devices**](https://go.microsoft.com/fwlink/?linkid=2109431#view/Microsoft_Intune_DeviceSettings/DevicesMenu/%7E/allDevices). The **All devices** list shows every enrolled device, along with key columns such as operating system, ownership, compliance state, and last check-in. You can filter and sort the list, or select a platform-specific view (for example, [**Windows**](https://go.microsoft.com/fwlink/?linkid=2109431#view/Microsoft_Intune_DeviceSettings/DevicesWindowsMenu/%7E/windowsDevices)) to narrow the results.
+
+Select any device in the list to open its device details page.
+
+## Understand the device page
+
+When you select a device, its **Overview** page opens with a command bar of [device actions](actions/), an **Essentials** summary of key identifiers (compliance state, ownership, model, OS, serial number, Intune device name, scope tags, and primary user), and these tabs:
+
+- **Monitor** — the status of the device's configuration policies, compliance, managed apps, and Endpoint Analytics score.
+- **Properties** — the settings you can edit. See [Edit device properties](inventory-and-status/edit-device-properties).
+- **Device details** — read-only hardware and inventory information. See [View device details](inventory-and-status/device-details).
+- **Device action status** — the requested, in-progress, and recently completed [device actions](actions/) for the device.
+
+A navigation pane provides more views, grouped under **Tools** (such as device inventory, device query, BitLocker recovery keys, and remediations) and **Reports** (such as discovered apps, app configuration, device compliance, device configuration, and managed apps).
+
+## Sections of the Devices area
+
+The **Devices** area organizes device management into the following sections.
+
+### Device actions
+
+Respond to devices remotely, without physical access—wipe or retire a lost device, sync policies, restart, run a malware scan, rotate recovery keys, and more. Available actions depend on the platform and ownership. For the full list, see [Device actions](actions/).
+
+### Device inventory and organization
+
+Review the data Intune collects from each device, and organize your devices for management:
+
+- [View device details](inventory-and-status/device-details) and hardware inventory.
+- [View ChromeOS device information](inventory-and-status/chrome-enterprise-details).
+- [Edit device properties](inventory-and-status/edit-device-properties), such as ownership, notes, and scope tags.
+- [Rename a device](inventory-and-status/rename-device).
+- [Change a device's primary user](inventory-and-status/find-primary-user).
+- [Create and assign device categories](create-device-categories).
+- [Manage specialty devices](specialty-devices).
+
+### Scripts and remediations
+
+Extend management beyond built-in settings by running your own code on managed devices. Use the [Intune Management Extension](tools/management-extension-windows) to add [PowerShell scripts for Windows](tools/run-powershell-scripts-windows) or [shell scripts for macOS](tools/run-shell-scripts-macos), and use [remediations](tools/deploy-remediations) to detect and fix issues at scale.
+
+### Reports
+
+Monitor the health, compliance, and activity of your devices. Start with the [reports overview](reports/overview) or [export report data by using Graph APIs](reports/export-graph-apis).
+
+### Integrations
+
+Connect Intune to other services and tools, including the [Surface Management Portal](tools/surface-management-portal), [ServiceNow](tools/setup-servicenow), and [TeamViewer](tools/setup-teamviewer).
