@@ -1358,7 +1358,6 @@ https://learn.microsoft.com/en-us/azure/active-directory/manage-apps/active-dire
 https://learn.microsoft.com/en-us/azure/active-directory/app-proxy/application-proxy-add-on-premises-application
 https://learn.microsoft.com/en-us/azure/active-directory/enterprise-users/users-bulk-add
 https://learn.microsoft.com/en-us/azure/active-directory/reports-monitoring/tutorial-integrate-activity-logs-with-splunk
-https://learn.microsoft.com/en-us/windows/security/identity-protection/&gt;
 https://learn.microsoft.com/en-us/azure/active-directory/develop/msal-android-single-sign-on
 https://learn.microsoft.com/en-us/windows/configuration/start/windows-10-start-layout-options-and-policies
 https://learn.microsoft.com/en-us/windows/configuration/start/customize-and-export-start-layout
