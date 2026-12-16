@@ -1,0 +1,69 @@
+---
+source: https://learn.microsoft.com/microsoft-365/copilot/connectors/15five-high-fives-overview
+read_on: 2026-12-16
+checked_on: 2026-12-16
+etag: "qBPKAx82vLK6hMHZSIAAfsRe3UA="
+last_modified: Sat, 05 Dec 2026 08:29:06 GMT
+learn_updated_at: 2026-09-25T16:04:00.0000000Z
+learn_canonical: https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/15five-high-fives-overview
+sha256: 8ce15497f163f4fa2a28642de36621c051f391cea5873e64718ef7995552463a
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
+---
+# 15Five High Fives connector overview - Microsoft 365 Copilot connectors
+
+The 15Five High Fives Microsoft 365 Copilot connector enables your organization to index 15Five high-five data to make it available to Microsoft 365 Copilot and Microsoft Search.
+
+## Why use the 15Five High Fives connector
+
+Organizations can use this connector to support the following scenarios:
+
+- Enable employees to discover recognition and feedback shared across the organization.
+- Improve visibility into team appreciation and engagement signals.
+- Retrieve High Fives content through semantic search in Microsoft 365 Copilot.
+- Use indexed recognition data to inform people-focused insights and workflows.
+
+## Build agents with the 15Five High Fives connector
+
+Developers can use this connector as a knowledge source in declarative agents they build with [Copilot Studio](/en-us/microsoft-copilot-studio/fundamentals-what-is-copilot-studio), [Agent Builder in Microsoft 365 Copilot](/en-us/microsoft-365/copilot/extensibility/agent-builder), or the [Microsoft 365 Agents Toolkit](/en-us/microsoft-365/developer/overview-m365-agents-toolkit).
+
+### Example prompts
+
+The following examples show prompts that users can use to retrieve information from the 15Five High Fives connector.
+
+| Role | Prompt |
+| --- | --- |
+| Manager | Show recent high fives received by my team members. |
+| HR | Find examples of employee recognition shared across departments. |
+| Team lead | Who has received high fives this month for collaboration? |
+| Employee | Show the most recent high fives shared in my organization. |
+
+## 15Five High Fives connector capabilities and limitations
+
+This connector enables users to:
+
+- Access 15Five High Fives content through semantic search.
+- Retrieve recognition data within Microsoft 365 Copilot and Microsoft Search.
+- Customize crawl frequency to match data refresh needs.
+- Create workflows by using this connection and plugins from Microsoft Copilot Studio.
+
+This connector has the following limitation:
+
+- It indexes only public high fives.
+
+## Data types indexed from 15Five High Fives
+
+The 15Five High Fives data source indexes the following properties.
+
+| Source property | Label | Description |
+| --- | --- | --- |
+| Text | Not applicable | Description of the high-five content. |
+| CreatorEmail | Not applicable | Email of the user who gives a high five. |
+| CreatorName | createdBy | Name of the user who gives a high five. |
+| Receivers | Not applicable | Names of the users who receive a high five. |
+| CreateTime | createdDateTime | The time when the high five was created. |
+| UpdateTime | lastModifiedDateTime | The last time the high five was modified. |
+
+## Permissions model and access control
+
+All Microsoft 365 users in your tenant can see 15Five High Fives data indexed through the 15Five High Fives connector in Microsoft Search or Microsoft 365 Copilot.
