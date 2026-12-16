@@ -1,0 +1,92 @@
+---
+source: https://learn.microsoft.com/security/zero-trust/sfi/saw-devices
+read_on: 2026-12-16
+checked_on: 2026-12-16
+etag: "JfMFS/csNENKK5KKph7hcvysx+k="
+last_modified: Fri, 04 Dec 2026 08:56:31 GMT
+learn_updated_at: 2026-11-15T08:35:00.0000000Z
+learn_canonical: https://learn.microsoft.com/en-us/security/zero-trust/sfi/saw-devices
+sha256: 089acfdf5df90643498644a3b7caa62d9e77282804ce54e2ec763f2f080504ab
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
+---
+# Secure Admin Workstations with Microsoft Entra ID
+
+**Pillar name: Protect tenants and isolate systems**
+
+**Practice name: Isolating privileged access to hardened workstations**
+
+Privileged access is one of the highest-risk attack surfaces in modern enterprise environments. If you don't deliberately isolate administrative credentials and sensitive operations, a single compromise can expose production systems, identities, and critical business assets. To address this systemic risk, Microsoft established Secure Admin Workstations (SAWs) as a foundational control under the Secure Future Initiative (SFI). By using SAWs, you ensure that privileged actions are performed only from hardened, purpose-built endpoints designed to protect high-impact access paths.
+
+## Context and problem
+
+Privileged operations against production systems introduce significant risk when you perform them from general-purpose or user-managed devices. Compromised endpoints, credential theft, and uncontrolled software execution often create direct paths to high-impact environments.
+
+Challenges faced by organizations include:
+
+- Attackers exploit compromised user devices to pivot into privileged sessions
+- Securing third-party supply chains
+- Credential theft techniques (phishing, pass-the-hash) that target administrative workflows
+- Unrestricted internet and application access increases exposure to malware
+- Lack of isolation between admin and everyday tasks expands the attack surface
+- Physical or logical tampering that invalidates device trust and compromises systems
+
+Administrative access is a high-value target. When admin accounts are compromised, attackers can rapidly move laterally and impact critical production services.
+
+## Solution
+
+Microsoft enforces the use of Secure Admin Workstations (SAWs) as hardened, dedicated environments for privileged access users who perform sensitive administrative and high-impact operations. These SAWs:
+
+- Require all privileged operations to be performed from dedicated virtual or physical SAW devices
+- Restrict application execution to approved software only after it passes a data security review
+- Limit network access to approved destinations and enforce controlled browsing
+- Separate administrative (host) and productivity (guest VM) environments
+- Eliminate local administrative privileges on the workstation
+- Enforce strong device authentication by using security keys and certificates
+- Apply hardware-based protections, including tamper detection and secure boot
+- Maintain continuous compliance through managed configuration and lifecycle controls
+
+These controls create a high-assurance execution environment that reduces exposure and enforces isolation between privileged and non-privileged activities.
+
+## Guidance
+
+Adopt dedicated secure workstations for privileged operations. Apply least privilege, strong authentication, device isolation, and continuous compliance validation to reduce exposure from credential theft and administrative compromise.
+
+| **Use case** | **Recommended action** | **Resource** |
+| --- | --- | --- |
+| Privileged cloud administration | Deploy hardened admin workstations Enforce Conditional Access Restrict admin sign-in locations | [Privileged access deployment](../../privileged-access-workstations/privileged-access-deployment) |
+| DevOps and production engineering | Separate admin and developer context Use isolated virtual environments for privileged work Enforce least privilege with dedicated admin access paths | [Introduction to delegated administration and isolated environments](/en-us/entra/architecture/secure-introduction) |
+| High-risk environment access | Require dedicated devices Restrict network paths Enforce device compliance checks | [Microsoft Entra Global Secure Access](/en-us/entra/global-secure-access/overview-what-is-global-secure-access) |
+| Credential protection | Use hardware-backed authentication Rotate credentials Restrict reuse across environments | [Windows Hello for Business](/en-us/windows/security/identity-protection/hello-for-business/) |
+| Device lifecycle and compliance | Enforce baseline policies Monitor compliance state Reimage or replace compromised devices | [Manage devices with Intune Overview](../manage-devices-with-intune-overview) |
+
+## Outcomes
+
+### Benefits
+
+- Reduces risk of credential theft by isolating privileged workflows from user endpoints.
+- Virtual SAW devices can reduce data exposure when you enforce hardened originating devices, network restrictions, and data-transfer controls.
+- Limits attack surface through strict application and network controls.
+- Increases assurance that production access originates from trusted devices.
+- Improves containment by preventing lateral movement from compromised endpoints.
+
+### Trade-offs
+
+- Introduces operational overhead to provision and manage dedicated devices.
+- Requires user behavior change to separate administrative and daily workflows.
+- Might reduce flexibility due to restricted browsing and application access.
+- Increases coordination across identity, endpoint, and security teams.
+
+## Key success factors
+
+Successful adoption depends on measurable enforcement and coverage that includes:
+
+- Percentage of privileged actions executed from compliant secure workstations
+- Reduction in privileged access from unmanaged or non-compliant devices
+- Coverage of admin roles mapped to dedicated workstation requirements
+- Frequency of device compliance validation and policy enforcement
+- Rate of detected and remediated non-compliant admin access attempts
+
+## Summary
+
+Uncontrolled administrative access from standard devices creates a direct path for cyberattackers into production systems. Enforcing dedicated secure admin workstations isolates privileged operations, reduces credential exposure, and aligns with Zero Trust principles. Implement this pattern to ensure all high-risk access originates from hardened, compliant, and monitored environments.

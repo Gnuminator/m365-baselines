@@ -1,0 +1,64 @@
+---
+source: https://learn.microsoft.com/security/zero-trust/security-platform
+read_on: 2026-12-16
+checked_on: 2026-12-16
+etag: "Yjk1KQMeGCu8awxylhbUrKEf7SY="
+last_modified: Fri, 04 Dec 2026 08:56:27 GMT
+learn_updated_at: 2026-11-15T08:35:00.0000000Z
+learn_canonical: https://learn.microsoft.com/en-us/security/zero-trust/security-platform
+sha256: 09610fc32237b62496facf87943312574ab23fee7a5974667cd8a23477706de4
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
+---
+# Microsoft security products and platforms
+
+Microsoft security products and platforms provide capabilities to protect identities, endpoints, applications, data, infrastructure, networks, and AI and to support security operations across these environments. These products work together by sharing signals and context and integrating protection, policy, detection, investigation, and response capabilities.
+
+The [Security Adoption Framework (SAF)](security-adoption-model) provides a durable model for organizing desired outcomes, security work, technologies, and technical implementation. Microsoft products and platforms provide capabilities that help organizations implement and operate that security.
+
+A Microsoft security product can support multiple SAF areas, and implementing a security outcome frequently requires capabilities from multiple products and platforms.
+
+## Explore Microsoft security products and platforms
+
+Use the following product families to find Microsoft implementation and product guidance relevant to your security requirements. The SAF relationship identifies where each product family most directly connects to SAF. These are primary relationships, not exclusive mappings. Many products support multiple SAF technologies, security disciplines, business scenarios, and technical solutions.
+
+| Primary SAF relationship | Microsoft products and platforms | Capabilities |
+| --- | --- | --- |
+| **Technology: Identity** | Microsoft Entra, Microsoft Defender for Identity | Manage identities and access, govern privileges, evaluate identity and access risk, and detect attacks against identity infrastructure. |
+| **Technology: Endpoints** | Microsoft Intune, Microsoft Defender for Endpoint | Manage and assess device configuration and compliance, protect endpoints, detect threats, and support investigation and response. |
+| **Technologies: Applications and Data** | Microsoft Defender for Office 365 | Protect email and collaboration services from phishing, malicious content, business email compromise, and other threats. |
+| **Technology: Applications** | Microsoft Defender for Cloud Apps | Discover and protect cloud applications, assess application activity and risk, and apply controls to cloud application sessions. |
+| **Technology: Data** | Microsoft Purview | Discover, classify, protect, and govern data and reduce risks such as inappropriate access, data loss, and insider threats. |
+| **Technology: Infrastructure** | Microsoft Defender for Cloud, Azure security capabilities | Improve cloud security posture and protect cloud and hybrid infrastructure and workloads. |
+| **Technology: Network** | Azure network security services | Segment, connect, monitor, and protect network traffic and network-access paths across cloud and hybrid environments. |
+| **Discipline: Security Posture** | Microsoft Security Exposure Management | Identify and prioritize exposure across identities, devices, applications, and cloud resources and help teams focus remediation on material risks. |
+| **Discipline: SecOps/SOC** | Microsoft Defender XDR, Microsoft Sentinel | Support security monitoring, detection, triage, investigation, hunting, automation, incident response, and coordinated response across Microsoft and third-party environments. |
+| **Discipline: Development Security** | GitHub Advanced Security, Microsoft Defender for Cloud | Integrate security into software development and DevOps workflows to identify and reduce risk in code, dependencies, pipelines, and cloud applications. |
+| **Cross-cutting security work** | Microsoft Security Copilot | Use AI to assist security analysis, investigation, threat intelligence, and response while people maintain appropriate judgment, oversight, and accountability. |
+
+For detailed configuration, deployment, and operational guidance, use the documentation for the relevant Microsoft product or platform. Product documentation is the authoritative source for current product capabilities and implementation procedures.
+
+## How Microsoft products support SAF
+
+SAF and Microsoft product families serve different purposes. SAF organizes security around why security improvement is needed, what outcomes organizations are trying to achieve, what security work must be performed, what technologies must be protected, and how security capabilities are implemented and operated.
+
+Microsoft security products and platforms provide technical capabilities that help implement this work. The relationship is many-to-many: a product can support multiple SAF technologies, disciplines, business scenarios, and technical solutions, while a security outcome typically requires capabilities from multiple products and platforms.
+
+For example, protecting access to business resources can require identity controls from Microsoft Entra, device state from Microsoft Intune and Microsoft Defender for Endpoint, data protection from Microsoft Purview, detections from Microsoft Defender, and monitoring and response through Microsoft Sentinel.
+
+Use SAF to determine the security outcomes, security work, and technology requirements you need to address. Use Microsoft product guidance to plan, configure, deploy, and operate the capabilities that help implement them.
+
+## An integrated security platform
+
+Microsoft security products can share security signals and context across identities, devices, applications, data, infrastructure, and cloud services. These integrations help organizations coordinate prevention, protection, detection, investigation, and response across environments.
+
+Common integration patterns include:
+
+- **Security signals and telemetry** that provide visibility across identities, endpoints, applications, data, and infrastructure.
+- **Identity and device context** that informs access and security decisions.
+- **Security posture and exposure information** that helps teams prioritize risks and improvements.
+- **Data context and classification** that informs protection and investigation.
+- **Correlated alerts and incidents** that help security operations teams investigate activity across multiple technology areas.
+- **Automation and AI-assisted workflows** that can perform appropriate repeatable analysis, investigation, and response at machine speed while people provide judgment, expertise, oversight, and accountability where required.
+
+These integrations support the organization's broader security architecture and operating model while enabling capabilities to work together across Microsoft products and platforms.

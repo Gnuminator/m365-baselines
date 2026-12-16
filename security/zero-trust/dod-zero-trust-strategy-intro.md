@@ -1,0 +1,79 @@
+---
+source: https://learn.microsoft.com/security/zero-trust/dod-zero-trust-strategy-intro
+read_on: 2026-12-16
+checked_on: 2026-12-16
+etag: "AcD9wXxrU1B6TnjvmOpSlOWEXnM="
+last_modified: Fri, 04 Dec 2026 08:56:18 GMT
+learn_updated_at: 2026-11-15T08:35:00.0000000Z
+learn_canonical: https://learn.microsoft.com/en-us/security/zero-trust/dod-zero-trust-strategy-intro
+sha256: a8df1a2af4a4c4eb98a9317a3b4d409e49a88a7cfb995932a97904ee95b82131
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
+---
+# Configure Microsoft cloud services for the DoD Zero Trust Strategy
+
+The U.S. Department of Defense (DoD) Zero Trust Portfolio Management Office (ZT PfMO) was established to orchestrate DoD-wide Zero Trust adoption and execution. In November 2022, the DoD ZT PfMO released the [DoD Zero Trust Strategy and Roadmap](https://www.defense.gov/News/Releases/Release/Article/3225919/department-of-defense-releases-zero-trust-strategy-and-roadmap/).
+
+The strategy and accompanying execution plans outline a path to adopt a new cybersecurity framework to facilitate well-informed, risk-based decisions. This model incorporates Zero Trust principles by eliminating traditional perimeters and trust assumptions, enabling a more efficient architecture that enhances security, user experience, and mission performance. The Zero Trust Framework aims to minimize DoD attack surface, reduce risks, enable effective data-sharing and collaboration, proactively safeguard its technical estate, and disrupt adversarial activities.
+
+The strategy has four goals.
+
+- **Zero Trust Cultural Adoption** - A Zero Trust security framework and mindset that guides the design, development, integration, and deployment of information technology across the DoD Zero Trust ecosystem.
+- **Department of Defense Information Systems are Secured and Defended** - DoD cybersecurity practices incorporate and operationalize Zero Trust to achieve enterprise resilience in DoD information systems.
+- **Technology Acceleration** - Zero Trust technologies deploy at a pace equal to, or that exceeds, industry advancements to remain ahead of the changing threat environment.
+- **Zero Trust Enablement** - DoD Zero Trust execution integrates with DoD, and component-level processes, resulting in seamless and coordinated Zero Trust execution.
+
+Microsoft has an expanding array of Zero Trust capabilities powered by a unified identity platform and pre-integrated, fit-for-purpose security tools. These security tools provide comprehensive coverage across the seven pillars of the DoD Zero Trust Strategy for target and advanced activities.
+
+## How the DoD Zero Trust Strategy maps to SAF
+
+The DoD Zero Trust Strategy and supporting architecture organize Zero Trust around pillars, capabilities, activities, and implementation outcomes. SAF complements this model by organizing the security work and technology areas needed to put those objectives into sustained operation.
+
+The mapping below connects DoD Zero Trust areas to relevant SAF security disciplines and technologies. It is not a replacement for the authoritative DoD Zero Trust Strategy, Reference Architecture, or execution guidance, and it does not imply a one-to-one relationship between the models.
+
+Organizations can use the mapping to identify the security disciplines that perform the required work, the technologies where Zero Trust controls are applied, and relevant Microsoft implementation guidance. DoD includes automation and orchestration and visibility and analytics among its seven pillars. These areas span multiple technologies and map primarily to operational security disciplines such as Security Operations (SecOps) and Security Posture.
+
+This mapping operates at the DoD Zero Trust pillar and capability-area level. It is intended to help organizations navigate from DoD Zero Trust objectives to relevant SAF and Microsoft guidance, not to provide a capability-by-capability or activity-by-activity crosswalk.
+
+| DoD area | Primary SAF security disciplines | SAF technologies | Mapping rationale |
+| --- | --- | --- | --- |
+| **User** | [Access and Identity](security-adoption-discipline-identity-access); [Security Posture Management](security-adoption-discipline-posture); [SecOps](security-adoption-discipline-security-operations) | [Identity](deploy/identity) | User identity, authentication, authorization, privilege, risk, and access. |
+| **Device** | [Infrastructure Security](security-adoption-discipline-infrastructure); [Security Posture Management](security-adoption-discipline-posture); [SecOps](security-adoption-discipline-security-operations) | [Endpoints](deploy/endpoints); [Infrastructure](deploy/infrastructure) | Device identity, configuration, compliance, protection, and monitoring. |
+| **Applications and workloads** | [Development Security](security-adoption-discipline-development); [Security Architecture](security-adoption-discipline-architecture); [Access and Identity](security-adoption-discipline-identity-access); [SecOps](security-adoption-discipline-security-operations) | [Applications](deploy/applications); [Infrastructure](deploy/infrastructure); [AI](/en-us/security/saf/technologies/ai/overview) where applicable | Secure applications and workloads, workload identities, access, and runtime protection. |
+| **Data** | [Data Security](security-adoption-discipline-data); [Access and Identity](security-adoption-discipline-identity-access); [Security Architecture](security-adoption-discipline-architecture) | [Data](deploy/data) | Classification, protection, rights, access, encryption, and governance. |
+| **Network and environment** | [Infrastructure Security](security-adoption-discipline-infrastructure); [Security Architecture](security-adoption-discipline-architecture); [SecOps](security-adoption-discipline-security-operations) | [Network](deploy/networks); [Infrastructure](deploy/infrastructure) | Segmentation, network enforcement, communications protection, and telemetry. |
+| **Automation and orchestration** | [SecOps](security-adoption-discipline-security-operations); [Security Strategy, Integration, and Governance](security-adoption-discipline-strategy); [Development Security](security-adoption-discipline-development) where appropriate | [Spans technologies](deploy/overview) | Automated policy enforcement, response, orchestration, and integration. |
+| **Visibility and analytics** | [SecOps](security-adoption-discipline-security-operations); [Security Posture Management](security-adoption-discipline-posture) | [Spans technologies](deploy/overview) | Collection, correlation, detection, analytics, investigation, and measurement. |
+
+Microsoft implementation guidance is the downstream layer for applying these concepts with Microsoft technologies. It can support applicable DoD capabilities and activities, but it does not replace the authoritative DoD Zero Trust Strategy, Reference Architecture, or execution guidance and does not by itself demonstrate organizational achievement, maturity, or compliance. Start with the canonical [Security standards and frameworks](security-standards-and-frameworks) hub for related mappings and SAF guidance.
+
+## Pillars, capabilities, and activities
+
+The DoD Zero Trust Strategy covers seven pillars representing protection areas for Zero Trust. Use the following links to go to sections of the guide.
+
+- Introduction
+- [User](dod-zero-trust-strategy-user)
+- [Device](dod-zero-trust-strategy-device)
+- [Applications and workloads](dod-zero-trust-strategy-apps)
+- [Data](dod-zero-trust-strategy-data)
+- [Network](dod-zero-trust-strategy-network)
+- [Automation and orchestration](dod-zero-trust-strategy-automation)
+- [Visibility and analytics](dod-zero-trust-strategy-visibility)
+
+The pillars span **45 Zero Trust capabilities**. Capabilities are achieved by completing one or more implementation activities. In the following tables, activities are tagged with `Target` or `Advanced`, based on Zero Trust phases defined by the DoD. A capability might include target activities, advanced activities, or both. See, Table 1. There are **152 activities** in total, 92 target and 60 advanced. DoD Zero Trust Capability Execution Roadmap sets a timeline for achieving **Target Level ZT** by 2027 and **Advanced Level ZT by 2032**.
+
+![Table of zero trust capabilities and the seven pillars.](media/dod-zero-trust-strategy/zero-trust-capabilities.png)
+
+Activity details are outlined in the [Zero Trust Capabilities and Activities Execution Roadmap](https://dodcio.defense.gov/Portals/0/Documents/Library/ZT-CapabilitiesActivities.pdf). The activities cover a range of technical and nontechnical tasks. Technical tasks deploy, configure, and adopt security tools. Nontechnical tasks procure tools, create policies and standards, and assemble teams to operationalize the Zero Trust strategy.
+
+## Scope of guidance
+
+This document has summary guidance for 45 Zero Trust capabilities and prescriptive guidance for completing 152 Zero Trust activities with Microsoft cloud services. In each table, the **Microsoft guidance and recommendations** column has activity-level guidance based on activity descriptions and outcomes in the context of the activity parent capability. Use the activity-level guidance with capability summaries to learn how Microsoft cloud services align to the DoD Zero Trust Strategy. Guidance is scoped to features generally available (GA) or in public preview in Microsoft 365 DoD cloud and Azure for US Government cloud.
+
+Important
+
+When activities have more than one part, Microsoft guidance assumes you implemented the previous parts. For example, if an activity has three parts, finish Pt1, then Pt2, and then Pt3.
+
+This document prioritizes recommendations by product, or feature area, listing the most essential items first. When implementation actions span features in different Microsoft services, these actions are ordered in the required configuration sequence. Activity-level guidance lists all recommendations relevant for each activity. Your organization might complete the activity by doing a portion of the recommended configuration or implementing alternative solutions.
+
+The DoD Zero Trust Strategy assigns activities to target or advanced phases. This guide indicates `Target` and `Adanced` in the activity title. Target-level ZT is achieved by completing all target activities. Advanced-level ZT is achieved by completing all advanced activities. You don't need to finish all target activities before starting advanced activities. Configuring one feature might complete target and advanced activities at the same time. We recommend implementing key protections first, following the [Zero Trust Technologies deployment guidance](/en-us/security/zero-trust/deploy/overview).
