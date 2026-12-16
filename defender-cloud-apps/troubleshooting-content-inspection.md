@@ -1,0 +1,47 @@
+---
+source: https://learn.microsoft.com/defender-cloud-apps/troubleshooting-content-inspection
+read_on: 2026-12-15
+checked_on: 2026-12-15
+etag: "jBGzLveqqTmOfBauX8ItqQRq50M="
+last_modified: Mon, 14 Dec 2026 11:15:47 GMT
+learn_updated_at: 2026-12-14T08:35:00.0000000Z
+learn_canonical: https://learn.microsoft.com/en-us/defender-cloud-apps/troubleshooting-content-inspection
+sha256: 76f9b5c0cb4c4eeed85c3ed0edc38a99b42a784a2c23d92a724b627c64a95da2
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
+---
+# Troubleshooting content inspection errors - Microsoft Defender for Cloud Apps
+
+Important
+
+Data Loss Prevention (DLP) file policies in Microsoft Defender for Cloud Apps are being retired:
+
+- SharePoint and OneDrive workloads: January 6, 2027.
+- Non-Microsoft workloads: April 30, 2027.
+
+To maintain file-based data protection, [Migrate file policies to Microsoft Purview](migrate-file-policies-to-purview).
+
+This article provides a list of content inspection statuses and their meanings.
+
+## Content inspection status
+
+The table lists each content inspection status and its description.
+
+| Content inspection status | Description |
+| --- | --- |
+| Completed | The content inspection completed successfully. |
+| Not applicable | Content inspection wasn't applicable for this file. This status might appear because no policy requires content inspection of this file or because the file type isn't supported. |
+| Pending | The file is currently in the content inspection queue. |
+| Failed: Download error | Microsoft Defender for Cloud Apps couldn't download the file for inspection. |
+| Failed: File is encrypted | The file couldn't be decrypted. If the [Inspect protected files](content-inspection#content-inspection-for-protected-files) setting is active and the file policy has the **Inspect protected files** checkbox selected, this status is expected and can be safely disregarded. |
+| Failed: File is corrupted | The file is corrupted in some way and couldn't be inspected. |
+| Failed: Internal error | Something undetermined went wrong when trying to inspect the file. |
+| Failed: File size exceeded | The file exceeded the maximum file size of 30 MB. |
+| Failed: File is too long and was partially scanned | The file exceeded the maximum of 1 million characters. For the part of the content that was scanned, relevant policy matches were applied. |
+| Failed: File access denied | The file is external to your cloud and couldn't be accessed by Defender for Cloud Apps. |
+| Failed: File was deleted | The file no longer exists in your cloud and couldn't be inspected. |
+| Failed: Unsupported file type | Defender for Cloud Apps can't perform content inspection on this file type. This status may appear because the file type isn't supported or because the file isn't actually in the format of the expected file type. |
+
+Note
+
+If you see a dash in the scan status, this means that the file is not queued to be scanned. See [File policies](data-protection-policies) for information on setting content inspection policies.

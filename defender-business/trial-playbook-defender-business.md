@@ -1,0 +1,137 @@
+---
+source: https://learn.microsoft.com/defender-business/trial-playbook-defender-business
+read_on: 2026-12-15
+checked_on: 2026-12-15
+etag: "gaMNjND2nO5XmdAlqTz03iK/fVc="
+last_modified: Sat, 05 Dec 2026 09:20:50 GMT
+learn_updated_at: 2026-12-05T08:32:00.0000000Z
+learn_canonical: https://learn.microsoft.com/en-us/defender-business/trial-playbook-defender-business
+sha256: 7efc44187274d5546833c52927fc11c621bda3935aacc1617af5d76c47184b7e
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
+---
+# Microsoft Defender for Business Trial User Guide - Microsoft Defender for Business
+
+This guide walks you through setting up your trial subscription, onboarding devices, configuring security policies, and using key features like next-generation protection, endpoint detection and response, and vulnerability management.
+
+## What is Defender for Business?
+
+Defender for Business is an endpoint security solution for small and medium-sized businesses with up to 300 users. It helps protect your devices from ransomware, malware, phishing, and other threats.
+
+![Diagram illustrates Defender for Business features and capabilities.](media/mdb-offering-overview.png)
+
+## Set up your trial
+
+Here's how to set up your trial subscription:
+
+- Visit the Microsoft Defender portal.
+- Use the setup wizard.
+- Set up and configure Defender for Business.
+
+### Step 1: Visit the Microsoft Defender portal
+
+The [Microsoft Defender portal](https://security.microsoft.com) is the one-stop shop where you use and manage Defender for Business. It includes callouts to help you get started, cards that surface relevant information, and a navigation bar that provides easy access to the various features and capabilities.
+
+- [Visit the Microsoft Defender portal](mdb-get-started).
+- [Explore the navigation bar](mdb-get-started#the-navigation-bar) on the left side of the screen to access your incidents, view reports, and manage your security policies and settings.
+
+### Step 2: Use the setup wizard in Defender for Business
+
+Defender for Business was designed to save small and medium-sized businesses time and effort. You can do initial setup and configuration through a setup wizard. The setup wizard helps you grant access to your security team, set up email notifications for your security team, and onboard your company's Windows devices. For more information, see [Use the setup wizard](mdb-setup-configuration).
+
+Note
+
+You don't have to use the wizard, but we highly recommend it. You can only use the setup wizard once.
+
+#### Setup wizard flow: what to expect
+
+Tip
+
+Using the setup wizard is optional. If you choose not to use the wizard, or if the wizard is closed before your setup process is complete, you can complete the setup and configuration process on your own. See Step 3: Set up and configure Defender for Business.
+
+1. **[Assign user permissions](mdb-roles-permissions#view-and-edit-role-assignments)**. Grant your security team access to the Microsoft Defender portal.
+2. **[Set up email notifications](mdb-email-notifications#view-and-edit-email-notifications)** for your security team.
+3. **[Onboard and configure Windows devices](mdb-onboard-devices)**. Onboarding devices right away helps protect those devices from day one.
+
+    Note
+
+    When you use the setup wizard, the system detects if you have Windows devices that are already enrolled in Microsoft Intune. You're asked if you want to use automatic onboarding for all or some of those devices. You can onboard all Windows devices at once or select specific devices at first and then add more devices later.
+
+    To onboard other devices, see Step 3: Set up and configure Defender for Business.
+4. **[View and edit your security policies](mdb-configure-security-settings)**. Defender for Business includes default security policies for next-generation protection and firewall protection that you can apply to your company's devices. These preconfigured security policies use recommended settings, so you're protected as soon as your devices are onboarded to Defender for Business. You can edit the policies or create new ones.
+
+### Step 3: Set up and configure Defender for Business
+
+If you don't want to use the setup wizard, see the [overall setup and configuration process](mdb-setup-configuration) for Defender for Business in the setup and configuration diagram:
+
+[!\[Daigram shows setup and configuration process for Defender for Business.\](media/mdb-setup-process-2.png)](mdb-setup-configuration)
+
+If you used the setup wizard but need to onboard more devices, such as non-Windows devices, go directly to [onboard devices](mdb-onboard-devices).
+
+1. [Review the requirements](mdb-requirements) to configure and use Defender for Business.
+2. [Assign roles and permissions](mdb-roles-permissions) in the Microsoft Defender portal.
+
+    - [Learn about roles in Defender for Business](mdb-roles-permissions#roles-in-defender-for-business).
+    - [View or edit role assignments for your security team](mdb-roles-permissions#view-and-edit-role-assignments).
+3. [Set up email notifications](mdb-email-notifications) for your security team.
+
+    - [Learn about types of email notifications](mdb-email-notifications#types-of-email-notifications).
+    - [View and edit email notification settings](mdb-email-notifications#view-and-edit-email-notifications).
+4. [Onboard devices](mdb-onboard-devices). To onboard Windows and Mac clients, use a local script.
+5. [View and configure your security policies](mdb-configure-security-settings). After you onboard your company's devices to Defender for Business, the next step is to view and edit your security policies and settings.
+
+Defender for Business includes preconfigured security policies that use recommended settings. But you can edit the policy settings to suit your business needs.
+
+Security policies to review and configure include:
+
+- [Next-generation protection policies](mdb-next-generation-protection): Determine antivirus and anti-malware protection for your company's devices
+- [Firewall protection and rules](mdb-firewall): Determine what network traffic is allowed to flow to and from your company's devices
+- [Web content filtering](mdb-web-content-filtering): Prevents people from visiting certain websites (URLs) based on categories, such as adult content or legal liability
+- [Advanced features](mdb-portal-advanced-feature-settings#view-settings-for-advanced-features) such as automated investigation and response and endpoint detection and response (EDR) in block mode
+
+## Start using Defender for Business
+
+For the next 30 days, use this guidance from the product team on key features to try:
+
+1. Use your dashboard.
+2. View and respond to detected threats.
+3. Review security policies.
+4. Prepare for ongoing security management.
+
+### Step 1: Use the dashboard
+
+Defender for Business includes a dashboard designed to save your security team time and effort. Learn how to [use your dashboard](mdb-view-tvm-dashboard).
+
+- View your exposure score, which is associated with devices in your organization.
+- View your top security recommendations, such as address impaired communications with devices, turn on firewall protection, or update Microsoft Defender Antivirus definitions.
+- View remediation activities, such as any files that were sent to quarantine, or vulnerabilities found on devices.
+
+### Step 2: View and respond to detected threats
+
+As threats are detected and alerts are triggered, incidents are created. Your organization's security team can view and manage incidents in the Microsoft Defender portal. Learn how to [view and respond to detected threats](mdb-view-manage-incidents).
+
+- [View and manage incidents](mdb-view-manage-incidents).
+- [Respond to and mitigate threats](mdb-respond-mitigate-threats).
+- [Review mediation actions in the Action Center](mdb-review-remediation-actions).
+- [View and use reports](mdb-reports).
+
+### Step 3: Review security policies
+
+In Defender for Business, security settings are applied to devices by policies that safeguard your organization against identity, device, application, and document security threats. Defender for Business includes preconfigured policies to help protect company devices as soon as they're onboarded.
+
+Learn how to [review security policies](mdb-view-edit-create-policies).
+
+### Step 4: Prepare for ongoing security management
+
+New security events require management. For example:
+
+- Threat detection on a device.
+- Adding new devices.
+- Users joining or leaving the organization.
+
+In Defender for Business, there are many ways for you to manage device security:
+
+- [View a list of onboarded devices](mdb-manage-devices#view-the-list-of-onboarded-devices) to see their risk level, exposure level, and health state.
+- [Take action on a device](mdb-manage-devices#take-action-on-a-device-that-has-threat-detections) that has threat detections.
+- [Onboard a device to Defender for Business](mdb-manage-devices#onboard-a-device).
+- [Offboard a device from Defender for Business](mdb-manage-devices#offboard-a-device).

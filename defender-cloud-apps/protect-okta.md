@@ -1,0 +1,100 @@
+---
+source: https://learn.microsoft.com/defender-cloud-apps/protect-okta
+read_on: 2026-12-15
+checked_on: 2026-12-15
+etag: "VwmvUOtnJ2N/nqVtRHVWuC6rpOk="
+last_modified: Mon, 14 Dec 2026 11:22:52 GMT
+learn_updated_at: 2026-12-14T08:35:00.0000000Z
+learn_canonical: https://learn.microsoft.com/en-us/defender-cloud-apps/protect-okta
+sha256: 13b76e1e1395e331b10ab144c9d835e880a8fd4b6446d050a86ca08c91a6dbbf
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
+---
+# Protect your Okta environment - Microsoft Defender for Cloud Apps
+
+As an identity and access management solution, Okta holds the keys to your organizations most business critical services. Okta manages the authentication and authorization processes for your users and customers. Any abuse of Okta by a malicious actor or any human error might expose your most critical assets and services to potential attacks.
+
+Connecting Okta to Defender for Cloud Apps gives you improved insights into your Okta admin activities, managed users, and customer sign-ins and provides threat detection for anomalous behavior.
+
+Use this app connector to access SaaS Security Posture Management (SSPM) features, via security controls reflected in Microsoft Secure Score. [Learn more](/en-us/microsoft-365/security/defender/microsoft-secure-score).
+
+## Main threats to your Okta environment
+
+- Compromised accounts and insider threats
+
+## How Defender for Cloud Apps helps to protect your environment
+
+Defender for Cloud Apps helps you protect your Okta environment with the following best practices:
+
+- [Detect cloud threats, compromised accounts, and malicious insiders](best-practices#detect-cloud-threats-compromised-accounts-malicious-insiders-and-ransomware)
+- [Use the audit trail of activities for forensic investigations](best-practices#use-the-audit-trail-of-activities-for-forensic-investigations)
+
+## SaaS security posture management for Okta
+
+Connect Okta to Microsoft Defender for Cloud Apps using the procedure below to automatically get security recommendations in Microsoft Secure Score.
+
+In Secure Score, select **Recommended actions** and filter by **Product** = **Okta**. For example, recommendations for Okta include:
+
+- *Enable multi-factor authentication*
+- *Enable session timeout for web users*
+- *Enhance password requirements*
+
+For more information, see:
+
+- [Security posture management for SaaS apps](security-saas)
+- [Microsoft Secure Score](/en-us/microsoft-365/security/defender/microsoft-secure-score)
+
+## Control Okta with built-in policies and policy templates
+
+You can use the following built-in policy templates to detect and notify you about potential threats:
+
+| Type | Name |
+| --- | --- |
+| Built-in anomaly detection policy | [Activity from anonymous IP addresses](anomaly-detection-policy#activity-from-anonymous-ip-addresses) [Activity from infrequent country](anomaly-detection-policy#activity-from-infrequent-country) [Activity from suspicious IP addresses](anomaly-detection-policy#activity-from-suspicious-ip-addresses) [Impossible travel](anomaly-detection-policy#impossible-travel) [Multiple failed login attempts](anomaly-detection-policy#multiple-failed-login-attempts) [Ransomware detection](anomaly-detection-policy#ransomware-activity) [Unusual administrative activities](anomaly-detection-policy#unusual-activities-by-user) |
+| Activity policy template | Logon from a risky IP address |
+
+For more information about creating policies, see [Create a policy](control-cloud-apps-with-policies#create-a-policy).
+
+## Automate governance controls
+
+Currently, there are no governance controls available for Okta. If you're interested in having governance actions for this connector, you can [contact Microsoft Defender support](/en-us/defender-xdr/contact-defender-support) with details of the actions you want.
+
+For more information about remediating threats from apps, see [Governing connected apps](governance-actions).
+
+## Protect Okta in real time
+
+Review our best practices for [securing and collaborating with external users](best-practices#secure-collaboration-with-external-users-by-enforcing-real-time-session-controls) and [blocking and protecting the download of sensitive data to unmanaged or risky devices](best-practices#block-and-protect-download-of-sensitive-data-to-unmanaged-or-risky-devices).
+
+## Prerequisites
+
+To connect Okta to Defender for Cloud Apps:
+
+- Create an Okta admin service account dedicated to Defender for Cloud Apps. You use this account to generate the API token required for the connector.
+- Make sure you use an account with Super Admin permissions.
+- Make sure your Okta account is verified.
+
+## Connect Okta to Microsoft Defender for Cloud Apps
+
+The following procedure provides instructions for connecting Microsoft Defender for Cloud Apps to your existing Okta account using the connector APIs. This connection gives you visibility into and control over Okta use. For information about how Defender for Cloud Apps protects Okta, see [Protect Okta](protect-okta).
+
+Use this app connector to access SaaS Security Posture Management (SSPM) features, via security controls reflected in Microsoft Secure Score. [Learn more](/en-us/microsoft-365/security/defender/microsoft-secure-score).
+
+### Configure Okta
+
+In the Okta console, create a token for the API. Copy the token value. You will need the token value later.
+
+### Configure Defender for Cloud Apps
+
+Perform the following steps in Defender for Cloud Apps to complete the Okta connection:
+
+1. In the Microsoft Defender Portal, select **Settings** &gt; **Cloud Apps**.
+2. Under **Connected apps**, select **App Connectors**.
+3. In the **App connectors page**, select **+Connect an app**, and then **Okta**.
+
+    ![Screenshot of the App connectors page with the Connect Okta option.](media/connect-okta.png)
+4. In the next window, give your connection a name and select **Next**.
+5. In the **Enter details** window, in the **Domain** field, enter your Okta domain and paste your Token into the **Token** field.
+6. Select **Submit** to create the token for Okta in Defender for Cloud Apps.
+7. In the Microsoft Defender Portal, select **Settings**. Then choose **Cloud Apps**. Under **Connected apps**, select **App Connectors**. Make sure the status of the connected App Connector is **Connected**.
+
+After connecting Okta, you'll receive events for seven days prior to connection.

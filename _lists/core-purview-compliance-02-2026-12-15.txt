@@ -337,6 +337,8 @@ https://learn.microsoft.com/purview/sit-defn-azure-devops-personal-access-token
 https://learn.microsoft.com/purview/sit-defn-azure-document-db-auth-key
 https://learn.microsoft.com/purview/sit-defn-azure-eventgrid-access-key
 https://learn.microsoft.com/purview/sit-defn-azure-iaas-database-connection-string-azure-sql-connection-string
+https://learn.microsoft.com/purview/sit-defn-azure-iot-connection-string
+https://learn.microsoft.com/purview/sit-defn-azure-iot-shared-access-key
 https://learn.microsoft.com/purview/sit-defn-azure-logic-app-shared-access-signature
 https://learn.microsoft.com/purview/sit-defn-azure-maps-subscription-key
 https://learn.microsoft.com/purview/sit-defn-azure-publish-setting-password

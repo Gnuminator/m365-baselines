@@ -1,0 +1,67 @@
+---
+source: https://learn.microsoft.com/defender-cloud-apps/tutorial-step-up-authentication
+read_on: 2026-12-15
+checked_on: 2026-12-15
+etag: "G9kp4JrDNBguB8FMpI8bpb8oyW8="
+last_modified: Mon, 14 Dec 2026 13:38:11 GMT
+learn_updated_at: 2026-12-14T08:35:00.0000000Z
+learn_canonical: https://learn.microsoft.com/en-us/defender-cloud-apps/tutorial-step-up-authentication
+sha256: e4fb5edb54d62cafa582b4269a0e21dfd236fc6ef9f817a74672c50f6f8d91c6
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
+---
+# Require step-up authentication (authentication context) upon risky action - Microsoft Defender for Cloud Apps
+
+As an IT admin today, you're stuck between a rock and hard place. You want to enable your employees to be productive. That means allowing employees to access apps so they can work at any time, from any device. However, you want to protect the company's assets including proprietary and privileged information. How can you enable employees to access your cloud apps while protecting your data?
+
+This tutorial allows you to reevaluate Microsoft Entra Conditional Access policies when users take sensitive actions during a session.
+
+## The threat
+
+An employee logged in to SharePoint Online from the corporate office. During the same session, their IP address registered outside of the corporate network. Maybe they went to the coffee shop downstairs, or maybe their token was compromised or stolen by a malicious attacker.
+
+## The solution
+
+Protect your organization by requiring Microsoft Entra Conditional Access policies to be reassessed during sensitive session actions the Defender for Cloud Apps conditional access app control.
+
+## Prerequisites
+
+- A valid license for Microsoft Entra ID P1 license
+- Your cloud app, in this case SharePoint Online, configured as a Microsoft Entra ID app and using SSO via SAML 2.0 or OpenID Connect
+- Make sure the [app is deployed to Defender for Cloud Apps](proxy-deployment-aad)
+
+## Create a policy to enforce step-up authentication
+
+Defender for Cloud Apps session policies allow you to restrict a session based on device state. To accomplish control of a session using its device as a condition, create both a Conditional Access policy **and** a session policy.
+
+**To create your policy**:
+
+1. In the Microsoft Defender Portal, under **Cloud Apps**, go to **Polices** -&gt; **Policy management**.
+2. In the **Policies** page, select **Create policy** followed by **Session policy**.
+3. In the **Create session policy** page, give your policy a name and description. For example, **Require step-up authentication on downloads from SharePoint Online from unmanaged devices**.
+4. Assign a **Policy severity** and **Category**.
+5. For the **Session control type**, select **Block activities,** **Control file upload (with inspection),** **Control file download (with inspection)**.
+6. Under **Activity source** in the **Activities matching all the following** section, select the filters:
+
+    - **Device tag**: Select **Does not equal**, and then select **Intune compliant**, **Microsoft Entra hybrid joined**, or **Valid client certificate**. Your selection depends on the method used in your organization for identifying managed devices.
+    - **App**: Select **Automated Azure AD onboarding** and then select **SharePoint Online** from the list.
+    - **Users**: Select the users you want to monitor.
+7. Under **Activity source** in the **Files matching all of the following** section, set the following filters:
+
+    - **Sensitivity labels**: If you use sensitivity labels from Microsoft Purview Information Protection, filter the files based on a specific Microsoft Purview Information Protection sensitivity label.
+    - Select **File name** or **File type** to apply restrictions based on file name or type.
+8. Enable **Content inspection** to enable the internal DLP to scan your files for sensitive content.
+9. Under **Actions**, select **Require step-up authentication**.
+
+    Note
+
+    This requires [authentication context to be created in Microsoft Entra ID](https://portal.azure.com/#blade/Microsoft_AAD_IAM/ConditionalAccessBlade/StepUpTags).
+10. Set the alerts you want to receive when the policy is matched. You can set a limit so that you don't receive too many alerts. Select if to get the alerts as an email message.
+11. Select **Create**.
+
+## Validate your policy
+
+1. To simulate this policy, sign in to the app from an unmanaged device or a non-corporate network location. Then, try to download a file.
+2. You should be required to perform the action configured in the authentication context policy.
+3. In the Microsoft Defender Portal, under **Cloud Apps**, go to **Polices** -&gt; **Policy management**. Then select the policy you've created to view the policy report. A session policy match should appear shortly.
+4. In the policy report, you can see which logins where redirected to Microsoft Defender for Cloud Apps for session control, and which files were downloaded or blocked from the monitored sessions.

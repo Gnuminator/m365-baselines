@@ -1,0 +1,97 @@
+---
+source: https://learn.microsoft.com/defender-business/mdb-offboard-devices
+read_on: 2026-12-15
+checked_on: 2026-12-15
+etag: "lsBuey1akUasQdzYH/8ykv77Pc0="
+last_modified: Sat, 05 Dec 2026 09:20:48 GMT
+learn_updated_at: 2026-12-05T08:32:00.0000000Z
+learn_canonical: https://learn.microsoft.com/en-us/defender-business/mdb-offboard-devices
+sha256: 57b7cb753b4331168bded0ccae9c88f237bc13decfb9e1220ef91ed69fd3aa06
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
+---
+# Offboard a Device from Microsoft Defender for Business - Microsoft Defender for Business
+
+As you replace or retire devices, or as your business needs change, you can offboard devices from Defender for Business. When you offboard a device, it stops sending data to Defender for Business. Its status changes to `Inactive` within seven days. You don't need to offboard devices that are already listed as `Inactive`.
+
+Data from a device, such as alerts, vulnerabilities, and detected threats, remains visible in the Microsoft Defender portal until the [configured retention period](/en-us/defender-endpoint/data-storage-privacy#how-long-will-microsoft-store-my-data-what-is-microsofts-data-retention-policy) expires, usually 180 days.
+
+Devices that weren't active within the last 30 days don't affect your organization's [exposure score](mdb-view-tvm-dashboard).
+
+Important
+
+The procedures in this article describe how to remove a device from monitoring by Defender for Business. If you're using Microsoft Intune to manage devices, and you prefer to remove the device from Intune, see [Remove devices by using wipe, retire, or manually unenrolling the device](/en-us/intune/intune-service/remote-actions/devices-wipe).
+
+## What to do
+
+1. Select one of the following tabs:
+
+    - **Windows 10 or 11**
+    - **Mac**
+    - **Servers**: Windows Server or Linux Server
+    - **Mobile**: for iOS/iPadOS or Android devices
+2. Follow the guidance on the selected tab.
+3. Proceed to your next steps.
+
+# [Windows 10 or 11](#tab/Windows1011)
+## Windows 10 or 11
+
+1. Go to the [Microsoft Defender portal](https://security.microsoft.com) and sign in.
+2. In the navigation pane, choose **Settings**, and then choose **Endpoints**.
+3. Under **Device management**, choose **Offboarding**.
+4. Select an operating system, such as **Windows 10 and 11**, and then, under **Offboard a device**, in the **Deployment method** section, choose **Local script**.
+5. In the confirmation screen, review the information, and then choose **Download** to proceed.
+6. Select **Download offboarding package**. We recommend saving the offboarding package to a removable drive.
+7. Run the script on each device that you want to offboard.
+
+# [Mac](#tab/mac)
+## Mac
+
+1. Go to the [Microsoft Defender portal](https://security.microsoft.com) and sign in.
+2. In the navigation pane, choose **Settings**, and then choose **Endpoints**.
+3. Under **Device management**, choose **Offboarding**.
+4. In the **Select operating system to start the offboarding process** list, select **macOS**.
+5. In the **Deployment method** section, select either **Local Script** or **Mobile Device Management / Microsoft Intune**, depending on your preferred method.
+6. Select **Download package**. We recommend saving the offboarding package to a removable drive.
+7. Run the script on each Mac computer that you want to offboard.
+
+# [Servers](#tab/Servers)
+## Servers
+
+Choose the operating system for your server:
+
+- Windows Server
+- Linux Server
+
+### Windows Server
+
+1. Go to the [Microsoft Defender portal](https://security.microsoft.com) and sign in.
+2. In the navigation pane, choose **Settings** &gt; **Endpoints**, and then under **Device management**, choose **Offboarding**.
+3. Select an operating system, such as **Windows Server 1803, 2019, and 2022**, and then in the **Deployment method** section, choose **Local script**.
+4. Select **Download package**. We recommend that you save the offboarding package to a removable drive. The zipped folder is named `WindowsDefenderATPOffboardingPackage_valid_until_YYYY-MM-DD.zip`, where `YYYY-MM-DD` is the expiry date of the package.
+5. On your Windows Server device, extract the contents of the zipped folder to a location such as the Desktop folder.
+6. Open a Command Prompt window as an administrator.
+7. Type the location of the script file. For example, if you copied the file to the Desktop folder, type `%userprofile%\Desktop\WindowsDefenderATPOffboardingScript_valid_until_2022-11-11.cmd`, where `YYYY-MM-DD` is the expiry date of the package. Then press **Enter** or select **OK**.
+
+### Linux Server
+
+1. Go to the [Microsoft Defender portal](https://security.microsoft.com) and sign in.
+2. In the navigation pane, choose **Settings** &gt; **Endpoints**, and then under **Device management**, choose **Offboarding**.
+3. Select **Linux Server** for the operating system, and then in the **Deployment method** section, choose **Local script**.
+4. Select **Download package**. We recommend that you save the offboarding package to a removable drive. The zipped folder is named `WindowsDefenderATPOffboardingPackage_valid_until_YYYY-MM-DD.zip`, where `YYYY-MM-DD` is the expiry date of the package.
+5. On your Linux Server device, extract the contents of the zipped folder to a location such as the Desktop folder.
+6. Open a terminal, and navigate to the directory where the `MicrosoftDefenderATPOffboardingLinuxServer_valid_until_YYYY-MM-DD` file, where `YYYY-MM-DD` is the expiry date of the file, is located.
+7. Type `python MicrosoftDefenderATPOffboardingLinuxServer_valid_until_YYYY-MM-DD.py` in the terminal.
+
+Note
+
+This procedure offboards the server, meaning that the server stops sending security data to Defender for Business. It doesn't remove the Defender for Business software from the device. For information about how to completely remove the software from the device, see [Offboard or uninstall Microsoft Defender for Endpoint on Linux](/en-us/defender-endpoint/linux-off-board-endpoints).
+
+# [Mobile devices](#tab/mobiles)
+## Mobile devices
+
+You can use Microsoft Intune to manage mobile devices, such as iOS, iPadOS, and Android devices.
+
+See [Microsoft Intune device management](/en-us/intune/intune-service/remote-actions/device-management).
+
+---

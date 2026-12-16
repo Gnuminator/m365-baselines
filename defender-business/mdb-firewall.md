@@ -1,0 +1,108 @@
+---
+source: https://learn.microsoft.com/defender-business/mdb-firewall
+read_on: 2026-12-15
+checked_on: 2026-12-15
+etag: "UR3qll9XkxjojHddtpiSkByK3hQ="
+last_modified: Sat, 05 Dec 2026 09:20:47 GMT
+learn_updated_at: 2026-12-05T08:32:00.0000000Z
+learn_canonical: https://learn.microsoft.com/en-us/defender-business/mdb-firewall
+sha256: b04481e271f81fb0c4806996090b12de794d156f09b3155fc6234929aa2d879d
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
+---
+# Firewall in Microsoft Defender for Business - Microsoft Defender for Business
+
+Defender for Business includes firewall capabilities through [Windows Firewall](/en-us/windows/security/operating-system-security/network-security/windows-firewall/). Firewall protection helps secure devices by establishing rules that determine what network traffic is permitted to flow to and from devices.
+
+You can use firewall protection to specify whether to allow or to block connections on devices in various locations. For example, your firewall settings can allow inbound connections on devices that are connected to your company's internal network but prevent connections when the device is on a network with untrusted devices.
+
+## View or edit your firewall policies and custom rules
+
+Depending on whether you're using the Microsoft Defender portal or Intune to manage your firewall protection, use one of the following procedures.
+
+### Use the Microsoft Defender portal to view or edit firewall policies
+
+1. Go to the Microsoft Defender portal (https://security.microsoft.com), and sign in.
+2. In the navigation pane, choose **Device configuration**. Policies are organized by operating system and policy type.
+3. Select an operating system tab, such as **Windows clients**.
+4. Expand **Firewall** to view your list of policies.
+5. Select a policy to view the details. To make changes or to learn more about policy settings, see the following articles:
+
+    - [View or edit device policies](mdb-view-edit-create-policies)
+    - [Firewall settings](mdb-firewall)
+    - [Manage your custom rules for firewall policies](mdb-firewall)
+
+### Use the Intune admin center to view or edit firewall policies
+
+1. Go to https://intune.microsoft.com and sign in. You're now in the Intune admin center.
+2. Select **Endpoint security**.
+3. Select **Firewall** to view your policies in that category. Custom rules that you define for firewall protection appear as separate policies. To get help with managing your security settings in Intune, start with [Manage endpoint security in Microsoft Intune](/en-us/intune/intune-service/protect/endpoint-security).
+
+## Manage your custom rules for firewall policies in Microsoft Defender for Business
+
+Use custom rules to define exceptions for your firewall policies. For example, use custom rules to block or allow specific connections.
+
+### Create a custom rule for a firewall policy
+
+1. Go to the [Microsoft Defender portal](https://security.microsoft.com) and sign in.
+2. Go to **Endpoints** &gt; **Device configuration**, and review the list of policies.
+3. In the **Firewall** section, select an existing policy, or add a new policy.
+4. On the **Configuration settings** page, review the settings. Make any needed changes to **Domain network**, **Public network**, and **Private network**.
+5. To create a custom rule, follow these steps:
+
+    1. Under **Custom rules**, choose **+ Add rule**. You can have up to 150 custom rules.
+    2. On the **Create new rule** flyout pane, specify a name and description for the rule.
+    3. Select a profile. Your options include **Domain network**, **Public network**, or **Private network**.
+    4. In the **Remote address type** list, select either **IP** or **Application file path**.
+    5. In the **Value** box, specify an appropriate value. Depending on what you selected in the previous step, you might specify an IP address, an IP address range, or an application file path. See [Firewall settings](mdb-firewall).
+    6. On the **Create new rule** flyout pane, select **Create rule**.
+6. On the **Configuration settings** screen, choose **Next**.
+7. On the **Review your policy** screen, review the changes that were made to firewall policy settings. Make any needed changes, and then choose **Create policy**.
+
+### Edit a custom rule for a firewall policy
+
+1. Go to the [Microsoft Defender portal](https://security.microsoft.com) and sign in.
+2. Go to **Endpoints** &gt; **Device configuration**, and review the list of policies.
+3. In the **Firewall** section, select an existing policy, or add a new policy.
+4. Under **Custom rules**, review the list of rules.
+5. Select a rule, and then choose **Edit**. Its flyout pane opens.
+6. To edit your custom rule, follow these steps:
+
+    1. On the **Edit rule** flyout pane, review and edit the rule's name and description.
+    2. Review and if necessary, edit the rule's profile. Your options include **Domain network**, **Public network**, or **Private network**.
+    3. In the **Remote address type** list, select either **IP** or **Application file path**.
+    4. In the **Value** box, specify an appropriate value. Depending on what you selected in the previous step, you might specify an IP address, an IP address range, or an application file path. See [Firewall settings](mdb-firewall).
+    5. Set **Enable rule** to **On** to make the rule active. Or, to disable the rule, set the switch to **Off**.
+    6. On the **Edit rule** flyout, select **Update rule**.
+7. On the **Configuration settings** screen, choose **Next**.
+8. On the **Review your policy** screen, review the changes that were made to firewall policy settings. Make any needed changes, and then choose **Create policy**.
+
+### Delete a custom rule
+
+1. Go to the [Microsoft Defender portal](https://security.microsoft.com) and sign in.
+2. Go to **Endpoints** &gt; **Device configuration**, and review the list of policies.
+3. In the **Firewall** section, select an existing policy, or add a new policy.
+4. Under **Custom rules**, review the list of rules.
+5. Select a rule, and then choose **Delete**. Its flyout pane opens.
+6. On the confirmation screen, choose **Delete**.
+
+## Default firewall settings in Defender for Business
+
+Defender for Business includes default firewall policies and settings to help protect your company's devices from day one. As soon as your company's devices are onboarded to Defender for Business, your default firewall policy works as follows:
+
+- Outbound connections from devices are allowed by default, regardless of location.
+- When devices are connected to your company's network, all inbound connections are blocked by default.
+- When devices are connected to a public network or a private network, all inbound connections are blocked by default.
+
+In Defender for Business, you can define exceptions to block or allow incoming connections. You define these exceptions by creating custom rules.
+
+## Firewall settings you can configure in Defender for Business
+
+Defender for Business includes firewall protection through Windows Firewall. The following table lists settings that you can configure in Defender for Business.
+
+| Setting | Description |
+| --- | --- |
+| **Domain network** | The domain network profile applies to your company's network. Firewall settings for your domain network apply to inbound connections that other devices on the same network initiate. By default, incoming connections are set to **Block all**. |
+| **Public network** | The public network profile applies to networks that you can use in a public location, such as a coffee shop or airport. Firewall settings for public networks apply to inbound connections that other devices on the same network initiate. Because a public network can include devices that you don't know or trust, set incoming connections to **Block all** by default. |
+| **Private network** | The private network profile applies to networks in a private location, such as your home. Firewall settings for private networks apply to inbound connections that other devices on the same network initiate. In general, you can trust all devices on the same private network. However, by default, incoming connections are set to **Block all**. |
+| **Custom rules** | [Custom rules](mdb-firewall) let you block or allow specific connections. For example, you want to block all incoming connections on devices connected to a private network except for connections through a specific app on a device. Set **Private network** to block all incoming connections, and then add a custom rule to define the exception.  You can use custom rules to define exceptions for specific files, apps, or IP addresses. For example: <br>- **App file path**: `C:\Windows\System\Notepad.exe` or `%WINDIR%\Notepad.exe`.<br>- **Single IPv4 or IPv6 address**: `192.168.11.0` or `fd12:3456:789a:1::1`.<br>- **IPv4 or IPv6 Classless Inter-Domain Routing (CIDR)**: `192.168.1.0/24` or `fd12:3456:789a::/64`.<br>- **IPv4 or IPv6 address range**: `192.168.1.0-192.168.1.9` or `fd12:3456:789a::1—fd12:3456:789a::ffff` (no spaces). |

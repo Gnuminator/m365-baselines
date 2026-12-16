@@ -1,0 +1,60 @@
+---
+source: https://learn.microsoft.com/defender-cloud-apps/troubleshooting-proxy-url
+read_on: 2026-12-15
+checked_on: 2026-12-15
+etag: "WJ0s4OnQr85fsz/2gyH+POwYhyo="
+last_modified: Mon, 14 Dec 2026 09:31:58 GMT
+learn_updated_at: 2026-12-14T08:35:00.0000000Z
+learn_canonical: https://learn.microsoft.com/en-us/defender-cloud-apps/troubleshooting-proxy-url
+sha256: 634acc306afcc4a87a970a53cb671feb9a925a5c2fd1242087863733145c5bc8
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
+---
+# Troubleshooting - What is mcas.ms, mcas-gov.us, or mcas-gov.ms? - Microsoft Defender for Cloud Apps
+
+This article provides information about the `mcas.ms`, `mcas-gov.us`, and `mcas-gov.ms` URL suffixes used by Microsoft Defender for Cloud Apps and Conditional Access app control.
+
+## Our system flagged a new domain name system (DNS) entry or generated certificate for `*.mcas.ms`, `*.mcas-gov.us`, or `*.mcas-gov.ms`, but we don't use Defender for Cloud Apps
+
+This is normal behavior and results from Defender for Cloud Apps protecting your environment in a browser other than Microsoft Edge. Even if your organization doesn't use Defender for Cloud Apps, when someone visits your site or service from an environment that does, and they use a browser other than Microsoft Edge, their URLs are rewritten to protect their access.
+
+For example, Contoso protects its environment using conditional access app control provided by Defender for Cloud Apps. When a Contoso user visits `fabrikam.com` from Google Chrome, the user is automatically redirected to `fabrikam.com.mcas.ms`. As a result, Fabrikam's phishing team sees a new DNS entry and certificate for `fabrikam.com.mcas.ms`.
+
+So even though Fabrikam doesn't actually use Defender for Cloud Apps, they see the DNS entry or certificate because Contoso does.
+
+Note
+
+You might also see the following domains in the transparency logs:
+
+- `*.admin-rs-mcas.ms`
+- `*.rs-mcas.ms`
+- `*.admin-rs-mcas-df.ms`
+- `*.rs-mcas-df.ms`
+- `*.admin-mcas.ms`
+- `*.mcas.ms`
+- `*.admin-mcas-df.ms`
+- `*.mcas-df.ms`
+- `*.admin-mcas-gov.us`
+- `*.mcas-gov.us`
+- `*.admin-mcas-gov-df.us`
+- `*.mcas-gov-df.us`
+- `*.admin-mcas-gov.ms`
+- `*.mcas-gov.ms`
+- `*.admin-mcas-gov-df.ms`
+- `*.mcas-gov-df.ms`
+
+## Here's why you see `*.mcas.ms`, `*.mcas-gov.us`, or `*.mcas-gov.ms` in your URL
+
+This kind of URL is expected and indicates that your organization applies extra security controls to protect business-critical data.
+
+They do this by using Defender for Cloud Apps, a solution for protecting your organization's cloud environment, to replace all relevant URLs, and cookies relating to cloud apps that you use.
+
+So when you try accessing a cloud app such as Salesforce, SharePoint Online, or AWS, you notice that its URL is suffixed with `.mcas.ms`, `.mcas-gov.us`, or `.mcas-gov.ms`. For example, when using the XYZ app, the URL you're used to seeing changes from `XYZ.com` to `XYZ.com.mcas.ms`.
+
+If the URL doesn't exactly match one of the replacement patterns, such as `<app_site>.com` isn't replaced with `<app_site>.com.mcas.ms`, or if you have other concerns, contact your IT department.
+
+If you don't recognize the remaining portion of the URL, such as **myurl.com**.mcas.ms, as associated with any of your business apps, we recommend that you investigate the issue further and consider blocking the URL to avoid any potential security risks.
+
+Note
+
+Microsoft Edge users benefit from in-browser protection, and aren't redirected to a reverse proxy. Your URLs retain their original syntax in Microsoft Edge, even when access and sessions are protected by Defender for Cloud Apps. For more information, see [In-browser protection with Microsoft Edge for Business (Preview)](in-browser-protection).

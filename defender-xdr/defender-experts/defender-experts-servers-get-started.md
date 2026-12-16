@@ -1,0 +1,114 @@
+---
+source: https://learn.microsoft.com/defender-xdr/defender-experts/defender-experts-servers-get-started
+read_on: 2026-12-15
+checked_on: 2026-12-15
+etag: "e2wcgtzZasPwRqwhezxa4VLBN5k="
+last_modified: Sat, 05 Dec 2026 09:23:47 GMT
+learn_updated_at: 2026-12-05T08:32:00.0000000Z
+learn_canonical: https://learn.microsoft.com/en-us/defender-xdr/defender-experts/defender-experts-servers-get-started
+sha256: 07eba61721021a60dca663ac768aa34ae4ab76cefb4f4157f00b534233ce2175
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
+---
+# Get started with Microsoft Defender Experts for cloud workloads - Microsoft Defender XDR
+
+**Applies to:**
+
+- [Microsoft Defender Experts for Servers](defender-experts-servers-overview)
+
+Set up Defender Experts for Servers in the Microsoft Defender portal by onboarding cloud resources, granting permissions, configuring notifications, and preparing your environment.
+
+## Review pricing information
+
+Defender Experts for Servers uses **pay-as-you-go consumption meter**. For more information on pricing, review the [Microsoft Defender for Cloud pricing page](https://azure.microsoft.com/pricing/details/defender-for-cloud/) or contact your Microsoft representative.
+
+## Prerequisites
+
+Before you begin, confirm the following:
+
+- [Defender for Servers Plan 1 or Plan 2](/en-us/azure/defender-for-cloud/defender-for-servers-overview) enabled in Microsoft Defender for Cloud
+- Microsoft Entra ID Plan 2
+
+Ensure you have at least a **Security Administrator** role assigned in the Microsoft Defender portal to onboard your cloud workloads.
+
+## Complete the onboarding steps
+
+Complete these steps to onboard your cloud workloads to the Defender Experts service.
+
+### Select the cloud resources to onboard
+
+Choose which cloud resource types you want Defender Experts to cover. The Defender Experts service is enabled at the tenant level.
+
+Note
+
+Defender Experts only supports managed cloud security for Microsoft Defender for Servers.
+
+To select your coverage options:
+
+1. In the Microsoft Defender portal, go to **Settings** &gt; **Defender Experts** &gt; **Cloud workloads**.
+2. Under supported cloud coverage options, select **Defender Experts for Servers**.
+
+    [![Screenshot of the Defender Experts settings page in the Defender portal, with the Defender Experts for Servers option highlighted.](media/get-started-dex-servers/defender-experts-servers-select.png)](media/get-started-dex-servers/defender-experts-servers-select.png#lightbox)
+3. Select **Save**.
+
+    - If you're an existing Defender Experts MDR customer, no additional action is needed (the provisioning script, permissions, and setup steps don't apply), and server coverage starts immediately.
+    - If you're a new Defender Experts customer, saving your selection opens the Defender Experts onboarding wizard.
+4. Select **Continue** to proceed with the onboarding wizard to complete the following steps, or select **Cancel** to go back.
+
+### Run the provisioning script
+
+To start your managed cloud security service, download and run a signed PowerShell script on any managed device by using PowerShell 7 or in Azure Cloud Shell. This script provisions and registers the necessary first-party applications that Defender Experts relies on to securely access and manage your environment.
+
+Note
+
+To perform this onboarding step, ensure you're assigned *at least* an **Application Admin** role.
+
+To run the provisioning script:
+
+1. In the Defender Experts onboarding wizard, under **Service set up**, download a copy of the signed PowerShell script and run it on a local device by using PowerShell 7 or in Azure Cloud Shell.
+
+    [![Screenshot of Defender Experts onboarding wizard showing Run provisioning script step with Download script and Validate buttons.](media/get-started-dex-servers/defender-experts-servers-script.png)](media/get-started-dex-servers/defender-experts-servers-script.png#lightbox)
+2. After you run the script, it might take some time to process. Don't close the wizard while the script processes. You can select **Validate** to check connector access and verify that the required components are provisioned.
+
+### Grant permissions to experts
+
+Defender Experts for Servers requires **Service provider access** that experts use to sign in to your tenant and deliver services based on assigned security roles. For more information, see [Cross-tenant access overview](/en-us/entra/external-id/cross-tenant-access-overview).
+
+Grant experts one or both of the following permissions:
+
+- **Investigate incidents and guide my responses** (default): Experts proactively monitor and investigate incidents and guide you through response actions. (Access level: Security Reader)
+- **Respond directly to active threats** (recommended): Experts contain and remediate active threats immediately while investigating, reducing the threat's impact and improving response efficiency. (Access level: Security Operator)
+
+To grant permissions:
+
+1. In the onboarding wizard, under **Permissions**, choose one or more access levels to grant to the experts.
+
+    [![Screenshot of Defender Experts onboarding Permission step with Investigate incidents and Respond directly to active threats options.](media/get-started-dex-servers/defender-experts-servers-permissions.png)](media/get-started-dex-servers/defender-experts-servers-permissions.png#lightbox)
+2. Select **Next** to continue.
+
+### Finish the setup and prepare your environment
+
+To finish the setup:
+
+1. Continue with the onboarding wizard to set up the following configurations:
+
+    - [Notification contacts](defender-experts-mdr-get-started#tell-us-who-to-contact-for-important-matters)
+    - [Microsoft Teams notifications](defender-experts-mdr-get-started#receive-managed-response-notifications-and-updates-in-microsoft-teams)
+2. Review and submit settings. The onboarding wizard finishes its initial setup.
+
+## After you complete the onboarding steps
+
+After you onboard your cloud workloads, take note of the following information:
+
+- **Billing:** Billing starts when you finish onboarding.
+    - View your bill in **Microsoft Cost Management**. For more information, see [What is Microsoft Cost Management](/en-us/azure/cost-management-billing/costs/overview-cost-management).
+    - At the end of your billing cycle, look for **Microsoft Defender Experts for Servers costs**.
+- **Endpoint protection:** The Microsoft Defender for Endpoint extension is automatically installed on all supported devices connected to Microsoft Defender for Cloud. Ensure that automatic provisioning of the Defender for Endpoint sensor is enabled.
+
+## Turn off Defender Experts for Servers service
+
+To disable the service, [contact your Service Delivery Expert](defender-experts-mdr-communication).
+
+Note
+
+Charges continue until the service is fully turned off within 48 hours.

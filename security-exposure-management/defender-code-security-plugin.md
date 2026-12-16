@@ -1,0 +1,96 @@
+---
+source: https://learn.microsoft.com/security-exposure-management/defender-code-security-plugin
+read_on: 2026-12-15
+checked_on: 2026-12-15
+etag: "+XKCJK/yQgdMnoWNp0IAISEXhWM="
+last_modified: Sat, 05 Dec 2026 09:24:14 GMT
+learn_updated_at: 2026-12-05T08:32:00.0000000Z
+learn_canonical: https://learn.microsoft.com/en-us/security-exposure-management/defender-code-security-plugin
+sha256: 60c889786af815f0dcc0daeabe94f5b3ec0cdeeca0ef32cf7c9fcb12227cdfaf
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
+---
+# Defender Code Security skills overview - Microsoft Security Exposure Management
+
+Defender Code Security skills extend your coding agent with capabilities that surface Microsoft Defender agentic (Codename MDASH) scan results and run local security scans inline in chat. Developers can fetch the latest scan findings for their repo, run SAST, SCA, IaC, and secrets scans on their working tree, and accept AI-generated fixes - all without leaving the terminal or opening the portal.
+
+Supported coding agents:
+
+- **GitHub Copilot CLI**
+- **Claude**
+
+## Skills
+
+The following skills are available:
+
+| Skill | What it does |
+| --- | --- |
+| `onboard-defender-cli` | Downloads the Defender CLI binary and completes tenant setup. |
+| `run-security-scan` | Retrieves the latest MDASH AI scan results for the current repo, and runs SAST, SCA, IaC, and secrets scans against your working tree or the full repo using Defender CLI. |
+| `fix-security-issues` | Generates a diff preview for a selected finding and applies the fix to your working tree on acceptance. |
+
+## What you can do
+
+### Fetch AI scan results for your repo
+
+The `run-security-scan` skill resolves your repo from the `origin` remote and returns the latest MDASH findings in chat — no portal navigation required.
+
+Results include a header with the branch, scan timestamp, and scan ID, followed by a severity breakdown and per-finding rows with severity, rule, file and line number, a short rationale, and a **Fix it** affordance.
+
+### Scan locally and fix findings inline
+
+The `run-security-scan` skill runs Defender CLI scans against your local working tree. Results show the exact scope scanned (changed files or full repo), findings with severity and file location, and a **Fix it** affordance for each finding.
+
+Select **Fix it** to invoke `fix-security-issues`, which posts a diff preview. Accept or decline the proposed change - accepted diffs apply directly to your working tree. No source code leaves the local machine.
+
+## Requirements
+
+- GitHub Copilot CLI or Claude CLI installed. If you don't have GitHub Copilot CLI, install it from https://aka.ms/copilot.
+- Agentic code security onboarded in your tenant. See [Set up agentic code security](ai-code-security-onboarding).
+- The **Scan results** permission at the **Read** level in Microsoft Defender unified RBAC. See [Security posture – AI code scan](/en-us/defender-xdr/custom-permissions-details#security-posture--ai-code-scan).
+- An active internet connection to download the Defender CLI binary during onboarding.
+
+## Install and onboard
+
+### Using GitHub Copilot CLI
+
+Run this command in your terminal:
+
+```bash
+copilot plugin install microsoft/security-devops-common:plugin/defender-code-security
+```
+
+Note
+
+You might see a warning. You can safely ignore it. The actual plugin install for customers will be through a public marketplace.
+
+### Using Claude CLI
+
+The plugin isn't published to a Claude marketplace yet. To use Claude CLI, install the skill manually from the GitHub source.
+
+1. Install the `onboard-defender-cli` skill from `https://github.com/microsoft/security-devops-common/tree/main/plugin/defender-code-security/skills/onboard-defender-cli`.
+2. Claude fetches the `SKILL.md` and supporting files from that path and adds the skill to your environment.
+3. Ask your agent to onboard you.
+
+    Open Copilot, Claude, or your CLI agent, and send:
+
+    ```text
+    Onboard me to Defender CLI
+    ```
+
+    Or, if you're on Copilot CLI, run this command from your terminal:
+
+    ```bash
+    copilot -i /defender-code-security:onboard-defender-cli
+    ```
+4. The agent downloads the binary to `~/.mdc`, verifies the Authenticode signature, and adds it to your PATH automatically. After it's done, you only need to confirm that onboarding is complete.
+5. Choose your tenant ID if prompted. If you have more than one tenant, you can choose the tenant ID.
+6. Verify that onboarding works.
+
+    After onboarding finishes, restart your terminal, or open your VS Code in a folder that contains a Git repository that has been AI-scanned, and ask your agent:
+
+    ```text
+    Show me AI scan results for my repo
+    ```
+
+    You should see findings rendered inline with severity, file locations, and suggested fixes.
