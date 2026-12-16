@@ -1,0 +1,115 @@
+---
+source: https://learn.microsoft.com/purview/legacy/concept-insights
+read_on: 2026-12-16
+checked_on: 2026-12-16
+etag: "n+5F1CjXhrpo/HzT4ptXGavkud0="
+last_modified: Wed, 09 Dec 2026 03:13:14 GMT
+learn_updated_at: 2026-12-08T23:32:00.0000000Z
+learn_canonical: https://learn.microsoft.com/en-us/purview/legacy/concept-insights
+sha256: 1af557a72ff5c92a70a3c86ba98fd7366a5bf2579005bee68320d4f5bb70101e
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
+---
+# Understand Insights reports in Microsoft Purview
+
+Important
+
+**Retirement of Microsoft Purview data governance capabilities only**
+
+Microsoft Purview Unified Catalog and classic Microsoft Purview data governance capabilities (formerly Azure Purview) are being retired. **Microsoft Purview as a whole is not being retired. Microsoft Purview data security and compliance capabilities are not affected by this announcement, and Microsoft will continue investing in them.**
+
+Microsoft is consolidating its **data governance** capabilities in Microsoft Fabric. New Microsoft Purview data governance accounts can no longer be created, and existing data governance capabilities will remain in maintenance mode through November 12, 2027.
+
+For retirement timelines, transition guidance, and recommended next steps, see the [Microsoft Purview data governance retirement announcement](https://aka.ms/DG-Deprecation).
+
+Note
+
+Microsoft Purview Data Catalog (classic), Data Health Insights (classic), and Purview Workflow (classic) are no longer taking on new customers and these services, previously Azure Purview, are now in customer support mode.
+
+This article provides an overview of the Data Estate Insights application in Microsoft Purview.
+
+The Data Estate Insights application is purpose-built for governance stakeholders, primarily for roles focused on data management, compliance, and data use: like a Chief Data Officer. The application provides actionable insights into the organization’s data estate, catalog usage, adoption, and processes. As organizations scan and populate their Microsoft Purview Data Map, the Data Estate Insights application automatically extracts valuable governance gaps and highlights them in its top metrics. Then it also provides drill-down experience that enables all stakeholders, such as data owners and data stewards, to take appropriate action to close the gaps.
+
+All the reports within the Data Estate Insights application are automatically generated and populated, so governance stakeholders can focus on the information itself, rather than building the reports.
+
+The dashboards and reports available within Microsoft Purview Data Estate Insights are categorized in three sections:
+
+- Health
+- Inventory and Ownership
+- Curation and governance
+
+    ![Screenshot of table of contents for Microsoft Purview Data Estate Insights.](../media/insights/table-of-contents.png)
+
+Note
+
+If you're using the [new Microsoft Purview portal](../purview-portal), these same reports are still available, but are accessed inside the **Data Catalog**.
+
+## Health
+
+Data, governance, and quality focused users like chief data officers and data stewards can start at the health dashboards to understand the current health status of their data estate, current return on investment on their catalog, and begin to address any outstanding issues.
+
+[![Screenshot of health insights report dashboard.](../media/insights/data-stewardship-small.png)](../media/insights/data-stewardship-large.png#lightbox)
+
+### Data stewardship
+
+The data stewardship dashboard highlights key performing indicators that the governance stakeholders need to focus on, to attain a clean and governance-ready data estate. Information like asset curation rates, data ownership rates, and classification rates are calculated out of the box and trended over time.
+
+Management-focused users, like a Chief Data Officer, can also get a high-level understanding of weekly and monthly active users of their catalog, and information about how the catalog is being used. Is the catalog being adopted across their organization, as better adoption leads to better overall governance penetration in the organization?
+
+For more information about these dashboards, see the [data Stewardship documentation.](../unified-catalog-reports-classic-data-stewardship)
+
+### Catalog adoption
+
+The catalog adoption dashboard highlights active users, searches, viewed assets, and top searched keywords. This report helps you understand how and if your data catalog is being used, so you can see the impact it's having on data usage and discoverability.
+
+For more information about these dashboards, see the [catalog adoption documentation.](../unified-catalog-reports-classic-catalog-adoption)
+
+## Inventory and ownership
+
+This area focuses on summarizing data estate inventory for data quality and management focused users, like data stewards and data curators. These dashboards provide key metrics and overviews to give users the ability to find and resolve gaps in their assets, all from within the data estate insights application.
+
+[![Screenshot of inventory and ownership insights report dashboard.](../media/insights/asset-insights-small.png)](../media/insights/asset-insights-large.png#lightbox)
+
+### Assets
+
+This report provides a summary of your data estate and its distribution by collection and source type. You can also view new assets, deleted assets, updated assets, and stale assets from the last 30 days.
+
+Explore your data by classification, investigate why assets didn't get classified, and see how many assets exist without a data owner assigned. To take action, the report provides a “View Detail” button to view and edit the specific assets that need treatment.
+
+You can also view data asset trends by asset count and data size, as we record this metadata during the data map scanning process.
+
+For more information, see the [asset insights documentation.](../unified-catalog-reports-classic-assets)
+
+## Curation and governance
+
+This area focuses on giving a summary of how curated your assets are by several curation contexts. Currently we focus on showcasing assets with glossary, classification, and sensitivity labels.
+
+[![Screenshot of example curation and governance insights report dashboard.](../media/insights/curation-and-governance-small.png)](../media/insights/curation-and-governance-large.png#lightbox)
+
+### Glossary
+
+Data, governance, and quality focused users like chief data officers and data stewards a status check on their business glossary. Data maintenance and collection focused users like Data Stewards can view this report to understand distribution of glossary terms by status, learn how many glossary terms are attached to assets, and how many aren't yet attached to any asset. Business users can also learn about completeness of their glossary terms.
+
+This report summarizes top items that use needs to focus on to create a complete and usable glossary for their organization. Users can also navigate into the "Glossary" experience from "Glossary Insights" experience, to make changes on a specific glossary term.
+
+For more information, see the [glossary insights in Microsoft Purview documentation.](../unified-catalog-reports-classic-glossary)
+
+### Classifications
+
+This report provides details about where classified data is located, the classifications found during a scan, and a drill-down to the classified files themselves. It enables data quality and data security focused users like data stewards, data curators, and security administrators to understand the types of information found in their organization's data estate.
+
+In Microsoft Purview, classifications are similar to subject tags, and are used to mark and identify content of a specific type in your data estate.
+
+Use the classification insights report to identify content with specific classifications and understand required actions, such as adding extra security to the repositories, or moving content to a more secure location.
+
+For more information, see the [classification insights about your data from Microsoft Purview documentation.](../unified-catalog-reports-classic-classifications)
+
+### Sensitivity Labels
+
+This report provides details about the sensitivity labels found during a scan and a drill-down to the labeled files themselves. It enables security administrators to ensure the security of the data found in their organization's data estate by identifying where sensitive data is stored.
+
+In Microsoft Purview, sensitivity labels are used to identify classification type categories, and the group security policies that you want to apply to each category.
+
+Use the labeling insights report to identify the sensitivity labels found in your content and understand required actions, such as managing access to specific repositories or files.
+
+For more information, see the [sensitivity label insights about your data in Microsoft Purview documentation.](../unified-catalog-reports-classic-sensitivity-labels)

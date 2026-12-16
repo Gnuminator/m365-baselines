@@ -1,0 +1,59 @@
+---
+source: https://learn.microsoft.com/purview/sit-defn-austria-identity-card
+read_on: 2026-12-16
+checked_on: 2026-12-16
+etag: "R3YO6krRuNb3Roh7mfTB5Ev2OIw="
+last_modified: Wed, 09 Dec 2026 10:23:16 GMT
+learn_updated_at: 2026-12-08T23:32:00.0000000Z
+learn_canonical: https://learn.microsoft.com/en-us/purview/sit-defn-austria-identity-card
+sha256: abead932e4cab031e9baf30583072e3c230f8fc49c3ee68e7780a4d9b796589e
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
+---
+# Austria identity card entity definition
+
+## Format
+
+A 24-character combination of letters, digits, and special characters
+
+## Pattern
+
+24 characters:
+
+- 22 letters (not case-sensitive), digits, backslashes, forward slashes, or plus signs
+- two letters (not case-sensitive), digits, backslashes, forward slashes, plus signs, or equal signs
+
+## Checksum
+
+Not applicable
+
+## Keyword Highlighting
+
+Supported
+
+When keyword highlighting is supported in the contextual summary for a sensitive information type or a trainable classifier, in the **Contextual Summary** view of activity explorer, the keywords in a document that were matched to a policy are highlighted.
+
+## Definition
+
+A DLP policy has medium confidence that it's detected this type of sensitive information if, within a proximity of 300 characters:
+
+- The regular expression `Regex_austria_eu_national_id_card` finds content that matches the pattern.
+- A keyword from `Keywords_austria_eu_national_id_card` is found.
+
+```xml
+      <!-- Austria Identity Card -->
+      <Entity id="5ec06c3b-007e-4820-8343-7ff73b889735" patternsProximity="300" recommendedConfidence="75">
+        <Pattern confidenceLevel="75">
+          <IdMatch idRef="Regex_austria_eu_national_id_card" />
+          <Match idRef="Keywords_austria_eu_national_id_card" />
+        </Pattern>
+      </Entity>
+```
+
+## Keywords
+
+### Keywords\_austria\_eu\_national\_id\_card
+
+- identity number
+- national id
+- personalausweis republik österreich

@@ -1,0 +1,57 @@
+---
+source: https://learn.microsoft.com/purview/legacy/how-to-workflow-manage-runs
+read_on: 2026-12-16
+checked_on: 2026-12-16
+etag: "onA8weWGfTPynDlhF7KRUJVFL18="
+last_modified: Wed, 09 Dec 2026 06:50:12 GMT
+learn_updated_at: 2026-12-08T23:32:00.0000000Z
+learn_canonical: https://learn.microsoft.com/en-us/purview/legacy/how-to-workflow-manage-runs
+sha256: 5270e6e8e66f0c720b64ef7524a9a9e51ac1bd846edfc8a805577573d3fb3a97
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
+---
+# Manage workflow runs
+
+Important
+
+**Retirement of Microsoft Purview data governance capabilities only**
+
+Microsoft Purview Unified Catalog and classic Microsoft Purview data governance capabilities (formerly Azure Purview) are being retired. **Microsoft Purview as a whole is not being retired. Microsoft Purview data security and compliance capabilities are not affected by this announcement, and Microsoft will continue investing in them.**
+
+Microsoft is consolidating its **data governance** capabilities in Microsoft Fabric. New Microsoft Purview data governance accounts can no longer be created, and existing data governance capabilities will remain in maintenance mode through November 12, 2027.
+
+For retirement timelines, transition guidance, and recommended next steps, see the [Microsoft Purview data governance retirement announcement](https://aka.ms/DG-Deprecation).
+
+Note
+
+Microsoft Purview Data Catalog (classic), Data Health Insights (classic), and Purview Workflow (classic) are no longer taking on new customers and these services, previously Azure Purview, are now in customer support mode.
+
+Important
+
+This feature is currently in preview. The [Supplemental Terms of Use for Microsoft Azure Previews](https://azure.microsoft.com/support/legal/preview-supplemental-terms/) include additional legal terms that apply to Azure features that are in beta, in preview, or otherwise not yet released into general availability.
+
+This article outlines how to manage workflows that are already running.
+
+1. To view workflow runs you triggered, sign in to the [Microsoft Purview governance portal](https://web.purview.azure.com/resource/), select the Management center, and select **Workflow runs**.
+
+    ![Screenshot of the management menu in the Microsoft Purview governance portal. The Workflow runs tab is highlighted.](../media/how-to-workflow-manage-runs/select-workflow-runs.png)
+2. You'll be presented with the list of workflow runs and their statuses.
+
+    ![Screenshot of the workflow runs page, showing a list of all workflow runs, their status, and their run IDs.](../media/how-to-workflow-manage-runs/workflow-runs.png)
+3. You can filter the results by using workflow name, status, or time.
+
+    ![Screenshot of the workflow runs page, with the keyword, name, status, and time filters highlighted above the list of workflows.](../media/how-to-workflow-manage-runs/filters.png)
+4. Select a workflow name to see the details of the workflow run.
+5. This will present a window that shows all the actions that are completed, actions that are in-progress, and the next action for that workflow run.
+
+    ![Screenshot of the workflow runs page, with an example workflow name selected, and the workflow details page overlaid, showing workflow run, submission time, run ID, status, and a list of all steps in the request timeline.](../media/how-to-workflow-manage-runs/workflow-details.png)
+6. You can select any of the actions in the request timeline to see the specific status and sub steps details.
+
+    ![Screenshot of the workflow runs page, with the workflow details page overlaid. Some workflow run actions in the request timeline have been expanded to show more information and sub steps.](../media/how-to-workflow-manage-runs/select-stages.png)
+7. You can cancel a running workflow by selecting **Cancel workflow run**.
+
+    [![Screenshot of the workflow runs page, with the workflow details page overlaid and cancel button to cancel the workflow run.](../media/how-to-workflow-manage-runs/cancel-workflows-inline.png)](../media/how-to-workflow-manage-runs/cancel-workflows.png#lightbox)
+
+    Note
+
+    You can only cancel workflows that are in progress.

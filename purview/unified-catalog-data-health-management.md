@@ -1,0 +1,83 @@
+---
+source: https://learn.microsoft.com/purview/unified-catalog-data-health-management
+read_on: 2026-12-16
+checked_on: 2026-12-16
+etag: "ZTJ2YT3HJb/KplfcT4qphXTxuPI="
+last_modified: Wed, 09 Dec 2026 01:58:48 GMT
+learn_updated_at: 2026-12-08T23:32:00.0000000Z
+learn_canonical: https://learn.microsoft.com/en-us/purview/unified-catalog-data-health-management
+sha256: 4bdf7fe17003a6ec435e3258cef2bdd9af42d7762849d0b5483dfdd5565a39cc
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
+---
+# Data Health Management in Microsoft Purview Unified Catalog
+
+Important
+
+**Retirement of Microsoft Purview data governance capabilities only**
+
+Microsoft Purview Unified Catalog and classic Microsoft Purview data governance capabilities (formerly Azure Purview) are being retired. **Microsoft Purview as a whole is not being retired. Microsoft Purview data security and compliance capabilities are not affected by this announcement, and Microsoft will continue investing in them.**
+
+Microsoft is consolidating its **data governance** capabilities in Microsoft Fabric. New Microsoft Purview data governance accounts can no longer be created, and existing data governance capabilities will remain in maintenance mode through November 12, 2027.
+
+For retirement timelines, transition guidance, and recommended next steps, see the [Microsoft Purview data governance retirement announcement](https://aka.ms/DG-Deprecation).
+
+Health management refers to the ongoing processes and practices that ensure an organization's data remains accurate, complete, consistent, secure, and accessible throughout its lifecycle. It's a critical aspect of data governance, focusing on maintaining the overall "health" of data, much like how healthcare practices aim to maintain the health of individuals.
+
+**Importance of health management:**
+
+- **Informed decision-making:** High-quality, reliable data is essential for making informed business decisions.
+- **Operational efficiency:** Healthy data reduces the time and resources spent on correcting errors and reconciling inconsistencies.
+- **Risk management:** Proper data health management helps mitigate risks associated with data breaches, regulatory noncompliance, and inaccurate reporting.
+- **Competitive advantage:** Organizations with healthy data are better positioned to leverage analytics, AI, and machine learning, leading to better insights and innovations.
+- **Customer trust:** Ensuring data privacy and accuracy builds trust with customers and partners.
+
+In summary, health management is about maintaining the integrity, reliability, and security of data throughout its lifecycle, ensuring that it remains a valuable asset to the organization.
+
+Unified Catalog health management provides four key components and tools to help you understand your data and develop your data governance strategies:
+
+- Controls
+- [Data quality](unified-catalog-data-quality)
+- Actions
+- Reports
+
+You can find these tools by opening **Unified Catalog** in the Microsoft Purview portal and selecting **Health management**.
+
+This article provides a brief overview of each tool, its scope, and how you can use it to understand your data and develop your data governance strategies. Users need the **Data health owner** and **Data health reader** roles to access and configure rules for controls and to browse built-in reports.
+
+| Role | Description | Application |
+| --- | --- | --- |
+| Data health owner | Create, update, and read artifacts in health management. | Health management |
+| Data health reader | Can read artifacts in health management. | Health management |
+
+## Controls
+
+Controls help data stewards and chief data officers evaluate the health of their data estate through industry-recognized standards and controls. Set control rules at a global level but leave execution to individual [governance domains](concept-business-domain). This approach lets you set broad standards while meeting the needs of individual groups in your organization.
+
+If you're a [data health owner](data-governance-roles-permissions#catalog-level-permissions), you can edit controls and change the preset health ranges and thresholds to customize how you measure the success of your data estate. You can also edit the schedule for the overall data refresh rate for all active controls. For more information, see the [Health management controls article](unified-catalog-controls).
+
+[![Screenshot of the health controls page in health management.](media/data-estate-health/data-estate-health-controls-inline.png)](media/data-estate-health/data-estate-health-controls.png#lightbox)
+
+## Data quality
+
+Microsoft Purview Data Quality is a comprehensive solution that empowers governance domain and data owners to assess and oversee the quality of their data ecosystem, facilitating targeted actions for improvement. In today's AI-driven landscape, the reliability of data directly impacts the accuracy of AI-driven insights and recommendations. Without trustworthy data, there's a risk of eroding trust in AI systems and hindering their adoption.
+
+Microsoft Purview Data Quality also incorporates AI-powered data profiling capabilities, recommending columns for profiling while allowing human intervention to refine these recommendations. This iterative process not only enhances the accuracy of data profiling but also contributes to the continuous improvement of the underlying AI models.
+
+[![Screenshot of data quality overview page in health management.](media/data-estate-health/data-quality-overview.png)](media/data-estate-health/data-quality-overview.png#lightbox)
+
+## Actions (preview)
+
+Health actions give data governance practitioners truly actionable insights. All the anomalies that health controls note become actions, alerts with owners, and recommendations that you can track and address from within Unified Catalog.
+
+As a [data steward](data-governance-roles-permissions#governance-domain-level-permissions), you can review actions and filter the list by finding type, finding subtype, and finding name. You can assign a task to anyone in your organization, and that user sees the action in their list. These actions update on the same [schedule as the health controls](unified-catalog-controls#schedule-control-refresh), since actions come from the controls themselves.
+
+Get details about [viewing all actions on the Actions (preview) page](unified-catalog-data-health-management-actions-page).
+
+[![Screenshot of the health actions page in health management.](media/data-estate-health/data-estate-health-actions-inline.png)](media/data-estate-health/data-estate-health-actions.png#lightbox)
+
+## Reports
+
+Data analysts and stewards in the federated data governance office can view built-in reports for deeper analysis of the data estate. These reports give summaries of individual business concepts like governance domains or data products. They also address data governance goals, catalog adoption, and asset information like classification. For more information, see the [health management reports article](unified-catalog-reports).
+
+[![Screenshot of the reports page in health management.](media/data-estate-health/reports-inline.png)](media/data-estate-health/reports.png#lightbox)

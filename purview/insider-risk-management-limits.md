@@ -1,0 +1,127 @@
+---
+source: https://learn.microsoft.com/purview/insider-risk-management-limits
+read_on: 2026-12-16
+checked_on: 2026-12-16
+etag: "Iegr6t4ZoC/++LVgy2VXMH6O3wI="
+last_modified: Wed, 09 Dec 2026 06:50:01 GMT
+learn_updated_at: 2026-12-08T23:32:00.0000000Z
+learn_canonical: https://learn.microsoft.com/en-us/purview/insider-risk-management-limits
+sha256: 4a5a0497f6509a05d71da724008a45ee8b5187e057524d03dce0ae6a2da74ad9
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
+---
+# Limits in Insider Risk Management
+
+Important
+
+[Microsoft Purview Insider Risk Management](insider-risk-management) correlates various signals to identify potential malicious or inadvertent insider risks, such as IP theft, data leakage, and security violations. Insider Risk Management enables customers to create policies to manage security and compliance. Built with privacy by design, users are pseudonymized by default, and role-based access controls and audit logs are in place to help ensure user-level privacy.
+
+This article describes the limits in Microsoft Purview Insider Risk Management.
+
+## Global settings
+
+| Item | Limit |
+| --- | --- |
+| Lookback period limits (Exchange Online). | 10 days |
+| Lookback period limits for all other signals. | 90 days |
+| Maximum number of custom indicators. | 10 |
+| Maximum number of fields per custom indicator. | 20 |
+| Maximum number of items in a detection group | 200 |
+| Maximum number of items in each global exclusion list (Domains, SharePoint sites, File paths, Keywords, and File types). | 500 for each list |
+| Maximum number of users that you can add to a priority user group. | 10,000 |
+| Maximum number of variants per indicator. | 3 |
+
+## Triggers (per UTC calendar day)
+
+| Item | Limit |
+| --- | --- |
+| [Custom indicators](import-insider-risk-indicators) | 15,000 |
+| All other triggers | 5,000 |
+| All signals collected through the [HR connector](import-hr-data) | 15,000 |
+| Maximum trigger volume for an organization | 50,000 |
+| User account deleted from Microsoft Entra ID | 15,000 |
+
+Note
+
+Limitations apply to each individual trigger type.
+
+## Maximum number of users in scope for a policy template
+
+| Template name | Limit |
+| --- | --- |
+| [Data leaks by priority users](insider-risk-management-policy-templates#data-leaks-by-priority-users) | 1,000 |
+| [Data leaks by risky users](insider-risk-management-policy-templates#data-leaks-by-risky-users) | 7,500 |
+| [Data leaks](insider-risk-management-policy-templates#data-leaks) | 15,000 |
+| [Data theft by departing users](insider-risk-management-policy-templates#data-theft-by-departing-users) | 20,000 |
+| [Forensic evidence](insider-risk-management-forensic-evidence-configure#step-4-create-a-policy) | Unlimited |
+| [Patient data misuse (preview)](insider-risk-management-policy-templates#patient-data-misuse-preview) | 5,000 |
+| [Risky AI usage](insider-risk-management-policy-templates#risky-ai-usage) | 10,000 |
+| [Risky browser usage (preview)](insider-risk-management-policy-templates#risky-browser-usage-preview) | 7,000 |
+| [Security policy violations by departing users](insider-risk-management-policy-templates#security-policy-violations-by-departing-users) | 15,000 |
+| [Security policy violations by priority users](insider-risk-management-policy-templates#security-policy-violations-by-priority-users) | 1,000 |
+| [Security policy violations by risky users](insider-risk-management-policy-templates#security-policy-violations-by-risky-users) | 7,500 |
+| [Security policy violations](insider-risk-management-policy-templates#security-policy-violations) | 1,000 |
+
+Note
+
+You can add any number of users to a policy. The limit applies to users *in scope* of a policy template (users brought in scope after a triggering event).
+
+## Other policy limits
+
+| Item | Limit |
+| --- | --- |
+| Maximum number of policies that you can create per template type. | 100 |
+| Maximum number of priority file extensions. | 50 |
+| Maximum number of priority sensitive info types. | 50 |
+| Maximum number of priority sensitivity labels. | 50 |
+| Maximum number of priority sites. | 50 |
+| Maximum number of priority trainable classifiers. | 5 |
+
+Note
+
+The **Users in scope** column on the **Policies** tab shows the number of included users for a policy.
+
+## Adaptive protection
+
+| Item | Limit |
+| --- | --- |
+| Maximum number of users that you can include in a Data Loss Prevention (DLP) policy for each risk level. | 10,000 |
+
+## Manual user scoring
+
+| Item | Limit |
+| --- | --- |
+| Maximum number of users that you can score manually. | 4,000 |
+
+### Cases
+
+| Item | Limit |
+| --- | --- |
+| Maximum number of active cases. | 100 |
+
+## Exporting
+
+| Item | Limit |
+| --- | --- |
+| Maximum number of alerts that you can export from the **Alerts** page. | 1,000 |
+| Maximum number of logs that you can export to a CSV file from Activity explorer. | 100,000 |
+| Maximum number of users that you can export from the **Users** page. | 1,000 |
+
+## Retention limits for alerts, cases, and associated artifacts
+
+As Insider Risk Management alerts age, their value to minimize potentially risky activity diminishes for most organizations. Conversely, active cases and associated artifacts (alerts, insights, activities) are always valuable to organizations and shouldn't have an automatic expiration date. This value includes all future alerts and artifacts in an active status for any user associated with an active case.
+
+To help minimize the number of older items that provide limited current value, the following retention limits apply for Insider Risk Management alerts, cases, and user reports:
+
+| Item | Retention period |
+| --- | --- |
+| Active cases (and associated artifacts) | Indefinite retention, never expire. |
+| Alerts with Needs review or Dismissed status | 120 days from alert creation, then automatically deleted. |
+| Resolved cases (and associated artifacts) | 120 days from case resolution, then automatically deleted. |
+| User activities reports | 120 days from report creation, then automatically deleted. |
+
+## Connectors
+
+| Item | Limit |
+| --- | --- |
+| Maximum number of records in the JSON file that the API processes | 50,000 |

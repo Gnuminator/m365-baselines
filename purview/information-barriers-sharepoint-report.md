@@ -1,0 +1,126 @@
+---
+source: https://learn.microsoft.com/purview/information-barriers-sharepoint-report
+read_on: 2026-12-16
+checked_on: 2026-12-16
+etag: "8HjKiygGXF7OXDDxJ1cuywo9+04="
+last_modified: Wed, 09 Dec 2026 06:49:58 GMT
+learn_updated_at: 2026-12-08T23:32:00.0000000Z
+learn_canonical: https://learn.microsoft.com/en-us/purview/information-barriers-sharepoint-report
+sha256: bcd7e2a50572dfc0d9c2c74d4fbdce0f0d991d6e6b69723ecfef0628119786bb
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
+---
+# Create an Information Barriers policy compliance report
+
+If a compliance administrator changes an existing Information Barriers policy, the change might affect the compatibility of segments already associated with a site.
+
+For example, a policy might allow communication and collaboration between the Sales and Research segments. Later, the policy might not allow communication and collaboration between these segments. The segments are incompatible and shouldn't be associated with the same site.
+
+By using the SharePoint Information Barriers policy compliance report, SharePoint administrators can view the list of sites that don't comply with existing policies. The report covers these sites:
+
+- Microsoft 365 group-connected team sites that aren't connected to Microsoft Teams
+- Communication sites
+- Modern team sites that aren't connected to Microsoft 365 groups
+- OneDrive
+- User-owned SharePoint Embedded containers
+
+The report displays the list of sites that don't comply with the existing policies that you recently updated. For each noncompliant site, it shows compatible segments, incompatible segments, and invalid segments (those segments that no longer exist).
+
+If a OneDrive or user-owned SharePoint Embedded container doesn't comply, this report lets you update its segments to be compliant with the latest IB policies in your organization.
+
+Note
+
+You only need to run this report if you change Information Barriers policies. Depending on the number of sites in your organization, it can take a long time for this report to run.
+
+## Run the report
+
+Important
+
+Microsoft recommends that you use roles with the fewest permissions. Minimizing the number of users with the Global Administrator role helps improve security for your organization. Learn more about Microsoft Purview [roles and permissions](purview-permissions).
+
+1. You must use the latest version of the [SharePoint Online Management Shell](https://go.microsoft.com/fwlink/p/?LinkId=255251). If you installed a previous version of the SharePoint Online Management Shell, go to **Add or remove programs** and uninstall *SharePoint Online Management Shell*. Then, install the latest version. To learn more, see [Get started with SharePoint Online Management Shell](/en-us/powershell/sharepoint/sharepoint-online/connect-sharepoint-online).
+2. Connect to SharePoint Online as a [Global Administrator or SharePoint Administrator](/en-us/sharepoint/sharepoint-admin-role?toc=%2Fpurview%2Ftoc.json&amp;bc=%2Fpurview%2Fbreadcrumb%2Ftoc.json) in Microsoft 365. For more information, see [Getting started with SharePoint Online Management Shell](/en-us/powershell/sharepoint/sharepoint-online/connect-sharepoint-online?toc=%2Fpurview%2Ftoc.json&amp;bc=%2Fpurview%2Fbreadcrumb%2Ftoc.json).
+
+    Users with the [SharePoint Embedded Administrator](/en-us/sharepoint/dev/embedded/admin/admin-overview?toc=%2Fpurview%2Ftoc.json&amp;bc=%2Fpurview%2Fbreadcrumb%2Ftoc.json#admin-roles) role can also run the report and update segments for user-owned containers. If they don't also have SharePoint site administration permissions, the report is scoped to SharePoint Embedded containers and excludes SharePoint sites and OneDrive accounts.
+3. Run the following command to build the report:
+
+    ```PowerShell
+    Start-SPOInformationBarriersPolicyComplianceReport
+    ```
+
+    Or, to automatically update any noncompliant OneDrive accounts when you build the report, run:
+
+    ```PowerShell
+    Start-SPOInformationBarriersPolicyComplianceReport -UpdateOneDriveSegments
+    ```
+
+    Or, to automatically update any noncompliant user-owned SharePoint Embedded containers when you build the report, run:
+
+    ```PowerShell
+    Start-SPOInformationBarriersPolicyComplianceReport -UpdateUserOwnedContainerSegments
+    ```
+4. Run the following command to view the status of the task:
+
+    ```PowerShell
+    Get-SPOInformationBarriersPolicyComplianceReport
+    ```
+
+    The command returns the following set of information:
+
+    ```text
+    State: Completed
+    Id: beedfc3e-850c-4ca2-9ae0-7eacbe529d77
+    StartTimeInUtc: 9/21/2026 1:11:32 AM
+    CompleteTimeInUtc: 9/21/2026 1:11:33 AM
+    QueuedTimeInUtc: 9/21/2026 1:07:11 AM
+    UpdateOneDriveSegments: False
+    UpdateUserOwnedContainerSegments: True
+    ```
+5. Run the following command to view the report:
+
+    ```PowerShell
+    Get-SPOInformationBarriersPolicyComplianceReport -reportid <ID>
+    ```
+
+    (Where *ID* is the report's ID from the previous step.)
+
+    The command returns the following set of information for each site:
+
+    ```text
+    Content: {8d7c4a12-5f6e-4b8d-9a31-c7e2f4a9d6b5}
+    HasNonCompliantSites: True
+    State: Completed
+    Id: beedfc3e-850c-4ca2-9ae0-7eacbe529d77
+    StartTimeInUtc: 9/21/2026 1:11:32 AM
+    CompleteTimeInUtc: 9/21/2026 1:11:33 AM
+    QueuedTimeInUtc: 9/21/2026 1:07:11 AM
+    UpdateOneDriveSegments: False
+    UpdateUserOwnedContainerSegments: True
+    ```
+
+    The **Content** row lists the sites that aren't compliant. If all sites are compliant, the **Content** row is empty and **HasNonCompliantSites** is `False`.
+6. Run the following command to view details about the noncompliant segments associated with each site:
+
+    ```PowerShell
+    $report = Get-SPOInformationBarriersPolicyComplianceReport -reportid <ID> $report.Content
+    ```
+
+    (Where *ID* is the report's ID from the previous step.)
+
+    The command returns the following set of information for each site:
+
+    ```text
+    SiteId: 3ef21e8a-69d9-4bf0-a70f-0328e5a18087
+    SiteUrl: https://contoso.sharepoint.com/sites/Research
+    SiteType: Group
+    ComplianceState: NonCompliant
+    CurrentSegments: Sales, Research
+    OriginalSegments: Sales, Research
+    InvalidIBSegments:
+    IncompatibleSegmentsPairs: <Sales, Research>
+    FailedToBeProcessed: False
+    ```
+
+Note
+
+For info about removing incompatible segments, see [Use Information Barriers with SharePoint](information-barriers-sharepoint#2-use-sharepoint-powershell-to-view-and-manage-information-segments-on-a-site). When you finish with a report, delete it by using `Remove-SPOInformationBarriersPolicyComplianceReport -reportid <>`.

@@ -1,0 +1,85 @@
+---
+source: https://learn.microsoft.com/purview/insider-risk-management-monitoring-agents
+read_on: 2026-12-16
+checked_on: 2026-12-16
+etag: "VEtkYUQCKyEaDCfVXz4el79YZEE="
+last_modified: Wed, 09 Dec 2026 01:04:56 GMT
+learn_updated_at: 2026-12-08T23:32:00.0000000Z
+learn_canonical: https://learn.microsoft.com/en-us/purview/insider-risk-management-monitoring-agents
+sha256: 45b9aaa675534a946cd6cf26da20ade15682f61bc686030e5362e80a3aaea920
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
+---
+# Monitoring agents with Insider Risk Management
+
+Important
+
+[Microsoft Purview Insider Risk Management](insider-risk-management) correlates various signals to identify potential malicious or inadvertent insider risks, such as IP theft, data leakage, and security violations. Insider Risk Management enables customers to create policies to manage security and compliance. Built with privacy by design, users are pseudonymized by default, and role-based access controls and audit logs are in place to help ensure user-level privacy.
+
+Microsoft Purview Insider Risk Management enables organizations to identify, investigate, and respond to potential insider risks across users and agents. As organizations increasingly adopt AI agents, Insider Risk Management provides built-in capabilities to help monitor agent activity and surface risky behaviors that could lead to data exposure, compliance violations, or security concerns.
+
+Before you begin monitoring agents in your organization, you must complete the steps provided in [Get started with Insider Risk Management](insider-risk-management-configure). For information about subscriptions, licensing, and permissions, see [Subscriptions and licensing](insider-risk-management-configure#subscriptions-and-licensing) and [Permissions in Insider Risk Management](insider-risk-management-configure#step-1-required-assign-permissions-for-insider-risk-management).
+
+## Risky Agents policy
+
+The Risky Agents (preview) policy provides out-of-the-box coverage for common risk scenarios associated with AI agents. The policy is designed to help surface behaviors that may indicate inappropriate or unsafe agent usage, including situations where agents interact with sensitive data, generate risky outputs, or share information outside organizational boundaries.
+
+By default, the policy detects:
+
+- Risky prompts
+- Agents generating sensitive responses
+- Agents accessing sensitive data
+- Accessing risky websites
+
+These detections help security, compliance, and risk teams gain visibility into how agents are being used and where potential risks may exist.
+
+### Supported agents
+
+The Risky Agents (preview) policy supports the following agent types:
+
+- Copilot Studio agents
+- Microsoft Foundry agents
+- Agents built using the P4AI SDK
+
+### Default policy availability and behavior
+
+The Risky Agents (preview) policy is available by default to all organizations with supported licenses. When the service is set up, this policy is automatically present and ready to generate alerts based on observed agent activity.
+
+This default configuration enables organizations to:
+
+- Begin monitoring agent activity immediately.
+- Gain early visibility into potential agent-related risks.
+- Investigate agent behaviors using established Insider Risk Management workflows.
+
+## Customize agent risk monitoring
+
+While the default Risky Agents (preview) policy provides broad coverage for common scenarios, some organizations may require more specific or tailored monitoring.
+
+If the default policy doesn't meet your organizational requirements, you can create a custom Insider Risk Management policy to better align with your risk posture or investigation needs. For more information, see [Create a new policy](insider-risk-management-policies#create-a-new-policy).
+
+## Investigate agent-related alerts
+
+When the Risky Agents (preview) policy detects relevant activity, alerts are generated within Insider Risk Management. These alerts can be reviewed and investigated using the standard alert investigation workflow.
+
+Through alert investigation, analysts can:
+
+- Review details of the detected activity.
+- Understand the context of agent behavior.
+- Determine whether further action is required.
+
+    Note
+
+    When guest users are interacting with agents, the full prompt and response content isn't available for investigation. Instead, only indicators of sensitive information detected in those prompts and responses are shown.
+
+    Note
+
+    Admins units are currently not supported for agent alerts. If a scoped analyst is signing in, then they can't see agent related alerts.
+
+For detailed guidance on reviewing and managing alerts, see [Triaging alerts](insider-risk-management-activities#triaging-alerts).
+
+## Share agent risk with other Microsoft solutions
+
+Agent risk calculated in Microsoft Purview Insider Risk Management is shared with the following solutions:
+
+- [Data Security Posture Management for AI](data-security-posture-management-get-started)
+- [Microsoft 365 admin center](/en-us/microsoft-365/admin/admin-overview/admin-center-overview)

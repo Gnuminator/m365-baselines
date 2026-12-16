@@ -1,0 +1,136 @@
+---
+source: https://learn.microsoft.com/purview/sit-defn-user-login-credentials
+read_on: 2026-12-16
+checked_on: 2026-12-16
+etag: "T1Ifc6RY09dBPNg3oIMrmulwS0M="
+last_modified: Wed, 09 Dec 2026 12:25:30 GMT
+learn_updated_at: 2026-12-08T23:32:00.0000000Z
+learn_canonical: https://learn.microsoft.com/en-us/purview/sit-defn-user-login-credentials
+sha256: eb96576b05aaeed7f81f71968ab125f6a254433b734a2b68deb0af032761d9ce
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
+---
+# User login credentials entity definition
+
+This SIT is also included in the [All credentials](sit-defn-all-creds) bundled SIT.
+
+Important
+
+You must enable [Advanced classification scanning and protection](dlp-configure-endpoint-settings#advanced-classification-scanning-and-protection) if you want to use a credential scanning SIT in an endpoint DLP policy. This requirement is specific to the combination of credential scanning SITS and endpoint DLP policies. The advanced classification article gives you information about enabling advanced classification, and about configuring endpoints and the supported file types.
+
+## Format
+
+A paired username and password used in general authentication process.
+
+or
+
+A paired username and password used in PuTTY connection manager.
+
+or
+
+Plain text password used in code snippets.
+
+or
+
+A combination of 88 characters consisting of letters, digits, and special characters.
+
+## Pattern
+
+Various username and password formats, for example:
+
+`username=...;password=********;` `user id=...;password=********;` `uid=...;pwd=********;` `DB_USER=...;DB_PASS=********;` `Service Account=...;Password=********;`
+
+or
+
+```xml
+An XML element <login>
+An embeded XML element <login>
+Inner XML content
+An embeded XML element </login>
+An embeded XML element <password>
+Inner XML content
+An embeded XML element </password>
+An XML element </login>
+```
+
+for example
+
+`<login> <login>ZYXWVU_1</login> <password>ZY…`
+
+or
+
+Various password formats in code snippets, for example:
+
+`new X509Certificates2(` `ConvertTo-SecureString -String ********` `password = "********"` `"password" : "********"` `UserPasswordCredential(`
+
+or
+
+A combination of 86 characters:
+
+- a-z (not case-sensitive)
+- 0-9
+- forward slashes (/)
+- or plus signs (+)
+- ends with two equal signs (=)
+
+format example:
+
+`aB1cD2eF/3gH4iJ5kL6+mN7oP8qR==`
+
+## Credential example
+
+|Confidence Band|Example| |----|----| |High| `initial catalog=host_name;database=db_name;uid=user_name;password=********** | |Medium| `user=user\_name;password=\*\*\*\*\*\*\*\*\*\* | |Low| N/A |
+
+## Checksum
+
+No
+
+SITs that have checksums use a unique calculation to check if the information is valid. This means when the **Checksum** value is **Yes**, the service can make a positive detection based on the sensitive data alone. When the **Checksum** value is **No** additional (secondary) elements must also be detected for the service to make a positive detection.
+
+## Keyword Highlighting
+
+Supported
+
+When keyword highlighting is supported in the contextual summary for a sensitive information type or a trainable classifier, in the **Contextual Summary** view of activity explorer, the keywords in a document that were matched to a policy are highlighted.
+
+## Definition
+
+This SIT is designed to match the security information that's used in general [user login process](/en-us/azure/key-vault/quick-create-portal).
+
+It uses several primary resources:
+
+- Patterns of Plain-text username and password.
+- Patterns of Plain-text username and password in PuTTYcm database file.
+- Patterns of Password context in code.
+- Patterns of Base64 encoded 512 bits symmetric key.
+- Patterns of CredentialName, CredentialFeatures, AccountIdentityName, AccountIdentityValue, ResourceType, ResourceName, Id, AccountName.
+- Patterns of mockup values, redactions, and placeholders.
+- A dictionary of vocabulary.
+
+The patterns are designed to match actual credentials with reasonable confidence. The patterns don't match credentials formatted as examples. Mockup values, redacted values, and placeholders, like credential type or usage descriptions, in the position where an actual secret value should present won't be matched.
+
+## Keywords
+
+### Keyword\_LoginCredentials:
+
+- password
+- pw
+- DB\_
+
+### Keyword\_LoginCredentialsPutty:
+
+- login
+
+### Keyword\_PasswordContextInCode:
+
+- key
+- x509c
+- credential
+- password
+- pw
+- securestring
+
+### Keyword\_SymmetricKey512:
+
+- SharedAccessKey
+- AccountKey

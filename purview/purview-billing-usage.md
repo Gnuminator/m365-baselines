@@ -1,0 +1,86 @@
+---
+source: https://learn.microsoft.com/purview/purview-billing-usage
+read_on: 2026-12-16
+checked_on: 2026-12-16
+etag: "djCAumDBdtaAXyneXbisXCjiu6U="
+last_modified: Wed, 09 Dec 2026 06:50:19 GMT
+learn_updated_at: 2026-12-08T23:32:00.0000000Z
+learn_canonical: https://learn.microsoft.com/en-us/purview/purview-billing-usage
+sha256: af4a71d2ebad0a377fa475075662e31effc7757545c3b1c9356c6654d5cf44dc
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
+---
+# Manage pay-as-you-go and per-user licensing usage
+
+Note
+
+The Microsoft Purview **Usage center** feature is in preview.
+
+Microsoft Purview solutions are licensed through the **Premium licensing model**, which is the per-seat model, the **pay-as-you-go billing model** model, or a combination of both. If you need to understand the billing models in Microsoft Purview, see [Learn about Microsoft Purview billing models](purview-billing-models).
+
+The **Usage center** in the Microsoft Purview portal helps you understand and manage your usage for both billing models. You can view your pay-as-you-go billing usage and your per-user licensing usage for Microsoft Purview capabilities.
+
+## Permissions
+
+To access the **Usage center** &gt; **Pay-as-you-go** and **Usage center** &gt; **Premium usage** pages, the account you use must have one of the following roles:
+
+- Global Reader
+- Security Reader
+- Global Admin
+
+Important
+
+Microsoft recommends that you use roles with the fewest permissions. Minimizing the number of users with the Global Administrator role helps improve security for your organization. Learn more about Microsoft Purview [roles and permissions](purview-permissions).
+
+## Pay-as-you-go usage
+
+The **Usage center** provides detailed information on **Total Units Used** about your pay-as-you-go billing usage by feature and by workload. For definitions on the **Unit of Measure** see [Units of measure for pay-as-you-go capabilities](purview-billing-models#units-of-measure-for-pay-as-you-go-capabilities). The pay-as-you-go usage page also lets you toggle the features listed between paused and active states.
+
+| Feature name | Pausable | Detailed report available |
+| --- | --- | --- |
+| Communication compliance Standard | Yes | Yes |
+| Communication compliance Premium | Yes | Yes |
+| Enterprise Data Management Basic | No | Yes |
+| Enterprise Data Management Standard | No | Yes |
+| Enterprise Data Management Advanced | No | Yes |
+| Audit | Yes | Yes |
+| Insider Risk Management | No | Yes |
+| On-Demand Classification | Yes | Yes |
+| Information Protection | Yes | Yes |
+| Data lifecycle management | Yes | Yes |
+| Data Catalogue Governed Assets | No | Yes |
+| Data Security Investigations | No | No |
+| In-transit protection of data to AI apps | No | Yes |
+| In-transit protection of data at the network layer | No | Yes |
+| eDiscovery | Yes | No |
+
+## Premium usage model
+
+The **Premium usage** model is useful for identifying underlicensing situations and under utilization of purchased licenses.
+
+### Policy Scoping
+
+Use the **Policy Scoping** card tells you how many unlicensed users are in scope of one or more Microsoft Purview premium features. This helps you identify potential under-licensing situations so you can optimize your licensing usage.
+
+The **Policy Scoping** card shows three key metrics:
+
+- Policy scoped users: The total number of users in scope of one or more Microsoft Purview premium features.
+- Policy scope users with assigned licenses: The number of users in scope of one or more, which are licensed one or more of Microsoft Purview premium features.
+- Policy scoped users without assigned licenses: The number of users in scope of one or more Microsoft Purview premium features, which aren't licensed for any of those features.
+
+The unlicensed user metric is calculated like this:
+
+**Policy scoped users** - **Policy scoped users with assigned licenses** = **Policy scoped users without assigned licenses**
+
+### License Assignment
+
+There may be users who are assigned licenses for Microsoft Purview premium features but aren't in scope of any of the features. So essentially, you're paying for usage of a feature, but not using the feature. The **License Assignment** card helps you identify these users so you can optimize your licensing usage.
+
+The **License Assignment** card shows two key metrics:
+
+- **License assigned users**: The number of users that are assigned Microsoft Purview Premium licenses.
+- **License assigned users not under policy scope**: The number of users that are assigned Microsoft Purview Premium licenses but aren't in scope of any Microsoft Purview premium features.
+
+The **License assigned users not under policy scope** metric is calculated like this:
+
+**License assigned users** - **Policy scoped users with assigned licenses** = **License assigned users not under policy scope**

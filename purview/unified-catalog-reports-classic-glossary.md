@@ -1,0 +1,65 @@
+---
+source: https://learn.microsoft.com/purview/unified-catalog-reports-classic-glossary
+read_on: 2026-12-16
+checked_on: 2026-12-16
+etag: "sqbDOaKq0IaEiksrcP7VOL2YZLs="
+last_modified: Wed, 09 Dec 2026 06:50:46 GMT
+learn_updated_at: 2026-12-08T23:32:00.0000000Z
+learn_canonical: https://learn.microsoft.com/en-us/purview/unified-catalog-reports-classic-glossary
+sha256: d18efc6d84b181b9430ad4729acd272a5b1c0e0f46268f6e8150d945c072c741
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
+---
+# Classic Glossary Report in Unified Catalog
+
+Important
+
+**Retirement of Microsoft Purview data governance capabilities only**
+
+Microsoft Purview Unified Catalog and classic Microsoft Purview data governance capabilities (formerly Azure Purview) are being retired. **Microsoft Purview as a whole is not being retired. Microsoft Purview data security and compliance capabilities are not affected by this announcement, and Microsoft will continue investing in them.**
+
+Microsoft is consolidating its **data governance** capabilities in Microsoft Fabric. New Microsoft Purview data governance accounts can no longer be created, and existing data governance capabilities will remain in maintenance mode through November 12, 2027.
+
+For retirement timelines, transition guidance, and recommended next steps, see the [Microsoft Purview data governance retirement announcement](https://aka.ms/DG-Deprecation).
+
+This article describes how to access, view, and filter Microsoft Purview glossary insight reports for your data. In this how-to guide, you learn how to:
+
+- Find Data Estate Insights.
+- Get a bird's eye view of your data.
+
+## Prerequisites
+
+Before getting started with Data Estate Insights glossary insights, make sure that you complete the following steps:
+
+- Set up a storage resource and populate the account with data.
+- [Set up and complete a scan your storage source](data-map-data-sources-register-manage).
+- Set up at least one [business glossary term](how-to-create-manage-glossary-term) and attach it to an asset.
+- Permissions depending on your current experience:
+    - [If using the classic Microsoft Purview Catalog](use-microsoft-purview-governance-portal), you need the [data curator role or insight reader role](data-gov-classic-permissions#roles).
+    - [If using the new Microsoft Purview Unified Catalog](unified-catalog), you need [data health reader](data-governance-roles-permissions#unified-catalog-permissions) permissions.
+
+## Use Microsoft Purview glossary insights
+
+In Microsoft Purview, you can [create glossary terms and attach them to assets](how-to-create-manage-glossary-term). As you make use of these terms in your data map, you can view the glossary distribution in glossary insights. These insights give you the state of your glossary based on:
+
+- Number of terms attached to assets.
+- Status of terms.
+- Distribution of roles by users.
+
+## View glossary insights
+
+1. Open the Microsoft Purview portal.
+2. If you're using the [classic Microsoft Purview portal](use-microsoft-purview-governance-portal), select **Data estate insights**. If you're using the [new Microsoft Purview portal](purview-portal) open **Unified Catalog**, select **Health Management**, then select **Reports**.
+3. Select the **Classic glossary** report.
+4. The report starts with **High-level KPIs** that shows ***Total terms*** in your Microsoft Purview account, ***Approved terms without assets***, and ***Expired terms with assets***. Each of these values helps you understand the current health of your Glossary.
+
+    ![Screenshot showing glossary KPI charts.](media/glossary-insights/glossary-kpi.png)
+5. The **Snapshot of terms** section (displayed above) shows the term status as ***Draft***, ***Approved***, ***Alert***, and ***Expired*** for terms with assets and terms without assets.
+6. Select **View details** to see the term names with various status and more details about ***Stewards*** and ***Experts***.
+
+    ![Screenshot of terms with and without assets.](media/glossary-insights/glossary-view-more.png)
+7. When you select "View more" for ***Approved terms with assets***, Data Estate Insights allows you to navigate to the **Glossary** term detail page, from where you can further navigate to the list of assets with the attached terms.
+
+    ![Screenshot of Data Estate Insights to glossary.](media/glossary-insights/navigate-to-glossary-detail.png)
+8. In Glossary insights page, view a distribution of **Incomplete terms** by type of information missing. The graph shows count of terms with ***Missing definition***, ***Missing expert***, ***Missing steward***, and ***Missing multiple*** fields.
+9. Select ***View more*** from **Incomplete terms**, to view the terms that have missing information. You can navigate to Glossary term detail page to input the missing information and ensure the glossary term is complete.

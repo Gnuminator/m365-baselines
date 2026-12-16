@@ -1,0 +1,150 @@
+---
+source: https://learn.microsoft.com/purview/revoke-ome-encrypted-mail
+read_on: 2026-12-16
+checked_on: 2026-12-16
+etag: "S/sk61QrS8jbbL2vivnCTXR+Tsg="
+last_modified: Wed, 09 Dec 2026 03:13:14 GMT
+learn_updated_at: 2026-12-08T23:32:00.0000000Z
+learn_canonical: https://learn.microsoft.com/en-us/purview/revoke-ome-encrypted-mail
+sha256: 6ec30292c7860f7aae69001c1a7a4e20d9085557551c72a5d001d7de91cc738a
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
+---
+# Revoke email encrypted by Advanced Message Encryption
+
+>
+> *[Microsoft Purview service description](/en-us/office365/servicedescriptions/microsoft-365-service-descriptions/microsoft-365-tenantlevel-services-licensing-guidance/microsoft-purview-service-description)*
+
+Important
+
+Microsoft recommends that you use roles with the fewest permissions. Minimizing the number of users with the Global Administrator role helps improve security for your organization. Learn more about Microsoft Purview [roles and permissions](purview-permissions).
+
+This article is part of a larger series of articles about [Microsoft Purview Message Encryption](ome).
+
+If a message was encrypted using Microsoft Purview Advanced Message Encryption, and you are a Microsoft 365 admin or you are the sender of the message, you can revoke the message under certain conditions. Admins revoke messages using PowerShell. As a sender, you revoke a message that you sent directly from Outlook on the web. This article describes the circumstances under which revocation is possible and how to do it.
+
+Note
+
+To guarantee that the ability to track and revoke encrypted messages is available, you must add a custom branding template. See [Add your organization's brand to your encrypted messages](add-your-organization-brand-to-encrypted-messages)
+
+## Encrypted emails that you can revoke
+
+Admins and message senders can revoke encrypted emails if the recipient received a link-based, branded encrypted email. If the recipient received a native inline experience in a supported Outlook client, then you can't revoke the message.
+
+Whether a recipient receives a link-based experience or an inline experience depends on the recipient identity type: Microsoft 365 and Microsoft account recipients (for example, outlook.com users) get an inline experience in supported Outlook clients. All other recipient types, such as Gmail and Yahoo recipients, get a link-based experience.
+
+Admins and message senders can revoke messages that are encrypted using encryption applied directly from Outlook on the web. For example, messages encrypted with the Encrypt Only option.
+
+![Screenshot showing Encrypt Only option in Outlook on the web.](media/adhocencryptionrevoke.png)
+
+## Recipient experience for revoked encrypted emails
+
+Once an email has been revoked, the recipient receives an error when they access the encrypted email through the encryption portal: "The message has been revoked by the sender".
+
+![Screenshot of the encryption portal showing the error message that the sender has revoked the encrypted email.](media/revoked-encrypted-email.png)
+
+## How to revoke an encrypted message that you sent
+
+You can revoke a mail that you sent to a single recipient that uses a social account such as gmail.com or yahoo.com. In other words, you can revoke an email sent to a single recipient that received the link-based experience.
+
+You cannot revoke a mail that you sent to a recipient that uses a work or school account from Microsoft 365 or a user that uses a Microsoft account, for example, an outlook.com account.
+
+To revoke an encrypted message that you sent, complete these steps
+
+1. In Outlook on the web, in your **Sent** folder, browse to the message you want to revoke.
+
+    If the mail is revocable, you'll see the "Remove external access" link at the top of the message.
+
+    ![Screenshot showing encrypted mail that you want to revoke in Outlook on the web.](media/infoprotect-email-encryption/adhocencryptionrevokesentmsg.png)
+2. Click **Remove external access** to revoke the message.
+
+    The message shows that its status is revoked.
+
+    ![Screenshot showing revoked encrypted message in Outlook on the web.](media/adhocencryptionrevokedmsg.png)
+
+## How to revoke an encrypted message as an administrator
+
+Microsoft 365 administrators follow these general steps to revoke an eligible encrypted email:
+
+- Get the Message ID of the email.
+- Verify that you can revoke the message.
+- Revoke the mail.
+
+### Step 1: Obtain the Message ID of the email
+
+Before you can revoke an encrypted mail, gather the Message ID of the mail. The MessageId is usually of the format:
+
+`<xxxxxxxxxxxxxxxxxxxxxxx@xxxxxx.xxxx.prod.outlook.com>`
+
+There are multiple ways to find the Message ID of the email that you want to revoke. The following procedures describe two options, but you can use any method that provides the ID.
+
+#### To identify the Message ID of the email you want to revoke by using Message Trace in the Microsoft Purview portal
+
+Use Message Trace in the Microsoft Purview portal to find the Message ID for the encrypted email.
+
+1. Search for the email by sender or recipient using [New Message Trace in Microsoft Purview portal](https://blogs.technet.microsoft.com/exchange/2018/05/02/new-message-trace-in-office-365-security-compliance-center/).
+2. Once you've located the email, select it to bring up the **Message trace details** pane. Expand **More Information** to locate the Message ID.
+
+#### To identify the Message ID of the email you want to revoke by using Message Encryption reports in the Microsoft Purview portal
+
+You can also use Message Encryption reports in the Microsoft Purview portal to locate the Message ID.
+
+1. In the Microsoft Purview portal, navigate to the **Message encryption report**. For information on this report, see [View email security reports in the Security & Compliance Center](/en-us/microsoft-365/security/office-365-security/reports-email-security).
+2. Choose the **View details** table and identify the message that you want to revoke.
+3. Double-click the message to view details that include the Message ID.
+
+### Step 2: Verify that the mail is revocable
+
+To verify whether you can revoke a message, check whether the Revocation Status field is visible in the Encryption report, in the **Details** table in the Microsoft Purview portal.
+
+To verify whether you can revoke a particular email message by using Windows PowerShell, complete these steps.
+
+1. Using a work or school account that has sufficient permissions in your organization, such as Compliance Administrator, start a Windows PowerShell session and connect to Exchange Online. For instructions, see [Connect to Exchange Online PowerShell](/en-us/powershell/exchange/connect-to-exchange-online-powershell).
+2. Run the Get-OMEMessageStatus cmdlet as follows:
+
+    ```powershell
+    Get-OMEMessageStatus -MessageId "<message id>" | ft -a  Subject, IsRevocable
+    ```
+
+    This command returns the subject of the message and whether the message is revocable. For example,
+
+    ```console
+    Subject        IsRevocable
+    -------        -----------
+    "Test message" True
+    ```
+
+### Step 3: Revoke the mail
+
+Once you know the Message ID of the email you want to revoke, and you have verified that the message is revocable, you can revoke the email using the Microsoft Purview portal or Windows PowerShell.
+
+To revoke the message using the Microsoft Purview portal
+
+1. Using a work or school account that has compliance administrator permissions in your organization, connect to the Microsoft Purview portal.
+2. In the **Encryption report**, in the **Details** table for the message, choose **Revoke message**.
+
+To revoke an email by using Windows PowerShell, use the Set-OMEMessageRevocation cmdlet.
+
+1. Using a work or school account that has compliance administrator, or Exchange administrator permissions in your organization, [connect to Exchange Online PowerShell](/en-us/powershell/exchange/connect-to-exchange-online-powershell).
+2. Run the Set-OMEMessageRevocation cmdlet as follows:
+
+    ```powershell
+    Set-OMEMessageRevocation -Revoke $true -MessageId "<messageId>"
+    ```
+3. To check whether the email was revoked, run the Get-OMEMessageStatus cmdlet as follows:
+
+    ```powershell
+    Get-OMEMessageStatus -MessageId "<messageId>" | ft -a  Subject, Revoked
+    ```
+
+    If revocation was successful, the cmdlet returns the following result:
+
+    ```console
+    Revoked: True
+    ```
+
+## Advanced Message Encryption references and related guidance
+
+- [Microsoft Purview Advanced Message Encryption](ome-advanced-message-encryption)
+- [Microsoft Purview Advanced Message Encryption - email expiration](ome-advanced-expiration)
+- [Message policy and compliance service description](/en-us/office365/servicedescriptions/exchange-online-service-description/message-policy-and-compliance)
