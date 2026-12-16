@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/windows/deployment/upgrade/windows-edition-upgrades
 read_on: 2026-12-15
 checked_on: 2026-12-15
-etag: "FSTN5dlmlZTTwOlTECHOlLodvIs="
+etag: "snUiy73uBeYgMn7PLAgrgts/t44="
 last_modified: Fri, 04 Dec 2026 03:19:19 GMT
 learn_updated_at: 2026-08-07T17:47:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/windows/deployment/upgrade/windows-edition-upgrades

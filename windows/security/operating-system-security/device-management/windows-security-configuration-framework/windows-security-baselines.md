@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/windows/security/operating-system-security/device-management/windows-security-configuration-framework/windows-security-baselines
 read_on: 2026-12-14
 checked_on: 2026-12-14
-etag: "XYfLuiyCAb8bKXKfxLwPalezopU="
+etag: "2eVNTDmQZ2guUTXeXo3nA7SyX6k="
 last_modified: Fri, 04 Dec 2026 03:15:10 GMT
 learn_updated_at: 2026-11-17T19:03:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/windows/security/operating-system-security/device-management/windows-security-configuration-framework/windows-security-baselines
 sha256: 21676592622ce98b0720075d32b4e8631cfd8ac236e3a63ed2efea1ffe6b5f77
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Security baselines guide
 

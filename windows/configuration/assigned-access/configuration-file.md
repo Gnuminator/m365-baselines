@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/windows/configuration/assigned-access/configuration-file
 read_on: 2026-12-15
 checked_on: 2026-12-15
-etag: "UCNCjsBte8o7FZA8klGs9FKX2b8="
+etag: "qzBXbdp0KvecLSMEFItvR+n3ICk="
 last_modified: Fri, 04 Dec 2026 03:26:59 GMT
 learn_updated_at: 2025-09-26T17:41:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/windows/configuration/assigned-access/configuration-file

@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/compliance/regulatory/gdpr
 read_on: 2026-12-15
 checked_on: 2026-12-15
-etag: "c6gPkeQNzIOUqSHnrUijr3TboSI="
+etag: "qOOOxgSaIlQEiWsSgSGLPwKiXZ8="
 last_modified: Fri, 04 Dec 2026 21:14:10 GMT
 learn_updated_at: 2026-05-05T22:32:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/compliance/regulatory/gdpr

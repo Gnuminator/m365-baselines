@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/purview/dlp-use-notifications-and-policy-tips
 read_on: 2026-12-15
 checked_on: 2026-12-15
-etag: "J/8G9FadQVIdLv49z+ESRVrKfLw="
+etag: "lWa+QPsw695rmiH9Px8ER94B4bA="
 last_modified: Wed, 09 Dec 2026 01:38:04 GMT
 learn_updated_at: 2026-12-08T23:32:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/purview/dlp-use-notifications-and-policy-tips

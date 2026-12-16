@@ -1,12 +1,12 @@
 ---
 source: https://learn.microsoft.com/intune/device-security/compliance/monitor-policy
-read_on: 2026-12-12
-checked_on: 2026-12-12
-etag: "BwmjpJOpiGrq1ub7XslqUIE+oq4="
-last_modified: Fri, 04 Dec 2026 04:21:30 GMT
-learn_updated_at: 2026-07-27T17:33:00.0000000Z
+read_on: 2026-12-16
+checked_on: 2026-12-16
+etag: "FNgTt+rXEh2lvcvHxHbDpqc5BwM="
+last_modified: Wed, 16 Dec 2026 18:48:22 GMT
+learn_updated_at: 2026-12-16T18:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/device-security/compliance/monitor-policy
-sha256: a79acd237608739e4cd432c8a67c098f574113878e9b07754f6c20ba50f4cdf1
+sha256: ea50711a02e62d78c8f7e83aa42b22a7134c38ed51db77c959e90149a055592e
 fetcher: baseline_fetch/2
 licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
@@ -18,6 +18,8 @@ Compliance reports help you understand when devices fail to meet your [complianc
 - The compliance status for an individual setting
 - The compliance status for an individual policy
 - Drill down into individual devices to view specific settings and policies that affect the device
+
+These reporting experiences apply to standard device compliance policies and to Windows [software compliance policies](software-compliance-policy-windows) (public preview).
 
 This article applies to:
 

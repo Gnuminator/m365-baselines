@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/intune/solutions/education/tutorial-school-deployment/manage-overview
 read_on: 2026-12-16
 checked_on: 2026-12-16
-etag: "K3woZbz/R1YKqH6lWCP4rLjon+Y="
+etag: "54OzGMfN4qxjAGO3FWEC3HlkAyw="
 last_modified: Fri, 04 Dec 2026 08:30:10 GMT
 learn_updated_at: 2026-07-01T22:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/solutions/education/tutorial-school-deployment/manage-overview

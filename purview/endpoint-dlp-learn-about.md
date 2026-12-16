@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/purview/endpoint-dlp-learn-about
 read_on: 2026-12-15
 checked_on: 2026-12-15
-etag: "DMjDpMDZ5ytnbpiB4Yy6y4xYPcM="
+etag: "HEQSn3/8kbfyT6tcfVOpul9DSEU="
 last_modified: Tue, 08 Dec 2026 23:42:37 GMT
 learn_updated_at: 2026-12-08T23:32:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/purview/endpoint-dlp-learn-about

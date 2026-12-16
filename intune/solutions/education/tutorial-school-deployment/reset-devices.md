@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/intune/solutions/education/tutorial-school-deployment/reset-devices
 read_on: 2026-12-16
 checked_on: 2026-12-16
-etag: "YTChUquPGHQKX1P0V7bTkv0BqS0="
+etag: "pR7I8G1ECNOvRqiYbMPL2+kjkpw="
 last_modified: Fri, 04 Dec 2026 08:30:11 GMT
 learn_updated_at: 2026-07-01T22:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/solutions/education/tutorial-school-deployment/reset-devices

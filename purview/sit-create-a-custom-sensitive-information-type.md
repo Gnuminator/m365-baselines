@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/purview/sit-create-a-custom-sensitive-information-type
 read_on: 2026-12-15
 checked_on: 2026-12-15
-etag: "RivEMO6lmG9uWNzA2eHKpiEUFkI="
+etag: "WQ6eGS+HwcUFHqtMAUDyKb3aV2E="
 last_modified: Tue, 08 Dec 2026 23:44:39 GMT
 learn_updated_at: 2026-12-08T23:32:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/purview/sit-create-a-custom-sensitive-information-type

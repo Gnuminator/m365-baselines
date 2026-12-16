@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/entra/identity/saas-apps/zscalerprivateaccess-tutorial
 read_on: 2026-12-15
 checked_on: 2026-12-15
-etag: "gY94gFJAswKDKajqiHAOkb7EU4Q="
+etag: "+HKwcmKKJNU/FxN/ZEgQxL5z4Q4="
 last_modified: Sat, 05 Dec 2026 09:59:02 GMT
 learn_updated_at: 2026-06-23T17:41:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/saas-apps/zscalerprivateaccess-tutorial

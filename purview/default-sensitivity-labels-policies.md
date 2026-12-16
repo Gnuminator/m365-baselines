@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/purview/default-sensitivity-labels-policies
 read_on: 2026-12-15
 checked_on: 2026-12-15
-etag: "ETeKSj5FI8nDUbRY+owHSKnwzZ4="
+etag: "GQQNrcdbU9uUBSTMeTQX9p0vARE="
 last_modified: Tue, 08 Dec 2026 23:41:56 GMT
 learn_updated_at: 2026-12-08T23:32:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/purview/default-sensitivity-labels-policies

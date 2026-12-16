@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/defender-office-365/siem-server-integration
 read_on: 2026-12-15
 checked_on: 2026-12-15
-etag: "85lXtIXXL0e8G1Jvj+evOTvEp9Q="
+etag: "Emk09O141Ua3lv40zFqcxf/x15g="
 last_modified: Sat, 05 Dec 2026 09:23:09 GMT
 learn_updated_at: 2026-12-05T08:32:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/defender-office-365/siem-server-integration

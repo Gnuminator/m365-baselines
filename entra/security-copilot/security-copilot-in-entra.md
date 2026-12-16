@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/entra/security-copilot/security-copilot-in-entra
 read_on: 2026-12-15
 checked_on: 2026-12-15
-etag: "foDGsQeRTy0Pqoe1iskTGu+ZVk4="
+etag: "fSQ66ase6sDy7UQE4uFF8PQj4FM="
 last_modified: Sat, 05 Dec 2026 10:05:02 GMT
 learn_updated_at: 2026-05-13T22:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/security-copilot/security-copilot-in-entra

@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/windows/client-management/enroll-a-windows-10-device-automatically-using-group-policy
 read_on: 2026-12-15
 checked_on: 2026-12-15
-etag: "Lit670oGqO6L2U+DnqaQYSzQRrY="
+etag: "pQafFJHkcV5Rr9sAO3DTGmTsBnE="
 last_modified: Fri, 04 Dec 2026 02:41:36 GMT
 learn_updated_at: 2026-05-28T12:47:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/windows/client-management/enroll-a-windows-10-device-automatically-using-group-policy

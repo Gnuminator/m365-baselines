@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/purview/deploy-scanner
 read_on: 2026-12-15
 checked_on: 2026-12-15
-etag: "//CWIO4MMrQIczCGPoQbExPFq/s="
+etag: "h9XUZFlO9/jzL0ZdkP76E3nWEZU="
 last_modified: Tue, 08 Dec 2026 23:34:43 GMT
 learn_updated_at: 2026-12-08T23:32:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/purview/deploy-scanner

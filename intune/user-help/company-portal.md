@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/intune/user-help/company-portal
 read_on: 2026-12-16
 checked_on: 2026-12-16
-etag: "E9az92NxbCqDfN6mMljahs0TUNU="
+etag: "sVwjDso7UunnQQyBi7d0vc2dbWE="
 last_modified: Fri, 04 Dec 2026 08:41:45 GMT
 learn_updated_at: 2026-11-12T08:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/user-help/company-portal/

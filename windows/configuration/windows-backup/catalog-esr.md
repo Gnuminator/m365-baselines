@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/windows/configuration/windows-backup/catalog-esr
 read_on: 2026-12-15
 checked_on: 2026-12-15
-etag: "yDv2THZ0VuBT1qN+dIlAp0EuLik="
+etag: "Gr8G1cYoE16zXqWvtDtixBaYw7U="
 last_modified: Fri, 04 Dec 2026 06:17:03 GMT
 learn_updated_at: 2026-09-29T20:40:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/windows/configuration/windows-backup/catalog-esr

@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/windows/configuration/start/layout
 read_on: 2026-12-15
 checked_on: 2026-12-15
-etag: "hnnZBfssUeLHp1j3W9nJAYmHRFM="
+etag: "4ShclfYPyN4CmE5meTN9rG6YMyA="
 last_modified: Fri, 04 Dec 2026 08:36:01 GMT
 learn_updated_at: 2026-07-21T09:20:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/windows/configuration/start/layout

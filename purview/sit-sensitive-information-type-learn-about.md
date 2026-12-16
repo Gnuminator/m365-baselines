@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/purview/sit-sensitive-information-type-learn-about
 read_on: 2026-12-15
 checked_on: 2026-12-15
-etag: "iUtqMz7UQw3XHf/0zyzf+gRA/Zg="
+etag: "ccDaRqwjgU75ZC8N1dc0AhDYpyQ="
 last_modified: Tue, 08 Dec 2026 23:43:34 GMT
 learn_updated_at: 2026-12-08T23:32:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/purview/sit-sensitive-information-type-learn-about

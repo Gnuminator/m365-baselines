@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/defender-endpoint/configure-microsoft-defender-antivirus-features
 read_on: 2026-12-16
 checked_on: 2026-12-16
-etag: "R/yee7Om0u6HtwRJZ0sBQluNPWQ="
+etag: "EXgFwYlbyGQIxUT8WUu1nHhrTj0="
 last_modified: Sat, 05 Dec 2026 09:21:45 GMT
 learn_updated_at: 2026-12-05T08:32:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/defender-endpoint/configure-microsoft-defender-antivirus-features

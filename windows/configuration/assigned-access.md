@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/windows/configuration/assigned-access
 read_on: 2026-12-15
 checked_on: 2026-12-15
-etag: "83i2eQoNWoHDpNY5deMnxYXLBrI="
+etag: "n8G2fngxIh4aHV7CReLoD63LhzY="
 last_modified: Fri, 04 Dec 2026 02:33:03 GMT
 learn_updated_at: 2026-10-08T11:38:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/windows/configuration/assigned-access/

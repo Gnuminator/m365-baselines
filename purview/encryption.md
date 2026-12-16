@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/purview/encryption
 read_on: 2026-12-15
 checked_on: 2026-12-15
-etag: "WkyiTIemwqUGCz0Y4KI4c3FZnDw="
+etag: "ATUFZJdHn2ITqC+/Txcaa6oe3IM="
 last_modified: Wed, 09 Dec 2026 00:11:12 GMT
 learn_updated_at: 2026-12-08T23:32:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/purview/encryption

@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/purview/encryption-sensitivity-labels
 read_on: 2026-12-15
 checked_on: 2026-12-15
-etag: "e3I4YVuz7bbtY5ZoqbKZhxuIn5E="
+etag: "Ighwlu72SlsWu2q3zTN2hEMYjZA="
 last_modified: Tue, 08 Dec 2026 23:56:25 GMT
 learn_updated_at: 2026-12-08T23:32:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/purview/encryption-sensitivity-labels

@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/defender-for-identity/security-posture-assessments/accounts
 read_on: 2026-12-15
 checked_on: 2026-12-15
-etag: "HYil3yVkLyKtH1aPeMLF5X+cu80="
+etag: "5lOuWiy5RSMmsuTpp1UfyY7PeMY="
 last_modified: Sat, 05 Dec 2026 09:22:46 GMT
 learn_updated_at: 2026-11-24T08:37:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/defender-for-identity/security-posture-assessments/accounts

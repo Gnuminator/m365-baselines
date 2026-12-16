@@ -1,12 +1,12 @@
 ---
 source: https://learn.microsoft.com/intune/device-management/reports/overview
-read_on: 2026-12-14
-checked_on: 2026-12-14
-etag: "jlMvqgP/qP1Qogzx8q42sCeSXMI="
-last_modified: Fri, 04 Dec 2026 21:45:25 GMT
-learn_updated_at: 2026-12-04T18:33:00.0000000Z
+read_on: 2026-12-16
+checked_on: 2026-12-16
+etag: "r9Vh44ysvBo21HSdojCgwtKiDYo="
+last_modified: Wed, 16 Dec 2026 19:06:28 GMT
+learn_updated_at: 2026-12-16T18:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/device-management/reports/overview
-sha256: 49be0dc193589b0f5eac44588b9cae4aacdc0afb241f93795c75813a8b4e41e0
+sha256: 2027253ab10c92c881a509a4edb5d83bb0ef30295435e74d42df1ee21b6c1ad7
 fetcher: baseline_fetch/2
 licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
@@ -55,6 +55,8 @@ The **Home**, **Dashboard**, and **Apps Overview** panes provide updated tiles t
 ## Device compliance reports
 
 This set of reports focuses on compliance settings in your policies. You can get a list of all the devices that are noncompliant, review device compliance trends, and see the device names and their individual noncompliant settings.
+
+For Windows, these reports can include results from standard device compliance policies and Windows [software compliance policies](../../device-security/compliance/software-compliance-policy-windows) (public preview).
 
 Tip
 
@@ -183,6 +185,8 @@ Note
 This report is also known as the **Per policy device compliance status** report.
 
 This report displays a list of compliance policies with a count of devices that are compliant or not compliant to each policy. After the report has been generated, The top-level details you'll see include:
+
+For Windows, this report can include both standard device compliance policies and software compliance policies.
 
 - Policy name
 - Policy platform

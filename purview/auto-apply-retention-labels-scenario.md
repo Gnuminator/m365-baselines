@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/purview/auto-apply-retention-labels-scenario
 read_on: 2026-12-15
 checked_on: 2026-12-15
-etag: "0NY4wT2AAqCLG9fgaW9rduYAIZ0="
+etag: "eCbfi7CUjofeJaEEjrslmsetzP4="
 last_modified: Wed, 09 Dec 2026 06:48:43 GMT
 learn_updated_at: 2026-12-08T23:32:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/purview/auto-apply-retention-labels-scenario

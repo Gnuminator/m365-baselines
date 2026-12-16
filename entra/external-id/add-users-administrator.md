@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/entra/external-id/add-users-administrator
 read_on: 2026-12-15
 checked_on: 2026-12-15
-etag: "6Vai14BWOfEzUp0lHDHA481XE6Y="
+etag: "KFR80qS65ZZ9vFvdzvezLkMeIyQ="
 last_modified: Tue, 08 Dec 2026 08:36:57 GMT
 learn_updated_at: 2026-12-08T08:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/external-id/add-users-administrator

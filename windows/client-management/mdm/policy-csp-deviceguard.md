@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/windows/client-management/mdm/policy-csp-deviceguard
 read_on: 2026-12-15
 checked_on: 2026-12-15
-etag: "R+Uhnky23XDX85KbFD+zC/exJU0="
+etag: "LJ287zz7Ghbhs5uSU6aGKOOEx3s="
 last_modified: Fri, 04 Dec 2026 05:48:18 GMT
 learn_updated_at: 2026-11-17T19:03:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/windows/client-management/mdm/policy-csp-deviceguard

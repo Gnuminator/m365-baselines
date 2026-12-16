@@ -1,12 +1,12 @@
 ---
 source: https://learn.microsoft.com/intune/fundamentals/deploy-compliance-step-3
-read_on: 2026-12-14
-checked_on: 2026-12-14
-etag: "Pu42wdS5If7VOWurBaBbRGXtwYc="
-last_modified: Sat, 12 Dec 2026 10:25:10 GMT
-learn_updated_at: 2026-12-12T08:35:00.0000000Z
+read_on: 2026-12-16
+checked_on: 2026-12-16
+etag: "+5INqWzFJcHaJ3d058MYW2sSEpI="
+last_modified: Wed, 16 Dec 2026 19:45:57 GMT
+learn_updated_at: 2026-12-16T18:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/fundamentals/deploy-compliance-step-3
-sha256: 647a86e36d65d0d0a2f3d79eab5be996cf5b9bb3ba8c734243ba4e8057c13cc9
+sha256: 183a316aea8038d2c0f88f82e8c909b5c1053bc02d639cdba88b81d1f9fc54a2
 fetcher: baseline_fetch/2
 licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
@@ -56,7 +56,8 @@ The following articles can help you understand the settings that Intune policies
 - [Android Open-Source Project (AOSP)](../device-security/compliance/ref-android-aosp-settings)
 - [iOS](../device-security/compliance/ref-ios-ipados-settings)
 - [macOS](../device-security/compliance/ref-macos-settings)
-- [Windows](../device-security/compliance/ref-windows-settings)
+- [Windows 10/11 device compliance](../device-security/compliance/ref-windows-settings)
+- [Windows 10/11 software compliance (public preview)](../device-security/compliance/software-compliance-policy-windows)
 
 ## Level 1 - Minimal device compliance
 
@@ -144,10 +145,10 @@ We recommend using the following settings in your enhanced device compliance pol
 
 | Enhanced device compliance categories and examples | Information |
 | --- | --- |
-| **Applications** **Android Enterprise**:- Block apps from unknown sources - Company Portal app runtime integrity - Manage source locations for apps - Google Play services - SafteyNet options for attestation and evaluation **iOS/iPadOS** - Restricted apps **macOS**:- Allow apps from specific locations - Block apps from unknown sources - Firewall settings **Windows**:- Block apps from unknown sources - Firewall settings | Configure requirements for various applications.  For Android, manage the use and operation of applications like Google Play, SafteyNet, and evaluation of the Company Portal app runtime integrity.  For all platforms, when supported, manage where apps can be installed from, and which apps shouldn't be allowed on devices that access your organizations resources.  For macOS and Windows, compliance settings support requiring an active and configured Firewall. |
-| **Encryption** **Android Enterprise**:- Require encryption of data storage **Android AOSP**:- Require encryption of data storage **macOS**:- Require encryption of data storage **Linux**: - Require encryption of data storage **Windows**:- Require encryption of data storage - BitLocker | Add compliance settings that require the encryption of data storage. Windows also supports requiring use of BitLocker. |
-| **Password configurations** **Android Enterprise**:- Password expiration, and reuse **iOS/iPadOS**: - Password expiration, and reuse **macOS**: - Password expiration, and reuse **Windows**: - Password expiration, and reuse | Add password compliance settings to ensure passwords are rotated periodically, and that passwords aren't reused frequently. |
-| **System level file and boot protection** **Android AOSP**:- Rooted devices **Android Enterprise**: - Block USB debugging on device - Rooted devices **iOS/iPadOS** - Jailbroken devices **macOS**:- Require system integrity protection **Windows**:- Require code integrity - Require Secure Boot to be enabled on the device - Trusted Platform Module (TPM) | Configure the platform specific options that evaluate devices for system level or kernel level risks. |
+| **Applications** **Android Enterprise**: - Block apps from unknown sources - Company Portal app runtime integrity  - Manage source locations for apps  - Google Play services  - SafteyNet options for attestation and evaluation **iOS/iPadOS** - Restricted apps **macOS**: - Allow apps from specific locations - Block apps from unknown sources - Firewall settings **Windows**: - Block apps from unknown sources - Firewall settings - Software compliance policies for restricted software detection (public preview) | Configure requirements for various applications.  For Android, manage the use and operation of applications like Google Play, SafteyNet, and evaluation of the Company Portal app runtime integrity.  For all platforms, when supported, manage where apps can be installed from, and which apps shouldn't be allowed on devices that access your organizations resources.  For macOS and Windows, compliance settings support requiring an active and configured Firewall. Windows also supports [software compliance policies](../device-security/compliance/software-compliance-policy-windows) that can mark devices noncompliant when Intune detects restricted software in inventory. |
+| **Encryption** **Android Enterprise**: - Require encryption of data storage **Android AOSP**: - Require encryption of data storage **macOS**: - Require encryption of data storage **Linux**:  - Require encryption of data storage **Windows**: - Require encryption of data storage - BitLocker | Add compliance settings that require the encryption of data storage. Windows also supports requiring use of BitLocker. |
+| **Password configurations** **Android Enterprise**: - Password expiration, and reuse **iOS/iPadOS**:  - Password expiration, and reuse **macOS**:  - Password expiration, and reuse **Windows**: - Password expiration, and reuse | Add password compliance settings to ensure passwords are rotated periodically, and that passwords aren't reused frequently. |
+| **System level file and boot protection** **Android AOSP**: - Rooted devices **Android Enterprise**:  - Block USB debugging on device - Rooted devices **iOS/iPadOS** - Jailbroken devices **macOS**: - Require system integrity protection **Windows**: - Require code integrity - Require Secure Boot to be enabled on the device - Trusted Platform Module (TPM) | Configure the platform specific options that evaluate devices for system level or kernel level risks. |
 
 ## Level 3 - Advanced device compliance configurations
 

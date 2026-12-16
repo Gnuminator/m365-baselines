@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/purview/information-barriers-sharepoint
 read_on: 2026-12-16
 checked_on: 2026-12-16
-etag: "R2jWqUNG4JUL7wYipsi1WJgyQSI="
+etag: "9PrOqtFHIodMZV/DQqLoPIie8x0="
 last_modified: Wed, 09 Dec 2026 04:38:16 GMT
 learn_updated_at: 2026-12-08T23:32:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/purview/information-barriers-sharepoint

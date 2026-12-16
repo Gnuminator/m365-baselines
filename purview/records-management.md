@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/purview/records-management
 read_on: 2026-12-16
 checked_on: 2026-12-16
-etag: "wy4NLruB14DFeAfEzZWLUcdVlYg="
+etag: "lA9/woRWGwrZ10Zuo9vAmId70dw="
 last_modified: Tue, 08 Dec 2026 23:45:28 GMT
 learn_updated_at: 2026-12-08T23:32:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/purview/records-management

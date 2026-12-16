@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/purview/office-365-encryption-in-the-microsoft-cloud-overview
 read_on: 2026-12-16
 checked_on: 2026-12-16
-etag: "uB/LnVqhuibCAamzngSRG21d3bc="
+etag: "yotiS68Kh16m7df9ECW8sKGXG3U="
 last_modified: Wed, 09 Dec 2026 01:21:09 GMT
 learn_updated_at: 2026-12-08T23:32:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/purview/office-365-encryption-in-the-microsoft-cloud-overview

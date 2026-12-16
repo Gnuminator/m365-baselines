@@ -1,12 +1,12 @@
 ---
 source: https://learn.microsoft.com/intune/whats-new
-read_on: 2026-12-14
-checked_on: 2026-12-14
-etag: "Wjrke2sS/sRhtj8vWpDkLuHyYhQ="
-last_modified: Mon, 14 Dec 2026 18:39:27 GMT
-learn_updated_at: 2026-12-14T18:35:00.0000000Z
+read_on: 2026-12-16
+checked_on: 2026-12-16
+etag: "byDJyDQmMlbbnjTkfDcLkPM1VD8="
+last_modified: Wed, 16 Dec 2026 23:36:16 GMT
+learn_updated_at: 2026-12-16T23:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/whats-new/
-sha256: e1df5e78bce23cb505de17f3c5a6a138756aaae6f6132afb477fb736e0af87b4
+sha256: e7f0e668789c538dd9f7a49ee2dde4e4a746867f02fb957f59224afab56ab92c
 fetcher: baseline_fetch/2
 licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
@@ -34,6 +34,20 @@ For new information about Windows Autopilot solutions, see:
 - [Windows Autopilot: What's new](/en-us/autopilot/whats-new)
 
 You can use RSS to be notified when this page is updated. For more information, see [How to use the docs](../fundamentals/use-docs#notifications).
+
+## Week of December 14, 2026
+
+### Device management
+
+#### Report tenant-wide eSIM profile status with Microsoft Graph (beta)
+
+You can use Microsoft Graph beta to retrieve read-only eSIM profile status across your Microsoft Intune tenant for bulk reporting and export. Profile details include identifiers, installation states, and reported download or installation errors.
+
+Use `GET /deviceManagement/deviceESimStatuses` to list device status objects. Each object contains an `eSimProfiles` collection for that device. The API doesn't create, update, or delete eSIM profiles.
+
+Applies to:
+
+- Windows
 
 ## Week of December 7, 2026
 

@@ -1,0 +1,119 @@
+---
+source: https://learn.microsoft.com/microsoft-365/identity/reset-passwords
+read_on: 2026-12-16
+checked_on: 2026-12-16
+etag: "4JgUXL/zeHslPDPt5URDIY7WBSk="
+last_modified: Tue, 15 Dec 2026 18:51:53 GMT
+learn_updated_at: 2026-12-15T17:18:00.0000000Z
+learn_canonical: https://learn.microsoft.com/en-us/microsoft-365/identity/reset-passwords?view=o365-worldwide
+sha256: 08ccee1540bb9068bc81e8734723f1e761cff975be1c71e98f7805b507755ae1
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
+---
+# Reset passwords
+
+This article explains how to reset passwords for yourself and other users in your organization when you have a **Microsoft 365 for business subscription** and you have an appropriate role assigned. You can also set up self-service password reset for your users so they can reset their own passwords. To learn more, see [Let users reset their own passwords](let-users-reset-passwords).
+
+Note
+
+If you don't have a Microsoft 365 for business subscription, try this article: [I forgot the username or password for the account I use with Microsoft 365.](https://support.microsoft.com/office/eba0b4a2-c0ae-472c-99f6-bc63ee2425a8?wt.mc_id=SCL_reset-passwords_AdmHlp).
+
+## Before you begin
+
+This article is for people who set password expiration policy for a business, school, or nonprofit. To complete these steps, sign in using your Microsoft 365 administrator account. [Overview in the Microsoft 365 admin center](../admin-center/admin-center-overview).
+
+You must be a [password administrator](../admin-center/about-admin-roles) to perform these steps.
+
+Important
+
+Microsoft recommends that you use roles with the fewest permissions. Using lower permissioned accounts helps improve security for your organization. To learn more, see [About admin roles in the Microsoft 365 admin center](../admin-center/about-admin-roles).
+
+## Watch: Reset a business password for a user
+
+Check out this video and others on our [YouTube channel](https://go.microsoft.com/fwlink/?linkid=2198204).
+
+If you found this video helpful, check out the [complete training series for small businesses and those new to Microsoft 365](https://go.microsoft.com/fwlink/?linkid=2197659).
+
+## Steps: Reset a business password for a user
+
+When a user requests a new password, you receive a password reset request by email. Follow these steps to reset the password.
+
+1. In the Microsoft 365 admin center, go to the **Users** &gt; [Active users](https://go.microsoft.com/fwlink/p/?linkid=834822) page.
+2. On the **Active users** page, select the user and then select **Reset password**.
+3. Follow the instructions on the **Reset password** page to autogenerate a new password for the user or create one for them, and then select **Reset password**.
+4. Print the account details to a PDF, store it in a secure location, and share them with your users securely.
+
+Important
+
+To support increased security, as of August 30, 2024, Microsoft will remove the ability to send user account details and passwords in email from within the Microsoft 365 admin center. We recommend that you print the account information to a PDF file, then share it with your users in a secure manner.
+
+## Let users reset their own passwords
+
+Self-service password reset is more efficient and less work for your organization's administrators than manually resetting passwords for users. See [Let users reset their own passwords in Microsoft 365](let-users-reset-passwords).
+
+## Resend a user's password
+
+1. In the [Microsoft 365 admin center](https://admin.microsoft.com), go to **Users** &gt; **Active users**.
+2. On the **Active users** page, select the user and then select **Reset password**.
+3. Follow the instructions on the **Reset password** page to autogenerate a new password for the user or create one for them, and then select **Reset password**.
+4. Print the account details to a PDF, store it in a secure location, and share them with your users securely.
+
+## Reset your admin password
+
+Use these steps if you forgot your password but you're able to sign in to Microsoft 365 because, for example, your password is saved in your browser:
+
+1. Select your name (icon) in upper right corner &gt; **View Account**.
+2. In your contact card, double-check that your **Alternate email** is accurate and that you've provided a mobile phone number. If not, change them now. Some details might be provided by your IT or human resources department. If you want to update those details, contact them or your admin.
+3. Sign out: select your name in the upper right corner &gt; **Sign out**.
+4. Now sign in again: type your user name &gt; **Next** &gt; and then select **Forgot password**.
+5. Follow the steps in the wizard to reset your password. It uses your alternate contact info to verify you're the right person to reset your password.
+
+## Forgot your password?
+
+If you forgot your password and can't sign in, take one of the following steps:
+
+- Ask your administrator to reset your password for you.
+- Make sure you've provided alternate contact information, including a mobile phone number.
+- Or [call Microsoft Support](/en-us/microsoft-365/admin/get-help-support).
+
+## Reset passwords for up to 40 users at the same time
+
+These steps work for a business with tens of users. If you have hundreds or thousands of users, see the next section on resetting passwords in bulk (maximum 40 users at a time).
+
+1. In the [Microsoft 365 admin center](https://admin.microsoft.com), go to **Users** &gt; **Active users**.
+2. Select the option next to **Display name** to select everyone in your business. Then unselect yourself. You can't reset your own password at the same time you reset everyone else's password.
+3. Select **Reset password** from the top row.
+4. Follow the instructions on the **Reset password** page, and select **Reset password**. If you opted for autogenerating the passwords, the new temporary passwords are displayed.
+5. Print the account details to a PDF, store it in a secure location, and share it securely.
+
+## Reset business passwords in bulk
+
+Use PowerShell! Check out this post by Eyal Doron: [Managing passwords with PowerShell](https://go.microsoft.com/fwlink/?linkid=853696).
+
+For overview information, see [Manage Microsoft 365 with PowerShell](manage-microsoft-365-with-microsoft-365-powershell).
+
+## Force a password change for all users in your business
+
+Check out this great blog post by Vasil Michev, Microsoft MVP: [Force password change for all users in Office 365](https://go.microsoft.com/fwlink/?linkid=853693).
+
+## Set strong passwords
+
+1. Connect to Microsoft Entra ID using [Microsoft Graph PowerShell](/en-us/powershell/microsoftgraph/get-started). You can explore other [authentication methods](/en-us/powershell/microsoftgraph/authentication-commands) too.
+
+    ```powershell
+    Connect-MgGraph -Scopes "User.Read.All"
+    ```
+2. Using PowerShell, you can turn off strong password requirements for all users with the following command:
+
+    ```powershell
+    Get-MgUser | ForEach-Object { Update-MgUser -UserId $_.Id -PasswordPolicies "DisableStrongPassword" }
+    ```
+3. You can turn OFF strong password requirements for specific users with this command:
+
+    ```powershell
+    Update-MgUser -UserId <UserPrincipalName> -PasswordPolicies "DisableStrongPassword"
+    ```
+
+Note
+
+The `userPrincipalName` must be in the Internet-style sign-in format where the user name is followed by the at sign (@) and a domain name. For example: `user@contoso.com`.

@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/azure/sentinel/isv/publish-sentinel-solutions
 read_on: 2026-12-15
 checked_on: 2026-12-15
-etag: "xtRBEooX6ax67QeW3DJaHpc6WYA="
+etag: "pL3/PsWdmSn+J93tmnPIOQHlSs8="
 last_modified: Mon, 14 Dec 2026 11:39:17 GMT
 learn_updated_at: 2026-12-05T08:32:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/azure/sentinel/isv/publish-sentinel-solutions

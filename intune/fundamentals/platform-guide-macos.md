@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/intune/fundamentals/platform-guide-macos
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "qy+MqnV+2a1Cb/uiT5oG4vj+WZY="
+etag: "VpjHNj9lfJlP1p6z72TebWo/png="
 last_modified: Fri, 04 Dec 2026 10:11:42 GMT
 learn_updated_at: 2026-12-03T08:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/fundamentals/platform-guide-macos
 sha256: 5542d0490176d81e86b98a3ff9f3795dd8f68e20ce9d90510270f52a9d8cd7fc
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Deployment Guide to Manage macOS Devices in Microsoft Intune - Microsoft Intune
 

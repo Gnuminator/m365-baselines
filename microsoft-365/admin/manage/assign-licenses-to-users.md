@@ -1,12 +1,12 @@
 ---
 source: https://learn.microsoft.com/microsoft-365/admin/manage/assign-licenses-to-users
-read_on: 2026-12-12
-checked_on: 2026-12-12
-etag: "7V5id3ZMJ6Wd61uqnReT9MX13Tg="
-last_modified: Fri, 04 Dec 2026 02:34:42 GMT
-learn_updated_at: 2026-06-30T21:07:00.0000000Z
+read_on: 2026-12-16
+checked_on: 2026-12-16
+etag: "EVvqIZ3r3aIeR2jhwW7niAh8u9c="
+last_modified: Tue, 15 Dec 2026 17:39:09 GMT
+learn_updated_at: 2026-12-15T17:35:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/microsoft-365/admin/manage/assign-licenses-to-users?view=o365-worldwide
-sha256: ab3b7dc322f309cef2dfb13dc30e64af2a8987fc9240b2251e3f663b2668b457
+sha256: d487f0d85e76874771aa91a228dca63d63c33cd63b0a18d51496c4ecdaff8dcd
 fetcher: baseline_fetch/2
 licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
@@ -14,20 +14,20 @@ licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that sp
 
 Check out all of our small business content on [Small business help & learning](https://go.microsoft.com/fwlink/?linkid=2224585).
 
-You can assign or unassign licenses for users in the Microsoft 365 admin center on either the **Active users** page, or on the **Licenses** page. The method you use depends on whether you want to assign or unassign licenses for specific users, or assign or unassign users for a specific product. You can also [add a user and assign a license at the same time](../add-users/add-users).
+You can assign or unassign licenses for users in the Microsoft 365 admin center on either the **Active users** page, or on the **Licenses** page. The method you use depends on whether you want to assign or unassign licenses for specific users, or assign or unassign users for a specific product. You can also [add a user and assign a license at the same time](/en-us/microsoft-365/identity/add-users).
 
 Note
 
-- As an admin, you can't assign or unassign licenses for a self-service purchase subscription bought by a user in your organization. You can [take over a purchase or trial subscription](../../commerce/subscriptions/manage-self-service-purchases-admins#take-over-a-self-service-purchase-or-trial-subscription), and then assign or unassign licenses.
+- As an admin, you can't assign or unassign licenses for a self-service purchase subscription bought by a user in your organization. You can [take over a purchase or trial subscription](/en-us/microsoft-365/commerce/manage-self-service-purchases-admins#take-over-a-self-service-purchase-or-trial-subscription), and then assign or unassign licenses.
 - For some subscriptions, you can only cancel during a limited window of time after you buy or renew your subscription. If the cancellation window has passed, turn off recurring billing to cancel the subscription at the end of its term.
 
 ## Before you begin
 
-- You must be at least a License or User Administrator to assign licenses. For more information, see [About Microsoft 365 admin roles](../add-users/about-admin-roles).
-- In addition to the steps described in this article, you can also use the Microsoft Graph PowerShell SDK to [assign Microsoft 365 licenses to user accounts with PowerShell](../../enterprise/assign-licenses-to-user-accounts-with-microsoft-365-powershell) or [remove Microsoft 365 licenses from user accounts with PowerShell](../../enterprise/remove-licenses-from-user-accounts-with-microsoft-365-powershell).
+- You must be at least a License or User Administrator to assign licenses. For more information, see [About Microsoft 365 admin roles](/en-us/microsoft-365/admin-center/about-admin-roles).
+- In addition to the steps described in this article, you can also use the Microsoft Graph PowerShell SDK to [assign Microsoft 365 licenses to user accounts with PowerShell](/en-us/microsoft-365/identity/assign-licenses-to-user-accounts-with-microsoft-365-powershell) or [remove Microsoft 365 licenses from user accounts with PowerShell](/en-us/microsoft-365/identity/remove-licenses-from-user-accounts-with-microsoft-365-powershell).
 - To use group-based licensing, see [Assign licenses to users by group membership in Microsoft Entra ID](/en-us/azure/active-directory/enterprise-users/licensing-groups-assign)
 - Some services, like Sway, are automatically assigned to users, and don't need to be assigned individually.
-- You can also [delete user accounts](../add-users/delete-a-user) that were assigned a license to make their license available to other users. When you delete a user account, their license is immediately available to assign to someone else.
+- You can also [delete user accounts](/en-us/microsoft-365/identity/delete-a-user) that were assigned a license to make their license available to other users. When you delete a user account, their license is immediately available to assign to someone else.
 - If you're a Cloud Solution Provider (CSP) and you bought products on behalf of a customer, you can't use the **Your products** page to assign or unassign licenses for certain products, like perpetual software. To assign or unassign licenses for those products, use the Licenses page.
 
 ## Use the Licenses page to assign or unassign licenses
@@ -135,5 +135,5 @@ When you use the **Active users** page to unassign licenses, you remove product 
 - Files saved in OneDrive for Business aren't deleted unless the user is deleted from the Microsoft 365 admin center or is removed through Active Directory synchronization. For more information, see [OneDrive retention and deletion](/en-us/onedrive/retention-and-deletion).
 - When the license is removed, the user's mailbox is no longer searchable by using an eDiscovery tool such as Content Search or eDiscovery (Premium).
 - If you have an Enterprise subscription, like Office 365 Enterprise E3, Exchange Online lets you preserve the mailbox data of a deleted user account by using [inactive mailboxes](../../compliance/inactive-mailboxes-in-office-365). For more information, see [Create and manage inactive mailboxes in Exchange Online](../../compliance/create-and-manage-inactive-mailboxes).
-- To learn how to block a user's access to Microsoft 365 data after their license is removed, and how to get access to the data afterwards, see [Overview: Remove a former employee and secure data](../add-users/remove-former-employee).
+- To learn how to block a user's access to Microsoft 365 data after their license is removed, and how to get access to the data afterwards, see [Overview: Remove a former employee and secure data](/en-us/microsoft-365/identity/remove-former-employee).
 - If you remove a user's license and they still have Microsoft 365 productivity apps installed, they see [Unlicensed Product and activation errors in Office](https://support.microsoft.com/office/0d23d3c0-c19c-4b2f-9845-5344fedc4380) when they use Microsoft 365 productivity apps.

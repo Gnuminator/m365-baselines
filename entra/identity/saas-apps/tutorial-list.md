@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/entra/identity/saas-apps/tutorial-list
 read_on: 2026-12-15
 checked_on: 2026-12-15
-etag: "TvRYs+IvqQrnXXMsUDjDn9ymn40="
+etag: "qazIjdj5BpjHIoiV6BMvw5A9JrA="
 last_modified: Mon, 07 Dec 2026 09:04:59 GMT
 learn_updated_at: 2026-12-07T08:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/saas-apps/tutorial-list

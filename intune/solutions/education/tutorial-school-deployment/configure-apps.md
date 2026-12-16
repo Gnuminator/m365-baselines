@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/intune/solutions/education/tutorial-school-deployment/configure-apps
 read_on: 2026-12-16
 checked_on: 2026-12-16
-etag: "tHzf7aaHEhkEKXxAM2zvaDJlDRM="
+etag: "Ire9ULSCC5/04/4vXrrrSCQADBU="
 last_modified: Fri, 04 Dec 2026 08:40:14 GMT
 learn_updated_at: 2026-12-02T23:35:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/solutions/education/tutorial-school-deployment/configure-apps

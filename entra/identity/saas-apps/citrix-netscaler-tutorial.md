@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/entra/identity/saas-apps/citrix-netscaler-tutorial
 read_on: 2026-12-15
 checked_on: 2026-12-15
-etag: "obgOve0fKVeWYGOlbdJeBkIZqq4="
+etag: "3caR2njQSqgNzW0+nOleS7ldtzg="
 last_modified: Sat, 05 Dec 2026 09:55:31 GMT
 learn_updated_at: 2026-06-15T17:40:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/saas-apps/citrix-netscaler-tutorial

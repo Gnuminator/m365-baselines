@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/purview/compliance-manager-regulations-list
 read_on: 2026-12-15
 checked_on: 2026-12-15
-etag: "84P1ei0BPukM+oMN8Fcckj7Af4Y="
+etag: "cENeNY1RBikKRW6pAbS8o63n3GA="
 last_modified: Tue, 08 Dec 2026 23:44:49 GMT
 learn_updated_at: 2026-12-08T23:32:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/purview/compliance-manager-regulations-list

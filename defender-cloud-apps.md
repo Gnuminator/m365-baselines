@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/defender-cloud-apps
 read_on: 2026-12-15
 checked_on: 2026-12-15
-etag: "ctYvdJJ4EmT/X04MbZ9e3mMtI2E="
+etag: "GQt12me4/xIsgjMrGVr/Jp22q/s="
 last_modified: Fri, 04 Dec 2026 05:53:14 GMT
 learn_updated_at: 2026-06-25T17:35:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/defender-cloud-apps/

@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/intune/solutions/education/tutorial-school-deployment/configure-settings
 read_on: 2026-12-16
 checked_on: 2026-12-16
-etag: "p4WghHfRuUUq5wASDGAmGC9phM0="
+etag: "Tfq0sHBIZNPeTO1U0c9AmUMwgSI="
 last_modified: Fri, 04 Dec 2026 08:40:15 GMT
 learn_updated_at: 2026-10-29T22:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/solutions/education/tutorial-school-deployment/configure-settings

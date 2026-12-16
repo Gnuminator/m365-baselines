@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/defender-for-identity/security-posture-assessments/certificates
 read_on: 2026-12-15
 checked_on: 2026-12-15
-etag: "/bcnMCP8FvlSlGr6y+i2bfdysaU="
+etag: "1MKGVtclggQAk+g/tqbeJ3IAIBg="
 last_modified: Sat, 05 Dec 2026 09:22:47 GMT
 learn_updated_at: 2026-11-17T18:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/defender-for-identity/security-posture-assessments/certificates

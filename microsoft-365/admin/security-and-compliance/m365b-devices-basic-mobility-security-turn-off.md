@@ -1,0 +1,70 @@
+---
+source: https://learn.microsoft.com/microsoft-365/admin/security-and-compliance/m365b-devices-basic-mobility-security-turn-off
+read_on: 2026-12-16
+checked_on: 2026-12-16
+etag: "G2mTRpi+JLvaFyM42/44eLsO3EQ="
+last_modified: Tue, 15 Dec 2026 18:52:11 GMT
+learn_updated_at: 2026-12-15T17:35:00.0000000Z
+learn_canonical: https://learn.microsoft.com/en-us/microsoft-365/admin/security-and-compliance/m365b-devices-basic-mobility-security-turn-off?view=o365-worldwide
+sha256: 6f520b4f4c28429dacef6ff556ce382aa9f759a4e24ae5580417c11f44a38d39
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
+---
+# Turn off Basic Mobility and Security enforcement - Microsoft 365 admin
+
+You can't completely turn off or disable Basic Mobility and Security in your organization after you [enable](m365b-devices-basic-mobility-security-set-up) and [configure](m365b-devices-basic-mobility-security-policies-configure#create-policies-in-basic-mobility-and-security) it. But you can remove the enforcement of Basic Mobility and Security on devices in your organization by using either of the following methods:
+
+- **Remove security group assignments from all Basic Mobility and Security policies**: This method works up to a certain point, because a policy must be assigned to at least one security group. You have the following options:
+    - Create a new security group with no members and assign all policies to that group. For security group creation instructions, see [Create, edit, or delete a security group](/en-us/microsoft-365/identity/create-edit-or-delete-a-security-group).
+    - Assign the policy to no one (select **We'll save this policy, but it won't be applied to any devices in your organization**).
+- **Remove all Basic Mobility and Security policies**: This option works up to a certain point, because you can't remove the last remaining policy in the organization. You have the following options:
+    - Create a new security group with no members and assign the last remaining policy to that group. For security group creation instructions, see [Create, edit, or delete a security group](/en-us/microsoft-365/identity/create-edit-or-delete-a-security-group).
+    - Assign the last remaining policy to no one (select **We'll save this policy, but it won't be applied to any devices in your organization**).
+    - Create a new policy with no restrictions assigned to no one or an empty security group, and then remove all other policies.
+
+The rest of this article describes how to use these methods to effectively disable Basic Mobility and Security enforcement in an organization.
+
+For more information about Basic Mobility and Security, see [Overview of Basic Mobility and Security in Microsoft 365 for business](m365b-devices-basic-mobility-security-overview).
+
+Important
+
+Be aware of the effect on user devices when you turn off Basic Mobility and Security enforcement. For example, email profiles and cached email might be removed. For more information, see [What happens when you delete a policy or remove a user from a policy?](m365b-devices-basic-mobility-security-policies-configure#what-happens-when-you-delete-a-policy-or-remove-a-user-from-a-policy).
+
+## What do you need to know before you begin?
+
+- You open the **Basic Mobility and Security** page at https://compliance.microsoft.com/basicmobilityandsecurity.
+- You need to be assigned permissions before you can do the procedures in this article. You have the following options:
+
+    - [Microsoft Entra permissions](/en-us/entra/identity/role-based-access-control/manage-roles-portal): Membership in the **Global Administrator**^\*^ or **Compliance Administrator** roles gives users the required permissions *and* permissions for other features in Microsoft 365.
+
+        Important
+
+        ^\*^ Microsoft recommends that you use roles with the fewest permissions. Using lower permissioned accounts helps improve security for your organization. Global Administrator is a highly privileged role that should be limited to emergency scenarios when you can't use an existing role.
+- You can't use a delegated admin account to manage Basic Mobility and Security. For more information about delegated administration, see [Partners: Offer delegated administration](https://support.microsoft.com/office/partners-offer-delegated-administration-26530dc0-ebba-415b-86b1-b55bc06b073e).
+- Questions? See the [Basic Mobility and Security FAQ](m365b-devices-basic-mobility-security-overview#basic-mobility-and-security-faq).
+
+## Remove security group assignments from all Basic Mobility and Security policies
+
+1. On the **Basic Mobility and Security** page at https://compliance.microsoft.com/basicmobilityandsecurity, select the **Policies** tab.
+2. On the **Policies** tab, select a policy by clicking anywhere in the row other than the check box next to the name to open the details flyout for the policy.
+3. In the details flyout, select **Edit deployment** in the **Deployment** section.
+4. In the **Edit deployment** flyout that opens, make one of the following selections:
+
+    - Remove any existing groups below the **Include these groups** box, start typing the name of the designated security group with no members in the box, and then select it when it appears.
+    - Select **We'll save this policy, but it won't be applied to any devices in your organization**
+
+    When you're finished on the **Edit deployment** flyout, select **Save**.
+5. Back on the details flyout, select **Close**.
+
+Repeat these steps as many times as necessary.
+
+## Remove all Basic Mobility and Security policies
+
+1. On the **Basic Mobility and Security** page at https://compliance.microsoft.com/basicmobilityandsecurity, select the **Policies** tab.
+2. On the **Policies** tab, select the policy to remove by selecting the check box next to the name.
+3. Select ![](../../media/m365-cc-sc-more-actions-icon.png)**More actions** &gt; **Delete selected policies**.
+4. Select **Yes** in the warning dialog that opens.
+5. Repeat the previous steps until only one policy remains, then do one of the following steps:
+
+    - Create a new policy with no restrictions assigned to no one or an empty security group. After you create this policy, remove the last remaining "real" policy. For policy creation instructions, see [Create policies in Basic Mobility and Security](m365b-devices-basic-mobility-security-policies-configure#create-policies-in-basic-mobility-and-security).
+    - Assign the last remaining policy to no one or an empty security group as described in the Remove security group assignments from all Basic Mobility and Security device policies section.

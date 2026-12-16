@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/defender-endpoint/prepare-deployment
 read_on: 2026-12-16
 checked_on: 2026-12-16
-etag: "GDo0snIiyBgHXu8eF2D8w4kSDFg="
+etag: "fti+GnMSSxQ4MGzRwh83aLQATcQ="
 last_modified: Mon, 14 Dec 2026 10:09:54 GMT
 learn_updated_at: 2026-12-14T08:35:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/defender-endpoint/prepare-deployment

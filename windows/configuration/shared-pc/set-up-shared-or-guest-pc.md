@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/windows/configuration/shared-pc/set-up-shared-or-guest-pc
 read_on: 2026-12-15
 checked_on: 2026-12-15
-etag: "t5TfimddJ2wY2GhzaaczMTuQbDM="
+etag: "ISBp/cQ2PHMoRUNbPkJjD5xEIKI="
 last_modified: Fri, 04 Dec 2026 06:30:29 GMT
 learn_updated_at: 2024-11-04T18:37:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/windows/configuration/shared-pc/set-up-shared-or-guest-pc
