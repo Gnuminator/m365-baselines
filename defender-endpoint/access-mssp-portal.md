@@ -1,0 +1,35 @@
+---
+source: https://learn.microsoft.com/defender-endpoint/access-mssp-portal
+read_on: 2026-12-16
+checked_on: 2026-12-16
+etag: "1nrJc64FPI0zRugAEdmCyLoKW1Y="
+last_modified: Mon, 14 Dec 2026 13:38:13 GMT
+learn_updated_at: 2026-12-14T08:35:00.0000000Z
+learn_canonical: https://learn.microsoft.com/en-us/defender-endpoint/access-mssp-portal
+sha256: e74c263e06adf3b50688e8cc962d32f44c1c29c1f056af678138701b5731fdc2
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
+---
+# Access the Microsoft Defender XDR MSSP Customer Portal - Microsoft Defender for Endpoint
+
+Important
+
+Some information relates to prereleased product which might be substantially modified before it's commercially released. Microsoft makes no warranties, express or implied, with respect to the information provided here.
+
+Note
+
+The following steps show MSSPs how to find a customer tenant ID and access the tenant-specific Microsoft Defender XDR portal URL.
+
+By default, Managed Security Service Provider (MSSP) customers access their Microsoft Defender XDR tenant through the following URL: `https://security.microsoft.com/`.
+
+MSSPs however, need to use a tenant-specific URL in the following format: `https://security.microsoft.com?tid=customer_tenant_id` to access the MSSP customer portal.
+
+In general, MSSPs need to be added to each of the MSSP customer's Microsoft Entra ID that they intend to manage.
+
+Use the following steps to obtain the MSSP customer tenant ID and then use the tenant ID to access the tenant-specific URL:
+
+1. As an MSSP, sign in to Microsoft Entra ID with your credentials.
+2. Switch directory to the MSSP customer's tenant.
+3. Select **Microsoft Entra ID** &gt; **Properties**. You find the tenant ID in the Tenant ID field.
+4. Access the MSSP customer portal by replacing the `customer_tenant_id` value in the following URL: `https://security.microsoft.com/?tid=customer_tenant_id`.
+5. Access a Unified View for MSSP (Preview) in `https://mto.security.microsoft.com/`

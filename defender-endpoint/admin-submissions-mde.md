@@ -1,0 +1,101 @@
+---
+source: https://learn.microsoft.com/defender-endpoint/admin-submissions-mde
+read_on: 2026-12-16
+checked_on: 2026-12-16
+etag: "Ee2KtHdQK00w/u5AUZCBU1+ZUF4="
+last_modified: Sat, 05 Dec 2026 08:38:36 GMT
+learn_updated_at: 2026-12-05T08:32:00.0000000Z
+learn_canonical: https://learn.microsoft.com/en-us/defender-endpoint/admin-submissions-mde
+sha256: 30db7d5a99f30b80c5dee86aab25cf912002b939cfd4bbaea51fd4dab0d1c9ff
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
+---
+# Submit Files in Microsoft Defender for Endpoint - Microsoft Defender for Endpoint
+
+In Microsoft Defender for Endpoint, administrators can use the unified submissions feature to submit files and file hashes (SHAs) to Microsoft for review. The unified submissions experience is a one-stop shop for submitting emails, URLs, email attachments, and files in one, easy-to-use submission experience. Admins can use the Microsoft Defender portal or the Microsoft Defender for Endpoint Alert page to submit suspicious files.
+
+## What do you need to know before you begin?
+
+The new unified submissions experience is available in subscriptions that include Microsoft Defender XDR or Microsoft Defender for Endpoint Plan 2.
+
+You need to assign permissions before you can perform the procedures in this article. Use one of the following options:
+
+- Microsoft Defender for Endpoint permissions:
+
+    - Submit files / file hashes: *Alerts investigation* or *Manage security settings in Security Center*
+    - View submissions: *View Data - Security operations*
+- Microsoft Defender unified RBAC permissions:
+
+    - Submit files / file hashes: *Alerts (Manage)* or *Core security settings (manage)*
+    - View submissions: *Security data basics (read)*
+
+For more information, see [Use the Submissions page to submit suspected spam, phish, URLs, legitimate email getting blocked, and email attachments to Microsoft](/en-us/defender-office-365/submissions-admin).
+
+## Submit a file or file hash to Microsoft from the Defender portal
+
+Use the following steps to submit a file or file hash to Microsoft from the **Submissions** page in the Defender portal.
+
+1. In the [Microsoft Defender portal](https://security.microsoft.com), go to **Investigation & response** &gt; **Actions & submissions** &gt; **Submissions**. Or, go directly to the [Submissions page](https://security.microsoft.com/reportsubmission).
+2. On the **Submissions** page, select the **Files** tab.
+3. On the **Files** tab, select ![](media/defender-portal-icon-create.png)**Add new submission**.
+
+    [![Screenshot showing the Submissions page with the Add new submission link.](/en-us/defender/media/unified-admin-submission-new.png)](/en-us/defender/media/unified-admin-submission-new.png#lightbox)
+4. In the **Submit items to Microsoft for review** pane that opens, from the **Select the submission type** dropdown list, select **Files** or **File hash**.
+
+    - If you selected **Files**, configure the following options:
+
+        - Select **Browse files**. In the dialog that opens, find and select the file, and then select **Open**. Repeat this step as many times as necessary. To remove an entry from the flyout pane, select ![](media/defender-portal-icon-close.png) next to the entry.
+
+            - The maximum total size of all files is 500 MB.
+            - Use the password 'infected' to encrypt archive files.
+        - **The file should have been categorized as**: Select one of the following values:
+
+            - **Malware** (false negative)
+            - **Unwanted software**
+            - **Clean** (false positive)
+        - **Choose the priority**: Select one of the following values:
+
+            - **Low - bulk file or file hash submission**
+            - **Medium - standard submission**
+            - **High - needs immediate attention** (max three per day)
+        - **Notes for Microsoft (optional)**: Enter an optional note.
+        - **Share feedback and relevant content with Microsoft**: Read the privacy statement and then select this option.
+
+        ![Screenshot showing the Submit items to Microsoft for review pane.](/en-us/defender/media/unified-admin-submission-file.png)
+    - If you selected **File hash**, configure the following options:
+
+        - In the empty box, enter the file hash value, for example, `AA11BB22CC33DD44EE55FF66AA77BB88CC99DD00BB22CC33DD44EE55FF66AA77`. Then select **Enter** key. Repeat this step as many times as necessary. To remove an entry from the flyout pane, select ![](media/defender-portal-icon-close.png) next to the entry.
+        - **The file should have been categorized as**: Select one of the following values:
+
+            - **Malware** (false negative)
+            - **Unwanted software**
+            - **Clean** (false positive)
+        - **Notes for Microsoft (optional)**: Enter an optional note.
+        - **Share feedback and relevant content with Microsoft**: Read the privacy statement and then select this option.
+
+        ![Screenshot showing the Submit items to Microsoft for review pane with a file hash.](/en-us/defender/media/unified-admin-submission-file-hash.png)
+5. When you finish in the **Submit items to Microsoft for review** flyout pane, select **Submit**.
+
+Back on the **Files** tab of the **Submissions** page, the submission is shown.
+
+To view the details of the submission, select the submission by clicking anywhere in the row other than the checkbox next to the **Submission name**. The details of the submission are in the details pane that opens.
+
+## Report items to Microsoft from the Alerts page in the Defender portal
+
+Use the following steps to report items to Microsoft from the Alerts page in the Defender portal.
+
+1. In the [Microsoft Defender portal](https://security.microsoft.com), go to **Investigation & response** &gt; **Incidents & alerts** &gt; **Alerts**. Or, go directly to the [Alerts page](https://security.microsoft.com/alerts).
+2. On the **Alerts** page, find the alert that contains the file you want to report. For example, you can select ![](media/defender-portal-icon-filter.png)**Filter**, and then select **Service/detection sources** &gt; **Microsoft Defender for Endpoint**.
+3. Select the alert from the list by clicking anywhere in the row other than the checkbox next to the **Alert name** value.
+4. In the details pane that opens, select ![](media/defender-portal-icon-more-actions.png) &gt; **Submit items to Microsoft for review**.
+
+    ![Screenshot showing the Submit items to Microsoft for review pane for items from an alerts queue.](/en-us/defender/media/unified-admin-submission-alerts-queue.png)
+5. The options that are available in the **Submit items to Microsoft for review** pane that opens are the same as described in Submit a file or file hash to Microsoft from the Defender portal.
+
+    The only difference is an **Include alert story** option that you can select to attach a JSON file that helps Microsoft investigate the submission.
+
+    ![Screenshot showing how to specify a submission type and fill in required fields.](/en-us/defender/media/unified-admin-submission-alert-queue-flyout.png)
+
+    When you finish in the **Submit items to Microsoft for review** flyout pane, select **Submit**.
+
+The submission is available on the **Files** tab of the [Submissions page](https://security.microsoft.com/reportsubmission?viewid=file).

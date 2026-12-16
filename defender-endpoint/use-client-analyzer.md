@@ -1,0 +1,50 @@
+---
+source: https://learn.microsoft.com/defender-endpoint/use-client-analyzer
+read_on: 2026-12-16
+checked_on: 2026-12-16
+etag: "9njJGHeyymLywsT+4wHxgV/O/GE="
+last_modified: Sat, 05 Dec 2026 09:22:35 GMT
+learn_updated_at: 2026-12-05T08:32:00.0000000Z
+learn_canonical: https://learn.microsoft.com/en-us/defender-endpoint/use-client-analyzer
+sha256: 6ff7d148b07fe61f1c0ae4bcd9a4cb1c657079b4aee5c4bc10f7eaf27076967b
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
+---
+# Diagnose Defender for Endpoint issues with Client Analyzer - Microsoft Defender for Endpoint
+
+When you troubleshoot Microsoft Defender for Endpoint, collecting diagnostic data is crucial for problem resolution. Different issues such as performance, connectivity and detection-related concerns, require different telemetry. As a security expert investigating these issues, you can use the [Client Analyzer](overview-client-analyzer) tool to gather data about your organization's Defender for Endpoint issues. With this data, you can troubleshoot your organization's Defender for Endpoint issues, and if needed [work with Microsoft support](contact-support) to resolve them
+
+This article lists different types of issues and how to collect data for them using the Client Analyzer tool. The tool's flags are listed in [Data collection for advanced troubleshooting on Windows](data-collection-analyzer).
+
+## Categorize your issue
+
+Use the categories listed in the table to identify the type of issue you're experiencing. Run the Client Analyzer tool with the appropriate flags when collecting data.
+
+| Issue | Description and examples | Flags |
+| --- | --- | --- |
+| Issues that can't be reproduced | Issues that occur sporadically or are triggered by automated processes and can't be reproduced. This includes problems related to scheduled tasks such as automatic updates and scans, and Attack Surface Reduction (ASR) rules triggered unpredictably. | Run without flags |
+| Performance issues that can be reproduced | Includes high CPU usage, memory consumption problems, and slow response times. | `-a` and `-v` |
+| General | On-demand scans, manual updates, sense portal and alert issues, Attack Surface Reduction (ASR) issues that can be triggered on command, and app compatibility problems. | `-e` and `-v` |
+| Hanging systems | Unresponsive systems and freezes. Require advanced debugging techniques including memory dumps and crash analysis. | `-z` |
+| Compatibility | Issues with third-party applications, other security solutions, system software, performance problems, and functional issues. | `-c`, `-e` and `-v` |
+| Controlled Folder Access (CFA) | Include blocked applications, unexpected access permissions, and issues related to protected folders configuration. | Reproducible: `-cfa`, `-e` and `-v` Nonreproducible: `-cfa` |
+| Data Loss Prevention (DLP) | Include policy enforcement problems, content detection false positives and negatives, and DLP client health and connectivity issues. | Reproducible: `-e`, `-t` and `-v` Nonreproducible: `-t` |
+| Indicator | Include problems with URLs, domains, IP addresses, files, and certificates that aren't enforced as expected. | URL, IP, domain in first-party browser: `-a`, `-i` and `-v` File indicator: `-v` |
+| Web Content Filtering (WCF) | Unenforced WCF policy when accessing web content using first and third party browsers. | `-a`, `-i` and `-v` |
+| Network protection | Network protection doesn't trigger configured policies when URLs, domains, and IPs are accessed through third-party browsers. | `-i` and `-v` |
+
+## Run the Client Analyzer tool
+
+Follow the steps in this section to collect data for the issues you've identified. Use the appropriate flags when needed. If you have scenarios that involve both working and nonworking conditions, collect separate log packages for each scenario and clearly label each collection. The comparison helps identify the differences that cause the performance issue.
+
+1. Start log collection running:
+
+    ```powershell
+
+    MDEClientAnalyzer.cmd
+
+    ```
+
+    If you used a flag that includes a timespan, such as `-a`, `-e`, or `-v`, you're asked to specify the duration of the log collection.
+2. Once the log collection starts, reproduce the issue so that the issue's data is captured while the logs are being collected.
+3. To stop the log collection press Press `q`.
