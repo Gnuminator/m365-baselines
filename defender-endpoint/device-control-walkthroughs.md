@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/defender-endpoint/device-control-walkthroughs
 read_on: 2026-12-16
 checked_on: 2026-12-16
-etag: "HGC8pCuh0JbhV7GECh6RYdllAhE="
+etag: "C2XD12R/48pbfs9PLL3SFHUFeVQ="
 last_modified: Mon, 14 Dec 2026 13:38:48 GMT
 learn_updated_at: 2026-12-14T08:35:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/defender-endpoint/device-control-walkthroughs

@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/defender-endpoint/manage-protection-updates-microsoft-defender-antivirus
 read_on: 2026-12-16
 checked_on: 2026-12-16
-etag: "C6p/ra6SV18kX6lthOMTAVfMa1M="
+etag: "rIWYh6AhGPulpObop+mEBpcnOmo="
 last_modified: Fri, 04 Dec 2026 03:32:28 GMT
 learn_updated_at: 2026-11-17T23:36:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/defender-endpoint/manage-protection-updates-microsoft-defender-antivirus

@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/purview/retention-regulatory-requirements
 read_on: 2026-12-16
 checked_on: 2026-12-16
-etag: "SKyWeoFToDgGWvujcZ/itWtV5nQ="
+etag: "IpExQZZVL40ZCEesT+27eOO2djc="
 last_modified: Wed, 09 Dec 2026 06:50:29 GMT
 learn_updated_at: 2026-12-08T23:32:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/purview/retention-regulatory-requirements

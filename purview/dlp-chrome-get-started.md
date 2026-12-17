@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/purview/dlp-chrome-get-started
 read_on: 2026-12-15
 checked_on: 2026-12-15
-etag: "hlFAswp5zQ2sIE73OH6o7uYVkDw="
+etag: "SUZgzwgUZ9LOJRQuMnFu2eF8AJw="
 last_modified: Tue, 08 Dec 2026 23:58:25 GMT
 learn_updated_at: 2026-12-08T23:32:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/purview/dlp-chrome-get-started

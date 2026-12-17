@@ -2,8 +2,8 @@
 source: https://learn.microsoft.com/compliance/regulatory/offering-ferpa
 read_on: 2026-12-15
 checked_on: 2026-12-15
-etag: "der2SE4U7AJGE5u0/ZJUNWWpYjU="
-last_modified: Fri, 04 Dec 2026 21:50:22 GMT
+etag: "tL5j0HNDn4iAcnlgjZttaYyWBOQ="
+last_modified: Wed, 16 Dec 2026 10:02:42 GMT
 learn_updated_at: 2026-06-02T17:32:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/compliance/regulatory/offering-ferpa
 sha256: a41c870e6e09bde0a405251b6176a4108fa9d6aee17c555abb209bb7666f91d9

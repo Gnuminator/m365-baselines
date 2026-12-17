@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/entra/identity/saas-apps/slack-tutorial
 read_on: 2026-12-15
 checked_on: 2026-12-15
-etag: "vN1DN7iR4RnIty4QldHZMDz/DFA="
+etag: "PaLQK/um7/jQbZKDIrzZGZ+wL3Q="
 last_modified: Sat, 05 Dec 2026 09:50:21 GMT
 learn_updated_at: 2026-06-19T12:41:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/saas-apps/slack-tutorial

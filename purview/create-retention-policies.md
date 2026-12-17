@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/purview/create-retention-policies
 read_on: 2026-12-15
 checked_on: 2026-12-15
-etag: "XmO807Um0AGTsb9M9UvAiFhwCb8="
+etag: "TfAr+WL7xo9+4CGY0Yihg4WYKcQ="
 last_modified: Tue, 08 Dec 2026 23:44:47 GMT
 learn_updated_at: 2026-12-08T23:32:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/purview/create-retention-policies

@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/windows/configuration/taskbar
 read_on: 2026-12-15
 checked_on: 2026-12-15
-etag: "5A7llAT0kCQvfMwuxzbkmB8ItxM="
+etag: "xO1Gh3EQMVaFQhzZ1zy6f6frENI="
 last_modified: Fri, 04 Dec 2026 04:20:47 GMT
 learn_updated_at: 2025-04-25T17:02:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/windows/configuration/taskbar/

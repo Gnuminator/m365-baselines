@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/defender-xdr/microsoft-365-security-center-mde
 read_on: 2026-12-15
 checked_on: 2026-12-15
-etag: "s6Vtim5OGi3O4SJmlPFnXOHJp2k="
+etag: "+dnOC6FenVq2Nbv4xkfBVXvwprM="
 last_modified: Sat, 05 Dec 2026 09:23:57 GMT
 learn_updated_at: 2026-12-05T08:32:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/defender-xdr/microsoft-365-security-center-mde

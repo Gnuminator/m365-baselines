@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/intune/solutions/education/tutorial-school-deployment/ref-common-settings
 read_on: 2026-12-16
 checked_on: 2026-12-16
-etag: "1CNNIbCkaeFnR62EIk8GdOiineI="
+etag: "FFb+pV0805lWJZQWTdjZP1Dzk1o="
 last_modified: Fri, 04 Dec 2026 08:40:47 GMT
 learn_updated_at: 2026-11-12T23:35:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/solutions/education/tutorial-school-deployment/ref-common-settings

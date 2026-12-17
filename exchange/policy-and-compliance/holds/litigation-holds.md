@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/exchange/policy-and-compliance/holds/litigation-holds
 read_on: 2026-12-16
 checked_on: 2026-12-16
-etag: "b6Gsv1XYIy8i3ihAwWvgpr6NYjc="
+etag: "Q364XUMiGP3nSX72dV8bymDMg3w="
 last_modified: Wed, 09 Dec 2026 22:29:25 GMT
 learn_updated_at: 2026-12-09T21:29:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/exchange/policy-and-compliance/holds/litigation-holds

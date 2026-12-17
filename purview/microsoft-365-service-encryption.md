@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/purview/microsoft-365-service-encryption
 read_on: 2026-12-16
 checked_on: 2026-12-16
-etag: "OdPpfrGZmagFKEkhDRA5QOnmTuE="
+etag: "zwd2QIEV6c5N316GGRGbbetfi3Y="
 last_modified: Wed, 09 Dec 2026 02:26:35 GMT
 learn_updated_at: 2026-12-08T23:32:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/purview/microsoft-365-service-encryption

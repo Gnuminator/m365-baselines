@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/purview/purview-fast-track-setup-guides
 read_on: 2026-12-16
 checked_on: 2026-12-16
-etag: "aQ2ppJphawD3/HkooP+TNnHhYFg="
+etag: "6Ta0VtFSyeUaFjrjFFPN2jc6s9g="
 last_modified: Wed, 09 Dec 2026 06:50:19 GMT
 learn_updated_at: 2026-12-08T23:32:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/purview/purview-fast-track-setup-guides

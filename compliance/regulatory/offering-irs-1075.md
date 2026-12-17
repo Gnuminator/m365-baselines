@@ -2,8 +2,8 @@
 source: https://learn.microsoft.com/compliance/regulatory/offering-irs-1075
 read_on: 2026-12-15
 checked_on: 2026-12-15
-etag: "KHrjCB8Wf+jHBi61B1SzjyB45l0="
-last_modified: Sat, 05 Dec 2026 08:23:24 GMT
+etag: "etvovOFNZ9WdkraI0WPY7in9dMk="
+last_modified: Thu, 17 Dec 2026 01:02:20 GMT
 learn_updated_at: 2026-09-11T17:32:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/compliance/regulatory/offering-irs-1075
 sha256: abc290b8446d7b22226fc8be56eea974eeeae6ff2e1015d891dda309b0f41bc7

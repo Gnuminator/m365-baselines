@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/defender-endpoint/evaluate-microsoft-defender-antivirus
 read_on: 2026-12-16
 checked_on: 2026-12-16
-etag: "Dz7/k4ENSHudBcvuw5EAs/HIXfI="
+etag: "85OJB56+mYEe9v9/XSLRIQrmRoU="
 last_modified: Sat, 05 Dec 2026 09:21:57 GMT
 learn_updated_at: 2026-12-05T08:32:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/defender-endpoint/evaluate-microsoft-defender-antivirus

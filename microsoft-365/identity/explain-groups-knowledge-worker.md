@@ -1,0 +1,47 @@
+---
+source: https://learn.microsoft.com/microsoft-365/identity/explain-groups-knowledge-worker
+read_on: 2026-12-17
+checked_on: 2026-12-17
+etag: "uqHb1RYYFxanWE8Zc2KK9Xr1m0Y="
+last_modified: Tue, 15 Dec 2026 18:51:55 GMT
+learn_updated_at: 2026-12-15T17:18:00.0000000Z
+learn_canonical: https://learn.microsoft.com/en-us/microsoft-365/identity/explain-groups-knowledge-worker?view=o365-worldwide
+sha256: dc3ed6c4a8292237a776b170f124d1832e3803365a4ff209a9953b815897b793
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
+---
+# Explaining Microsoft 365 Groups to your users
+
+Microsoft 365 Groups allow you to set up a collection of resources to share, including a shared mailbox and calendar, a SharePoint site with a OneNote notebook, and a Microsoft Planner among others. Microsoft Teams can also be included when you create a group, or it can be added later. Permissions groups resources are managed via the group.
+
+Groups can be created by creating any of the shared resources. Creating a group in Outlook yields the same result as creating a group-connected SharePoint team site or a plan in Planner. If your users are new to Microsoft 365 Groups, they may not realize this. This can lead to confusion for your users and the possibility of creating duplicate resources. (For examples, someone might create a SharePoint site for document collaboration and later create a separate instance of Planner, not realizing Planner was already available as part of the group.)
+
+Because groups can be created in several ways, we recommend training your users to use the method that fits your organization the best:
+
+- If your organization does most of its communication using email, instruct your users to create groups in Outlook.
+- If your organization heavily uses SharePoint or is migrating from SharePoint on-premises, instruct your users to create SharePoint team sites for collaboration.
+- If your organization has deployed Teams, instruct your users to create a team when they need a collaboration space.
+
+If you train your users to always use the group creation method that most aligns with their way of working when they need a space to collaborate with others, you can help avoid confusion and duplication of resources. As users become more experienced, they will understand better the collection of services that come with a group and that different creation methods lead to the same result.
+
+You can use the [Microsoft 365 Groups for Business User - PowerPoint template](https://www.microsoft.com/download/details.aspx?id=102396) as a starting point for training presentations for your users.
+
+## How to think about and organize groups
+
+Your users can communicate most effectively with each other by understanding where and when to use groups.
+
+### Inner loop - Teams
+
+Your inner loop includes people you work with regularly. With your inner loop, you'll need to **run effective meetings and projects**. With Teams, you can leverage teams features like a shared calendar, meetings, channels, and chats to coordinate with your closest collaborators.
+
+### Outer loop - Viva Engage
+
+Your outer loop includes people that you connect with across your org, but don't necessarily work closely with. With your outer loop, you'll need to **inform and engage employees and coworkers**. Viva Engage provides public communities where you can share best practices, share files, and crowdsource ideas.
+
+### Outlook, SharePoint, and Stream
+
+**Outlook** - Use email groups to target communications to specific groups.
+
+**SharePoint** - Use SharePoint sites to share and collaborate on content with specific groups.
+
+**Stream** - Use Stream to share video and live events with specific groups.

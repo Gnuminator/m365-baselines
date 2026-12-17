@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/defender-endpoint/mtd
 read_on: 2026-12-16
 checked_on: 2026-12-16
-etag: "4EGs3ze3t8b+54orbQFnSMYgiJI="
+etag: "kaj5U019rzRGJRE/MOLA2a5U9jY="
 last_modified: Mon, 14 Dec 2026 10:30:18 GMT
 learn_updated_at: 2026-12-14T08:35:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/defender-endpoint/mtd

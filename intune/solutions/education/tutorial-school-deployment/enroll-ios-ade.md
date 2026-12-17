@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/intune/solutions/education/tutorial-school-deployment/enroll-ios-ade
 read_on: 2026-12-16
 checked_on: 2026-12-16
-etag: "x0Ao0Fb+RtBvQpsyXyGIG9QU8/o="
+etag: "ya2LT06/D7aqgZVKh/xV8U4N+i4="
 last_modified: Fri, 04 Dec 2026 08:40:16 GMT
 learn_updated_at: 2026-11-12T23:35:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/solutions/education/tutorial-school-deployment/enroll-ios-ade

@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/entra/verified-id/idv-partners
 read_on: 2026-12-15
 checked_on: 2026-12-15
-etag: "47wfUO3ztOlbAXwAYDmMDWPtvus="
+etag: "DD9RjahdY57yGJPSe0PgOrexBSg="
 last_modified: Sat, 05 Dec 2026 10:05:06 GMT
 learn_updated_at: 2026-11-17T08:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/verified-id/idv-partners

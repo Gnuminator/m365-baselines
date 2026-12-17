@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/intune/solutions/education/tutorial-school-deployment/ref-update-settings-windows
 read_on: 2026-12-16
 checked_on: 2026-12-16
-etag: "97993sU428YBpJLzk4H/D6T65YE="
+etag: "RYjY/t6lUJjzR+RTfXhRc4xGDkE="
 last_modified: Fri, 04 Dec 2026 08:41:09 GMT
 learn_updated_at: 2026-06-22T22:36:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/solutions/education/tutorial-school-deployment/ref-update-settings-windows

@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/defender-endpoint/configure-conditional-access
 read_on: 2026-12-16
 checked_on: 2026-12-16
-etag: "3bVdI+MFDV/EZ05AT9a7xs9LAcQ="
+etag: "mTu44fepf5OoP9FI4tLXFdtTPiE="
 last_modified: Sat, 05 Dec 2026 09:16:13 GMT
 learn_updated_at: 2026-12-05T08:32:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/defender-endpoint/configure-conditional-access

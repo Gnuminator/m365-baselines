@@ -2,8 +2,8 @@
 source: https://learn.microsoft.com/compliance/regulatory/offering-sec-docs
 read_on: 2026-12-15
 checked_on: 2026-12-15
-etag: "LJCb2cq/rOM5F7iUWHTL8axK2NE="
-last_modified: Sat, 05 Dec 2026 08:23:29 GMT
+etag: "uivwAWLxWusMbKUL1AUpwBzroTc="
+last_modified: Wed, 16 Dec 2026 07:38:19 GMT
 learn_updated_at: 2026-06-02T17:32:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/compliance/regulatory/offering-sec-docs
 sha256: a905dd3b89519444c527fc5b3eb4c0eca82314179cea487f1ca85103c28d3dd7

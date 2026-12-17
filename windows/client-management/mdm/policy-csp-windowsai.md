@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/windows/client-management/mdm/policy-csp-windowsai
 read_on: 2026-12-15
 checked_on: 2026-12-15
-etag: "k1Yeo7bwvXCZ6Dw45SdWRN5SJqs="
+etag: "oH47eCEVCeQHdbt+cnV+Y7lXnkg="
 last_modified: Fri, 04 Dec 2026 05:38:36 GMT
 learn_updated_at: 2026-10-23T02:47:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/windows/client-management/mdm/policy-csp-windowsai

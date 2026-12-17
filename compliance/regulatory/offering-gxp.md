@@ -2,8 +2,8 @@
 source: https://learn.microsoft.com/compliance/regulatory/offering-gxp
 read_on: 2026-12-15
 checked_on: 2026-12-15
-etag: "Q3Knh/n7LjPwiOip55Sp1aHLXdk="
-last_modified: Fri, 04 Dec 2026 19:35:12 GMT
+etag: "G06A2LM1+RApda3yxHT37b1SwSo="
+last_modified: Wed, 16 Dec 2026 14:50:10 GMT
 learn_updated_at: 2026-06-02T17:32:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/compliance/regulatory/offering-gxp
 sha256: 3004285473aec8e89de373ffa67d61a5cfc3e119a40ce9b8ed502ff579a362ab

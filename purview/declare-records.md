@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/purview/declare-records
 read_on: 2026-12-15
 checked_on: 2026-12-15
-etag: "gHuqgyQqD+ufimv/pRF8D4QHpsc="
+etag: "qBNhMkWUBGkhI9eWSOcxUm3sDCU="
 last_modified: Wed, 09 Dec 2026 00:10:05 GMT
 learn_updated_at: 2026-12-08T23:32:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/purview/declare-records

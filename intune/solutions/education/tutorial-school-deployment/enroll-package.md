@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/intune/solutions/education/tutorial-school-deployment/enroll-package
 read_on: 2026-12-16
 checked_on: 2026-12-16
-etag: "6Aw1IwXFZlh5G2Q7ylD0+W91Csw="
+etag: "3uNGZhMeoyMT5fde3c2cqyvHZsk="
 last_modified: Fri, 04 Dec 2026 08:40:16 GMT
 learn_updated_at: 2026-11-11T08:32:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/solutions/education/tutorial-school-deployment/enroll-package

@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/defender-endpoint/linux-updates
 read_on: 2026-12-16
 checked_on: 2026-12-16
-etag: "1GflR7zdILm6uQ2ql0YAff/vw0w="
+etag: "YUdA4p+bUZOX6KjGq7y8m3smn3k="
 last_modified: Mon, 14 Dec 2026 11:22:08 GMT
 learn_updated_at: 2026-12-14T08:35:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/defender-endpoint/linux-updates

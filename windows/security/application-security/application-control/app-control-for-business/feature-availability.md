@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/windows/security/application-security/application-control/app-control-for-business/feature-availability
 read_on: 2026-12-15
 checked_on: 2026-12-15
-etag: "I8lQE5mqD/K1a5pRCG0k/dzxsL0="
+etag: "xDsxS0k+S3RNrauFTGtpN2cc/9w="
 last_modified: Fri, 04 Dec 2026 02:33:02 GMT
 learn_updated_at: 2026-04-28T18:05:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/windows/security/application-security/application-control/app-control-for-business/feature-availability

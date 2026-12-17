@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/defender-office-365/anti-phishing-policies-eop-configure
 read_on: 2026-12-15
 checked_on: 2026-12-15
-etag: "icUCPlbZzkDT1t4dlaiZYPQfkEE="
+etag: "RtEW8LhUWusg7ilzeEi/EHRjW30="
 last_modified: Sat, 05 Dec 2026 09:22:54 GMT
 learn_updated_at: 2026-12-05T08:32:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/defender-office-365/anti-phishing-policies-eop-configure

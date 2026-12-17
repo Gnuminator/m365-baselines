@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/windows/client-management/mdm/policy-csp-deliveryoptimization
 read_on: 2026-12-14
 checked_on: 2026-12-14
-etag: "+7BfA1HyCMw5aRwDj32RoNOVdyI="
+etag: "gNQcFf8ZMtL6t7xtZpmO22XnrMQ="
 last_modified: Fri, 04 Dec 2026 05:48:16 GMT
 learn_updated_at: 2026-10-23T02:47:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/windows/client-management/mdm/policy-csp-deliveryoptimization

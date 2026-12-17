@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/windows/deployment
 read_on: 2026-12-15
 checked_on: 2026-12-15
-etag: "j1iqmnrHfKVUSnHjvAdsdYrkbHo="
+etag: "an7tIbQXGiTNYtoeSk/cBo3i9gU="
 last_modified: Fri, 04 Dec 2026 05:57:09 GMT
 learn_updated_at: 2026-08-07T17:47:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/windows/deployment/

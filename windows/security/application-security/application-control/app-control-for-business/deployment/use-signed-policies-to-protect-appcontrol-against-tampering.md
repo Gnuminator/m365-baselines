@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/windows/security/application-security/application-control/app-control-for-business/deployment/use-signed-policies-to-protect-appcontrol-against-tampering
 read_on: 2026-12-15
 checked_on: 2026-12-15
-etag: "lkkApMRVP+F1exps714X3MLr9bg="
+etag: "hi4GbURl0w67jDwQqbXCtTQhRJw="
 last_modified: Fri, 04 Dec 2026 03:27:02 GMT
 learn_updated_at: 2025-02-24T23:46:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/windows/security/application-security/application-control/app-control-for-business/deployment/use-signed-policies-to-protect-appcontrol-against-tampering

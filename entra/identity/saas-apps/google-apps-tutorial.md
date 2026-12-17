@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/entra/identity/saas-apps/google-apps-tutorial
 read_on: 2026-12-15
 checked_on: 2026-12-15
-etag: "vlm9SDlmLEw4pmI57AL1QvNFtJU="
+etag: "sQ3JZ66G0x9y/oIvwhMMij5rWII="
 last_modified: Sat, 05 Dec 2026 09:56:20 GMT
 learn_updated_at: 2026-06-15T17:40:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/saas-apps/google-apps-tutorial

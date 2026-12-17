@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/windows/configuration/taskbar/policy-settings
 read_on: 2026-12-15
 checked_on: 2026-12-15
-etag: "+5NZnsUlMOXTQsL/0DafMtyZi9E="
+etag: "hKAljIwWUvRnoQ6e91wsc1Ln78o="
 last_modified: Fri, 04 Dec 2026 03:07:54 GMT
 learn_updated_at: 2025-04-25T17:02:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/windows/configuration/taskbar/policy-settings

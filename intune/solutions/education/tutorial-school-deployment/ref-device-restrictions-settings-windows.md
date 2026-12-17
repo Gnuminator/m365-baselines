@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/intune/solutions/education/tutorial-school-deployment/ref-device-restrictions-settings-windows
 read_on: 2026-12-16
 checked_on: 2026-12-16
-etag: "d1NqWLO3bxtwDp+5+DrqmJXeUuw="
+etag: "Hfxu02vqg2xuTESLogpeEJy1H2g="
 last_modified: Fri, 04 Dec 2026 08:30:11 GMT
 learn_updated_at: 2026-11-12T23:35:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/solutions/education/tutorial-school-deployment/ref-device-restrictions-settings-windows
