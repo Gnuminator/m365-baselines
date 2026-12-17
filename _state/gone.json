@@ -93,6 +93,8 @@
  "https://learn.microsoft.com/intune/device-updates/apple/includes/apple-mdm-updates-deprecation": "2026-12-15",
  "https://learn.microsoft.com/intune/user-help/what-info-can-your-organization-see-android-work-profile": "2026-12-14",
  "https://learn.microsoft.com/intune/user-help/what-your-organization-can-see-android-work-profile": "2026-12-14",
+ "https://learn.microsoft.com/microsoft-365/solutions/manage-devices-with-intune-configuration-profiles": "2026-12-17",
+ "https://learn.microsoft.com/microsoft-365/solutions/manage-devices-with-intune-monitor-risk": "2026-12-17",
  "https://learn.microsoft.com/purview/ediscovery-search-for-activities": "2026-12-14",
  "https://learn.microsoft.com/sentinel/add-advanced-conditions-to-automation-rules": "2026-12-12",
  "https://learn.microsoft.com/sentinel/add-entity-to-threat-intelligence": "2026-12-12",

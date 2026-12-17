@@ -2,8 +2,8 @@
 source: https://learn.microsoft.com/azure/azure-monitor/logs/data-retention-configure
 read_on: 2026-12-15
 checked_on: 2026-12-15
-etag: "RU7QxKtd29dQrlwdX7Z4vvL9GkM="
-last_modified: Mon, 14 Dec 2026 18:05:53 GMT
+etag: "zkMcfGFUMwTybW6zjiAsGzN/1FY="
+last_modified: Wed, 16 Dec 2026 07:08:36 GMT
 learn_updated_at: 2026-12-11T23:12:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/azure/azure-monitor/logs/data-retention-configure
 sha256: ad8154fdc3ce5e7d5b5694db12033331dca9b6b9b70fa5aa43a19734862809ce

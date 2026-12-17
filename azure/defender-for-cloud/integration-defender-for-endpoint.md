@@ -1,0 +1,112 @@
+---
+source: https://learn.microsoft.com/azure/defender-for-cloud/integration-defender-for-endpoint
+read_on: 2026-12-17
+checked_on: 2026-12-17
+etag: "ZhUF5xi9UVBDS1mMuLaWYE7b/9g="
+last_modified: Mon, 14 Dec 2026 23:38:50 GMT
+learn_updated_at: 2026-12-14T23:35:00.0000000Z
+learn_canonical: https://learn.microsoft.com/en-us/azure/defender-for-cloud/integration-defender-for-endpoint
+sha256: e0198d3e072de6e3df771d8e5f6fa34d2a066b6dff7da79c13eb8de30beac68a
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
+---
+# Defender for Endpoint protection in Defender for Servers - Microsoft Defender for Cloud
+
+Defender for Servers P1 and P2 include Microsoft Defender for Endpoint Plan 2 capabilities for [servers running supported operating systems](support-matrix-defender-for-servers#operating-system-eligibility-for-mde-provisioning). If a covered server already has Defender for Endpoint Plan 1, it receives Plan 2 capabilities through the included Plan 2 entitlement. The **Defender for Endpoint integration** setting controls sensor provisioning and access to MDE data.
+
+- **Licensing**: Defender for Servers is billed per server-hour.
+
+    - If you already have licenses for Microsoft Defender for Endpoint for Servers and also use Defender for Servers, request the billing discount to avoid double billing. For steps, see [Can I get a discount if I already have a Microsoft Defender for Endpoint license?](faq-defender-for-servers#can-i-get-a-discount-if-i-already-have-a-microsoft-defender-for-endpoint-license-).
+- **Sensor provisioning**: When automatic provisioning is enabled, Defender can provision the MDE sensor on [supported server operating systems](support-matrix-defender-for-servers#operating-system-eligibility-for-mde-provisioning). Following the November 2026 billing policy update, Windows workstation operating systems require a separate MDE onboarding method and appropriate licensing. See [workstation guidance](tutorial-enable-servers-plan#workstation-operating-systems) and the [billing policy update](release-notes#defender-for-servers-changes-to-automatic-provisioning-following-the-new-billing-policy).
+- **Endpoint data**: MDE alerts and vulnerability data are available in Defender. You can open the Defender portal for detailed alert information and context.
+
+## Security capabilities
+
+Defender uses Defender for Endpoint and Defender Vulnerability Management capabilities for servers covered by the plan.
+
+- **Vulnerability management**: Provided by [Defender Vulnerability Management](/en-us/defender-vulnerability-management/defender-vulnerability-management).
+
+    - Features include an [inventory of known software](/en-us/defender-vulnerability-management/tvm-software-inventory), [continuous vulnerability assessment and insights](/en-us/defender-vulnerability-management/tvm-weaknesses), [secure score for devices](/en-us/defender-vulnerability-management/tvm-microsoft-secure-score-devices), [prioritized security recommendations](/en-us/defender-vulnerability-management/tvm-security-recommendation), and [vulnerability remediation](/en-us/defender-vulnerability-management/tvm-remediation).
+    - Integration with Defender Vulnerability Management also provides [premium features](/en-us/defender-vulnerability-management/defender-vulnerability-management-capabilities) in Defender for Servers Plan 2.
+- **Attack surface reduction**: Use of [attack surface reduction rules](/en-us/defender-endpoint/attack-surface-reduction) to reduce security exposure.
+- **Next-generation protection** providing [antimalware and antivirus protection](/en-us/defender-endpoint/next-generation-protection).
+- **Endpoint detection and response (EDR)**: EDR [detects, investigates, and responds to advanced threats](/en-us/defender-endpoint/overview-endpoint-detection-response), including [advanced threat hunting](/en-us/defender-xdr/advanced-hunting-overview), and [automatic investigation and remediation capabilities](/en-us/defender-xdr/m365d-autoir).
+- **Threat analytics**. [Get threat intelligence data](/en-us/defender-xdr/threat-analytics) provided by Microsoft threat hunters and security teams, augmented by intelligence provided by partners. Security alerts are generated when Defender for Endpoint identifies attacker tools, techniques, and procedures.
+
+## MDE tenant and data storage
+
+Defender for Endpoint automatically creates a tenant when you use Defender for Cloud to monitor your machines.
+
+Defender for Endpoint stores collected data in the tenant's geo-location as identified during provisioning.
+
+- Customer data, in pseudonymized form, might also be stored in the central storage and processing systems in the United States.
+- After you configure the location, you can't change it.
+- If you have your own license for Defender for Endpoint and need to move your data to another location, [contact Microsoft support](https://portal.azure.com/#blade/Microsoft_Azure_Support/HelpAndSupportBlade/overview) to reset the tenant.
+
+**Platform and agent requirements for Defender for Servers Plan 1:** Deploy the Microsoft Defender for Endpoint agent to access the full set of Plan 1 capabilities. On Linux and other non-Windows servers, Plan 1 capabilities require the Microsoft Defender for Endpoint agent. On Windows servers, attack surface reduction, next-generation protection, centralized configuration and administration, and APIs and integration are available without requiring customers to manually deploy or manage the Microsoft Defender for Endpoint agent.
+
+### Resource discovery and onboarding status
+
+Defender for Cloud can discover machines independently of Microsoft Defender for Endpoint onboarding.
+
+Machines that exist in Azure, Azure Arc–enabled environments, or connected multicloud accounts (AWS, GCP) are identified by Defender for Cloud through its native resource discovery processes. These machines can appear in the Defender for Endpoint device inventory even before the Defender for Endpoint sensor is installed and reporting.
+
+In this state, devices may show Defender for Cloud as the discovery source and a status of **Can be onboarded**, indicating that the machine is known to Defender for Cloud but isn’t yet onboarded to Defender for Endpoint. Onboarding occurs only after the Defender for Endpoint sensor is deployed and successfully reports to the service.
+
+## Extension behavior on machines already onboarded to Defender for Endpoint
+
+When a machine is already onboarded to Microsoft Defender for Endpoint, the Defender for Cloud extension behaves as follows:
+
+| Area | Behavior |
+| --- | --- |
+| Defender for Cloud integration | Ensures the machine's resource identification information is present and up to date for integration with Defender for Cloud. |
+| Proxy configuration | Applies the machine's Azure Arc proxy configuration to Defender for Endpoint. |
+| Defender for Endpoint version | **Windows:** Leaves the existing installation unchanged. **Linux:** Can upgrade the existing installation when automatic updates are enabled (default). |
+| Onboarding and tenant association | Retains the existing onboarding and tenant association without repeating onboarding. |
+| Other | Leaves existing settings, including antivirus mode (active/passive) and antivirus exclusions, unchanged. |
+
+## Move between subscriptions
+
+You can move Defender for Endpoint for servers between subscriptions in the same tenant or between different tenants.
+
+- **Move to a different subscription in the same tenant**: To move your Defender for Endpoint for servers extension to a different subscription in the same tenant, delete either the `MDE.Linux` or `MDE.Windows` extension from the virtual machine. Defender for Cloud will automatically redeploy it.
+- **Move subscriptions between tenants:** If you move your Azure subscription between Azure tenants, some manual preparatory steps are required before Defender for Cloud deploys Defender for Endpoint. For full details, [contact Microsoft support](https://portal.azure.com/#blade/Microsoft_Azure_Support/HelpAndSupportBlade/overview).
+
+## Health status for Defender for Endpoint
+
+Defender for Servers provides visibility to the Defender for Endpoint agents installed on your VMs.
+
+### Prerequisites
+
+You must have either:
+
+- Defender for Servers P2 enabled.  or,
+- Defender cloud security posture management (Defender CSPM) enabled with Defender for Servers Plan 1 enabled.
+
+### Visibility into health issues in Defender for Servers
+
+Defender for Servers provides visibility into two main types of health issues:
+
+- **Installation Issues**: Errors during the agent's installation.
+- **Heartbeat Issues**: Problems where the agent is installed but not reporting correctly.
+
+In some situations, Defender for Endpoint doesn't apply to certain machines, such as when a client operating system is installed. These devices need coverage from a Defender for Endpoint user license, such as Microsoft 365 E5. This status is also shown as described in the last query.
+
+Defender for Servers shows specific error messages for each issue type. These messages explain the problem. When available, you'll also find instructions to fix the issue.
+
+Health status updates every four hours. This ensures the issue reflects the state from the last four hours.
+
+To see Defender for Endpoint health issues, use the security explorer as follows:
+
+- To find all the unhealthy virtual machines (VMs) with the issues mentioned, run the query shown in the following screenshot:
+
+    [![Screenshot of query of unhealthy virtual machines.](media/integration-defender-for-endpoint/unhealthy-virtual-machines-query.png)](media/integration-defender-for-endpoint/unhealthy-virtual-machines-query.png#lightbox)
+- Another way to access this data is shown in the following screenshot:
+
+    [![Screenshot of alternate query of unhealthy virtual machines.](media/integration-defender-for-endpoint/unhealthy-virtual-machines-alternate-query.png)](media/integration-defender-for-endpoint/unhealthy-virtual-machines-query.png#lightbox)
+- To find all the healthy VMs where Defender for Endpoint works correctly, run the query shown in the following screenshot:
+
+    [![Screenshot of query of healthy virtual machines.](media/integration-defender-for-endpoint/healthy-virtual-machines-query.png)](media/integration-defender-for-endpoint/healthy-virtual-machines-query.png#lightbox)
+- To get the list of VMs where Defender for Endpoint isn't applicable, run the query shown in the following screenshot:
+
+    [![Screenshot of query of virtual machines where Defender for Endpoint isn't applicable.](media/integration-defender-for-endpoint/not-applicable-virtual-machines-query.png)](media/integration-defender-for-endpoint/not-applicable-virtual-machines-query.png#lightbox)

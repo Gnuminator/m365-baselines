@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/microsoftteams/collaborate-guests-cross-cloud
 read_on: 2026-12-15
 checked_on: 2026-12-15
-etag: "ON+Z+QtpZS5tbTSrA02HQkc059U="
+etag: "fS5vkX8G2Cq2p8Q2c9h0PgYawYM="
 last_modified: Fri, 04 Dec 2026 07:36:04 GMT
 learn_updated_at: 2026-08-07T05:59:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/microsoftteams/collaborate-guests-cross-cloud
