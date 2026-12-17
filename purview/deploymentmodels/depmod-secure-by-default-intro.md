@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/purview/deploymentmodels/depmod-secure-by-default-intro
 read_on: 2026-12-15
 checked_on: 2026-12-15
-etag: "o/WU/xouYl+mnCAzd5RIgMlBIdw="
+etag: "Jny43wBNuYmSucvQGzL6WYvGd04="
 last_modified: Wed, 09 Dec 2026 06:49:16 GMT
 learn_updated_at: 2026-12-08T23:32:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/purview/deploymentmodels/depmod-secure-by-default-intro

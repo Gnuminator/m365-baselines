@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/windows/client-management/mdm-collect-logs
 read_on: 2026-12-15
 checked_on: 2026-12-15
-etag: "KlqSFrnBoDnb9SckvEcw+yv3c7g="
+etag: "e7v5fcsECqsdWka2J7xsO8G21tc="
 last_modified: Fri, 04 Dec 2026 03:28:15 GMT
 learn_updated_at: 2025-08-04T17:52:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/windows/client-management/mdm-collect-logs

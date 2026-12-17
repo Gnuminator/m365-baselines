@@ -2,8 +2,8 @@
 source: https://learn.microsoft.com/compliance/regulatory/offering-fips-140-2
 read_on: 2026-12-15
 checked_on: 2026-12-15
-etag: "QSJ3Cyz3gMRYPifI63NpR+U3Jck="
-last_modified: Fri, 04 Dec 2026 20:31:14 GMT
+etag: "yUD8/WniAqx5l0FUcCz6oCoWJNs="
+last_modified: Wed, 16 Dec 2026 22:03:57 GMT
 learn_updated_at: 2026-06-02T17:32:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/compliance/regulatory/offering-fips-140-2
 sha256: a2430f8528ffed116fa95fa5e636bc24006038c2a3602dad2ae5b7007026b154

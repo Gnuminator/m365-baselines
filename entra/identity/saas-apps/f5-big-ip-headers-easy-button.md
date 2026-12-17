@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/entra/identity/saas-apps/f5-big-ip-headers-easy-button
 read_on: 2026-12-15
 checked_on: 2026-12-15
-etag: "NgBvc/uYknPIqB5PTiSdkeIq5Yk="
+etag: "zv9DBuIz2QmyZJzmnrwgi0AQQe8="
 last_modified: Sat, 05 Dec 2026 09:56:06 GMT
 learn_updated_at: 2026-06-15T17:40:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/saas-apps/f5-big-ip-headers-easy-button

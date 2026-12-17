@@ -2,8 +2,8 @@
 source: https://learn.microsoft.com/compliance/regulatory/offering-hipaa-hitech
 read_on: 2026-12-15
 checked_on: 2026-12-15
-etag: "hOHhALrm+IdkeIQH7pDy03IDswI="
-last_modified: Fri, 04 Dec 2026 03:11:42 GMT
+etag: "6jT5+sxknYnIPQ9swRxQ0Ss2qrE="
+last_modified: Wed, 16 Dec 2026 07:35:46 GMT
 learn_updated_at: 2026-09-11T17:32:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/compliance/regulatory/offering-hipaa-hitech
 sha256: 06aee4b3455b6fef70db0da527fbc859d8cbe4bea5c362f5d9731f0983b602a6

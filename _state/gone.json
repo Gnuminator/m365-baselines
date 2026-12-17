@@ -1,6 +1,7 @@
 {
  "https://learn.microsoft.com/autopilot/includes/computer-account-limit": "2026-12-15",
  "https://learn.microsoft.com/autopilot/includes/intune-connector": "2026-12-15",
+ "https://learn.microsoft.com/azure/active-directory/app-proxy/application-proxy-configure-single-sign-on-with-kcd": "2026-12-16",
  "https://learn.microsoft.com/azure/sentinel/datalake/kql-notebooks": "2026-12-12",
  "https://learn.microsoft.com/azure/sentinel/includes/data-connector-agent-deprecation": "2026-12-12",
  "https://learn.microsoft.com/azure/sentinel/includes/sap-agentless-prerequisites": "2026-12-12",

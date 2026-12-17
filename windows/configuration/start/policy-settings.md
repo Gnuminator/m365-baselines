@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/windows/configuration/start/policy-settings
 read_on: 2026-12-15
 checked_on: 2026-12-15
-etag: "sHk4HdrlKmeZSlh8lnJBGDofE5A="
+etag: "QgXGRWJ8n+IfqeltqIC9l0fsk7A="
 last_modified: Fri, 04 Dec 2026 02:47:19 GMT
 learn_updated_at: 2026-02-12T04:17:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/windows/configuration/start/policy-settings

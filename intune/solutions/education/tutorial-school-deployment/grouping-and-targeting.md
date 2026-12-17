@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/intune/solutions/education/tutorial-school-deployment/grouping-and-targeting
 read_on: 2026-12-16
 checked_on: 2026-12-16
-etag: "ywlATgYqobiV5tlshcXdOh27fbU="
+etag: "30XadX7eubFKARjSyDA6UYrAm8w="
 last_modified: Fri, 04 Dec 2026 08:40:17 GMT
 learn_updated_at: 2026-07-24T22:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/solutions/education/tutorial-school-deployment/grouping-and-targeting

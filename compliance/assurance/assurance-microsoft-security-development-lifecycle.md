@@ -2,8 +2,8 @@
 source: https://learn.microsoft.com/compliance/assurance/assurance-microsoft-security-development-lifecycle
 read_on: 2026-12-15
 checked_on: 2026-12-15
-etag: "miT6xsmEk1mEhiMUZLaoeoPEqGo="
-last_modified: Fri, 04 Dec 2026 07:55:55 GMT
+etag: "NdTW/F6NBHoerxgc/WMP35kPKCU="
+last_modified: Wed, 16 Dec 2026 07:39:06 GMT
 learn_updated_at: 2026-01-27T23:31:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/compliance/assurance/assurance-microsoft-security-development-lifecycle
 sha256: 7ad5dc5cae644fc599cd68310c1e1a43f55fe8fc53f9b873d3c0a1ae73b0059a

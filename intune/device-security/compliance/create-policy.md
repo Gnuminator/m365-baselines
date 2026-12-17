@@ -1,12 +1,12 @@
 ---
 source: https://learn.microsoft.com/intune/device-security/compliance/create-policy
-read_on: 2026-12-12
-checked_on: 2026-12-12
-etag: "oA1CkZZuJo5NblyrDm1d85oCNKg="
-last_modified: Fri, 04 Dec 2026 04:39:24 GMT
-learn_updated_at: 2026-11-15T18:35:00.0000000Z
+read_on: 2026-12-16
+checked_on: 2026-12-16
+etag: "qFCeCiAGUTkvGyHfGPbKgkFAsZk="
+last_modified: Wed, 16 Dec 2026 19:24:10 GMT
+learn_updated_at: 2026-12-16T18:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/device-security/compliance/create-policy
-sha256: cc60226018bbed79e4f160368a9a623ab095728cb947b812c060634a48fb7144
+sha256: 4dc2ee48145337d6f87e28bfb2dd3847d259bc638e68db1faf1acad13a023193
 fetcher: baseline_fetch/2
 licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
@@ -16,9 +16,13 @@ Device compliance policies are a key feature when using Intune to protect your o
 
 You can also take actions for noncompliance, such as sending a notification email to the user. For an overview of what compliance policies do, and how they're used, see [get started with device compliance](overview).
 
+Important
+
+This article covers standard device compliance policies. For Windows software compliance policies, see [Software compliance policies for Windows devices](software-compliance-policy-windows).
+
 This article:
 
-- Lists the prerequisites and steps to create a compliance policy.
+- Lists the prerequisites and steps to create a device compliance policy.
 - Shows you how to assign the policy to your user and device groups.
 - Describes other features, including scope tags to "filter" your policies, and steps you can take on devices that aren't compliant.
 - Lists the check-in refresh cycle times when devices receive policy updates.
@@ -101,8 +105,8 @@ For more information about using custom compliance settings, including supported
     - [iOS/iPadOS](ref-ios-ipados-settings)
     - [Linux](ref-linux-settings)
     - [macOS](ref-macos-settings)
-    - [Windows 8.1 and later](ref-windows-8-1-settings)
     - [Windows](ref-windows-settings)
+    - [Windows 8.1 and later](ref-windows-8-1-settings)
 7. Optionally, add custom settings for supported platforms.
 
     Tip

@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/intune/solutions/education/tutorial-school-deployment/enroll-autopilot
 read_on: 2026-12-16
 checked_on: 2026-12-16
-etag: "r9LhI+j7zveS/m7V3c2rn+dMSmQ="
+etag: "NJhRrCBhPaJ39xg5BBpIoXQipiE="
 last_modified: Fri, 04 Dec 2026 08:40:15 GMT
 learn_updated_at: 2026-07-01T22:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/solutions/education/tutorial-school-deployment/enroll-autopilot

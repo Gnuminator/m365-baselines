@@ -1,12 +1,12 @@
 ---
 source: https://learn.microsoft.com/defender-xdr/whats-new
-read_on: 2026-12-15
-checked_on: 2026-12-15
-etag: "ytTeil6yXpZd4ZzxuPjVjMsY3Io="
-last_modified: Tue, 08 Dec 2026 19:05:26 GMT
-learn_updated_at: 2026-12-08T18:41:00.0000000Z
+read_on: 2026-12-16
+checked_on: 2026-12-16
+etag: "Hdia3a8KvcB10K8akKEUHzT6V9k="
+last_modified: Wed, 16 Dec 2026 14:12:38 GMT
+learn_updated_at: 2026-12-16T13:37:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/defender-xdr/whats-new
-sha256: 7bb550bbdefe9ede6378ade346470ef7e4c11725faeb0eaac2d8e54eaf4305cb
+sha256: b2a37a3243fff26e7b3068f33b09cafc3adb13ebbb25711c14dfa9eb467f4421
 fetcher: baseline_fetch/2
 licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
@@ -25,6 +25,10 @@ For more information on what's new with other Microsoft Defender security produc
 - [What's new in Microsoft Purview](/en-us/purview/whats-new)
 
 You can also get product updates and important notifications through the [message center](https://admin.microsoft.com/Adminportal/Home#/MessageCenter).
+
+## December 2026
+
+- (Preview) The [DisruptionAndResponseEvents](advanced-hunting-disruptionandresponseevents-table) table in advanced hunting now records the outcome of each automatic attack disruption action request (succeeded, failed or skipped) and links it to the alert that triggered the action. New columns include `AlertId` and `FailureReason`.
 
 ## November 2026
 

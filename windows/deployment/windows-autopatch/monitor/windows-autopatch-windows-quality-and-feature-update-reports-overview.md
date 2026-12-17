@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/windows/deployment/windows-autopatch/monitor/windows-autopatch-windows-quality-and-feature-update-reports-overview
 read_on: 2026-12-15
 checked_on: 2026-12-15
-etag: "nAnEp9UoT8y+WadA+Y04RhA4q7E="
+etag: "oSGz1RNAqXqDX472wdC26Yd8mZk="
 last_modified: Fri, 04 Dec 2026 05:01:15 GMT
 learn_updated_at: 2025-06-04T22:40:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/windows/deployment/windows-autopatch/monitor/windows-autopatch-windows-quality-and-feature-update-reports-overview

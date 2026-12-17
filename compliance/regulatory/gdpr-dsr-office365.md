@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/compliance/regulatory/gdpr-dsr-office365
 read_on: 2026-12-15
 checked_on: 2026-12-15
-etag: "Oa+233LcQ8Flnji4e0fegQCOz7M="
+etag: "CMALAMou0CPEFS7xI9plp8mO5p0="
 last_modified: Fri, 04 Dec 2026 07:51:20 GMT
 learn_updated_at: 2026-09-11T17:32:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/compliance/regulatory/gdpr-dsr-office365

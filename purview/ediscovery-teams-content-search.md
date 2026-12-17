@@ -1,0 +1,80 @@
+---
+source: https://learn.microsoft.com/purview/ediscovery-teams-content-search
+read_on: 2026-12-16
+checked_on: 2026-12-16
+etag: "zlWMAfVUv/blT1CuDuqdzfEGuQw="
+last_modified: Wed, 09 Dec 2026 06:49:50 GMT
+learn_updated_at: 2026-12-08T23:32:00.0000000Z
+learn_canonical: https://learn.microsoft.com/en-us/purview/ediscovery-teams-content-search
+sha256: 8995f61f07ef30bec069f85b211ad054f6cc18b191d64a5855af361114bd3524
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
+---
+# Use Content Search in Microsoft Teams
+
+Caution
+
+Microsoft retired all classic eDiscovery experiences on August 31, 2025. This retirement includes classic [Content Search](ediscovery-content-search-overview), classic [eDiscovery (Standard)](ediscovery-standard-get-started), and classic [eDiscovery (Premium)](ediscovery-overview).
+
+The guidance in this article only applies to organizations hosted in Microsoft 365 operated by 21Vianet (China). If your organization isn't hosted by 21Vianet, use the guidance for the [new eDiscovery experience](edisc) in the [Microsoft Purview portal](https://purview.microsoft.com).
+
+Note
+
+Content search of messages and files in [private channels](/en-us/microsoftteams/private-channels) work differently than in standard channels. To learn more, see Content search of private channels.
+
+[Content search](ediscovery-content-search) provides a way to query Microsoft Teams information spanning Exchange, SharePoint Online, and OneDrive for Business. For example, using **Content search** against your *Manufacturing Specs* mailbox and *Manufacturing Specs* SharePoint site, you can search against Teams standard channel conversations from Exchange, file uploads and modifications from SharePoint Online, and OneNote changes.
+
+You can also add query criteria to the **Content Search** to narrow the results returned. In the previous example, you can look for content where the keywords "**New Factory Specs"** were used.
+
+Tip
+
+After adding search conditions, you can export a report or the actual content to your computer for analysis.
+
+## Content search of private channels
+
+Records for messages sent in a private channel are delivered to the mailbox of all private channel members, rather than to a group mailbox. The titles of the records are formatted to indicate which private channel they were sent from.
+
+Because each private channel has its own SharePoint site collection that's separate from the parent team site, files in a private channel are managed independently of the parent team.
+
+Teams doesn't support content search of a single channel, so the whole team must be searched. To perform a content search of a private channel, search across the team, the site collection associated with the private channel (to include files), and mailboxes of private channel members (to include messages).
+
+Use the following steps to identify files and messages in a private channel to include in your content search.
+
+### Include private channel files in a content search
+
+Before you perform these steps, install the [SharePoint Online Management Shell and connect to SharePoint Online](/en-us/powershell/sharepoint/sharepoint-online/connect-sharepoint-online?view=sharepoint-ps).
+
+1. Run the following to get a list of all SharePoint site collections associated with private channels in the team.
+
+    ```PowerShell
+    Get-SPOSite
+    ```
+2. Run the following PowerShell script to get a list of all SharePoint site collection URLs associated with private channels in the team and the parent team group ID.
+
+    ```PowerShell
+    $sites = get-sposite -template "teamchannel#0"
+    foreach ($site in $sites) {$x= get-sposite -identity $site.url -detail; $x.relatedgroupID; $x.url}
+    ```
+3. For each team or group ID, run the following PowerShell script to identify all relevant private channel sites.
+
+    ```PowerShell
+    $sites = get-sposite -template "teamchannel#0"
+    $groupID = "e8195240-4a70-4830-9106-80193cf717cb"
+    foreach ($site in $sites) {$x= Get-SpoSite -Identity $site.url -Detail; if ($x.RelatedGroupId -eq $groupID) {$x.RelatedGroupId;$x.url}}
+    ```
+
+### Include private channel messages in a content search
+
+Before you perform these steps, make sure you have the [latest version of the Teams PowerShell module](/en-us/microsoftteams/teams-powershell-overview) installed.
+
+1. Run the following to get a list of private channels in the team.
+
+    ```PowerShell
+    Get-TeamChannel -GroupId <GroupID> -MembershipType Private
+    ```
+2. Run the following to get a list of private channel members.
+
+    ```PowerShell
+    Get-TeamChannelUser -GroupId <GroupID> -DisplayName "Engineering" -Role Member
+    ```
+3. Include the mailboxes of all members from each private channel in the team as part of your content search query.

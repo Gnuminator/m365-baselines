@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/windows/client-management/mdm/policy-csp-devicelock
 read_on: 2026-12-15
 checked_on: 2026-12-15
-etag: "w5kMPsVA+pdWhEqNiqzobihSYn4="
+etag: "+qgHj3bXZMlztciF2aNwyOSNqZc="
 last_modified: Fri, 04 Dec 2026 03:40:56 GMT
 learn_updated_at: 2026-10-23T02:47:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/windows/client-management/mdm/policy-csp-devicelock

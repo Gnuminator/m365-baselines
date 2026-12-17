@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/purview/dlp-create-deploy-policy
 read_on: 2026-12-15
 checked_on: 2026-12-15
-etag: "TQUJkAOmp38eGs2+4WVaVhM9J9o="
+etag: "qB0G4L0x59MqtnTdfp3ZhieVxUI="
 last_modified: Tue, 08 Dec 2026 23:48:05 GMT
 learn_updated_at: 2026-12-08T23:32:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/purview/dlp-create-deploy-policy

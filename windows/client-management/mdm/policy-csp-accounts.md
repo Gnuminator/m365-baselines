@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/windows/client-management/mdm/policy-csp-accounts
 read_on: 2026-12-15
 checked_on: 2026-12-15
-etag: "wjmFRz29F4iVODSYeNN/sAae/wA="
+etag: "So7qqo2qGNPCF4+Fz8veXQdKuJ0="
 last_modified: Fri, 04 Dec 2026 05:39:37 GMT
 learn_updated_at: 2026-10-23T02:47:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/windows/client-management/mdm/policy-csp-accounts

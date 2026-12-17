@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/purview/data-classification-overview
 read_on: 2026-12-15
 checked_on: 2026-12-15
-etag: "uDiIlmnC1r69n6zePilT/w1aqnw="
+etag: "z294iLU8dv1Au19jleolkbMMVlA="
 last_modified: Tue, 15 Dec 2026 10:29:08 GMT
 learn_updated_at: 2026-12-15T08:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/purview/data-classification-overview

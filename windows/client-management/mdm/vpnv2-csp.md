@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/windows/client-management/mdm/vpnv2-csp
 read_on: 2026-12-15
 checked_on: 2026-12-15
-etag: "pVdydIMguvDUpLBOlRj1mMHeC/0="
+etag: "dWCpL2YgEmQVUnjnjvumcmUU9xk="
 last_modified: Fri, 04 Dec 2026 03:08:13 GMT
 learn_updated_at: 2026-10-23T02:47:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/windows/client-management/mdm/vpnv2-csp

@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/defender-endpoint/data-storage-privacy
 read_on: 2026-12-16
 checked_on: 2026-12-16
-etag: "KY2Sx9HdcUIuN/3+AEHzvNijtLw="
+etag: "6Iwmvf1O/Xg2Ycao7ApOcHxLkSU="
 last_modified: Sat, 05 Dec 2026 09:21:48 GMT
 learn_updated_at: 2026-12-05T08:32:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/defender-endpoint/data-storage-privacy

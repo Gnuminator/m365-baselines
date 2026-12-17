@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/windows/client-management/mdm/policy-csp-mixedreality
 read_on: 2026-12-15
 checked_on: 2026-12-15
-etag: "dCwRXl4H1+MI3IsB65fSl+/US5w="
+etag: "0I5VjqlsAbsZZypzqckUXuTd0yw="
 last_modified: Fri, 04 Dec 2026 05:48:36 GMT
 learn_updated_at: 2026-10-23T02:47:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/windows/client-management/mdm/policy-csp-mixedreality

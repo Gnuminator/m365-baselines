@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/purview/define-mail-flow-rules-to-encrypt-email
 read_on: 2026-12-15
 checked_on: 2026-12-15
-etag: "YSMxIeLAxeCM0UihD4yMfa6u7kc="
+etag: "OV9Z0mFAZ7kewxWnkO496I9ntWw="
 last_modified: Wed, 09 Dec 2026 05:58:50 GMT
 learn_updated_at: 2026-12-08T23:32:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/purview/define-mail-flow-rules-to-encrypt-email

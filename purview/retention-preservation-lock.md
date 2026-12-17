@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/purview/retention-preservation-lock
 read_on: 2026-12-16
 checked_on: 2026-12-16
-etag: "XFf9a6t3HD6oQiy0bDT7M+KjhNk="
+etag: "eB3WmSwRkT/KrB66xjQfd3iFBZk="
 last_modified: Tue, 08 Dec 2026 23:39:29 GMT
 learn_updated_at: 2026-12-08T23:32:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/purview/retention-preservation-lock

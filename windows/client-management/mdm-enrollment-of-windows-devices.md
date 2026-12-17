@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/windows/client-management/mdm-enrollment-of-windows-devices
 read_on: 2026-12-15
 checked_on: 2026-12-15
-etag: "Q1wdKW7USTAhDmrB2LR3MpMfIGY="
+etag: "489eqwLshlk6HK+nQzGqPOHsCLQ="
 last_modified: Fri, 04 Dec 2026 05:43:02 GMT
 learn_updated_at: 2026-12-02T18:45:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/windows/client-management/mdm-enrollment-of-windows-devices

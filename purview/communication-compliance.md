@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/purview/communication-compliance
 read_on: 2026-12-15
 checked_on: 2026-12-15
-etag: "7QLtvoD1WVRWz5oeMne0STh2bY0="
+etag: "Qnflk27HAjjP58McObJG/NQRFu4="
 last_modified: Tue, 08 Dec 2026 23:49:31 GMT
 learn_updated_at: 2026-12-08T23:32:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/purview/communication-compliance

@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/windows/deployment/windows-deployment-scenarios
 read_on: 2026-12-15
 checked_on: 2026-12-15
-etag: "4JhtC+vmwbwNCUrM4p8UKghfYLY="
+etag: "AmarzmkmbIQrLhkp9eWbUaqNOEM="
 last_modified: Fri, 04 Dec 2026 09:40:36 GMT
 learn_updated_at: 2025-06-04T22:40:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/windows/deployment/windows-deployment-scenarios

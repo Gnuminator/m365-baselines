@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/windows/security/operating-system-security/network-security/windows-firewall
 read_on: 2026-12-14
 checked_on: 2026-12-14
-etag: "xxux76uqjkX53t33IEssbvsdyo0="
+etag: "5gQ/icdEIdojhQ8aN/qYXqkBW0s="
 last_modified: Fri, 04 Dec 2026 04:00:39 GMT
 learn_updated_at: 2026-11-17T19:03:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/windows/security/operating-system-security/network-security/windows-firewall/
 sha256: d4fd2b11cfef8cb444f8ed23b11ca1d78c3314d7a82d668a15f8ae3accb42248
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Windows Firewall
 

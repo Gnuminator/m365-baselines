@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/azure/sentinel/isv/normalization-develop-parsers
 read_on: 2026-12-15
 checked_on: 2026-12-15
-etag: "EB18jIsmssvLzmeYbmEI31W0V1U="
+etag: "gV7QnaoNeAjmcgAG2bNj1kbrFmE="
 last_modified: Mon, 14 Dec 2026 11:17:52 GMT
 learn_updated_at: 2026-12-11T18:33:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/azure/sentinel/isv/normalization-develop-parsers

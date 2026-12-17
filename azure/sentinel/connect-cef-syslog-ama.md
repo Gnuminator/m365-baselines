@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/azure/sentinel/connect-cef-syslog-ama
-read_on: 2026-12-12
-checked_on: 2026-12-12
-etag: "4IuWDQC1mJDqllE00J7w1cQ7URk="
+read_on: 2026-12-16
+checked_on: 2026-12-16
+etag: "r++eE6aD4NrN5EDv8xtx5d2RKTI="
 last_modified: Sat, 05 Dec 2026 08:51:51 GMT
 learn_updated_at: 2026-12-05T08:32:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/azure/sentinel/connect-cef-syslog-ama
-sha256: 599ca3eb73ea0401d9bff8774f3ba2d02acb7cd8052c0594b40f442dc47b6974
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: 876d8ce5e22451be533b832d14f942dfc9a3b8618ccddc3500131f44732124b5
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Ingest syslog and CEF messages to Microsoft Sentinel - AMA
 
@@ -40,8 +40,8 @@ Install the appropriate Microsoft Sentinel solution and make sure you have the p
 
     | Built-in role | Scope | Reason |
     | --- | --- | --- |
-    | - [Virtual Machine Contributor](/en-us/azure/role-based-access-control/built-in-roles/compute#virtual-machine-contributor)- [Azure Connected Machine Resource Administrator](/en-us/azure/role-based-access-control/built-in-roles/management-and-governance#azure-connected-machine-resource-administrator) | - Virtual machines (VM)<br>- Virtual Machine Scale Sets<br>- Azure Arc-enabled servers | To deploy the agent |
-    | Any role that includes the action*Microsoft.Resources/deployments/\** | - Subscription<br>- Resource group<br>- Existing data collection rule | To deploy Azure Resource Manager templates |
+    | - [Virtual Machine Contributor](/en-us/azure/role-based-access-control/built-in-roles/compute#virtual-machine-contributor) - [Azure Connected Machine Resource Administrator](/en-us/azure/role-based-access-control/built-in-roles/management-and-governance#azure-connected-machine-resource-administrator) | - Virtual machines (VM)<br>- Virtual Machine Scale Sets<br>- Azure Arc-enabled servers | To deploy the agent |
+    | Any role that includes the action *Microsoft.Resources/deployments/\** | - Subscription<br>- Resource group<br>- Existing data collection rule | To deploy Azure Resource Manager templates |
     | [Monitoring Contributor](/en-us/azure/role-based-access-control/built-in-roles/monitor#monitoring-contributor) | - Subscription<br>- Resource group<br>- Existing data collection rule | To create or edit data collection rules |
 
 ### Log forwarder prerequisites

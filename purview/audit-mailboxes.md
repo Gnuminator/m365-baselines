@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/purview/audit-mailboxes
 read_on: 2026-12-15
 checked_on: 2026-12-15
-etag: "puA7w3ikZ+1nhz5edeQOYikUitA="
+etag: "WNtKaTPAPuFiaipuGzMrXTVuVM0="
 last_modified: Tue, 08 Dec 2026 23:38:28 GMT
 learn_updated_at: 2026-12-08T23:32:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/purview/audit-mailboxes

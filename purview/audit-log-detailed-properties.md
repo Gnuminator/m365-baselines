@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/purview/audit-log-detailed-properties
 read_on: 2026-12-15
 checked_on: 2026-12-15
-etag: "iM3rDD+zM77FeC+MwgnEKNexiG4="
+etag: "quH61s4dKeibqzZnT2Ws2iFzLIU="
 last_modified: Tue, 08 Dec 2026 23:49:01 GMT
 learn_updated_at: 2026-12-08T23:32:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/purview/audit-log-detailed-properties

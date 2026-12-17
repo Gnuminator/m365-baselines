@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/defender-endpoint/endpoint-security-policies-configure
 read_on: 2026-12-16
 checked_on: 2026-12-16
-etag: "X3KdgPKx9zMVYDWc647SQK86Rv4="
+etag: "yn4AL693t0JRR53iEsISTCzx3As="
 last_modified: Fri, 11 Dec 2026 00:29:48 GMT
 learn_updated_at: 2026-12-10T23:36:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/defender-endpoint/endpoint-security-policies-configure

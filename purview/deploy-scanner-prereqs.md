@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/purview/deploy-scanner-prereqs
 read_on: 2026-12-15
 checked_on: 2026-12-15
-etag: "WVHJxDGvkxuUSPvCl9nex3qYT0Y="
+etag: "l2ogqS1ksGBcEGavjUHlu8Hrk/8="
 last_modified: Wed, 09 Dec 2026 00:18:22 GMT
 learn_updated_at: 2026-12-08T23:32:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/purview/deploy-scanner-prereqs

@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/purview/exchange-online-uses-tls-to-secure-email-connections
 read_on: 2026-12-16
 checked_on: 2026-12-16
-etag: "GJ41weYpUB+ZabJuzDeuw2ZyGGk="
+etag: "HGYwrmnWkbITqlPuNn2zadvEoI4="
 last_modified: Wed, 09 Dec 2026 02:27:13 GMT
 learn_updated_at: 2026-12-08T23:32:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/purview/exchange-online-uses-tls-to-secure-email-connections

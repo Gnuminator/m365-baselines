@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/defender-xdr/advanced-hunting-identitylogonevents-table
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "pG+5rVyWkX8jrkE8QpWKBw5U8Pc="
+etag: "WuytxOtnpG4u52tg91tB/oIObiM="
 last_modified: Sat, 05 Dec 2026 09:04:17 GMT
 learn_updated_at: 2026-12-05T08:32:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/defender-xdr/advanced-hunting-identitylogonevents-table
 sha256: a97699569a2b5d4b02b49e3d17cdf30452b7c246a5212f6289618bcf7b4b857e
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # IdentityLogonEvents table in the advanced hunting schema - Microsoft Defender XDR
 

@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/windows/security/application-security/application-control/app-control-for-business/appidtagging/appcontrol-appid-tagging-guide
 read_on: 2026-12-15
 checked_on: 2026-12-15
-etag: "fSVyPkFgqEzrd/tPbpDb46B7XYU="
+etag: "X9lYk+M7WTEjpZ/q345b/mXVXu0="
 last_modified: Sat, 05 Dec 2026 06:50:25 GMT
 learn_updated_at: 2025-02-24T23:46:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/windows/security/application-security/application-control/app-control-for-business/appidtagging/appcontrol-appid-tagging-guide

@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/entra/workload-id/workload-identities-overview
 read_on: 2026-12-15
 checked_on: 2026-12-15
-etag: "6yBeLqjWOxonfTcSOngFyAY48jc="
+etag: "9506ARNAI92fqMP7rf4+ur4jYQk="
 last_modified: Mon, 07 Dec 2026 08:42:33 GMT
 learn_updated_at: 2026-12-07T08:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/workload-id/workload-identities-overview

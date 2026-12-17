@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/purview/data-encryption-in-odb-and-spo
 read_on: 2026-12-15
 checked_on: 2026-12-15
-etag: "iQcUHchoT1o6FJR3R+/Q/rO5QQs="
+etag: "8PNLOKvMcQVe0eeb0A5bN66ZREI="
 last_modified: Tue, 08 Dec 2026 23:48:05 GMT
 learn_updated_at: 2026-12-08T23:32:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/purview/data-encryption-in-odb-and-spo

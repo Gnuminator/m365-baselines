@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/purview/get-started-with-data-lifecycle-management
 read_on: 2026-12-16
 checked_on: 2026-12-16
-etag: "ruXzKmpxiRVw8rXyLX9xdjNMzFE="
+etag: "dKjtEQaLZskG7pwU0JrPougsFC8="
 last_modified: Tue, 08 Dec 2026 23:50:20 GMT
 learn_updated_at: 2026-12-08T23:32:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/purview/get-started-with-data-lifecycle-management

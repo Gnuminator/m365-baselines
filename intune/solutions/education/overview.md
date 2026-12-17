@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/intune/solutions/education/overview
 read_on: 2026-12-16
 checked_on: 2026-12-16
-etag: "ZL/zNfv4mA7TKh5jg1TNFxs1FqI="
+etag: "AjunWz6EOGStYZeoQaa58mGQF6Q="
 last_modified: Fri, 04 Dec 2026 08:30:08 GMT
 learn_updated_at: 2026-10-07T22:35:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/solutions/education/overview

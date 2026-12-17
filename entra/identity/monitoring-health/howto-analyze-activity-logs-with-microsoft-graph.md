@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/entra/identity/monitoring-health/howto-analyze-activity-logs-with-microsoft-graph
-read_on: 2026-12-12
-checked_on: 2026-12-12
-etag: "cBu/uEXcXSe7YEoIy8cBio8/3A8="
+read_on: 2026-12-16
+checked_on: 2026-12-16
+etag: "2ew/TF85d6G327OvGDYX5M54gP0="
 last_modified: Mon, 07 Dec 2026 09:55:35 GMT
 learn_updated_at: 2026-12-07T08:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/monitoring-health/howto-analyze-activity-logs-with-microsoft-graph
-sha256: 632bc0ad7f1c2c8074340c7041a5f26322251d2d741dbb1c1567172620ad69ce
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: ae7ea335524a94e9de77a9695bee4682076e07934d0d69c926e8b2dbdc95b4d8
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # How to analyze activity logs with Microsoft Graph - Microsoft Entra ID
 
@@ -130,9 +130,9 @@ You can use PowerShell to access the Microsoft Entra reporting API. For more inf
 
 Microsoft Graph PowerShell cmdlets:
 
-- **Audit logs:**`Get-MgAuditLogDirectoryAudit`
-- **Sign-in logs:**`Get-MgAuditLogSignIn`
-- **Provisioning logs:**`Get-MgAuditLogProvisioning`
+- **Audit logs:** `Get-MgAuditLogDirectoryAudit`
+- **Sign-in logs:** `Get-MgAuditLogSignIn`
+- **Provisioning logs:** `Get-MgAuditLogProvisioning`
 - Explore the full list of [reporting-related Microsoft Graph PowerShell cmdlets](/en-us/powershell/module/microsoft.graph.reports/).
 
 ## Common errors

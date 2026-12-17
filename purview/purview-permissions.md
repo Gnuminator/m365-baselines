@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/purview/purview-permissions
 read_on: 2026-12-16
 checked_on: 2026-12-16
-etag: "S0AInzrwCIb+36gDYsqtHP0k7dc="
+etag: "hC9s9Hw9KcTy5YGl7mErO0cMAm8="
 last_modified: Tue, 08 Dec 2026 23:49:20 GMT
 learn_updated_at: 2026-12-08T23:32:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/purview/purview-permissions

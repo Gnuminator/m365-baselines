@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/purview/enable-archive-mailboxes
 read_on: 2026-12-15
 checked_on: 2026-12-15
-etag: "pY1abbNJbUZHAdoGeHbEHk5hTqA="
+etag: "7p5k7x/HwO7YzvM8b7HBe/yMI20="
 last_modified: Wed, 09 Dec 2026 02:21:22 GMT
 learn_updated_at: 2026-12-08T23:32:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/purview/enable-archive-mailboxes

@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/purview/insider-risk-management-configure
 read_on: 2026-12-15
 checked_on: 2026-12-15
-etag: "DbksEDKwowEsxkFqwkY0uGNW/O4="
+etag: "hMZ8BpEMRjQpVfh8zjBrReZV+uQ="
 last_modified: Tue, 08 Dec 2026 23:38:31 GMT
 learn_updated_at: 2026-12-08T23:32:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/purview/insider-risk-management-configure

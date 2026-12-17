@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/azure/sentinel/isv/create-custom-connector-builder-agent
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "zDlD05acemlU0DRf/joodxbMlBo="
-last_modified: Sat, 05 Dec 2026 09:19:58 GMT
+etag: "p+EUIElI3dp99XT2ARiO9p7qTls="
+last_modified: Mon, 14 Dec 2026 09:03:30 GMT
 learn_updated_at: 2026-12-05T08:32:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/azure/sentinel/isv/create-custom-connector-builder-agent
 sha256: f4cccb1955182f3c6154af00a3cb1b198592845950258648ecebb6e8c9752067
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Build custom connectors with AI in Microsoft Sentinel
 

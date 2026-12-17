@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/intune/user-help/enrollment/enroll-windows
 read_on: 2026-12-16
 checked_on: 2026-12-16
-etag: "YAw+xrIi0FNZZ+vk0mX8fXWqVm8="
+etag: "40aEZDQHCOwT01mDNMK/hocNPgQ="
 last_modified: Fri, 04 Dec 2026 06:58:47 GMT
 learn_updated_at: 2026-11-11T08:32:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/user-help/enrollment/enroll-windows

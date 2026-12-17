@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/windows/security/identity-protection/hello-for-business/deploy/on-premises-cert-trust-enroll
 read_on: 2026-12-15
 checked_on: 2026-12-15
-etag: "c4CyDpmYHjT+mlkuZm4WxdMeTTQ="
+etag: "St8pgCdSucH9WpBo+xSHZFyJSlQ="
 last_modified: Sat, 05 Dec 2026 05:18:22 GMT
 learn_updated_at: 2026-10-08T11:38:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/windows/security/identity-protection/hello-for-business/deploy/on-premises-cert-trust-enroll
