@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/entra/security-copilot/entra-investigate-incident
 read_on: 2026-12-15
 checked_on: 2026-12-15
-etag: "KIKCboPGf1y4cvJk7m2r8boV3Os="
+etag: "fC38R8OS53YqpIrz6IO3otLlKfo="
 last_modified: Sat, 05 Dec 2026 10:05:02 GMT
 learn_updated_at: 2026-02-26T06:11:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/security-copilot/entra-investigate-incident

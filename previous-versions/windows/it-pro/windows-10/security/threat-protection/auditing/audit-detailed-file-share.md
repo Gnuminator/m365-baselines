@@ -1,0 +1,35 @@
+---
+source: https://learn.microsoft.com/previous-versions/windows/it-pro/windows-10/security/threat-protection/auditing/audit-detailed-file-share
+read_on: 2026-12-17
+checked_on: 2026-12-17
+etag: "lFCcB3sU3DMQIUfJOcY7j1SKung="
+last_modified: Fri, 04 Dec 2026 03:37:56 GMT
+learn_updated_at: 2026-04-27T20:50:00.0000000Z
+learn_canonical: https://learn.microsoft.com/en-us/previous-versions/windows/it-pro/windows-10/security/threat-protection/auditing/audit-detailed-file-share
+sha256: 2f7f70056d03c22219a4aeb373f44763f3e87968df83005cf8ebbe7d880ea0c4
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
+---
+# Audit Detailed File Share - Windows 10
+
+Audit Detailed File Share allows you to audit attempts to access files and folders on a shared folder.
+
+The Detailed File Share setting logs an event every time a file or folder is accessed, whereas the File Share setting only records one event for any connection established between a client and file share. Detailed File Share audit events include detailed information about the permissions or other criteria used to grant or deny access.
+
+There are no system access control lists (SACLs) for shared folders. If this policy setting is enabled, access to all shared files and folders on the system is audited.
+
+**Event volume**:
+
+- High on file servers.
+- High on domain controllers because of SYSVOL network access required by Group Policy.
+- Low on member servers and workstations.
+
+| Computer Type | General Success | General Failure | Stronger Success | Stronger Failure | Comments |
+| --- | --- | --- | --- | --- | --- |
+| Domain Controller | No | Yes | No | Yes | Audit Success for this subcategory on domain controllers typically will lead to high volume of events, especially for SYSVOL share. We recommend monitoring Failure access attempts: the volume shouldn't be high. You will be able to see who wasn't able to get access to a file or folder on a network share on a computer. |
+| Member Server | IF | Yes | IF | Yes | IF – If a server has shared network folders that typically get many access requests (File Server, for example), the volume of events might be high. If you really need to track all successful access events for every file or folder located on a shared folder, enable Success auditing or use the [Audit File System](audit-file-system) subcategory, although that subcategory excludes some information in Audit Detailed File Share, for example, the client’s IP address. The volume of Failure events for member servers shouldn't be high (if they aren't File Servers). With Failure auditing, you can see who can't access a file or folder on a network share on this computer. |
+| Workstation | IF | Yes | IF | Yes | IF – If a workstation has shared network folders that typically get many access requests, the volume of events might be high. If you really need to track all successful access events for every file or folder located on a shared folder, enable Success auditing or use Audit File System subcategory, although that subcategory excludes some information in Audit Detailed File Share, for example, the client’s IP address. The volume of Failure events for workstations shouldn't be high. With Failure auditing, you can see who can't access a file or folder on a network share on this computer. |
+
+**Events List:**
+
+- [5145](event-5145)(S, F): A network share object was checked to see whether client can be granted desired access.

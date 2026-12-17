@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/defender-xdr/mto-overview
 read_on: 2026-12-15
 checked_on: 2026-12-15
-etag: "pqetFa0jTX3WD5Djae6FJTqiWeo="
+etag: "RYniARklkC37ZIalW/espIhn3dk="
 last_modified: Sat, 05 Dec 2026 09:23:59 GMT
 learn_updated_at: 2026-12-05T08:32:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/defender-xdr/mto-overview

@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/purview/data-map-data-scan-credentials
 read_on: 2026-12-15
 checked_on: 2026-12-15
-etag: "fM8YlJJRGY9/eKz/Ux3HkV/Uu+o="
+etag: "XKmFjLq7HUKDoBBxO0hK2K9iVm0="
 last_modified: Wed, 09 Dec 2026 00:19:14 GMT
 learn_updated_at: 2026-12-08T23:32:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/purview/data-map-data-scan-credentials

@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/defender-endpoint/production-deployment
 read_on: 2026-12-16
 checked_on: 2026-12-16
-etag: "imqX4PxtKg+snM4nZNK+XZEx9SY="
+etag: "2+rv1JqAYQOCyo5Qj0XIGb8tyG8="
 last_modified: Mon, 14 Dec 2026 09:39:06 GMT
 learn_updated_at: 2026-12-14T08:35:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/defender-endpoint/production-deployment

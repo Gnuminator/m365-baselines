@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/defender-xdr/advanced-hunting-deviceregistryevents-table
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "p+ImUQNVqdRCK06+tu0byFN6Md8="
-last_modified: Sat, 05 Dec 2026 09:04:37 GMT
-learn_updated_at: 2026-12-05T08:32:00.0000000Z
+etag: "vYZdGvVNCi63Xk0VHeBMzLSMnmE="
+last_modified: Mon, 14 Dec 2026 10:34:40 GMT
+learn_updated_at: 2026-12-14T08:35:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/defender-xdr/advanced-hunting-deviceregistryevents-table
 sha256: 210baeea25e43c84ac5bc5e28d6c8150c9b7e9b77dac0a88d564933845aec03d
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # DeviceRegistryEvents table in the advanced hunting schema - Microsoft Defender XDR
 

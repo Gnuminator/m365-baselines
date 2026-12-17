@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/defender-xdr/advanced-hunting-alertevidence-table
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "2nd2AjMG2lryIww6+Hyy4FybgGw="
-last_modified: Sat, 05 Dec 2026 09:23:22 GMT
-learn_updated_at: 2026-12-05T08:32:00.0000000Z
+etag: "/nEvXyKQnNZas/PdQp0goYBke/E="
+last_modified: Mon, 14 Dec 2026 08:46:56 GMT
+learn_updated_at: 2026-12-14T08:35:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/defender-xdr/advanced-hunting-alertevidence-table
 sha256: aa3357420a5ea190e084a5c6e84897d4abbe952f1339a80dea41ebc922f17235
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # AlertEvidence table in the advanced hunting schema - Microsoft Defender XDR
 

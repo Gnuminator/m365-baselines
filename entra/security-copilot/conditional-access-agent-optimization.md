@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/entra/security-copilot/conditional-access-agent-optimization
 read_on: 2026-12-15
 checked_on: 2026-12-15
-etag: "tS/jhpDB+59chXLkg9hcgPQ2E2k="
+etag: "sk55b24oqz7qAW7pJ/nv6KYZFAQ="
 last_modified: Mon, 07 Dec 2026 08:57:32 GMT
 learn_updated_at: 2026-12-07T08:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/security-copilot/conditional-access-agent-optimization

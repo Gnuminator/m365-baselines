@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/copilot/adopt/track-copilot-adoption
 read_on: 2026-12-15
 checked_on: 2026-12-15
-etag: "CjwGWmexr786xBYdFyzMfEbblMo="
+etag: "TM8xVtpFqyWEC+gLO37sBcrO6ao="
 last_modified: Fri, 04 Dec 2026 04:20:34 GMT
 learn_updated_at: 2026-11-19T17:27:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/copilot/adopt/track-copilot-adoption

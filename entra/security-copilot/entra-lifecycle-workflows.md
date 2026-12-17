@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/entra/security-copilot/entra-lifecycle-workflows
 read_on: 2026-12-15
 checked_on: 2026-12-15
-etag: "Fz9D10pb7CghAtCHqjVF5rjE8NU="
+etag: "hYSYNUn9h03dYviF54GgC6Acy7o="
 last_modified: Sat, 05 Dec 2026 10:05:02 GMT
 learn_updated_at: 2026-02-26T06:11:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/security-copilot/entra-lifecycle-workflows

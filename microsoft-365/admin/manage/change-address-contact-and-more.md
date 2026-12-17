@@ -1,12 +1,12 @@
 ---
 source: https://learn.microsoft.com/microsoft-365/admin/manage/change-address-contact-and-more
-read_on: 2026-12-15
-checked_on: 2026-12-15
-etag: "93tR+Qyhj29RbiXxvuKp/yB6/eM="
-last_modified: Fri, 04 Dec 2026 08:46:45 GMT
-learn_updated_at: 2026-05-01T20:46:00.0000000Z
+read_on: 2026-12-17
+checked_on: 2026-12-17
+etag: "RLqM1O1GAihqRlkfEGNXRC3u1+Q="
+last_modified: Tue, 15 Dec 2026 17:52:07 GMT
+learn_updated_at: 2026-12-15T17:35:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/microsoft-365/admin/manage/change-address-contact-and-more?view=o365-worldwide
-sha256: 4c81dec46c66b39d9537cd17127b0535f99d816201fe20fd5c168eb724694c75
+sha256: 88058755541390dceeabeaea4d140c51a21dea505b9085c320feee444dff7bd9
 fetcher: baseline_fetch/2
 licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
@@ -14,11 +14,11 @@ licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that sp
 
 As an admin, you can use the Microsoft 365 admin center to make changes to your organization profile, like your billing account information, address, phone number, and technical contact.
 
-To change the address associated with your invoice or subscription, see [Change your billing addresses for Microsoft 365 for business](../../commerce/billing-and-payments/change-your-billing-addresses).
+To change the address associated with your invoice or subscription, see [Change your billing addresses for Microsoft 365 for business](/en-us/microsoft-365/commerce/change-your-billing-addresses).
 
 ## Before you begin
 
-You must be a Billing account owner or Billing account contributor to do the tasks in this article. For more information, see [About admin roles](../add-users/about-admin-roles).
+You must be a Billing account owner or Billing account contributor to do the tasks in this article. For more information, see [About admin roles](/en-us/microsoft-365/admin-center/about-admin-roles).
 
 ## Edit your organization's information
 
@@ -44,7 +44,7 @@ You can't change the country/region for your organization. The country/region wh
 
 You can choose the Microsoft 365 product-related communications that you want to receive.
 
-For information about how to change your admin cell phone number and email address, see [Update your admin phone number and email address in Microsoft 365](update-phone-number-and-email-address).
+For information about how to change your admin cell phone number and email address, see [Update your admin phone number and email address in Microsoft 365](/en-us/microsoft-365/identity/update-phone-number-and-email-address).
 
 1. In the admin center, select the **Settings** icon in the header.
 2. Select **Update contact preferences**.

@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/entra/security-copilot/entra-risky-user-summarization
 read_on: 2026-12-15
 checked_on: 2026-12-15
-etag: "Ymdl2hAjEDQOeFaDV9Sw5weiv3o="
+etag: "RllyXpYLk/UBshIvUVBw5WP13s0="
 last_modified: Sat, 05 Dec 2026 17:39:47 GMT
 learn_updated_at: 2026-03-20T05:05:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/security-copilot/entra-risky-user-summarization

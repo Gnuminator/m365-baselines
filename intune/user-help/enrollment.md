@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/intune/user-help/enrollment
 read_on: 2026-12-16
 checked_on: 2026-12-16
-etag: "Owi1DdDCWtd/O/kDTE0DiONmL3Y="
+etag: "1akEP4dvzDxDAOghI7cbRzr503k="
 last_modified: Fri, 04 Dec 2026 14:42:14 GMT
 learn_updated_at: 2026-11-12T08:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/user-help/enrollment/

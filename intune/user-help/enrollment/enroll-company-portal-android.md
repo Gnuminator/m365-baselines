@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/intune/user-help/enrollment/enroll-company-portal-android
 read_on: 2026-12-16
 checked_on: 2026-12-16
-etag: "s+UFiNN6SdB5YK7bVqHFSwlXB2I="
+etag: "jDPyOVJRu0FhFCdLXI9yUvkJRQU="
 last_modified: Fri, 04 Dec 2026 08:30:20 GMT
 learn_updated_at: 2026-11-12T08:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/user-help/enrollment/enroll-company-portal-android

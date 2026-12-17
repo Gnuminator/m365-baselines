@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/intune/developer/data-warehouse/ref-devices
 read_on: 2026-12-14
 checked_on: 2026-12-14
-etag: "DdwTYYNym4cTfL2ewwsh9geiatY="
+etag: "agHbaNjiUX0b6Hm1QczBScrAVGA="
 last_modified: Fri, 04 Dec 2026 04:22:16 GMT
 learn_updated_at: 2026-07-01T22:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/developer/data-warehouse/ref-devices

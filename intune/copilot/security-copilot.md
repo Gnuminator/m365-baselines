@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/intune/copilot/security-copilot
 read_on: 2026-12-16
 checked_on: 2026-12-16
-etag: "TI0QA2JN4vcs28SqW9+N2iDcYyE="
+etag: "u+AgDrKSsRopTJPJSonwisoBheE="
 last_modified: Fri, 11 Dec 2026 00:46:20 GMT
 learn_updated_at: 2026-12-10T23:35:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/copilot/security-copilot

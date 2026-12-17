@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/defender-xdr/advanced-hunting-emailattachmentinfo-table
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "vztRcs8JCSgvlvRsxEX1wIYiPQA="
-last_modified: Sat, 05 Dec 2026 09:04:49 GMT
-learn_updated_at: 2026-12-05T08:32:00.0000000Z
+etag: "dMN11SIPYs5iMkSwddspnR4gS1U="
+last_modified: Mon, 14 Dec 2026 09:02:01 GMT
+learn_updated_at: 2026-12-14T08:35:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/defender-xdr/advanced-hunting-emailattachmentinfo-table
 sha256: 560bc46c470f6d8e66f4a4f92c9761b6945baabfeb2eee1e1bda5e3f8018a600
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # EmailAttachmentInfo table in the advanced hunting schema - Microsoft Defender XDR
 

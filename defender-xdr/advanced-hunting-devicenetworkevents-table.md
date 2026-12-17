@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/defender-xdr/advanced-hunting-devicenetworkevents-table
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "OGuw3XxkljzMTAdnygW1f+ONNJg="
+etag: "HwPOSLSawwYeJ+hV1j5SF1CP3fY="
 last_modified: Sat, 05 Dec 2026 08:45:16 GMT
 learn_updated_at: 2026-12-05T08:32:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/defender-xdr/advanced-hunting-devicenetworkevents-table
 sha256: c72f8f9eb16d2b9e8edee9124cae74618e389c1c145d984a304b5cfff2610f8f
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # DeviceNetworkEvents table in the advanced hunting schema - Microsoft Defender XDR
 

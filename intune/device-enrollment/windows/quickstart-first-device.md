@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/intune/device-enrollment/windows/quickstart-first-device
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "zDC5JluzCd2Dc7EdkHGNh6VMcok="
+etag: "MqgDnr9MZrWMFP3waosz0GlyNd0="
 last_modified: Fri, 04 Dec 2026 08:29:23 GMT
 learn_updated_at: 2026-11-11T08:32:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/device-enrollment/windows/quickstart-first-device
 sha256: e6d7034fcd43c218bd97938912f4c3ead8be33afe3d5fec839cf2543f1401e76
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Enroll a Windows device - Microsoft Intune
 

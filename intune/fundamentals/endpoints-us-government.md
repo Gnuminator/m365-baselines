@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/intune/fundamentals/endpoints-us-government
-read_on: 2026-12-12
-checked_on: 2026-12-12
-etag: "WF9GsX/qRsFiv2l+c7/KgrY6hEM="
+read_on: 2026-12-17
+checked_on: 2026-12-17
+etag: "BP5UUyMeq9BqMBzdHX9z99U6cC0="
 last_modified: Fri, 04 Dec 2026 21:45:51 GMT
 learn_updated_at: 2026-07-22T22:35:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/fundamentals/endpoints-us-government
-sha256: 0dfbe4be32be38bad9b2a7f5b79fa0d46af175a1e61d0c9ecbf29b40ad74c5f7
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: 6dc856efc3856b800be8c70fffd3dad57e61a58b86edf9f0fd0d7e4a666509fb
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Network endpoints for US government deployments - Microsoft Intune
 
@@ -34,7 +34,7 @@ Intune endpoints also use Azure Front Door for communicating with the Intune ser
 
 | Endpoint | IP address |
 | --- | --- |
-| \*.manage.microsoft.us | 52.227.99.114  20.141.108.112  13.72.17.166  52.126.185.115  52.227.211.91  23.97.10.212  52.227.29.124  52.247.174.16  52.227.29.244  52.227.208.144  52.227.1.233  20.141.104.221  52.247.134.218  20.141.78.227  13.77.236.201  62.10.86.128/25  62.10.87.128/25  20.159.110.0/25  20.159.111.0/25 Azure Front Door:51.54.53.136/29  51.54.114.160/29  62.11.173.176/29 |
+| \*.manage.microsoft.us | 52.227.99.114  20.141.108.112  13.72.17.166  52.126.185.115  52.227.211.91  23.97.10.212  52.227.29.124  52.247.174.16  52.227.29.244  52.227.208.144  52.227.1.233  20.141.104.221  52.247.134.218  20.141.78.227  13.77.236.201  62.10.86.128/25  62.10.87.128/25  20.159.110.0/25  20.159.111.0/25 Azure Front Door: 51.54.53.136/29  51.54.114.160/29  62.11.173.176/29 |
 | enterpriseregistration.microsoftonline.us | 13.72.188.239  13.72.55.179 |
 
 ## US Government customer designated endpoints
@@ -50,7 +50,7 @@ If you're using Intune to deploy PowerShell scripts or Win32 apps, you also need
 
 | Azure Scale Unit (ASU) | Storage name | CDN |
 | --- | --- | --- |
-| FXPASU01 | sovereignprodimedataprisovereignprodimedatasecsovereignprodimedatahotfix | imeswdsc-afd-pri.manage.microsoft.comimeswdsc-afd-sec.manage.microsoft.comimeswdsc-afd-hotfix.manage.microsoft.com |
+| FXPASU01 | sovereignprodimedatapri sovereignprodimedatasec sovereignprodimedatahotfix | imeswdsc-afd-pri.manage.microsoft.com imeswdsc-afd-sec.manage.microsoft.com imeswdsc-afd-hotfix.manage.microsoft.com |
 
 For diagnostic data used to monitor the health of the client side components:
 

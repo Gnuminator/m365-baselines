@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/intune/user-help/enrollment/enroll-linux
 read_on: 2026-12-16
 checked_on: 2026-12-16
-etag: "rh2QsBuOQzYUyAaVsYahIst9S2E="
+etag: "8RACQIDMUWrfKlrqcCJQJhK7000="
 last_modified: Fri, 04 Dec 2026 03:01:58 GMT
 learn_updated_at: 2026-11-11T08:32:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/user-help/enrollment/enroll-linux

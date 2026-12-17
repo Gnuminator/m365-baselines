@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/intune/user-help/device-actions/reset-device-windows
 read_on: 2026-12-16
 checked_on: 2026-12-16
-etag: "ZUf28ezoMmncWQyGedWxZhsicYU="
+etag: "knB+z244/latdPPz7BEBjUe50QU="
 last_modified: Fri, 04 Dec 2026 08:30:17 GMT
 learn_updated_at: 2026-04-08T22:35:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/user-help/device-actions/reset-device-windows
