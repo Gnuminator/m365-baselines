@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/entra/identity/managed-identities-azure-resources/tutorial-windows-managed-identities-vm-access
 read_on: 2026-12-15
 checked_on: 2026-12-15
-etag: "2zwLB3dVa9vVMgvvPMfQNUjA6n0="
+etag: "FtpX/gQBnmjrlvJNTGLybRRTv00="
 last_modified: Mon, 07 Dec 2026 10:37:58 GMT
 learn_updated_at: 2026-12-07T08:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/managed-identities-azure-resources/tutorial-windows-managed-identities-vm-access

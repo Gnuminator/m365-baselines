@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/intune/solutions/windows-virtual-machines
 read_on: 2026-12-16
 checked_on: 2026-12-16
-etag: "nVtGSTN4QlLl8vq7fIQU7r3+wRg="
+etag: "UK5vBFnL6tz+r0liFBK/Fgz3bdQ="
 last_modified: Fri, 04 Dec 2026 03:10:23 GMT
 learn_updated_at: 2026-12-02T23:35:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/solutions/windows-virtual-machines

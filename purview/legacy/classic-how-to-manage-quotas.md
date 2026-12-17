@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/purview/legacy/classic-how-to-manage-quotas
 read_on: 2026-12-16
 checked_on: 2026-12-16
-etag: "+bTzuojcKfIEMtu8PEGRYi7+tCE="
+etag: "sJdoFnOaiLsAiuaHnKX5w9SClHw="
 last_modified: Wed, 09 Dec 2026 04:52:08 GMT
 learn_updated_at: 2026-12-08T23:32:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/purview/legacy/classic-how-to-manage-quotas

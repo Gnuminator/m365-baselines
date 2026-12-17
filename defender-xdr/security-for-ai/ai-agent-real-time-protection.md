@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/defender-xdr/security-for-ai/ai-agent-real-time-protection
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "N2iV/7oDkeTywIQpB9eHudcFKK4="
+etag: "7Pb3UQsrvIIvOyMXDH+My5OI8lc="
 last_modified: Fri, 04 Dec 2026 03:01:38 GMT
 learn_updated_at: 2026-11-25T13:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/defender-xdr/security-for-ai/ai-agent-real-time-protection
 sha256: 55b83db73b57e5de8b6d238871f4f9481de4b692b95cb7428a611dad3a41171d
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Protect AI agents in real time using Microsoft Defender - Microsoft Defender XDR
 

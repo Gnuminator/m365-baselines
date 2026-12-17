@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/defender-cloud-apps/protect-box
 read_on: 2026-12-15
 checked_on: 2026-12-15
-etag: "mVqoMzEv16ZPrFluLyh06wxT1Jc="
+etag: "SQkn+t+cRizjSmlRQXHgrHBKmyk="
 last_modified: Mon, 14 Dec 2026 11:21:56 GMT
 learn_updated_at: 2026-12-14T08:35:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/defender-cloud-apps/protect-box

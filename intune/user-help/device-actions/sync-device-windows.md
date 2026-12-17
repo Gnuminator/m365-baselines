@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/intune/user-help/device-actions/sync-device-windows
 read_on: 2026-12-16
 checked_on: 2026-12-16
-etag: "jIk4Gfa1uH0m1/0wfya/8zYrYyQ="
+etag: "jTJgF3Q4oA5gnZppySDqEHs/WS0="
 last_modified: Fri, 04 Dec 2026 08:42:05 GMT
 learn_updated_at: 2026-11-09T18:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/user-help/device-actions/sync-device-windows

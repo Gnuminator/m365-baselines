@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/windows/security/application-security/application-control/app-control-for-business/appcontrol-and-applocker-overview
 read_on: 2026-12-15
 checked_on: 2026-12-15
-etag: "1yngi3i7udft/tNvKWxuzAuvRFY="
+etag: "uXEvH+FnKaMhYy8K8WLanWqCxT8="
 last_modified: Fri, 04 Dec 2026 03:22:06 GMT
 learn_updated_at: 2026-03-31T03:33:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/windows/security/application-security/application-control/app-control-for-business/appcontrol-and-applocker-overview

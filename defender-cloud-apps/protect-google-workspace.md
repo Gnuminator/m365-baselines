@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/defender-cloud-apps/protect-google-workspace
 read_on: 2026-12-15
 checked_on: 2026-12-15
-etag: "iB3If5wLs8TLuJRVSlJXzs5oaK4="
+etag: "dRGFQ9UXH1cWHeypIw47N1YzHVc="
 last_modified: Mon, 14 Dec 2026 08:58:51 GMT
 learn_updated_at: 2026-12-14T08:35:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/defender-cloud-apps/protect-google-workspace

@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/defender-cloud-apps/protect-dropbox
 read_on: 2026-12-15
 checked_on: 2026-12-15
-etag: "GFtFUecAOdBLjVnUZGtZqgTNDpc="
+etag: "An9BZ/nQxDNGFKlcFg1r07VY3do="
 last_modified: Mon, 14 Dec 2026 13:38:04 GMT
 learn_updated_at: 2026-12-14T08:35:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/defender-cloud-apps/protect-dropbox

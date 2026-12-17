@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/defender-xdr/pilot-deploy-defender-cloud-apps
 read_on: 2026-12-15
 checked_on: 2026-12-15
-etag: "uee2ITCCT8yV+kWzOUVKK5z23yc="
+etag: "libAjika6iSQf3rVCmO6Nt5GsLc="
 last_modified: Sat, 05 Dec 2026 09:24:01 GMT
 learn_updated_at: 2026-12-05T08:32:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/defender-xdr/pilot-deploy-defender-cloud-apps

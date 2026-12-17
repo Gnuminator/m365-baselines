@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/defender-endpoint/investigate-behind-proxy
 read_on: 2026-12-16
 checked_on: 2026-12-16
-etag: "F9xbuhl78+UM6VZD2iLNXcwrfXQ="
+etag: "JKAuKOZQ/1+B/v1CXA2uj5uodT0="
 last_modified: Mon, 14 Dec 2026 10:41:08 GMT
 learn_updated_at: 2026-12-14T08:35:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/defender-endpoint/investigate-behind-proxy

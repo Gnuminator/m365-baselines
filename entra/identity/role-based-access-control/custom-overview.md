@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/entra/identity/role-based-access-control/custom-overview
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "Hd/QqHO8fJift4uun7QVUkg0LuA="
+etag: "CPS1qhsQP27PCuIGXid4WnE3iME="
 last_modified: Sat, 05 Dec 2026 09:54:45 GMT
 learn_updated_at: 2026-10-02T17:47:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/role-based-access-control/custom-overview
 sha256: 4ee74b7c6bca809881e43bf7d70e06f897c0a2f07e5596d503f9c31c3a1f3715
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Overview of Microsoft Entra role-based access control (RBAC) - Microsoft Entra ID
 

@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/purview/event-driven-retention
 read_on: 2026-12-16
 checked_on: 2026-12-16
-etag: "iYbl7lRxCK0C5iLIcFpwPX02sPM="
+etag: "MV5ZPMpqdpRrW6m5PVgzO/M9+Wo="
 last_modified: Wed, 09 Dec 2026 00:30:10 GMT
 learn_updated_at: 2026-12-08T23:32:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/purview/event-driven-retention

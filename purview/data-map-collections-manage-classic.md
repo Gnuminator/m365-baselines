@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/purview/data-map-collections-manage-classic
 read_on: 2026-12-15
 checked_on: 2026-12-15
-etag: "DaUCqzleEd6sCvGqVGHW3xTYjio="
+etag: "Lg3mA6cc61Xs2gPVLferlcKa+80="
 last_modified: Wed, 09 Dec 2026 00:19:53 GMT
 learn_updated_at: 2026-12-08T23:32:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/purview/data-map-collections-manage-classic

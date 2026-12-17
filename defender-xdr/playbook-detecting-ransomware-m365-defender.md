@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/defender-xdr/playbook-detecting-ransomware-m365-defender
 read_on: 2026-12-15
 checked_on: 2026-12-15
-etag: "Qh/BIx91nm5Vr5lKHKa33I8Qxt4="
+etag: "Nttv2NKD0p+absLuBmT3Ldb+yyQ="
 last_modified: Sat, 05 Dec 2026 09:24:02 GMT
 learn_updated_at: 2026-12-05T08:32:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/defender-xdr/playbook-detecting-ransomware-m365-defender

@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/entra/identity/monitoring-health
 read_on: 2026-12-15
 checked_on: 2026-12-15
-etag: "JZnZSevXMGDLBBp1qJNKj9emO9A="
+etag: "GHX4b5upHOIT2rp0Lu6vFamhXAI="
 last_modified: Sat, 05 Dec 2026 09:54:30 GMT
 learn_updated_at: 2026-06-15T17:40:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/monitoring-health/

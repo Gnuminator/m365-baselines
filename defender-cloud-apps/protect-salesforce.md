@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/defender-cloud-apps/protect-salesforce
 read_on: 2026-12-15
 checked_on: 2026-12-15
-etag: "d3Xz0+TZ7JV+NPed0cZNqdajr+s="
+etag: "NJjzEI1R+jSZRhoh9VX3j+CYOSI="
 last_modified: Mon, 14 Dec 2026 11:11:28 GMT
 learn_updated_at: 2026-12-14T08:35:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/defender-cloud-apps/protect-salesforce

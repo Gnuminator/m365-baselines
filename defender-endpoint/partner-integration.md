@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/defender-endpoint/partner-integration
 read_on: 2026-12-16
 checked_on: 2026-12-16
-etag: "ffIg2yTzY0RTJXciD2RaJ4nwVR4="
+etag: "zw2H4ndaAta0ppPafC8SAqrZwSQ="
 last_modified: Mon, 14 Dec 2026 11:50:28 GMT
 learn_updated_at: 2026-12-14T08:35:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/defender-endpoint/partner-integration

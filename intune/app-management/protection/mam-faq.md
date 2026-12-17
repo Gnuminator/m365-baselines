@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/intune/app-management/protection/mam-faq
 read_on: 2026-12-16
 checked_on: 2026-12-16
-etag: "SQblZIosfD6yPPELkP8ZCQVVDVc="
+etag: "4NUg6I1LBCiexL5rTudn32H9AKU="
 last_modified: Fri, 04 Dec 2026 02:59:37 GMT
 learn_updated_at: 2026-11-09T18:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/app-management/protection/mam-faq

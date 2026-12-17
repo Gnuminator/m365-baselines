@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/entra/identity/saas-apps/paloaltonetworks-captiveportal-tutorial
 read_on: 2026-12-15
 checked_on: 2026-12-15
-etag: "RQWU3ezmj3T3NOzQQikeMYSrCy0="
+etag: "KNY0tBmJnKZQOIf1R6VABByEj1k="
 last_modified: Mon, 07 Dec 2026 10:41:00 GMT
 learn_updated_at: 2026-12-07T08:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/saas-apps/paloaltonetworks-captiveportal-tutorial

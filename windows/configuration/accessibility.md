@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/windows/configuration/accessibility
 read_on: 2026-12-15
 checked_on: 2026-12-15
-etag: "TcFtAo3XRa7X3e2ohjD/EPYRW20="
+etag: "bg8+jOryUQDLSgZS6Xjj4EmmnJ0="
 last_modified: Sat, 05 Dec 2026 08:59:26 GMT
 learn_updated_at: 2024-08-23T10:03:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/windows/configuration/accessibility/

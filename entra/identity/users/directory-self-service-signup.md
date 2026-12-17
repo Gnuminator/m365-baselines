@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/entra/identity/users/directory-self-service-signup
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "ZQRrFTlBmIzH4cIQjBgBHl5OSFk="
+etag: "+PbZNHqdOGVU1w5aBEh+Xg31W8E="
 last_modified: Sat, 05 Dec 2026 09:59:04 GMT
 learn_updated_at: 2026-06-16T22:43:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/users/directory-self-service-signup
 sha256: 054ad18f55e2fcacc1e53e9e558715d7ce18b44bed43aa4e5561b34a98c0f2f6
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Self-service sign up for email-verified users - Microsoft Entra ID
 

@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/purview/dlp-use-policies-non-microsoft-cloud-apps
 read_on: 2026-12-15
 checked_on: 2026-12-15
-etag: "lJ+vUiDEOf5wjo4LxoOjNzauhew="
+etag: "DJGAwWTl9sbyJinrAY8EjZhuIS8="
 last_modified: Wed, 09 Dec 2026 01:40:04 GMT
 learn_updated_at: 2026-12-08T23:32:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/purview/dlp-use-policies-non-microsoft-cloud-apps

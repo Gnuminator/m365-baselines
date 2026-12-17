@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/entra/agent-id/agent-blueprint
 read_on: 2026-12-15
 checked_on: 2026-12-15
-etag: "OwQsmt1CN8g/BoLdSUFyBVAD6J0="
+etag: "gTKHWoExG35ubIgx2PL2hCdk39A="
 last_modified: Tue, 08 Dec 2026 08:38:05 GMT
 learn_updated_at: 2026-12-08T08:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/agent-id/agent-blueprint

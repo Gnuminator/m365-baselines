@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/entra/identity/saas-apps/workday-writeback-tutorial
 read_on: 2026-12-15
 checked_on: 2026-12-15
-etag: "Y/FKaHb/7TpzSDONuEl3ljncDHc="
+etag: "fzC8p4R3vIActrJdCKZJ76Rf7Pw="
 last_modified: Mon, 07 Dec 2026 10:42:24 GMT
 learn_updated_at: 2026-12-07T08:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/saas-apps/workday-writeback-tutorial

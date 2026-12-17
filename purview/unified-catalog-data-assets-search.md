@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/purview/unified-catalog-data-assets-search
 read_on: 2026-12-16
 checked_on: 2026-12-16
-etag: "Ybw2T4JlZZeOF7L+K8wt3FbbvZ8="
+etag: "EoH7H34lwNZ6xfdHQpUPjOo2n/8="
 last_modified: Wed, 09 Dec 2026 00:18:51 GMT
 learn_updated_at: 2026-12-08T23:32:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/purview/unified-catalog-data-assets-search

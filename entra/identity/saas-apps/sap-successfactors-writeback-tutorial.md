@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/entra/identity/saas-apps/sap-successfactors-writeback-tutorial
 read_on: 2026-12-15
 checked_on: 2026-12-15
-etag: "qURo3EMfOVVjVgv64ENOfy2q6oc="
+etag: "j1531SJquqAyJpUjhfJMUPK0rdY="
 last_modified: Sat, 05 Dec 2026 09:57:56 GMT
 learn_updated_at: 2026-07-14T17:36:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/saas-apps/sap-successfactors-writeback-tutorial
