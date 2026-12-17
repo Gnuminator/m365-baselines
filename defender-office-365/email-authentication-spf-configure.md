@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/defender-office-365/email-authentication-spf-configure
 read_on: 2026-12-15
 checked_on: 2026-12-15
-etag: "+wC+ksS1t98ufeoF/KoB9ejQq50="
+etag: "mtepxmx49UgcigBxJblL0e3ytAg="
 last_modified: Sat, 05 Dec 2026 08:51:44 GMT
 learn_updated_at: 2026-12-05T08:32:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/defender-office-365/email-authentication-spf-configure

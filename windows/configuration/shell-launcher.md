@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/windows/configuration/shell-launcher
 read_on: 2026-12-15
 checked_on: 2026-12-15
-etag: "2XF5nj63thNHaK2UGDPJUU0afxg="
+etag: "qdGcg/POHbOJN1HagLN39B9a9mg="
 last_modified: Fri, 04 Dec 2026 02:31:10 GMT
 learn_updated_at: 2025-03-10T23:44:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/windows/configuration/shell-launcher/

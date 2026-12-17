@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/intune/device-configuration/endpoint-security/ref-account-protection-settings
-read_on: 2026-12-12
-checked_on: 2026-12-12
-etag: "bOLOLWQHRMHZykasu5Uzi8H18AQ="
+read_on: 2026-12-17
+checked_on: 2026-12-17
+etag: "Hd/fA1gPYP9O0VCG6UKJXTGdoT4="
 last_modified: Fri, 04 Dec 2026 08:28:59 GMT
 learn_updated_at: 2026-07-01T22:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/device-configuration/endpoint-security/ref-account-protection-settings
-sha256: 15706ec72bcd77ff40e80e2fb1c5ddd2565c5fd7b42e86f75c987d7955ab621c
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: 9d6ed740b49413a7a88fd44dc2bcec79fba65a4456f7b222a15cf3069e37171d
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Intune endpoint security Account protection (Preview) policy settings - Microsoft Intune
 
@@ -68,7 +68,7 @@ Due to how Intune determines the scope and applicability of Windows Hello for Bu
 
     - **Not configured** (*default*)
     - **Yes**
-- **Turn on Credential Guard**[CSP: DeviceGuard](https://go.microsoft.com/fwlink/?linkid=872424)
+- **Turn on Credential Guard** [CSP: DeviceGuard](https://go.microsoft.com/fwlink/?linkid=872424)
 
     Credential Guard uses Windows Hypervisor to provide protections. Credential Guard requires hardware support for Secure Boot and DMA protections. This setting is only successful on devices that meet the hardware requirements.
 

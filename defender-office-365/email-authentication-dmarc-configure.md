@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/defender-office-365/email-authentication-dmarc-configure
 read_on: 2026-12-15
 checked_on: 2026-12-15
-etag: "Qgn0N4hPq0dRO47R6zutP8dIwvY="
+etag: "21wR15/dL0gjb6CHYQdSHRJDQmo="
 last_modified: Sat, 05 Dec 2026 09:12:03 GMT
 learn_updated_at: 2026-12-05T08:32:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/defender-office-365/email-authentication-dmarc-configure

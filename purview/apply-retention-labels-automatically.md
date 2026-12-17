@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/purview/apply-retention-labels-automatically
 read_on: 2026-12-15
 checked_on: 2026-12-15
-etag: "5M43ZWN9+MdEA/5m9yr0F1ds3u8="
+etag: "CvtPHWy83Vvoas6wDBvzgYD6qMo="
 last_modified: Wed, 09 Dec 2026 00:06:23 GMT
 learn_updated_at: 2026-12-08T23:32:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/purview/apply-retention-labels-automatically

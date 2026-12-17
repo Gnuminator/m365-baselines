@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/windows/client-management/azure-ad-and-microsoft-intune-automatic-mdm-enrollment-in-the-new-portal
 read_on: 2026-12-15
 checked_on: 2026-12-15
-etag: "59I92i8LwbKepQsDhFyQtyAQjkI="
+etag: "h+KlEFqAf7Prh00VjjjueMQyCO4="
 last_modified: Sat, 05 Dec 2026 08:57:45 GMT
 learn_updated_at: 2025-08-04T17:52:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/windows/client-management/azure-ad-and-microsoft-intune-automatic-mdm-enrollment-in-the-new-portal

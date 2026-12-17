@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/purview/insider-risk-management-settings-share-data
 read_on: 2026-12-16
 checked_on: 2026-12-16
-etag: "d77bSLxUVemXIm78cJlcI+Wwjn0="
+etag: "0Bxdjg9fTTRi4OMzmlPD2csfDew="
 last_modified: Wed, 09 Dec 2026 01:08:09 GMT
 learn_updated_at: 2026-12-08T23:32:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/purview/insider-risk-management-settings-share-data

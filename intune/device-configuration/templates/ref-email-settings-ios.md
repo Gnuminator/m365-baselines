@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/intune/device-configuration/templates/ref-email-settings-ios
-read_on: 2026-12-12
-checked_on: 2026-12-12
-etag: "aQgyr6p+UyAiLQai6cddsi11wgA="
+read_on: 2026-12-17
+checked_on: 2026-12-17
+etag: "GxVt615wU8yhkO1UGZHWCmKUZ50="
 last_modified: Fri, 04 Dec 2026 08:29:11 GMT
 learn_updated_at: 2026-07-01T22:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/device-configuration/templates/ref-email-settings-ios
-sha256: ed7ec06f8c148b222c367641c4963fa22f5fb07741a790c388ee7cea436c8ef8
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: 00d1e62e64949c6b8ebbf2c6cfe10116b8ceb3770e82624820eb2b053b52c96b
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Configure Email settings for iOS/iPadOS devices in Microsoft Intune - Microsoft Intune
 
@@ -81,7 +81,7 @@ This article describes all the email settings available for devices running iOS/
     - When OAuth is enabled, end users have a different "Modern Authentication" email sign-in experience that supports multifactor authentication (MFA).
     - Some organizations disable the end user's ability to do [self-service application access](/en-us/azure/active-directory/manage-apps/manage-self-service-access). In this scenario, the Modern Authentication sign-in can fail until an admin creates the "iOS Accounts" enterprise app, and grant users access to the app in Microsoft Entra ID.
 
-        The default action is to add an application using the [Application Access Panel](/en-us/azure/active-directory/user-help/active-directory-saas-access-panel-introduction)**Add App** feature **without business approval**. For more information, go to [assign users to applications](/en-us/azure/active-directory/manage-apps/ways-users-get-assigned-to-applications).
+        The default action is to add an application using the [Application Access Panel](/en-us/azure/active-directory/user-help/active-directory-saas-access-panel-introduction) **Add App** feature **without business approval**. For more information, go to [assign users to applications](/en-us/azure/active-directory/manage-apps/ways-users-get-assigned-to-applications).
 
     Note
 

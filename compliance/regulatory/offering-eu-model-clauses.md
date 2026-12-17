@@ -2,8 +2,8 @@
 source: https://learn.microsoft.com/compliance/regulatory/offering-eu-model-clauses
 read_on: 2026-12-15
 checked_on: 2026-12-15
-etag: "AtG0UAHN7R3FQgsn9AryEaXlPiU="
-last_modified: Fri, 04 Dec 2026 20:05:36 GMT
+etag: "tuA7sdbkVCgWVHxOTmQV+6tAnEE="
+last_modified: Wed, 16 Dec 2026 07:49:03 GMT
 learn_updated_at: 2026-06-02T17:32:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/compliance/regulatory/offering-eu-model-clauses
 sha256: 4e226616a3a173bdfb39d332b114da4728ae91d6829d5c0d536d8e23a2668c09

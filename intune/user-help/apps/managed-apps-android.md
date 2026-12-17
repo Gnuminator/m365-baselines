@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/intune/user-help/apps/managed-apps-android
 read_on: 2026-12-16
 checked_on: 2026-12-16
-etag: "BSgISXt4Uqm2p8dnsdFJE3tXEn4="
+etag: "TY1dUaiGdvW4lgMzbPopqcKorww="
 last_modified: Fri, 04 Dec 2026 08:41:41 GMT
 learn_updated_at: 2026-11-12T08:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/user-help/apps/managed-apps-android

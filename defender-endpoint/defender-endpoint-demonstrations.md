@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/defender-endpoint/defender-endpoint-demonstrations
 read_on: 2026-12-16
 checked_on: 2026-12-16
-etag: "DoD7ShU2JThYYWjulEf1+3fZJak="
+etag: "V9F8Q8tDZz4EmBWbKNOYnNgmxDo="
 last_modified: Sat, 05 Dec 2026 09:21:51 GMT
 learn_updated_at: 2026-12-05T08:32:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/defender-endpoint/defender-endpoint-demonstrations

@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/intune/device-configuration/endpoint-security/ref-security-experience-settings-windows
-read_on: 2026-12-12
-checked_on: 2026-12-12
-etag: "fW6GkhHwpqM/dlogGeX9cp3LzFY="
+read_on: 2026-12-17
+checked_on: 2026-12-17
+etag: "5SB9rsOLmTgWxJyGQKLCtiNe5BU="
 last_modified: Fri, 04 Dec 2026 21:44:56 GMT
 learn_updated_at: 2026-07-01T22:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/device-configuration/endpoint-security/ref-security-experience-settings-windows
-sha256: 9f18ec33777f8c14ae92196e04bdda86987aa1285a44c6a7a450859a844c6b9f
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: 907185cd2c730cb6921e87c3c810ec13412fdfb2c575e11645b53dc5fbfe6a0c
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Antivirus policy settings for Windows Security experience policy for Microsoft Intune - Microsoft Intune
 
@@ -22,7 +22,7 @@ This article details the settings in the Windows Security experience profile for
 
 **Windows Security**:
 
-- **Enable tamper protection to prevent Microsoft Defender being disabled**[Prevent changes to security settings with Tamper Protection](https://go.microsoft.com/fwlink/?linkid=2066083)
+- **Enable tamper protection to prevent Microsoft Defender being disabled** [Prevent changes to security settings with Tamper Protection](https://go.microsoft.com/fwlink/?linkid=2066083)
 
     - **Not configured** (*default*) - When the *Enable* or *Disable* state exists on a client, deploying *Not configured* has no impact on the setting.
     - **Enable** - Enable the Tamper Protection restriction. To change the state from either enabled or disabled, deploy the opposite setting to have effect.

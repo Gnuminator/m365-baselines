@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/intune/fundamentals/certificates/third-party-ca-scep
-read_on: 2026-12-12
-checked_on: 2026-12-12
-etag: "un1dJuAGxJYUC0uDvsJuhALVWTk="
+read_on: 2026-12-17
+checked_on: 2026-12-17
+etag: "U6PHQUKsrED3fNSLdlDY9zxcQDA="
 last_modified: Fri, 04 Dec 2026 03:18:14 GMT
 learn_updated_at: 2026-07-01T22:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/fundamentals/certificates/third-party-ca-scep
-sha256: 7ec1d6faea28b16b2ae68ac284ee2617e3e67571c29c0d6e667fb79b3e2f9da6
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: 5deb4cef1d3ff894016f314e888b0149047788d97873c294f5758038cd0a1b09
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Use third-party certification authorities (CA) with SCEP in Microsoft Intune - Microsoft Intune
 
@@ -93,7 +93,7 @@ Be sure you have the required permissions to register a Microsoft Entra app. See
         1. On the *Request API permissions* page, select **Microsoft Graph** &gt; **Application permissions**.
         2. Expand **Application** and select the checkbox for **Application.Read.All** (Read all applications).
         3. Select **Add permissions** to save this configuration.
-8. Remain on the **API permissions** page, and select **Grant admin consent for*****&lt;your tenant&gt;***, and then select **Yes**.
+8. Remain on the **API permissions** page, and select **Grant admin consent for** ***&lt;your tenant&gt;***, and then select **Yes**.
 
     The app registration process in Microsoft Entra ID is complete.
 

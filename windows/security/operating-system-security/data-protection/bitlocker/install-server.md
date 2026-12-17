@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/windows/security/operating-system-security/data-protection/bitlocker/install-server
 read_on: 2026-12-15
 checked_on: 2026-12-15
-etag: "A5NiFgWP6l3Jn0gccJwPiZXzRdk="
+etag: "VUNv+ccYtMIuxWAbQ03Z+llF0Qg="
 last_modified: Fri, 04 Dec 2026 03:29:50 GMT
 learn_updated_at: 2026-10-08T11:38:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/windows/security/operating-system-security/data-protection/bitlocker/install-server

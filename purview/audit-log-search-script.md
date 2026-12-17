@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/purview/audit-log-search-script
 read_on: 2026-12-15
 checked_on: 2026-12-15
-etag: "4BYje411hN27bBDLhc2AbkwKHMk="
+etag: "1oK+osDzJKjjM74BsT0g4826eFw="
 last_modified: Wed, 09 Dec 2026 01:57:06 GMT
 learn_updated_at: 2026-12-08T23:32:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/purview/audit-log-search-script

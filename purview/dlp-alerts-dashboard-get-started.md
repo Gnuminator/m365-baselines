@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/purview/dlp-alerts-dashboard-get-started
 read_on: 2026-12-15
 checked_on: 2026-12-15
-etag: "18dSc/9GTpLzkCpWxsOCQMdmhGk="
+etag: "+jkBVX+XS6Nkp546+WOFbVrN4Jk="
 last_modified: Wed, 09 Dec 2026 01:30:30 GMT
 learn_updated_at: 2026-12-08T23:32:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/purview/dlp-alerts-dashboard-get-started

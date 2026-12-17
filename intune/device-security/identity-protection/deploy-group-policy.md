@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/intune/device-security/identity-protection/deploy-group-policy
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "6/b6go7auCFEnxU5mlBzOML13HQ="
+etag: "KPV1R7OyqTv5T1fcx3/T+IwVNVQ="
 last_modified: Fri, 04 Dec 2026 08:29:35 GMT
 learn_updated_at: 2026-04-15T17:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/device-security/identity-protection/deploy-group-policy
 sha256: eb69b10faba873823d07e578b3ff2887576aa38d89582de6a780c06736185433
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Deploy policy for Windows Hello to groups of Windows devices - Microsoft Intune
 

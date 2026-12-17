@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/windows/security/hardware-security/tpm/tpm-recommendations
 read_on: 2026-12-15
 checked_on: 2026-12-15
-etag: "GtY/Cnj9CP/RvgSuJCdISZWQ/6I="
+etag: "iMw4hGUSSOhlpb9OMnECOagjF7o="
 last_modified: Fri, 04 Dec 2026 03:01:55 GMT
 learn_updated_at: 2026-10-08T11:38:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/windows/security/hardware-security/tpm/tpm-recommendations

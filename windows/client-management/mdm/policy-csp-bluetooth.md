@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/windows/client-management/mdm/policy-csp-bluetooth
 read_on: 2026-12-15
 checked_on: 2026-12-15
-etag: "wzobs4mDfvCl5dV+2w3qLqlmy20="
+etag: "gBNdbuRVUpDALJ82UozhtE0JC28="
 last_modified: Fri, 04 Dec 2026 05:48:09 GMT
 learn_updated_at: 2026-11-17T19:03:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/windows/client-management/mdm/policy-csp-bluetooth

@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/purview/dlp-policy-design
 read_on: 2026-12-15
 checked_on: 2026-12-15
-etag: "1m4N/uhQDLcPb9JdF5T7X2zCYwA="
+etag: "OjWqiNp5XJwHn2Y4WkiG/uepEV4="
 last_modified: Tue, 08 Dec 2026 23:48:05 GMT
 learn_updated_at: 2026-12-08T23:32:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/purview/dlp-policy-design

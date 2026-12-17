@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/intune/fundamentals/china
-read_on: 2026-12-12
-checked_on: 2026-12-12
-etag: "ma3CQVh5qg6TgFHEv1fuZtkCFiM="
+read_on: 2026-12-17
+checked_on: 2026-12-17
+etag: "f7KA48hm7iu1BlDIajWzgr/6Auo="
 last_modified: Fri, 04 Dec 2026 21:18:01 GMT
 learn_updated_at: 2026-11-25T23:33:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/fundamentals/china
-sha256: 37a0e1458b8663e99073fdd7618e816ead08c89b37de730260aec6856b934285
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: 8dc85f15d46c314c03093805c048439b0a5b95fac66dd616ac635d670fd6861c
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Intune operated by 21Vianet in China - Microsoft Intune
 
@@ -67,7 +67,7 @@ The following features are not available in Intune operated by 21Vianet. Windows
 | **Fencing** | Not available. |
 | **[Android Open Source Project (AOSP) management](../device-enrollment/android/setup-aosp-corporate-userless)** | Not supported for corporate devices. |
 | **[Jamf partner device management integration](../device-security/conditional-access-integration/configure-jamf-cloud-connector)** | Not supported for macOS devices. |
-| **[Microsoft Intune advanced capabilities](advanced-capabilities)** | None of the following advanced capabilities are available: - [Firmware Over-the-Air updates](../device-updates/android/manage-fota)- [Specialty device management](../device-management/specialty-devices)- [Microsoft Tunnel for MAM](../device-security/microsoft-tunnel/mam)- [Advanced Analytics](../advanced-analytics/)- [Remote Help](../remote-help/)- [Microsoft Cloud PKI](../cloud-pki/)- [Endpoint Privilege Management](../epm/overview)- [Enterprise Application Management](../app-management/deployment/enterprise-app-management) |
+| **[Microsoft Intune advanced capabilities](advanced-capabilities)** | None of the following advanced capabilities are available: - [Firmware Over-the-Air updates](../device-updates/android/manage-fota) - [Specialty device management](../device-management/specialty-devices) - [Microsoft Tunnel for MAM](../device-security/microsoft-tunnel/mam)- [Advanced Analytics](../advanced-analytics/) - [Remote Help](../remote-help/)- [Microsoft Cloud PKI](../cloud-pki/)- [Endpoint Privilege Management](../epm/overview) - [Enterprise Application Management](../app-management/deployment/enterprise-app-management) |
 | **Autopatch and updates** | [Windows Autopatch](/en-us/windows/deployment/windows-autopatch/overview/windows-autopatch-overview) |
 |  | [Feature updates for Windows in Intune](../device-updates/windows/manage-feature-updates) |
 |  | [Quality updates for Windows in Intune](../device-updates/windows/manage-quality-updates) |

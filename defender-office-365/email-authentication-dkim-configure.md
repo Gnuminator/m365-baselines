@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/defender-office-365/email-authentication-dkim-configure
 read_on: 2026-12-15
 checked_on: 2026-12-15
-etag: "sYA8gbRlK/ENzk84+tHi2Dx9TqI="
+etag: "8cg2pY0B7Q67byhTqd0sNSqcTJs="
 last_modified: Sat, 05 Dec 2026 08:51:36 GMT
 learn_updated_at: 2026-12-05T08:32:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/defender-office-365/email-authentication-dkim-configure

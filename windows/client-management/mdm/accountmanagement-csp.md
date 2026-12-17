@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/windows/client-management/mdm/accountmanagement-csp
 read_on: 2026-12-15
 checked_on: 2026-12-15
-etag: "dlCVGBLB0Jo6akIFnFbFz0Vtgag="
+etag: "yWGX9Cjo2QQt65Xgotq2PoSHAds="
 last_modified: Fri, 04 Dec 2026 05:46:28 GMT
 learn_updated_at: 2026-10-23T02:47:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/windows/client-management/mdm/accountmanagement-csp

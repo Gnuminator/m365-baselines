@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/intune/device-security
 read_on: 2026-12-16
 checked_on: 2026-12-16
-etag: "ls0ae3FD6hPwEC/wzIl+qCzoNqU="
+etag: "mWB6OWghM37SbZ7S0T4l5Yabp2w="
 last_modified: Fri, 04 Dec 2026 08:29:31 GMT
 learn_updated_at: 2026-11-17T18:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/device-security/

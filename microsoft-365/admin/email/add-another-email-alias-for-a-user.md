@@ -1,0 +1,58 @@
+---
+source: https://learn.microsoft.com/microsoft-365/admin/email/add-another-email-alias-for-a-user
+read_on: 2026-12-17
+checked_on: 2026-12-17
+etag: "1ioTGSwbNY2Qg74yB0saD2g7Imc="
+last_modified: Tue, 15 Dec 2026 18:11:26 GMT
+learn_updated_at: 2026-12-15T17:35:00.0000000Z
+learn_canonical: https://learn.microsoft.com/en-us/microsoft-365/admin/email/add-another-email-alias-for-a-user?view=o365-worldwide
+sha256: 5c96bbd5a63a393be220c89a40d1f284cf8465700f3b5295cdf1202e8cefa5ff
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
+---
+# Add another email alias for a user - Microsoft 365 admin
+
+A primary email address in Microsoft 365 is usually the email address a user was assigned when their account was created. When the user sends email to someone else, their primary email address is what typically appears in the *From* field in email apps. They can also have more than one email address associated with their Microsoft 365 for business account. These additional addresses are called aliases. You can create up to 400 aliases for a user. No additional fees or licenses are required. This article is for Microsoft 365 administrators who have business subscriptions. It's not for home users.
+
+For example, Jenna at your organization has the email address jenna@contosoco.com, but she also wants to receive email at jen@contosoco.com because some people refer to her by that name. You can create aliases for her so that email sent to both email addresses go to Jenna's inbox.
+
+If you want multiple people to manage email sent to a single email address like info@contoso.com or sales@contoso.com, create a shared mailbox. Learn more at [Create a shared mailbox](create-a-shared-mailbox).
+
+Note
+
+This article is for Microsoft 365 administrators who have business subscriptions. It's not for home users.
+
+## Before you begin
+
+Managing email aliases for a user requires an Exchange-based administrative role, such as Exchange Administrator. For more info, see [About admin roles in the Microsoft 365 admin center](/en-us/microsoft-365/admin-center/about-admin-roles).
+
+## Add email aliases to a user
+
+1. In the admin center, go to the **Users** &gt; [Active users](https://go.microsoft.com/fwlink/p/?linkid=834822) page.
+2. On the **Active Users** page, select the user you want to manage.
+3. Under **Aliases** and select **Manage username and email**. You won't see this option if the person doesn't have a license assigned to them.
+4. On the **Manage username and email** page, add the new alias in the **Username** field, select a domain and choose **Add**.
+
+    Tip
+
+    The email alias must end with a domain from the drop-down list. To add another domain name to the list, see [Add a domain to Microsoft 365](/en-us/microsoft-365/domains/add-domain).
+5. When you're done, choose **Save changes**. It can take up 24 hours for the new aliases to update.
+6. The user will now have a primary address and an alias. For example, all mail sent to jenna@contoso.com, and her alias, jen@contoso.com, will go to Jenna's inbox. **When the user replies, the *From* address will depend on her Outlook client. Outlook on the web will use the alias at which the email was received. Outlook desktop will use her primary email alias.**
+
+### Sending email from the proxy address easily
+
+Your users can now send from their aliases when using Outlook on the web. When the `Set-OrganizationConfig -SendFromAliasEnabled $true` cmdlet is set, users within the organization will get access to a list of checkboxes where each entry corresponds to an alias in their Outlook settings. Selecting an alias will make it appear in the **From** dropdown in the **Compose** form.
+
+## Troubleshooting
+
+### Did you get "A parameter cannot be found that matches parameter name EmailAddresses" message?
+
+If you get this error message it means that it's taking a bit longer to finish setting up your tenant, or your custom domain if you recently added one. The setup process can take up to 4 hours to complete. Wait a while so the setup process has time to finish, and then try again. If the problem persists, call Support and they will do a full sync for you.
+
+### Did you get "This user is synchronized with your local Active Directory. Some details can be edited only through your local Active Directory" message?
+
+If you get this error message, it means that you need to add the alias in your on-premises Active Directory. Open Active Directory Users and Computers (ADUC) and select the user account you would like to edit. Select **Properties** &gt; **Attribute Editor** &gt; **proxyAddresses** (if not visible, under ADUC's **View** menu, enable **Advanced Features**). Next, add the required alias, which should start with the all-lowercase prefix "smtp:" (for example, `smtp:jsmith@contoso.com`). Lastly, wait for the changes to sync to Microsoft Entra ID.
+
+### Did you purchase your subscription from GoDaddy or another Partner?
+
+If you purchased your subscription from GoDaddy or another Partner, to set the new alias as the primary, you can't set the new alias in the Microsoft 365 admin center. You must go to the GoDaddy/partner management console.

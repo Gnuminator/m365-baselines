@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/purview/set-up-an-archive-and-deletion-policy-for-mailboxes
 read_on: 2026-12-16
 checked_on: 2026-12-16
-etag: "6TZNTFW8+jy/+Q80AzYRywsyYpg="
+etag: "xNUCUayINuPk8slKf6+mMBfXcbY="
 last_modified: Wed, 09 Dec 2026 03:27:34 GMT
 learn_updated_at: 2026-12-08T23:32:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/purview/set-up-an-archive-and-deletion-policy-for-mailboxes

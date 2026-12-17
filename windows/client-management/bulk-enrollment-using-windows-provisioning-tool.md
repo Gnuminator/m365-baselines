@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/windows/client-management/bulk-enrollment-using-windows-provisioning-tool
 read_on: 2026-12-15
 checked_on: 2026-12-15
-etag: "W4IS7q3ynJ+t9HnjAkZIDTII1nc="
+etag: "xEy8lbG8B1iRHzJPJs+qUyw41v4="
 last_modified: Sat, 05 Dec 2026 08:57:45 GMT
 learn_updated_at: 2025-08-04T17:52:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/windows/client-management/bulk-enrollment-using-windows-provisioning-tool

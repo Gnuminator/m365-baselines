@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/defender-business/get-defender-business
 read_on: 2026-12-15
 checked_on: 2026-12-15
-etag: "rVTBewq331onJolacmtZk43/WhE="
+etag: "/mk1jjMfuVJ43ErhMGSYCkb3yTg="
 last_modified: Sat, 05 Dec 2026 09:20:45 GMT
 learn_updated_at: 2026-12-05T08:32:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/defender-business/get-defender-business

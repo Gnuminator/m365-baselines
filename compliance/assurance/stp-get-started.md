@@ -2,8 +2,8 @@
 source: https://learn.microsoft.com/compliance/assurance/stp-get-started
 read_on: 2026-12-15
 checked_on: 2026-12-15
-etag: "DNrfVS+5kYEw86w+Z7Kt9+HnT9U="
-last_modified: Fri, 04 Dec 2026 04:46:23 GMT
+etag: "XOBUc7iuYkuZqtEU3+AqlsKxGrs="
+last_modified: Wed, 16 Dec 2026 08:16:54 GMT
 learn_updated_at: 2026-04-06T21:51:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/compliance/assurance/stp-get-started
 sha256: a7f807a15cdf65dcdd2eb3217e7c4ef5683f7de45ea479495cc933664d732dbd

@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/windows/configuration/shell-launcher/xsd
 read_on: 2026-12-15
 checked_on: 2026-12-15
-etag: "KQnnHgqCW3AF9KCvBDQdOdVJz8c="
+etag: "hg2JvKWXXcfgfTsrYFX9jIhofyE="
 last_modified: Sat, 05 Dec 2026 05:44:18 GMT
 learn_updated_at: 2025-03-10T23:44:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/windows/configuration/shell-launcher/xsd

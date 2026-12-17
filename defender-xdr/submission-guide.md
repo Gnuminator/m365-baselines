@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/defender-xdr/submission-guide
 read_on: 2026-12-15
 checked_on: 2026-12-15
-etag: "THB03XTDa4hMMvWXQzr3CT0lwHA="
+etag: "Grsr/jgK/JIdnfvBrNNJrXc8CFQ="
 last_modified: Sat, 05 Dec 2026 09:01:33 GMT
 learn_updated_at: 2026-12-05T08:32:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/defender-xdr/submission-guide

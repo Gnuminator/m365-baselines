@@ -2,8 +2,8 @@
 source: https://learn.microsoft.com/compliance/regulatory/offering-iso-27018
 read_on: 2026-12-15
 checked_on: 2026-12-15
-etag: "l0pOW874bIAGUoZMgoGSCSGLMy0="
-last_modified: Sat, 05 Dec 2026 00:12:11 GMT
+etag: "2OkEL2CfVrDGGr3Ha+nGTih4Hyw="
+last_modified: Wed, 16 Dec 2026 08:50:47 GMT
 learn_updated_at: 2026-09-01T22:32:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/compliance/regulatory/offering-iso-27018
 sha256: 4e7e99e7804931a14e121afb3e4c1632b81ba7a2d673df70a81de88e3044196b

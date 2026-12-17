@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/defender-endpoint/collect-diagnostic-data
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "A0wZHERoqSQysxglAzWX/Fhr7w4="
+etag: "/w6geG0fG8Hr5J0aGtyvh7iYexU="
 last_modified: Fri, 04 Dec 2026 08:23:10 GMT
 learn_updated_at: 2026-11-17T23:36:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/defender-endpoint/collect-diagnostic-data
 sha256: cfee11cc8792d4aec9bfb1cebd28bbc3b499dfb71446495055c525c1b37e37f4
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Collect Microsoft Defender Antivirus diagnostic data - Microsoft Defender for Endpoint
 

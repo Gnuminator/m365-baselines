@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/defender-office-365/outbound-spam-policies-configure
 read_on: 2026-12-15
 checked_on: 2026-12-15
-etag: "U7VV4grQgusbG+bH+ZoQCI75sUk="
+etag: "jfmFqRVvzCZahQy4IQwu6FpbeFc="
 last_modified: Sat, 05 Dec 2026 09:23:05 GMT
 learn_updated_at: 2026-12-05T08:32:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/defender-office-365/outbound-spam-policies-configure

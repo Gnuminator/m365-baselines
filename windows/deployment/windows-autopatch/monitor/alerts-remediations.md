@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/windows/deployment/windows-autopatch/monitor/alerts-remediations
 read_on: 2026-12-15
 checked_on: 2026-12-15
-etag: "T4qmt5c1vb/O6EW7aFdOGR7ngyA="
+etag: "7L38Fcy4K+Pa9QsAPzYbEBJfSiA="
 last_modified: Fri, 04 Dec 2026 04:56:57 GMT
 learn_updated_at: 2026-12-02T18:45:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/windows/deployment/windows-autopatch/monitor/alerts-remediations

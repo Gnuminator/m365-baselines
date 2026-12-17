@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/microsoft-agent-365/admin/agent-tools-overview
 read_on: 2026-12-15
 checked_on: 2026-12-15
-etag: "R7GP4QMFmUe0GvPVtlWVbVxYubE="
+etag: "U3tz7DxgRvy6YMbvr9rU/6APNsk="
 last_modified: Fri, 11 Dec 2026 20:22:35 GMT
 learn_updated_at: 2026-12-11T19:09:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/microsoft-agent-365/admin/agent-tools-overview

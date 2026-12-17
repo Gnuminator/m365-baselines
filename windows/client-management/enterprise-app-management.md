@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/windows/client-management/enterprise-app-management
 read_on: 2026-12-15
 checked_on: 2026-12-15
-etag: "TVDIHP+crUQCbysclVmgtlzjVpk="
+etag: "/Yun2T+t4LXu2VVg/3WEXnyz+cA="
 last_modified: Fri, 04 Dec 2026 09:30:29 GMT
 learn_updated_at: 2025-08-04T17:52:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/windows/client-management/enterprise-app-management

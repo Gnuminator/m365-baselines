@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/defender-office-365/mdo-support-teams-about
-read_on: 2026-12-12
-checked_on: 2026-12-12
-etag: "7/Dgj3ElL2rtpbkPV6grtbM3Trg="
+read_on: 2026-12-17
+checked_on: 2026-12-17
+etag: "rrEKsjtNXajjok0yNSYi/svaLBU="
 last_modified: Sat, 05 Dec 2026 09:23:04 GMT
 learn_updated_at: 2026-12-05T08:32:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/defender-office-365/mdo-support-teams-about
-sha256: 562118b3c1941415819948e31379aabdcdcac8126c1cbc60980bb1ae7e1728e1
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: f6b4d1579c791ac0d65b64586d73d8afafe8819aeeb3507872dc3f014e063afa
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Microsoft Defender for Office 365 support for Microsoft Teams - Microsoft Defender for Office 365
 
@@ -48,7 +48,7 @@ Microsoft 365 E5 and Defender for Office 365 Plan 2 extend Teams protection with
 
 These features are summarized in the following table:
 
-| Feature | All Teamslicenses | Defender for Office 365Plan 1 | Defender for Office 365Plan 2 |
+| Feature | All Teams licenses | Defender for Office 365 Plan 1 | Defender for Office 365 Plan 2 |
 | --- | --- | --- | --- |
 | Built-in virus protection (SharePoint, OneDrive, Teams) | ![](media/feature_present_icon.png) | ![](media/feature_present_icon.png) | ![](media/feature_present_icon.png) |
 | Microsoft Teams external domain anomalies report | ![](media/feature_present_icon.png) | ![](media/feature_present_icon.png) | ![](media/feature_present_icon.png) |

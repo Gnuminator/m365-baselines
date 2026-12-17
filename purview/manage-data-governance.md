@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/purview/manage-data-governance
 read_on: 2026-12-16
 checked_on: 2026-12-16
-etag: "s97C+B2Q6AXkTFDMjumeyZ/4wq0="
+etag: "cdPWL/9cHoAq6nbQueZ+wMnZN8Q="
 last_modified: Wed, 09 Dec 2026 01:28:53 GMT
 learn_updated_at: 2026-12-08T23:32:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/purview/manage-data-governance

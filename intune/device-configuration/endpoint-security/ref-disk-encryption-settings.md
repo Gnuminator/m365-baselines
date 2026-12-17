@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/intune/device-configuration/endpoint-security/ref-disk-encryption-settings
-read_on: 2026-12-12
-checked_on: 2026-12-12
-etag: "B6WcotZapkdoRWEv9Rye+rI21TM="
+read_on: 2026-12-17
+checked_on: 2026-12-17
+etag: "wCgbTja3Lh5ryBdJNL9iKnFZAJs="
 last_modified: Fri, 04 Dec 2026 04:43:49 GMT
 learn_updated_at: 2026-07-01T22:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/device-configuration/endpoint-security/ref-disk-encryption-settings
-sha256: 4319d17529651a7d6458790382f50ff3f8e290b11214f847d912bdbbc578d75d
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: a277cf676a8e5abf73ea0bb03bb17e2d1cb599df0861b34ba7de9add34c41ba0
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Intune endpoint security disk encryption policy settings - Microsoft Intune
 
@@ -53,7 +53,7 @@ Supported platforms and profiles:
 
     When set to *Yes*, you can configure more settings for FileVault.
 
-    - **Recovery key type***Personal key* recovery keys are created for devices. Configure the following settings for the personal key:
+    - **Recovery key type** *Personal key* recovery keys are created for devices. Configure the following settings for the personal key:
 
         - **Personal recovery key rotation** Specify how frequently the personal recovery key for a device will rotate. You can select the default of **Not configured**, or a value of **1** to **12** months.
         - **Escrow location description of personal recovery key** Specify a short message to the user that explains how they can retrieve their personal recovery key. The user sees this message on their sign in screen when prompted to enter their personal recovery key if a password is forgotten.

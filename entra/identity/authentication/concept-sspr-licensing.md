@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/entra/identity/authentication/concept-sspr-licensing
-read_on: 2026-12-12
-checked_on: 2026-12-12
-etag: "/q0UiK6YAxtD4juZFTtw5ugZszc="
+read_on: 2026-12-17
+checked_on: 2026-12-17
+etag: "WuPZxzdsxA7xPpWYCXuWdibq56E="
 last_modified: Sat, 05 Dec 2026 09:01:55 GMT
 learn_updated_at: 2026-02-13T06:06:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/authentication/concept-sspr-licensing
-sha256: 0f27cb1e39481856beb6a50023c19b5311a059d4844031d41fdacf955b597e58
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: ce9729db2d4b1d545250386506143f662186548cb85a179860e274594eca48a5
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # License self-service password reset - Microsoft Entra ID
 
@@ -28,9 +28,9 @@ The following table outlines the different SSPR scenarios for password change, r
 
 | Feature | Microsoft Entra ID Free | Microsoft 365 Business Standard | Microsoft 365 Business Premium | Microsoft Entra ID P1 or P2 |
 | --- | --- | --- | --- | --- |
-| **Cloud-only user password change**When a user in Microsoft Entra ID knows their password and wants to change it to something new. | ● | ● | ● | ● |
-| **Cloud-only user password reset**When a user in Microsoft Entra ID forgets their password and needs to reset it. |  | ● | ● | ● |
-| **Hybrid user password change or reset with on-prem writeback**When a user in Microsoft Entra synchronized from an on-premises directory using Microsoft Entra Connect wants to change or reset their password and also write the new password back to on-premises. |  |  | ● | ● |
+| **Cloud-only user password change** When a user in Microsoft Entra ID knows their password and wants to change it to something new. | ● | ● | ● | ● |
+| **Cloud-only user password reset** When a user in Microsoft Entra ID forgets their password and needs to reset it. |  | ● | ● | ● |
+| **Hybrid user password change or reset with on-prem writeback** When a user in Microsoft Entra synchronized from an on-premises directory using Microsoft Entra Connect wants to change or reset their password and also write the new password back to on-premises. |  |  | ● | ● |
 
 Warning
 

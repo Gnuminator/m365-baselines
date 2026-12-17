@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/purview/sit-sensitive-information-type-entity-definitions
 read_on: 2026-12-16
 checked_on: 2026-12-16
-etag: "hoVacPwZ/3bcutuxXrJxHLdu6DQ="
+etag: "1V5+C1QcF/3RCcYwFyZcWwHuX1Y="
 last_modified: Tue, 08 Dec 2026 23:41:16 GMT
 learn_updated_at: 2026-12-08T23:32:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/purview/sit-sensitive-information-type-entity-definitions

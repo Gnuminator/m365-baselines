@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/purview/information-barriers-policies
 read_on: 2026-12-16
 checked_on: 2026-12-16
-etag: "A2biC/EfKmzoRp6u34rNv05b5Kc="
+etag: "brNB0vPuinTFEQMMyXDwB6aOiAg="
 last_modified: Wed, 09 Dec 2026 06:09:28 GMT
 learn_updated_at: 2026-12-08T23:32:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/purview/information-barriers-policies
