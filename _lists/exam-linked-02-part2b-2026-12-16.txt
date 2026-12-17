@@ -135,6 +135,7 @@ https://learn.microsoft.com/en-us/intune/intune-service/configuration/wi-fi-sett
 https://learn.microsoft.com/en-us/intune/intune-service/configuration/wired-network-settings-windows
 https://learn.microsoft.com/en-us/mem/intune-service/fundamentals/filters
 https://learn.microsoft.com/en-us/mem/intune-service/remote-actions/devices-wipe
+https://learn.microsoft.com/en-us/mem/intune-service/user-help/reset-device-company-portal-windows
 https://learn.microsoft.com/en-us/intune/intune-service/fundamentals/intune-endpoints
 https://learn.microsoft.com/en-us/mem/intune/enrollment/corporate-identifiers-add
 https://learn.microsoft.com/en-us/intune/intune-service/enrollment/corporate-identifiers-add
@@ -233,11 +234,15 @@ https://learn.microsoft.com/en-us/intune/intune-service/configuration/device-res
 https://learn.microsoft.com/en-us/defender-cloud-apps/connect-azure
 https://learn.microsoft.com/en-us/windows/security/identity-protection/hello-for-business/hello-hybrid-cloud-kerberos-trust-provision
 https://learn.microsoft.com/en-us/mem/intune/configuration/group-policy-analytics
+https://learn.microsoft.com/en-us/mem/intune/user-help/enroll-device-android-company-portal
+https://learn.microsoft.com/en-us/mem/intune/user-help/enroll-device-linux
+https://learn.microsoft.com/en-us/mem/intune/user-help/use-managed-devices-to-get-work-done
 https://learn.microsoft.com/en-us/mem/intune/enrollment/terms-and-conditions-create
 https://learn.microsoft.com/en-us/mem/intune/apps/app-lifecycle
 https://learn.microsoft.com/en-us/mem/intune-service/enrollment/windows-bulk-enroll
 https://learn.microsoft.com/en-us/entra/global-secure-access/how-to-target-resource-microsoft-365-profile
 https://learn.microsoft.com/en-us/microsoft-365/security/office-365-security/secure-email-recommended-policies
+https://learn.microsoft.com/en-us/mem/intune-service/user-help/enroll-your-device-in-intune-macos-cp
 https://learn.microsoft.com/en-us/mem/intune/apps/app-configuration-managed-home-screen-app
 https://learn.microsoft.com/en-us/entra/identity-platform/howto-configure-app-instance-property-locks
 https://learn.microsoft.com/en-us/entra/identity-platform/v2-app-types
@@ -246,6 +251,7 @@ https://learn.microsoft.com/en-us/entra/global-secure-access/scripts/powershell-
 https://learn.microsoft.com/en-us/entra/global-secure-access/scripts/powershell-open-secure-sockets-layer
 https://learn.microsoft.com/en-us/microsoft-365/admin/manage/set-password-expiration-policy
 https://learn.microsoft.com/en-us/intune/intune-service/apps/apps-win32-app-management
+https://learn.microsoft.com/en-us/intune/intune-service/user-help/check-device-access-windows-cpapp
 https://learn.microsoft.com/en-us/intune/intune-service/protect/compliance-policy-monitor
 https://learn.microsoft.com/en-us/mem/intune/protect/compliance-custom-script
 https://learn.microsoft.com/en-us/intune/intune-service/configuration/preference-file-settings-macos

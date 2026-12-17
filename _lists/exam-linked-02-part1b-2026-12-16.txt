@@ -214,6 +214,7 @@ https://learn.microsoft.com/en-us/azure/active-directory/hybrid/how-to-connect-p
 https://learn.microsoft.com/en-us/purview/ediscovery-content-search-reference
 https://learn.microsoft.com/en-us/microsoft-365/admin/email/add-another-email-alias-for-a-user
 https://learn.microsoft.com/en-us/intune/intune-service/protect/endpoint-security-disk-encryption-profile-settings
+https://learn.microsoft.com/en-us/intune/intune-service/user-help/update-device-settings-windows
 https://learn.microsoft.com/en-us/azure/active-directory/devices/troubleshoot-device-dsregcmd
 https://learn.microsoft.com/en-us/defender-xdr/portals
 https://learn.microsoft.com/en-us/intune/intune-service/apps/apps-add-android-for-work
