@@ -1,0 +1,111 @@
+---
+source: https://learn.microsoft.com/fabric/enterprise/powerbi/service-premium-per-user-faq
+read_on: 2026-12-17
+checked_on: 2026-12-17
+etag: "AgnzuJggdxVip/oTsVF3KiFE7Qg="
+last_modified: Wed, 16 Dec 2026 07:31:21 GMT
+learn_updated_at: 2026-07-22T22:06:00.0000000Z
+learn_canonical: https://learn.microsoft.com/en-us/fabric/enterprise/powerbi/service-premium-per-user-faq
+sha256: 4ada5abad129f132cf56cadd94b1b55423f7c2c5213e63da2ec5112308d463dc
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
+---
+# Power BI Premium Per User - Microsoft Fabric
+
+Organizations can use Power BI **Premium Per User** to license Premium features on a per-user basis. Premium Per User (PPU) includes all Power BI Pro license capabilities, and includes features such as XMLA endpoints, AI, and other capabilities only available to Premium subscribers.
+
+The following sections describe using Premium Per User (PPU), administrative considerations, and expectations from a Premium Per User (PPU) license.
+
+Note
+
+This article contains all the information that was previously included in the Premium Per User FAQ article.
+
+## Using Premium Per User (PPU)
+
+Premium Per User (PPU) gives organizations a way to license premium features on a per-user basis. PPU includes all Power BI Pro license capabilities, including features like AI, and other capabilities that were only available with a Premium capacity. With a PPU license, you don't need a separate Power BI Pro license because all Pro license capabilities are included.
+
+You can use a Power BI [individual trial](/en-us/power-bi/fundamentals/service-self-service-signup-for-power-bi) to try PPU as long as your organization doesn't disable individual trials with the [Allow users to try Power BI paid features tenant setting](/en-us/power-bi/admin/service-admin-portal-help-support#allow-users-to-try-power-bi-paid-features).
+
+The following table compares the features of Premium Per User (PPU) with Premium capacity:
+
+| Feature description | Per User | Per Capacity |
+| --- | --- | --- |
+| Model size limit | 100 GB^1^ | 25-400 GB^1, 2^ |
+| Refresh rate limit per semantic model | 48/day | 48/day |
+| AI capabilities (AutoML, Impact Analysis, Cognitive Services) | ✔ | ✔ |
+| Advanced dataflows features, such as DirectQuery | ✔ | ✔ |
+| Usage-based aggregate optimization | ✔ | ✔ |
+| Deployment Pipelines | ✔ | ✔ |
+| XMLA endpoint connectivity | ✔ | ✔ |
+| Enhanced automatic page refresh | ✔ | ✔ |
+| Incremental refresh | ✔ | ✔ |
+| Multi-Geo support | X | ✔ |
+| Unlimited distribution | X | ✔ |
+| Power BI reports on-premises | X | ✔ |
+| Bring Your Own Key (BYOK) | ✔ \* | ✔ |
+
+^1^ The Model size limit represents an upper bound for the semantic model size. However, an amount of memory must be reserved for operations such as refreshes and queries on the semantic model. The maximum semantic model size permitted on a capacity might be smaller than the numbers shown here.
+
+^2^ Depending on the type of SKU you have. For more details, see [Capacities and SKUs](service-premium-what-is#capacities-and-skus).
+
+Note
+
+Premium Per User (PPU) only supports BYOK when it's enabled across the entire tenant.
+
+Some organizations choose to supplement their Premium capacity with Premium Per User (PPU) licenses. However, PPU isn't required to publish content to existing Premium capacities.
+
+## Administration of Premium Per User (PPU)
+
+Administrators manage PPU licenses, users, and settings in the **Power BI Admin portal**. Admins can determine which per-user settings are exposed, which users can create PPU workspaces, which workspaces are Premium or Premium Per User, and other settings.
+
+Once a Premium Per User (PPU) license is provisioned in a tenant, its features are available in any workspace where you turn them on.
+
+Unlike Premium capacity settings, PPU licenses don't require memory management or CPU management, similar to how Pro licenses don't require such management. Tenant administrators can select feature settings for PPU licenses, but can't disable specific workloads.
+
+You can move workspaces between Premium Per User (PPU) and Premium capacities as needed. Any such move requires a full refresh of datasets or dataflows in the workspace after you move it back to a Premium capacity. A limited set of APIs enables movement of workspaces, but they don't include actions such as turning off a workload.
+
+Datasets in the *Large Dataset format* in Premium Per User (PPU) don't appear in the user interface.
+
+## End user experience
+
+When a workspace is marked as a Premium Per User (PPU) workspace, it displays a diamond icon, as shown in the following image:
+
+![Screenshot showing a Premium workspace. An arrow points to the diamond icon.](media/service-premium-per-user-faq/premium-per-user.png)
+
+A Premium Per User (PPU) license is required to access content in a Premium Per User (PPU) workspace or app. This requirement includes scenarios where users are accessing the content through the XMLA endpoint, Analyze in Excel, Composite Models, and so on. You can give access to a workspace to users who don't have a PPU license. If they're eligible, a prompt for a trial license appears. If they aren’t eligible, an admin must assign a license.
+
+The following table describes who can access content with PPU.
+
+![Screenshot of a chart showing accessibility to content by license type.](media/service-premium-per-user-faq/premium-per-user-view-access.png)
+
+Premium Per User (PPU) works with Power BI embedded, in the same way as a Power BI Pro license. You can embed the content, and each user needs a PPU license to view it.
+
+## Email subscriptions and Premium Per User
+
+Anyone with either a Premium Per User (PPU) license or a Pro license can receive the subscription and any attachment it includes, if the attachment is the same for all users. Pro users can't view the content in the product portal.
+
+To add subscription capabilities that allow different data views for different recipients, a Premium capacity is required.
+
+Users without a license can't view datasets, and reports that are built on these datasets, that were created in a PPU workspace. For example, users without a license can't access a report created from a Power BI dataset in a PPU workspace, and published in a non-PPU workspace. Similarly, content in a PPU workspace shared using **Publish to Web** isn't accessible to unlicensed users.
+
+Power BI mobile works with any content published to a Premium Per User (PPU) app or workspace.
+
+## How can I purchase a PPU license?
+
+To purchase Power BI Premium Per User, see [Power BI pricing](https://powerbi.microsoft.com/pricing/). Scroll to **Power BI Premium**, under **Per user** select **Buy now**.
+
+## Considerations and limitations
+
+Considerations when working with Premium Per User licenses.
+
+- Premium Per User is the lowest entry-point for Power BI Premium features. It's built upon the Premium platform with built-in mechanisms ensuring that PPU users can use the platform’s ability to scale. PPU is designed to support enterprise workloads including Power BI items with size limits equivalent to that of a P3. For datasets, the 100-GB limit is documented in the [Capacities and SKUs](service-premium-what-is#capacities-and-skus) table.
+- Your entire PPU tenant has the same 100-TB storage limit that is applied to a Premium capacity.
+- PPU model refresh parallelism limits depend on the number of licenses your organization owns. The lowest PPU model refresh parallelism limit is 40, and the highest is 160.
+- If your PPU trial expires, you and your users can still access the workspace, but content that requires the license is unavailable. You must then either move the workspace to a Premium capacity, or turn off the requirement.
+- The export API for PPU is available for paginated reports, with a limit of one call every 5 minutes, per user. Power BI reports aren't supported.
+- The [Export Power BI report to file](/en-us/power-bi/developer/embedded/export-to) REST API isn't supported for PPU.
+- The number of refreshes isn't restricted.
+- The Power BI Premium metrics app isn't currently supported for PPU.
+- You can't have a dataflow run in a PPU workspace, import it to a Power BI dataset in another workspace, and then allow users without a PPU license to access the content.
+- Any workspace migrated from a PPU environment to a non-PPU environment (such as Premium or shared environments) must have its datasets refreshed before use. Reports opened after such migrations without being refreshed fails with an error like: *This operation isn't allowed, as the database 'database name' is in a blocked state.* You might need to do a full refresh through SSMS to fix this error.
+- When using PPU, you can't share data between tenants. For example, if you have a dataflow on a PPU capacity, you can't pull its data from a different tenant.
