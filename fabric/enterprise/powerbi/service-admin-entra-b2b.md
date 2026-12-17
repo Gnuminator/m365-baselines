@@ -1,0 +1,228 @@
+---
+source: https://learn.microsoft.com/fabric/enterprise/powerbi/service-admin-entra-b2b
+read_on: 2026-12-17
+checked_on: 2026-12-17
+etag: "dTa0EX2lUGqLLJ/gvk1BKuWII4M="
+last_modified: Wed, 16 Dec 2026 06:41:32 GMT
+learn_updated_at: 2026-12-16T06:04:00.0000000Z
+learn_canonical: https://learn.microsoft.com/en-us/fabric/enterprise/powerbi/service-admin-entra-b2b
+sha256: e98cf3b9db125527d5bac2cc67c2ab4299f4991895db8c1db0d1626f1e13a526
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
+---
+# Distribute Power BI Content to External Guest Users with Microsoft Entra B2B - Microsoft Fabric
+
+Power BI enables sharing content with external guest users through Microsoft Entra Business-to-Business (Microsoft Entra B2B). By using Microsoft Entra B2B, your organization enables and governs sharing with external users in a central place.
+
+Another way to share content with external guest users is in-place semantic model sharing with Power BI. This method allows you to share content with external guest users that they can then access in their own home tenant. For more information about in-place semantic model sharing, see [About Power BI in-place semantic model sharing with guest users in external organizations](/en-us/power-bi/collaborate-share/service-dataset-external-org-share-about).
+
+## Enable the "invite external users to your organization" setting
+
+Make sure you enable the [Invite external users to your organization](../../admin/service-admin-portal-export-sharing) feature in the Power BI admin portal before inviting guest users. Even when this option is enabled, the user must be granted the Guest Inviter role in Microsoft Entra ID to invite guest users.
+
+Note
+
+The [Invite external users to your organization](../../admin/service-admin-portal-export-sharing) setting controls whether Power BI allows inviting external users to your organization. After an external user accepts the invite, they become a Microsoft Entra B2B guest user in your organization. They appear in people pickers throughout the Power BI experience. If you disable the setting, existing guest users in your organization continue to have access to any items they already had access to and continue to be listed in people picker experiences. Additionally, if you add guests through the planned invite approach, they also appear in people pickers. To prevent guest users from accessing Power BI, use a Microsoft Entra Conditional Access policy.
+
+## Who can you invite?
+
+Most email addresses are supported for guest user invitations, including personal email accounts like gmail.com, outlook.com, and hotmail.com. Microsoft Entra B2B calls these addresses *social identities*.
+
+Note
+
+In Microsoft Entra ID, external users can be set to UserType Member. Microsoft Purview Information Protection isn't supported for external members. Admins in the provider tenant shouldn't enable information protection for external members.
+
+## Invite guest users
+
+Guest users only need invitations the first time you invite them to your organization. To invite users, use planned or ad hoc invites.
+
+To use ad hoc invites, use the following capabilities:
+
+- Report and Dashboard sharing
+- Report and Dashboard subscriptions
+- App access list
+
+The workspace access list doesn't support ad hoc invites. Use the planned invites approach to add these users to your organization. After the external user becomes a guest in your organization, add them to the workspace access list.
+
+### Send planned invites
+
+Use a planned invite if you know which users to invite. You can send the invites through the Azure portal or PowerShell. You must be assigned the user admin role to invite people.
+
+Follow these steps to send an invite in the Azure portal.
+
+1. In the [Azure portal](https://portal.azure.com), select the Menu button, then select **Microsoft Entra ID**.
+2. Under **Manage**, select **Users** &gt; **All users** &gt; **New guest user**.
+
+    ![Screenshot of the Azure portal with the New guest user option called out.](media/service-admin-entra-b2b/entra-portal-new-guest-user.png)
+3. Scroll down and enter an **email address** and **personal message**.
+
+    ![Screenshot of the New Guest User dialog with the email and message fields called out.](media/service-admin-entra-b2b/entra-portal-invite-message.png)
+4. Select **Invite**.
+
+To invite more than one guest user, use PowerShell or create a bulk invite in Microsoft Entra ID. To use PowerShell for the bulk invite, follow the steps in [Tutorial: Use PowerShell to bulk invite Microsoft Entra B2B collaboration users](/en-us/entra/external-id/bulk-invite-powershell). To use the Azure portal for the bulk invite, follow the steps in [Tutorial: Bulk invite Microsoft Entra B2B collaboration users](/en-us/entra/external-id/tutorial-bulk-invite).
+
+The guest user must select **Get Started** in the email invitation they receive. The guest user is then added to the organization.
+
+![Screenshot of the Guest user email invitation with Get Started called out.](media/service-admin-entra-b2b/guest-user-invite-email.png)
+
+### Send ad hoc invites
+
+To invite an external user at any time, add them to your dashboard or report through the share feature or to your app through the access page. Here's an example of what to do when inviting an external user to use an app.
+
+![Screenshot of an external user added to the App access list in Power BI.](media/service-admin-entra-b2b/power-bi-app-access.png)
+
+The guest user gets an email indicating that you shared the app with them.
+
+![Screenshot of the email that guest user receives when the app has been shared.](media/service-admin-entra-b2b/guest-user-invite-email-2.png)
+
+The guest user must sign in with their organization email address. They receive a prompt to accept the invitation after signing in. After they sign in, the app opens for the guest user. To return to the app, they should bookmark the link or save the email.
+
+## Discoverability for B2B content
+
+### Tenant switcher
+
+If you have access to more than one tenant, you can switch between tenants by using the tenant switcher.
+
+1. Select your profile picture to open your account manager and choose **Switch**.
+
+    ![Screenshot of the tenant switcher link in the Fabric account manager pane.](media/service-admin-entra-b2b/tenant-switcher-link.png)
+2. In the **Switch tenant (preview)** dialog, open the dropdown menu and choose the tenant you want to navigate to.
+
+    ![Screenshot of the tenant switcher selector where you can choose which tenant you want to switch to.](media/service-admin-entra-b2b/tenant-switcher-selector.png)
+
+    Note
+
+    The dropdown list displays a maximum of 50 tenants.
+
+### From external orgs tab
+
+The discoverability for B2B content feature in Power BI makes it easy for consumers to access shared B2B content. Power BI users who are guest users in any other tenant have a tab on their home page (in their home tenant) called *From external orgs*. When you select the tab, it lists all the items shared with you from external tenants that you can access as a guest user. You can filter and sort through the list to find content easily, and see which organization is sharing a specific item with you. When you select an item on the tab, a new window opens and takes you to the relevant provider tenant where you can access the item.
+
+![Screenshot of the Power BI home page with the From external orgs tab called out.](media/service-admin-entra-b2b/from-external-orgs-tab.png)
+
+## Licensing
+
+### Licensing requirements
+
+The following tables list the licensing requirements for B2B access to Power BI based on the consumer's license type. The provider user type and workspace type determine what external consumers can access.
+
+Note
+
+To invite guest users, you need a Power BI Pro or Premium Per User (PPU) license. Pro trial users can't invite guest users in Power BI.
+
+#### Consumer with a *Free* license
+
+External users with Free licenses have limited access to shared content. They can only access content from PPC workspaces when shared by licensed providers.
+
+| **Provider user type** | **Pro workspace** | **PPU workspace** | **PPC workspace** |
+| --- | --- | --- | --- |
+| Free (All Workspaces) | ❌ | ❌ | ❌ |
+| Pro/PPU/PPU Trial | ❌ | ❌ | ✅ |
+| PPU User | ❌ | ❌ | ✅ |
+
+#### Consumer with a *Pro* license
+
+External users with Pro licenses can access content from Pro workspaces and PPC workspaces when shared by licensed providers, but cannot access PPU workspaces.
+
+| **Provider user type** | **Pro workspace** | **PPU workspace** | **PPC workspace** |
+| --- | --- | --- | --- |
+| Free (All Workspaces) | ❌ | ❌ | ❌ |
+| Pro/PPU/PPU Trial | ✅ | ❌ | ✅ |
+| PPU User | ❌ | ❌ | ✅ |
+
+#### Consumer with a *PPU* license
+
+External users with PPU licenses have the broadest access and can consume content from Pro workspaces, PPU workspaces, and PPC workspaces when shared by licensed providers.
+
+| **Provider user type** | **Pro workspace** | **PPU workspace** | **PPC workspace** |
+| --- | --- | --- | --- |
+| Free (all workspaces) | ❌ | ❌ | ❌ |
+| Pro/PPU/PPU trial | ✅ | ❌ | ✅ |
+| PPU user | ❌ | ✅ | ✅ |
+
+- **Free (all workspaces)**: Provider is a user with a Free license. These workspaces have no paid features and are limited to basic sharing.
+- **Pro/PPU/PPU trial**: Provider is a user with a Pro license, PPU license, or PPU trial. This typically applies to Pro workspaces or PPC workspaces created by these users.
+- **PPU user**: Provider is a user with an active PPU license (not a trial). This applies to PPU workspaces, which include advanced per-user premium capabilities.
+
+### Steps to address licensing requirements
+
+As noted previously, the guest user must have the proper licensing in place to view the content that you shared. To make sure the user has a proper license, use one of the following options:
+
+- Use Power BI Premium capacity.
+- Assign a Power BI Pro or a Premium Per User (PPU) license.
+- Use a guest's Power BI Pro or PPU license.
+
+#### Use Power BI Premium capacity
+
+Assigning the workspace to [Power BI Premium capacity](service-premium-what-is) lets the guest user use the app without requiring a Power BI Pro license; only a Fabric Free license is necessary. Power BI Premium also lets apps take advantage of other capabilities like increased refresh rates and large model sizes.
+
+#### Assign a Power BI Pro or Premium Per User (PPU) license to guest user
+
+Assigning a Power BI Pro or PPU license from your organization to a guest user lets that guest user view content shared with them. For more information about assigning licenses, see [Assign licenses to users on the Licenses page](/en-us/office365/admin/manage/assign-licenses-to-users#assign-licenses-to-users-on-the-licenses-page). Before assigning Pro or PPU licenses to guest users, consult the [Product Terms site](https://www.microsoft.com/licensing/terms) to ensure you're in compliance with the terms of your licensing agreement with Microsoft.
+
+#### Guest user brings their own Power BI Pro or Premium Per User (PPU) license
+
+The guest user might already have a Power BI Pro or PPU license that their own organization assigned to them.
+
+To help allowed guests sign in to Power BI, provide them with the Tenant URL. To find the tenant URL, follow these steps.
+
+1. In the Power BI service, in the header menu, select help (**?**), then select **About Power BI**.
+2. Look for the value next to **Tenant URL**. Share the tenant URL with your allowed guest users.
+
+    ![Screenshot of the About Power BI dialog with the guest user Tenant URL called out.](media/service-admin-entra-b2b/power-bi-about-dialog.png)
+
+## Cross-cloud B2B
+
+You can use Power BI's B2B capabilities across Microsoft Azure clouds by configuring Microsoft cloud settings for B2B collaboration. Read [Microsoft cloud settings](/en-us/entra/external-id/cross-tenant-access-overview#microsoft-cloud-settings) to learn how to establish mutual B2B collaboration between the following clouds:
+
+- Microsoft Azure global cloud and Microsoft Azure Government
+- Microsoft Azure global cloud and Microsoft Azure operated by 21Vianet 21Vianet
+
+Be aware of these limitations to the B2B experience:
+
+- Guest users might already have a Power BI license that their organization assigned to them. But "Bring your own license" doesn't work across different Microsoft Azure clouds for B2B guest users. The provider tenant must assign a new license to these guest users.
+- You can't invite new external users to the organization through Power BI sharing, permissions, and subscription experiences.
+- On the Home page, the "From external orgs" tab doesn't list content shared from other clouds.
+- Cross-cloud sharing doesn't work when sharing with a security group. For example, if a user in a national cloud invites a security group from the public cloud or vice versa, access isn't granted. This limitation exists because the service can't resolve the members of these groups across clouds.
+
+## Admin info for B2B collaboration
+
+Power BI tenant level settings give admins control over B2B collaboration. For more information, see [Export and sharing admin settings](../../admin/service-admin-portal-export-sharing). The following settings are available:
+
+- [Guest users can access Microsoft Fabric](../../admin/service-admin-portal-export-sharing#guest-users-can-access-microsoft-fabric)
+    - [Users can invite guest users to collaborate through item sharing and permissions](../../admin/service-admin-portal-export-sharing#users-can-invite-guest-users-to-collaborate-through-item-sharing-and-permissions)
+    - [Guest users can browse and access Fabric content](../../admin/service-admin-portal-export-sharing#guest-users-can-browse-and-access-fabric-content)
+    - [Users can see guest users in lists of suggested people](../../admin/service-admin-portal-export-sharing#users-can-see-guest-users-in-lists-of-suggested-people)
+
+Microsoft Entra ID settings limit what external guest users can do within your organization. Those settings also apply to your Power BI environment. For more information, see:
+
+- [Manage External Collaboration Settings](/en-us/entra/external-id/external-collaboration-settings-configure#configure-b2b-external-collaboration-settings)
+    - [Allow or block invitations to B2B users from specific organizations](/en-us/entra/external-id/allow-deny-list)
+    - [Use Conditional Access to allow or block access](/en-us/entra/identity/conditional-access/concept-conditional-access-cloud-apps)
+
+To use in-place semantic model sharing, tenant admins need to enable the following settings:
+
+- [Guest users can work with shared semantic models in their own tenants](/en-us/power-bi/collaborate-share/service-dataset-external-org-share-admin#guest-users-can-work-with-shared-semantic-models-in-their-own-tenants)
+- [Allow specific users to turn on external data sharing](/en-us/power-bi/collaborate-share/service-dataset-external-org-share-admin#allow-specific-users-to-turn-on-external-data-sharing)
+
+## Considerations and limitations
+
+- Information protection: See [Sensitivity labels in Fabric and Power BI: Considerations and limitations](service-security-sensitivity-label-overview#considerations-and-limitations).
+- Some experiences aren't available to guest users even when they have higher-level permissions. To update or publish reports, guest users need to use the Power BI service, including Get Data, to upload Power BI Desktop files. The following experiences aren't supported:
+    - Direct publishing from Power BI desktop to the Power BI service
+    - Guest users can't use Power BI desktop to connect to service semantic models or dataflows in the Power BI service
+    - Sending ad hoc invites isn't supported for workspace access lists
+    - Guest users can't install a Power BI Gateway and connect it to your organization
+    - Guest users can't install apps published to the entire organization
+    - Guest users can't use Analyze in Excel
+    - Guest users can't be @mentioned in commenting
+    - Guest users who use this capability should have a work or school account
+- Guest users using social identities experience more limitations because of sign-in restrictions.
+    - They can use consumption experiences in the Power BI service through a web browser
+    - They can't use the Power BI Mobile apps
+    - They can't sign in where a work or school account is required
+- This feature isn't currently available with the Power BI SharePoint Online report web part.
+- If you share directly to a guest user, Power BI sends them an email with the link. To avoid sending an email, add the guest user to a security group and share to the security group.
+- If you disable the **Guest users can browse and access Fabric content** tenant setting, guest users continue to have any workspace role and item permissions that you previously granted or grant in the provider environment. For more information, see the [Guest users can browse and access Fabric content](../../admin/service-admin-portal-export-sharing#guest-users-can-browse-and-access-fabric-content) tenant setting.
+- External users invited via identities, such as Microsoft Account or Mail, might see their UPN displayed in Power BI differently from the UPN in Microsoft Entra ID. This difference could imply some changes to be done on the row-level security.
+    - For example: The email `ABC@abc.com` is a guest via Microsoft Identity, and the UPN in Microsoft Entra shows as `ABC#EXT@abc.com`. But in Power BI, it shows as `Live#ABC#EXT@abc.com`.
