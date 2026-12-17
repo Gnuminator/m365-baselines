@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/intune/device-security/integrate-network-access-control
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "E+CcDSfCT5L/DY5S4lF0HOf0PHg="
+etag: "RIq+uOewtDnmZKX85hiaJGoJ7ns="
 last_modified: Fri, 04 Dec 2026 14:57:29 GMT
 learn_updated_at: 2026-11-15T23:38:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/intune/device-security/integrate-network-access-control
 sha256: f7767953a4c13f0057c573c0383d9685dd79775c2e23785da8b2ce5b11ee08cd
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Network access control integration with Microsoft Intune - Microsoft Intune
 

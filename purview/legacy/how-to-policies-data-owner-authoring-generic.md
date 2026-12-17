@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/purview/legacy/how-to-policies-data-owner-authoring-generic
 read_on: 2026-12-16
 checked_on: 2026-12-16
-etag: "x4slw6vwGZy0rsdmh0rc/RznAzU="
+etag: "bi6gwcu30uIS2xM2LsAHKAu2QVQ="
 last_modified: Wed, 09 Dec 2026 03:28:24 GMT
 learn_updated_at: 2026-12-08T23:32:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/purview/legacy/how-to-policies-data-owner-authoring-generic

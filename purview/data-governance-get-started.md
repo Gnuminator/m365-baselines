@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/purview/data-governance-get-started
 read_on: 2026-12-15
 checked_on: 2026-12-15
-etag: "WBVA9N6dJ+cocaViKgyFY4Lu/4g="
+etag: "FvMwdcIdBfYAyQ6yFy9mM3Jjy8M="
 last_modified: Wed, 09 Dec 2026 00:40:27 GMT
 learn_updated_at: 2026-12-08T23:32:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/purview/data-governance-get-started

@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/defender-endpoint/network-devices
 read_on: 2026-12-16
 checked_on: 2026-12-16
-etag: "2ufp1hxbcH4GX6H4b2yHiXdCvtk="
+etag: "8YsELGvz4OMWlC3wxlTOJUWTF1Q="
 last_modified: Mon, 14 Dec 2026 11:47:24 GMT
 learn_updated_at: 2026-12-14T08:35:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/defender-endpoint/network-devices

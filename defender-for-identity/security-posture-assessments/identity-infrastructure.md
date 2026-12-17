@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/defender-for-identity/security-posture-assessments/identity-infrastructure
 read_on: 2026-12-15
 checked_on: 2026-12-15
-etag: "VvilVrifhFoR+vTsvi0VRJZyewk="
+etag: "G9OVmGOHWBQbiDx1rF8GxSp8Axs="
 last_modified: Sat, 05 Dec 2026 09:22:47 GMT
 learn_updated_at: 2025-11-06T09:41:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/defender-for-identity/security-posture-assessments/identity-infrastructure

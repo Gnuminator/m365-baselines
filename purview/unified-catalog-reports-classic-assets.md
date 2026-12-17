@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/purview/unified-catalog-reports-classic-assets
 read_on: 2026-12-16
 checked_on: 2026-12-16
-etag: "8G03KQgniPxEgXBo7Q/ISrK5QtA="
+etag: "/elT07LgxzLaGU2FzbS6rJX+M8Q="
 last_modified: Wed, 09 Dec 2026 02:55:03 GMT
 learn_updated_at: 2026-12-08T23:32:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/purview/unified-catalog-reports-classic-assets

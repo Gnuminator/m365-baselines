@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/purview/insider-risk-management-activities
 read_on: 2026-12-15
 checked_on: 2026-12-15
-etag: "HRDYVEc+e389a3KiTGhm9vaP+mw="
+etag: "h2jvjcKbeXfYyg8EZt6BQgFX1YI="
 last_modified: Thu, 10 Dec 2026 23:55:06 GMT
 learn_updated_at: 2026-12-10T23:34:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/purview/insider-risk-management-activities

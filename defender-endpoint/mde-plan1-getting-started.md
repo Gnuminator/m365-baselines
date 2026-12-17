@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/defender-endpoint/mde-plan1-getting-started
 read_on: 2026-12-16
 checked_on: 2026-12-16
-etag: "AC9An2BtT4f4xQmsOgVxMekEE+0="
+etag: "Fea3cfmP91vskQWTKs9aIfDThpc="
 last_modified: Mon, 14 Dec 2026 13:39:11 GMT
 learn_updated_at: 2026-12-14T08:35:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/defender-endpoint/mde-plan1-getting-started

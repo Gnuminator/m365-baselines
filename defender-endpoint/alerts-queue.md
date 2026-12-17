@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/defender-endpoint/alerts-queue
 read_on: 2026-12-16
 checked_on: 2026-12-16
-etag: "N86pKQfO/hxaifYNhtS1tngOzxQ="
+etag: "tmUH/GcL0i1haON7j5IVkDFFi0Q="
 last_modified: Mon, 14 Dec 2026 09:15:24 GMT
 learn_updated_at: 2026-12-14T08:35:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/defender-endpoint/alerts-queue

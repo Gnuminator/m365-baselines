@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/defender-endpoint/machines-view-overview
-read_on: 2026-12-12
-checked_on: 2026-12-12
-etag: "ayMXZoe3qNA+gVtZdz8r1F9jpBo="
+read_on: 2026-12-17
+checked_on: 2026-12-17
+etag: "sfdk7HFVOaUcW7nWvo+UdvuCVhc="
 last_modified: Sat, 05 Dec 2026 08:35:21 GMT
 learn_updated_at: 2026-12-05T08:32:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/defender-endpoint/machines-view-overview
-sha256: db4a042ac5b796afe1681f88665badde778c71befd65b80dc68506035af1df66
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: cc2cfcd77a020e004b66fe3c60170cefea1e9d1bdafd911a2d814bfeeb3a3c17
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Explore devices in the device inventory - Microsoft Defender for Endpoint
 
@@ -135,13 +135,13 @@ Use the device inventory to perform common security tasks.
 
 | Task | Description | Steps |
 | --- | --- | --- |
-| **Identify high-risk devices** | Find devices with active alerts or high risk levels | 1. Sort by **Risk level** column (descending)2. Or use **Risk level** filter to show only High risk devices3. Review devices and take appropriate actions |
-| **Track onboarding progress** | Monitor which devices are onboarded vs. discovered | 1. Use **Onboarding status** filter2. Select **Can be onboarded** to see discovered devices that should be onboarded3. Initiate onboarding for high-priority devices |
-| **Find devices needing attention** | Identify devices with security configuration issues | 1. Sort by **Exposure level** column (descending)2. Review devices with High exposure3. Check security recommendations on device pages |
-| **Monitor sensor health** | Check which devices have healthy sensors | 1. Use **Sensor health state** filter2. Select **Inactive** or **Misconfigured** to find problem devices3. Follow [Fix unhealthy sensors](fix-unhealthy-sensors) guidance |
-| **View internet-facing devices** | Identify devices exposed to the internet | 1. Use **Tags** column or filter to find devices with "internet-facing" tag2. Or use **Internet facing** filter (if available)3. Review these devices for additional security measures |
-| **Manage transient devices** | View or hide devices that appear intermittently | 1. Use **Transient device** filter2. Select **Yes** to view only transient devices3. Select **No** to exclude them from view4. See [Manage device scope and relevance](manage-device-scope-relevance) |
-| **Review excluded devices** | Check which devices are excluded from vulnerability management | 1. Use **Exclusion state** filter2. Select **Excluded** to view excluded devices3. Review exclusion details and stop exclusion if needed |
-| **Organize devices by tags** | Group and filter devices using custom tags | 1. Use **Tags** filter to view devices with specific tags2. Add **Tags** column to see all device tags3. See [Create and manage device tags](machine-tags) |
-| **Focus on critical assets** | View only business critical devices | 1. Use **Criticality level** filter2. Select **Very high** to see business critical assets3. Review critical asset counts at the top of the tab |
-| **Filter by management method** | View devices managed by specific tools | 1. Use **Managed by** filter2. Select Intune, ConfigMgr, MDE, or Unknown3. Review management status for compliance |
+| **Identify high-risk devices** | Find devices with active alerts or high risk levels | 1. Sort by **Risk level** column (descending) 2. Or use **Risk level** filter to show only High risk devices 3. Review devices and take appropriate actions |
+| **Track onboarding progress** | Monitor which devices are onboarded vs. discovered | 1. Use **Onboarding status** filter 2. Select **Can be onboarded** to see discovered devices that should be onboarded 3. Initiate onboarding for high-priority devices |
+| **Find devices needing attention** | Identify devices with security configuration issues | 1. Sort by **Exposure level** column (descending) 2. Review devices with High exposure 3. Check security recommendations on device pages |
+| **Monitor sensor health** | Check which devices have healthy sensors | 1. Use **Sensor health state** filter 2. Select **Inactive** or **Misconfigured** to find problem devices 3. Follow [Fix unhealthy sensors](fix-unhealthy-sensors) guidance |
+| **View internet-facing devices** | Identify devices exposed to the internet | 1. Use **Tags** column or filter to find devices with "internet-facing" tag2. Or use **Internet facing** filter (if available) 3. Review these devices for additional security measures |
+| **Manage transient devices** | View or hide devices that appear intermittently | 1. Use **Transient device** filter 2. Select **Yes** to view only transient devices 3. Select **No** to exclude them from view 4. See [Manage device scope and relevance](manage-device-scope-relevance) |
+| **Review excluded devices** | Check which devices are excluded from vulnerability management | 1. Use **Exclusion state** filter 2. Select **Excluded** to view excluded devices 3. Review exclusion details and stop exclusion if needed |
+| **Organize devices by tags** | Group and filter devices using custom tags | 1. Use **Tags** filter to view devices with specific tags 2. Add **Tags** column to see all device tags 3. See [Create and manage device tags](machine-tags) |
+| **Focus on critical assets** | View only business critical devices | 1. Use **Criticality level** filter 2. Select **Very high** to see business critical assets 3. Review critical asset counts at the top of the tab |
+| **Filter by management method** | View devices managed by specific tools | 1. Use **Managed by** filter 2. Select Intune, ConfigMgr, MDE, or Unknown 3. Review management status for compliance |

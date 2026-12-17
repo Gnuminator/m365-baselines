@@ -2,13 +2,13 @@
 source: https://learn.microsoft.com/defender-endpoint/investigate-alerts
 read_on: 2026-12-12
 checked_on: 2026-12-12
-etag: "5BoekZsl7RJcDU9a6qVL2npu7Pc="
-last_modified: Sat, 05 Dec 2026 09:22:00 GMT
-learn_updated_at: 2026-12-05T08:32:00.0000000Z
+etag: "xlcz4Lukmd8dAkZiT3DGzG/wuyQ="
+last_modified: Mon, 14 Dec 2026 13:38:55 GMT
+learn_updated_at: 2026-12-14T08:35:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/defender-endpoint/investigate-alerts
 sha256: b6b94226ece7c00cc1279158c543d38a91ba2b6d50dd89622e4c0c7c22076785
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Investigate Microsoft Defender for Endpoint alerts - Microsoft Defender for Endpoint
 

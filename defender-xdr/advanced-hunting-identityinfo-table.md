@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/defender-xdr/advanced-hunting-identityinfo-table
-read_on: 2026-12-12
-checked_on: 2026-12-12
-etag: "hc01Pebj+lsud2ItSI8Mp78bcdU="
+read_on: 2026-12-17
+checked_on: 2026-12-17
+etag: "KTPFobjRxCtRAGv2eVv0UB25bhA="
 last_modified: Sat, 05 Dec 2026 09:23:32 GMT
 learn_updated_at: 2026-12-05T08:32:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/defender-xdr/advanced-hunting-identityinfo-table
-sha256: ebb7e3d5d25c803cbfab39827b5139ddfc5746d847ccd52fe8da843ee80048ab
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: c57873a3d5a6add25c6342967f57ced17512353e8965bcf8a817b55ab6f41f98
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # IdentityInfo table in the advanced hunting schema - Microsoft Defender XDR
 
@@ -28,18 +28,18 @@ This advanced hunting table is populated by records from Microsoft Defender for 
 
 | Column name | Data type | Description |
 | --- | --- | --- |
-| `Timestamp`* | `datetime` | Date and time when the record was generated |
-| `ReportId`* | `string` | Unique identifier for the event |
+| `Timestamp` * | `datetime` | Date and time when the record was generated |
+| `ReportId` * | `string` | Unique identifier for the event |
 | `IdentityId` | `string` | Unique identifier for the identity |
 | `AccountObjectId` | `string` | Unique identifier for the account in Microsoft Entra ID |
 | `AccountUpn` | `string` | User principal name (UPN) of the account |
 | `OnPremSid` | `string` | On-premises security identifier (SID) of the account |
 | `AccountDisplayName` | `string` | Name of the account user displayed in the address book. Typically a combination of a given or first name, a middle initial, and a last name or surname. |
 | `AccountName` | `string` | User name of the account |
-| `AccountDomain`* | `string` | Domain of the account |
+| `AccountDomain` * | `string` | Domain of the account |
 | `CriticalityLevel` | `int` | The criticality score of the account |
 | `Type`* | `string` | Type of identity; possible values: User, ServiceAccount |
-| `DistinguishedName`* | `string` | The user's [distinguished name](/en-us/previous-versions/windows/desktop/ldap/distinguished-names) |
+| `DistinguishedName` * | `string` | The user's [distinguished name](/en-us/previous-versions/windows/desktop/ldap/distinguished-names) |
 | `CloudSid` | `string` | Cloud security identifier of the account |
 | `GivenName` | `string` | Given name or first name of the account user |
 | `Surname` | `string` | Surname, family name, or last name of the account user |
@@ -51,36 +51,36 @@ This advanced hunting table is populated by records from Microsoft Defender for 
 | `City` | `string` | City where the account user is located |
 | `Country` | `string` | Country/Region where the account user is located |
 | `IsAccountEnabled` | `boolean` | Indicates whether the account is enabled or not |
-| `Manager`* | `string` | The listed manager of the account user |
-| `Phone`* | `string` | The listed phone number of the account user |
-| `CreatedDateTime`* | `datetime` | Date and time when the account user was created |
+| `Manager` * | `string` | The listed manager of the account user |
+| `Phone` * | `string` | The listed phone number of the account user |
+| `CreatedDateTime` * | `datetime` | Date and time when the account user was created |
 | `SourceProvider` | `string` | Primary identity provider of the account user |
-| `ChangeSource`* | `string` | Identifies which identity provider or process triggered the addition of the new row. For example, the `System-UserPersistence` value is used for any rows added by an automated process. |
-| `BlastRadius`** | `string` | A calculation based on the position of the user in the org tree and the user's Microsoft Entra roles and permissions; possible values: Low, Medium, High |
-| `CompanyName`** | `string` | Name of the company for which the user works |
-| `DeletedDateTime`** | `datetime` | Date and time when the user account was deleted |
-| `EmployeeId`** | `string` | Employee identifier assigned to the user by the organization |
-| `OtherMailAddresses`** | `dynamic` | Additional email addresses of the user account |
+| `ChangeSource` * | `string` | Identifies which identity provider or process triggered the addition of the new row. For example, the `System-UserPersistence` value is used for any rows added by an automated process. |
+| `BlastRadius` ** | `string` | A calculation based on the position of the user in the org tree and the user's Microsoft Entra roles and permissions; possible values: Low, Medium, High |
+| `CompanyName` ** | `string` | Name of the company for which the user works |
+| `DeletedDateTime` ** | `datetime` | Date and time when the user account was deleted |
+| `EmployeeId` ** | `string` | Employee identifier assigned to the user by the organization |
+| `OtherMailAddresses` ** | `dynamic` | Additional email addresses of the user account |
 | `RiskScore` | `int` | Risk score of the identity as calculated by Microsoft Defender |
 | `RiskScoreUpdateTime` | `datetime` | Date and time Microsoft Defender last updated the risk score of the identity |
 | `RiskLevel` | `string` | Microsoft Entra ID risk level of the user account; possible values: Low, Medium, High |
 | `RiskLevelDetails` | `string` | Details regarding the Microsoft Entra ID risk level |
-| `State`** | `string` | Geographical state of the user account as defined in Microsoft Entra ID |
+| `State` ** | `string` | Geographical state of the user account as defined in Microsoft Entra ID |
 | `Tags`* | `dynamic` | Tags assigned to the account user by Defender for Identity |
-| `AssignedRoles`* | `dynamic` | For identities from Microsoft Entra-only, the roles assigned to the account user |
+| `AssignedRoles` * | `dynamic` | For identities from Microsoft Entra-only, the roles assigned to the account user |
 | `PrivilegedEntraPimRoles` (Preview) *** | `dynamic` | A snapshot of privileged role assignment schedules and eligibility schedules for the account as maintained by Microsoft Entra Privileged Identity Management (excluding activated assignments) |
 | `TenantId` | `string` | Unique identifier representing your organization's instance of Microsoft Entra ID |
-| `SourceSystem`* | `string` | The source system for the record |
+| `SourceSystem` * | `string` | The source system for the record |
 | `TimeGenerated` | `datetime` | Time when the event was generated (UTC) |
 | `OnPremObjectId` | `string` | Active Directory object ID of the user |
 | `TenantMembershipType` | `string` | User type in Microsoft Entra ID; possible values: Guest, Member |
-| `RiskStatus`** | `string` | Status of the user's risk; possible values: None, ConfirmedSafe, Remediated, Dismissed, AtRisk, ConfirmedCompromised, UnknownFutureValue |
+| `RiskStatus` ** | `string` | Status of the user's risk; possible values: None, ConfirmedSafe, Remediated, Dismissed, AtRisk, ConfirmedCompromised, UnknownFutureValue |
 | `UserAccountControl` | `dynamic` | Security attributes of the user account in the Active Directory domain |
 | `IdentityEnvironment` | `string` | Environment where the identity is used; possible values: CloudOnly, Hybrid, On-premises |
 | `SourceProviders` | `dynamic` | Source providers of the accounts for the identity; possible values: ActiveDirectory, EntraID, Okta |
-| `GroupMembership`** | `dynamic` | Microsoft Entra ID groups where the user account is a member |
+| `GroupMembership` ** | `dynamic` | Microsoft Entra ID groups where the user account is a member |
 
-\* Available only for tenants with Microsoft Defender for Identity, Microsoft Defender for Cloud Apps, or Microsoft Defender for Endpoint P2 licensing.\*\* Available only for tenants with Microsoft Sentinel. For more information about the freshness and limitations of these columns, see [Microsoft Sentinel UEBA reference](/en-us/azure/sentinel/ueba-reference#identityinfo-table)\*\*\* Available only for tenants with Microsoft Defender for Identity.
+\* Available only for tenants with Microsoft Defender for Identity, Microsoft Defender for Cloud Apps, or Microsoft Defender for Endpoint P2 licensing. \*\* Available only for tenants with Microsoft Sentinel. For more information about the freshness and limitations of these columns, see [Microsoft Sentinel UEBA reference](/en-us/azure/sentinel/ueba-reference#identityinfo-table) \*\*\* Available only for tenants with Microsoft Defender for Identity.
 
 ## UEBA-specific columns
 

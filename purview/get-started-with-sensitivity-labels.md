@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/purview/get-started-with-sensitivity-labels
 read_on: 2026-12-15
 checked_on: 2026-12-15
-etag: "4943wIFt9iDyExDftwfnZkFm13o="
+etag: "O6d4OkhqolLsOajkBGy54Us8v+U="
 last_modified: Wed, 09 Dec 2026 00:18:54 GMT
 learn_updated_at: 2026-12-08T23:32:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/purview/get-started-with-sensitivity-labels

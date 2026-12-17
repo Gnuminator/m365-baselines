@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/security/privileged-access-workstations/privileged-access-deployment
 read_on: 2026-12-16
 checked_on: 2026-12-16
-etag: "pPmD6PsDCoOejsj58SpETms/ATc="
+etag: "mr8ab9l+s80GtqRG6ONIGviojtU="
 last_modified: Fri, 04 Dec 2026 08:55:51 GMT
 learn_updated_at: 2026-05-05T22:03:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/security/privileged-access-workstations/privileged-access-deployment

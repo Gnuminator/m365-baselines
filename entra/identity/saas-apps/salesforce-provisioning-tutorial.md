@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/entra/identity/saas-apps/salesforce-provisioning-tutorial
 read_on: 2026-12-15
 checked_on: 2026-12-15
-etag: "mhTCNZKZRhvccGgRlfje1my6wEM="
+etag: "k3LjeiDrdc+rwC7tmNrn5llmRzs="
 last_modified: Sat, 05 Dec 2026 09:57:53 GMT
 learn_updated_at: 2026-11-02T23:36:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/entra/identity/saas-apps/salesforce-provisioning-tutorial

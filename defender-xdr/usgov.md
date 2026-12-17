@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/defender-xdr/usgov
 read_on: 2026-12-15
 checked_on: 2026-12-15
-etag: "tauo7QQI1qAxP+Qw+H1/alf8//8="
+etag: "mbwyNNna75oGVNGbnRF69KVmFAM="
 last_modified: Sat, 05 Dec 2026 09:24:10 GMT
 learn_updated_at: 2026-12-05T08:32:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/defender-xdr/usgov

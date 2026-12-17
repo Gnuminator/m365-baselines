@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/windows/security/overview
 read_on: 2026-12-15
 checked_on: 2026-12-15
-etag: "2jhmzDpdJknrELLfqzhzV3YkR+o="
+etag: "yyx1iJ/deWM1kFpOrdwHg5XGqxY="
 last_modified: Sat, 05 Dec 2026 17:01:46 GMT
 learn_updated_at: 2026-11-17T19:03:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/windows/security/overview

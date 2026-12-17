@@ -1,14 +1,14 @@
 ---
 source: https://learn.microsoft.com/defender-office-365/attack-simulation-training-insights
-read_on: 2026-12-12
-checked_on: 2026-12-12
-etag: "yVJjLIlJo/LDlIF+YDwSqZ5UJcU="
+read_on: 2026-12-17
+checked_on: 2026-12-17
+etag: "HphowjfkG+QCJlOjPnCWv3s1g2I="
 last_modified: Sat, 05 Dec 2026 09:22:57 GMT
 learn_updated_at: 2026-12-05T08:32:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/defender-office-365/attack-simulation-training-insights
-sha256: b1f82cf99d3e2fb1251031031f6d7801ef57f87d0aab085d9ea4a9949dddf5e5
-fetcher: baseline_fetch/1
-licence: Microsoft Learn text, CC BY 4.0, copied unmodified, attribution: Microsoft. Read on the date above.
+sha256: fc44e3f102e2145248d5e650f2d2c20b5cf44c0f81eaa5d333a9c7e9b9841f36
+fetcher: baseline_fetch/2
+licence: Microsoft Learn text, CC BY 4.0, copied as Learn gave it except that spaces its markdown dropped at bold, link and line-break boundaries are put back, attribution: Microsoft. Read on the date above.
 ---
 # Reports for Attack simulation training - Microsoft Defender for Office 365
 
@@ -491,7 +491,7 @@ When you choose **Select training courses and modules myself** for training assi
 
 But not all training assignment triggers apply to every social engineering technique. The following table summarizes the available and recommended training assignment triggers by technique:
 
-| Technique | Training assignemnt:All users | Training assignemnt:Clicked payload | Training assignemnt:Compromised | Recommendation |
+| Technique | Training assignemnt: All users | Training assignemnt: Clicked payload | Training assignemnt: Compromised | Recommendation |
 | --- | --- | --- | --- | --- |
 | **Credential Harvest** | Supported | Supported | Supported | Use any training assignment trigger based on your training strategy. |
 | **Malware Attachment** | Supported | Not applicable (no click event) | Supported | Assign training for **All users** or **Compromised**. Don't assign training for **Clicked payload**. |

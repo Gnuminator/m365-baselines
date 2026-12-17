@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/purview/compliance-manager-assessments
 read_on: 2026-12-15
 checked_on: 2026-12-15
-etag: "TFjC5qnjORKGJqI3ZH5hqEziCyM="
+etag: "Hi0q8gtBtNbuhdHsQpDBRB6B20w="
 last_modified: Wed, 09 Dec 2026 00:03:16 GMT
 learn_updated_at: 2026-12-08T23:32:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/purview/compliance-manager-assessments

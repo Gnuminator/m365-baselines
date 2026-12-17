@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/defender-xdr/dlp-investigate-alerts-sentinel
 read_on: 2026-12-15
 checked_on: 2026-12-15
-etag: "jkmOltLPrrLFsdlEI/6jgKsmV7M="
+etag: "fE0fkiw8I8zSJ+QghJ14Jc+7UDk="
 last_modified: Sat, 05 Dec 2026 09:23:48 GMT
 learn_updated_at: 2026-12-05T08:32:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/defender-xdr/dlp-investigate-alerts-sentinel

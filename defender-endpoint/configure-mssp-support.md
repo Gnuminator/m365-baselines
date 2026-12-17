@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/defender-endpoint/configure-mssp-support
 read_on: 2026-12-16
 checked_on: 2026-12-16
-etag: "2CyQBt5JdKssyl6AV6Q+mPOQD1w="
+etag: "dQ7iYMUGJj+F1Sn2xHNCOW2bA68="
 last_modified: Mon, 14 Dec 2026 11:20:46 GMT
 learn_updated_at: 2026-12-14T08:35:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/defender-endpoint/configure-mssp-support

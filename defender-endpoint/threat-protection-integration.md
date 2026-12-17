@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/defender-endpoint/threat-protection-integration
 read_on: 2026-12-16
 checked_on: 2026-12-16
-etag: "VlgYKBF/isIonFO8smu5sb9v1Ok="
+etag: "5TrwTv+F+2FwIdbV0rrZfhM4elU="
 last_modified: Mon, 14 Dec 2026 11:50:18 GMT
 learn_updated_at: 2026-12-14T08:35:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/defender-endpoint/threat-protection-integration

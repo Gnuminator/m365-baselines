@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/purview/legacy/concept-insights
 read_on: 2026-12-16
 checked_on: 2026-12-16
-etag: "n+5F1CjXhrpo/HzT4ptXGavkud0="
+etag: "9LZDJvfs1xJKWBy3BzMe4wSW4Ag="
 last_modified: Wed, 09 Dec 2026 03:13:14 GMT
 learn_updated_at: 2026-12-08T23:32:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/purview/legacy/concept-insights

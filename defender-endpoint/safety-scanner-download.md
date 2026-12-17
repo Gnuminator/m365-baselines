@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/defender-endpoint/safety-scanner-download
 read_on: 2026-12-16
 checked_on: 2026-12-16
-etag: "ed37neXEgQFHL5EaA8bfyTSCdUU="
+etag: "CJJ4jKesZcHwf+7odpdhDF4cal0="
 last_modified: Sat, 05 Dec 2026 08:39:00 GMT
 learn_updated_at: 2026-12-05T08:32:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/defender-endpoint/safety-scanner-download

@@ -2,7 +2,7 @@
 source: https://learn.microsoft.com/purview/data-gov-protection-policy-azure-sources
 read_on: 2026-12-15
 checked_on: 2026-12-15
-etag: "3EqHpGOewaPmbnTlqiUzcsCk4KU="
+etag: "DRtpNzfB3l3CxclJIOaW6hl9ofI="
 last_modified: Wed, 09 Dec 2026 00:20:29 GMT
 learn_updated_at: 2026-12-08T23:32:00.0000000Z
 learn_canonical: https://learn.microsoft.com/en-us/purview/data-gov-protection-policy-azure-sources
