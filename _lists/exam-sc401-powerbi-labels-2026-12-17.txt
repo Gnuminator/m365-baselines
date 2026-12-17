@@ -1,0 +1,5 @@
+https://learn.microsoft.com/en-us/fabric/enterprise/powerbi/service-security-sensitivity-label-overview
+https://learn.microsoft.com/en-us/fabric/enterprise/powerbi/service-security-enable-data-sensitivity-labels
+https://learn.microsoft.com/en-us/fabric/enterprise/powerbi/service-security-apply-data-sensitivity-labels
+https://learn.microsoft.com/en-us/fabric/governance/service-security-sensitivity-label-downstream-inheritance
+https://learn.microsoft.com/en-us/fabric/governance/mandatory-label-policy
